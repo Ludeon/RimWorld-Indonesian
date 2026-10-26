@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Standard soils -->
+
+  <Soil.label>soil</Soil.label>
+  <Soil.tools.0.label>dirt</Soil.tools.0.label>
+
+  <MossyTerrain.label>lichen-covered soil</MossyTerrain.label>
+
+  <MarshyTerrain.label>marshy soil</MarshyTerrain.label>
+  <MarshyTerrain.tools.0.label>mud</MarshyTerrain.tools.0.label>
+
+
+  <!-- Rich soils -->
+
+  <SoilRich.label>rich soil</SoilRich.label>
+  <SoilRich.tools.0.label>dirt</SoilRich.tools.0.label>
+
+
+  <!-- Poor soils -->
+
+  <Gravel.label>stony soil</Gravel.label>
+  <Gravel.tools.0.label>gravel</Gravel.tools.0.label>
+
+
+  <!-- Sand -->
+
+  <Sand.label>pasir</Sand.label>
+  <Sand.tools.0.label>pasir</Sand.tools.0.label>
+
+  <SoftSand.label>pasir halus</SoftSand.label>
+  <SoftSand.tools.0.label>pasir</SoftSand.tools.0.label>
+
+
+  <!-- Infertile ground -->
+
+  <Mud.label>lumpur</Mud.label>
+  <Mud.tools.0.label>lumpur</Mud.tools.0.label>
+
+
+  <!-- Ice -->
+
+  <Ice.label>Ice</Ice.label>
+
+
+</LanguageData>
