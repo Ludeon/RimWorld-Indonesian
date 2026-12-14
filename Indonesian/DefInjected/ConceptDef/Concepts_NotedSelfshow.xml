@@ -4,7 +4,7 @@
   <!-- Concepts taught through the learning readout, with no opportunity needed -->
 
   <CameraDolly.label>Doli kamera</CameraDolly.label>
-  <CameraDolly.helpText>Move the camera by clicking and dragging the MOUSE BUTTON 3 (middle button) or with the {Key:MapDolly_Up}-{Key:MapDolly_Left}-{Key:MapDolly_Down}-{Key:MapDolly_Right} keys.</CameraDolly.helpText>
+  <CameraDolly.helpText>Gerakkan kamera dengan cara klik dan drag TOMBOL tikus 3 (tombol tengah) atau dengan tombol {Key:MapDolly_Up}-{Key:MapDolly_Left}-{Key:MapDolly_Down}-{Key:MapDolly_Right}.</CameraDolly.helpText>
 
   <CameraZoom.label>Perbesar/perkecil Kamera</CameraZoom.label>
   <CameraZoom.helpText>gerakkan kamera dengan klik dan seret Tombol 3 di mouse (tombol tengah untuk scroll) atau dengan key {Key:MapDolly_Up}-{Key:MapDolly_Left}-{Key:MapDolly_Down}-{Key:MapDolly_Right}.</CameraZoom.helpText>
@@ -69,7 +69,7 @@
   <HostilityResponse.label>Respon Terhadap Ancaman</HostilityResponse.label>
   <HostilityResponse.helpText>Kamu bisa mengatur bagaimana para kolonis secara otomatis merespons ancaman seperti hewan pemangsa.\n\nPilih dari mode LARI, SERANG, dan ABAIKAN di menu TUGAS.</HostilityResponse.helpText>
 
-  <AllowedAreas.label>Allowed areas</AllowedAreas.label>
+  <AllowedAreas.label>Area yang diizinkan</AllowedAreas.label>
   <AllowedAreas.helpText>Para kolonis dan hewan koloni bisa ditugaskan ke AREA YANG DIIZINKAN. Ini melarang mereka untuk pergi ke tujuan di luar area yang diizinkan.\n\nIni bisa digunakan, misalnya, untuk melarang kolonis pergi ke luar.\n\nKamu bisa membuat beberapa area yang diizinkan dan menugaskannya ke kolonis dan hewan yang berbeda.\n\nBuat, hapus, dan tugaskan area yang diizinkan di tab BATAS.\n\nGambar area yang diizinkan di peta menggunakan penanda PERLUAS AREA YANG DIIZINKAN dan HAPUS AREA YANG DIIZINKAN di tab Arsitek.</AllowedAreas.helpText>
 
   <MedicalOperations.label>Operasi Medis</MedicalOperations.label>

@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PsychiteTea.label>psychite tea</PsychiteTea.label>
-  <PsychiteTea.description>A fragrant tea infused with leaves of the psychoid plant. Drinking it induces a subtle psychite euphoria. This tea is easy to produce at cooking facilities, but can produce psychite addiction if consumed too often.\n\nMany tribes use psychoid tea, both as a daily energizer and as part of social and religious rituals.</PsychiteTea.description>
-  <PsychiteTea.ingestible.ingestCommandString>Drink {0}</PsychiteTea.ingestible.ingestCommandString>
-  <PsychiteTea.ingestible.ingestReportString>Drinking {0}.</PsychiteTea.ingestible.ingestReportString>
+  <PsychiteTea.label>teh psikite</PsychiteTea.label>
+  <PsychiteTea.description>Teh harum yang diseduh dengan daun tanaman psikoid. Meminumnya menimbulkan euforia psikite ringan. Teh ini mudah dibuat di fasilitas memasak, tetapi dapat menyebabkan kecanduan psikite jika terlalu sering dikonsumsi.\n\nBanyak suku menggunakan teh psikoid sebagai penambah tenaga sehari-hari sekaligus bagian dari ritual sosial dan keagamaan.</PsychiteTea.description>
+  <PsychiteTea.ingestible.ingestCommandString>Minum {0}</PsychiteTea.ingestible.ingestCommandString>
+  <PsychiteTea.ingestible.ingestReportString>Meminum {0}.</PsychiteTea.ingestible.ingestReportString>
 
 
 </LanguageData>

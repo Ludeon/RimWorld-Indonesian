@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <StuffPower_Armor_Sharp.label>Armor - Sharp</StuffPower_Armor_Sharp.label>
-  <StuffPower_Armor_Sharp.description>Armor against sharp damage like bullets, knife stabs, and animal bites.</StuffPower_Armor_Sharp.description>
+  <StuffPower_Armor_Sharp.label>Armor - Tajam</StuffPower_Armor_Sharp.label>
+  <StuffPower_Armor_Sharp.description>Perlindungan terhadap kerusakan tajam seperti peluru, tusukan pisau, dan gigitan hewan.</StuffPower_Armor_Sharp.description>
 
-  <StuffPower_Armor_Blunt.label>Armor - Blunt</StuffPower_Armor_Blunt.label>
-  <StuffPower_Armor_Blunt.description>Armor against blunt damage like club impacts, rock falls, and explosions.</StuffPower_Armor_Blunt.description>
+  <StuffPower_Armor_Blunt.label>Armor - Tumpul</StuffPower_Armor_Blunt.label>
+  <StuffPower_Armor_Blunt.description>Perlindungan terhadap kerusakan tumpul seperti hantaman tongkat, batu jatuh, dan ledakan.</StuffPower_Armor_Blunt.description>
 
-  <StuffPower_Armor_Heat.label>Armor - Heat</StuffPower_Armor_Heat.label>
-  <StuffPower_Armor_Heat.description>Armor against temperature-related damage like burns.</StuffPower_Armor_Heat.description>
+  <StuffPower_Armor_Heat.label>Armor - Panas</StuffPower_Armor_Heat.label>
+  <StuffPower_Armor_Heat.description>Perlindungan terhadap kerusakan akibat suhu, seperti luka bakar.</StuffPower_Armor_Heat.description>
 
-  <StuffPower_Insulation_Cold.label>Insulation - Cold</StuffPower_Insulation_Cold.label>
-  <StuffPower_Insulation_Cold.description>How much an apparel made of this material improves a wearer's minimum comfortable temperature when worn.</StuffPower_Insulation_Cold.description>
+  <StuffPower_Insulation_Cold.label>Insulasi - Dingin</StuffPower_Insulation_Cold.label>
+  <StuffPower_Insulation_Cold.description>Seberapa besar pakaian dari bahan ini memungkinkan pemakainya bertahan pada suhu yang lebih dingin.</StuffPower_Insulation_Cold.description>
 
-  <StuffPower_Insulation_Heat.label>Insulation - Heat</StuffPower_Insulation_Heat.label>
-  <StuffPower_Insulation_Heat.description>How much an apparel made of this material improves a wearer's maximum comfortable temperature when worn.</StuffPower_Insulation_Heat.description>
+  <StuffPower_Insulation_Heat.label>Insulasi - Panas</StuffPower_Insulation_Heat.label>
+  <StuffPower_Insulation_Heat.description>Seberapa besar pakaian dari bahan ini memungkinkan pemakainya bertahan pada suhu yang lebih panas.</StuffPower_Insulation_Heat.description>
 
 
 </LanguageData>

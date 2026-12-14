@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Asexual.degreeDatas.0.description>{PAWN_nameDef} tidak memiliki ketertarikan seksual kepada siapa pun.</Asexual.degreeDatas.0.description>
+  <Asexual.degreeDatas.0.label>aseksual</Asexual.degreeDatas.0.label>
+  <Bisexual.degreeDatas.0.description>{PAWN_nameDef} tertarik secara romantis kepada pria maupun wanita.</Bisexual.degreeDatas.0.description>
+  <Bisexual.degreeDatas.0.label>biseksual</Bisexual.degreeDatas.0.label>
+  <SlowLearner.degreeDatas.0.description>{PAWN_nameDef} lambat dalam menyerap pelajaran. {PAWN_pronoun} belajar jauh lebih lambat daripada orang lain.</SlowLearner.degreeDatas.0.description>
+  <SlowLearner.degreeDatas.0.label>pembelajar lambat</SlowLearner.degreeDatas.0.label>
+  <TorturedArtist.degreeDatas.0.description>{PAWN_nameDef} merasa terasing dan tidak dipahami oleh manusia lain. {PAWN_pronoun} akan memiliki penalti suasana hati terus-menerus, tetapi mendapat peluang (50%) untuk memperoleh inspirasi kreativitas setelah gangguan mental.</TorturedArtist.degreeDatas.0.description>
+  <TorturedArtist.degreeDatas.0.label>seniman tersiksa</TorturedArtist.degreeDatas.0.label>
+  <TorturedArtist.degreeDatas.0.mentalBreakInspirationGainReasonText>Sebagai artis yang menderita dan tersiksa, [PAWN_nameIndef] telah mendapatkan inspirasi.</TorturedArtist.degreeDatas.0.mentalBreakInspirationGainReasonText>
+</LanguageData>

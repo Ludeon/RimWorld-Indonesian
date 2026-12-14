@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BerserkMechanoid.baseInspectLine>Penilaian agresi diacak</BerserkMechanoid.baseInspectLine>
+  <BerserkMechanoid.label>acakan penilaian agresi</BerserkMechanoid.label>
+  <BerserkPermanent.baseInspectLine>Kondisi mental: Mengamuk</BerserkPermanent.baseInspectLine>
+  <BerserkPermanent.beginLetter>{0} telah mengamuk.\n\n[PAWN_pronoun] akan menyerang siapa pun yang dilihatnya.</BerserkPermanent.beginLetter>
+  <BerserkPermanent.label>mengamuk</BerserkPermanent.label>
+  <BerserkPermanent.recoveryMessage>{0} sudah tidak mengamuk lagi.</BerserkPermanent.recoveryMessage>
+  <CocoonDisturbed.baseInspectLine>Marah: Tehcupun terganggu</CocoonDisturbed.baseInspectLine>
+  <CocoonDisturbed.label>tehcupun terganggu</CocoonDisturbed.label>
+  <Roaming.baseInspectLine>Kondisi mental: Mengembara</Roaming.baseInspectLine>
+  <Roaming.label>mengembara</Roaming.label>
+  <Wander_Psychotic_Short.baseInspectLine>Kondisi mental: Berkeliaran psikotik</Wander_Psychotic_Short.baseInspectLine>
+  <Wander_Psychotic_Short.beginLetter>{0} berkeliaran dalam keadaan psikotik.</Wander_Psychotic_Short.beginLetter>
+  <Wander_Psychotic_Short.beginLetterLabel>linglung</Wander_Psychotic_Short.beginLetterLabel>
+  <Wander_Psychotic_Short.label>berkeliaran dalam psikosis</Wander_Psychotic_Short.label>
+  <Wander_Psychotic_Short.recoveryMessage>{0} tidak lagi berkeliaran dalam keadaan psikotik.</Wander_Psychotic_Short.recoveryMessage>
+</LanguageData>

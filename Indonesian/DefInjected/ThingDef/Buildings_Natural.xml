@@ -3,41 +3,41 @@
 
   <!-- Simple mineables -->
 
-  <CollapsedRocks.label>collapsed rocks</CollapsedRocks.label>
-  <CollapsedRocks.description>Collapsed rocks, packed tightly enough to hold up a roof.</CollapsedRocks.description>
+  <CollapsedRocks.label>batuan runtuh</CollapsedRocks.label>
+  <CollapsedRocks.description>Bebatuan yang runtuh, dikemas rapat, cukup untuk menopang atap.</CollapsedRocks.description>
 
 
   <!-- Resource rocks -->
 
-  <MineableSteel.label>compacted steel</MineableSteel.label>
-  <MineableSteel.description>The remains of some ancient, collapsed structure. Rich in steel.</MineableSteel.description>
+  <MineableSteel.label>baja padat</MineableSteel.label>
+  <MineableSteel.description>Sisa dari struktur kuno yang runtuh. Kaya akan baja.</MineableSteel.description>
 
-  <MineableSilver.label>silver ore</MineableSilver.label>
-  <MineableSilver.description>Rock containing bits of silver.</MineableSilver.description>
+  <MineableSilver.label>bijih perak</MineableSilver.label>
+  <MineableSilver.description>Batuan yang mengandung potongan perak.</MineableSilver.description>
 
-  <MineableGold.label>gold ore</MineableGold.label>
-  <MineableGold.description>Rock containing bits of gold.</MineableGold.description>
+  <MineableGold.label>bijih emas</MineableGold.label>
+  <MineableGold.description>Batuan yang mengandung potongan emas.</MineableGold.description>
 
-  <MineableUranium.label>uranium ore</MineableUranium.label>
-  <MineableUranium.description>Rock containing bits of uranium.</MineableUranium.description>
+  <MineableUranium.label>bijih uranium</MineableUranium.label>
+  <MineableUranium.description>Batuan yang mengandung potongan uranium.</MineableUranium.description>
 
-  <MineablePlasteel.label>compacted plasteel</MineablePlasteel.label>
-  <MineablePlasteel.description>Ancient compacted rubble rich in plasteel.</MineablePlasteel.description>
+  <MineablePlasteel.label>baja padat</MineablePlasteel.label>
+  <MineablePlasteel.description>Rubble padat kuno yang kaya akan plasteel.</MineablePlasteel.description>
 
   <MineableJade.label>jade</MineableJade.label>
-  <MineableJade.description>Rock containing bits of jade.</MineableJade.description>
+  <MineableJade.description>Batuan yang mengandung potongan jade.</MineableJade.description>
 
-  <MineableComponentsIndustrial.label>compacted machinery</MineableComponentsIndustrial.label>
-  <MineableComponentsIndustrial.description>Ancient machinery, compacted over time. Can be mined for useful components.</MineableComponentsIndustrial.description>
+  <MineableComponentsIndustrial.label>mesin padat</MineableComponentsIndustrial.label>
+  <MineableComponentsIndustrial.description>Mesin kuno, dikompresi seiring waktu. Dapat ditambang untuk komponen yang berguna.</MineableComponentsIndustrial.description>
 
-  <SteamGeyser.label>steam geyser</SteamGeyser.label>
-  <SteamGeyser.description>A natural source of high-pressure steam. Geothermal generators can harness the steam power. Rooms built over this will rapidly cook.</SteamGeyser.description>
+  <SteamGeyser.label>gelembung uap</SteamGeyser.label>
+  <SteamGeyser.description>Sumber alami uap bertekanan tinggi. Generator geotermal dapat memanfaatkan tenaga uap ini. Ruangan yang dibangun di atasnya akan cepat panas.</SteamGeyser.description>
 
-  <Hive.label>hive</Hive.label>
-  <Hive.description>A hive of giant insects. If activated, it will spawn additional insects and hives over time, as well as valuable insect jelly.</Hive.description>
+  <Hive.label>sarang</Hive.label>
+  <Hive.description>Sarang serangga raksasa. Jika diaktifkan, akan menghasilkan serangga dan sarang tambahan seiring waktu, serta jeli serangga yang berharga.</Hive.description>
 
-  <GlowPod.label>glow pod</GlowPod.label>
-  <GlowPod.description>A bioluminescent pod produced by giant insects. Glows under its own light for a long time, then dies.</GlowPod.description>
+  <GlowPod.label>pod cahaya</GlowPod.label>
+  <GlowPod.description>Pod bioluminesens yang dihasilkan oleh serangga raksasa. Glow dengan cahaya sendiri untuk waktu yang lama, kemudian mati</GlowPod.description>
   <GlowPod_Blueprint_Install.label>glow pod (blueprint)</GlowPod_Blueprint_Install.label>
 
 

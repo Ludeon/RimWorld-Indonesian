@@ -13,7 +13,7 @@
   <LetterRelationsChange_NeutralFromAlly>Hubungan dengan {0} telah mendingin. Mereka sekarang menganggap Anda netral alih-alih sekutu.\n\nMeskipun mereka masih akan berinteraksi dengan damai dengan Anda, mereka tidak akan lagi mengirim pejuang untuk membantu Anda saat Anda dalam ancaman.\n\nIni terjadi karena goodwill ({1}) telah jatuh di bawah {2}. Jika goodwill jatuh di bawah {3}, {0} akan menjadi bermusuhan. Jika goodwill naik di atas {4}, mereka akan menjadi sekutu lagi.</LetterRelationsChange_NeutralFromAlly>
   <LetterRelationsChange_Ally>Hubungan dengan {0} telah menjadi sangat dekat. Mereka sekarang menganggap Anda sebagai sekutu.\n\nSekutu kadang-kadang akan datang untuk membantu melawan musuh Anda saat Anda diserang. Anda juga dapat memanggil mereka untuk bantuan kapan saja, dengan biaya goodwill.\n\nAnda telah menjadi sekutu karena goodwill Anda ({1}) telah naik melewati {2}. Jika goodwill jatuh di bawah {3}, hubungan akan kembali menjadi netral.</LetterRelationsChange_Ally>
 
-  <goodwill>goodwill</goodwill>
+  <goodwill>niat baik</goodwill>
   <Neutral>Netral</Neutral>
   <Death>Kematian</Death>
 

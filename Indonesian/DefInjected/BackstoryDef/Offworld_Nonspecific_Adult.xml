@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Actor72.description>[PAWN_nameDef] bepergian bersama rombongan aktor, tampil di hadapan teater yang penuh dan penonton yang antusias di mana-mana. [PAWN_pronoun] perfeksionis dan membuat sendiri properti serta kostum, alih-alih memakai yang diberikan kepadanya.</Actor72.description>
+  <Actor72.title>aktor</Actor72.title>
+  <Actor72.titleShort>aktor</Actor72.titleShort>
+  <AnimalFarmer21.description>[PAWN_nameDef] memelihara berbagai jenis hewan untuk menghasilkan daging, susu, telur, dan kulit.</AnimalFarmer21.description>
+  <AnimalFarmer21.title>peternak hewan</AnimalFarmer21.title>
+  <AnimalFarmer21.titleShort>peternak hewan</AnimalFarmer21.titleShort>
+  <AsceticPriest84.description>Setelah bersumpah untuk tidak berbicara, [PAWN_nameDef] bergabung dengan biara untuk menjalani hari-hari dalam perenungan sunyi.\n\n[PAWN_pronoun] menemukan kebahagiaan dengan menanam sayuran di kebun dan membuat keju di ruang bawah tanah biara.</AsceticPriest84.description>
+  <AsceticPriest84.title>pendeta asketis</AsceticPriest84.title>
+  <AsceticPriest84.titleShort>pendeta</AsceticPriest84.titleShort>
+  <Bartender62.description>[PAWN_nameDef] bekerja sebagai bartender di tempat usaha yang kumuh. Pekerjaan itu terdiri atas meracik minuman, berdiplomasi, dan menghajar orang.</Bartender62.description>
+  <Bartender62.title>pelayan bar</Bartender62.title>
+  <Bartender62.titleShort>pelayan bar</Bartender62.titleShort>
+  <Bodyguard58.description>[PAWN_nameDef] melindungi siapa pun yang membayar [PAWN_objective]. [PAWN_pronoun] menguasai berbagai bentuk pertarungan dan dikenal kejam terhadap siapa pun yang berani melawan [PAWN_objective].</Bodyguard58.description>
+  <Bodyguard58.title>pengawal pribadi</Bodyguard58.title>
+  <Bodyguard58.titleShort>pengawal</Bodyguard58.titleShort>
+  <CaveExplorer45.description>[PAWN_nameDef] mencari nafkah dengan memetakan terowongan gelap dan celah yang hampir tak terjangkau demi menemukan mineral berharga. Pekerjaan [PAWN_possessive] sangat berbahaya, tetapi bayarannya besar.</CaveExplorer45.description>
+  <CaveExplorer45.title>penjelajah gua</CaveExplorer45.title>
+  <CaveExplorer45.titleShort>penjelajah gua</CaveExplorer45.titleShort>
+  <Chef52.description>[PAWN_nameDef] adalah koki andalan di restoran mewah dunia inti. [PAWN_pronoun] terkenal di kalangan pelanggan karena kreasi kuliner [PAWN_possessive] yang unik, tetapi juga tidak disukai para pekerja dapur karena sering meremehkan pekerjaan kasar.</Chef52.description>
+  <Chef52.title>koki</Chef52.title>
+  <Chef52.titleShort>koki</Chef52.titleShort>
+  <CivilServant2.description>[PAWN_nameDef] bekerja sebagai administrator berpangkat rendah di birokrasi pemerintahan yang hampir mati. [PAWN_pronoun] paling nyaman mengisi dokumen rumit dan bermain politik kantor.</CivilServant2.description>
+  <CivilServant2.title>pegawai negeri</CivilServant2.title>
+  <CivilServant2.titleShort>birokrat</CivilServant2.titleShort>
+  <ConArtist80.description>[PAWN_nameDef] tak pernah menghasilkan apa pun sepanjang hidupnya. Namun, [PAWN_pronoun] memang berbakat membuat orang lain memberikan hasil karya mereka kepada [PAWN_objective].</ConArtist80.description>
+  <ConArtist80.title>penipu</ConArtist80.title>
+  <ConArtist80.titleShort>penipu</ConArtist80.titleShort>
+  <ConceptualArtist39.description>[PAWN_nameDef] dikenal di kalangan seniman dunia asal [PAWN_possessive] berkat karya seni konseptualnya yang unik dan kreatif.\n\nTak seorang pun yakin apa yang sebenarnya ingin disampaikan [PAWN_pronoun], tetapi karya-karya [PAWN_possessive] sangat dihargai para kolektor.</ConceptualArtist39.description>
+  <ConceptualArtist39.title>seniman konseptual</ConceptualArtist39.title>
+  <ConceptualArtist39.titleShort>seniman</ConceptualArtist39.titleShort>
+  <ConstructionEngineer32.description>[PAWN_nameDef] bekerja di bidang konstruksi. [PAWN_pronoun] memimpin tim yang membangun segala hal, dari gedung perkantoran hingga katedral.\n\nPekerjaan [PAWN_possessive] yang sibuk dan banyaknya gerai makanan cepat saji di sekitar membuat [PAWN_pronoun] tak pernah memasak sendiri.</ConstructionEngineer32.description>
+  <ConstructionEngineer32.title>insinyur konstruksi</ConstructionEngineer32.title>
+  <ConstructionEngineer32.titleShort>tukang bangunan</ConstructionEngineer32.titleShort>
+  <ContractMiner86.description>[PAWN_nameDef] berpindah-pindah pekerjaan untuk menambang mineral dan barang kuno berharga di terowongan serta tambang terbuka. Pekerjaannya berat dan kotor, tetapi [PAWN_pronoun] merasa puas menjalaninya.</ContractMiner86.description>
+  <ContractMiner86.title>penambang kontrak</ContractMiner86.title>
+  <ContractMiner86.titleShort>penambang kontrak</ContractMiner86.titleShort>
+  <CorporateManager76.description>[PAWN_nameDef] bekerja di kantor besar berkonsep ruang terbuka dan memastikan tim pekerja yang ditugaskan kepadanya sebagian besar tetap fokus pada tugas.\nPekerjaan itu sangat politis. Agar bisa naik jabatan, [PAWN_nameDef] belajar mengatur keadaan supaya [PAWN_pronoun] dapat mengakui pekerjaan yang dilakukan hampir siapa saja sebagai hasil kerjanya.</CorporateManager76.description>
+  <CorporateManager76.title>manajer perusahaan</CorporateManager76.title>
+  <CorporateManager76.titleShort>manajer</CorporateManager76.titleShort>
+  <Counselor26.description>Trauma mengerikan yang dialami [PAWN_nameDef] saat muda menyebabkan gangguan makan serius. Melalui konseling, [PAWN_pronoun] belajar menjalin hubungan yang lebih sehat dengan makanan dan memutuskan menggunakan keterampilan baru [PAWN_possessive] untuk membantu orang lain mengatasi masalah emosional.</Counselor26.description>
+  <Counselor26.title>konselor</Counselor26.title>
+  <Counselor26.titleShort>konselor</Counselor26.titleShort>
+  <CropFarmer17.description>[PAWN_nameDef] mengelola pertanian tanaman pangan. [PAWN_pronoun] menganalisis tanah, peralatan pertanian, pola cuaca, dan tren harga untuk mengoptimalkan penanaman dan panen di lahan yang luas.</CropFarmer17.description>
+  <CropFarmer17.title>petani tanaman</CropFarmer17.title>
+  <CropFarmer17.titleShort>petani</CropFarmer17.titleShort>
+  <Defector78.description>Pada awal masa dewasa [PAWN_possessive], [PAWN_nameDef] memutuskan meninggalkan kediktatoran represif tempat [PAWN_pronoun] tinggal. Pembelotan [PAWN_possessive] tidak diterima dengan baik, dan para agen dikirim untuk memburu [PAWN_objective].\n\n[PAWN_pronoun] bertahun-tahun hidup dalam pelarian dan merawat lukanya sendiri agar tak ada dokter yang bisa mengkhianati [PAWN_objective]. Pengalaman itu membuat [PAWN_objective] getir dan sulit percaya kepada orang lain.</Defector78.description>
+  <Defector78.title>pembelot</Defector78.title>
+  <Defector78.titleShort>pembelot</Defector78.titleShort>
+  <Drifter67.description>[PAWN_nameDef] tak pernah tahu harus berbuat apa dengan hidup [PAWN_possessive]. [PAWN_pronoun] sering bepergian dan mengambil pekerjaan serabutan di mana pun menemukannya.\n\n[PAWN_pronoun] juga sesekali mengerjakan novel yang diyakini akan laris—begitu [PAWN_pronoun] menemukan penerbit yang tertarik.</Drifter67.description>
+  <Drifter67.title>pengembara</Drifter67.title>
+  <Drifter67.titleShort>pengembara</Drifter67.titleShort>
+  <EscapedConvict90.description>[PAWN_nameDef] menyangkal keterlibatan dalam kejahatan yang membuat [PAWN_possessive] dipenjara di koloni hukuman yang kejam. [PAWN_pronoun] melarikan diri dengan menggali terowongan di bawah pagar menggunakan alat makan yang dimodifikasi.</EscapedConvict90.description>
+  <EscapedConvict90.title>narapidana pelarian</EscapedConvict90.title>
+  <EscapedConvict90.titleShort>pelarian</EscapedConvict90.titleShort>
+  <Evangelist39.description>Saat muda, [PAWN_nameDef] mengalami kebangkitan rohani. [PAWN_pronoun] memutuskan menghabiskan sisa hidup [PAWN_possessive] untuk menyebarkan ajaran dewanya, keindahan budayanya, dan tradisi medisnya yang tak biasa.</Evangelist39.description>
+  <Evangelist39.title>penginjil</Evangelist39.title>
+  <Evangelist39.titleShort>penginjil</Evangelist39.titleShort>
+  <ExplosivesExpert26.description>[PAWN_nameDef] adalah insinyur bahan peledak yang bekerja di pertambangan. [PAWN_pronoun] sangat serius menjalani pekerjaannya dan menguasai seluk-beluk teknisnya—bahkan menolak merendahkan diri dengan ikut membersihkan area setelah ledakan yang telah [PAWN_pronoun] hitung dengan cermat selesai.</ExplosivesExpert26.description>
+  <ExplosivesExpert26.title>ahli bahan peledak</ExplosivesExpert26.title>
+  <ExplosivesExpert26.titleShort>juru ledak</ExplosivesExpert26.titleShort>
+  <Forester96.description>[PAWN_nameDef] menumbuhkan dan memanen hasil hutan. [PAWN_pronoun] memahami tantangan praktis terkait jenis tanah, angin, dan hujan, serta perencanaan jangka panjang pertumbuhan hutan.</Forester96.description>
+  <Forester96.title>pengelola hutan</Forester96.title>
+  <Forester96.titleShort>pengelola hutan</Forester96.titleShort>
+  <FurnitureBuilder83.description>[PAWN_nameDef] tumbuh besar di dekat hutan. [PAWN_pronoun] menghabiskan waktu membuat furnitur indah untuk klien kaya dari dunia gemerlap.</FurnitureBuilder83.description>
+  <FurnitureBuilder83.title>perajin furnitur</FurnitureBuilder83.title>
+  <FurnitureBuilder83.titleShort>perajin</FurnitureBuilder83.titleShort>
+  <Gardener99.description>[PAWN_nameDef] bekerja di rumah besar milik keluarga berpengaruh, merawat taman mewah bersama para pelayan lainnya.</Gardener99.description>
+  <Gardener99.title>tukang kebun</Gardener99.title>
+  <Gardener99.titleShort>tukang kebun</Gardener99.titleShort>
+  <Geologist66.description>[PAWN_nameDef] bekerja bersama penambang dan penggali gua untuk mengenali jenis batuan dan bentang alam.\n\nSelama bertahun-tahun bekerja di bawah tanah, [PAWN_pronoun] juga berpengalaman memperbaiki mesin bor dan peralatan teknis lainnya.</Geologist66.description>
+  <Geologist66.title>ahli geologi</Geologist66.title>
+  <Geologist66.titleShort>ahli geologi</Geologist66.titleShort>
+  <HouseServant63.description>[PAWN_nameDef] menjadi pelayan rumah tangga bagi pemilik rumah yang kaya.\n\n[PAWN_pronoun] mengenal dapur dan ruang bawah tanah rumah besar tuan [PAWN_possessive] dengan baik, tetapi tak pernah bekerja di luar rumah.</HouseServant63.description>
+  <HouseServant63.title>pelayan rumah</HouseServant63.title>
+  <HouseServant63.titleShort>pelayan</HouseServant63.titleShort>
+  <Housemate8.description>Saat dewasa, [PAWN_nameDef] mengurus rumah dan merawat anak-anak [PAWN_possessive], sementara pasangan [PAWN_possessive] bekerja.</Housemate8.description>
+  <Housemate8.title>pengurus rumah</Housemate8.title>
+  <Housemate8.titleFemale>ibu rumah tangga</Housemate8.titleFemale>
+  <Housemate8.titleShort>pengurus rumah</Housemate8.titleShort>
+  <Housemate8.titleShortFemale>ibu rumah tangga</Housemate8.titleShortFemale>
+  <Hunter89.description>[PAWN_nameDef] berburu hewan liar untuk membantu menyediakan makanan bagi masyarakat [PAWN_possessive]. Saat masa sulit, orang-orang mengandalkan [PAWN_objective] untuk membantu mereka melewati musim paceklik.</Hunter89.description>
+  <Hunter89.title>pemburu</Hunter89.title>
+  <Hunter89.titleShort>pemburu</Hunter89.titleShort>
+  <Inventor6.description>Di dunia asalnya, [PAWN_nameDef] bekerja sebagai pene Anda yang cukup sukses. [PAWN_pronoun] mengembangkan beberapa teknologi sederhana.</Inventor6.description>
+  <Inventor6.title>pene Anda</Inventor6.title>
+  <Inventor6.titleShort>pene Anda</Inventor6.titleShort>
+  <Jailbird40.description>[PAWN_nameDef] menghabiskan sebagian besar hidup [PAWN_possessive] di penjara dan dipekerjakan di dapur. [PAWN_pronoun] sering terlibat perkelahian dan mengembangkan cara bicara yang agresif.</Jailbird40.description>
+  <Jailbird40.title>narapidana</Jailbird40.title>
+  <Jailbird40.titleShort>narapidana</Jailbird40.titleShort>
+  <LivestockFarmer8.description>[PAWN_nameDef] mengelola peternakan hewan. [PAWN_pronoun] menganalisis genetika hewan, jenis pakan, metode kelahiran dan penyembelihan, serta tren harga untuk mengoptimalkan pemeliharaan kawanan besar.</LivestockFarmer8.description>
+  <LivestockFarmer8.title>peternak ternak</LivestockFarmer8.title>
+  <LivestockFarmer8.titleShort>peternak</LivestockFarmer8.titleShort>
+  <Logger95.description>[PAWN_nameDef] menebang pohon dan mengumpulkan kayu di jalur berbukit dan jurang. [PAWN_pronoun] belajar menebang pohon dengan aman sekaligus mengelola hutan agar tetap sehat.</Logger95.description>
+  <Logger95.title>penebang pohon</Logger95.title>
+  <Logger95.titleShort>penebang pohon</Logger95.titleShort>
+  <LowWageWorker7.description>[PAWN_nameDef] melakukan berbagai pekerjaan serabutan untuk menghidupi keluarga [PAWN_possessive] dan menguasai sejumlah keterampilan praktis dasar.</LowWageWorker7.description>
+  <LowWageWorker7.title>pekerja bergaji rendah</LowWageWorker7.title>
+  <LowWageWorker7.titleShort>pekerja kasar</LowWageWorker7.titleShort>
+  <MachineCollector55.description>[PAWN_nameDef] terobsesi dengan mesin tua dan teknologi kuno yang misterius. [PAWN_pronoun] mengumpulkannya di mana pun bisa dan senang membongkarnya untuk melihat cara kerjanya.\n\n[PAWN_pronoun] sering membicarakan koleksi [PAWN_possessive] bahkan setelah orang-orang di sekitarnya berhenti mendengarkan.</MachineCollector55.description>
+  <MachineCollector55.title>kolektor mesin</MachineCollector55.title>
+  <MachineCollector55.titleShort>kolektor</MachineCollector55.titleShort>
+  <Mathematician6.description>[PAWN_nameDef] melakukan penelitian matematika di sebuah universitas.\n\n[PAWN_pronoun] banyak menghabiskan waktu luang dalam simulasi menembak, meski pemain lain sering mengejek kemampuan menembak [PAWN_possessive] yang buruk.</Mathematician6.description>
+  <Mathematician6.title>matematikawan</Mathematician6.title>
+  <Mathematician6.titleShort>dosen matematika</Mathematician6.titleShort>
+  <Model99.description>[PAWN_nameDef] menjadi model pakaian dan perhiasan untuk iklan, serta dijadikan acuan fisik bagi karakter dalam simulasi realitas virtual.</Model99.description>
+  <Nurse61.description>[PAWN_nameDef] bekerja di rumah sakit, melakukan pekerjaan rutin seperti mengganti perban dan mengukur suhu tubuh.\n\nPekerjaannya sibuk, tetapi [PAWN_pronoun] selalu sempat mengobrol dengan pasien.</Nurse61.description>
+  <Nurse61.title>perawat</Nurse61.title>
+  <Nurse61.titleShort>perawat</Nurse61.titleShort>
+  <Paramedic45.description>Pekerjaan [PAWN_nameDef] adalah merespons keadaan darurat medis dengan cepat. [PAWN_pronoun] terbiasa menangani cedera parah dengan persediaan medis yang terbatas.\n\nSelama bertahun-tahun, [PAWN_pronoun] menangani begitu banyak luka tembak hingga melihat senjata saja membuat [PAWN_objective] gelisah.</Paramedic45.description>
+  <Paramedic45.title>paramedis</Paramedic45.title>
+  <Paramedic45.titleShort>paramedis</Paramedic45.titleShort>
+  <Policeman45.description>[PAWN_nameDef] menjaga ketertiban sebagai polisi lapangan di unit penegakan ketertiban sosial kota.\\n[PAWN_pronoun] dilatih meredakan ketegangan, mengendalikan orang secara fisik, menembak, dan menguasai keterampilan kepolisian lainnya.</Policeman45.description>
+  <Policeman45.title>polisi</Policeman45.title>
+  <Policeman45.titleFemale>polwan</Policeman45.titleFemale>
+  <Policeman45.titleShort>polisi</Policeman45.titleShort>
+  <Policeman45.titleShortFemale>polwan</Policeman45.titleShortFemale>
+  <QuarryWorker29.description>[PAWN_nameDef] bekerja di tambang batu, membantu mengambil batu bernilai dari lereng bukit. [PAWN_pronoun] belajar mengenali peluang dan bahaya pada batu melalui penglihatan, sentuhan, dan intuisi.</QuarryWorker29.description>
+  <QuarryWorker29.title>penambang batu</QuarryWorker29.title>
+  <QuarryWorker29.titleShort>penambang batu</QuarryWorker29.titleShort>
+  <Rancher43.description>[PAWN_nameDef] memiliki dan mengelola peternakan yang sukses, memelihara hewan untuk diambil daging dan bulunya.\n\n[PAWN_pronoun] menolak melakukan pekerjaan kasar apa pun yang bisa dibayar kepada orang lain untuk mengerjakannya.</Rancher43.description>
+  <Rancher43.title>peternak</Rancher43.title>
+  <Rancher43.titleShort>peternak</Rancher43.titleShort>
+  <Ranger96.description>[PAWN_nameDef] melacak hewan dan orang untuk berbagai klien. [PAWN_pronoun] mahir membaca jejak, mencari makanan di alam liar, dan menguntit mangsa.</Ranger96.description>
+  <Ranger96.title>pelacak</Ranger96.title>
+  <Ranger96.titleShort>pelacak</Ranger96.titleShort>
+  <Recruiter14.description>[PAWN_nameDef] adalah anggota perguruan bela diri yang disegani, terkenal karena keahliannya bertarung sekaligus kebiasaannya menolak merawat anggota yang terluka.\n\n[PAWN_pronoun] berkeliling dunia asal [PAWN_possessive] untuk menilai anak-anak muda yang [PAWN_pronoun] temui dan menentukan apakah mereka cocok mengikuti pelatihan.</Recruiter14.description>
+  <Recruiter14.title>perekrut</Recruiter14.title>
+  <Recruiter14.titleShort>perekrut</Recruiter14.titleShort>
+  <Slaughterer58.description>[PAWN_nameDef] mencari nafkah dengan menyembelih hewan. Pekerjaan ini dianggap kotor, tetapi keterampilan untuk menangani dan menyembelih banyak hewan dengan bersih sama sekali tidak sederhana.</Slaughterer58.description>
+  <Slaughterer58.title>penyembelih</Slaughterer58.title>
+  <Slaughterer58.titleShort>penyembelih</Slaughterer58.titleShort>
+  <Teacher20.description>[PAWN_nameDef] menempuh pendidikan humaniora dan mengajar di sekolah umum. [PAWN_pronoun] berpengetahuan luas dan disukai para murid [PAWN_possessive].</Teacher20.description>
+  <Teacher20.title>guru</Teacher20.title>
+  <Teacher20.titleShort>guru</Teacher20.titleShort>
+  <Torturer37.description>Bekerja untuk diktator tiran, [PAWN_nameDef] dikenal sebagai ahli “bujukan”. Setiap tahanan yang masuk ke ruang bawah tanah keluar tanpa rahasia apa pun—dan dengan senyum [PAWN_nameDef] yang terus membekas dalam mimpi buruk mereka.</Torturer37.description>
+  <Torturer37.title>penyiksa</Torturer37.title>
+  <Torturer37.titleShort>penyiksa</Torturer37.titleShort>
+  <Veterinarian99.description>[PAWN_nameDef] mencari nafkah dengan merawat hewan yang sakit dan terluka. Melihat penderitaan mereka memengaruhi pandangan [PAWN_possessive] tentang makan daging, dan selama bertahun-tahun [PAWN_pronoun] hidup sebagai vegetarian.</Veterinarian99.description>
+  <Veterinarian99.title>dokter hewan</Veterinarian99.title>
+  <Veterinarian99.titleShort>dokter hewan</Veterinarian99.titleShort>
+</LanguageData>

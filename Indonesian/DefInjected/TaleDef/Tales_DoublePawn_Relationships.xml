@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <BondedWithAnimal.label>bond developed</BondedWithAnimal.label>
+  <BondedWithAnimal.label>menjalin ikatan</BondedWithAnimal.label>
   <BondedWithAnimal.rulePack.rulesStrings.0>tale_noun->[HUMAN_nameDef]'s bonding with [ANIMAL_nameDef]</BondedWithAnimal.rulePack.rulesStrings.0>
   <BondedWithAnimal.rulePack.rulesStrings.1>image->[HUMAN_nameFull] bonding with [ANIMAL_nameFull] [circumstance_group]</BondedWithAnimal.rulePack.rulesStrings.1>
   <BondedWithAnimal.rulePack.rulesStrings.2>image->[HUMAN_nameFull] forming a deep bond with [ANIMAL_nameFull] [circumstance_group]</BondedWithAnimal.rulePack.rulesStrings.2>
@@ -14,7 +14,7 @@
   <BondedWithAnimal.rulePack.rulesStrings.9>desc_sentence->[ANIMAL_nameDef] stands tall and looks noble.</BondedWithAnimal.rulePack.rulesStrings.9>
   <BondedWithAnimal.rulePack.rulesStrings.10>desc_sentence->[ANIMAL_nameDef] is responding positively.</BondedWithAnimal.rulePack.rulesStrings.10>
 
-  <BecameLover.label>became lover</BecameLover.label>
+  <BecameLover.label>menjadi kekasih</BecameLover.label>
   <BecameLover.rulePack.rulesStrings.0>tale_noun->[PURSUER_nameDef] and [ACCEPTER_nameDef] becoming lovers</BecameLover.rulePack.rulesStrings.0>
   <BecameLover.rulePack.rulesStrings.1>image->[PURSUER_nameFull] whispering sweet nothings into [ACCEPTER_nameFull]'s ear [circumstance_group]</BecameLover.rulePack.rulesStrings.1>
   <BecameLover.rulePack.rulesStrings.2>image->[PURSUER_nameFull] leading [ACCEPTER_nameFull] by the hand into bed [circumstance_group]</BecameLover.rulePack.rulesStrings.2>
@@ -31,7 +31,7 @@
   <BecameLover.rulePack.rulesStrings.13>desc_sentence->[PURSUER_nameDef] is a near-mirror image of [ACCEPTER_nameDef].</BecameLover.rulePack.rulesStrings.13>
   <BecameLover.rulePack.rulesStrings.14>desc_sentence->[PURSUER_nameDef] is touching [ACCEPTER_nameDef] aggressively.</BecameLover.rulePack.rulesStrings.14>
 
-  <Breakup.label>breakup</Breakup.label>
+  <Breakup.label>perpisahan</Breakup.label>
   <Breakup.rulePack.rulesStrings.0>tale_noun->the breakup of [DUMPER_nameDef] and [REJECTED_nameDef]</Breakup.rulePack.rulesStrings.0>
   <Breakup.rulePack.rulesStrings.1>image->[DUMPER_nameFull] sitting [REJECTED_nameFull] down for an unpleasant talk [circumstance_group]</Breakup.rulePack.rulesStrings.1>
   <Breakup.rulePack.rulesStrings.2>image->[DUMPER_nameFull] standing at a distance from [REJECTED_nameFull] [circumstance_group]</Breakup.rulePack.rulesStrings.2>
@@ -47,7 +47,7 @@
   <Breakup.rulePack.rulesStrings.12>desc_sentence->[REJECTED_nameDef] has collapsed on the floor in a quivering heap.</Breakup.rulePack.rulesStrings.12>
   <Breakup.rulePack.rulesStrings.13>desc_sentence->[REJECTED_nameDef] is gesticulating angrily at [DUMPER_nameDef].</Breakup.rulePack.rulesStrings.13>
 
-  <Marriage.label>marriage</Marriage.label>
+  <Marriage.label>pernikahan</Marriage.label>
   <Marriage.rulePack.rulesStrings.0>tale_noun->the marriage of [SPOUSE1_nameDef] and [SPOUSE2_nameDef]</Marriage.rulePack.rulesStrings.0>
   <Marriage.rulePack.rulesStrings.1>image->[SPOUSE1_nameFull] marrying [SPOUSE2_nameFull] [circumstance_group]</Marriage.rulePack.rulesStrings.1>
   <Marriage.rulePack.rulesStrings.2>image->[SPOUSE1_nameFull] saying [SPOUSE1_possessive] marriage vows to [SPOUSE2_nameFull] [circumstance_group]</Marriage.rulePack.rulesStrings.2>

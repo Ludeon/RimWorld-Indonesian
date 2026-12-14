@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AcidBurn.deathMessage>{0} telah terbakar sampai mati.</AcidBurn.deathMessage>
+  <AcidBurn.label>luka asam</AcidBurn.label>
+  <Beam.deathMessage>{0} telah dimusnahkan oleh sinar.</Beam.deathMessage>
+  <Beam.label>sinar</Beam.label>
+  <Decayed.deathMessage>{0} mati karena gangguan metabolik yang disebabkan oleh kerusakan organ.</Decayed.deathMessage>
+  <Decayed.label>organ busuk</Decayed.label>
+  <Demolish.deathMessage>{0} telah dirempak sampai mati.</Demolish.deathMessage>
+  <Demolish.label>tumpul</Demolish.label>
+  <Nerve.deathMessage>{0} telah terbunuh oleh kejut saraf.</Nerve.deathMessage>
+  <Nerve.label>saraf</Nerve.label>
+  <NerveStun.deathMessage>{0} telah terbunuh.</NerveStun.deathMessage>
+  <NerveStun.label>stun saraf</NerveStun.label>
+  <ScratchToxic.deathMessage>{0} telah diricuhkan sampai mati.</ScratchToxic.deathMessage>
+  <ScratchToxic.label>garukan beracun</ScratchToxic.label>
+  <Thump.deathMessage>{0} telah ditembak sampai mati.</Thump.deathMessage>
+  <Thump.label>ledakan</Thump.label>
+  <Vaporize.deathMessage>{0} telah diaporakan oleh panas ekstrem.</Vaporize.deathMessage>
+  <Vaporize.label>aporasi</Vaporize.label>
+</LanguageData>

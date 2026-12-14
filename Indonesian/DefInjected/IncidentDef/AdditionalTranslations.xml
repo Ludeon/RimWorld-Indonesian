@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DefoliatorShipPartCrash.label>jatuhnya bagian kapal (penggugur daun)</DefoliatorShipPartCrash.label>
+  <DefoliatorShipPartCrash.letterLabel>Kapal penggugur daun</DefoliatorShipPartCrash.letterLabel>
+  <DefoliatorShipPartCrash.letterText>Bagian besar dari kapal kuno jatuh di dekat sini.\n\nPengaruh misteriusnya akan membunuh semua tanaman dalam lingkaran yang terus meluas di sekitarnya.\n\nHancurkan secepatnya. Namun, berhati-hatilah — benda itu mungkin akan mempertahankan diri.</DefoliatorShipPartCrash.letterText>
+  <Disease_OrganDecay.diseaseLethalLetterText>Tanpa obat atau organ pengganti dari kerabat, {PAWN_labelShort} akan mati.</Disease_OrganDecay.diseaseLethalLetterText>
+  <Disease_OrganDecay.label>pembusukan organ</Disease_OrganDecay.label>
+  <Disease_OrganDecay.letterLabel>Pembusukan organ: {PAWN_labelShort}</Disease_OrganDecay.letterLabel>
+  <Disease_OrganDecay.letterText>{PAWN_labelShort} telah terserang infeksi pemakan daging yang dikenal sebagai pembusukan organ di {PAWN_possessive} {2}!\n\nOrgan yang terkena akan perlahan kehilangan fungsinya selama {3} hari berikutnya, sebelum mati sepenuhnya.\n\nJika Anda ingin {PAWN_labelShort} tetap sehat, pasang pengganti {2}. Ini bisa berupa bionik, atau organ alami dari donor.</Disease_OrganDecay.letterText>
+  <GameEndedWanderersJoin.label>para pengembara bergabung</GameEndedWanderersJoin.label>
+  <GameEndedWanderersJoin.letterLabel>Para pengembara bergabung</GameEndedWanderersJoin.letterLabel>
+  <GameEndedWanderersJoin.letterText>Beberapa pengembara menemukan sisa-sisa koloni dan memutuskan untuk menetap.\n\nMungkin mereka dapat melanjutkan kisahnya.</GameEndedWanderersJoin.letterText>
+  <GiveQuest_EndGame_ShipEscape.label>tawaran perjalanan</GiveQuest_EndGame_ShipEscape.label>
+  <GiveQuest_EndGame_ShipEscape.letterLabel>Tawaran perjalanan</GiveQuest_EndGame_ShipEscape.letterLabel>
+  <GiveQuest_Random.label>misi</GiveQuest_Random.label>
+  <GiveQuest_Random.letterLabel>Misi tersedia</GiveQuest_Random.letterLabel>
+</LanguageData>

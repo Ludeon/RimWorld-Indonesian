@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <MicroelectronicsBasics.label>microelectronics</MicroelectronicsBasics.label>
-  <MicroelectronicsBasics.description>Work with complex microelectronics. This unlocks the hi-tech research bench and comms console.</MicroelectronicsBasics.description>
+  <MicroelectronicsBasics.label>mikroelektronika</MicroelectronicsBasics.label>
+  <MicroelectronicsBasics.description>Bekerja dengan mikroelektronika kompleks. Ini membuka bangku penelitian teknologi tinggi dan konsol komunikasi.</MicroelectronicsBasics.description>
 
-  <FlatscreenTelevision.label>flatscreen television</FlatscreenTelevision.label>
+  <FlatscreenTelevision.label>televisi layar datar</FlatscreenTelevision.label>
   <FlatscreenTelevision.description>Produce high-resolution flatscreen televisions for greater enjoyment.</FlatscreenTelevision.description>
 
   <ColoredLights.label>colored lights</ColoredLights.label>
   <ColoredLights.description>Construct colored lights for decorative purposes. Cosmetic only.</ColoredLights.description>
 
-  <MoisturePump.label>moisture pump</MoisturePump.label>
+  <MoisturePump.label>pompa kelembaban</MoisturePump.label>
   <MoisturePump.description>Construct moisture pumps, which very slowly normalize the moisture in the ground around them. They can turn wet ground dry and convert soft sand into normal sand.</MoisturePump.description>
 
-  <HospitalBed.label>hospital bed</HospitalBed.label>
+  <HospitalBed.label>ranjang rumah sakit</HospitalBed.label>
   <HospitalBed.description>Construct hospital beds which improve medical outcomes.</HospitalBed.description>
 
-  <TransportPod.label>transport pod</TransportPod.label>
+  <TransportPod.label>kapsul transportasi</TransportPod.label>
   <TransportPod.description>Construct launchable transport pods that you can use to send people and supplies long distances across the planet's surface. Can be used for raiding, travel, sending gifts, and more.</TransportPod.description>
 
-  <MedicineProduction.label>medicine production</MedicineProduction.label>
-  <MedicineProduction.description>Produce standard industrial-tech medicine by combining herbal medicine, neutroamine, and cloth.</MedicineProduction.description>
+  <MedicineProduction.label>produksi obat</MedicineProduction.label>
+  <MedicineProduction.description>Produseri obat standar industrial-tech dengan menggabungkan obat herbal, neutroamine, dan kain.</MedicineProduction.description>
 
-  <LongRangeMineralScanner.label>long-range mineral scanner</LongRangeMineralScanner.label>
+  <LongRangeMineralScanner.label>pemindai mineral jarak jauh</LongRangeMineralScanner.label>
   <LongRangeMineralScanner.description>Construct long-range mineral scanners your researchers can use to detect precious minerals across the planet. Can be tuned to find a specific mineral. Requires advanced components to construct.</LongRangeMineralScanner.description>
 
   <ShieldBelt.label>shield belt</ShieldBelt.label>
@@ -31,14 +31,14 @@
 
   <!-- Machining and its children sub-tier -->
 
-  <PrecisionRifling.label>precision rifling</PrecisionRifling.label>
-  <PrecisionRifling.description>Craft precisely-machined guns like assault rifles and sniper rifles.</PrecisionRifling.description>
+  <PrecisionRifling.label>rifling presisi</PrecisionRifling.label>
+  <PrecisionRifling.description>Buat senjata presisi seperti senapan assault dan senapan sofis.</PrecisionRifling.description>
 
-  <HeavyTurrets.label>autocannon turret</HeavyTurrets.label>
+  <HeavyTurrets.label>turret autocannon</HeavyTurrets.label>
   <HeavyTurrets.description>Produce the heavy, long-ranged autocannon turret.</HeavyTurrets.description>
 
-  <MultibarrelWeapons.label>multibarrel weapons</MultibarrelWeapons.label>
-  <MultibarrelWeapons.description>Assemble miniguns.</MultibarrelWeapons.description>
+  <MultibarrelWeapons.label>senjata multibarrel</MultibarrelWeapons.label>
+  <MultibarrelWeapons.description>Susun minigun.</MultibarrelWeapons.description>
 
 
 </LanguageData>

@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <MeleeWeapon_Club.label>club</MeleeWeapon_Club.label>
-  <MeleeWeapon_Club.description>A shaped stick, heavy at one end, for bashing enemies to death. This weapon is so old it's part of human biology. Evolutionary biologists say that a major reason humans can tilt our wrists side-to-side (instead of just forward-and-back like other primates) is to be able to better swing a club.</MeleeWeapon_Club.description>
-  <MeleeWeapon_Club.tools.0.label>handle</MeleeWeapon_Club.tools.0.label>
-  <MeleeWeapon_Club.tools.1.label>head</MeleeWeapon_Club.tools.1.label>
+  <MeleeWeapon_Club.label>palu</MeleeWeapon_Club.label>
+  <MeleeWeapon_Club.description>Tongkat yang dibentuk, berat di satu ujung, untuk memukul musuh sampai mati. Senjata ini begitu tua sehingga menjadi bagian dari biologi manusia. Para ahli biologi evolusi mengatakan bahwa salah satu alasan utama manusia dapat memutar pergelangan tangan ke kiri dan kanan (bukan hanya ke depan dan belakang seperti primata lain) adalah agar dapat mengayunkan gada dengan lebih baik.</MeleeWeapon_Club.description>
+  <MeleeWeapon_Club.tools.0.label>pegangan</MeleeWeapon_Club.tools.0.label>
+  <MeleeWeapon_Club.tools.1.label>kepala</MeleeWeapon_Club.tools.1.label>
 
-  <MeleeWeapon_Knife.label>knife</MeleeWeapon_Knife.label>
-  <MeleeWeapon_Knife.description>One of mankind's oldest manufactured objects. The knife has taken many forms, but the concept has always remained the same: A handle for holding and a sharp edge for cutting.</MeleeWeapon_Knife.description>
-  <MeleeWeapon_Knife.tools.0.label>handle</MeleeWeapon_Knife.tools.0.label>
-  <MeleeWeapon_Knife.tools.1.label>blade</MeleeWeapon_Knife.tools.1.label>
-  <MeleeWeapon_Knife.tools.2.label>point</MeleeWeapon_Knife.tools.2.label>
+  <MeleeWeapon_Knife.label>pisau</MeleeWeapon_Knife.label>
+  <MeleeWeapon_Knife.description>Salah satu objek buatan manusia yang tertua. Pisau telah mengambil banyak bentuk, tetapi konsep tetap sama.</MeleeWeapon_Knife.description>
+  <MeleeWeapon_Knife.tools.0.label>pegangan</MeleeWeapon_Knife.tools.0.label>
+  <MeleeWeapon_Knife.tools.1.label>bilah</MeleeWeapon_Knife.tools.1.label>
+  <MeleeWeapon_Knife.tools.2.label>ujung</MeleeWeapon_Knife.tools.2.label>
 
   <MeleeWeapon_Ikwa.label>ikwa</MeleeWeapon_Ikwa.label>
-  <MeleeWeapon_Ikwa.description>A short spearhandle attached to a long bladed point, designed to be driven into vital organs with a quick thrust.</MeleeWeapon_Ikwa.description>
-  <MeleeWeapon_Ikwa.tools.0.label>handle</MeleeWeapon_Ikwa.tools.0.label>
-  <MeleeWeapon_Ikwa.tools.1.label>head</MeleeWeapon_Ikwa.tools.1.label>
-  <MeleeWeapon_Ikwa.tools.2.label>edge</MeleeWeapon_Ikwa.tools.2.label>
+  <MeleeWeapon_Ikwa.description>Gagang tombak pendek yang dipasang dengan ujung berbilah panjang, dirancang untuk dimasukkan ke organ vital.</MeleeWeapon_Ikwa.description>
+  <MeleeWeapon_Ikwa.tools.0.label>pegangan</MeleeWeapon_Ikwa.tools.0.label>
+  <MeleeWeapon_Ikwa.tools.1.label>kepala</MeleeWeapon_Ikwa.tools.1.label>
+  <MeleeWeapon_Ikwa.tools.2.label>tepi</MeleeWeapon_Ikwa.tools.2.label>
 
-  <MeleeWeapon_Spear.label>spear</MeleeWeapon_Spear.label>
-  <MeleeWeapon_Spear.description>A polearm tipped with a sharp point for stabbing opponents.</MeleeWeapon_Spear.description>
-  <MeleeWeapon_Spear.tools.0.label>shaft</MeleeWeapon_Spear.tools.0.label>
-  <MeleeWeapon_Spear.tools.1.label>point</MeleeWeapon_Spear.tools.1.label>
+  <MeleeWeapon_Spear.label>tombak</MeleeWeapon_Spear.label>
+  <MeleeWeapon_Spear.description>Senjata panjang bercucuk tajam untuk menusuk lawan.</MeleeWeapon_Spear.description>
+  <MeleeWeapon_Spear.tools.0.label>batang</MeleeWeapon_Spear.tools.0.label>
+  <MeleeWeapon_Spear.tools.1.label>ujung</MeleeWeapon_Spear.tools.1.label>
 
 
 </LanguageData>

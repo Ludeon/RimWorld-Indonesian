@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <ShipBasics.label>starflight basics</ShipBasics.label>
-  <ShipBasics.description>Construct the structural and supportive elements of a starship. This is the first step in building a ship to leave this star system.</ShipBasics.description>
+  <ShipBasics.label>dasar penerbangan antarbintang</ShipBasics.label>
+  <ShipBasics.description>Bangun struktur dan komponen pendukung kapal antarbintang. Ini langkah pertama untuk membuat kapal yang dapat meninggalkan sistem bintang ini.</ShipBasics.description>
 
-  <ShipCryptosleep.label>vacuum cryptosleep casket</ShipCryptosleep.label>
-  <ShipCryptosleep.description>Construct hardened cryptosleep caskets tough enough to be exposed to vacuum, for transporting people on the years-long journey between stars.</ShipCryptosleep.description>
+  <ShipCryptosleep.label>kapsul tidur krio tahan ruang hampa</ShipCryptosleep.label>
+  <ShipCryptosleep.description>Bangun kapsul tidur krio yang diperkuat agar tahan terpapar ruang hampa, untuk mengangkut orang dalam perjalanan antarbintang yang berlangsung bertahun-tahun.</ShipCryptosleep.description>
 
-  <ShipReactor.label>starship reactor</ShipReactor.label>
-  <ShipReactor.description>Build a long-duration nuclear reactor to power a starship. Note that reactors have a long startup process that will attract raiders.</ShipReactor.description>
+  <ShipReactor.label>reaktor kapal antarbintang</ShipReactor.label>
+  <ShipReactor.description>Bangun reaktor nuklir berdaya tahan lama untuk memasok daya bagi kapal antarbintang. Perhatikan bahwa proses penyalaan reaktor berlangsung lama dan akan menarik perhatian para penyerbu.</ShipReactor.description>
 
-  <ShipEngine.label>Johnson-Tanaka drive</ShipEngine.label>
-  <ShipEngine.description>Construct a Johnson-Tanaka drive for a ship. The JT drive can push you to other stars by leveraging quantum scale effects to beam momentum to distant stars. Of course, as with all starships, it still takes many years to get anywhere.</ShipEngine.description>
+  <ShipEngine.label>penggerak Johnson-Tanaka</ShipEngine.label>
+  <ShipEngine.description>Bangun penggerak Johnson-Tanaka untuk kapal. Penggerak JT dapat membawa Anda ke bintang lain dengan memanfaatkan efek skala kuantum untuk memancarkan momentum ke bintang yang jauh. Tentu saja, seperti semua kapal antarbintang, perjalanan tetap memakan waktu bertahun-tahun.</ShipEngine.description>
 
   <ShipComputerCore.label>AI persuasion</ShipComputerCore.label>
   <ShipComputerCore.description>Build a reward-signal system to persuade an existing AI persona core into serving as a ship's AI captain. Since people sleep during interstellar travel, an AI core is necessary to handle the complex decisions of a years-long starflight.</ShipComputerCore.description>
 
-  <ShipSensorCluster.label>starflight sensors</ShipSensorCluster.label>
-  <ShipSensorCluster.description>Construct long-range sensors for a starship. These sensors are essential for navigation, communication, and threat avoidance.</ShipSensorCluster.description>
+  <ShipSensorCluster.label>sensor penerbangan antarbintang</ShipSensorCluster.label>
+  <ShipSensorCluster.description>Bangun sensor jarak jauh untuk kapal antarbintang. Sensor ini penting untuk navigasi, komunikasi, dan menghindari ancaman.</ShipSensorCluster.description>
 
 
 </LanguageData>

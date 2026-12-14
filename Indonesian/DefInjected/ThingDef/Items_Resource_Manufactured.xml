@@ -3,35 +3,35 @@
 
   <!-- Medicine -->
 
-  <MedicineHerbal.label>herbal medicine</MedicineHerbal.label>
-  <MedicineHerbal.description>A pack of herbal concoctions extracted from the healroot plant. It is less potent than industrial pharmaceuticals, but much better than nothing.</MedicineHerbal.description>
+  <MedicineHerbal.label>herbal obat</MedicineHerbal.label>
+  <MedicineHerbal.description>Sebungkus ramuan herbal yang diekstrak dari tanaman healroot. Ini kurang kuat dibandingkan obat-obatan industri, tetapi lebih baik daripada tidak sama sekali.</MedicineHerbal.description>
 
-  <MedicineIndustrial.label>medicine</MedicineIndustrial.label>
-  <MedicineIndustrial.description>A kit of industrial-era medical equipment. It contains basic drugs, tools for suturing and bone setting, diagnostic devices, and various pads and fluids.</MedicineIndustrial.description>
+  <MedicineIndustrial.label>obat</MedicineIndustrial.label>
+  <MedicineIndustrial.description>Paket peralatan medis dari era industri. Isinya obat-obatan dasar, alat untuk menjahit luka dan memasang tulang, perangkat diagnostik, serta berbagai bantalan dan cairan.</MedicineIndustrial.description>
 
-  <MedicineUltratech.label>glitterworld medicine</MedicineUltratech.label>
-  <MedicineUltratech.description>A kit of advanced ultra-tech medical supplies, probably manufactured on a distant glitterworld. It contains advanced polymorphic drugs, nanite diagnostic and healing assisters, a mini-imager, and various multi-use tools.</MedicineUltratech.description>
+  <MedicineUltratech.label>obat dunia gemerlap</MedicineUltratech.label>
+  <MedicineUltratech.description>Paket perlengkapan medis berteknologi ultra-canggih, mungkin dibuat di dunia gemerlap yang jauh. Isinya obat polimorfik canggih, nanit pembantu diagnosis dan penyembuhan, perangkat pencitra mini, serta berbagai alat serbaguna.</MedicineUltratech.description>
 
 
   <!-- ComponentIndustrial -->
 
-  <ComponentIndustrial.label>component</ComponentIndustrial.label>
-  <ComponentIndustrial.description>Miscellaneous gears, capacitors, circuit boards, tubes, wheels, sensors, wires, chips, processors, and other electronic and industrial parts. Necessary for assembling complex machines or electronics.</ComponentIndustrial.description>
+  <ComponentIndustrial.label>komponen</ComponentIndustrial.label>
+  <ComponentIndustrial.description>Berbagai roda gigi, kapasitor, papan sirkuit, tabung, roda, sensor, kabel, cip, prosesor, dan komponen elektronik maupun industri lainnya. Diperlukan untuk merakit mesin atau perangkat elektronik yang kompleks.</ComponentIndustrial.description>
 
-  <ComponentSpacer.label>advanced component</ComponentSpacer.label>
-  <ComponentSpacer.description>Advanced computing and energy-directing machinery, miniaturized and hardened for the most demanding applications.</ComponentSpacer.description>
+  <ComponentSpacer.label>komponen canggih</ComponentSpacer.label>
+  <ComponentSpacer.description>Mesin komputasi dan pengarah energi canggih yang dibuat ringkas dan diperkuat untuk aplikasi paling berat.</ComponentSpacer.description>
 
 
   <!-- Neutroamine -->
 
   <Neutroamine.label>neutroamine</Neutroamine.label>
-  <Neutroamine.description>A synthetic precursor chemical. While it is useless on its own, many drugs require neutroamine as an ingredient.</Neutroamine.description>
+  <Neutroamine.description>Bahan kimia prekursor sintetis. Meski tidak berguna jika digunakan sendiri, banyak obat memerlukan neutroamine sebagai bahannya.</Neutroamine.description>
 
 
   <!-- Chemfuel -->
 
-  <Chemfuel.label>chemfuel</Chemfuel.label>
-  <Chemfuel.description>A volatile liquid chemical. Used to fuel engines and rockets, or to transmute into propellant for projectiles, or as an incendiary weapon.</Chemfuel.description>
+  <Chemfuel.label>bahan bakar kimia</Chemfuel.label>
+  <Chemfuel.description>Bahan kimia cair yang mudah menguap. Digunakan sebagai bahan bakar mesin dan roket, dapat diubah menjadi propelan proyektil, atau dipakai sebagai senjata pembakar.</Chemfuel.description>
 
 
 </LanguageData>

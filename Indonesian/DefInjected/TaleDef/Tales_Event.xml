@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <LaunchedShip.label>launched ship</LaunchedShip.label>
+  <LaunchedShip.label>meluncurkan kapal</LaunchedShip.label>
   <LaunchedShip.rulePack.rulesStrings.0>tale_noun->[PAWN_nameDef] escaping the planet</LaunchedShip.rulePack.rulesStrings.0>
   <LaunchedShip.rulePack.rulesStrings.1>tale_noun->[PAWN_nameDef] taking off in a spaceship</LaunchedShip.rulePack.rulesStrings.1>
   <LaunchedShip.rulePack.rulesStrings.2>image->[PAWN_nameFull] being launched towards the stars [circumstance_group]</LaunchedShip.rulePack.rulesStrings.2>
@@ -24,7 +24,7 @@
   <LaunchedShip.rulePack.rulesStrings.19>desc_sentence->There is a [TerrainFeature] in the background.</LaunchedShip.rulePack.rulesStrings.19>
   <LaunchedShip.rulePack.rulesStrings.20>desc_sentence->A [PersonJob] watches silently from afar.</LaunchedShip.rulePack.rulesStrings.20>
 
-  <SocialFight.label>social fight</SocialFight.label>
+  <SocialFight.label>perkelahian sosial</SocialFight.label>
   <SocialFight.rulePack.rulesStrings.0>tale_noun->[INITIATOR_nameDef] [fight_name_present] [RESPONDER_nameDef]</SocialFight.rulePack.rulesStrings.0>
   <SocialFight.rulePack.rulesStrings.1>image->[INITIATOR_nameFull] insulting [RESPONDER_nameFull] [circumstance_group]</SocialFight.rulePack.rulesStrings.1>
   <SocialFight.rulePack.rulesStrings.2>image->[INITIATOR_nameFull] taunting [RESPONDER_nameFull] [circumstance_group]</SocialFight.rulePack.rulesStrings.2>
@@ -57,7 +57,7 @@
   <SocialFight.rulePack.rulesStrings.29>target->[INITIATOR_nameDef]</SocialFight.rulePack.rulesStrings.29>
   <SocialFight.rulePack.rulesStrings.30>target->[RESPONDER_nameDef]</SocialFight.rulePack.rulesStrings.30>
 
-  <CollapseDodged.label>collapse dodged</CollapseDodged.label>
+  <CollapseDodged.label>berhasil menghindari reruntuhan</CollapseDodged.label>
   <CollapseDodged.rulePack.rulesStrings.0>tale_noun->[PAWN_nameDef] dodging a cave-in</CollapseDodged.rulePack.rulesStrings.0>
   <CollapseDodged.rulePack.rulesStrings.1>tale_noun->[PAWN_nameDef] nearly crushed by falling objects</CollapseDodged.rulePack.rulesStrings.1>
   <CollapseDodged.rulePack.rulesStrings.2>image->[PAWN_nameFull] leaping away from a collapse of debris [circumstance_group]</CollapseDodged.rulePack.rulesStrings.2>

@@ -3,14 +3,14 @@
 
   <!-- Misc -->
 
-  <Concrete.label>concrete</Concrete.label>
+  <Concrete.label>beton</Concrete.label>
   <Concrete.description>Rough concrete. It is fast to walk on, cheap, and quick to build, but quite ugly.</Concrete.description>
 
-  <PavedTile.label>paved tile</PavedTile.label>
+  <PavedTile.label>tegel beton</PavedTile.label>
   <PavedTile.description>Concrete tiles. Cheap and quick to move around on, but neutral in terms of looks and slow to build.</PavedTile.description>
 
-  <WoodPlankFloor.label>wood floor</WoodPlankFloor.label>
-  <WoodPlankFloor.description>Wood plank flooring for that warm, homey feeling. While it is quick to lay, it is also very flammable.</WoodPlankFloor.description>
+  <WoodPlankFloor.label>lantai kayu</WoodPlankFloor.label>
+  <WoodPlankFloor.description>Lantai papan kayu untuk perasaan hangat dan nyaman. Sambil cepat dipasang, sangat mudah terbakar.</WoodPlankFloor.description>
 
 
   <!-- Tiles -->
@@ -18,13 +18,13 @@
   <MetalTile.label>metal tile</MetalTile.label>
   <MetalTile.description>Metal tiles, for that spaceship look. They are pretty, and the smooth tile surface gets a bonus to cleanliness.</MetalTile.description>
 
-  <SilverTile.label>silver tile</SilverTile.label>
+  <SilverTile.label>tegel perak</SilverTile.label>
   <SilverTile.description>For a futuristic but royal look, silver tiles fit perfectly into luxurious rooms. They get a bonus to cleanliness.</SilverTile.description>
 
-  <GoldTile.label>gold tile</GoldTile.label>
-  <GoldTile.description>For overbearing extravagance, nothing beats gold tiles. They are exceptionally expensive, and exceptionally beautiful, and people will think you're exceptionally snobbish if you actually live on them.</GoldTile.description>
+  <GoldTile.label>tegel emas</GoldTile.label>
+  <GoldTile.description>Untuk kelebihan mewah yang berlebihan, tidak ada yang mengalahkan tegel emas. Sangat mahal, sangat indah, dan orang akan mengira Anda sangat sombong jika benar-benar tinggal di atasnya.</GoldTile.description>
 
-  <SterileTile.label>sterile tile</SterileTile.label>
+  <SterileTile.label>tegel steril</SterileTile.label>
   <SterileTile.description>Sterile tiles with special cleanliness-enhancing properties. Extra-clean rooms improve outcomes in hospitals and research labs. This tile is very slow to build.</SterileTile.description>
 
 

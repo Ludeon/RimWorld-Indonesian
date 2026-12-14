@@ -109,7 +109,7 @@
   <CommandToggleDoorHoldOpenDesc>Ketika aktif, kolonis Anda tidak akan menutup pintu setelah melewatinya.</CommandToggleDoorHoldOpenDesc>
 
   <!-- Temperature control -->
-  <CommandResetTemp>Reset</CommandResetTemp>
+  <CommandResetTemp>Atur ulang</CommandResetTemp>
   <CommandResetTempDesc>Reset suhu target ke suhu ruangan.</CommandResetTempDesc>
   <CommandRaiseTempDesc>Tingkatkan suhu target.</CommandRaiseTempDesc>
   <CommandLowerTempDesc>Turunkan suhu target.</CommandLowerTempDesc>

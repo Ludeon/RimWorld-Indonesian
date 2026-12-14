@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <Human.label>human</Human.label>
-  <Human.description>A baseline human, mostly unmodified by gene engineering and mostly unchanged by evolutionary pressures on non-Earth planets.</Human.description>
-  <Human.tools.0.label>left fist</Human.tools.0.label>
-  <Human.tools.1.label>right fist</Human.tools.1.label>
-  <Human.tools.2.label>teeth</Human.tools.2.label>
-  <Human.tools.3.label>head</Human.tools.3.label>
+  <Human.label>manusia</Human.label>
+  <Human.description>Manusia dasar yang sebagian besar belum dimodifikasi oleh rekayasa gen dan hampir tidak berubah akibat tekanan evolusi di planet-planet selain Bumi.</Human.description>
+  <Human.tools.0.label>tinju kiri</Human.tools.0.label>
+  <Human.tools.1.label>tinju kanan</Human.tools.1.label>
+  <Human.tools.2.label>gigi</Human.tools.2.label>
+  <Human.tools.3.label>kepala</Human.tools.3.label>
   <Human_Leather.label>human leather</Human_Leather.label>
   <Human_Leather.description>human leather</Human_Leather.description>
   <Human_Leather.stuffProps.stuffAdjective>human leather</Human_Leather.stuffProps.stuffAdjective>

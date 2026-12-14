@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <Make_Kibble.label>make kibble</Make_Kibble.label>
-  <Make_Kibble.description>Make animal kibble by combining raw meat and plants.</Make_Kibble.description>
-  <Make_Kibble.jobString>Making kibble.</Make_Kibble.jobString>
+  <Make_Kibble.label>buat pakan hewan</Make_Kibble.label>
+  <Make_Kibble.description>Buat pakan hewan dengan mencampurkan daging mentah dan tumbuhan.</Make_Kibble.description>
+  <Make_Kibble.jobString>Membuat pakan hewan.</Make_Kibble.jobString>
 
-  <Make_Pemmican.label>make pemmican</Make_Pemmican.label>
-  <Make_Pemmican.description>Make pemmican, a preserved combination of meat and plant food. It doesn't taste amazing, but lasts a long time without refrigeration.</Make_Pemmican.description>
-  <Make_Pemmican.jobString>Making pemmican.</Make_Pemmican.jobString>
+  <Make_Pemmican.label>buat pemmikan</Make_Pemmican.label>
+  <Make_Pemmican.description>Buat pemmikan, makanan awetan dari campuran daging dan bahan pangan nabati. Rasanya tidak terlalu enak, tetapi tahan lama tanpa pendinginan.</Make_Pemmican.description>
+  <Make_Pemmican.jobString>Membuat pemmikan.</Make_Pemmican.jobString>
 
 
 </LanguageData>

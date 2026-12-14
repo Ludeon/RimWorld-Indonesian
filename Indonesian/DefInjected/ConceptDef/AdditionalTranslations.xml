@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Books.helpText>Kolonis membaca buku untuk rekreasi, memperoleh keterampilan, membuka penelitian, dan banyak lagi. Anda dapat melihat efek buku tertentu dengan memilihnya dan membuka tab 'Detail'.\n\nUntuk memilih apa yang akan dibaca kolonis, buka tab TUGASKAN dan atur KEBIJAKAN MEMBACA.\n\nSimpan buku di rak buku untuk secara pasif meningkatkan pekerjaan intelektual dan membaca yang dilakukan di sekitarnya, serta meningkatkan keindahan rak buku. Rak buku secara pasif meningkatkan kecepatan penelitian, XP yang diperoleh dari membaca, dan rekreasi yang diperoleh dari membaca di ruangan yang sama.</Books.helpText>
+  <Books.label>buku</Books.label>
+  <CameraDolly.helpTextController>Gerakkan kamera dengan menggunakan D-pad.</CameraDolly.helpTextController>
+  <CameraZoom.helpTextController>Perbesar dan perkecil dengan {Key:MapZoom_In} dan {Key:MapZoom_Out}.</CameraZoom.helpTextController>
+  <Capturing.helpTextController>Saat musuh tumbang di tanah tetapi belum mati, Anda dapat MENANGKAP mereka.\n\nUntuk menangkap, pilih kolonis, tekan tombol trigger kiri pada musuh yang tidak berdaya, lalu pilih Tangkap.\n\nAnda memerlukan tempat tidur tambahan yang ditandai untuk tahanan.</Capturing.helpTextController>
+  <EquippingWeapons.helpTextController>Kolonis Anda tiba dengan beberapa senjata. Pakailah!\n\nPilih setiap kolonis dan tekan tombol trigger kiri pada senjata yang ingin mereka pakai.</EquippingWeapons.helpTextController>
+  <GroupGotoHereDragging.helpText>Klik kanan dan seret agar pejuang siaga Anda membentuk barisan.\n\nSebar posisi - target yang mengelompok mudah dikenai tembakan!</GroupGotoHereDragging.helpText>
+  <GroupGotoHereDragging.helpTextController>Tahan tombol trigger kiri dan seret agar pejuang siaga Anda membentuk barisan.\n\nSebar posisi - target yang mengelompok mudah dikenai tembakan!</GroupGotoHereDragging.helpTextController>
+  <GroupGotoHereDragging.label>Memposisikan pejuang</GroupGotoHereDragging.label>
+  <InteractingWithTraders.helpTextController>Anda dapat berbicara dengan orang yang memiliki tanda tanya (?) di atas kepala mereka.\n\nPilih kolonis dan tekan tombol trigger kiri pada karakter dengan tanda tanya (?) di atas kepala mereka.</InteractingWithTraders.helpTextController>
+  <OpeningComms.helpTextController>Untuk berkomunikasi, pilih kolonis dan tekan tombol trigger kiri pada konsol komunikasi.</OpeningComms.helpTextController>
+  <QueueOrders.helpTextController>Saat memberi perintah kepada pawn, Anda dapat mengantrekan beberapa perintah dengan menahan {Key:QueueOrder}. Ini juga berlaku saat memberi pekerjaan kepada pawn yang tidak siaga.</QueueOrders.helpTextController>
+  <Rescuing.helpTextController>Untuk menyelamatkan orang yang terluka, pilih kolonis yang sehat lalu tekan tombol pemicu kiri pada kolonis yang terluka.\n\nJika Anda menyelamatkan non-kolonis, mereka belum tentu bergabung dengan koloni Anda. Mereka mungkin pergi begitu saja setelah penyembuhan. Jika Anda ingin menjamin mereka bergabung, tangkap dan rekrut mereka.</Rescuing.helpTextController>
+  <Shelves.helpText>Rak menyimpan tiga kali lebih banyak daripada tanah kosong. Barang di rak juga tidak akan pernah rusak dan tidak memengaruhi keindahan sekitarnya.\n\nAnda dapat menautkan rak menjadi beberapa kelompok dan mengonfigurasinya sebagai satu kesatuan. Pertama, pilih dua rak atau lebih, lalu klik 'Tautkan pengaturan penyimpanan'.</Shelves.helpText>
+  <Shelves.label>Rak</Shelves.label>
+  <SteamDeckControlsGame.helpText>Tekan X untuk membuka menu arsitek dan {Key:TogglePause} untuk jeda dan melanjutkan game. Gunakan trigger untuk klik primer dan sekunder. Perbesar dan perkecil serta gulir melalui daftar dengan {Key:MapZoom_In} dan {Key:MapZoom_Out}. Tekan dan tahan tombol back L5 untuk menggerakkan kamera dengan layar sentuh dan mensimulasikan klik sekunder.</SteamDeckControlsGame.helpText>
+  <SteamDeckControlsGame.label>Kontrol Steam Deck</SteamDeckControlsGame.label>
+  <SteamDeckControlsMainMenu.helpText>Gunakan trackpad untuk memindahkan kursor dan tombol trigger kanan untuk klik. Tekan {Key:Accept} untuk menerima dan {Key:Cancel} untuk kembali.</SteamDeckControlsMainMenu.helpText>
+  <SteamDeckControlsMainMenu.label>Kontrol Steam Deck</SteamDeckControlsMainMenu.label>
+  <TileInspector.helpText>Anda dapat memeriksa detail sebuah petak dengan menahan {Key:ShowCellInspector}. Ini menampilkan isi petak, informasi ruangan, informasi keindahan, dan lainnya.</TileInspector.helpText>
+  <TileInspector.label>Pemeriksa petak</TileInspector.label>
+  <TimeControls.helpTextController>Anda dapat mempercepat waktu.\n\nCoba kendalikan waktu dengan {Key:TimeSpeed_Faster} dan {Key:TimeSpeed_Slower}, atau dengan kontrol waktu di kanan bawah.</TimeControls.helpTextController>
+  <TradingRequiresPermit.helpText>Perdagangan di sini memerlukan gelar {0}.\n\nPastikan setiap karavan perdagangan yang Anda kirim memiliki seseorang dengan gelar {0} atau lebih tinggi.</TradingRequiresPermit.helpText>
+  <TradingRequiresPermit.label>Persyaratan izin perdagangan</TradingRequiresPermit.label>
+  <WorldCameraMovement.helpTextController>Perbesar/perkecil dengan {Key:MapZoom_In} dan {Key:MapZoom_Out}.\n\nGeser peta dengan tombol arah atau menggunakan layar sentuh.</WorldCameraMovement.helpTextController>
+</LanguageData>

@@ -2,52 +2,52 @@
 <LanguageData>
 
   <Shooting.label>shooting</Shooting.label>
-  <Shooting.description>Ranged combat, with both high-tech and low-tech weapons.</Shooting.description>
-  <Shooting.skillLabel>shooting</Shooting.skillLabel>
+  <Shooting.description>Pertempuran jarak jauh, dengan senjata berteknologi tinggi dan berteknologi rendah.</Shooting.description>
+  <Shooting.skillLabel>Penembakan</Shooting.skillLabel>
 
-  <Melee.label>melee</Melee.label>
-  <Melee.description>Melee combat, both armed and unarmed.</Melee.description>
-  <Melee.skillLabel>melee</Melee.skillLabel>
+  <Melee.label>pertarungan dekat</Melee.label>
+  <Melee.description>Pertarungan dekat, baik bersenjata maupun tidak.</Melee.description>
+  <Melee.skillLabel>Pertarungan dekat</Melee.skillLabel>
 
   <Construction.label>construction</Construction.label>
   <Construction.description>Constructing and deconstructing structures and furniture.</Construction.description>
-  <Construction.skillLabel>construction</Construction.skillLabel>
+  <Construction.skillLabel>Konstruksi</Construction.skillLabel>
 
   <Mining.label>mining</Mining.label>
   <Mining.description>Digging tunnels and extracting buried resources.</Mining.description>
-  <Mining.skillLabel>mining</Mining.skillLabel>
+  <Mining.skillLabel>Pertambangan</Mining.skillLabel>
 
   <Cooking.label>cooking</Cooking.label>
   <Cooking.description>Creating meals from raw ingredients quickly and without accidental food poisoning.</Cooking.description>
-  <Cooking.skillLabel>cooking</Cooking.skillLabel>
+  <Cooking.skillLabel>Memasak</Cooking.skillLabel>
 
-  <Plants.label>plants</Plants.label>
-  <Plants.description>Sowing, caring for and harvesting crops, and foraging for food while traveling.</Plants.description>
-  <Plants.skillLabel>plants</Plants.skillLabel>
+  <Plants.label>tanaman</Plants.label>
+  <Plants.description>Menanam, merawat, dan memanen tanaman, serta memetik makanan saat bepergian.</Plants.description>
+  <Plants.skillLabel>Tanaman</Plants.skillLabel>
 
-  <Animals.label>animals</Animals.label>
-  <Animals.description>Taming, training, and controlling animals.</Animals.description>
-  <Animals.skillLabel>animals</Animals.skillLabel>
+  <Animals.label>hewan</Animals.label>
+  <Animals.description>Memelihara, melatih, dan mengontrol hewan.</Animals.description>
+  <Animals.skillLabel>Hewan</Animals.skillLabel>
 
   <Crafting.label>crafting</Crafting.label>
   <Crafting.description>Crafting general items including weapons, components, and refined resources.</Crafting.description>
-  <Crafting.skillLabel>crafting</Crafting.skillLabel>
+  <Crafting.skillLabel>Kerajinan</Crafting.skillLabel>
 
-  <Artistic.label>artistic</Artistic.label>
-  <Artistic.description>Crafting art.</Artistic.description>
-  <Artistic.skillLabel>artistic</Artistic.skillLabel>
+  <Artistic.label>artistik</Artistic.label>
+  <Artistic.description>Membuat seni.</Artistic.description>
+  <Artistic.skillLabel>Artistik</Artistic.skillLabel>
 
   <Medicine.label>medical</Medicine.label>
-  <Medicine.description>Tending wounds and diseases and performing surgery.</Medicine.description>
-  <Medicine.skillLabel>medical</Medicine.skillLabel>
+  <Medicine.description>Mengatasi luka dan penyakit serta melakukan bedah.</Medicine.description>
+  <Medicine.skillLabel>Medis</Medicine.skillLabel>
 
   <Social.label>social</Social.label>
-  <Social.description>Negotiating, convincing, manipulating, leading, and cheering up others.</Social.description>
-  <Social.skillLabel>social</Social.skillLabel>
+  <Social.description>Bernegosiasi, meyakinkan, memanipulasi, memimpin, dan membahagiakan orang lain.</Social.description>
+  <Social.skillLabel>Sosial</Social.skillLabel>
 
   <Intellectual.label>intellectual</Intellectual.label>
-  <Intellectual.description>Researching and drug synthesis.</Intellectual.description>
-  <Intellectual.skillLabel>intellectual</Intellectual.skillLabel>
+  <Intellectual.description>Penelitian dan sintesis obat.</Intellectual.description>
+  <Intellectual.skillLabel>Intelektual</Intellectual.skillLabel>
 
 
 </LanguageData>

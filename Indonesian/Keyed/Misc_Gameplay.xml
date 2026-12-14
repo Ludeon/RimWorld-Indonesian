@@ -18,7 +18,7 @@
   <Unowned>Tidak Dimiliki</Unowned>
   <DeadTime>Sudah Mati Selama {0}</DeadTime>
   <WalkSpeed>Kecepatan Jalan {0}</WalkSpeed>
-  <FertShort>fert.</FertShort>
+  <FertShort>kesub.</FertShort>
   <DyingLower>Sekarat</DyingLower>
   <FilthOnFeet>Kotoran di Kaki:</FilthOnFeet>
   <NotEnoughStoredLower>Tidak Cukup Tersimpan</NotEnoughStoredLower>
@@ -296,7 +296,7 @@
 
   <!-- Pawn info readout -->
   <PawnMainDescGendered>{PAWN_gender} {1}</PawnMainDescGendered>
-  <PawnMainDescFactionedWrap>{0} of {1}</PawnMainDescFactionedWrap>
+  <PawnMainDescFactionedWrap>{0} dari {1}</PawnMainDescFactionedWrap>
   <PawnMainDescLifestageWrap>{2_lifeStageAdjective} {0}</PawnMainDescLifestageWrap>
   <Faction>Faksi</Faction>
   <Equipped>Terpasang</Equipped>
@@ -304,14 +304,14 @@
   <Dead>Mati</Dead>
   <Unconscious>Tidak sadar</Unconscious>
   <PainShock>Dalam keadaan syok karena rasa sakit</PainShock>
-  <PainShockShort>Pain shock</PainShockShort>
+  <PainShockShort>Syok rasa sakit</PainShockShort>
   <Incapacitated>Tidak berdaya</Incapacitated>
   <InRestraints>Dalam pembatasan (melambat)</InRestraints>
   <Carrying>Membawa</Carrying>
   <AffectedBy>Terpengaruh oleh:</AffectedBy>
   <Queued>Dalam antrean</Queued>
   <State>Keadaan</State>
-  <StunLower>stun</StunLower>
+  <StunLower>terpana</StunLower>
 
   <!-- Inspector general stuff -->
   <SelectNextInSquareTip>Pilih benda berikutnya di petak yang sama.\n\nTombol pintas: {0}\n\nAnda juga bisa melakukan ini dengan mengklik perlahan petak yang sama lagi.</SelectNextInSquareTip>
@@ -571,7 +571,7 @@
 <OutfitAnything>Bebas</OutfitAnything>
 <OutfitWorker>Pekerja</OutfitWorker>
 <OutfitSoldier>Prajurit</OutfitSoldier>
-<OutfitNudist>Nudist</OutfitNudist>
+<OutfitNudist>Nudis</OutfitNudist>
 
 <!-- Hibernatable -->
 <HibernatableHibernating>Hibernasi</HibernatableHibernating>

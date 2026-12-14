@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Ability_CastingTime.description>Waktu yang dibutuhkan untuk menggunakan kemampuan ini.</Ability_CastingTime.description>
+  <Ability_CastingTime.formatString>{0} dtk</Ability_CastingTime.formatString>
+  <Ability_CastingTime.label>waktu penggunaan</Ability_CastingTime.label>
+  <Ability_DetectChancePerEntropy.description>Kemungkinan kekuatan psikis ini terdeteksi saat digunakan.\n\nBeberapa faksi berusaha menegakkan hukum yang membatasi kekuatan tertentu bagi pemegang gelar khusus. Saat Anda menggunakan kekuatan, ada kemungkinan jejak psikisnya terdeteksi dari jarak jauh dan menimbulkan konsekuensi diplomatik.</Ability_DetectChancePerEntropy.description>
+  <Ability_DetectChancePerEntropy.label>peluang terdeteksi</Ability_DetectChancePerEntropy.label>
+  <Ability_Duration.description>Lama efek kemampuan ini bertahan.</Ability_Duration.description>
+  <Ability_Duration.formatString>{0} dtk</Ability_Duration.formatString>
+  <Ability_Duration.label>durasi</Ability_Duration.label>
+  <Ability_EffectRadius.description>Radius area yang terkena dampak kemampuan ini.</Ability_EffectRadius.description>
+  <Ability_EffectRadius.label>radius efek</Ability_EffectRadius.label>
+  <Ability_EntropyGain.description>Jumlah panas saraf yang bertambah setelah kemampuan ini digunakan.</Ability_EntropyGain.description>
+  <Ability_EntropyGain.label>penambahan panas saraf</Ability_EntropyGain.label>
+  <Ability_GoodwillImpact.description>Dampak penggunaan kemampuan ini pada seseorang terhadap hubungan dengan faksinya.</Ability_GoodwillImpact.description>
+  <Ability_GoodwillImpact.label>dampak pada niat baik</Ability_GoodwillImpact.label>
+  <Ability_PsyfocusCost.description>Jumlah fokus psikis yang harus digunakan untuk memakai kemampuan ini.</Ability_PsyfocusCost.description>
+  <Ability_PsyfocusCost.label>biaya fokus psikis</Ability_PsyfocusCost.label>
+  <Ability_Range.description>Jarak maksimum ke sasaran kemampuan ini atau ke pusat lokasi sasaran.</Ability_Range.description>
+  <Ability_Range.label>jangkauan</Ability_Range.label>
+  <Ability_RequiredPsylink.description>Tingkat psylink minimum yang diperlukan untuk menggunakan kemampuan ini.</Ability_RequiredPsylink.description>
+  <Ability_RequiredPsylink.label>tingkat psylink</Ability_RequiredPsylink.label>
+  <AnimalsLearningFactor.description>Pengali laju belajar keterampilan hewan.</AnimalsLearningFactor.description>
+  <AnimalsLearningFactor.label>faktor pembelajaran hewan</AnimalsLearningFactor.label>
+  <ArmorRating_Blunt.labelForFullStatList>Pelindung - Tumpul (stat pelindung)</ArmorRating_Blunt.labelForFullStatList>
+  <ArmorRating_Heat.labelForFullStatList>Pelindung - Panas (stat pelindung)</ArmorRating_Heat.labelForFullStatList>
+  <ArmorRating_Sharp.labelForFullStatList>Pelindung - Tajam (stat pelindung)</ArmorRating_Sharp.labelForFullStatList>
+  <ArrestSuccessChance.description>Kemampuan orang ini dalam menangkap orang lain. Ini memengaruhi peluangnya menangkap seseorang tanpa perlawanan.</ArrestSuccessChance.description>
+  <ArrestSuccessChance.label>peluang keberhasilan penangkapan</ArrestSuccessChance.label>
+  <BeautyOutdoors.description>Seberapa menyenangkan sesuatu dipandang saat berada di luar ruangan.\n\nBenda yang indah memenuhi kebutuhan orang akan keindahan.</BeautyOutdoors.description>
+  <BeautyOutdoors.label>keindahan luar ruangan</BeautyOutdoors.label>
+  <BedHungerRateFactor.label>pengali laju lapar di ranjang</BedHungerRateFactor.label>
+  <BondAnimalChanceFactor.description>Pengali peluang menjalin ikatan dengan hewan saat berinteraksi dengannya.</BondAnimalChanceFactor.description>
+  <BondAnimalChanceFactor.label>pengali peluang ikatan</BondAnimalChanceFactor.label>
+  <CaravanBonusSpeedFactor.description>Pengali kecepatan karavan saat orang ini menjadi bagian darinya.</CaravanBonusSpeedFactor.description>
+  <CaravanBonusSpeedFactor.label>faktor kecepatan karavan</CaravanBonusSpeedFactor.label>
+  <CaravanRidingSpeedFactor.description>Pengali kecepatan gerak seseorang saat menunggangi hewan ini dalam karavan. Hewan hanya dapat ditunggangi dalam karavan.</CaravanRidingSpeedFactor.description>
+  <CaravanRidingSpeedFactor.label>kecepatan tunggang karavan</CaravanRidingSpeedFactor.label>
+  <CleaningSpeed.description>Pengali seberapa cepat orang ini membersihkan kotoran dari tanah.</CleaningSpeed.description>
+  <CleaningSpeed.label>pengali kecepatan membersihkan</CleaningSpeed.label>
+  <CleaningTimeFactor.description>Pengali waktu yang diperlukan untuk membersihkan kotoran dari permukaan ini.</CleaningTimeFactor.description>
+  <CleaningTimeFactor.label>pengali waktu pembersihan</CleaningTimeFactor.label>
+  <ConstructionSpeedFactor.labelForFullStatList>kecepatan konstruksi (faktor bahan)</ConstructionSpeedFactor.labelForFullStatList>
+  <CrawlSpeed.description>Kecepatan merangkak dalam sel per detik.</CrawlSpeed.description>
+  <CrawlSpeed.formatString>{0} sel/dtk</CrawlSpeed.formatString>
+  <CrawlSpeed.label>kecepatan merangkak</CrawlSpeed.label>
+  <DeepDrillingSpeed.description>Kecepatan orang ini menggunakan bor dalam untuk mengekstrak sumber daya bawah tanah.</DeepDrillingSpeed.description>
+  <DeepDrillingSpeed.label>kecepatan pengeboran dalam</DeepDrillingSpeed.label>
+  <DrugHarvestYield.description>Hasil yang diperoleh orang ini saat memanen tanaman obat.\n\nHasil rendah memberi peluang orang ini tanpa sengaja membuang panen. Hasil tinggi meningkatkan hasil dari setiap tanaman.</DrugHarvestYield.description>
+  <DrugHarvestYield.label>hasil panen tanaman obat</DrugHarvestYield.label>
+  <DrugSellPriceImprovement.description>Saat orang ini menjual obat nonmedis, harga jual meningkat sebesar persentase ini.</DrugSellPriceImprovement.description>
+  <DrugSellPriceImprovement.label>peningkatan harga jual obat</DrugSellPriceImprovement.label>
+  <EMPResistance.description>Mekanoid ini memiliki pelindung khusus dan filamen peredam kejut yang mengurangi dampak kerusakan EMP sebesar persentase ini. Ini mengurangi durasi kelumpuhan akibat EMP.</EMPResistance.description>
+  <EMPResistance.label>ketahanan EMP</EMPResistance.label>
+  <FilthMultiplier.description>Seberapa mudah permukaan ini menjadi kotor. Jika nilainya kurang dari 100%, sebagian kotoran yang menempel akan langsung hilang. Ini hanya berlaku untuk kotoran organik.</FilthMultiplier.description>
+  <FilthMultiplier.label>pengali kotoran</FilthMultiplier.label>
+  <FilthRate.description>Jumlah kotoran yang dihasilkan makhluk ini.\n\nSebaiknya pelihara hewan penghasil kotoran di luar ruangan atau di atas alas jerami agar kotorannya tidak mengganggu.</FilthRate.description>
+  <FilthRate.label>jumlah kotoran</FilthRate.label>
+  <FlightCooldown.description>Waktu istirahat yang dibutuhkan sebelum makhluk ini dapat terbang lagi.</FlightCooldown.description>
+  <FlightCooldown.formatString>{0} dtk</FlightCooldown.formatString>
+  <FlightCooldown.label>waktu jeda terbang</FlightCooldown.label>
+  <FoodPoisonChance.labelForFullStatList>peluang keracunan makanan (peluang meracuni makanan)</FoodPoisonChance.labelForFullStatList>
+  <FoodPoisonChanceFixedHuman.labelForFullStatList>peluang keracunan makanan (statistik makanan)</FoodPoisonChanceFixedHuman.labelForFullStatList>
+  <GeneralLaborSpeed.description>Kecepatan seseorang melakukan pekerjaan umum seperti membuat blok batu, membuat bahan bakar kimia di kilang, membakar barang, menjahit pakaian, membuat karya seni, menempa armor dan senjata, atau melebur terak. Stat ini berlaku baik untuk aktivitas yang tidak membutuhkan keahlian maupun aktivitas yang keahliannya memengaruhi kualitas produk, bukan kecepatan produksi.</GeneralLaborSpeed.description>
+  <GeneralLaborSpeed.label>kecepatan pekerjaan umum</GeneralLaborSpeed.label>
+  <HackingSpeed.description>Seberapa cepat orang ini dapat meretas terminal komputer.</HackingSpeed.description>
+  <HackingSpeed.label>kecepatan meretas</HackingSpeed.label>
+  <HackingStealth.description>Seberapa banyak kemajuan peretasan yang dapat dicapai rata-rata sebelum orang ini sementara terkunci dari sistem komputer. Hanya sistem tertentu yang mampu mendeteksi peretasan.</HackingStealth.description>
+  <HackingStealth.label>kerahasiaan meretas</HackingStealth.label>
+  <IncomingDamageFactor.description>Pengali untuk semua kerusakan yang diterima.</IncomingDamageFactor.description>
+  <IncomingDamageFactor.label>pengali kerusakan masuk</IncomingDamageFactor.label>
+  <InjuryHealingFactor.description>Pengali laju penyembuhan luka seseorang.</InjuryHealingFactor.description>
+  <InjuryHealingFactor.label>faktor penyembuhan luka</InjuryHealingFactor.label>
+  <Insulation_Cold.labelForFullStatList>Insulasi - Dingin (stat insulasi)</Insulation_Cold.labelForFullStatList>
+  <Insulation_Heat.labelForFullStatList>Insulasi - Panas (stat insulasi)</Insulation_Heat.labelForFullStatList>
+  <JoyFallRateFactor.description>Pengali laju berkurangnya kebutuhan rekreasi seseorang.</JoyFallRateFactor.description>
+  <JoyFallRateFactor.label>laju berkurangnya rekreasi</JoyFallRateFactor.label>
+  <LifespanFactor.description>Faktor umur mengubah masa hidup efektif makhluk dengan mempercepat atau menunda munculnya penyakit akibat penuaan. Nilai di atas 100% menunda penyakit dan memperpanjang masa hidup; nilai di bawah 100% mempercepat penyakit dan memperpendek masa hidup.</LifespanFactor.description>
+  <LifespanFactor.label>faktor masa hidup</LifespanFactor.label>
+  <MarketValueIgnoreHp.label>nilai pasar tanpa memperhitungkan daya tahan</MarketValueIgnoreHp.label>
+  <MaxFlightTime.description>Waktu maksimum makhluk ini dapat terus terbang sebelum mendarat.</MaxFlightTime.description>
+  <MaxFlightTime.formatString>{0} dtk</MaxFlightTime.formatString>
+  <MaxFlightTime.label>durasi terbang maksimum</MaxFlightTime.label>
+  <MaxNutrition.description>Jumlah nutrisi yang dibutuhkan untuk memenuhi perut makhluk ini sepenuhnya.</MaxNutrition.description>
+  <MaxNutrition.label>nutrisi maksimum</MaxNutrition.label>
+  <MeditationFocusGain.description>Jumlah fokus psikis yang diperoleh seseorang per hari bermeditasi, tanpa memperhitungkan bonus dari objek fokus.</MeditationFocusGain.description>
+  <MeditationFocusGain.formatString>{0} / hari</MeditationFocusGain.formatString>
+  <MeditationFocusGain.formatStringUnfinalized>{0} / hari</MeditationFocusGain.formatStringUnfinalized>
+  <MeditationFocusGain.label>perolehan fokus meditasi</MeditationFocusGain.label>
+  <MeditationFocusStrength.description>Tambahan fokus psikis yang diperoleh seseorang saat bermeditasi dengan memusatkan perhatian pada benda ini, di luar laju dasar fokus psikisnya.\n\nNilai ini dapat berubah tergantung lingkungan dan orang yang bermeditasi.</MeditationFocusStrength.description>
+  <MeditationFocusStrength.formatString>{0} / hari</MeditationFocusStrength.formatString>
+  <MeditationFocusStrength.formatStringUnfinalized>{0} / hari</MeditationFocusStrength.formatStringUnfinalized>
+  <MeditationFocusStrength.label>bonus fokus meditasi</MeditationFocusStrength.label>
+  <MeleeCooldownFactor.description>Pengali waktu pemulihan makhluk ini setelah melancarkan serangan jarak dekat.</MeleeCooldownFactor.description>
+  <MeleeCooldownFactor.label>jeda serangan jarak dekat</MeleeCooldownFactor.label>
+  <MeleeDamageFactor.description>Pengali jumlah kerusakan jarak dekat yang ditimbulkan orang ini.</MeleeDamageFactor.description>
+  <MeleeDamageFactor.label>pengali kerusakan jarak dekat</MeleeDamageFactor.label>
+  <MortarMissRadiusFactor.description>Pengali radius meleset mortir yang digunakan orang ini. Semakin kecil nilainya, semakin akurat tembakan mortir.</MortarMissRadiusFactor.description>
+  <MortarMissRadiusFactor.label>pengali radius meleset mortir</MortarMissRadiusFactor.label>
+  <MortarMissRadiusFactor.labelForFullStatList>pengali radius meleset mortir</MortarMissRadiusFactor.labelForFullStatList>
+  <PackRadius.description>Area yang terpengaruh ketika paket ini meledak.</PackRadius.description>
+  <PackRadius.formatString>{0} cm</PackRadius.formatString>
+  <PackRadius.label>radius efek</PackRadius.label>
+  <PawnBeauty.description>Daya tarik fisik orang ini. Ini memengaruhi interaksi sosial.</PawnBeauty.description>
+  <PawnBeauty.label>kecantikan</PawnBeauty.label>
+  <PawnTrapSpringChance.description>Peluang perangkap terpicu oleh karakter yang tidak menyadarinya.</PawnTrapSpringChance.description>
+  <PawnTrapSpringChance.label>peluang perangkap terpicu</PawnTrapSpringChance.label>
+  <PowerPlantMaxPowerOuput.description>Daya maksimum yang dapat dihasilkan oleh generator ini dalam kondisi ideal.</PowerPlantMaxPowerOuput.description>
+  <PowerPlantMaxPowerOuput.label>daya output maksimal</PowerPlantMaxPowerOuput.label>
+  <PsychicEntropyMax.description>Jumlah maksimum panas saraf yang dapat ditahan individu dengan aman.</PsychicEntropyMax.description>
+  <PsychicEntropyMax.label>batas panas saraf</PsychicEntropyMax.label>
+  <PsychicEntropyMaxOffset.description>Nilai penyesuaian pada batas panas saraf pengguna.</PsychicEntropyMaxOffset.description>
+  <PsychicEntropyMaxOffset.label>penyesuaian batas panas saraf</PsychicEntropyMaxOffset.label>
+  <PsychicEntropyRecoveryRate.description>Laju orang ini mengurangi panas saraf.</PsychicEntropyRecoveryRate.description>
+  <PsychicEntropyRecoveryRate.formatString>{0}/dtk</PsychicEntropyRecoveryRate.formatString>
+  <PsychicEntropyRecoveryRate.label>laju pemulihan panas saraf</PsychicEntropyRecoveryRate.label>
+  <PsychicEntropyRecoveryRateOffset.description>Nilai penyesuaian pada laju pemulihan panas saraf pengguna.</PsychicEntropyRecoveryRateOffset.description>
+  <PsychicEntropyRecoveryRateOffset.formatString>{0}/dtk</PsychicEntropyRecoveryRateOffset.formatString>
+  <PsychicEntropyRecoveryRateOffset.label>penyesuaian laju pemulihan panas saraf</PsychicEntropyRecoveryRateOffset.label>
+  <PsychicSensitivityFactor.description>Faktor pengali sensitivitas psikis pengguna.</PsychicSensitivityFactor.description>
+  <PsychicSensitivityFactor.label>faktor sensitivitas psikis</PsychicSensitivityFactor.label>
+  <PsychicSensitivityOffset.description>Nilai penyesuaian pada sensitivitas psikis pengguna.</PsychicSensitivityOffset.description>
+  <PsychicSensitivityOffset.label>penyesuaian sensitivitas psikis</PsychicSensitivityOffset.label>
+  <RangedCooldownFactor.description>Pengali jeda antar rentetan tembakan saat menggunakan senjata jarak jauh.</RangedCooldownFactor.description>
+  <RangedCooldownFactor.label>pengali jeda senjata jarak jauh</RangedCooldownFactor.label>
+  <RangedWeapon_ArmorPenetrationMultiplier.description>Pengali yang diterapkan pada penetrasi armor.</RangedWeapon_ArmorPenetrationMultiplier.description>
+  <RangedWeapon_ArmorPenetrationMultiplier.label>pengali penetrasi armor</RangedWeapon_ArmorPenetrationMultiplier.label>
+  <RangedWeapon_RangeMultiplier.description>Pengali yang diterapkan pada jangkauan senjata ini.</RangedWeapon_RangeMultiplier.description>
+  <RangedWeapon_RangeMultiplier.label>pengali jangkauan</RangedWeapon_RangeMultiplier.label>
+  <RangedWeapon_WarmupMultiplier.description>Pengali waktu persiapan bidik senjata ini.</RangedWeapon_WarmupMultiplier.description>
+  <RangedWeapon_WarmupMultiplier.label>pengali waktu membidik</RangedWeapon_WarmupMultiplier.label>
+  <ReadingSpeed.description>Pengali seberapa cepat orang ini dapat membaca.</ReadingSpeed.description>
+  <ReadingSpeed.label>kecepatan membaca</ReadingSpeed.label>
+  <ResearchSpeedFactor.parts.3.customLabel>kamar cleanliness</ResearchSpeedFactor.parts.3.customLabel>
+  <RestFallRateFactor.description>Pengali laju berkurangnya kebutuhan tidur seseorang.</RestFallRateFactor.description>
+  <RestFallRateFactor.label>laju berkurangnya tidur</RestFallRateFactor.label>
+  <RoomReadingBonus.description>Memberikan bonus pada kecepatan penelitian, XP yang didapat dari membaca, dan rekreasi yang didapat dari membaca di ruangan yang sama dengan lemari buku. Bonus ini meningkat dengan menempatkan lebih banyak buku berkualitas tinggi di lemari buku.</RoomReadingBonus.description>
+  <RoomReadingBonus.label>bonus membaca</RoomReadingBonus.label>
+  <RoomReadingBonus.parts.0.customLabel>bonus membaca</RoomReadingBonus.parts.0.customLabel>
+  <RoyalFavorValue.description>Jumlah kehormatan yang diperoleh pedagang Anda saat menyerahkan benda ini kepada penagih upeti.</RoyalFavorValue.description>
+  <RoyalFavorValue.label>nilai kehormatan</RoyalFavorValue.label>
+  <ShootingAccuracyFactor_Long.description>Pengali akurasi pada jarak 40 sel atau lebih.</ShootingAccuracyFactor_Long.description>
+  <ShootingAccuracyFactor_Long.label>faktor akurasi (jauh)</ShootingAccuracyFactor_Long.label>
+  <ShootingAccuracyFactor_Medium.description>Pengali akurasi pada jarak 25 sel.</ShootingAccuracyFactor_Medium.description>
+  <ShootingAccuracyFactor_Medium.label>faktor akurasi (menengah)</ShootingAccuracyFactor_Medium.label>
+  <ShootingAccuracyFactor_Short.description>Pengali akurasi pada jarak 12 sel.</ShootingAccuracyFactor_Short.description>
+  <ShootingAccuracyFactor_Short.label>faktor akurasi (dekat)</ShootingAccuracyFactor_Short.label>
+  <ShootingAccuracyFactor_Touch.description>Pengali akurasi pada jarak 3 sel atau kurang.</ShootingAccuracyFactor_Touch.description>
+  <ShootingAccuracyFactor_Touch.label>faktor akurasi (sangat dekat)</ShootingAccuracyFactor_Touch.label>
+  <ShootingAccuracyPawn.labelForFullStatList>akurasi menembak (kolonis)</ShootingAccuracyPawn.labelForFullStatList>
+  <ShootingAccuracyTurret.labelForFullStatList>akurasi menembak (turret)</ShootingAccuracyTurret.labelForFullStatList>
+  <StaggerDurationFactor.description>Pengali durasi perlambatan akibat sempoyongan saat menerima kerusakan.</StaggerDurationFactor.description>
+  <StaggerDurationFactor.label>pengali durasi sempoyongan</StaggerDurationFactor.label>
+  <StuffPower_Armor_Blunt.labelForFullStatList>Armor - Tumpul (faktor bahan)</StuffPower_Armor_Blunt.labelForFullStatList>
+  <StuffPower_Armor_Heat.labelForFullStatList>Armor - Panas (faktor bahan)</StuffPower_Armor_Heat.labelForFullStatList>
+  <StuffPower_Armor_Sharp.labelForFullStatList>Armor - Tajam (faktor bahan)</StuffPower_Armor_Sharp.labelForFullStatList>
+  <StuffPower_Insulation_Cold.labelForFullStatList>Insulasi - Dingin (faktor bahan)</StuffPower_Insulation_Cold.labelForFullStatList>
+  <StuffPower_Insulation_Heat.labelForFullStatList>Insulasi - Panas (faktor bahan)</StuffPower_Insulation_Heat.labelForFullStatList>
+  <ToxicEnvironmentResistance.description>Ketahanan makhluk ini terhadap racun lingkungan. Ini melindunginya dari hujan beracun dan paparan bau busuk, tetapi tidak dari serangan langsung dengan bisa atau racun suntik.</ToxicEnvironmentResistance.description>
+  <ToxicEnvironmentResistance.label>ketahanan terhadap racun lingkungan</ToxicEnvironmentResistance.label>
+  <ToxicResistance.description>Seberapa baik makhluk ini menahan penumpukan racun.</ToxicResistance.description>
+  <ToxicResistance.label>ketahanan racun</ToxicResistance.label>
+  <Wildness.description>Makhluk yang lebih liar secara alami lebih sulit dijinakkan, dilatih, dan ditangani.</Wildness.description>
+  <Wildness.label>tingkat keliaran</Wildness.label>
+  <WorkSpeedGlobal.parts.1.label>Tambahan dari mechanitor</WorkSpeedGlobal.parts.1.label>
+</LanguageData>

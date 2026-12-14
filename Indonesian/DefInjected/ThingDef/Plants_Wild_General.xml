@@ -3,23 +3,23 @@
 
   <!-- Carpets -->
 
-  <Plant_Grass.label>grass</Plant_Grass.label>
-  <Plant_Grass.description>Wild grass. Grows anywhere there is a little light and minimally fertile ground.</Plant_Grass.description>
+  <Plant_Grass.label>rumput</Plant_Grass.label>
+  <Plant_Grass.description>Rumput liar. Tumbuh di mana saja yang mendapat sedikit cahaya dan memiliki tanah yang cukup subur.</Plant_Grass.description>
 
-  <Plant_TallGrass.label>tall grass</Plant_TallGrass.label>
-  <Plant_TallGrass.description>Wild tall grass. Slows down anyone moving over it.</Plant_TallGrass.description>
+  <Plant_TallGrass.label>rumput tinggi</Plant_TallGrass.label>
+  <Plant_TallGrass.description>Rumput tinggi liar. Memperlambat siapa pun yang melaluinya.</Plant_TallGrass.description>
 
 
   <!-- Bushes -->
 
-  <Plant_Bush.label>bush</Plant_Bush.label>
-  <Plant_Bush.description>A short shrub. Does not typically talk.</Plant_Bush.description>
+  <Plant_Bush.label>semak</Plant_Bush.label>
+  <Plant_Bush.description>Semak pendek. Biasanya tidak berbicara.</Plant_Bush.description>
 
-  <Plant_Brambles.label>brambles</Plant_Brambles.label>
-  <Plant_Brambles.description>Tangled, thorny, woody shoots covered with leaves. Brambles grow in clusters, and slow down anyone moving over them.</Plant_Brambles.description>
+  <Plant_Brambles.label>semak berduri</Plant_Brambles.label>
+  <Plant_Brambles.description>Tunas berkayu yang kusut dan berduri serta tertutup daun. Tumbuhan berduri ini tumbuh berumpun dan memperlambat siapa pun yang melaluinya.</Plant_Brambles.description>
 
-  <Plant_HealrootWild.label>wild healroot</Plant_HealrootWild.label>
-  <Plant_HealrootWild.description>A slow-growing plant which yields herbal medicine when harvested.\n\nThis wild breed of healroot is hardier than domesticated healroot, but too difficult to cultivate. It is prized by tribespeople in colder climates.</Plant_HealrootWild.description>
+  <Plant_HealrootWild.label>healroot liar</Plant_HealrootWild.label>
+  <Plant_HealrootWild.description>Tanaman yang tumbuh lambat dan menghasilkan obat herbal saat dipanen.\n\nVarietas healroot liar ini lebih tahan banting daripada healroot budidaya, tetapi terlalu sulit ditanam. Tanaman ini dihargai oleh kaum suku di iklim yang lebih dingin.</Plant_HealrootWild.description>
 
 
 </LanguageData>

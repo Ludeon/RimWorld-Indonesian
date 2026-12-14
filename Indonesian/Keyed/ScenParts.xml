@@ -20,7 +20,7 @@
   <ConfigurableSeverity>tingkat keparahan: {0}</ConfigurableSeverity>
 
   <ScenPart_SetNeed>{0} memiliki peluang {1} untuk kebutuhan {2} diatur antara {3} dan {4}.</ScenPart_SetNeed>
-  <ConfigurableLevel>level: {0}</ConfigurableLevel>
+  <ConfigurableLevel>tingkat: {0}</ConfigurableLevel>
 
   <ScenPart_PawnsHaveTrait>{0} memiliki peluang {1} untuk memulai dengan sifat: {2}</ScenPart_PawnsHaveTrait>
   <ScenPart_OnPawnDeathExplode>Karakter dan makhluk meledak saat mati ({0}, radius {1}).</ScenPart_OnPawnDeathExplode>

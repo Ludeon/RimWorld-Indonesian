@@ -3,7 +3,7 @@
 
   <Confirm>Konfirmasi</Confirm>
   <GoBack>Kembali</GoBack>
-  <OK>OK</OK>
+  <OK>Oke</OK>
   <Close>Tutup</Close>
 
   <!-- Game updated to new version -->
@@ -203,7 +203,7 @@
   <FoodQuality>Kualitas makanan</FoodQuality>
   <WalkSpeedProperty>Kecepatan berjalan</WalkSpeedProperty>
   <MinFoodQuality>Kualitas makanan minimum</MinFoodQuality>
-  <Diet>Diet</Diet>
+  <Diet>Pola makan</Diet>
   <LeatherType>Jenis kulit</LeatherType>
   <BodySize>Ukuran tubuh</BodySize>
   <RecruitDifficulty>Kesulitan merekrut</RecruitDifficulty>
@@ -221,7 +221,7 @@
   <AnimalFilthRate>Tarif kotoran hewan</AnimalFilthRate>
   <AnimalFilthRateExplanation>Hewan menghasilkan kotoran saat bergerak di atas lantai yang dibangun. Ini adalah jumlah rata-rata kotoran yang dihasilkan per {0} sel yang dilalui oleh makhluk ini.\n\nHewan yang lebih besar atau kurang mirip hewan peliharaan menghasilkan lebih banyak kotoran.</AnimalFilthRateExplanation>
   <TimeRecordsCategory>Waktu</TimeRecordsCategory>
-  <MiscRecordsCategory>Misc</MiscRecordsCategory>
+  <MiscRecordsCategory>Lain-lain</MiscRecordsCategory>
   <Addictiveness>Kecanduan</Addictiveness>
   <PackAnimal>Hewan pembawa</PackAnimal>
   <PackAnimalExplanation>Apakah hewan ini cocok digunakan untuk membawa barang dalam karavan jarak jauh.</PackAnimalExplanation>
@@ -253,7 +253,7 @@
   <ColonyCount>Berapa banyak item ini yang dimiliki koloni untuk diperdagangkan.\n\nAnda hanya dapat menjual item kepada pedagang orbital jika mereka dekat dengan beacon perdagangan orbital.</ColonyCount>
   <TraderCount>Berapa banyak item ini yang dimiliki pedagang untuk diperdagangkan.</TraderCount>
   <AcceptButton>Terima</AcceptButton>
-  <ResetButton>Reset</ResetButton>
+  <ResetButton>Atur ulang</ResetButton>
   <CancelButton>Batal</CancelButton>
   <CloseButton>Tutup</CloseButton>
   <YourTradeableSilver>Perak yang dapat Anda perdagangkan: {0}</YourTradeableSilver>
@@ -434,7 +434,7 @@
   <NoFoodRestrictionSelected>Tidak ada restriksi makanan yang dipilih</NoFoodRestrictionSelected>
 
   <!-- Medical settings -->
-  <MedGroupDefaults>Defaults</MedGroupDefaults>
+  <MedGroupDefaults>Default</MedGroupDefaults>
   <MedGroupColonist>Kolonis</MedGroupColonist>
   <MedGroupImprisonedColonist>Kolonis yang dipenjara</MedGroupImprisonedColonist>
   <MedGroupColonyAnimal>Hewan koloni</MedGroupColonyAnimal>

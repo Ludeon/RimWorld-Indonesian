@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <UnfinishedSculpture.label>unfinished sculpture</UnfinishedSculpture.label>
-  <UnfinishedGun.label>unfinished gun</UnfinishedGun.label>
-  <UnfinishedWeapon.label>unfinished weapon</UnfinishedWeapon.label>
+  <UnfinishedSculpture.label>patung belum selesai</UnfinishedSculpture.label>
+  <UnfinishedGun.label>senapan belum selesai</UnfinishedGun.label>
+  <UnfinishedWeapon.label>senjata belum selesai</UnfinishedWeapon.label>
   <UnfinishedArmor.label>unfinished armor</UnfinishedArmor.label>
   <UnfinishedTechArmor.label>unfinished armor</UnfinishedTechArmor.label>
   <UnfinishedMetallicTechArmor.label>unfinished armor</UnfinishedMetallicTechArmor.label>
-  <UnfinishedApparel.label>unfinished apparel</UnfinishedApparel.label>
-  <UnfinishedBelt.label>unfinished belt</UnfinishedBelt.label>
-  <UnfinishedComponent.label>unfinished component</UnfinishedComponent.label>
+  <UnfinishedApparel.label>pakaian belum selesai</UnfinishedApparel.label>
+  <UnfinishedBelt.label>sabuk belum selesai</UnfinishedBelt.label>
+  <UnfinishedComponent.label>komponen belum selesai</UnfinishedComponent.label>
 
 
   <!-- Minified things -->
 
-  <MinifiedThing.label>minified thing</MinifiedThing.label>
+  <MinifiedThing.label>benda diperkecil</MinifiedThing.label>
 
 
 </LanguageData>

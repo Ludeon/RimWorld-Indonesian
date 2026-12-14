@@ -3,10 +3,10 @@
 
   <YorkshireTerrier.label>yorkshire terrier</YorkshireTerrier.label>
   <YorkshireTerrier.description>A small, even-tempered dog. Originally bred to hunt rats, it later became a show and companionship animal. Some consider it useless, but the mood boost it gives by nuzzling can outweight the cost of feeding it.</YorkshireTerrier.description>
-  <YorkshireTerrier.tools.0.label>left claw</YorkshireTerrier.tools.0.label>
-  <YorkshireTerrier.tools.1.label>right claw</YorkshireTerrier.tools.1.label>
-  <YorkshireTerrier.tools.2.label>cute little teeth</YorkshireTerrier.tools.2.label>
-  <YorkshireTerrier.tools.3.label>head</YorkshireTerrier.tools.3.label>
+  <YorkshireTerrier.tools.0.label>cakar kiri</YorkshireTerrier.tools.0.label>
+  <YorkshireTerrier.tools.1.label>cakar kanan</YorkshireTerrier.tools.1.label>
+  <YorkshireTerrier.tools.2.label>gigi kecil yang lucu</YorkshireTerrier.tools.2.label>
+  <YorkshireTerrier.tools.3.label>kepala</YorkshireTerrier.tools.3.label>
   <YorkshireTerrier_Leather.label>yorkshire terrier leather</YorkshireTerrier_Leather.label>
   <YorkshireTerrier_Leather.description>yorkshire terrier leather</YorkshireTerrier_Leather.description>
   <YorkshireTerrier_Leather.stuffProps.stuffAdjective>yorkshire terrier leather</YorkshireTerrier_Leather.stuffProps.stuffAdjective>
@@ -16,10 +16,10 @@
   <YorkshireTerrier_Corpse.description>yorkshire terrier corpse</YorkshireTerrier_Corpse.description>
 
   <Husky.label>husky</Husky.label>
-  <Husky.description>A large, energetic dog with a thick fur coat for remaining comfortable in arctic environments.</Husky.description>
-  <Husky.tools.0.label>left claw</Husky.tools.0.label>
-  <Husky.tools.1.label>right claw</Husky.tools.1.label>
-  <Husky.tools.3.label>head</Husky.tools.3.label>
+  <Husky.description>Anjing besar dan penuh energi dengan bulu tebal agar tetap nyaman di lingkungan Arktik.</Husky.description>
+  <Husky.tools.0.label>cakar kiri</Husky.tools.0.label>
+  <Husky.tools.1.label>cakar kanan</Husky.tools.1.label>
+  <Husky.tools.3.label>kepala</Husky.tools.3.label>
   <Husky_Leather.label>husky leather</Husky_Leather.label>
   <Husky_Leather.description>husky leather</Husky_Leather.description>
   <Husky_Leather.stuffProps.stuffAdjective>husky leather</Husky_Leather.stuffProps.stuffAdjective>
@@ -29,10 +29,10 @@
   <Husky_Corpse.description>husky corpse</Husky_Corpse.description>
 
   <LabradorRetriever.label>labrador retriever</LabradorRetriever.label>
-  <LabradorRetriever.description>A very versatile, medium-sized dog. Originally bred to retrieve birds shot on the hunt, the lab is also an excellent guard dog, play pal, and family friend.</LabradorRetriever.description>
-  <LabradorRetriever.tools.0.label>left claw</LabradorRetriever.tools.0.label>
-  <LabradorRetriever.tools.1.label>right claw</LabradorRetriever.tools.1.label>
-  <LabradorRetriever.tools.3.label>head</LabradorRetriever.tools.3.label>
+  <LabradorRetriever.description>Anjing berukuran sedang yang serbaguna. Awalnya dibiakkan untuk mengambil burung hasil buruan, labrador juga merupakan anjing penjaga, teman bermain, dan sahabat keluarga yang hebat.</LabradorRetriever.description>
+  <LabradorRetriever.tools.0.label>cakar kiri</LabradorRetriever.tools.0.label>
+  <LabradorRetriever.tools.1.label>cakar kanan</LabradorRetriever.tools.1.label>
+  <LabradorRetriever.tools.3.label>kepala</LabradorRetriever.tools.3.label>
   <LabradorRetriever_Leather.label>labrador retriever leather</LabradorRetriever_Leather.label>
   <LabradorRetriever_Leather.description>labrador retriever leather</LabradorRetriever_Leather.description>
   <LabradorRetriever_Leather.stuffProps.stuffAdjective>labrador retriever leather</LabradorRetriever_Leather.stuffProps.stuffAdjective>
@@ -41,11 +41,11 @@
   <LabradorRetriever_Corpse.label>labrador retriever corpse</LabradorRetriever_Corpse.label>
   <LabradorRetriever_Corpse.description>labrador retriever corpse</LabradorRetriever_Corpse.description>
 
-  <Cat.label>cat</Cat.label>
-  <Cat.description>One of mankind's first pets, the cat is a small mammal which hunts vermin. Known for their aloofness, cats are nevertheless popular companions because of their independence, calm disposition, and fine, pettable fur.</Cat.description>
-  <Cat.tools.0.label>left claw</Cat.tools.0.label>
-  <Cat.tools.1.label>right claw</Cat.tools.1.label>
-  <Cat.tools.3.label>head</Cat.tools.3.label>
+  <Cat.label>kucing</Cat.label>
+  <Cat.description>Salah satu hewan peliharaan pertama manusia, kucing adalah mamalia kecil yang memburu hama. Meski dikenal penyendiri, kucing tetap menjadi teman populer karena sifatnya yang mandiri dan tenang serta bulunya yang halus dan menyenangkan untuk dibelai.</Cat.description>
+  <Cat.tools.0.label>cakar kiri</Cat.tools.0.label>
+  <Cat.tools.1.label>cakar kanan</Cat.tools.1.label>
+  <Cat.tools.3.label>kepala</Cat.tools.3.label>
   <Cat_Leather.label>cat leather</Cat_Leather.label>
   <Cat_Leather.description>cat leather</Cat_Leather.description>
   <Cat_Leather.stuffProps.stuffAdjective>cat leather</Cat_Leather.stuffProps.stuffAdjective>

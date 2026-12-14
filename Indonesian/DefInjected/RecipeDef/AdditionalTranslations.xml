@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BurnWeapon.description>Bakar senjata yang tidak diinginkan untuk menghancurkannya sepenuhnya.</BurnWeapon.description>
+  <BurnWeapon.jobString>Membakar senjata.</BurnWeapon.jobString>
+  <BurnWeapon.label>bakar senjata</BurnWeapon.label>
+  <CookMealFineBulk.description>Masak 4 hidangan agak rumit dari kombinasi bahan daging dan tanaman. Sebagian bahan terbuang untuk menciptakan pengalaman makan yang baik.</CookMealFineBulk.description>
+  <CookMealFineBulk.jobString>Memasak 4 hidangan lezat.</CookMealFineBulk.jobString>
+  <CookMealFineBulk.label>masak hidangan lezat x4</CookMealFineBulk.label>
+  <CookMealFineBulk_Meat.description>Masak 4 hidangan agak rumit dari bahan daging. Sebagian bahan terbuang untuk menciptakan pengalaman makan yang baik. Menghasilkan rasa yang bervariasi hanya dengan daging menimbulkan inefisiensi tambahan.</CookMealFineBulk_Meat.description>
+  <CookMealFineBulk_Meat.jobString>Memasak 4 hidangan lezat karnivora.</CookMealFineBulk_Meat.jobString>
+  <CookMealFineBulk_Meat.label>masak hidangan lezat karnivora x4</CookMealFineBulk_Meat.label>
+  <CookMealFineBulk_Veg.description>Masak 4 hidangan agak rumit dari bahan tanaman. Sebagian bahan terbuang untuk menciptakan pengalaman makan yang baik. Menghasilkan rasa yang bervariasi hanya dengan tanaman menimbulkan inefisiensi tambahan.</CookMealFineBulk_Veg.description>
+  <CookMealFineBulk_Veg.ingredients.0.filter.customSummary>bahan vegetarian</CookMealFineBulk_Veg.ingredients.0.filter.customSummary>
+  <CookMealFineBulk_Veg.jobString>Memasak 4 hidangan lezat vegetarian.</CookMealFineBulk_Veg.jobString>
+  <CookMealFineBulk_Veg.label>masak hidangan lezat vegetarian x4</CookMealFineBulk_Veg.label>
+  <CookMealFine_Meat.description>Masak hidangan agak rumit dari bahan daging.</CookMealFine_Meat.description>
+  <CookMealFine_Meat.jobString>Memasak hidangan lezat karnivora.</CookMealFine_Meat.jobString>
+  <CookMealFine_Meat.label>masak hidangan lezat karnivora</CookMealFine_Meat.label>
+  <CookMealFine_Veg.description>Masak hidangan agak rumit dari bahan tanaman.</CookMealFine_Veg.description>
+  <CookMealFine_Veg.ingredients.0.filter.customSummary>bahan vegetarian</CookMealFine_Veg.ingredients.0.filter.customSummary>
+  <CookMealFine_Veg.jobString>Memasak hidangan lezat vegetarian.</CookMealFine_Veg.jobString>
+  <CookMealFine_Veg.label>masak hidangan lezat vegetarian</CookMealFine_Veg.label>
+  <CookMealLavishBulk.description>Masak 4 hidangan sangat rumit dari kombinasi bahan daging dan tanaman. Sebagian besar bahan terbuang untuk menciptakan pengalaman makan terbaik.</CookMealLavishBulk.description>
+  <CookMealLavishBulk.jobString>Memasak 4 hidangan mewah.</CookMealLavishBulk.jobString>
+  <CookMealLavishBulk.label>masak hidangan mewah x4</CookMealLavishBulk.label>
+  <CookMealLavishBulk_Meat.description>Masak 4 hidangan sangat rumit dari bahan daging. Sebagian besar bahan terbuang untuk menciptakan pengalaman makan terbaik. Menghasilkan rasa yang bervariasi hanya dengan daging menimbulkan inefisiensi tambahan.</CookMealLavishBulk_Meat.description>
+  <CookMealLavishBulk_Meat.jobString>Memasak 4 hidangan mewah karnivora.</CookMealLavishBulk_Meat.jobString>
+  <CookMealLavishBulk_Meat.label>masak hidangan mewah karnivora x4</CookMealLavishBulk_Meat.label>
+  <CookMealLavishBulk_Veg.description>Masak 4 hidangan sangat rumit dari bahan tanaman. Sebagian besar bahan terbuang untuk menciptakan pengalaman makan terbaik. Menghasilkan rasa yang bervariasi hanya dengan tanaman menimbulkan inefisiensi tambahan.</CookMealLavishBulk_Veg.description>
+  <CookMealLavishBulk_Veg.ingredients.0.filter.customSummary>bahan vegetarian</CookMealLavishBulk_Veg.ingredients.0.filter.customSummary>
+  <CookMealLavishBulk_Veg.jobString>Memasak 4 hidangan mewah vegetarian.</CookMealLavishBulk_Veg.jobString>
+  <CookMealLavishBulk_Veg.label>masak hidangan mewah vegetarian x4</CookMealLavishBulk_Veg.label>
+  <CookMealLavish_Meat.description>Masak hidangan sangat rumit dari bahan daging. Sebagian besar bahan terbuang untuk menciptakan pengalaman makan terbaik. Menghasilkan rasa yang bervariasi hanya dengan daging menimbulkan inefisiensi tambahan.</CookMealLavish_Meat.description>
+  <CookMealLavish_Meat.jobString>Memasak hidangan mewah karnivora.</CookMealLavish_Meat.jobString>
+  <CookMealLavish_Meat.label>masak hidangan mewah karnivora</CookMealLavish_Meat.label>
+  <CookMealLavish_Veg.description>Masak hidangan sangat rumit dari bahan tanaman. Sebagian besar bahan terbuang untuk menciptakan pengalaman makan terbaik. Menghasilkan rasa yang bervariasi hanya dengan tanaman menimbulkan inefisiensi tambahan.</CookMealLavish_Veg.description>
+  <CookMealLavish_Veg.ingredients.0.filter.customSummary>bahan vegetarian</CookMealLavish_Veg.ingredients.0.filter.customSummary>
+  <CookMealLavish_Veg.jobString>Memasak hidangan mewah vegetarian.</CookMealLavish_Veg.jobString>
+  <CookMealLavish_Veg.label>masak hidangan mewah vegetarian</CookMealLavish_Veg.label>
+  <CookMealSimpleBulk.description>Masak 4 hidangan sederhana dari satu bahan.</CookMealSimpleBulk.description>
+  <CookMealSimpleBulk.jobString>Memasak 4 hidangan sederhana.</CookMealSimpleBulk.jobString>
+  <CookMealSimpleBulk.label>masak hidangan sederhana x4</CookMealSimpleBulk.label>
+  <CookMealSurvivalBulk.description>Siapkan 4 hidangan bertahan hidup kemasan dari kombinasi bahan daging dan tanaman. Sebagian besar bahan terbuang dalam proses pengawetan.</CookMealSurvivalBulk.description>
+  <CookMealSurvivalBulk.jobString>Memasak 4 hidangan bertahan hidup.</CookMealSurvivalBulk.jobString>
+  <CookMealSurvivalBulk.label>masak hidangan bertahan hidup kemasan x4</CookMealSurvivalBulk.label>
+  <CureScaria.description>Operasi medis khusus ini menyembuhkan skaria.</CureScaria.description>
+  <CureScaria.jobString>Menyembuhkan skaria.</CureScaria.jobString>
+  <CureScaria.label>sembuhkan skaria</CureScaria.label>
+  <CureScaria.successfullyRemovedHediffMessage>{0} berhasil menyembuhkan skaria milik {1}.</CureScaria.successfullyRemovedHediffMessage>
+  <DestroyApparel.description>Gunakan panas untuk menghancurkan pakaian yang tidak diinginkan. Proses ini lebih cepat daripada peleburan, dan berfungsi pada barang yang tidak dapat dilebur, tetapi tidak menghasilkan sumber daya.</DestroyApparel.description>
+  <DestroyApparel.jobString>Menghancurkan pakaian.</DestroyApparel.jobString>
+  <DestroyApparel.label>hancurkan pakaian</DestroyApparel.label>
+  <InstallBionicJaw.description>Pasang rahang bionik.</InstallBionicJaw.description>
+  <InstallBionicJaw.jobString>Memasang rahang bionik.</InstallBionicJaw.jobString>
+  <InstallBionicJaw.label>pasang rahang bionik</InstallBionicJaw.label>
+  <InstallBionicTongue.description>Pasang lidah bionik.</InstallBionicTongue.description>
+  <InstallBionicTongue.jobString>Memasang lidah bionik.</InstallBionicTongue.jobString>
+  <InstallBionicTongue.label>pasang lidah bionik</InstallBionicTongue.label>
+  <InstallDeathAcidifier.description>Pasang penghancur asam kematian.</InstallDeathAcidifier.description>
+  <InstallDeathAcidifier.jobString>Memasang penghancur asam kematian.</InstallDeathAcidifier.jobString>
+  <InstallDeathAcidifier.label>pasang penghancur asam kematian</InstallDeathAcidifier.label>
+  <InstallWoodenHand.description>Pasang tangan kayu.</InstallWoodenHand.description>
+  <InstallWoodenHand.jobString>Memasang tangan kayu.</InstallWoodenHand.jobString>
+  <InstallWoodenHand.label>pasang tangan kayu</InstallWoodenHand.label>
+  <Make_Kibble.ingredients.1.filter.customSummary>sayuran</Make_Kibble.ingredients.1.filter.customSummary>
+  <Make_PemmicanBulk.description>Buat pemmikan dalam jumlah besar, makanan awetan dari campuran daging dan bahan pangan nabati. Rasanya tidak terlalu enak, tetapi tahan lama tanpa pendinginan.</Make_PemmicanBulk.description>
+  <Make_PemmicanBulk.jobString>Membuat pemmikan.</Make_PemmicanBulk.jobString>
+  <Make_PemmicanBulk.label>buat pemmikan x4</Make_PemmicanBulk.label>
+  <RemovePainstopper.description>Lepas penahan nyeri.</RemovePainstopper.description>
+  <RemovePainstopper.jobString>Melepas penahan nyeri.</RemovePainstopper.jobString>
+  <RemovePainstopper.label>lepas penahan nyeri</RemovePainstopper.label>
+  <SmashCorpseMechanoid.description>Hancurkan mekanoid mati dengan perkakas tangan sederhana untuk mengambil bahan yang masih dapat digunakan.</SmashCorpseMechanoid.description>
+  <SmashCorpseMechanoid.jobString>menghancurkan mekanoid.</SmashCorpseMechanoid.jobString>
+  <SmashCorpseMechanoid.label>hancurkan mekanoid</SmashCorpseMechanoid.label>
+  <SmeltApparel.description>Gunakan panas dan elektromagnet kuat untuk menguraikan pakaian logam seperti armor menjadi sumber daya berguna.</SmeltApparel.description>
+  <SmeltApparel.jobString>Melebur pakaian.</SmeltApparel.jobString>
+  <SmeltApparel.label>lebur pakaian</SmeltApparel.label>
+  <SmeltOrDestroyThing.description>Gunakan panas dan elektromagnet kuat untuk menguraikan benda logam seperti senjata dan armor menjadi sumber daya berguna, atau menghancurkannya jika tidak dapat dilebur.</SmeltOrDestroyThing.description>
+  <SmeltOrDestroyThing.jobString>Melebur/menghancurkan benda.</SmeltOrDestroyThing.jobString>
+  <SmeltOrDestroyThing.label>lebur atau hancurkan benda</SmeltOrDestroyThing.label>
+  <Sterilize.description>Sterilkan makhluk sehingga tidak lagi dapat reproduksi.</Sterilize.description>
+  <Sterilize.jobString>mesterilkan TargetA.</Sterilize.jobString>
+  <Sterilize.label>sterilkan</Sterilize.label>
+  <Sterilize.successfullyRemovedHediffMessage>{0} telah berhasil menseterilkan {1}.</Sterilize.successfullyRemovedHediffMessage>
+</LanguageData>

@@ -15,9 +15,9 @@
 
   <Mech_Lancer.label>lancer</Mech_Lancer.label>
   <Mech_Lancer.description>A human-sized combat mechanoid with huge optical sensors on its face for aiming weapons at long range. While effective at distance, it is weaker in melee combat. Veterans of mechanoid wars know that often, the safest thing to do against a lancer is to charge.</Mech_Lancer.description>
-  <Mech_Lancer.tools.0.label>left fist</Mech_Lancer.tools.0.label>
-  <Mech_Lancer.tools.1.label>right fist</Mech_Lancer.tools.1.label>
-  <Mech_Lancer.tools.2.label>head</Mech_Lancer.tools.2.label>
+  <Mech_Lancer.tools.0.label>kepalan kiri</Mech_Lancer.tools.0.label>
+  <Mech_Lancer.tools.1.label>benar fist</Mech_Lancer.tools.1.label>
+  <Mech_Lancer.tools.2.label>kepala</Mech_Lancer.tools.2.label>
   <!-- Flesh Type: Mechanoid -->
   <Mech_Lancer_Corpse.label>lancer corpse</Mech_Lancer_Corpse.label>
   <Mech_Lancer_Corpse.description>lancer corpse</Mech_Lancer_Corpse.description>
@@ -27,9 +27,9 @@
 
   <Mech_Scyther.label>scyther</Mech_Scyther.label>
   <Mech_Scyther.description>Fast, spindly, human-sized combat mechanoids specializing in rapid approach and close-range combat. Their bodies are covered in points and blades, but their mostly use two arm blades to lop off limbs or gut their victims alive.</Mech_Scyther.description>
-  <Mech_Scyther.tools.0.label>left blade</Mech_Scyther.tools.0.label>
-  <Mech_Scyther.tools.1.label>right blade</Mech_Scyther.tools.1.label>
-  <Mech_Scyther.tools.2.label>head</Mech_Scyther.tools.2.label>
+  <Mech_Scyther.tools.0.label>bilah kiri</Mech_Scyther.tools.0.label>
+  <Mech_Scyther.tools.1.label>bilah kanan</Mech_Scyther.tools.1.label>
+  <Mech_Scyther.tools.2.label>kepala</Mech_Scyther.tools.2.label>
   <!-- Flesh Type: Mechanoid -->
   <Mech_Scyther_Corpse.label>scyther corpse</Mech_Scyther_Corpse.label>
   <Mech_Scyther_Corpse.description>scyther corpse</Mech_Scyther_Corpse.description>

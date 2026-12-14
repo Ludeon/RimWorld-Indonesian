@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <MasochistPain.stages.0.label>masochist in minor pain</MasochistPain.stages.0.label>
-  <MasochistPain.stages.0.description>Ow... Heh heh heh... I could get used to this!</MasochistPain.stages.0.description>
-  <MasochistPain.stages.1.label>masochist in serious pain</MasochistPain.stages.1.label>
-  <MasochistPain.stages.1.description>Ughhh... It hurts, but I love it! Keep it coming!</MasochistPain.stages.1.description>
-  <MasochistPain.stages.2.label>masochist in intense pain</MasochistPain.stages.2.label>
-  <MasochistPain.stages.2.description>Ouch... I think something's broken... But what an exquisite feeling!</MasochistPain.stages.2.description>
-  <MasochistPain.stages.3.label>masochist in mind-shattering pain</MasochistPain.stages.3.label>
-  <MasochistPain.stages.3.description>Ahhh... Am I in heaven?</MasochistPain.stages.3.description>
+  <MasochistPain.stages.0.label>masokis dalam kesakitan ringan</MasochistPain.stages.0.label>
+  <MasochistPain.stages.0.description>Aduh... Heh heh heh... Aku bisa terbiasa dengan ini!</MasochistPain.stages.0.description>
+  <MasochistPain.stages.1.label>masokis dalam kesakitan yang serius</MasochistPain.stages.1.label>
+  <MasochistPain.stages.1.description>Ughhh... Sakit, tapi aku menyukainya! Teruskan datang!</MasochistPain.stages.1.description>
+  <MasochistPain.stages.2.label>masokis dalam kesakitan yang hebat</MasochistPain.stages.2.label>
+  <MasochistPain.stages.2.description>Aduh... Sepertinya ada yang rusak... Tapi sungguh perasaan yang luar biasa!</MasochistPain.stages.2.description>
+  <MasochistPain.stages.3.label>masokis dalam rasa sakit yang menghancurkan pikiran</MasochistPain.stages.3.label>
+  <MasochistPain.stages.3.description>Ahhh... Apa aku di surga?</MasochistPain.stages.3.description>
 
   <ProsthophileNoProsthetic.stages.0.label>transhumanist frustrated</ProsthophileNoProsthetic.stages.0.label>
-  <ProsthophileNoProsthetic.stages.0.description>Flesh is so limiting. I wish I had some kind of artificial body part.</ProsthophileNoProsthetic.stages.0.description>
+  <ProsthophileNoProsthetic.stages.0.description>Daging sangat membatasi. Kuharap aku punya semacam bagian tubuh buatan.</ProsthophileNoProsthetic.stages.0.description>
 
   <ProsthophileHappy.stages.0.label>transhumanist pleased</ProsthophileHappy.stages.0.label>
   <ProsthophileHappy.stages.0.description>This artificial part is cool. I want more.</ProsthophileHappy.stages.0.description>
@@ -23,74 +23,74 @@
   <ProsthophileHappy.stages.3.description>Four artificial body parts and I am becoming more than human. But there's still some flesh that needs replacing.</ProsthophileHappy.stages.3.description>
   <ProsthophileHappy.stages.4.label>transhumanist overjoyed</ProsthophileHappy.stages.4.label>
   <ProsthophileHappy.stages.4.description>Five artificial body parts! How could an enhanced being like me ever feel sad?</ProsthophileHappy.stages.4.description>
-  <ProsthophileHappy.stages.5.label>machine body is complete</ProsthophileHappy.stages.5.label>
-  <ProsthophileHappy.stages.5.description>I asked for this.</ProsthophileHappy.stages.5.description>
+  <ProsthophileHappy.stages.5.label>mesin tubuh lengkap</ProsthophileHappy.stages.5.label>
+  <ProsthophileHappy.stages.5.description>Saya meminta ini.</ProsthophileHappy.stages.5.description>
 
-  <ProsthophobeUnhappy.stages.0.label>body purist squeamish</ProsthophobeUnhappy.stages.0.label>
+  <ProsthophobeUnhappy.stages.0.label>penganut kemurnian tubuh geli</ProsthophobeUnhappy.stages.0.label>
   <ProsthophobeUnhappy.stages.0.description>I hate having this unnatural thing attached to me. It feels so filthy!</ProsthophobeUnhappy.stages.0.description>
-  <ProsthophobeUnhappy.stages.1.label>body purist disgusted</ProsthophobeUnhappy.stages.1.label>
+  <ProsthophobeUnhappy.stages.1.label>penganut kemurnian tubuh jijik</ProsthophobeUnhappy.stages.1.label>
   <ProsthophobeUnhappy.stages.1.description>Two artificial parts are sullying my natural, pure body. It makes me sick to think of it.</ProsthophobeUnhappy.stages.1.description>
-  <ProsthophobeUnhappy.stages.2.label>body purist violated</ProsthophobeUnhappy.stages.2.label>
+  <ProsthophobeUnhappy.stages.2.label>penganut kemurnian tubuh dilanggar</ProsthophobeUnhappy.stages.2.label>
   <ProsthophobeUnhappy.stages.2.description>Three artificial parts violate my body's pure flesh. I shudder when I think of it... and these objects shudder with me.</ProsthophobeUnhappy.stages.2.description>
-  <ProsthophobeUnhappy.stages.3.label>body purist horrified</ProsthophobeUnhappy.stages.3.label>
+  <ProsthophobeUnhappy.stages.3.label>penganut kemurnian tubuh ngeri</ProsthophobeUnhappy.stages.3.label>
   <ProsthophobeUnhappy.stages.3.description>I have four artificial body parts; it's like I'm becoming a robot. What a horrifying sensation.</ProsthophobeUnhappy.stages.3.description>
-  <ProsthophobeUnhappy.stages.4.label>body purist nightmare</ProsthophobeUnhappy.stages.4.label>
+  <ProsthophobeUnhappy.stages.4.label>penganut kemurnian tubuh mimpi buruk</ProsthophobeUnhappy.stages.4.label>
   <ProsthophobeUnhappy.stages.4.description>Five artificial body parts... Is there anything left of me? Or am I just a robot that thinks it's human?</ProsthophobeUnhappy.stages.4.description>
-  <ProsthophobeUnhappy.stages.5.label>I have become what I hate</ProsthophobeUnhappy.stages.5.label>
-  <ProsthophobeUnhappy.stages.5.description>I asked for the exact opposite of this!</ProsthophobeUnhappy.stages.5.description>
+  <ProsthophobeUnhappy.stages.5.label>aku telah menjadi apa yang kubenci</ProsthophobeUnhappy.stages.5.label>
+  <ProsthophobeUnhappy.stages.5.description>Aku meminta yang persis kebalikan dari ini!</ProsthophobeUnhappy.stages.5.description>
 
-  <BrawlerUnhappy.stages.0.label>brawler has ranged weapon</BrawlerUnhappy.stages.0.label>
-  <BrawlerUnhappy.stages.0.description>I hate shooting from a distance. I want to get up close and personal!</BrawlerUnhappy.stages.0.description>
+  <BrawlerUnhappy.stages.0.label>petarung jarak dekat membawa senjata jarak jauh</BrawlerUnhappy.stages.0.label>
+  <BrawlerUnhappy.stages.0.description>Aku benci menembak dari jauh. Aku ingin bertarung jarak dekat!</BrawlerUnhappy.stages.0.description>
 
-  <PyromaniacHappy.stages.0.label>pyromaniac has incendiary weapon</PyromaniacHappy.stages.0.label>
+  <PyromaniacHappy.stages.0.label>piromania membawa senjata pembakar</PyromaniacHappy.stages.0.label>
   <PyromaniacHappy.stages.0.description>It makes me think of flame and fire. I'm so happy.</PyromaniacHappy.stages.0.description>
 
-  <ClothedNudist.stages.0.label>constraining clothes</ClothedNudist.stages.0.label>
-  <ClothedNudist.stages.0.description>I'm a nudist but I have to wear these clothes. It's not unbearable - but I still feel constrained and uncomfortable.</ClothedNudist.stages.0.description>
+  <ClothedNudist.stages.0.label>pakaian yang mengikat</ClothedNudist.stages.0.label>
+  <ClothedNudist.stages.0.description>Aku nudis tapi aku harus memakai pakaian ini. Ini tidak tak tertahankan - tapi aku masih merasa terkekang dan tidak nyaman.</ClothedNudist.stages.0.description>
 
-  <HappyNude.stages.0.label>happily nude</HappyNude.stages.0.label>
-  <HappyNude.stages.0.description>I'm nude and loving it! I feel so free and unconstrained and in touch with my surroundings!</HappyNude.stages.0.description>
+  <HappyNude.stages.0.label>bahagia telanjang</HappyNude.stages.0.label>
+  <HappyNude.stages.0.description>Aku telanjang dan menyukainya! Aku merasa sangat bebas dan tidak terkekang dan terhubung dengan sekitarku!</HappyNude.stages.0.description>
 
-  <NightOwlDuringTheDay.stages.0.label>night owl in daytime</NightOwlDuringTheDay.stages.0.label>
-  <NightOwlDuringTheDay.stages.0.description>I don't like working during the day.</NightOwlDuringTheDay.stages.0.description>
+  <NightOwlDuringTheDay.stages.0.label>burung hantu malam di siang hari</NightOwlDuringTheDay.stages.0.label>
+  <NightOwlDuringTheDay.stages.0.description>Aku tidak suka bekerja pada siang hari.</NightOwlDuringTheDay.stages.0.description>
 
-  <NightOwlDuringTheNight.stages.0.label>night owl at night</NightOwlDuringTheNight.stages.0.label>
-  <NightOwlDuringTheNight.stages.0.description>I feel much better at night.</NightOwlDuringTheNight.stages.0.description>
+  <NightOwlDuringTheNight.stages.0.label>burung hantu malam di malam hari</NightOwlDuringTheNight.stages.0.label>
+  <NightOwlDuringTheNight.stages.0.description>Aku merasa jauh lebih baik pada malam hari.</NightOwlDuringTheNight.stages.0.description>
 
-  <Greedy.stages.0.label>greedy for impressive bedroom</Greedy.stages.0.label>
-  <Greedy.stages.0.description>I'm greedy. I want a really impressive bedroom.</Greedy.stages.0.description>
-  <Greedy.stages.1.label>greedy for impressive bedroom</Greedy.stages.1.label>
-  <Greedy.stages.1.description>I'm greedy. My room is pathetic! I want a really impressive bedroom.</Greedy.stages.1.description>
-  <Greedy.stages.2.label>greedy for impressive bedroom</Greedy.stages.2.label>
-  <Greedy.stages.2.description>I'm greedy. My room isn't nearly good enough. I want a really impressive bedroom.</Greedy.stages.2.description>
-  <Greedy.stages.3.label>greedy for impressive bedroom</Greedy.stages.3.label>
-  <Greedy.stages.3.description>I'm greedy. My room isn't good enough. I want a really impressive bedroom.</Greedy.stages.3.description>
-  <Greedy.stages.4.label>greedy for impressive bedroom</Greedy.stages.4.label>
-  <Greedy.stages.4.description>I'm greedy. My room isn't quite good enough. I want a really impressive bedroom.</Greedy.stages.4.description>
+  <Greedy.stages.0.label>tamak akan kamar mewah</Greedy.stages.0.label>
+  <Greedy.stages.0.description>Aku tamak. Aku ingin kamar tidur yang benar-benar mewah.</Greedy.stages.0.description>
+  <Greedy.stages.1.label>tamak akan kamar mewah</Greedy.stages.1.label>
+  <Greedy.stages.1.description>Aku tamak. Kamarku menyedihkan! Aku ingin kamar tidur yang benar-benar mewah.</Greedy.stages.1.description>
+  <Greedy.stages.2.label>tamak akan kamar mewah</Greedy.stages.2.label>
+  <Greedy.stages.2.description>Aku tamak. Kamarku jauh dari cukup baik. Aku ingin kamar tidur yang benar-benar mewah.</Greedy.stages.2.description>
+  <Greedy.stages.3.label>tamak akan kamar mewah</Greedy.stages.3.label>
+  <Greedy.stages.3.description>Aku tamak. Kamarku belum cukup baik. Aku ingin kamar tidur yang benar-benar mewah.</Greedy.stages.3.description>
+  <Greedy.stages.4.label>tamak akan kamar mewah</Greedy.stages.4.label>
+  <Greedy.stages.4.description>Aku tamak. Kamarku hampir cukup baik. Aku ingin kamar tidur yang benar-benar mewah.</Greedy.stages.4.description>
 
-  <Jealous.stages.0.label>jealous of {0}'s bedroom</Jealous.stages.0.label>
-  <Jealous.stages.0.description>I need to have the best one!</Jealous.stages.0.description>
+  <Jealous.stages.0.label>cemburu pada kamar {0}</Jealous.stages.0.label>
+  <Jealous.stages.0.description>Aku harus memiliki yang terbaik!</Jealous.stages.0.description>
 
-  <Ascetic.stages.0.label>ascetic has awful bedroom</Ascetic.stages.0.label>
-  <Ascetic.stages.0.description>My bedroom is just how I want it to be. Very humble and simple.</Ascetic.stages.0.description>
-  <Ascetic.stages.1.label>ascetic has dull bedroom</Ascetic.stages.1.label>
-  <Ascetic.stages.1.description>My bedroom is just how I want it to be. Very humble and simple.</Ascetic.stages.1.description>
-  <Ascetic.stages.2.label>ascetic has mediocre bedroom</Ascetic.stages.2.label>
-  <Ascetic.stages.2.description>My bedroom is very humble and simple. I like it.</Ascetic.stages.2.description>
-  <Ascetic.stages.5.label>ascetic has impressive bedroom</Ascetic.stages.5.label>
-  <Ascetic.stages.5.description>I don't like having an impressive bedroom.</Ascetic.stages.5.description>
-  <Ascetic.stages.6.label>ascetic has impressive bedroom</Ascetic.stages.6.label>
-  <Ascetic.stages.6.description>I don't like having an impressive bedroom.</Ascetic.stages.6.description>
-  <Ascetic.stages.7.label>ascetic has impressive bedroom</Ascetic.stages.7.label>
-  <Ascetic.stages.7.description>I don't like having an impressive bedroom.</Ascetic.stages.7.description>
-  <Ascetic.stages.8.label>ascetic has impressive bedroom</Ascetic.stages.8.label>
-  <Ascetic.stages.8.description>I don't like having an impressive bedroom.</Ascetic.stages.8.description>
-  <Ascetic.stages.9.label>ascetic has impressive bedroom</Ascetic.stages.9.label>
-  <Ascetic.stages.9.description>I don't like having an impressive bedroom.</Ascetic.stages.9.description>
-  <Ascetic.stages.10.label>ascetic has impressive bedroom</Ascetic.stages.10.label>
-  <Ascetic.stages.10.description>I don't like having an impressive bedroom.</Ascetic.stages.10.description>
-  <Ascetic.stages.11.label>ascetic has impressive bedroom</Ascetic.stages.11.label>
-  <Ascetic.stages.11.description>I don't like having an impressive bedroom.</Ascetic.stages.11.description>
+  <Ascetic.stages.0.label>asketis punya kamar buruk</Ascetic.stages.0.label>
+  <Ascetic.stages.0.description>Kamar tidurku persis seperti yang kuinginkan. Sangat sederhana dan bersahaja.</Ascetic.stages.0.description>
+  <Ascetic.stages.1.label>asketis punya kamar membosankan</Ascetic.stages.1.label>
+  <Ascetic.stages.1.description>Kamar tidurku persis seperti yang kuinginkan. Sangat sederhana dan bersahaja.</Ascetic.stages.1.description>
+  <Ascetic.stages.2.label>asketis punya kamar biasa</Ascetic.stages.2.label>
+  <Ascetic.stages.2.description>Kamar tidurku sangat sederhana dan bersahaja. Aku menyukainya.</Ascetic.stages.2.description>
+  <Ascetic.stages.5.label>asketis punya kamar mewah</Ascetic.stages.5.label>
+  <Ascetic.stages.5.description>Aku tidak suka memiliki kamar tidur yang mewah.</Ascetic.stages.5.description>
+  <Ascetic.stages.6.label>petapa memiliki kamar tidur yang mengesankan</Ascetic.stages.6.label>
+  <Ascetic.stages.6.description>Saya tidak suka memiliki kamar tidur yang mengesankan.</Ascetic.stages.6.description>
+  <Ascetic.stages.7.label>petapa memiliki kamar tidur yang mengesankan</Ascetic.stages.7.label>
+  <Ascetic.stages.7.description>Saya tidak suka memiliki kamar tidur yang mengesankan.</Ascetic.stages.7.description>
+  <Ascetic.stages.8.label>petapa memiliki kamar tidur yang mengesankan</Ascetic.stages.8.label>
+  <Ascetic.stages.8.description>Saya tidak suka memiliki kamar tidur yang mengesankan.</Ascetic.stages.8.description>
+  <Ascetic.stages.9.label>petapa memiliki kamar tidur yang mengesankan</Ascetic.stages.9.label>
+  <Ascetic.stages.9.description>Saya tidak suka memiliki kamar tidur yang mengesankan.</Ascetic.stages.9.description>
+  <Ascetic.stages.10.label>petapa memiliki kamar tidur yang mengesankan</Ascetic.stages.10.label>
+  <Ascetic.stages.10.description>Saya tidak suka memiliki kamar tidur yang mengesankan.</Ascetic.stages.10.description>
+  <Ascetic.stages.11.label>petapa memiliki kamar tidur yang mengesankan</Ascetic.stages.11.label>
+  <Ascetic.stages.11.description>Saya tidak suka memiliki kamar tidur yang mengesankan.</Ascetic.stages.11.description>
 
 
 </LanguageData>

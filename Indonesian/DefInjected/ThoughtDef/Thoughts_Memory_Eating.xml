@@ -3,50 +3,50 @@
 
   <!-- Basic quality thoughts -->
 
-  <AteLavishMeal.stages.0.label>ate lavish meal</AteLavishMeal.stages.0.label>
-  <AteLavishMeal.stages.0.description>That lavish meal was amazing. It nourished my body and my soul.</AteLavishMeal.stages.0.description>
+  <AteLavishMeal.stages.0.label>makan makanan mewah</AteLavishMeal.stages.0.label>
+  <AteLavishMeal.stages.0.description>Makanan mewah itu luar biasa. Itu memuji tubuh dan jiwaku.</AteLavishMeal.stages.0.description>
 
-  <AteFineMeal.stages.0.label>ate fine meal</AteFineMeal.stages.0.label>
-  <AteFineMeal.stages.0.description>I ate a really tasty fine meal. Yum!</AteFineMeal.stages.0.description>
+  <AteFineMeal.stages.0.label>makan makanan lezat</AteFineMeal.stages.0.label>
+  <AteFineMeal.stages.0.description>Aku makan makanan lezat yang sangat enak. Nyam!</AteFineMeal.stages.0.description>
 
   <AteAwfulMeal.stages.0.label>ate awful meal</AteAwfulMeal.stages.0.label>
   <AteAwfulMeal.stages.0.description>I had to eat a disgusting, tasteless meal. I know it keeps you alive, but nobody wants to swallow that glop.</AteAwfulMeal.stages.0.description>
 
-  <AteRawFood.stages.0.label>ate raw food</AteRawFood.stages.0.label>
-  <AteRawFood.stages.0.description>I had to eat raw food. We should be cooking that kind of food before eating it. We're not animals.</AteRawFood.stages.0.description>
+  <AteRawFood.stages.0.label>makan makanan mentah</AteRawFood.stages.0.label>
+  <AteRawFood.stages.0.description>Saya harus makan makanan mentah. Kita harus memasak jenis makanan itu sebelum makannya. Kita bukan hewan.</AteRawFood.stages.0.description>
 
-  <AteKibble.stages.0.label>ate kibble</AteKibble.stages.0.label>
-  <AteKibble.stages.0.description>I had to eat animal kibble. It's like I don't get to be human any more.</AteKibble.stages.0.description>
+  <AteKibble.stages.0.label>makan kibble</AteKibble.stages.0.label>
+  <AteKibble.stages.0.description>Saya harus makan pakan hewan kibble. Seperti saya tidak dapat menjadi manusia lagi.</AteKibble.stages.0.description>
 
-  <AteCorpse.stages.0.label>ate corpse</AteCorpse.stages.0.label>
-  <AteCorpse.stages.0.description>I had to eat the flesh of a dead creature without even butchering or cooking it.</AteCorpse.stages.0.description>
+  <AteCorpse.stages.0.label>makan mayat</AteCorpse.stages.0.label>
+  <AteCorpse.stages.0.description>Saya harus makan daging makhluk mati tanpa memotong atau memasaknya.</AteCorpse.stages.0.description>
 
 
   <!-- Special nature thoughts -->
 
-  <AteHumanlikeMeatDirect.stages.0.label>raw cannibalism</AteHumanlikeMeatDirect.stages.0.label>
-  <AteHumanlikeMeatDirect.stages.0.description>I ate the meat of another human, raw, like an animal. This is a nightmare.</AteHumanlikeMeatDirect.stages.0.description>
+  <AteHumanlikeMeatDirect.stages.0.label>kanibalisme mentah</AteHumanlikeMeatDirect.stages.0.label>
+  <AteHumanlikeMeatDirect.stages.0.description>Saya makan daging manusia lain, mentah, seperti hewan. Ini adalah alam semesta.</AteHumanlikeMeatDirect.stages.0.description>
 
-  <AteHumanlikeMeatDirectCannibal.stages.0.label>raw cannibalism</AteHumanlikeMeatDirectCannibal.stages.0.label>
-  <AteHumanlikeMeatDirectCannibal.stages.0.description>I ate the meat of another human, raw, like an animal. It was so... succulent.</AteHumanlikeMeatDirectCannibal.stages.0.description>
+  <AteHumanlikeMeatDirectCannibal.stages.0.label>kanibalisme mentah</AteHumanlikeMeatDirectCannibal.stages.0.label>
+  <AteHumanlikeMeatDirectCannibal.stages.0.description>Saya makan daging manusia lain, mentah, seperti hewan. Itu sangat... segar.</AteHumanlikeMeatDirectCannibal.stages.0.description>
 
-  <AteHumanlikeMeatAsIngredient.stages.0.label>cooked cannibalism</AteHumanlikeMeatAsIngredient.stages.0.label>
-  <AteHumanlikeMeatAsIngredient.stages.0.description>I ate a meal made from the meat of another human. This is horrible.</AteHumanlikeMeatAsIngredient.stages.0.description>
+  <AteHumanlikeMeatAsIngredient.stages.0.label>kanibalisme masak</AteHumanlikeMeatAsIngredient.stages.0.label>
+  <AteHumanlikeMeatAsIngredient.stages.0.description>Saya makan hidangan yang terbuat dari daging manusia lain. Ini adalah hal yang mengerikan.</AteHumanlikeMeatAsIngredient.stages.0.description>
 
-  <AteHumanlikeMeatAsIngredientCannibal.stages.0.label>cooked cannibalism</AteHumanlikeMeatAsIngredientCannibal.stages.0.label>
-  <AteHumanlikeMeatAsIngredientCannibal.stages.0.description>I ate a meal made from the meat of another human. So pleasurable. If only I had some fava beans and a nice chianti.</AteHumanlikeMeatAsIngredientCannibal.stages.0.description>
+  <AteHumanlikeMeatAsIngredientCannibal.stages.0.label>kanibalisme masak</AteHumanlikeMeatAsIngredientCannibal.stages.0.label>
+  <AteHumanlikeMeatAsIngredientCannibal.stages.0.description>Saya makan hidangan yang terbuat dari daging manusia lain. Sangat menyenangkan. Kalau saja saya punya beberapa kacang fava dan chianti yang nikmat.</AteHumanlikeMeatAsIngredientCannibal.stages.0.description>
 
-  <AteInsectMeatDirect.stages.0.label>ate insect meat</AteInsectMeatDirect.stages.0.label>
-  <AteInsectMeatDirect.stages.0.description>I ate some gray, slimy insect meat. It was, possibly, the most disgusting thing I've ever tasted.</AteInsectMeatDirect.stages.0.description>
+  <AteInsectMeatDirect.stages.0.label>makan daging serangga</AteInsectMeatDirect.stages.0.label>
+  <AteInsectMeatDirect.stages.0.description>Saya makan daging sericoklat yang lama dan lendir. Ini mungkin hal yang paling menjerap yang pernah saya rasakan.</AteInsectMeatDirect.stages.0.description>
 
-  <AteInsectMeatAsIngredient.stages.0.label>ate cooked insect meat</AteInsectMeatAsIngredient.stages.0.label>
-  <AteInsectMeatAsIngredient.stages.0.description>I ate a meal cooked from gray, slimy insect meat. The seasoning partly covered the taste, but there were glands and fluid pockets in there that I can't identify.</AteInsectMeatAsIngredient.stages.0.description>
+  <AteInsectMeatAsIngredient.stages.0.label>makan daging serangga matang</AteInsectMeatAsIngredient.stages.0.label>
+  <AteInsectMeatAsIngredient.stages.0.description>Saya makan hidangan yang dimasak dari daging sericoklat yang lama dan lendir. Bumbu sebagian menutupi rasa, namun ada.</AteInsectMeatAsIngredient.stages.0.description>
 
 
   <!-- Rotten state thoughts -->
 
-  <AteRottenFood.stages.0.label>ate rotten food</AteRottenFood.stages.0.label>
-  <AteRottenFood.stages.0.description>I ate some disgusting, putrid food. It was melting in my mouth - but not in a good way.</AteRottenFood.stages.0.description>
+  <AteRottenFood.stages.0.label>makan makanan busuk</AteRottenFood.stages.0.label>
+  <AteRottenFood.stages.0.description>Saya makan makanan yang mengerikan dan busuk. Itu meleleh di mulutku - namun tidak dengan cara yang baik.</AteRottenFood.stages.0.description>
 
 
 </LanguageData>

@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <CookMealSimple.label>cook simple meal</CookMealSimple.label>
-  <CookMealSimple.description>Cook a straightforward meal from one ingredient.</CookMealSimple.description>
-  <CookMealSimple.jobString>Cooking simple meal.</CookMealSimple.jobString>
+  <CookMealSimple.label>cook sederhana makanan</CookMealSimple.label>
+  <CookMealSimple.description>Masak makanan sederhana dari satu bahan.</CookMealSimple.description>
+  <CookMealSimple.jobString>Cooking sederhana makanan.</CookMealSimple.jobString>
 
-  <CookMealFine.label>cook fine meal</CookMealFine.label>
-  <CookMealFine.description>Cook a somewhat complex meal from a combination of meat and plant ingredients.</CookMealFine.description>
-  <CookMealFine.jobString>Cooking fine meal.</CookMealFine.jobString>
+  <CookMealFine.label>masak hidangan lezat</CookMealFine.label>
+  <CookMealFine.description>Masak hidangan agak rumit dari kombinasi bahan daging dan tanaman.</CookMealFine.description>
+  <CookMealFine.jobString>Memasak hidangan lezat.</CookMealFine.jobString>
 
-  <CookMealLavish.label>cook lavish meal</CookMealLavish.label>
+  <CookMealLavish.label>masak hidangan mewah</CookMealLavish.label>
   <CookMealLavish.description>Cook a very complex meal from a combination of meat and plant ingredients. Much of the ingredients are wasted.</CookMealLavish.description>
-  <CookMealLavish.jobString>Cooking lavish meal.</CookMealLavish.jobString>
+  <CookMealLavish.jobString>Memasak hidangan mewah.</CookMealLavish.jobString>
 
-  <CookMealSurvival.label>cook packaged survival meal</CookMealSurvival.label>
-  <CookMealSurvival.description>Prepare a packaged survival meal from a combination of meat and plant ingredients. Much of the ingredients are wasted in the preservation process.</CookMealSurvival.description>
-  <CookMealSurvival.jobString>Cooking survival meal.</CookMealSurvival.jobString>
+  <CookMealSurvival.label>masak hidangan bertahan hidup kemasan</CookMealSurvival.label>
+  <CookMealSurvival.description>Siapkan hidangan bertahan hidup kemasan dari kombinasi bahan daging dan tanaman. Sebagian besar bahan terbuang dalam proses pengawetan.</CookMealSurvival.description>
+  <CookMealSurvival.jobString>Memasak hidangan bertahan hidup.</CookMealSurvival.jobString>
 
 
 </LanguageData>

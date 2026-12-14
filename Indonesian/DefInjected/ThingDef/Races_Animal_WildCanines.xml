@@ -4,11 +4,11 @@
   <!-- Warg -->
 
   <Warg.label>warg</Warg.label>
-  <Warg.description>Heavily-muscled wolf-like creatures with vicious unnatural claws and an absurdly powerful bite. They will only eat meat or corpses. If disturbed in the wild, they are very likely to attack.\n\nScientists say wargs are the descendants of weaponized military animals created for population suppression. The superstitious see them as the tools of an angry god.</Warg.description>
-  <Warg.tools.0.label>left claw</Warg.tools.0.label>
-  <Warg.tools.1.label>right claw</Warg.tools.1.label>
-  <Warg.tools.2.label>razorfangs</Warg.tools.2.label>
-  <Warg.tools.3.label>head</Warg.tools.3.label>
+  <Warg.description>Makhluk mirip serigala dengan otot kekar, cakar tak wajar yang ganas, dan gigitan yang luar biasa kuat. Mereka hanya memakan daging atau mayat. Jika diganggu di alam liar, mereka sangat mungkin menyerang.\n\nMenurut para ilmuwan, warg adalah keturunan hewan militer yang dipersenjatai untuk menekan populasi. Orang-orang yang percaya takhayul menganggap mereka sebagai alat dewa yang murka.</Warg.description>
+  <Warg.tools.0.label>cakar kiri</Warg.tools.0.label>
+  <Warg.tools.1.label>cakar kanan</Warg.tools.1.label>
+  <Warg.tools.2.label>taring tajam</Warg.tools.2.label>
+  <Warg.tools.3.label>kepala</Warg.tools.3.label>
   <Warg_Leather.label>warg leather</Warg_Leather.label>
   <Warg_Leather.description>warg leather</Warg_Leather.description>
   <Warg_Leather.stuffProps.stuffAdjective>warg leather</Warg_Leather.stuffProps.stuffAdjective>
@@ -20,8 +20,8 @@
 
   <!-- Wolves -->
 
-  <Wolf_Timber.label>timber wolf</Wolf_Timber.label>
-  <Wolf_Timber.description>A rugged predator long feared by many ancient Earth cultures. As pack hunters, wolves have complex social lives and are fiercely intelligent.</Wolf_Timber.description>
+  <Wolf_Timber.label>timber serigala</Wolf_Timber.label>
+  <Wolf_Timber.description>Predator tangguh yang sudah lama ditakuti oleh banyak budaya kuno Bumi. Sebagai pemburu kelompok, serigala memiliki kehidupan sosial yang kompleks dan sangat cerdas.</Wolf_Timber.description>
   <Wolf_Timber.tools.0.label>left claw</Wolf_Timber.tools.0.label>
   <Wolf_Timber.tools.1.label>right claw</Wolf_Timber.tools.1.label>
   <Wolf_Timber.tools.3.label>head</Wolf_Timber.tools.3.label>
@@ -33,8 +33,8 @@
   <Wolf_Timber_Corpse.label>timber wolf corpse</Wolf_Timber_Corpse.label>
   <Wolf_Timber_Corpse.description>timber wolf corpse</Wolf_Timber_Corpse.description>
 
-  <Wolf_Arctic.label>arctic wolf</Wolf_Arctic.label>
-  <Wolf_Arctic.description>An arctic variant of the old Earth wolf. As pack hunters, wolves have a complex social life and are fiercely intelligent.</Wolf_Arctic.description>
+  <Wolf_Arctic.label>serigala arktik</Wolf_Arctic.label>
+  <Wolf_Arctic.description>Varian arktik dari serigala Bumi kuno. Sebagai pemburu berkelompok, serigala memiliki kehidupan sosial yang rumit dan sangat cerdas.</Wolf_Arctic.description>
   <Wolf_Arctic.tools.0.label>left claw</Wolf_Arctic.tools.0.label>
   <Wolf_Arctic.tools.1.label>right claw</Wolf_Arctic.tools.1.label>
   <Wolf_Arctic.tools.3.label>head</Wolf_Arctic.tools.3.label>
@@ -48,8 +48,8 @@
 
   <!-- Fox fennec -->
 
-  <Fox_Fennec.label>fennec fox</Fox_Fennec.label>
-  <Fox_Fennec.description>A small fox originally from the northern part of Earth's Africa continent. It hunts small creatures and has very large ears for cooling itself in the heat.</Fox_Fennec.description>
+  <Fox_Fennec.label>rubah fennec</Fox_Fennec.label>
+  <Fox_Fennec.description>Rubah kecil yang berasal dari bagian utara benua Afrika di Bumi. Ia berburu makhluk kecil dan memiliki telinga sangat besar untuk mendinginkan diri di cuaca panas.</Fox_Fennec.description>
   <Fox_Fennec.tools.0.label>left claw</Fox_Fennec.tools.0.label>
   <Fox_Fennec.tools.1.label>right claw</Fox_Fennec.tools.1.label>
   <Fox_Fennec.tools.3.label>head</Fox_Fennec.tools.3.label>
@@ -64,8 +64,8 @@
 
   <!-- Fox red -->
 
-  <Fox_Red.label>red fox</Fox_Red.label>
-  <Fox_Red.description>A small solitary canine evolved for hunting small prey in temperate climates. Chicken farmers hate foxes because of their ability to destroy a whole coop in minutes.</Fox_Red.description>
+  <Fox_Red.label>rubah merah</Fox_Red.label>
+  <Fox_Red.description>Anjing liar kecil yang hidup menyendiri, berevolusi untuk berburu mangsa kecil di iklim sedang. Peternak ayam membenci rubah karena kemampuannya menghancurkan seluruh kandang dalam hitungan menit.</Fox_Red.description>
   <Fox_Red.tools.0.label>left claw</Fox_Red.tools.0.label>
   <Fox_Red.tools.1.label>right claw</Fox_Red.tools.1.label>
   <Fox_Red.tools.3.label>head</Fox_Red.tools.3.label>
@@ -79,8 +79,8 @@
 
   <!-- Fox arctic -->
 
-  <Fox_Arctic.label>arctic fox</Fox_Arctic.label>
-  <Fox_Arctic.description>A small predator adapted for cold climates. It usually hunts small game like mice and voles, sometimes burrowing through a meter of snow to reach its prey.</Fox_Arctic.description>
+  <Fox_Arctic.label>rubah arktik</Fox_Arctic.label>
+  <Fox_Arctic.description>Predator kecil yang beradaptasi dengan iklim dingin. Biasanya berburu mangsa kecil seperti tikus dan vole, kadang menggali salju setebal satu meter untuk mencapai mangsanya.</Fox_Arctic.description>
   <Fox_Arctic.tools.0.label>left claw</Fox_Arctic.tools.0.label>
   <Fox_Arctic.tools.1.label>right claw</Fox_Arctic.tools.1.label>
   <Fox_Arctic.tools.3.label>head</Fox_Arctic.tools.3.label>

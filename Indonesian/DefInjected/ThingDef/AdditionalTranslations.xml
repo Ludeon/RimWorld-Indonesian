@@ -1,0 +1,652 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ActiveDropPodMechanoid.label>kapsul jatuh</ActiveDropPodMechanoid.label>
+  <Alpaca.tools.1.labelNoLocation>kuku</Alpaca.tools.1.labelNoLocation>
+  <AncientAPC.description>Sisa pengangkut personel lapis baja kuno yang dihancurkan senjata berat. Semua komponennya yang masih berguna sudah lama dijarah atau rusak.</AncientAPC.description>
+  <AncientAPC.label>puing APC kuno</AncientAPC.label>
+  <AncientATM.description>ATM kuno. Hancur dan berkarat, kini sama sekali tak berguna.\n\nSulit diketahui bagaimana benda ini bisa berada di sini.</AncientATM.description>
+  <AncientATM.label>ATM kuno</AncientATM.label>
+  <AncientAirConditioner.description>Mesin pendingin udara kuno. Bagian dalamnya sudah lama dihancurkan, sedangkan bagian yang tak dijarah telah berkarat sejak lama.</AncientAirConditioner.description>
+  <AncientAirConditioner.label>pendingin udara kuno</AncientAirConditioner.label>
+  <AncientBarrel.description>Barel kuno yang rusak, tampaknya pernah berisi semacam limbah. Sekarang isinya hanya sisa endapan yang mengering.</AncientBarrel.description>
+  <AncientBarrel.label>barel kuno</AncientBarrel.label>
+  <AncientBasicRecharger.description>Pengisi ulang dasar kuno. Bagian-bagian berharganya hilang, dan sisanya sudah rusak hingga tak berguna.</AncientBasicRecharger.description>
+  <AncientBasicRecharger.label>pengisi ulang dasar kuno</AncientBasicRecharger.label>
+  <AncientBed.description>Kasur tua yang membusuk di atas rangka berkarat. Meskipun tidak nyaman, masih bisa digunakan, tetapi terlalu rusak untuk dipulihkan.</AncientBed.description>
+  <AncientBed.label>tempat tidur kuno</AncientBed.label>
+  <AncientCrate.description>Peti kuno yang rusak. Barang berharga yang pernah ada di dalamnya telah rusak hingga tak berguna.</AncientCrate.description>
+  <AncientCrate.label>peti kuno</AncientCrate.label>
+  <AncientCryptosleepPod.description>Kapsul sekali pakai untuk mengawetkan satu orang dalam keadaan mati suri. Berbeda dari sarkofagus tidur krio, kapsul tidur krio hanya dapat digunakan sekali.</AncientCryptosleepPod.description>
+  <AncientCryptosleepPod.label>kapsul tidur krio kuno</AncientCryptosleepPod.label>
+  <AncientDisplayBank.description>Antarmuka komputer kuno. Bagian-bagian berharganya hilang, dan sisanya sudah rusak hingga tak berguna.</AncientDisplayBank.description>
+  <AncientDisplayBank.label>deret layar kuno</AncientDisplayBank.label>
+  <AncientDropshipEngine.description>Mesin pesawat pendarat kuno. Mungkin berasal dari pengangkut pasukan militer. Bagian dalamnya yang rapuh telah berkarat hingga tak berguna, sementara komponen berharganya sudah lama dijarah.</AncientDropshipEngine.description>
+  <AncientDropshipEngine.label>mesin pesawat pendarat kuno</AncientDropshipEngine.label>
+  <AncientEquipmentBlocks.description>Kumpulan blok peralatan kuno dengan fungsi tak diketahui. Bagian berharganya hilang, dan sisanya rusak hingga tak berguna.</AncientEquipmentBlocks.description>
+  <AncientEquipmentBlocks.label>blok peralatan kuno</AncientEquipmentBlocks.label>
+  <AncientFence.description>Pagar kuno yang terbuat dari tiang beton bertulang dan panel beton.</AncientFence.description>
+  <AncientFence.label>pagar kuno</AncientFence.label>
+  <AncientFuelNode.description>Simpul bahan bakar kuno yang tidak stabil, dahulu digunakan untuk mengisi bahan bakar mesin. Karena lama tidak dirawat, kondisinya makin tidak stabil.</AncientFuelNode.description>
+  <AncientFuelNode.label>simpul bahan bakar kuno tak stabil</AncientFuelNode.label>
+  <AncientGenerator.description>Generator listrik kuno. Bagian yang bisa dipakai sudah dihancurkan atau dijarah sejak lama, dan sisanya berkarat hingga tak berguna.</AncientGenerator.description>
+  <AncientGenerator.label>generator kuno</AncientGenerator.label>
+  <AncientGiantWheel.description>Roda raksasa yang terlepas dari kendaraan besar berabad-abad lalu. Karetnya telah hancur, sedangkan logamnya bengkok dan berkarat.</AncientGiantWheel.description>
+  <AncientGiantWheel.label>roda raksasa kuno</AncientGiantWheel.label>
+  <AncientHermeticCrate.description>Peti kedap udara bertenaga mandiri untuk mengawetkan barang berharga. Isinya dapat bertahan lama di dalam peti ini.</AncientHermeticCrate.description>
+  <AncientHermeticCrate.label>peti kedap udara</AncientHermeticCrate.label>
+  <AncientHydrant.description>Hidran kuno. Sangat berkarat dan sama sekali tak berguna.\n\nSulit diketahui bagaimana benda ini bisa berada di sini.</AncientHydrant.description>
+  <AncientHydrant.label>hidran kuno</AncientHydrant.label>
+  <AncientJetEngine.description>Mesin jet kuno, mungkin terlepas dari pesawat besar. Bagian dalamnya yang rapuh telah berkarat hingga tak berguna, sementara komponen berharganya sudah lama dijarah.</AncientJetEngine.description>
+  <AncientJetEngine.label>mesin jet kuno</AncientJetEngine.label>
+  <AncientKitchenSink.description>Wastafel dapur kuno yang terbuat dari semacam lembaran serat non-logam. Kondisinya sangat rusak dan tidak ada yang bisa diselamatkan darinya.\n\nBagaimana benda ini sampai di sini pastilah kisah panjang.</AncientKitchenSink.description>
+  <AncientKitchenSink.label>wastafel dapur kuno</AncientKitchenSink.label>
+  <AncientLamp.description>Lampu kuno bertenaga mandiri. Persediaan kekuatan internalnya sudah sangat terkuras, namun masih memancarkan cahaya lemah.</AncientLamp.description>
+  <AncientLamp.label>kuno lamp</AncientLamp.label>
+  <AncientLargeContainer.description>Kontainer kargo dari kendaraan pengangkut barang kuno. Sudah lama rusak hingga tak berguna.</AncientLargeContainer.description>
+  <AncientLargeContainer.label>kontainer kuno</AncientLargeContainer.label>
+  <AncientLargeCrate.description>Peti besar yang ditinggalkan berabad-abad lalu. Terlalu berkarat untuk digunakan menyimpan apa pun.</AncientLargeCrate.description>
+  <AncientLargeCrate.label>peti besar kuno</AncientLargeCrate.label>
+  <AncientLargeMechGestator.description>Gestator mekanoid besar kuno. Bagian berharganya hilang, dan sisanya rusak hingga tak berguna.</AncientLargeMechGestator.description>
+  <AncientLargeMechGestator.label>gestator mekanoid besar kuno</AncientLargeMechGestator.label>
+  <AncientLargeRustedEngineBlock.description>Blok mesin kuno berukuran besar dari kendaraan raksasa atau sumber daya. Berkarat hingga tembus dan seluruh komponen bergunanya sudah hilang. Tak ada perbaikan yang bisa menyelamatkannya.</AncientLargeRustedEngineBlock.description>
+  <AncientLargeRustedEngineBlock.label>blok mesin makro kuno</AncientLargeRustedEngineBlock.label>
+  <AncientLockerBank.description>Deretan loker berkarat kuno. Semua loker telah dibongkar paksa dan tidak ada barang berharga yang tersisa.</AncientLockerBank.description>
+  <AncientLockerBank.label>deretan loker kuno</AncientLockerBank.label>
+  <AncientLongCrate.description>Peti panjang kosong yang ditinggalkan berabad-abad lalu. Terlalu berkarat untuk digunakan menyimpan apa pun.</AncientLongCrate.description>
+  <AncientLongCrate.label>peti panjang kuno</AncientLongCrate.label>
+  <AncientMachine.description>Selubung mesin kuno besar yang dipenuhi mesin tak dikenal. Bagian berharganya hilang, dan sisanya rusak hingga tak berguna.</AncientMachine.description>
+  <AncientMachine.label>mesin kuno</AncientMachine.label>
+  <AncientMechDropBeacon.description>Cangkang rusak dari suar penjatuhan mekanoid. Komponen bergunanya hilang dan cangkangnya rusak setelah bertahun-tahun.</AncientMechDropBeacon.description>
+  <AncientMechDropBeacon.label>suar penjatuhan mekanoid kuno</AncientMechDropBeacon.label>
+  <AncientMechGestator.description>Gestator mekanoid kuno. Bagian berharganya hilang, dan sisanya rusak hingga tak berguna.</AncientMechGestator.description>
+  <AncientMechGestator.label>gestator mekanoid kuno</AncientMechGestator.label>
+  <AncientMechGestatorTank.comps.0.triggeredMessage>{0_labelShort} telah muncul dari tong mech.</AncientMechGestatorTank.comps.0.triggeredMessage>
+  <AncientMechGestatorTank.description>Perangkat kuno yang mampu membentuk mekanoid baru, dan menopang mekanoid terluka selama mereka pulih.</AncientMechGestatorTank.description>
+  <AncientMechGestatorTank.label>tong mekanoid kuno</AncientMechGestatorTank.label>
+  <AncientMegaCannonBarrel.description>Laras meriam jarak jauh untuk artileri atau penggunaan antikapal. Saat masih baru, daya hancurnya pasti sangat menakutkan. Kini sudah tak bisa diperbaiki dan semua komponennya yang berguna telah dijarah.</AncientMegaCannonBarrel.description>
+  <AncientMegaCannonBarrel.label>laras meriam raksasa kuno</AncientMegaCannonBarrel.label>
+  <AncientMegaCannonTripod.description>Landasan pemasangan yang dahulu menopang suatu jenis meriam. Sudah rusak selama bertahun-tahun dan semua komponennya yang berguna telah lama dijarah.</AncientMegaCannonTripod.description>
+  <AncientMegaCannonTripod.label>landasan meriam raksasa kuno</AncientMegaCannonTripod.label>
+  <AncientMicrowave.description>Perangkat kuno untuk memanaskan makanan. Hancur dan berkarat, sekarang sama sekali tidak berguna.\n\nSulit ditebak bagaimana benda ini sampai di sini.</AncientMicrowave.description>
+  <AncientMicrowave.label>microwave kuno</AncientMicrowave.label>
+  <AncientMilitaryCrate.description>Peti kuno yang tampak militer. Sudah lama rusak dan barang berharga yang pernah ada di dalamnya telah dijarah.</AncientMilitaryCrate.description>
+  <AncientMilitaryCrate.label>peti militer kuno</AncientMilitaryCrate.label>
+  <AncientMiniWarwalkerRemains.description>Sisa-sisa warsprinter skala kecil kuno yang hancur. Bagian yang tidak rusak saat benda ini dihancurkan sudah lama dijarah.</AncientMiniWarwalkerRemains.description>
+  <AncientMiniWarwalkerRemains.label>sisa warsprinter kuno</AncientMiniWarwalkerRemains.label>
+  <AncientOperatingTable.description>Meja yang pernah digunakan untuk operasi bedah. Sudah lama rusak hingga tak berguna.</AncientOperatingTable.description>
+  <AncientOperatingTable.label>meja operasi kuno</AncientOperatingTable.label>
+  <AncientOven.description>Oven kuno. Hancur dan berkarat, sekarang sama sekali tidak berguna.\n\nSulit ditebak bagaimana benda ini sampai di sini.</AncientOven.description>
+  <AncientOven.label>oven kuno</AncientOven.label>
+  <AncientPipelineSection.description>Bagian dari jaringan pipa kuno yang dahulu mengalirkan cairan berharga dalam jarak jauh. Kini telah dijarah dan rusak hingga tak berguna.</AncientPipelineSection.description>
+  <AncientPipelineSection.label>bagian pipa kuno</AncientPipelineSection.label>
+  <AncientPipes.description>Sekumpulan pipa tua berkarat. Sulit diketahui bagaimana benda-benda ini bisa sampai di sini.</AncientPipes.description>
+  <AncientPipes.label>pipa-pipa kuno</AncientPipes.label>
+  <AncientPodCar.description>Mobil kapsul kuno yang dahulu mampu terbang otomatis. Komponen berharganya sudah lama dijarah dan sisanya rusak parah.</AncientPodCar.description>
+  <AncientPodCar.label>mobil kapsul kuno</AncientPodCar.label>
+  <AncientPostbox.description>Kotak pos kuno yang hancur hingga tak berguna. Tampaknya benda ini dipindahkan ke sini sejak lama tanpa alasan yang diketahui.</AncientPostbox.description>
+  <AncientPostbox.label>kotak pos kuno</AncientPostbox.label>
+  <AncientRazorWire.description>Sepotong kawat silet kuno. Sudah rusak selama bertahun-tahun dan tak lagi berbahaya.</AncientRazorWire.description>
+  <AncientRazorWire.label>kawat silet kuno</AncientRazorWire.label>
+  <AncientRefrigerator.description>Kulkas kuno. Bagian-bagian menariknya sudah diambil sejak lama.</AncientRefrigerator.description>
+  <AncientRefrigerator.label>kulkas kuno</AncientRefrigerator.label>
+  <AncientRustedCar.description>Mobil kuno yang rusak. Semua yang belum hancur karena karat sudah lama dijarah.</AncientRustedCar.description>
+  <AncientRustedCar.label>mobil kuno</AncientRustedCar.label>
+  <AncientRustedCarFrame.description>Rangka mobil kuno yang berkarat. Bodi mobilnya sudah lama hancur sepenuhnya.</AncientRustedCarFrame.description>
+  <AncientRustedCarFrame.label>rangka mobil kuno</AncientRustedCarFrame.label>
+  <AncientRustedDropship.description>Sisa-sisa pesawat pendarat kuno. Komponen berharganya sudah lama dijarah dan sisanya rusak hingga tak berguna.</AncientRustedDropship.description>
+  <AncientRustedDropship.label>pesawat pendarat kuno</AncientRustedDropship.label>
+  <AncientRustedEngineBlock.description>Blok mesin kuno yang berkarat hingga tembus. Tak ada perbaikan yang bisa menyelamatkannya.</AncientRustedEngineBlock.description>
+  <AncientRustedEngineBlock.label>blok mesin kuno</AncientRustedEngineBlock.label>
+  <AncientRustedJeep.description>Pengangkut pasukan kuno yang rusak. Semua yang belum hancur karena karat sudah lama dijarah.</AncientRustedJeep.description>
+  <AncientRustedJeep.label>pengangkut pasukan kuno</AncientRustedJeep.label>
+  <AncientRustedTruck.description>Truk kuno yang rusak. Semua bagian bergunanya telah berkarat atau lama dijarah.</AncientRustedTruck.description>
+  <AncientRustedTruck.label>truk kuno</AncientRustedTruck.label>
+  <AncientSecurityTurret.description>Turret keamanan kuno yang rusak. Bagian berharganya telah dijarah atau dihancurkan.</AncientSecurityTurret.description>
+  <AncientSecurityTurret.label>turret keamanan kuno</AncientSecurityTurret.label>
+  <AncientShipBeacon.description>Suar navigasi kapal kuno yang rusak. Semua komponennya yang berguna sudah lama dijarah.</AncientShipBeacon.description>
+  <AncientShipBeacon.label>suar navigasi kuno</AncientShipBeacon.label>
+  <AncientShoppingCart.description>Troli belanja kuno yang berkarat. Entah bagaimana benda ini bisa berada di sini masih menjadi misteri, tetapi kisahnya panjang dan mungkin cukup menyedihkan.</AncientShoppingCart.description>
+  <AncientShoppingCart.label>troli belanja kuno</AncientShoppingCart.label>
+  <AncientSmallCrate.description>Peti kecil kosong yang ditinggalkan berabad-abad lalu. Terlalu berkarat untuk digunakan menyimpan apa pun.</AncientSmallCrate.description>
+  <AncientSmallCrate.label>peti kecil kuno</AncientSmallCrate.label>
+  <AncientSpacerCrate.description>Peti kuno yang rusak. Barang berharga yang pernah ada di dalamnya telah diambil sejak lama.</AncientSpacerCrate.description>
+  <AncientSpacerCrate.label>peti spacer kuno</AncientSpacerCrate.label>
+  <AncientStandardRecharger.description>Pengisi ulang standar kuno. Bagian berharganya hilang, dan sisanya rusak hingga tak berguna.</AncientStandardRecharger.description>
+  <AncientStandardRecharger.label>pengisi ulang standar kuno</AncientStandardRecharger.label>
+  <AncientStorageCylinder.description>Perangkat kuno yang tampaknya pernah menyimpan semacam cairan. Bagian berharganya hilang, dan sisanya rusak hingga tak berguna.</AncientStorageCylinder.description>
+  <AncientStorageCylinder.label>silinder penyimpanan kuno</AncientStorageCylinder.label>
+  <AncientStove.description>Kompor tua. Hancur dan berkarat, sekarang sama sekali tidak berguna.</AncientStove.description>
+  <AncientStove.label>kompor kuno</AncientStove.label>
+  <AncientSystemRack.description>Unit rak kuno yang penuh perangkat tak dikenal. Bagian berharganya hilang, dan sisanya rusak hingga tak berguna.</AncientSystemRack.description>
+  <AncientSystemRack.label>rak sistem kuno</AncientSystemRack.label>
+  <AncientTank.description>Sisa-sisa tank kuno yang dihancurkan senjata berat. Semua komponennya yang berguna sudah lama dijarah atau rusak.</AncientTank.description>
+  <AncientTank.label>puing tank kuno</AncientTank.label>
+  <AncientTankTrap.description>Benteng pertahanan untuk menghentikan kendaraan. Sudah rusak selama bertahun-tahun.</AncientTankTrap.description>
+  <AncientTankTrap.label>penghalang tank kuno</AncientTankTrap.label>
+  <AncientToilet.description>Toilet kuno. Telah lama dihancurkan dan kini sama sekali tak berguna.</AncientToilet.description>
+  <AncientToilet.label>toilet kuno</AncientToilet.label>
+  <AncientVendingMachine.description>Mesin penjual otomatis kuno. Dihancurkan berabad-abad lalu dan para penjarah dari berbagai generasi telah mengambil setiap bagian yang mungkin berguna. Misteri bagaimana benda ini bisa sampai di sini.</AncientVendingMachine.description>
+  <AncientVendingMachine.label>mesin penjual otomatis kuno</AncientVendingMachine.label>
+  <AncientWarspiderRemains.description>Sisa-sisa warspider skala menengah kuno yang rusak. Benda ini sudah berkali-kali dijarah dan tak ada lagi barang berharga yang tersisa.</AncientWarspiderRemains.description>
+  <AncientWarspiderRemains.label>sisa warspider kuno</AncientWarspiderRemains.label>
+  <AncientWarwalkerClaw.description>Cakar penyerang dari warwalker skala menengah kuno. Senjata ini dirancang khusus untuk merobek zirah plasteel tebal dari jarak dekat. Komponen berharganya sudah lama dijarah.</AncientWarwalkerClaw.description>
+  <AncientWarwalkerClaw.label>cakar warwalker kuno</AncientWarwalkerClaw.label>
+  <AncientWarwalkerFoot.description>Kaki raksasa dari warwalker kuno. Tampaknya terlepas dari pemiliknya akibat senjata berat. Semua komponennya yang berguna sudah lama dijarah atau rusak.</AncientWarwalkerFoot.description>
+  <AncientWarwalkerFoot.label>kaki warwalker kuno</AncientWarwalkerFoot.label>
+  <AncientWarwalkerLeg.description>Kaki warwalker skala menengah yang hancur dan telah tergeletak di sini sejak lama. Para penjarah telah mengambil hampir semuanya dan tak ada komponen berharga yang tersisa.</AncientWarwalkerLeg.description>
+  <AncientWarwalkerLeg.label>tungkai warwalker kuno</AncientWarwalkerLeg.label>
+  <AncientWarwalkerShell.description>Sebagian besar cangkang berzirah warwalker. Tampaknya cangkang ini tercabik oleh sistem persenjataan raksasa. Semua bagian berharganya dijarah dan sisanya rusak parah.</AncientWarwalkerShell.description>
+  <AncientWarwalkerShell.label>cangkang warwalker kuno</AncientWarwalkerShell.label>
+  <AncientWarwalkerTorso.description>Torso warwalker skala menengah yang jatuh di sini pada zaman kuno. Bagian-bagian berharganya sudah lama dijarah.</AncientWarwalkerTorso.description>
+  <AncientWarwalkerTorso.label>torso warwalker kuno</AncientWarwalkerTorso.label>
+  <AncientWashingMachine.description>Mesin kuno untuk mencuci kain. Hancur dan berkarat, kini sama sekali tak berguna.\n\nSulit diketahui bagaimana benda ini bisa berada di sini.</AncientWashingMachine.description>
+  <AncientWashingMachine.label>mesin cuci kuno</AncientWashingMachine.label>
+  <AncientWheel.description>Roda kuno dari suatu jenis kendaraan. Karetnya telah rusak, sedangkan logamnya bengkok dan berkarat.</AncientWheel.description>
+  <AncientWheel.label>roda kuno</AncientWheel.label>
+  <AnimalFlap.description>Pintu dengan lembaran kain atau kulit tebal yang saling menutupi. Hewan dapat melewatinya sementara suhu tetap terjaga. Pintu tirai hewan biasa digunakan sebagai pintu kandang agar hewan yang dikurung memiliki tempat berlindung untuk tidur.</AnimalFlap.description>
+  <AnimalFlap.label>pintu tirai hewan</AnimalFlap.label>
+  <Apparel_ArmorHelmetRecon.description>Helm bertenaga canggih dengan komputer status bawaan dan pelat plasteel-sulit pelindung.\n\nArmor ini ringan dan nyaman.</Apparel_ArmorHelmetRecon.description>
+  <Apparel_ArmorHelmetRecon.label>helm recon</Apparel_ArmorHelmetRecon.label>
+  <Apparel_ArmorRecon.description>Zirah ringan berbantuan tenaga yang dirancang agar pemakainya dapat bergerak cepat. Lempeng ringan dari anyaman plasteel menahan serangan tanpa menghambat gerakan. Alat bantu neuromimetik di bagian bawah tubuh memungkinkan manusia mengenakan zirah ini sambil tetap bergerak dengan mudah.\\n\\nZirah semacam ini sering digunakan pasukan pengintai imperium dan kepolisian dunia gemerlap.</Apparel_ArmorRecon.description>
+  <Apparel_ArmorRecon.label>zirah pengintai</Apparel_ArmorRecon.label>
+  <Apparel_Cape.description>Jubah bahu panjang dengan desain elegan. Kainnya menjuntai menutupi satu sisi tubuh.</Apparel_Cape.description>
+  <Apparel_Cape.label>jubah bahu</Apparel_Cape.label>
+  <Apparel_ClothMask.description>Sepotong kain yang menutupi mulut dan hidung pemakainya dengan beberapa lapis tekstil. Masker ini sangat efektif mengurangi efek racun lingkungan.</Apparel_ClothMask.description>
+  <Apparel_ClothMask.label>masker wajah</Apparel_ClothMask.label>
+  <Apparel_FirefoampopPack.comps.CompApparelReloadable.chargeNoun>pop busa api</Apparel_FirefoampopPack.comps.CompApparelReloadable.chargeNoun>
+  <Apparel_FirefoampopPack.comps.CompApparelReloadable.cooldownGerund>pada waktu cooldown</Apparel_FirefoampopPack.comps.CompApparelReloadable.cooldownGerund>
+  <Apparel_FirefoampopPack.description>Paket perlengkapan untuk pemadam kebakaran. Saat diaktifkan, paket ini menyemburkan busa pemadam api yang menyelimuti area luas di sekitar pemakainya.</Apparel_FirefoampopPack.description>
+  <Apparel_FirefoampopPack.label>paket busa pemadam</Apparel_FirefoampopPack.label>
+  <Apparel_FirefoampopPack.verbs.0.label>semburkan busa pemadam</Apparel_FirefoampopPack.verbs.0.label>
+  <Apparel_HatHood.description>Topi hujan yang dibungkus yang menutupi kepala dan telinga.</Apparel_HatHood.description>
+  <Apparel_HatHood.label>tudung</Apparel_HatHood.label>
+  <Apparel_PsychicInsanityLance.comps.CompApparelReloadable.chargeNoun>mengenakan biaya</Apparel_PsychicInsanityLance.comps.CompApparelReloadable.chargeNoun>
+  <Apparel_PsychicInsanityLance.comps.CompApparelReloadable.cooldownGerund>pada waktu cooldown</Apparel_PsychicInsanityLance.comps.CompApparelReloadable.cooldownGerund>
+  <Apparel_PsychicInsanityLance.description>Pemancar psikis dengan penggunaan terbatas. Alat ini membanjiri pikiran sasaran dengan distorsi persepsi yang mengerikan hingga membuatnya mengamuk. Ada risiko kerusakan otak. Jangkauannya jauh, tetapi membutuhkan garis pandang.</Apparel_PsychicInsanityLance.description>
+  <Apparel_PsychicInsanityLance.label>tombak kegilaan psikis</Apparel_PsychicInsanityLance.label>
+  <Apparel_PsychicInsanityLance.verbs.0.invalidTargetPawn>kebal terhadap kegilaan psikis</Apparel_PsychicInsanityLance.verbs.0.invalidTargetPawn>
+  <Apparel_PsychicInsanityLance.verbs.0.label>tombak kegilaan psikis</Apparel_PsychicInsanityLance.verbs.0.label>
+  <Apparel_PsychicShockLance.comps.CompApparelReloadable.chargeNoun>mengenakan biaya</Apparel_PsychicShockLance.comps.CompApparelReloadable.chargeNoun>
+  <Apparel_PsychicShockLance.comps.CompApparelReloadable.cooldownGerund>pada waktu cooldown</Apparel_PsychicShockLance.comps.CompApparelReloadable.cooldownGerund>
+  <Apparel_PsychicShockLance.description>Pemancar psikis dengan penggunaan terbatas. Alat ini menyetrum pikiran sasaran dengan gambaran kacau, menghalangi persepsi yang koheren dan membuatnya mengalami syok psikis. Ada risiko kerusakan otak. Jangkauannya jauh, tetapi membutuhkan garis pandang.</Apparel_PsychicShockLance.description>
+  <Apparel_PsychicShockLance.label>tombak syok psikis</Apparel_PsychicShockLance.label>
+  <Apparel_PsychicShockLance.verbs.0.invalidTargetPawn>kebal terhadap syok psikis</Apparel_PsychicShockLance.verbs.0.invalidTargetPawn>
+  <Apparel_PsychicShockLance.verbs.0.label>tombak syok psikis</Apparel_PsychicShockLance.verbs.0.label>
+  <Apparel_Robe.description>Jubah panjang menjuntai tanpa tudung.</Apparel_Robe.description>
+  <Apparel_Robe.label>jubah</Apparel_Robe.label>
+  <Apparel_SmokepopBelt.comps.CompApparelReloadable.chargeNoun>asap</Apparel_SmokepopBelt.comps.CompApparelReloadable.chargeNoun>
+  <Apparel_SmokepopBelt.comps.CompApparelReloadable.cooldownGerund>pada waktu cooldown</Apparel_SmokepopBelt.comps.CompApparelReloadable.cooldownGerund>
+  <Apparel_SmokepopBelt.verbs.0.label>semburkan asap</Apparel_SmokepopBelt.verbs.0.label>
+  <Artillery_AutoMortar.label>mortir otomatis</Artillery_AutoMortar.label>
+  <Artillery_AutoMortar.verbs.Verb_Shoot.label>mortir otomatis</Artillery_AutoMortar.verbs.Verb_Shoot.label>
+  <Artillery_Mortar.verbs.Verb_Shoot.label>mortir</Artillery_Mortar.verbs.Verb_Shoot.label>
+  <Barricade.description>Barikade setinggi pinggulan untuk digunakan sebagai penutup dari tembakan masuk. Barikade jelek, tetapi menyediakan perlindungan.</Barricade.description>
+  <Barricade.label>barikade</Barricade.label>
+  <Bear_Grizzly.race.meatLabel>beruang meat</Bear_Grizzly.race.meatLabel>
+  <Bear_Grizzly.tools.0.labelNoLocation>claw</Bear_Grizzly.tools.0.labelNoLocation>
+  <Bear_Grizzly.tools.1.labelNoLocation>claw</Bear_Grizzly.tools.1.labelNoLocation>
+  <Bear_Polar.tools.0.labelNoLocation>cakar</Bear_Polar.tools.0.labelNoLocation>
+  <Bear_Polar.tools.1.labelNoLocation>cakar</Bear_Polar.tools.1.labelNoLocation>
+  <BionicJaw.description>Pengganti rahang buatan. Terbuat dari tulang biosintetis, dengan pengganti gigi plasteel dan serangkaian servomotor mini untuk rentang gerak penuh.</BionicJaw.description>
+  <BionicJaw.label>rahang bionik</BionicJaw.label>
+  <BionicTongue.description>Pengganti lidah buatan. Terbuat dari serat halus sintetis dan terhubung melalui antarmuka neurogel, lidah ini mampu menyamai lidah alami dalam berbicara, makan, dan merasakan.</BionicTongue.description>
+  <BionicTongue.label>lidah bionik</BionicTongue.label>
+  <Bison.description>Mamalia besar pemakan tumbuhan yang hidup di alam liar sabana. Bison jinak cukup tenang, tetapi saat mengamuk mereka cepat dan berbahaya.</Bison.description>
+  <Bison.tools.0.label>kepala</Bison.tools.0.label>
+  <Bison.tools.1.label>kuku kiri</Bison.tools.1.label>
+  <Bison.tools.1.labelNoLocation>kuku</Bison.tools.1.labelNoLocation>
+  <Bison.tools.2.label>kuku kanan</Bison.tools.2.label>
+  <Bison.tools.2.labelNoLocation>kuku</Bison.tools.2.labelNoLocation>
+  <Bookcase.description>Rak buku lebar untuk menyimpan dan memajang hingga sepuluh buku. Buku di sini dapat membantu pekerjaan akademis di sekitarnya dan menambah keindahan rak secara pasif. Buku yang disimpan tidak akan rusak.</Bookcase.description>
+  <Bookcase.label>rak buku</Bookcase.label>
+  <BookcaseSmall.description>Rak buku sempit untuk menyimpan dan memajang hingga lima buku. Buku di sini dapat membantu pekerjaan akademis di sekitarnya dan menambah keindahan rak secara pasif. Buku yang disimpan tidak akan rusak.</BookcaseSmall.description>
+  <BookcaseSmall.label>rak buku kecil</BookcaseSmall.label>
+  <Boomalope.tools.1.labelNoLocation>kuku</Boomalope.tools.1.labelNoLocation>
+  <Boomalope.tools.2.labelNoLocation>kuku</Boomalope.tools.2.labelNoLocation>
+  <Boomrat.tools.0.labelNoLocation>cakar</Boomrat.tools.0.labelNoLocation>
+  <Boomrat.tools.1.labelNoLocation>cakar</Boomrat.tools.1.labelNoLocation>
+  <Bow_Great.verbs.Verb_Shoot.label>busur besar</Bow_Great.verbs.Verb_Shoot.label>
+  <Bow_Recurve.verbs.Verb_Shoot.label>busur berulang</Bow_Recurve.verbs.Verb_Shoot.label>
+  <Bow_Short.verbs.Verb_Shoot.label>busur pendek</Bow_Short.verbs.Verb_Shoot.label>
+  <Bullet_EMPLauncher.label>peluru peluncur EMP</Bullet_EMPLauncher.label>
+  <Bullet_MiniSlug.label>proyektil mini</Bullet_MiniSlug.label>
+  <Bullet_NeedleGun.label>tembakan jarum</Bullet_NeedleGun.label>
+  <Bullet_Shell_Smoke.label>granat asap</Bullet_Shell_Smoke.label>
+  <Bullet_SmokeLauncher.label>peluru peluncur asap</Bullet_SmokeLauncher.label>
+  <Bullet_ThumpCannon.label>bom kejut</Bullet_ThumpCannon.label>
+  <BurningPowerCell.description>Unit pembangkit daya mekanoid yang rusak. Selnya menjadi tidak stabil setelah mekanoid mati dan akan terbakar habis dalam hitungan detik. Jika rusak parah, sel ini akan meledak.</BurningPowerCell.description>
+  <BurningPowerCell.label>sel daya yang terbakar</BurningPowerCell.label>
+  <Capybara.tools.0.labelNoLocation>cakar</Capybara.tools.0.labelNoLocation>
+  <Capybara.tools.1.labelNoLocation>cakar</Capybara.tools.1.labelNoLocation>
+  <Caribou.tools.0.labelNoLocation>kuku</Caribou.tools.0.labelNoLocation>
+  <Caribou.tools.1.labelNoLocation>kuku</Caribou.tools.1.labelNoLocation>
+  <Cat.tools.0.labelNoLocation>cakar</Cat.tools.0.labelNoLocation>
+  <Cat.tools.1.labelNoLocation>cakar</Cat.tools.1.labelNoLocation>
+  <CaveExit.description>Tali ini terhubung ke permukaan di atas.</CaveExit.description>
+  <CaveExit.label>pintu keluar gua</CaveExit.label>
+  <Chinchilla.tools.0.labelNoLocation>cakar</Chinchilla.tools.0.labelNoLocation>
+  <Chinchilla.tools.1.labelNoLocation>cakar</Chinchilla.tools.1.labelNoLocation>
+  <ChoppedStump.description>Tonggak yang ditinggalkan setelah pohon ditebang. Tonggak dapat diekstrak tetapi menghasilkan kayu yang bisa digunakan sangat sedikit. Jika dibiarkan di luar, tonggak akan rusak seiring waktu.</ChoppedStump.description>
+  <ChoppedStump.label>tonggak yang ditebang</ChoppedStump.label>
+  <ChunkMechanoidSlag.description>Sisa-sisa mekanoid yang hancur. Dalam bentuknya sekarang benda ini tak berguna, tetapi dapat dilebur untuk mendapatkan baja.</ChunkMechanoidSlag.description>
+  <ChunkMechanoidSlag.label>gumpalan terak mekanoid</ChunkMechanoidSlag.label>
+  <CocoonMegascarab.description>Kokon stasi yang berisi megascarab.\n\nKetika kondisi tidak layak huni, serangga kadang-kadang membentuk kokon stasi dan menggali ke bawah tanah. Kokon ini menjaga serangga aman dari api, suhu ekstrim, dan ancaman lainnya selama tahun-tahun.\n\nPolutan dapat merangsang kokon dan menyebabkan mereka muncul kembali, dan polutan yang kuat dapat menarik kokon dari jarak jauh.\n\nKokon tidak melakukan apa-apa jika tidak diacau. Jika kokon diacau atau dihancurkan, serangga di dalamnya akan terbangun dan menyerang, memicu kokon terdekat dalam proses.</CocoonMegascarab.description>
+  <CocoonMegascarab.label>kokon megascarab</CocoonMegascarab.label>
+  <CocoonMegaspider.description>Kokon stasi yang berisi megaspider.\n\nKetika kondisi tidak layak huni, serangga kadang-kadang membentuk kokon stasi dan menggali ke bawah tanah. Kokon ini menjaga serangga aman dari api, suhu ekstrim, dan ancaman lainnya selama tahun-tahun.\n\nPolutan dapat merangsang kokon dan menyebabkan mereka muncul kembali, dan polutan yang kuat dapat menarik kokon dari jarak jauh.\n\nKokon tidak melakukan apa-apa jika tidak diacau. Jika kokon diacau atau dihancurkan, serangga di dalamnya akan terbangun dan menyerang, memicu kokon terdekat dalam proses.</CocoonMegaspider.description>
+  <CocoonMegaspider.label>kokon megaspider</CocoonMegaspider.label>
+  <CocoonSpelopede.description>Kokon stasi yang berisi spelopede.\n\nKetika kondisi tidak layak huni, serangga kadang-kadang membentuk kokon stasi dan menggali ke bawah tanah. Kokon ini menjaga serangga aman dari api, suhu ekstrim, dan ancaman lainnya selama tahun-tahun.\n\nPolutan dapat merangsang kokon dan menyebabkan mereka muncul kembali, dan polutan yang kuat dapat menarik kokon dari jarak jauh.\n\nKokon tidak melakukan apa-apa jika tidak diacau. Jika kokon diacau atau dihancurkan, serangga di dalamnya akan terbangun dan menyerang, memicu kokon terdekat dalam proses.</CocoonSpelopede.description>
+  <CocoonSpelopede.label>kokon spelopede</CocoonSpelopede.label>
+  <Column.description>Pilar yang mampu menopang atap. Tidak menghalangi pandangan atau pergerakan dan terlihat cukup indah.</Column.description>
+  <Column.label>pilar</Column.label>
+  <CommsConsole.comps.3.useLabel>Panggil ancaman Diabolus</CommsConsole.comps.3.useLabel>
+  <Couch.description>Kursi lebar untuk dua orang dengan bantalan yang sangat nyaman. Cocok untuk ruang rekreasi mewah atau sudut baca yang hangat.</Couch.description>
+  <Couch.label>sofa</Couch.label>
+  <Cougar.tools.0.labelNoLocation>claw</Cougar.tools.0.labelNoLocation>
+  <Cougar.tools.1.labelNoLocation>claw</Cougar.tools.1.labelNoLocation>
+  <Cow.race.meatLabel>daging sapi</Cow.race.meatLabel>
+  <Cow.tools.2.labelNoLocation>kuku</Cow.tools.2.labelNoLocation>
+  <Cow.tools.3.labelNoLocation>kuku</Cow.tools.3.labelNoLocation>
+  <CracksShieldBreak.label>partikel</CracksShieldBreak.label>
+  <CraterLarge.description>Cekungan kecil yang terbentuk akibat benturan kuat atau ledakan.</CraterLarge.description>
+  <CraterLarge.label>kawah</CraterLarge.label>
+  <CraterMedium.description>Cekungan kecil yang terbentuk akibat benturan kuat atau ledakan.</CraterMedium.description>
+  <CraterMedium.label>kawah</CraterMedium.label>
+  <CraterSmall.description>Cekungan kecil yang terbentuk akibat benturan kuat atau ledakan.</CraterSmall.description>
+  <CraterSmall.label>kawah</CraterSmall.label>
+  <DeathAcidifier.description>Implan dada untuk mencegah musuh menggunakan perlengkapan yang dirampas. Saat pemakainya mati, implan ini melepaskan bahan kimia kuat yang melarutkan perlengkapan yang bersentuhan dengan tubuh pemakainya. Implan ini tidak melukai orang lain.</DeathAcidifier.description>
+  <DeathAcidifier.label>penghancur asam kematian</DeathAcidifier.label>
+  <Deer.race.meatLabel>daging rusa</Deer.race.meatLabel>
+  <Deer.tools.0.labelNoLocation>kuku</Deer.tools.0.labelNoLocation>
+  <Deer.tools.1.labelNoLocation>kuku</Deer.tools.1.labelNoLocation>
+  <DefoliatorShipPart.description>Bagian kapal kuno yang terlepas dari wahana antariksa tak dikenal. Usianya mungkin sudah ribuan tahun.\n\nBagian ini memuat perangkat yang memusnahkan tumbuhan di sekitarnya tanpa langsung memengaruhi makhluk berdaging. Senjata semacam ini terkadang disebar di lahan pertanian atau hutan untuk menghilangkan persediaan makanan dan tempat persembunyian musuh tanpa merusak wilayah secara permanen. Senjata ini biasanya dikaitkan dengan pasukan mekanoid yang diterjunkan dari orbit.</DefoliatorShipPart.description>
+  <DefoliatorShipPart.label>bagian kapal (penggugur daun)</DefoliatorShipPart.label>
+  <DelayedEffecterSpawner.label>pemuncul efek tertunda</DelayedEffecterSpawner.label>
+  <Donkey.description>Kerabat kecil kuda yang dijinakkan sejak zaman kuno untuk pekerjaan di pertanian. Suaranya yang kocak sekaligus menjengkelkan dan menggemaskan.\\n\\nDalam karavan, orang dapat menunggangi keledai untuk meningkatkan kecepatan karavan.</Donkey.description>
+  <Donkey.label>keledai</Donkey.label>
+  <Donkey.tools.0.label>kepala</Donkey.tools.0.label>
+  <Donkey.tools.1.label>kuku kiri</Donkey.tools.1.label>
+  <Donkey.tools.1.labelNoLocation>kuku</Donkey.tools.1.labelNoLocation>
+  <Donkey.tools.2.label>kuku kanan</Donkey.tools.2.label>
+  <Donkey.tools.2.labelNoLocation>kuku</Donkey.tools.2.labelNoLocation>
+  <Dromedary.tools.0.labelNoLocation>kuku</Dromedary.tools.0.labelNoLocation>
+  <Dromedary.tools.1.labelNoLocation>kuku</Dromedary.tools.1.labelNoLocation>
+  <DropPodIncomingMechanoidRapid.label>kapsul angkut (mendekat)</DropPodIncomingMechanoidRapid.label>
+  <Duck.description>Burung peternakan yang sangat umum, juga muncul di liar, bebek dibiarkan untuk dagingnya yang lezat.</Duck.description>
+  <Duck.label>bebek</Duck.label>
+  <Duck.tools.0.label>cakar</Duck.tools.0.label>
+  <Duck.tools.1.label>paruh</Duck.tools.1.label>
+  <Duck.tools.2.label>kepala</Duck.tools.2.label>
+  <Dye.description>Pewarna diekstrak dari tanaman tinctoria. Dapat digunakan untuk mengubah warna dinding, bangunan, dan lebih banyak.</Dye.description>
+  <Dye.label>pewarna</Dye.label>
+  <EggBox.description>Kotak berlapis bahan lembut untuk menyimpan telur. Hewan bertelur akan bertelur di dalamnya jika memungkinkan. Pengangkut barang hanya mengambil telur saat kotak penuh agar menghemat waktu. Kotak ini juga melindungi telur dari kerusakan di luar ruangan, tetapi tidak melindunginya dari perubahan suhu.</EggBox.description>
+  <EggBox.label>kotak telur</EggBox.label>
+  <EggCassowaryUnfertilized.description>Telur kasuari yang tidak dibuahi. Bisa dimakan mentah, tetapi jauh lebih baik dimasak.</EggCassowaryUnfertilized.description>
+  <EggCassowaryUnfertilized.label>telur kasuari (tidak fertil)</EggCassowaryUnfertilized.label>
+  <EggCobraUnfertilized.description>Telur kobra yang tidak dibuahi. Bisa dimakan mentah, tetapi jauh lebih baik dimasak.</EggCobraUnfertilized.description>
+  <EggCobraUnfertilized.label>telur kobra (tidak fertil)</EggCobraUnfertilized.label>
+  <EggDuckFertilized.description>Telur bebek yang telah dibuahi. Jika semuanya berjalan baik, telur ini harus menetas menjadi anak bebek. Telur ini bisa dimakan mentah, tetapi jauh lebih baik dimasak.</EggDuckFertilized.description>
+  <EggDuckFertilized.label>telur bebek (fertil)</EggDuckFertilized.label>
+  <EggDuckUnfertilized.description>Telur bebek yang tidak dibuahi. Bisa dimakan mentah, tetapi jauh, jauh lebih baik dimasak.</EggDuckUnfertilized.description>
+  <EggDuckUnfertilized.label>telur bebek (tidak fertil)</EggDuckUnfertilized.label>
+  <EggEmuUnfertilized.description>Telur e Anda yang tidak dibuahi. Bisa dimakan mentah, tetapi jauh lebih baik dimasak.</EggEmuUnfertilized.description>
+  <EggEmuUnfertilized.label>telur e Anda (tidak fertil)</EggEmuUnfertilized.label>
+  <EggGooseFertilized.description>Telur angsa yang telah dibuahi. Jika semuanya berjalan baik, telur ini harus menetas menjadi anak angsa. Telur ini bisa dimakan mentah, tetapi jauh lebih baik dimasak.</EggGooseFertilized.description>
+  <EggGooseFertilized.label>telur angsa (fertil)</EggGooseFertilized.label>
+  <EggGooseUnfertilized.description>Telur angsa yang tidak dibuahi. Bisa dimakan mentah, tetapi jauh, jauh lebih baik dimasak.</EggGooseUnfertilized.description>
+  <EggGooseUnfertilized.label>telur angsa (tidak fertil)</EggGooseUnfertilized.label>
+  <EggIguanaUnfertilized.description>Telur iguana yang tidak dibuahi. Bisa dimakan mentah, tetapi jauh lebih baik dimasak.</EggIguanaUnfertilized.description>
+  <EggIguanaUnfertilized.label>telur iguana (tidak fertil)</EggIguanaUnfertilized.label>
+  <EggOstrichUnfertilized.description>Telur burung unta yang tidak dibuahi. Bisa dimakan mentah, tetapi jauh lebih baik dimasak.</EggOstrichUnfertilized.description>
+  <EggOstrichUnfertilized.label>telur burung unta (tidak fertil)</EggOstrichUnfertilized.label>
+  <EggTortoiseUnfertilized.description>Telur kura-kura yang tidak dibuahi. Bisa dimakan mentah, tetapi jauh lebih baik dimasak.</EggTortoiseUnfertilized.description>
+  <EggTortoiseUnfertilized.label>telur kura-kura (tidak fertil)</EggTortoiseUnfertilized.label>
+  <EggTurkeyUnfertilized.description>Telur kalkun yang tidak dibuahi. Bisa dimakan mentah, tetapi jauh lebih baik dimasak.</EggTurkeyUnfertilized.description>
+  <EggTurkeyUnfertilized.label>telur kalkun (tidak fertil)</EggTurkeyUnfertilized.label>
+  <Elephant.tools.1.labelNoLocation>kaki</Elephant.tools.1.labelNoLocation>
+  <Elephant.tools.2.labelNoLocation>kaki</Elephant.tools.2.labelNoLocation>
+  <Elk.tools.0.labelNoLocation>kuku</Elk.tools.0.labelNoLocation>
+  <Elk.tools.1.labelNoLocation>kuku</Elk.tools.1.labelNoLocation>
+  <Fence.description>Pagar dari tiang yang dihubungkan palang, digunakan untuk membangun kandang jenis hewan tertentu. Beberapa jenis hewan dapat melewati pagar. Pemangsa tidak akan memburu makhluk di sisi lain pagar, tetapi masih bisa berkeliaran masuk.</Fence.description>
+  <Fence.label>pagar</Fence.label>
+  <FenceGate.description>Gerbang sederhana dari tiang dan palang. Gerbang ini menghalangi beberapa hewan seperti pagar. Pengurus hewan dapat menuntun hewan masuk dan keluar kandang melalui gerbang ini.</FenceGate.description>
+  <FenceGate.label>gerbang pagar</FenceGate.label>
+  <Filth_BlastMark.label>tanda ledakan</Filth_BlastMark.label>
+  <Filth_BloodSmear.label>bercak darah</Filth_BloodSmear.label>
+  <Filth_GestationFluid.label>cairan gestasi</Filth_GestationFluid.label>
+  <Filth_Hair.label>rambut</Filth_Hair.label>
+  <Filth_LooseGround.label>tanah longgar</Filth_LooseGround.label>
+  <Filth_MachineBits.label>potongan mesin</Filth_MachineBits.label>
+  <Filth_MoldyUniform.label>seragam rapuh</Filth_MoldyUniform.label>
+  <Filth_OilSmear.label>bercak minyak</Filth_OilSmear.label>
+  <Filth_ScatteredDocuments.label>dokumen yang terbaring</Filth_ScatteredDocuments.label>
+  <Filth_SpentAcid.label>asah yang digunakan</Filth_SpentAcid.label>
+  <Filth_Water.label>kolam air</Filth_Water.label>
+  <FlashShieldBreak.label>partikel</FlashShieldBreak.label>
+  <FloodLight.description>Lampu berintensitas tinggi yang cocok untuk area luar ruangan yang luas.</FloodLight.description>
+  <FloodLight.label>lampu sorot</FloodLight.label>
+  <FlyerArrival.label>makhluk terbang</FlyerArrival.label>
+  <FlyerLeaving.label>makhluk terbang</FlyerLeaving.label>
+  <Fox_Arctic.tools.0.labelNoLocation>cakar</Fox_Arctic.tools.0.labelNoLocation>
+  <Fox_Arctic.tools.1.labelNoLocation>cakar</Fox_Arctic.tools.1.labelNoLocation>
+  <Fox_Fennec.race.meatLabel>daging rubah</Fox_Fennec.race.meatLabel>
+  <Fox_Fennec.tools.0.labelNoLocation>cakar</Fox_Fennec.tools.0.labelNoLocation>
+  <Fox_Fennec.tools.1.labelNoLocation>cakar</Fox_Fennec.tools.1.labelNoLocation>
+  <Fox_Red.tools.0.labelNoLocation>cakar</Fox_Red.tools.0.labelNoLocation>
+  <Fox_Red.tools.1.labelNoLocation>cakar</Fox_Red.tools.1.labelNoLocation>
+  <Gazelle.tools.0.labelNoLocation>kuku</Gazelle.tools.0.labelNoLocation>
+  <Gazelle.tools.1.labelNoLocation>kuku</Gazelle.tools.1.labelNoLocation>
+  <Gloomlight.comps.1.inspectString>Bongkar untuk mendapatkan sumber daya berharga.</Gloomlight.comps.1.inspectString>
+  <Gloomlight.description>Simpul mekanoid bertenaga mandiri dengan fungsi yang belum diketahui. Simpul mekanoid dapat dibongkar untuk memperoleh sumber daya berharga—tetapi hanya jika berhasil ditangkap dalam keadaan utuh. Sel daya mikro di dalamnya akan terbakar dan merusak material jika unit ini menerima terlalu banyak kerusakan.</Gloomlight.description>
+  <Gloomlight.label>simpul mekanoid</Gloomlight.label>
+  <Goat.description>Kambing secara alami ingin tahu tentang dunia dan termasuk hewan jinak paling ramah yang dibiakkan manusia.</Goat.description>
+  <Goat.label>kambing</Goat.label>
+  <Goat.tools.1.label>kepala</Goat.tools.1.label>
+  <Goose.description>Burung domestik yang dipelihara manusia sebagai unggas untuk telur dan dagingnya. Bertelur sangat sering, namun.</Goose.description>
+  <Goose.label>angsa</Goose.label>
+  <Goose.tools.0.label>cakar</Goose.tools.0.label>
+  <Goose.tools.1.label>paruh</Goose.tools.1.label>
+  <Goose.tools.2.label>kepala</Goose.tools.2.label>
+  <GroundCrackHuge.label>partikel</GroundCrackHuge.label>
+  <GuineaPig.description>Bukan babi maupun hewan asal Guinea, hewan pengerat kecil ini dipelihara sebagai hewan peliharaan sekaligus santapan lezat.</GuineaPig.description>
+  <GuineaPig.label>marmot guinea</GuineaPig.label>
+  <GuineaPig.tools.0.label>cakar kiri</GuineaPig.tools.0.label>
+  <GuineaPig.tools.0.labelNoLocation>cakar</GuineaPig.tools.0.labelNoLocation>
+  <GuineaPig.tools.1.label>cakar kanan</GuineaPig.tools.1.label>
+  <GuineaPig.tools.1.labelNoLocation>cakar</GuineaPig.tools.1.labelNoLocation>
+  <GuineaPig.tools.3.label>kepala</GuineaPig.tools.3.label>
+  <Gun_AssaultRifle.verbs.Verb_Shoot.label>senapan serbu</Gun_AssaultRifle.verbs.Verb_Shoot.label>
+  <Gun_AutocannonTurret.verbs.Verb_Shoot.label>meriam otomatis</Gun_AutocannonTurret.verbs.Verb_Shoot.label>
+  <Gun_Autopistol.verbs.Verb_Shoot.label>pistol otomatis</Gun_Autopistol.verbs.Verb_Shoot.label>
+  <Gun_BoltActionRifle.verbs.Verb_Shoot.label>senapan aksi baut</Gun_BoltActionRifle.verbs.Verb_Shoot.label>
+  <Gun_ChainShotgun.verbs.Verb_Shoot.label>senapan rantai</Gun_ChainShotgun.verbs.Verb_Shoot.label>
+  <Gun_ChargeBlasterHeavy.verbs.Verb_Shoot.label>peledakan muatan berat</Gun_ChargeBlasterHeavy.verbs.Verb_Shoot.label>
+  <Gun_ChargeBlasterHeavyTurret.description>Blaster tembak cepat berenergi pulsa untuk menembak area.</Gun_ChargeBlasterHeavyTurret.description>
+  <Gun_ChargeBlasterHeavyTurret.label>blaster berenergi ringan</Gun_ChargeBlasterHeavyTurret.label>
+  <Gun_ChargeBlasterHeavyTurret.tools.0.label>laras</Gun_ChargeBlasterHeavyTurret.tools.0.label>
+  <Gun_ChargeBlasterHeavyTurret.verbs.Verb_Shoot.label>peledakan muatan ringan</Gun_ChargeBlasterHeavyTurret.verbs.Verb_Shoot.label>
+  <Gun_ChargeLance.verbs.Verb_Shoot.label>tombak muatan</Gun_ChargeLance.verbs.Verb_Shoot.label>
+  <Gun_ChargeRifle.verbs.Verb_Shoot.label>mengisi senapan</Gun_ChargeRifle.verbs.Verb_Shoot.label>
+  <Gun_DoomsdayRocket.verbs.Verb_ShootOneUse.label>peluncur roket kiamat</Gun_DoomsdayRocket.verbs.Verb_ShootOneUse.label>
+  <Gun_EmpLauncher.description>Peluncur peluru EMP berlaras lebar. Saat menghantam sasaran, pelurunya melepaskan ledakan energi elektromagnetik yang melumpuhkan sasaran mekanis (mekanoid, turret, dan mortir) serta menguras perisai di area efeknya.</Gun_EmpLauncher.description>
+  <Gun_EmpLauncher.label>peluncur EMP</Gun_EmpLauncher.label>
+  <Gun_EmpLauncher.tools.0.label>popor</Gun_EmpLauncher.tools.0.label>
+  <Gun_EmpLauncher.tools.1.label>laras</Gun_EmpLauncher.tools.1.label>
+  <Gun_EmpLauncher.verbs.Verb_Shoot.label>peluncur EMP</Gun_EmpLauncher.verbs.Verb_Shoot.label>
+  <Gun_HeavySMG.verbs.Verb_Shoot.label>sMG berat</Gun_HeavySMG.verbs.Verb_Shoot.label>
+  <Gun_IncendiaryLauncher.verbs.Verb_Shoot.label>peluncur pembakar</Gun_IncendiaryLauncher.verbs.Verb_Shoot.label>
+  <Gun_InfernoCannon.verbs.Verb_Shoot.label>meriam neraka</Gun_InfernoCannon.verbs.Verb_Shoot.label>
+  <Gun_InfernoCannonTurret.description>Perangkat artileri mini dengan tembakan pembakar. Menembakkan hulu ledak pembakar berukuran besar.</Gun_InfernoCannonTurret.description>
+  <Gun_InfernoCannonTurret.label>meriam inferno</Gun_InfernoCannonTurret.label>
+  <Gun_InfernoCannonTurret.tools.0.label>laras</Gun_InfernoCannonTurret.tools.0.label>
+  <Gun_InfernoCannonTurret.verbs.Verb_Shoot.label>meriam neraka</Gun_InfernoCannonTurret.verbs.Verb_Shoot.label>
+  <Gun_LMG.verbs.Verb_Shoot.label>lMG</Gun_LMG.verbs.Verb_Shoot.label>
+  <Gun_MachinePistol.verbs.Verb_Shoot.label>pistol mesin</Gun_MachinePistol.verbs.Verb_Shoot.label>
+  <Gun_MiniTurret.verbs.Verb_Shoot.label>senjata menara mini</Gun_MiniTurret.verbs.Verb_Shoot.label>
+  <Gun_MiniTurretMech.description>Pelontar proyektil otomatis yang dipasang pada turret.</Gun_MiniTurretMech.description>
+  <Gun_MiniTurretMech.label>pelontar proyektil mini</Gun_MiniTurretMech.label>
+  <Gun_MiniTurretMech.verbs.Verb_Shoot.label>siput mini</Gun_MiniTurretMech.verbs.Verb_Shoot.label>
+  <Gun_Minigun.verbs.Verb_Shoot.label>senapan mini</Gun_Minigun.verbs.Verb_Shoot.label>
+  <Gun_Needle.description>Senjata jarak jauh yang digunakan mekanoid. Namanya berasal dari proyektilnya yang menyerupai jarum; senjata ini menembakkan satu peluru dengan akurasi tinggi. Daya rusaknya lebih rendah daripada senjata berenergi, tetapi jangkauannya sangat jauh.</Gun_Needle.description>
+  <Gun_Needle.label>senapan jarum</Gun_Needle.label>
+  <Gun_Needle.tools.0.label>laras</Gun_Needle.tools.0.label>
+  <Gun_Needle.verbs.Verb_Shoot.label>pistol jarum</Gun_Needle.verbs.Verb_Shoot.label>
+  <Gun_PumpShotgun.verbs.Verb_Shoot.label>senapan pompa</Gun_PumpShotgun.verbs.Verb_Shoot.label>
+  <Gun_Revolver.verbs.Verb_Shoot.label>pistol</Gun_Revolver.verbs.Verb_Shoot.label>
+  <Gun_RocketswarmLauncher.description>Tabung rentetan roket yang biasanya dipasang pada turret peluncur rentetan roket.</Gun_RocketswarmLauncher.description>
+  <Gun_RocketswarmLauncher.label>tabung rentetan roket</Gun_RocketswarmLauncher.label>
+  <Gun_RocketswarmLauncher.verbs.Verb_Shoot.label>tabung hangat roket</Gun_RocketswarmLauncher.verbs.Verb_Shoot.label>
+  <Gun_SmokeLauncher.description>Peluncur peluru asap berlaras lebar. Saat menghantam sasaran, pelurunya mengeluarkan awan asap yang menghalangi tembakan lawan dan mencegah turret mengunci sasaran.</Gun_SmokeLauncher.description>
+  <Gun_SmokeLauncher.label>peluncur asap</Gun_SmokeLauncher.label>
+  <Gun_SmokeLauncher.tools.0.label>popor</Gun_SmokeLauncher.tools.0.label>
+  <Gun_SmokeLauncher.tools.1.label>laras</Gun_SmokeLauncher.tools.1.label>
+  <Gun_SmokeLauncher.verbs.Verb_Shoot.label>peluncur asap</Gun_SmokeLauncher.verbs.Verb_Shoot.label>
+  <Gun_SniperRifle.verbs.Verb_Shoot.label>senapan penembak jitu</Gun_SniperRifle.verbs.Verb_Shoot.label>
+  <Gun_ThumpCannon.description>Peluncur peledak pendobrak yang digunakan mekanoid. Senjata ini menembakkan bom kejut yang sangat efektif terhadap tembok dan bangunan, tetapi menimbulkan jauh lebih sedikit kerusakan pada sasaran kecil.</Gun_ThumpCannon.description>
+  <Gun_ThumpCannon.label>meriam kejut</Gun_ThumpCannon.label>
+  <Gun_ThumpCannon.tools.0.label>laras</Gun_ThumpCannon.tools.0.label>
+  <Gun_ThumpCannon.verbs.Verb_Shoot.label>dentuman meriam</Gun_ThumpCannon.verbs.Verb_Shoot.label>
+  <Gun_TripleRocket.verbs.Verb_ShootOneUse.label>peluncur tiga roket</Gun_TripleRocket.verbs.Verb_ShootOneUse.label>
+  <Gun_TurretFoam.description>Penyemprot busa pemadam bertekanan tinggi yang biasanya dipasang pada turret.</Gun_TurretFoam.description>
+  <Gun_TurretFoam.label>penyemprot busa pemadam</Gun_TurretFoam.label>
+  <Gun_TurretFoam.verbs.Verb_ArcSprayProjectile.label>penyemprot busa</Gun_TurretFoam.verbs.Verb_ArcSprayProjectile.label>
+  <Gun_TurretSniper.verbs.Verb_Shoot.label>meriam siput uranium</Gun_TurretSniper.verbs.Verb_Shoot.label>
+  <HiddenConduit.description>Kabel listrik tersembunyi untuk memindahkan daya. Mereka lebih tahan lama dari saluran reguler, tetapi juga lebih lambat.</HiddenConduit.description>
+  <HiddenConduit.label>saluran tersembunyi</HiddenConduit.label>
+  <Horse.description>Mamalia berkuku besar dengan bulu pendek, surai panjang, dan ekor panjang. Kuda telah dijinakkan sejak zaman kuno.\\n\\nDalam karavan, orang dapat menunggangi kuda untuk meningkatkan kecepatan karavan.</Horse.description>
+  <Horse.label>kuda</Horse.label>
+  <Horse.race.meatLabel>daging kuda</Horse.race.meatLabel>
+  <Horse.tools.0.label>kepala</Horse.tools.0.label>
+  <Horse.tools.1.label>kuku kiri</Horse.tools.1.label>
+  <Horse.tools.1.labelNoLocation>kuku</Horse.tools.1.labelNoLocation>
+  <Horse.tools.2.label>kuku kanan</Horse.tools.2.label>
+  <Horse.tools.2.labelNoLocation>kuku</Horse.tools.2.labelNoLocation>
+  <Human.tools.0.labelNoLocation>kepalan tangan</Human.tools.0.labelNoLocation>
+  <Human.tools.1.labelNoLocation>kepalan tangan</Human.tools.1.labelNoLocation>
+  <Husky.tools.0.labelNoLocation>cakar</Husky.tools.0.labelNoLocation>
+  <Husky.tools.1.labelNoLocation>cakar</Husky.tools.1.labelNoLocation>
+  <Iguana.tools.0.labelNoLocation>cakar</Iguana.tools.0.labelNoLocation>
+  <Iguana.tools.1.labelNoLocation>cakar</Iguana.tools.1.labelNoLocation>
+  <LabradorRetriever.tools.0.labelNoLocation>cakar</LabradorRetriever.tools.0.labelNoLocation>
+  <LabradorRetriever.tools.1.labelNoLocation>cakar</LabradorRetriever.tools.1.labelNoLocation>
+  <Leather_GuineaPig.description>Lembaran bulu marmut. Halus, tetapi mewah.</Leather_GuineaPig.description>
+  <Leather_GuineaPig.label>bulu marmut</Leather_GuineaPig.label>
+  <Lynx.tools.0.labelNoLocation>cakar</Lynx.tools.0.labelNoLocation>
+  <Lynx.tools.1.labelNoLocation>cakar</Lynx.tools.1.labelNoLocation>
+  <MealFine_Meat.description>Hidangan kompleks yang disusun dengan hati-hati dari bahan daging.</MealFine_Meat.description>
+  <MealFine_Meat.label>makanan fine daging</MealFine_Meat.label>
+  <MealFine_Veg.description>Hidangan kompleks yang disusun dengan hati-hati dari bahan vegetarian.</MealFine_Veg.description>
+  <MealFine_Veg.label>makanan lezat vegetarian</MealFine_Veg.label>
+  <MealLavish_Meat.description>Karya seni kuliner, makanan ini memuji tubuh, pikiran, dan jiwa.</MealLavish_Meat.description>
+  <MealLavish_Meat.label>makanan mewah daging</MealLavish_Meat.label>
+  <MealLavish_Veg.description>Karya seni kuliner, makanan ini memuji tubuh, pikiran, dan jiwa.</MealLavish_Veg.description>
+  <MealLavish_Veg.label>makanan mewah vegetarian</MealLavish_Veg.label>
+  <Mech_CentipedeBlaster.description>Mekanik tempur berat yang meluncur dengan puluhan kaki kecil. Karapas dan daya tembaknya yang tebal membuat mereka sangat efektif melawan pemain bertahan statis yang berkumpul. Mereka agak rentan terhadap taktik tabrak lari ponsel.</Mech_CentipedeBlaster.description>
+  <Mech_CentipedeBlaster.label>kelabang blaster</Mech_CentipedeBlaster.label>
+  <Mech_CentipedeBlaster.tools.0.label>kepala</Mech_CentipedeBlaster.tools.0.label>
+  <Mech_CentipedeBurner.description>Mekanoid tempur berat yang meluncur di puluhan kaki kecil. Karapas tebal dan daya tembaknya membuat mereka sangat efektif melawan pembela statis yang berkelompok. Mereka agak rentan terhadap taktik tembak-lari yang mobile.</Mech_CentipedeBurner.description>
+  <Mech_CentipedeBurner.label>centipede pembakar</Mech_CentipedeBurner.label>
+  <Mech_CentipedeBurner.tools.0.label>kepala</Mech_CentipedeBurner.tools.0.label>
+  <Mech_CentipedeGunner.description>Mekanoid tempur berat yang meluncur di puluhan kaki kecil. Karapas tebal dan daya tembaknya membuat mereka sangat efektif melawan pembela statis yang berkelompok. Mereka agak rentan terhadap taktik tembak-lari yang mobile.</Mech_CentipedeGunner.description>
+  <Mech_CentipedeGunner.label>centipede penembak</Mech_CentipedeGunner.label>
+  <Mech_CentipedeGunner.tools.0.label>kepala</Mech_CentipedeGunner.tools.0.label>
+  <Mech_Pikeman.description>Mekanoid tempur berkaki banyak yang canggung, dikhususkan sebagai platform senjata jarak jauh. Meskipun efektif dari kejauhan, ia lemah dalam pertarungan jarak dekat dan pertempuran jarak dekat.\n\nVeteran perang mekanoid tahu bahwa sering kali, tempat teraman di sekitar pikeman adalah menyentuhnya.</Mech_Pikeman.description>
+  <Mech_Pikeman.tools.0.label>kaki depan kiri</Mech_Pikeman.tools.0.label>
+  <Mech_Pikeman.tools.0.labelNoLocation>kaki</Mech_Pikeman.tools.0.labelNoLocation>
+  <Mech_Pikeman.tools.1.label>kaki depan kanan</Mech_Pikeman.tools.1.label>
+  <Mech_Pikeman.tools.1.labelNoLocation>kaki</Mech_Pikeman.tools.1.labelNoLocation>
+  <Mech_Pikeman.tools.2.label>kepala</Mech_Pikeman.tools.2.label>
+  <Mech_Scyther.tools.0.labelNoLocation>bilah</Mech_Scyther.tools.0.labelNoLocation>
+  <Mech_Scyther.tools.1.labelNoLocation>bilah</Mech_Scyther.tools.1.labelNoLocation>
+  <Mech_Termite.description>Mekanoid berukuran sedang. Rayap mengkhususkan diri dalam menggali, mengebor, dan menerobos struktur pertahanan. Penjaga harus memutuskan apakah akan mencoba melenyapkan rayap sebelum dapat menggali menembus pertahanan mereka, atau menyerangnya saat muncul.</Mech_Termite.description>
+  <Mech_Termite.label>rayap</Mech_Termite.label>
+  <Mech_Termite.tools.0.label>kepala</Mech_Termite.tools.0.label>
+  <Megasloth.tools.0.labelNoLocation>cakar</Megasloth.tools.0.labelNoLocation>
+  <Megasloth.tools.1.labelNoLocation>cakar</Megasloth.tools.1.labelNoLocation>
+  <Megaspider.race.meatLabel>serangga meat</Megaspider.race.meatLabel>
+  <MeleeWeapon_BreachAxe.description>Bilah gabungan dan kepala perkakas yang terpasang pada gagang kokoh. Senjata ini sedikit kurang efektif daripada senjata lain melawan manusia, tetapi sangat unggul untuk merobohkan tembok, pintu, dan bangunan lain berkat kepala perkakasnya.</MeleeWeapon_BreachAxe.description>
+  <MeleeWeapon_BreachAxe.label>kapak pendobrak</MeleeWeapon_BreachAxe.label>
+  <MeleeWeapon_BreachAxe.tools.0.label>gagang</MeleeWeapon_BreachAxe.tools.0.label>
+  <MeleeWeapon_BreachAxe.tools.1.label>kepala kapak</MeleeWeapon_BreachAxe.tools.1.label>
+  <MeteoriteCraterIncoming.label>meteorit (mendekat)</MeteoriteCraterIncoming.label>
+  <MinifiedThingRealtimeDraw.label>benda diperkecil</MinifiedThingRealtimeDraw.label>
+  <MinifiedTree.label>pohon diperkecil</MinifiedTree.label>
+  <Monkey.tools.0.labelNoLocation>tinju</Monkey.tools.0.labelNoLocation>
+  <Monkey.tools.1.labelNoLocation>tinju</Monkey.tools.1.labelNoLocation>
+  <Mote_ActivatorCountdownGlow.label>Mote</Mote_ActivatorCountdownGlow.label>
+  <Mote_ActivatorProximityGlow.label>partikel</Mote_ActivatorProximityGlow.label>
+  <Mote_AnimalWarcallDistortion.label>partikel</Mote_AnimalWarcallDistortion.label>
+  <Mote_AnimalWarcallFlash.label>partikel</Mote_AnimalWarcallFlash.label>
+  <Mote_Bombardment_PreImpact.label>partikel</Mote_Bombardment_PreImpact.label>
+  <Mote_CocoonBreaking.label>partikel</Mote_CocoonBreaking.label>
+  <Mote_CocoonDestroyedFlyingPiece.label>partikel</Mote_CocoonDestroyedFlyingPiece.label>
+  <Mote_CocoonDestroyedFlyingSlime.label>partikel</Mote_CocoonDestroyedFlyingSlime.label>
+  <Mote_CocoonDestroyedMist.label>partikel</Mote_CocoonDestroyedMist.label>
+  <Mote_Danger.label>partikel</Mote_Danger.label>
+  <Mote_ForceJob.label>partikel</Mote_ForceJob.label>
+  <Mote_ForceJobMaintained.label>partikel</Mote_ForceJobMaintained.label>
+  <Mote_ForcedVisible.label>partikel</Mote_ForcedVisible.label>
+  <Mote_Hacking.label>partikel</Mote_Hacking.label>
+  <Mote_Paint.label>partikel</Mote_Paint.label>
+  <Mote_PowerCellBurning.label>partikel</Mote_PowerCellBurning.label>
+  <Mote_ProgressBarAlwaysVisible.label>partikel</Mote_ProgressBarAlwaysVisible.label>
+  <Mote_PsychicConditionCauserEffect.label>partikel</Mote_PsychicConditionCauserEffect.label>
+  <Mote_PsychicEmanatorEffect.label>partikel</Mote_PsychicEmanatorEffect.label>
+  <Mote_ResurrectAbility.label>partikel</Mote_ResurrectAbility.label>
+  <Mote_ResurrectFlash.label>partikel</Mote_ResurrectFlash.label>
+  <Mote_SparkThrownFastBlue.label>partikel</Mote_SparkThrownFastBlue.label>
+  <Mote_SparkThrownFastBright.label>partikel</Mote_SparkThrownFastBright.label>
+  <Mote_TerrorHalo.label>partikel</Mote_TerrorHalo.label>
+  <Mote_ToxicDamage.label>partikel</Mote_ToxicDamage.label>
+  <Muffalo.tools.1.labelNoLocation>kuku</Muffalo.tools.1.labelNoLocation>
+  <Muffalo.tools.2.labelNoLocation>kuku</Muffalo.tools.2.labelNoLocation>
+  <Novel.description>Buku berisi cerita fiksi atau kisah nyata untuk menghibur dan menambah wawasan pembaca.</Novel.description>
+  <OrbitalTargeterBombardment.comps.CompApparelReloadable.chargeNoun>mengenakan biaya</OrbitalTargeterBombardment.comps.CompApparelReloadable.chargeNoun>
+  <OrbitalTargeterBombardment.comps.CompApparelReloadable.cooldownGerund>pada waktu cooldown</OrbitalTargeterBombardment.comps.CompApparelReloadable.cooldownGerund>
+  <OrbitalTargeterBombardment.verbs.Verb_Bombardment.label>target pemboman orbital</OrbitalTargeterBombardment.verbs.Verb_Bombardment.label>
+  <OrbitalTargeterPowerBeam.comps.CompApparelReloadable.chargeNoun>mengenakan biaya</OrbitalTargeterPowerBeam.comps.CompApparelReloadable.chargeNoun>
+  <OrbitalTargeterPowerBeam.comps.CompApparelReloadable.cooldownGerund>pada waktu cooldown</OrbitalTargeterPowerBeam.comps.CompApparelReloadable.cooldownGerund>
+  <OrbitalTargeterPowerBeam.verbs.Verb_PowerBeam.label>penargetan pancaran daya orbital</OrbitalTargeterPowerBeam.verbs.Verb_PowerBeam.label>
+  <OrnateDoor.description>Membatasi ruangan. Pintu besar dan berat ini berukir rumit serta dihiasi emas, dan memerlukan dinding di sisinya agar dapat berfungsi.</OrnateDoor.description>
+  <OrnateDoor.label>pintu berukir</OrnateDoor.label>
+  <Panther.tools.0.labelNoLocation>cakar</Panther.tools.0.labelNoLocation>
+  <Panther.tools.1.labelNoLocation>cakar</Panther.tools.1.labelNoLocation>
+  <PawnFlyer.label>sedang terbang</PawnFlyer.label>
+  <PawnFlyer_Stun.label>sedang terbang</PawnFlyer_Stun.label>
+  <PawnGroundSpawner.label>tanah terganggu</PawnGroundSpawner.label>
+  <PenMarker.description>Tiang dengan papan penanda kandang hewan. Harus ditempatkan di area yang dikelilingi pagar, barikade, tembok, dan pintu. Anda dapat menetapkan jenis hewan yang diterima untuk setiap penanda kandang, lalu penangan hewan akan membawa mereka ke kandang yang sesuai.</PenMarker.description>
+  <PenMarker.label>penanda kandang</PenMarker.label>
+  <Pila.verbs.Verb_Shoot.label>pila</Pila.verbs.Verb_Shoot.label>
+  <Plant_Timbershroom.description>Jamur coklat tinggi dengan batang panjang. Saat dipanen, menghasilkan zat seperti kayu.</Plant_Timbershroom.description>
+  <Plant_Tinctoria.description>Tanaman yang diubah genetik menyerupai bunga yang mengeluarkan pewarna yang berubah sendiri. Pewarna tinctoria dapat diubah menjadi warna-warna berbeda dan digunakan untuk mengubah warna dinding, bangunan, dan lebih banyak.</Plant_Tinctoria.description>
+  <Proj_Foam.label>busa pemadam</Proj_Foam.label>
+  <Proj_Rocket.label>roket</Proj_Rocket.label>
+  <PsychicAmplifier.comps.0.useLabel>Gunakan neuroformer untuk membentuk psylink</PsychicAmplifier.comps.0.useLabel>
+  <PsychicAmplifier.description>Perangkat konsumsi buatan arkoteknologi yang membentuk atau meningkatkan psylink dalam pikiran pengguna.\n\nPengguna menekan perangkat ke mata; perangkat lalu terhubung langsung ke otak dan menyusun ulang sebagian strukturnya. Setelah itu, perangkat hancur menjadi abu tak berharga.</PsychicAmplifier.description>
+  <PsychicAmplifier.label>neuroformer psylink</PsychicAmplifier.label>
+  <PsychicDronerShipPart.description>Sebuah kapal kuno bagian, robek dari kerajinan yang tidak diketahui asalnya. Mungkin ribuan tahun lamanya.\n\nYang ini berisi perangkat gangguan psikis. Menggunakan arkoteknologi yang tidak dapat dipahami, ia menghasilkan sinyal psikis yang membuat manusia dan hewan menjadi gila dalam radius luas di sekelilingnya.</PsychicDronerShipPart.description>
+  <PsychicDronerShipPart.label>bagian kapal (drone psikis)</PsychicDronerShipPart.label>
+  <Raccoon.tools.0.labelNoLocation>cakar</Raccoon.tools.0.labelNoLocation>
+  <Raccoon.tools.1.labelNoLocation>cakar</Raccoon.tools.1.labelNoLocation>
+  <RadialTrigger.label>pemicu kedekatan</RadialTrigger.label>
+  <RaisedRocks.description>Dinding rapuh yang terbuat dari reruntuhan. Akan runtuh seiring waktu.</RaisedRocks.description>
+  <RaisedRocks.label>batu yang diangkat</RaisedRocks.label>
+  <Rat.tools.0.labelNoLocation>cakar</Rat.tools.0.labelNoLocation>
+  <Rat.tools.1.labelNoLocation>cakar</Rat.tools.1.labelNoLocation>
+  <ReinforcedBarrel.description>Laras besar untuk senjata proyektil seperti mortir. Laras ini diperkuat khusus agar mampu menahan tekanan peluncuran tinggi dan tidak dapat dibuat dalam skala kecil.</ReinforcedBarrel.description>
+  <ReinforcedBarrel.label>laras yang diperkuat</ReinforcedBarrel.label>
+  <Schematic.description>Buku yang menjelaskan teknologi dan cara menggunakannya. Membaca skema dapat membantu membuka teknologi baru.</Schematic.description>
+  <Schematic.label>skema</Schematic.label>
+  <Sheep.description>Peternakan domba dilakukan di sebagian besar dunia yang dihuni, namun baru belakangan ini diperkenalkan ke dunia dunia pinggiran. Domba domestik merupakan hewan herbivora yang berukuran relatif kecil, biasanya memiliki bulu berwarna kekuningan dan tanduk berukuran sedang.</Sheep.description>
+  <Sheep.label>domba</Sheep.label>
+  <Sheep.tools.0.label>kepala</Sheep.tools.0.label>
+  <Sheep.tools.2.label>benar hoof</Sheep.tools.2.label>
+  <ShelfSmall.description>Rak kecil bertingkat tiga yang mampu menampung barang tiga kali lebih banyak daripada lantai kosong. Barang yang disimpan di dalamnya tidak akan rusak dan tidak memengaruhi keindahan sekitarnya.\\n\\nKarena ruang rak terbatas, rak tidak dapat menampung bongkah, bangunan, tanaman, atau jenazah besar.</ShelfSmall.description>
+  <ShelfSmall.label>rak penyimpanan kecil</ShelfSmall.label>
+  <Shell_Smoke.description>Granat yang menghasilkan awan asap saat diletakkan, menyembunyikan tembakan yang masuk dan mencegah turret mengunci sasaran. Dapat ditembakkan dari morter atau dipasang sebagai perangkap. Meledak saat rusak.</Shell_Smoke.description>
+  <Shell_Smoke.label>granat asap</Shell_Smoke.label>
+  <ShipChunk.comps.0.inspectString>dekonstruksi untuk sumber daya yang berharga</ShipChunk.comps.0.inspectString>
+  <ShipChunkIncoming_SmallExplosion.label>puing kapal (mendekat)</ShipChunkIncoming_SmallExplosion.label>
+  <Shuttle.description>Pesawat ulang-alik berteknologi antariksa yang ditenagai uranium, dirancang untuk perjalanan antara permukaan dan orbit atau antarsatelit alami dalam satu sistem planet. Untuk mencegah penggunaan tanpa izin, pesawat ini dikunci dengan tanda biologis pilot.</Shuttle.description>
+  <Shuttle.label>pesawat ulang-alik kekaisaran</Shuttle.label>
+  <ShuttleCrashed.description>Pesawat ulang-alik berteknologi antariksa yang ditenagai uranium, dirancang untuk perjalanan antara permukaan dan orbit atau antarsatelit alami dalam satu sistem planet. Untuk mencegah penggunaan tanpa izin, pesawat ini dikunci dengan tanda biologis pilot.</ShuttleCrashed.description>
+  <ShuttleCrashed.label>pesawat ulang-alik yang jatuh</ShuttleCrashed.label>
+  <ShuttleCrashing.label>pesawat ulang-alik (jatuh)</ShuttleCrashing.label>
+  <Skull.description>Tengkorak manusia.</Skull.description>
+  <Skull.label>tengkorak</Skull.label>
+  <SmashedStump.description>Sisa pohon yang dihancurkan oleh kerusakan. Kurang indah. Tonggak dapat diekstrak tetapi menghasilkan kayu yang bisa digunakan sangat sedikit. Jika dibiarkan di luar, tonggak akan rusak seiring waktu.</SmashedStump.description>
+  <SmashedStump.label>tonggak yang dihancurkan</SmashedStump.label>
+  <SmokeleafJoint.ingestible.ingestReportStringEat>Mengkonsumsi {0}.</SmokeleafJoint.ingestible.ingestReportStringEat>
+  <SteleGrand.description>Lempeng batu menjulang dengan ukiran yang rumit pada sisinya. Sejak zaman kuno, prasasti batu digunakan untuk mengenang tokoh, pertempuran, dan peristiwa penting lainnya.</SteleGrand.description>
+  <SteleGrand.label>prasasti batu monumental</SteleGrand.label>
+  <SteleLarge.description>Lempeng batu tinggi dan tebal dengan ukiran pada sisinya. Sejak zaman kuno, prasasti batu digunakan untuk mengenang tokoh, pertempuran, dan peristiwa penting lainnya.</SteleLarge.description>
+  <SteleLarge.label>prasasti batu besar</SteleLarge.label>
+  <TextBook.description>Buku yang berfokus pada pengajaran keterampilan.</TextBook.description>
+  <TextBook.label>buku teks</TextBook.label>
+  <Thrumbo.tools.2.labelNoLocation>kaki</Thrumbo.tools.2.labelNoLocation>
+  <Thrumbo.tools.3.labelNoLocation>kaki</Thrumbo.tools.3.labelNoLocation>
+  <TorchWallLamp.description>Obor kayu yang dipasang di dinding untuk menerangi suatu area. Cahayanya tidak seterang lampu obor biasa, tetapi dapat dipasang di dinding. Menghasilkan sedikit panas.</TorchWallLamp.description>
+  <TorchWallLamp.label>lampu obor dinding</TorchWallLamp.label>
+  <TornadoGenerator.comps.CompApparelReloadable.chargeNoun>mengenakan biaya</TornadoGenerator.comps.CompApparelReloadable.chargeNoun>
+  <TornadoGenerator.comps.CompApparelReloadable.cooldownGerund>pada waktu cooldown</TornadoGenerator.comps.CompApparelReloadable.cooldownGerund>
+  <TornadoGenerator.verbs.Verb_Spawn.label>pembangkit angin puting beliung</TornadoGenerator.verbs.Verb_Spawn.label>
+  <TrapIED_Smoke.description>Sepasang peluru asap yang terhubung ke pemicu yang meledak saat tersentuh atau terkena tembakan. Karena tersembunyi di medan sekitarnya, perangkap ini tidak dapat ditempatkan berdampingan dengan perangkap lain. Hewan dapat merasakannya saat sedang tenang.</TrapIED_Smoke.description>
+  <TrapIED_Smoke.label>perangkap IED asap</TrapIED_Smoke.label>
+  <TriggerContainerEmptied.label>pemicu wadah dikosongkan</TriggerContainerEmptied.label>
+  <Turret_AutoChargeBlaster.description>Turret bertenaga mandiri dengan blaster berenergi. Tidak dapat mendeteksi sasaran dalam jarak sangat dekat.</Turret_AutoChargeBlaster.description>
+  <Turret_AutoChargeBlaster.label>turret berenergi otomatis</Turret_AutoChargeBlaster.label>
+  <Turret_AutoInferno.description>Turret bertenaga mandiri dengan meriam inferno. Tidak dapat mendeteksi sasaran dalam jarak sangat dekat.</Turret_AutoInferno.description>
+  <Turret_AutoInferno.label>turret inferno otomatis</Turret_AutoInferno.label>
+  <Turret_AutoMiniTurret.description>Turret pertahanan bertenaga mandiri dengan pelontar proyektil yang lemah tetapi berjangkauan jauh. Dapat meledak jika rusak.</Turret_AutoMiniTurret.description>
+  <Turret_AutoMiniTurret.label>turret pelontar proyektil mini</Turret_AutoMiniTurret.label>
+  <Turret_AutoMortar.description>Mortir otomatis yang bertenaga dan terisi ulang sendiri. Dapat mengenai sasaran pada jarak berapa pun dan menembak melewati tembok, tetapi akurasinya rendah.</Turret_AutoMortar.description>
+  <Turret_AutoMortar.label>mortir otomatis</Turret_AutoMortar.label>
+  <Turret_Autocannon.comps.6.fuelGizmoLabel>Daya tahan laras</Turret_Autocannon.comps.6.fuelGizmoLabel>
+  <Turret_Autocannon.comps.6.fuelLabel>Jumlah tembakan sebelum laras diganti</Turret_Autocannon.comps.6.fuelLabel>
+  <Turret_Autocannon.comps.6.outOfFuelMessage>Perlu laras baru</Turret_Autocannon.comps.6.outOfFuelMessage>
+  <Turret_FoamTurret.comps.5.fuelGizmoLabel>Busa pemadam</Turret_FoamTurret.comps.5.fuelGizmoLabel>
+  <Turret_FoamTurret.comps.5.fuelLabel>Busa pemadam</Turret_FoamTurret.comps.5.fuelLabel>
+  <Turret_FoamTurret.comps.5.outOfFuelMessage>Kehabisan busa pemadam</Turret_FoamTurret.comps.5.outOfFuelMessage>
+  <Turret_FoamTurret.comps.6.jobString>aktifkan</Turret_FoamTurret.comps.6.jobString>
+  <Turret_FoamTurret.comps.6.onCooldownString>mengisi tekanan kembali</Turret_FoamTurret.comps.6.onCooldownString>
+  <Turret_FoamTurret.description>Turret yang dapat diaktifkan untuk memadamkan kebakaran. Turret ini diam sampai seseorang mendekat dan mengaktifkannya, lalu akan otomatis menyemprotkan banyak busa pemadam ke semua api yang terlihat.</Turret_FoamTurret.description>
+  <Turret_FoamTurret.label>turret busa pemadam</Turret_FoamTurret.label>
+  <Turret_MiniTurret.comps.5.fuelGizmoLabel>Daya tahan laras</Turret_MiniTurret.comps.5.fuelGizmoLabel>
+  <Turret_MiniTurret.comps.5.fuelLabel>Jumlah tembakan sebelum laras diganti</Turret_MiniTurret.comps.5.fuelLabel>
+  <Turret_MiniTurret.comps.5.outOfFuelMessage>Perlu laras baru</Turret_MiniTurret.comps.5.outOfFuelMessage>
+  <Turret_Mortar.comps.3.fuelGizmoLabel>Daya tahan laras</Turret_Mortar.comps.3.fuelGizmoLabel>
+  <Turret_Mortar.comps.3.fuelLabel>Jumlah tembakan sebelum laras diganti</Turret_Mortar.comps.3.fuelLabel>
+  <Turret_Mortar.comps.3.outOfFuelMessage>Perlu laras baru yang diperkuat</Turret_Mortar.comps.3.outOfFuelMessage>
+  <Turret_RocketswarmLauncher.comps.5.fuelGizmoLabel>Roket</Turret_RocketswarmLauncher.comps.5.fuelGizmoLabel>
+  <Turret_RocketswarmLauncher.comps.5.fuelLabel>Roket</Turret_RocketswarmLauncher.comps.5.fuelLabel>
+  <Turret_RocketswarmLauncher.comps.5.outOfFuelMessage>Kehabisan roket</Turret_RocketswarmLauncher.comps.5.outOfFuelMessage>
+  <Turret_RocketswarmLauncher.comps.6.jobString>aktifkan</Turret_RocketswarmLauncher.comps.6.jobString>
+  <Turret_RocketswarmLauncher.comps.6.onCooldownString>sedang mendingin</Turret_RocketswarmLauncher.comps.6.onCooldownString>
+  <Turret_RocketswarmLauncher.description>Peluncur pertahanan darurat yang menembakkan satu rentetan roket ke area luas. Turret ini baru menembak setelah diaktifkan seseorang. Sangat efektif melawan kelompok besar petarung lemah, tetapi kurang efektif terhadap sedikit sasaran berzirah. Setelah menembak, peluncur harus mendingin selama beberapa jam dan diisi ulang sebelum dapat digunakan lagi.</Turret_RocketswarmLauncher.description>
+  <Turret_RocketswarmLauncher.label>peluncur rentetan roket</Turret_RocketswarmLauncher.label>
+  <Turret_Sniper.comps.6.fuelGizmoLabel>Proyektil uranium</Turret_Sniper.comps.6.fuelGizmoLabel>
+  <Turret_Sniper.comps.6.fuelLabel>Jumlah tembakan sebelum diisi ulang</Turret_Sniper.comps.6.fuelLabel>
+  <Turret_Sniper.comps.6.outOfFuelMessage>Tidak ada proyektil</Turret_Sniper.comps.6.outOfFuelMessage>
+  <UnfinishedApparel.description>Sepotong pakaian yang belum selesai.</UnfinishedApparel.description>
+  <UnfinishedArmor.description>Sepotong armor sederhana yang belum selesai.</UnfinishedArmor.description>
+  <UnfinishedBelt.description>Sepotong sabuk yang belum selesai.</UnfinishedBelt.description>
+  <UnfinishedComponent.description>Komponen yang belum selesai.</UnfinishedComponent.description>
+  <UnfinishedGun.description>Senapan yang belum selesai dari jenis apa pun.</UnfinishedGun.description>
+  <UnfinishedHealthItemBionic.description>Bionik yang belum selesai.</UnfinishedHealthItemBionic.description>
+  <UnfinishedHealthItemBionic.label>bionik belum selesai</UnfinishedHealthItemBionic.label>
+  <UnfinishedHealthItemProsthetic.description>Prostetik yang belum selesai.</UnfinishedHealthItemProsthetic.description>
+  <UnfinishedHealthItemProsthetic.label>prostetik belum selesai</UnfinishedHealthItemProsthetic.label>
+  <UnfinishedMask.description>Masker yang belum selesai.</UnfinishedMask.description>
+  <UnfinishedMask.label>masker belum selesai</UnfinishedMask.label>
+  <UnfinishedMetallicTechArmor.description>Sepotong armor logam yang belum selesai.</UnfinishedMetallicTechArmor.description>
+  <UnfinishedMusicalInstrument.description>Alat musik yang belum selesai dibuat.</UnfinishedMusicalInstrument.description>
+  <UnfinishedMusicalInstrument.label>alat musik belum selesai</UnfinishedMusicalInstrument.label>
+  <UnfinishedPack.description>Sepotong tas yang belum selesai.</UnfinishedPack.description>
+  <UnfinishedPack.label>tas belum selesai</UnfinishedPack.label>
+  <UnfinishedSculpture.description>Patung yang belum selesai.</UnfinishedSculpture.description>
+  <UnfinishedTechArmor.description>Sepotong armor high-tech yang belum selesai.</UnfinishedTechArmor.description>
+  <UnfinishedWeapon.description>Senjata yang belum selesai.</UnfinishedWeapon.description>
+  <Urn.description>Wadah hias bergaya kuno.</Urn.description>
+  <Urn.label>guci</Urn.label>
+  <WallLamp.description>Lampu dinding yang menerangi suatu area dengan listrik. Dayanya lebih rendah daripada lampu berdiri, tetapi dapat dipasang di dinding.</WallLamp.description>
+  <WallLamp.label>lampu dinding</WallLamp.label>
+  <Warg.tools.0.labelNoLocation>cakar</Warg.tools.0.labelNoLocation>
+  <Warg.tools.1.labelNoLocation>cakar</Warg.tools.1.labelNoLocation>
+  <Wolf_Arctic.tools.0.labelNoLocation>cakar</Wolf_Arctic.tools.0.labelNoLocation>
+  <Wolf_Arctic.tools.1.labelNoLocation>cakar</Wolf_Arctic.tools.1.labelNoLocation>
+  <Wolf_Timber.race.meatLabel>serigala meat</Wolf_Timber.race.meatLabel>
+  <Wolf_Timber.tools.0.labelNoLocation>claw</Wolf_Timber.tools.0.labelNoLocation>
+  <Wolf_Timber.tools.1.labelNoLocation>claw</Wolf_Timber.tools.1.labelNoLocation>
+  <WoolBison.description>Wol bison yang tebal dan kasar. Sangat hangat.</WoolBison.description>
+  <WoolBison.label>wol bison</WoolBison.label>
+  <WoolSheep.description>Wol domba. Ini menyediakan isolasi yang baik.</WoolSheep.description>
+  <WoolSheep.label>wol domba</WoolSheep.label>
+  <Yak.description>Yak adalah hewan ternak tangguh dengan tubuh besar, kaki pendek tetapi tebal, dan kuku belah membulat yang melebar agar dapat berjalan di salju.</Yak.description>
+  <Yak.race.meatLabel>daging yak</Yak.race.meatLabel>
+  <Yak.tools.1.label>kepala</Yak.tools.1.label>
+  <Yak.tools.2.label>kuku kiri</Yak.tools.2.label>
+  <Yak.tools.2.labelNoLocation>kuku</Yak.tools.2.labelNoLocation>
+  <Yak.tools.3.label>kuku kanan</Yak.tools.3.label>
+  <Yak.tools.3.labelNoLocation>kuku</Yak.tools.3.labelNoLocation>
+  <YorkshireTerrier.tools.0.labelNoLocation>cakar</YorkshireTerrier.tools.0.labelNoLocation>
+  <YorkshireTerrier.tools.1.labelNoLocation>cakar</YorkshireTerrier.tools.1.labelNoLocation>
+</LanguageData>

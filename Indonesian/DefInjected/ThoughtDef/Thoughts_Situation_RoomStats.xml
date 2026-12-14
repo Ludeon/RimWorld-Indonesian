@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PrisonCell.stages.0.label>awful prison cell</PrisonCell.stages.0.label>
-  <PrisonCell.stages.0.description>My prison cell is an awful place.</PrisonCell.stages.0.description>
-  <PrisonCell.stages.3.label>decent prison cell</PrisonCell.stages.3.label>
-  <PrisonCell.stages.3.description>My prison cell is pretty decent.</PrisonCell.stages.3.description>
-  <PrisonCell.stages.4.label>slightly impressive prison cell</PrisonCell.stages.4.label>
-  <PrisonCell.stages.4.description>My prison cell seems to be a nice place.</PrisonCell.stages.4.description>
-  <PrisonCell.stages.5.label>impressive prison cell</PrisonCell.stages.5.label>
-  <PrisonCell.stages.5.description>My prison cell is impressive. I can't believe they are keeping me in a room like this.</PrisonCell.stages.5.description>
-  <PrisonCell.stages.6.label>very impressive prison cell</PrisonCell.stages.6.label>
-  <PrisonCell.stages.6.description>My prison cell is very impressive. I can't believe they are keeping me in a room like this. I love it!</PrisonCell.stages.6.description>
-  <PrisonCell.stages.7.label>extremely impressive prison cell</PrisonCell.stages.7.label>
-  <PrisonCell.stages.7.description>My prison cell is extremely impressive. I can't believe they are keeping me in a room like this. I love it!</PrisonCell.stages.7.description>
-  <PrisonCell.stages.8.label>unbelievably impressive prison cell</PrisonCell.stages.8.label>
-  <PrisonCell.stages.8.description>My prison cell is unbelievably impressive. This is the best place ever!</PrisonCell.stages.8.description>
-  <PrisonCell.stages.9.label>wondrously impressive prison cell</PrisonCell.stages.9.label>
-  <PrisonCell.stages.9.description>My prison cell is the best place one can ever imagine. I can stay here forever.</PrisonCell.stages.9.description>
+  <PrisonCell.stages.0.label>sel penjara buruk</PrisonCell.stages.0.label>
+  <PrisonCell.stages.0.description>Sel penjaraku adalah tempat yang buruk.</PrisonCell.stages.0.description>
+  <PrisonCell.stages.3.label>sel penjara lumayan</PrisonCell.stages.3.label>
+  <PrisonCell.stages.3.description>Sel penjaraku lumayan bagus.</PrisonCell.stages.3.description>
+  <PrisonCell.stages.4.label>sel penjara agak mengesankan</PrisonCell.stages.4.label>
+  <PrisonCell.stages.4.description>Sel penjaraku sepertinya tempat yang bagus.</PrisonCell.stages.4.description>
+  <PrisonCell.stages.5.label>sel penjara mengesankan</PrisonCell.stages.5.label>
+  <PrisonCell.stages.5.description>Sel penjaraku mengesankan. Aku tidak percaya mereka menempatkanku di kamar seperti ini.</PrisonCell.stages.5.description>
+  <PrisonCell.stages.6.label>sel penjara sangat mengesankan</PrisonCell.stages.6.label>
+  <PrisonCell.stages.6.description>Sel penjaraku sangat mengesankan. Aku tidak percaya mereka menempatkanku di kamar seperti ini. Aku menyukainya!</PrisonCell.stages.6.description>
+  <PrisonCell.stages.7.label>sel penjara luar biasa mengesankan</PrisonCell.stages.7.label>
+  <PrisonCell.stages.7.description>Sel penjaraku luar biasa mengesankan. Aku tidak percaya mereka menempatkanku di kamar seperti ini. Aku menyukainya!</PrisonCell.stages.7.description>
+  <PrisonCell.stages.8.label>sel penjara tak terbayangkan mengesankan</PrisonCell.stages.8.label>
+  <PrisonCell.stages.8.description>Sel penjaraku luar biasa mengesankan. Ini tempat terbaik yang pernah ada!</PrisonCell.stages.8.description>
+  <PrisonCell.stages.9.label>sel penjara menakjubkan</PrisonCell.stages.9.label>
+  <PrisonCell.stages.9.description>Sel penjaraku adalah tempat terbaik yang pernah dibayangkan. Aku bisa tinggal di sini selamanya.</PrisonCell.stages.9.description>
 
   <PrisonBarracks.stages.0.label>awful barrack</PrisonBarracks.stages.0.label>
   <PrisonBarracks.stages.0.description>My prison barrack is an awful place.</PrisonBarracks.stages.0.description>
@@ -35,22 +35,22 @@
   <PrisonBarracks.stages.9.label>wondrously impressive barrack</PrisonBarracks.stages.9.label>
   <PrisonBarracks.stages.9.description>My prison barrack is wonderful! I can't believe they are keeping me in a place like this.</PrisonBarracks.stages.9.description>
 
-  <HospitalPatientRoomStats.stages.0.label>awful hospital</HospitalPatientRoomStats.stages.0.label>
-  <HospitalPatientRoomStats.stages.0.description>This hospital is awful.</HospitalPatientRoomStats.stages.0.description>
-  <HospitalPatientRoomStats.stages.1.label>dull hospital</HospitalPatientRoomStats.stages.1.label>
-  <HospitalPatientRoomStats.stages.1.description>I'm stuck in a dull hospital.</HospitalPatientRoomStats.stages.1.description>
-  <HospitalPatientRoomStats.stages.4.label>slightly impressive hospital</HospitalPatientRoomStats.stages.4.label>
-  <HospitalPatientRoomStats.stages.4.description>My hospital is slightly impressive. It makes me feel a bit better.</HospitalPatientRoomStats.stages.4.description>
-  <HospitalPatientRoomStats.stages.5.label>somewhat impressive hospital</HospitalPatientRoomStats.stages.5.label>
-  <HospitalPatientRoomStats.stages.5.description>My hospital is impressive. It makes me feel better.</HospitalPatientRoomStats.stages.5.description>
-  <HospitalPatientRoomStats.stages.6.label>very impressive hospital</HospitalPatientRoomStats.stages.6.label>
-  <HospitalPatientRoomStats.stages.6.description>My hospital is very impressive. It makes me feel better.</HospitalPatientRoomStats.stages.6.description>
-  <HospitalPatientRoomStats.stages.7.label>extremely impressive hospital</HospitalPatientRoomStats.stages.7.label>
-  <HospitalPatientRoomStats.stages.7.description>My hospital is extremely impressive. It makes me feel better already.</HospitalPatientRoomStats.stages.7.description>
-  <HospitalPatientRoomStats.stages.8.label>unbelievably impressive hospital</HospitalPatientRoomStats.stages.8.label>
-  <HospitalPatientRoomStats.stages.8.description>My hospital is unbelievably impressive. It makes me feel better already.</HospitalPatientRoomStats.stages.8.description>
-  <HospitalPatientRoomStats.stages.9.label>wondrously impressive hospital</HospitalPatientRoomStats.stages.9.label>
-  <HospitalPatientRoomStats.stages.9.description>My hospital is wonderful! It makes me feel better already.</HospitalPatientRoomStats.stages.9.description>
+  <HospitalPatientRoomStats.stages.0.label>rumah sakit buruk</HospitalPatientRoomStats.stages.0.label>
+  <HospitalPatientRoomStats.stages.0.description>Rumah sakit ini buruk.</HospitalPatientRoomStats.stages.0.description>
+  <HospitalPatientRoomStats.stages.1.label>rumah sakit membosankan</HospitalPatientRoomStats.stages.1.label>
+  <HospitalPatientRoomStats.stages.1.description>Aku terjebak di rumah sakit yang membosankan.</HospitalPatientRoomStats.stages.1.description>
+  <HospitalPatientRoomStats.stages.4.label>rumah sakit agak mengesankan</HospitalPatientRoomStats.stages.4.label>
+  <HospitalPatientRoomStats.stages.4.description>Rumah sakitku agak mengesankan. Ini membuatku merasa sedikit lebih baik.</HospitalPatientRoomStats.stages.4.description>
+  <HospitalPatientRoomStats.stages.5.label>rumah sakit mengesankan</HospitalPatientRoomStats.stages.5.label>
+  <HospitalPatientRoomStats.stages.5.description>Rumah sakitku mengesankan. Ini membuatku merasa lebih baik.</HospitalPatientRoomStats.stages.5.description>
+  <HospitalPatientRoomStats.stages.6.label>rumah sakit sangat mengesankan</HospitalPatientRoomStats.stages.6.label>
+  <HospitalPatientRoomStats.stages.6.description>Rumah sakitku sangat mengesankan. Ini membuatku merasa lebih baik.</HospitalPatientRoomStats.stages.6.description>
+  <HospitalPatientRoomStats.stages.7.label>rumah sakit luar biasa mengesankan</HospitalPatientRoomStats.stages.7.label>
+  <HospitalPatientRoomStats.stages.7.description>Rumah sakitku luar biasa mengesankan. Ini sudah membuatku merasa lebih baik.</HospitalPatientRoomStats.stages.7.description>
+  <HospitalPatientRoomStats.stages.8.label>rumah sakit mengesankan tak terbayangkan</HospitalPatientRoomStats.stages.8.label>
+  <HospitalPatientRoomStats.stages.8.description>Rumah sakitku mengesankan tak terbayangkan. Ini sudah membuatku merasa lebih baik.</HospitalPatientRoomStats.stages.8.description>
+  <HospitalPatientRoomStats.stages.9.label>rumah sakit mengagumkan</HospitalPatientRoomStats.stages.9.label>
+  <HospitalPatientRoomStats.stages.9.description>Rumah sakitku menakjubkan! Ini sudah membuatku merasa lebih baik.</HospitalPatientRoomStats.stages.9.description>
 
 
 </LanguageData>

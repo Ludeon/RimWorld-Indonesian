@@ -48,7 +48,7 @@
   <QualityCategoryShort_Good>baik</QualityCategoryShort_Good>
   <QualityCategoryShort_Excellent>sbk</QualityCategoryShort_Excellent>
   <QualityCategoryShort_Masterwork>kag</QualityCategoryShort_Masterwork>
-  <QualityCategoryShort_Legendary>legd</QualityCategoryShort_Legendary>
+  <QualityCategoryShort_Legendary>leg</QualityCategoryShort_Legendary>
 
   <!-- Hunger -->
   <HungerLevel_Starving>Kelaparan</HungerLevel_Starving>
@@ -72,7 +72,7 @@
   <!-- Steam workshop interaction -->
   <WorkshopInteractStage_CreatingItem>Membuat</WorkshopInteractStage_CreatingItem>
   <WorkshopInteractStage_SubmittingItem>Mengirim</WorkshopInteractStage_SubmittingItem>
-  <EItemUpdateStatus_k_EItemUpdateStatusInvalid>Invalid</EItemUpdateStatus_k_EItemUpdateStatusInvalid>
+  <EItemUpdateStatus_k_EItemUpdateStatusInvalid>Tidak valid</EItemUpdateStatus_k_EItemUpdateStatusInvalid>
   <EItemUpdateStatus_k_EItemUpdateStatusPreparingConfig>Mempersiapkan data konfigurasi</EItemUpdateStatus_k_EItemUpdateStatusPreparingConfig>
   <EItemUpdateStatus_k_EItemUpdateStatusPreparingContent>Mempersiapkan file konten</EItemUpdateStatus_k_EItemUpdateStatusPreparingContent>
   <EItemUpdateStatus_k_EItemUpdateStatusUploadingContent>Mengunggah konten</EItemUpdateStatus_k_EItemUpdateStatusUploadingContent>
@@ -107,7 +107,7 @@
   <TechLevel_Industrial>industri</TechLevel_Industrial>
   <TechLevel_Spacer>spasi</TechLevel_Spacer>
   <TechLevel_Ultra>ultra</TechLevel_Ultra>
-  <TechLevel_Archotech>archotech</TechLevel_Archotech>
+  <TechLevel_Archotech>arkotek</TechLevel_Archotech>
 
   <!-- Player pawns arrive method -->
   <PlayerPawnsArriveMethod_Standing>Berdiri</PlayerPawnsArriveMethod_Standing>
@@ -150,7 +150,7 @@
   <DietCategory_Dendrovorous_Short>D</DietCategory_Dendrovorous_Short>
   <DietCategory_Ovivorous_Short>Ov</DietCategory_Ovivorous_Short>
   <DietCategory_Omnivorous_Short>O</DietCategory_Omnivorous_Short>
-  <DietCategory_Carnivorous_Short>C</DietCategory_Carnivorous_Short>
+  <DietCategory_Carnivorous_Short>K</DietCategory_Carnivorous_Short>
 
   <!-- Food poison cause -->
   <FoodPoisonCause_IncompetentCook>juru masak yang tidak kompeten</FoodPoisonCause_IncompetentCook>

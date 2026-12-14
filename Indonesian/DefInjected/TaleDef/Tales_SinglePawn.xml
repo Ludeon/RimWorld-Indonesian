@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <LandedInPod.label>landed in pod</LandedInPod.label>
+  <LandedInPod.label>mendarat di kapsul</LandedInPod.label>
   <LandedInPod.rulePack.rulesStrings.0>tale_noun->[PAWN_nameDef]'s landing in a drop pod</LandedInPod.rulePack.rulesStrings.0>
   <LandedInPod.rulePack.rulesStrings.1>image->[PAWN_nameFull] landing in a drop pod [circumstance_group]</LandedInPod.rulePack.rulesStrings.1>
   <LandedInPod.rulePack.rulesStrings.2>image->[PAWN_nameFull] touching down in a drop pod [circumstance_group]</LandedInPod.rulePack.rulesStrings.2>
@@ -24,7 +24,7 @@
   <LandedInPod.rulePack.rulesStrings.19>desc_sentence->There is a [TerrainFeature] in the background.</LandedInPod.rulePack.rulesStrings.19>
   <LandedInPod.rulePack.rulesStrings.20>desc_sentence->A [PersonJob] watches silently from afar.</LandedInPod.rulePack.rulesStrings.20>
 
-  <Vomited.label>vomited</Vomited.label>
+  <Vomited.label>muntah</Vomited.label>
   <Vomited.rulePack.rulesStrings.0>tale_noun->[PAWN_nameDef]'s vomiting</Vomited.rulePack.rulesStrings.0>
   <Vomited.rulePack.rulesStrings.1>image->[PAWN_nameFull] spewing vomit onto the ground [circumstance_group]</Vomited.rulePack.rulesStrings.1>
   <Vomited.rulePack.rulesStrings.2>image->[PAWN_nameFull] looking disgusted while covered with dried vomit [circumstance_group]</Vomited.rulePack.rulesStrings.2>
@@ -43,7 +43,7 @@
   <Vomited.rulePack.rulesStrings.15>desc_sentence->[PAWN_pronoun] is surrounded by an artistically rendered halo of filth.</Vomited.rulePack.rulesStrings.15>
   <Vomited.rulePack.rulesStrings.16>desc_sentence->A [Animal] is eating from the trail of vomit in the background.</Vomited.rulePack.rulesStrings.16>
 
-  <Drunk.label>drunk</Drunk.label>
+  <Drunk.label>mabuk</Drunk.label>
   <Drunk.rulePack.rulesStrings.0>tale_noun->[PAWN_nameDef]'s extreme drunkenness</Drunk.rulePack.rulesStrings.0>
   <Drunk.rulePack.rulesStrings.1>tale_noun->[PAWN_nameDef] getting extremely drunk</Drunk.rulePack.rulesStrings.1>
   <Drunk.rulePack.rulesStrings.2>image->[PAWN_nameFull] staggering around drunk [circumstance_group]</Drunk.rulePack.rulesStrings.2>
@@ -75,7 +75,7 @@
   <Drunk.rulePack.rulesStrings.28>desc_sentence->[PAWN_pronoun] seems to have lost a shoe.</Drunk.rulePack.rulesStrings.28>
   <Drunk.rulePack.rulesStrings.29>desc_sentence->[PAWN_possessive] hair is totally mussed up.</Drunk.rulePack.rulesStrings.29>
 
-  <WasOnFire.label>on fire</WasOnFire.label>
+  <WasOnFire.label>terbakar</WasOnFire.label>
   <WasOnFire.rulePack.rulesStrings.0>tale_noun->[PAWN_nameDef] catching fire</WasOnFire.rulePack.rulesStrings.0>
   <WasOnFire.rulePack.rulesStrings.1>image->[PAWN_nameFull] frantically beating out a fire attached to [PAWN_possessive] body [circumstance_group]</WasOnFire.rulePack.rulesStrings.1>
   <WasOnFire.rulePack.rulesStrings.2>image->[PAWN_nameFull] enveloped by flame [circumstance_group]</WasOnFire.rulePack.rulesStrings.2>
@@ -95,7 +95,7 @@
   <WasOnFire.rulePack.rulesStrings.16>desc_sentence->A plume of smoke is rising off [PAWN_objective].</WasOnFire.rulePack.rulesStrings.16>
   <WasOnFire.rulePack.rulesStrings.17>desc_sentence->[PAWN_pronoun] is rendered artistically in a corpse-like way.</WasOnFire.rulePack.rulesStrings.17>
 
-  <MentalStateBerserk.label>berserk rage</MentalStateBerserk.label>
+  <MentalStateBerserk.label>mengamuk liar</MentalStateBerserk.label>
   <MentalStateBerserk.rulePack.rulesStrings.0>tale_noun->[PAWN_nameDef] going berserk</MentalStateBerserk.rulePack.rulesStrings.0>
   <MentalStateBerserk.rulePack.rulesStrings.1>image->[PAWN_nameFull] flying into a berserk rage [circumstance_group]</MentalStateBerserk.rulePack.rulesStrings.1>
   <MentalStateBerserk.rulePack.rulesStrings.2>image->[PAWN_nameFull] becoming madly, violently insane [circumstance_group]</MentalStateBerserk.rulePack.rulesStrings.2>
@@ -120,7 +120,7 @@
   <MentalStateBerserk.rulePack.rulesStrings.21>desc_sentence->[PAWN_possessive] face is set in a look of twisted serenity.</MentalStateBerserk.rulePack.rulesStrings.21>
   <MentalStateBerserk.rulePack.rulesStrings.22>desc_sentence->A single tear rolls down [PAWN_possessive] face.</MentalStateBerserk.rulePack.rulesStrings.22>
 
-  <MentalStateGaveUp.label>gave up</MentalStateGaveUp.label>
+  <MentalStateGaveUp.label>menyerah</MentalStateGaveUp.label>
   <MentalStateGaveUp.rulePack.rulesStrings.0>tale_noun->[PAWN_nameDef] giving up in despair</MentalStateGaveUp.rulePack.rulesStrings.0>
   <MentalStateGaveUp.rulePack.rulesStrings.1>image->[PAWN_nameFull] finally giving up under stress [circumstance_group]</MentalStateGaveUp.rulePack.rulesStrings.1>
   <MentalStateGaveUp.rulePack.rulesStrings.2>image->[PAWN_nameFull] sobbing uncontrollably [circumstance_group]</MentalStateGaveUp.rulePack.rulesStrings.2>
@@ -141,7 +141,7 @@
   <MentalStateGaveUp.rulePack.rulesStrings.17>desc_sentence->[PAWN_pronoun] seems to have lost a shoe.</MentalStateGaveUp.rulePack.rulesStrings.17>
   <MentalStateGaveUp.rulePack.rulesStrings.18>desc_sentence->[PAWN_possessive] hair is totally mussed up.</MentalStateGaveUp.rulePack.rulesStrings.18>
 
-  <WalkedNaked.label>walked naked</WalkedNaked.label>
+  <WalkedNaked.label>berjalan telanjang</WalkedNaked.label>
   <WalkedNaked.rulePack.rulesStrings.0>tale_noun->[PAWN_nameDef] walking around naked</WalkedNaked.rulePack.rulesStrings.0>
   <WalkedNaked.rulePack.rulesStrings.1>image->[PAWN_nameFull] [nude_action] while in a state of nature [circumstance_group]</WalkedNaked.rulePack.rulesStrings.1>
   <WalkedNaked.rulePack.rulesStrings.2>image->[PAWN_nameFull] [nude_action] in the nude [circumstance_group]</WalkedNaked.rulePack.rulesStrings.2>
@@ -166,7 +166,7 @@
   <WalkedNaked.rulePack.rulesStrings.21>desc_sentence->[PAWN_nameDef] is breathing heavily for no obvious reason.</WalkedNaked.rulePack.rulesStrings.21>
   <WalkedNaked.rulePack.rulesStrings.22>desc_sentence->[PAWN_nameDef] is fondling a shrub.</WalkedNaked.rulePack.rulesStrings.22>
 
-  <AteRawHumanlikeMeat.label>raw humanlike meat eaten</AteRawHumanlikeMeat.label>
+  <AteRawHumanlikeMeat.label>memakan daging humanoid mentah</AteRawHumanlikeMeat.label>
   <AteRawHumanlikeMeat.rulePack.rulesStrings.0>tale_noun->[PAWN_nameDef]'s eating of human meat</AteRawHumanlikeMeat.rulePack.rulesStrings.0>
   <AteRawHumanlikeMeat.rulePack.rulesStrings.1>image->[PAWN_nameFull] [eat_gerund] the meat of a fellow humanoid [circumstance_group]</AteRawHumanlikeMeat.rulePack.rulesStrings.1>
   <AteRawHumanlikeMeat.rulePack.rulesStrings.2>image->[PAWN_nameFull] [eat_gerund] meat from a humanlike arm [circumstance_group]</AteRawHumanlikeMeat.rulePack.rulesStrings.2>
@@ -192,7 +192,7 @@
   <AteRawHumanlikeMeat.rulePack.rulesStrings.22>desc_sentence->The meat is glistening and appears very succulent.</AteRawHumanlikeMeat.rulePack.rulesStrings.22>
   <AteRawHumanlikeMeat.rulePack.rulesStrings.23>desc_sentence->The meat is spilling all over [PAWN_nameDef]'s body.</AteRawHumanlikeMeat.rulePack.rulesStrings.23>
 
-  <CraftedArt.label>art crafted</CraftedArt.label>
+  <CraftedArt.label>membuat karya seni</CraftedArt.label>
   <CraftedArt.rulePack.rulesStrings.0>tale_noun->the time [PAWN_nameDef] crafted [THING_indefinite]</CraftedArt.rulePack.rulesStrings.0>
   <CraftedArt.rulePack.rulesStrings.1>image->[PAWN_nameFull] crafting [THING_indefinite] [circumstance_group]. [quality_sentence]. [title_sentence]</CraftedArt.rulePack.rulesStrings.1>
   <CraftedArt.rulePack.rulesStrings.2>image->[PAWN_nameFull] completing [PAWN_possessive] work on [THING_indefinite] [circumstance_group]. [quality_sentence]. [title_sentence]</CraftedArt.rulePack.rulesStrings.2>
@@ -219,7 +219,7 @@
   <CraftedArt.rulePack.rulesStrings.23>title_sentence->[THING_definite] is emblazoned with its title: [THING_title]</CraftedArt.rulePack.rulesStrings.23>
   <CraftedArt.rulePack.rulesStrings.24>title_sentence->The title of [THING_definite], [THING_title], hangs in the background</CraftedArt.rulePack.rulesStrings.24>
 
-  <StruckMineable.label>struck mineable</StruckMineable.label>
+  <StruckMineable.label>menemukan bahan tambang</StruckMineable.label>
   <StruckMineable.rulePack.rulesStrings.0>tale_noun->[PAWN_nameDef] striking [THING_label]</StruckMineable.rulePack.rulesStrings.0>
   <StruckMineable.rulePack.rulesStrings.1>image->[PAWN_nameFull] striking [THING_label] [circumstance_group]</StruckMineable.rulePack.rulesStrings.1>
   <StruckMineable.rulePack.rulesStrings.2>circumstance_phrase->while mining</StruckMineable.rulePack.rulesStrings.2>
@@ -235,7 +235,7 @@
   <StruckMineable.rulePack.rulesStrings.12>desc_sentence->[PAWN_nameDef] is sweaty and dirty from work.</StruckMineable.rulePack.rulesStrings.12>
   <StruckMineable.rulePack.rulesStrings.13>desc_sentence->[PAWN_nameDef] is sweaty and dirty from work.</StruckMineable.rulePack.rulesStrings.13>
 
-  <FinishedResearchProject.label>research project finished</FinishedResearchProject.label>
+  <FinishedResearchProject.label>menyelesaikan proyek penelitian</FinishedResearchProject.label>
   <FinishedResearchProject.rulePack.rulesStrings.0>tale_noun->[PAWN_nameDef] finishing research on [PROJECT_label]</FinishedResearchProject.rulePack.rulesStrings.0>
   <FinishedResearchProject.rulePack.rulesStrings.1>image->[PAWN_nameFull] working on [PROJECT_label] research project [circumstance_group]</FinishedResearchProject.rulePack.rulesStrings.1>
   <FinishedResearchProject.rulePack.rulesStrings.2>image->[PAWN_nameFull] studying the secrets of [PROJECT_label] [circumstance_group]</FinishedResearchProject.rulePack.rulesStrings.2>
@@ -249,7 +249,7 @@
   <FinishedResearchProject.rulePack.rulesStrings.10>desc_sentence->[PAWN_nameDef] is completely surrounded by an array of tools and apparatuses.</FinishedResearchProject.rulePack.rulesStrings.10>
   <FinishedResearchProject.rulePack.rulesStrings.11>desc_sentence->[PAWN_nameDef] is staring at [PAWN_possessive] discovery with a sense of wonder.</FinishedResearchProject.rulePack.rulesStrings.11>
 
-  <ButcheredHumanlikeCorpse.label>humanlike corpse butchered</ButcheredHumanlikeCorpse.label>
+  <ButcheredHumanlikeCorpse.label>menyembelih mayat humanoid</ButcheredHumanlikeCorpse.label>
 
 
 </LanguageData>

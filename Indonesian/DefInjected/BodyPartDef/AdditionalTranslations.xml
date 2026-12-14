@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <HeadWithEarHoles.label>kepala</HeadWithEarHoles.label>
+  <MechanicalTermiteBodyFirstRing.label>pertama tubuh ring</MechanicalTermiteBodyFirstRing.label>
+  <MechanicalTermiteBodyFirstRing.labelShort>tubuh ring</MechanicalTermiteBodyFirstRing.labelShort>
+  <MechanicalTermiteBodySecondRing.label>cincin tubuh kedua</MechanicalTermiteBodySecondRing.label>
+  <MechanicalTermiteBodySecondRing.labelShort>cincin tubuh</MechanicalTermiteBodySecondRing.labelShort>
+  <MechanicalTermiteBodyThirdRing.label>cincin tubuh ketiga</MechanicalTermiteBodyThirdRing.label>
+  <MechanicalTermiteBodyThirdRing.labelShort>cincin tubuh</MechanicalTermiteBodyThirdRing.labelShort>
+  <MechanicalThoraxCanManipulate.label>thorax</MechanicalThoraxCanManipulate.label>
+  <Tongue.label>lidah</Tongue.label>
+  <Tongue.removeRecipeLabelOverride>menghapus</Tongue.removeRecipeLabelOverride>
+</LanguageData>

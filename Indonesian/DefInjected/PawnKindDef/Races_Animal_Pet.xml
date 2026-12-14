@@ -3,8 +3,8 @@
 
   <YorkshireTerrier.label>yorkshire terrier</YorkshireTerrier.label>
   <YorkshireTerrier.labelPlural>yorkshire terriers</YorkshireTerrier.labelPlural>
-  <YorkshireTerrier.lifeStages.0.label>yorkshire terrier puppy</YorkshireTerrier.lifeStages.0.label>
-  <YorkshireTerrier.lifeStages.0.labelPlural>yorkshire terrier puppies</YorkshireTerrier.lifeStages.0.labelPlural>
+  <YorkshireTerrier.lifeStages.0.label>anak anjing yorkshire terrier</YorkshireTerrier.lifeStages.0.label>
+  <YorkshireTerrier.lifeStages.0.labelPlural>anak-anak anjing yorkshire terrier</YorkshireTerrier.lifeStages.0.labelPlural>
   <YorkshireTerrier.lifeStages.0.labelMale>male yorkshire terrier puppy</YorkshireTerrier.lifeStages.0.labelMale>
   <YorkshireTerrier.lifeStages.0.labelMalePlural>male yorkshire terrier puppies</YorkshireTerrier.lifeStages.0.labelMalePlural>
   <YorkshireTerrier.lifeStages.0.labelFemale>female yorkshire terrier puppy</YorkshireTerrier.lifeStages.0.labelFemale>
@@ -27,9 +27,9 @@
   <YorkshireTerrier.labelFemalePlural>female yorkshire terriers</YorkshireTerrier.labelFemalePlural>
 
   <Husky.label>husky</Husky.label>
-  <Husky.labelPlural>huskies</Husky.labelPlural>
-  <Husky.lifeStages.0.label>husky puppy</Husky.lifeStages.0.label>
-  <Husky.lifeStages.0.labelPlural>husky puppies</Husky.lifeStages.0.labelPlural>
+  <Husky.labelPlural>husky</Husky.labelPlural>
+  <Husky.lifeStages.0.label>anak anjing husky</Husky.lifeStages.0.label>
+  <Husky.lifeStages.0.labelPlural>anak-anak anjing husky</Husky.lifeStages.0.labelPlural>
   <Husky.lifeStages.0.labelMale>male husky puppy</Husky.lifeStages.0.labelMale>
   <Husky.lifeStages.0.labelMalePlural>male husky puppies</Husky.lifeStages.0.labelMalePlural>
   <Husky.lifeStages.0.labelFemale>female husky puppy</Husky.lifeStages.0.labelFemale>
@@ -53,8 +53,8 @@
 
   <LabradorRetriever.label>labrador retriever</LabradorRetriever.label>
   <LabradorRetriever.labelPlural>labrador retrievers</LabradorRetriever.labelPlural>
-  <LabradorRetriever.lifeStages.0.label>labrador puppy</LabradorRetriever.lifeStages.0.label>
-  <LabradorRetriever.lifeStages.0.labelPlural>labrador puppies</LabradorRetriever.lifeStages.0.labelPlural>
+  <LabradorRetriever.lifeStages.0.label>anak anjing labrador</LabradorRetriever.lifeStages.0.label>
+  <LabradorRetriever.lifeStages.0.labelPlural>anak-anak anjing labrador</LabradorRetriever.lifeStages.0.labelPlural>
   <LabradorRetriever.lifeStages.0.labelMale>male labrador puppy</LabradorRetriever.lifeStages.0.labelMale>
   <LabradorRetriever.lifeStages.0.labelMalePlural>male labrador puppies</LabradorRetriever.lifeStages.0.labelMalePlural>
   <LabradorRetriever.lifeStages.0.labelFemale>female labrador puppy</LabradorRetriever.lifeStages.0.labelFemale>
@@ -76,9 +76,9 @@
   <LabradorRetriever.labelFemale>female labrador retriever</LabradorRetriever.labelFemale>
   <LabradorRetriever.labelFemalePlural>female labrador retrievers</LabradorRetriever.labelFemalePlural>
 
-  <Cat.label>cat</Cat.label>
+  <Cat.label>kucing</Cat.label>
   <Cat.labelPlural>cats</Cat.labelPlural>
-  <Cat.lifeStages.0.label>kitten</Cat.lifeStages.0.label>
+  <Cat.lifeStages.0.label>anak kucing</Cat.lifeStages.0.label>
   <Cat.lifeStages.0.labelPlural>kittens</Cat.lifeStages.0.labelPlural>
   <Cat.lifeStages.0.labelMale>male kitten</Cat.lifeStages.0.labelMale>
   <Cat.lifeStages.0.labelMalePlural>male kittens</Cat.lifeStages.0.labelMalePlural>

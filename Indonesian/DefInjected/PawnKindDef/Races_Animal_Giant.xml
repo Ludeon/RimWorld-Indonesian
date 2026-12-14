@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <Rhinoceros.label>rhinoceros</Rhinoceros.label>
-  <Rhinoceros.labelPlural>rhinoceroses</Rhinoceros.labelPlural>
+  <Rhinoceros.label>badak</Rhinoceros.label>
+  <Rhinoceros.labelPlural>badak</Rhinoceros.labelPlural>
   <Rhinoceros.lifeStages.0.label>rhinoceros</Rhinoceros.lifeStages.0.label>
   <Rhinoceros.lifeStages.0.labelPlural>rhinoceroses</Rhinoceros.lifeStages.0.labelPlural>
   <Rhinoceros.lifeStages.0.labelMale>male rhinoceros</Rhinoceros.lifeStages.0.labelMale>
@@ -26,9 +26,9 @@
   <Rhinoceros.labelFemale>female rhinoceros</Rhinoceros.labelFemale>
   <Rhinoceros.labelFemalePlural>female rhinoceroses</Rhinoceros.labelFemalePlural>
 
-  <Elephant.label>elephant</Elephant.label>
+  <Elephant.label>gajah</Elephant.label>
   <Elephant.labelPlural>elephants</Elephant.labelPlural>
-  <Elephant.lifeStages.0.label>elephant calf</Elephant.lifeStages.0.label>
+  <Elephant.lifeStages.0.label>anak gajah</Elephant.lifeStages.0.label>
   <Elephant.lifeStages.0.labelPlural>elephant calfs</Elephant.lifeStages.0.labelPlural>
   <Elephant.lifeStages.0.labelMale>male elephant calf</Elephant.lifeStages.0.labelMale>
   <Elephant.lifeStages.0.labelMalePlural>male elephant calfs</Elephant.lifeStages.0.labelMalePlural>

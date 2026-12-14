@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <Chicken.label>chicken</Chicken.label>
+  <Chicken.label>ayam</Chicken.label>
   <Chicken.labelPlural>chickens</Chicken.labelPlural>
   <Chicken.lifeStages.0.label>chick</Chicken.lifeStages.0.label>
   <Chicken.lifeStages.0.labelPlural>chicks</Chicken.lifeStages.0.labelPlural>
@@ -26,7 +26,7 @@
   <Chicken.labelFemale>hen</Chicken.labelFemale>
   <Chicken.labelFemalePlural>hens</Chicken.labelFemalePlural>
 
-  <Pig.label>pig</Pig.label>
+  <Pig.label>babi</Pig.label>
   <Pig.labelPlural>pigs</Pig.labelPlural>
   <Pig.lifeStages.0.label>piglet</Pig.lifeStages.0.label>
   <Pig.lifeStages.0.labelPlural>piglets</Pig.lifeStages.0.labelPlural>
@@ -51,10 +51,10 @@
   <Pig.labelFemale>sow</Pig.labelFemale>
   <Pig.labelFemalePlural>sows</Pig.labelFemalePlural>
 
-  <Cow.label>cow</Cow.label>
+  <Cow.label>sapi</Cow.label>
   <Cow.labelPlural>cows</Cow.labelPlural>
-  <Cow.lifeStages.0.label>calf</Cow.lifeStages.0.label>
-  <Cow.lifeStages.0.labelPlural>calves</Cow.lifeStages.0.labelPlural>
+  <Cow.lifeStages.0.label>anak sapi</Cow.lifeStages.0.label>
+  <Cow.lifeStages.0.labelPlural>anak sapi</Cow.lifeStages.0.labelPlural>
   <Cow.lifeStages.0.labelMale>male calf</Cow.lifeStages.0.labelMale>
   <Cow.lifeStages.0.labelMalePlural>male calves</Cow.lifeStages.0.labelMalePlural>
   <Cow.lifeStages.0.labelFemale>female calf</Cow.lifeStages.0.labelFemale>
@@ -71,12 +71,12 @@
   <Cow.lifeStages.2.labelMalePlural>male cows</Cow.lifeStages.2.labelMalePlural>
   <Cow.lifeStages.2.labelFemale>cow</Cow.lifeStages.2.labelFemale>
   <Cow.lifeStages.2.labelFemalePlural>female cows</Cow.lifeStages.2.labelFemalePlural>
-  <Cow.labelMale>bull</Cow.labelMale>
+  <Cow.labelMale>sapi jantan</Cow.labelMale>
   <Cow.labelMalePlural>bulls</Cow.labelMalePlural>
   <Cow.labelFemale>cow</Cow.labelFemale>
   <Cow.labelFemalePlural>cows</Cow.labelFemalePlural>
 
-  <Alpaca.label>alpaca</Alpaca.label>
+  <Alpaca.label>alpaka</Alpaca.label>
   <Alpaca.labelPlural>alpacas</Alpaca.labelPlural>
   <Alpaca.lifeStages.0.label>alpaca</Alpaca.lifeStages.0.label>
   <Alpaca.lifeStages.0.labelPlural>alpaca</Alpaca.lifeStages.0.labelPlural>

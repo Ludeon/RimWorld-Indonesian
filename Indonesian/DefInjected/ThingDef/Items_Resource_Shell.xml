@@ -3,42 +3,42 @@
 
   <!-- High-explosive -->
 
-  <Shell_HighExplosive.label>high-explosive shell</Shell_HighExplosive.label>
-  <Shell_HighExplosive.description>A shell filled with high explosives. Can be fired from mortars or installed as a trap. Explodes when damaged.</Shell_HighExplosive.description>
+  <Shell_HighExplosive.label>peluru ledak tinggi</Shell_HighExplosive.label>
+  <Shell_HighExplosive.description>Sebuah cangkang berisi bahan peledak tinggi. Dapat ditembakkan dari mortir atau dipasang sebagai jebakan. Meledak saat rusak.</Shell_HighExplosive.description>
 
-  <Bullet_Shell_HighExplosive.label>high-explosive shell</Bullet_Shell_HighExplosive.label>
+  <Bullet_Shell_HighExplosive.label>granat peledak tinggi</Bullet_Shell_HighExplosive.label>
 
 
   <!-- Incendiary -->
 
-  <Shell_Incendiary.label>incendiary shell</Shell_Incendiary.label>
-  <Shell_Incendiary.description>A shell filled with flammable gel and a small explosive charge. Starts fires when detonated. Can be fired from mortars or installed as a trap. Explodes when damaged.</Shell_Incendiary.description>
+  <Shell_Incendiary.label>granat api</Shell_Incendiary.label>
+  <Shell_Incendiary.description>Granat yang diisi gel mudah terbakar dan muatan peledak kecil. Memulai api saat diletakkan. Dapat ditembakkan dari morter atau dipasang sebagai perangkap. Meledak saat rusak.</Shell_Incendiary.description>
 
-  <Bullet_Shell_Incendiary.label>incendiary shell</Bullet_Shell_Incendiary.label>
+  <Bullet_Shell_Incendiary.label>granat api</Bullet_Shell_Incendiary.label>
 
 
   <!-- EMP -->
 
-  <Shell_EMP.label>EMP shell</Shell_EMP.label>
-  <Shell_EMP.description>A shell filled with batteries and antennas, for generating an electromagnetic pulse when detonated. Electromagnetic pulses temporarily disable electrical devices and mechanoids. Can be fired from mortars or installed as a trap. Explodes when damaged.</Shell_EMP.description>
+  <Shell_EMP.label>granat EMP</Shell_EMP.label>
+  <Shell_EMP.description>Granat yang diisi baterai dan antena, untuk menghasilkan impuls elektromagnetik saat diletakkan. Impuls elektromagnetik sementara menonaktifkan perangkat listrik dan mekanoid. Dapat ditembakkan dari morter atau dipasang sebagai perangkap. Meledak saat rusak.</Shell_EMP.description>
 
-  <Bullet_Shell_EMP.label>EMP shell</Bullet_Shell_EMP.label>
+  <Bullet_Shell_EMP.label>granat EMP</Bullet_Shell_EMP.label>
 
 
   <!-- Firefoam -->
 
-  <Shell_Firefoam.label>firefoam shell</Shell_Firefoam.label>
-  <Shell_Firefoam.description>A pressurized shell filled with fire-retardant foam. Can be fired from mortars or installed as a trap. Explodes when damaged.</Shell_Firefoam.description>
+  <Shell_Firefoam.label>granat busa api</Shell_Firefoam.label>
+  <Shell_Firefoam.description>Granat tekanan yang diisi busa pemadam api. Dapat ditembakkan dari morter atau dipasang sebagai perangkap. Meledak saat rusak.</Shell_Firefoam.description>
 
-  <Bullet_Shell_Firefoam.label>firefoam shell</Bullet_Shell_Firefoam.label>
+  <Bullet_Shell_Firefoam.label>granat busa api</Bullet_Shell_Firefoam.label>
 
 
   <!-- Antigrain warhead -->
 
-  <Shell_AntigrainWarhead.label>antigrain warhead</Shell_AntigrainWarhead.label>
-  <Shell_AntigrainWarhead.description>An ultra-tech warhead powered by a grain of antimatter. Usually used by spacecraft or glitterworld war machines, it creates a huge explosion and starts fires around the target. Can be fired from mortars or installed as a trap. Explodes when damaged.</Shell_AntigrainWarhead.description>
+  <Shell_AntigrainWarhead.label>testah antigrain</Shell_AntigrainWarhead.label>
+  <Shell_AntigrainWarhead.description>Testah ultra-teknologi yang dikunci oleh butir antimateri. Biasa digunakan oleh pesawat angkasa atau mesin perang glitterworld, menciptakan peledakan besar dan memulai api di sekitar sasaran. Dapat ditembakkan dari morter atau dipasang sebagai perangkap. Meledak saat rusak.</Shell_AntigrainWarhead.description>
 
-  <Bullet_Shell_AntigrainWarhead.label>antigrain warhead</Bullet_Shell_AntigrainWarhead.label>
+  <Bullet_Shell_AntigrainWarhead.label>testah antigrain</Bullet_Shell_AntigrainWarhead.label>
 
 
 </LanguageData>

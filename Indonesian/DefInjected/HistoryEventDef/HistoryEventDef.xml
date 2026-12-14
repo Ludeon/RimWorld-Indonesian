@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AcceptedDeserter.label>menerima pembelot</AcceptedDeserter.label>
+  <AdministeredDrug.label>memberikan obat</AdministeredDrug.label>
+  <AdministeredHardDrug.label>memberikan obat keras</AdministeredHardDrug.label>
+  <AdministeredRecreationalDrug.label>memberikan obat rekreasi</AdministeredRecreationalDrug.label>
+  <AteHumanMeat.label>makan daging manusia</AteHumanMeat.label>
+  <AteHumanMeatAsIngredient.label>memakan hidangan berbahan daging manusia</AteHumanMeatAsIngredient.label>
+  <AteHumanMeatDirect.label>memakan daging manusia</AteHumanMeatDirect.label>
+  <AteInsectMeatAsIngredient.label>memakan hidangan berbahan daging serangga</AteInsectMeatAsIngredient.label>
+  <AteInsectMeatDirect.label>memakan daging serangga</AteInsectMeatDirect.label>
+  <AteNutrientPaste.label>memakan pasta nutrien</AteNutrientPaste.label>
+  <AttackedBuilding.label>bangunan diserang</AttackedBuilding.label>
+  <AttackedCaravan.label>karavan diserang</AttackedCaravan.label>
+  <AttackedMember.label>menyerang anggota</AttackedMember.label>
+  <AttackedSettlement.label>permukiman diserang</AttackedSettlement.label>
+  <Bonded.label>terikat</Bonded.label>
+  <BuildSpecificDef.label>membangun bangunan</BuildSpecificDef.label>
+  <ButcheredHuman.label>menyembelih manusia</ButcheredHuman.label>
+  <CharityRefused_ThreatReward_Joiner.label>pendatang baru menolak</CharityRefused_ThreatReward_Joiner.label>
+  <CutTree.label>membelah pohon</CutTree.label>
+  <DebugGoodwill.label>peristiwa debug</DebugGoodwill.label>
+  <DestroyedEnemyBase.label>markas musuh dihancurkan</DestroyedEnemyBase.label>
+  <DestroyedMineable.label>dinding alam dihancurkan</DestroyedMineable.label>
+  <ExecutedColonist.label>mengeksekusi kolonis</ExecutedColonist.label>
+  <ExecutedGuest.label>mengeksekusi ta Anda</ExecutedGuest.label>
+  <ExecutedPrisoner.label>mengeksekusi tahanan</ExecutedPrisoner.label>
+  <ExecutedPrisonerGuilty.label>mengeksekusi tahanan bersalah</ExecutedPrisonerGuilty.label>
+  <ExecutedPrisonerInnocent.label>mengeksekusi tahanan tak bersalah</ExecutedPrisonerInnocent.label>
+  <FailedToKeepLodgersHappy.label>gagal membuat ta Anda senang</FailedToKeepLodgersHappy.label>
+  <FriendlyExitedMapTended.label>merawat anggota</FriendlyExitedMapTended.label>
+  <GaveGift.label>memberi hadiah</GaveGift.label>
+  <GotLovin.label>berhubungan intim</GotLovin.label>
+  <GotLovin_NonSpouse.label>berhubungan intim di luar pernikahan</GotLovin_NonSpouse.label>
+  <GotLovin_Spouse.label>berhubungan intim dengan pasangan</GotLovin_Spouse.label>
+  <GotMarried_KeptName.label>mempertahankan nama</GotMarried_KeptName.label>
+  <GotMarried_SpouseCount_OneOrFewer.label>menikah dengan paling banyak satu pasangan</GotMarried_SpouseCount_OneOrFewer.label>
+  <GotMarried_SpouseCount_Two.label>menikah dengan dua pasangan atau lebih</GotMarried_SpouseCount_Two.label>
+  <GotMarried_TookMansName.label>menggunakan nama suami</GotMarried_TookMansName.label>
+  <GotMarried_TookWomansName.label>menggunakan nama istri</GotMarried_TookWomansName.label>
+  <GuiltyPrisonerDied.label>tahanan bersalah meninggal</GuiltyPrisonerDied.label>
+  <HarvestedOrganFromColonist.label>mengambil organ kolonis</HarvestedOrganFromColonist.label>
+  <HarvestedOrganFromGuest.label>mengambil organ ta Anda</HarvestedOrganFromGuest.label>
+  <IngestedDrug.label>menggunakan obat</IngestedDrug.label>
+  <IngestedHardDrug.label>menggunakan obat keras</IngestedHardDrug.label>
+  <IngestedRecreationalDrug.label>menggunakan obat rekreasi</IngestedRecreationalDrug.label>
+  <InitiatedLovin.label>memulai hubungan intim</InitiatedLovin.label>
+  <InnocentPrisonerDied.label>tahanan tak bersalah meninggal</InnocentPrisonerDied.label>
+  <InstalledProsthetic.label>protes terpasang</InstalledProsthetic.label>
+  <LaborersMissedShuttle.label>pekerja ketinggalan shuttle</LaborersMissedShuttle.label>
+  <MemberCaptured.label>anggota ditawan</MemberCaptured.label>
+  <MemberCrushed.label>anggota tertimpa</MemberCrushed.label>
+  <MemberExitedMapHealthy.label>anggota keluar dari peta tanpa cedera</MemberExitedMapHealthy.label>
+  <MemberKilled.label>anggota dibunuh</MemberKilled.label>
+  <MemberMissedShuttle.label>anggota terlambat naik pesawat ulang-alik</MemberMissedShuttle.label>
+  <MemberNeutrallyDied.label>anggota meninggal</MemberNeutrallyDied.label>
+  <MemberSold.label>anggota dijual</MemberSold.label>
+  <MemberStripped.label>anggota dilucuti pakaiannya</MemberStripped.label>
+  <Mined.label>ditambang</Mined.label>
+  <MinifiedTreeDied.label>pohon mati</MinifiedTreeDied.label>
+  <MonumentConstructionExpired.label>masa pembangunan monumen berakhir</MonumentConstructionExpired.label>
+  <MonumentConstructionMapRemoved.label>pembangunan monumen ditinggalkan</MonumentConstructionMapRemoved.label>
+  <MonumentDestroyed.label>monumen dihancurkan</MonumentDestroyed.label>
+  <ObservedLayingCorpse.label>melihat mayat tergeletak</ObservedLayingCorpse.label>
+  <ObservedLayingRottingCorpse.label>melihat mayat membusuk</ObservedLayingRottingCorpse.label>
+  <PeaceTalksBackfire.label>perundingan damai berbalik merugikan</PeaceTalksBackfire.label>
+  <PeaceTalksDisaster.label>bencana perundingan damai</PeaceTalksDisaster.label>
+  <PeaceTalksSuccess.label>perundingan damai berhasil</PeaceTalksSuccess.label>
+  <PeaceTalksTriumph.label>perundingan damai sukses besar</PeaceTalksTriumph.label>
+  <PerformedHarmfulSurgery.label>operasi berbahaya terhadap anggota</PerformedHarmfulSurgery.label>
+  <PrisonerDied.label>tahanan meninggal</PrisonerDied.label>
+  <QuestGoodwillReward.label>misi selesai</QuestGoodwillReward.label>
+  <QuestPawnArrested.label>anggota ditangkap</QuestPawnArrested.label>
+  <QuestPawnLost.label>anggota hilang di koloni</QuestPawnLost.label>
+  <QuestPrisonerEnslaved.label>memperbudak tahanan pinjaman</QuestPrisonerEnslaved.label>
+  <QuestPrisonerRecruited.label>merekrut tahanan pinjaman</QuestPrisonerRecruited.label>
+  <ReachNaturalGoodwill.label>kecenderungan menuju niat baik alami</ReachNaturalGoodwill.label>
+  <RequestedMilitaryAid.label>meminta bantuan militer</RequestedMilitaryAid.label>
+  <RequestedOrbitalTrader.label>meminta pedagang orbital</RequestedOrbitalTrader.label>
+  <RequestedTrader.label>meminta pedagang</RequestedTrader.label>
+  <Researching.label>meneliti</Researching.label>
+  <RitualDone.label>ritual selesai</RitualDone.label>
+  <SettlementProximity.label>kedekatan permukiman</SettlementProximity.label>
+  <SharedBed.label>tidur seranjang</SharedBed.label>
+  <SharedBed_NonSpouse.label>tidur seranjang di luar pernikahan</SharedBed_NonSpouse.label>
+  <SharedBed_Spouse.label>tidur seranjang dengan pasangan</SharedBed_Spouse.label>
+  <ShuttleCommanderMissedShuttle.label>komandan terlambat naik pesawat ulang-alik</ShuttleCommanderMissedShuttle.label>
+  <ShuttleDestroyed.label>shuttle dihancurkan</ShuttleDestroyed.label>
+  <ShuttleGuardsMissedShuttle.label>pengawal terlambat naik pesawat ulang-alik</ShuttleGuardsMissedShuttle.label>
+  <SoldSlave.label>menjual budak</SoldSlave.label>
+  <SowedHumanFoodPlant.label>menanam tanaman makanan</SowedHumanFoodPlant.label>
+  <SowedPlant.label>menanam tanaman</SowedPlant.label>
+  <Traded.label>berdagang</Traded.label>
+  <UsedForbiddenThing.label>menggunakan benda terlarang</UsedForbiddenThing.label>
+  <UsedHarmfulAbility.label>menggunakan kemampuan berbahaya</UsedHarmfulAbility.label>
+  <UsedHarmfulItem.label>menyakiti anggota</UsedHarmfulItem.label>
+  <XenogermAbsorbed.label>xenogerm anggota diserap</XenogermAbsorbed.label>
+</LanguageData>

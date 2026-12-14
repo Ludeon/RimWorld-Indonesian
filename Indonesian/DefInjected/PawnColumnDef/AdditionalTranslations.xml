@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Age.label>usia</Age.label>
+  <Carry.label>muatan</Carry.label>
+  <Label.headerTip>Nama</Label.headerTip>
+  <Label.label>nama</Label.label>
+  <LabelShortWithIcon.headerTip>Nama</LabelShortWithIcon.headerTip>
+  <LabelShortWithIcon.label>nama</LabelShortWithIcon.label>
+  <LabelWithIcon.headerTip>Nama</LabelWithIcon.headerTip>
+  <LabelWithIcon.label>nama</LabelWithIcon.label>
+  <LifeStage.label>tahap kehidupan</LifeStage.label>
+  <ManhunterOnDamageChance.headerTip>Peluang makhluk ini menyerang saat terluka.\n\nPeluang ini meningkat hingga tiga kali lipat jika penyerang berada lebih dekat.\n\nPeluang diperiksa setiap kali makhluk menerima kerusakan. Senjata dengan laju tembak lebih lambat dan kerusakan lebih tinggi lebih kecil kemungkinannya memicu serangan saat berburu.</ManhunterOnDamageChance.headerTip>
+  <ManhunterOnTameFailChance.headerTip>Peluang makhluk ini menyerang saat penjinak mencoba menjinakkannya tetapi gagal.</ManhunterOnTameFailChance.headerTip>
+  <Reading.label>kebijakan membaca</Reading.label>
+  <ReleaseAnimalToWild.headerTip>Lepaskan ke alam liar</ReleaseAnimalToWild.headerTip>
+  <Sterile.headerTip>Sterilkan</Sterile.headerTip>
+</LanguageData>

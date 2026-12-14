@@ -1,27 +1,48 @@
 # 📊 Progress Penerjemahan DefInjected
 
-**Selesai:** 160 / 358 file
-**Progres:** 44.69%
-z
+**Selesai:** 415 / 464 file
+**Progres:** 89.44%
+
 - [x] DefInjected\ApparelLayerDef\ApparelLayerDefs.xml
+- [x] DefInjected\BackstoryDef\InsectsRelated_Child.xml
+- [x] DefInjected\BackstoryDef\Offworld_Glitterworld_Adult.xml
+- [x] DefInjected\BackstoryDef\Offworld_Medieval_Adult.xml
+- [x] DefInjected\BackstoryDef\Offworld_Medieval_Child.xml
+- [x] DefInjected\BackstoryDef\Offworld_Nonspecific_Adult.xml
+- [x] DefInjected\BackstoryDef\Offworld_Nonspecific_Child.xml
+- [x] DefInjected\BackstoryDef\Offworld_Specific_Adult.xml
+- [x] DefInjected\BackstoryDef\Offworld_Specific_Child.xml
+- [x] DefInjected\BackstoryDef\Outsider_Adult.xml
+- [x] DefInjected\BackstoryDef\Pirate_Adult.xml
+- [x] DefInjected\BackstoryDef\Solid_Adult.xml
+- [x] DefInjected\BackstoryDef\Solid_Child.xml
+- [x] DefInjected\BackstoryDef\Solid_Rare.xml
+- [x] DefInjected\BackstoryDef\Special.xml
+- [x] DefInjected\BackstoryDef\Tribal_Adult.xml
+- [x] DefInjected\BackstoryDef\Tribal_Child.xml
+- [x] DefInjected\BeardDef\BeardDef.xml
 - [x] DefInjected\BillRepeatModeDef\BillRepeatModeDefs.xml
 - [x] DefInjected\BillStoreModeDef\BillStoreModeDefs.xml
+- [x] DefInjected\BiomeDef\AdditionalTranslations.xml
 - [x] DefInjected\BiomeDef\Biomes_Cold.xml
 - [x] DefInjected\BiomeDef\Biomes_Temperate.xml
 - [x] DefInjected\BiomeDef\Biomes_Warm.xml
 - [x] DefInjected\BiomeDef\Biomes_WarmArid.xml
 - [x] DefInjected\BiomeDef\Biomes_Water.xml
+- [x] DefInjected\BodyDef\AdditionalTranslations.xml
 - [x] DefInjected\BodyDef\Bodies_Animal_Bird.xml
 - [x] DefInjected\BodyDef\Bodies_Animal_Insect.xml
 - [x] DefInjected\BodyDef\Bodies_Animal_Quadruped.xml
 - [x] DefInjected\BodyDef\Bodies_Animal_Snake.xml
 - [x] DefInjected\BodyDef\Bodies_Humanlike.xml
 - [x] DefInjected\BodyDef\Bodies_Mechanoid.xml
+- [x] DefInjected\BodyPartDef\AdditionalTranslations.xml
 - [x] DefInjected\BodyPartDef\BodyParts_Animal.xml
 - [x] DefInjected\BodyPartDef\BodyParts_General.xml
 - [x] DefInjected\BodyPartDef\BodyParts_Humanoid.xml
 - [x] DefInjected\BodyPartDef\BodyParts_Mechanoid.xml
 - [x] DefInjected\BodyPartDef\BodyParts_Organs.xml
+- [x] DefInjected\BodyPartGroupDef\AdditionalTranslations.xml
 - [x] DefInjected\BodyPartGroupDef\BodyPartGroups.xml
 - [x] DefInjected\ChemicalDef\Alcohol_Beer.xml
 - [x] DefInjected\ChemicalDef\Ambrosia.xml
@@ -30,24 +51,43 @@ z
 - [x] DefInjected\ChemicalDef\Psychite_Yayo.xml
 - [x] DefInjected\ChemicalDef\Smokeleaf.xml
 - [x] DefInjected\ChemicalDef\WakeUp.xml
+- [x] DefInjected\ColorDef\ColorDef.xml
+- [x] DefInjected\ConceptDef\AdditionalTranslations.xml
 - [x] DefInjected\ConceptDef\Concepts_Entry.xml
 - [x] DefInjected\ConceptDef\Concepts_NotedOpportunistic.xml
 - [x] DefInjected\ConceptDef\Concepts_NotedSelfshow.xml
 - [x] DefInjected\ConceptDef\Concepts_TriggeredModal.xml
+- [x] DefInjected\ConceptDef\Example_Concepts.xml
+- [x] DefInjected\CultureDef\CultureDef.xml
+- [x] DefInjected\DamageDef\AdditionalTranslations.xml
 - [x] DefInjected\DamageDef\Damages_Environmental.xml
 - [x] DefInjected\DamageDef\Damages_Medical.xml
 - [x] DefInjected\DamageDef\Damages_MeleeWeapon.xml
 - [x] DefInjected\DamageDef\Damages_Misc.xml
 - [x] DefInjected\DamageDef\Damages_RangedWeapon.xml
 - [x] DefInjected\DamageDef\Damages_Stun.xml
+- [x] DefInjected\DebugTabMenuDef\DebugTabMenuDef.xml
 - [x] DefInjected\DesignationCategoryDef\DesignationCategories.xml
+- [x] DefInjected\DesignatorDropdownGroupDef\DesignatorDropdownGroupDef.xml
+- [x] DefInjected\DifficultyDef\AdditionalTranslations.xml
 - [x] DefInjected\DifficultyDef\Difficulties.xml
+- [x] DefInjected\DrawStyleDef\DrawStyleDef.xml
+- [x] DefInjected\DrugPolicyDef\DrugPolicyDef.xml
+- [x] DefInjected\ExpansionDef\ExpansionDef.xml
+- [x] DefInjected\ExpectationDef\AdditionalTranslations.xml
 - [x] DefInjected\ExpectationDef\Expectations.xml
+- [x] DefInjected\FactionDef\AdditionalTranslations.xml
 - [x] DefInjected\FactionDef\Factions_Hidden.xml
 - [x] DefInjected\FactionDef\Factions_Misc.xml
 - [x] DefInjected\FactionDef\Factions_Player.xml
+- [x] DefInjected\GameConditionDef\AdditionalTranslations.xml
 - [x] DefInjected\GameConditionDef\GameConditions_Misc.xml
+- [x] DefInjected\GatheringDef\GatheringDef.xml
+- [x] DefInjected\GeneDef\GeneDef.xml
+- [x] DefInjected\GoodwillSituationDef\GoodwillSituationDef.xml
+- [x] DefInjected\HairDef\AdditionalTranslations.xml
 - [x] DefInjected\HairDef\HairsGeneral.xml
+- [x] DefInjected\HediffDef\AdditionalTranslations.xml
 - [x] DefInjected\HediffDef\Alcohol_Beer.xml
 - [x] DefInjected\HediffDef\Ambrosia.xml
 - [x] DefInjected\HediffDef\GoJuice.xml
@@ -62,6 +102,7 @@ z
 - [x] DefInjected\HediffDef\Hediffs_Local_Misc.xml
 - [x] DefInjected\HediffDef\Hediffs_Local_TerrainAttacks.xml
 - [x] DefInjected\HediffDef\Luciferium.xml
+- [x] DefInjected\HediffDef\Penoxycyline.xml
 - [x] DefInjected\HediffDef\Psychite_Flake.xml
 - [x] DefInjected\HediffDef\Psychite_Tea.xml
 - [x] DefInjected\HediffDef\Psychite_Yayo.xml
@@ -70,6 +111,8 @@ z
 - [x] DefInjected\HediffGiverSetDef\HediffGiverSets.xml
 - [x] DefInjected\HistoryAutoRecorderDef\HistoryAutoRecorders.xml
 - [x] DefInjected\HistoryAutoRecorderGroupDef\HistoryAutoRecorderGroups.xml
+- [x] DefInjected\HistoryEventDef\HistoryEventDef.xml
+- [x] DefInjected\IncidentDef\AdditionalTranslations.xml
 - [x] DefInjected\IncidentDef\Incidents_Caravan_All.xml
 - [x] DefInjected\IncidentDef\Incidents_Map_Disease.xml
 - [x] DefInjected\IncidentDef\Incidents_Map_Misc.xml
@@ -77,39 +120,111 @@ z
 - [x] DefInjected\IncidentDef\Incidents_Map_Threats.xml
 - [x] DefInjected\IncidentDef\Incidents_World_Conditions.xml
 - [x] DefInjected\IncidentDef\Incidents_World_Quests.xml
+- [x] DefInjected\InfectionPathwayDef\InfectionPathwayDef.xml
+- [x] DefInjected\InspirationDef\AdditionalTranslations.xml
 - [x] DefInjected\InspirationDef\Inspirations.xml
+- [x] DefInjected\InstructionDef\AdditionalTranslations.xml
 - [x] DefInjected\InstructionDef\Instructions.xml
+- [x] DefInjected\InteractionDef\AdditionalTranslations.xml
 - [x] DefInjected\InteractionDef\Interactions_Animal.xml
 - [x] DefInjected\InteractionDef\Interactions_Prisoner.xml
 - [x] DefInjected\InteractionDef\Interactions_Romance.xml
 - [x] DefInjected\InteractionDef\Interactions_Social.xml
+- [x] DefInjected\IssueDef\IssueDef.xml
+- [x] DefInjected\JobDef\AdditionalTranslations.xml
 - [x] DefInjected\JobDef\Jobs_Animal.xml
 - [x] DefInjected\JobDef\Jobs_Caravan.xml
 - [x] DefInjected\JobDef\Jobs_Gatherings.xml
 - [x] DefInjected\JobDef\Jobs_Joy.xml
 - [x] DefInjected\JobDef\Jobs_Misc.xml
 - [x] DefInjected\JobDef\Jobs_Work.xml
+- [x] DefInjected\JoyKindDef\AdditionalTranslations.xml
 - [x] DefInjected\JoyKindDef\JoyKinds.xml
+- [x] DefInjected\KeyBindingCategoryDef\AdditionalTranslations.xml
 - [x] DefInjected\KeyBindingCategoryDef\KeyBindingCategories.xml
 - [x] DefInjected\KeyBindingCategoryDef\KeyBindingCategories_Add_Architect.xml
+- [x] DefInjected\KeyBindingDef\KeyBindingDef.xml
+- [x] DefInjected\LifeStageDef\AdditionalTranslations.xml
 - [x] DefInjected\LifeStageDef\LifeStages.xml
+- [x] DefInjected\MainButtonDef\AdditionalTranslations.xml
 - [x] DefInjected\MainButtonDef\MainButtons.xml
+- [x] DefInjected\MechWeightClassDef\MechWeightClassDef.xml
+- [x] DefInjected\MeditationFocusDef\MeditationFocusDef.xml
 - [x] DefInjected\MentalBreakDef\MentalStates_Mood.xml
+- [x] DefInjected\MentalStateDef\AdditionalTranslations.xml
 - [x] DefInjected\MentalStateDef\MentalStates_Mood.xml
 - [x] DefInjected\MentalStateDef\MentalStates_Special.xml
+- [x] DefInjected\NeedDef\AdditionalTranslations.xml
+- [x] DefInjected\NeedDef\Alcohol_Beer.xml
+- [x] DefInjected\NeedDef\Ambrosia.xml
+- [x] DefInjected\NeedDef\GoJuice.xml
+- [x] DefInjected\NeedDef\Luciferium.xml
 - [x] DefInjected\NeedDef\Needs.xml
+- [x] DefInjected\NeedDef\Psychite_Yayo.xml
+- [x] DefInjected\NeedDef\Smokeleaf.xml
+- [x] DefInjected\NeedDef\WakeUp.xml
+- [x] DefInjected\OptionCategoryDef\OptionCategoryDef.xml
+- [x] DefInjected\PawnCapacityDef\AdditionalTranslations.xml
+- [x] DefInjected\PawnCapacityDef\PawnCapacity.xml
+- [x] DefInjected\PawnColumnDef\AdditionalTranslations.xml
+- [x] DefInjected\PawnColumnDef\PawnColumns_Checkbox.xml
+- [x] DefInjected\PawnColumnDef\PawnColumns_Misc.xml
+- [x] DefInjected\PawnKindDef\AdditionalTranslations.xml
+- [x] DefInjected\PawnKindDef\PawnKinds_Mercenary.xml
+- [x] DefInjected\PawnKindDef\PawnKinds_Outlander.xml
+- [x] DefInjected\PawnKindDef\PawnKinds_Pirate.xml
 - [x] DefInjected\PawnKindDef\PawnKinds_Player.xml
+- [x] DefInjected\PawnKindDef\PawnKinds_Spacer.xml
+- [x] DefInjected\PawnKindDef\PawnKinds_Special.xml
 - [x] DefInjected\PawnKindDef\PawnKinds_Tribal.xml
+- [x] DefInjected\PawnKindDef\Races_Animal_Arid.xml
+- [x] DefInjected\PawnKindDef\Races_Animal_Bears.xml
+- [x] DefInjected\PawnKindDef\Races_Animal_BigCats.xml
+- [x] DefInjected\PawnKindDef\Races_Animal_Birds.xml
+- [x] DefInjected\PawnKindDef\Races_Animal_Giant.xml
 - [x] DefInjected\PawnKindDef\Races_Animal_Insect.xml
+- [x] DefInjected\PawnKindDef\Races_Animal_Pet.xml
+- [x] DefInjected\PawnKindDef\Races_Animal_Rodentlike.xml
+- [x] DefInjected\PawnKindDef\Races_Animal_Temperate.xml
+- [x] DefInjected\PawnKindDef\Races_Animal_WildCanines.xml
 - [x] DefInjected\PawnRelationDef\PawnRelations_FamilyByBlood.xml
+- [x] DefInjected\PawnRelationDef\PawnRelations_FamilyByChoice.xml
+- [x] DefInjected\PawnRenderTreeDef\PawnRenderTreeDef.xml
+- [x] DefInjected\PawnsArrivalModeDef\PawnsArrivalModeDef.xml
+- [x] DefInjected\PlanetLayerDef\PlanetLayerDef.xml
+- [x] DefInjected\PlanetLayerSettingsDef\PlanetLayerSettingsDef.xml
+- [x] DefInjected\PreceptDef\PreceptDef.xml
+- [x] DefInjected\PrisonerInteractionModeDef\AdditionalTranslations.xml
+- [x] DefInjected\QuestScriptDef\QuestScriptDef.xml
+- [x] DefInjected\RaidStrategyDef\AdditionalTranslations.xml
+- [x] DefInjected\RaidStrategyDef\RaidStrategies.xml
+- [x] DefInjected\RecipeDef\AdditionalTranslations.xml
 - [x] DefInjected\RecipeDef\Recipes_Add_Make.xml
+- [x] DefInjected\RecipeDef\Recipes_Butchery.xml
+- [x] DefInjected\RecipeDef\Recipes_Cremation.xml
 - [x] DefInjected\RecipeDef\Recipes_Food.xml
+- [x] DefInjected\RecipeDef\Recipes_Meals.xml
+- [x] DefInjected\RecipeDef\Recipes_Production.xml
+- [x] DefInjected\RecipeDef\Recipes_Surgery_Installations.xml
+- [x] DefInjected\RecipeDef\Recipes_Surgery_Misc.xml
+- [x] DefInjected\RecipeDef\Various_Stone.xml
+- [x] DefInjected\RecordDef\AdditionalTranslations.xml
 - [x] DefInjected\RecordDef\Records_Misc.xml
 - [x] DefInjected\RecordDef\Records_Time.xml
+- [x] DefInjected\ResearchProjectDef\AdditionalTranslations.xml
 - [x] DefInjected\ResearchProjectDef\ResearchProjects_1.xml
+- [x] DefInjected\ResearchProjectDef\ResearchProjects_2_Electricity.xml
+- [x] DefInjected\ResearchProjectDef\ResearchProjects_3_Microelectronics.xml
+- [x] DefInjected\ResearchProjectDef\ResearchProjects_4_MultiAnalyzer.xml
 - [x] DefInjected\ResearchProjectDef\ResearchProjects_Tier4_Ship.xml
+- [x] DefInjected\ResearchTabDef\AdditionalTranslations.xml
+- [x] DefInjected\ResearchTabDef\ResearchTabs.xml
+- [x] DefInjected\RitualOutcomeEffectDef\RitualOutcomeEffectDef.xml
+- [x] DefInjected\RiverDef\RiverDefs.xml
 - [x] DefInjected\RoadDef\RoadDefs.xml
+- [x] DefInjected\RoomRoleDef\AdditionalTranslations.xml
 - [x] DefInjected\RoomRoleDef\RoomRoles.xml
+- [x] DefInjected\RoomStatDef\AdditionalTranslations.xml
 - [x] DefInjected\RoomStatDef\RoomStats.xml
 - [x] DefInjected\RulePackDef\Interactions_Prisoner.xml
 - [x] DefInjected\RulePackDef\Interactions_Romance.xml
@@ -118,39 +233,171 @@ z
 - [x] DefInjected\RulePackDef\RulePacks_Combat.xml
 - [x] DefInjected\RulePackDef\RulePacks_Damage.xml
 - [x] DefInjected\RulePackDef\RulePacks_Maneuvers.xml
+- [x] DefInjected\ScenPartDef\AdditionalTranslations.xml
 - [x] DefInjected\ScenPartDef\ScenParts_Fixed.xml
 - [x] DefInjected\ScenPartDef\ScenParts_Various.xml
+- [x] DefInjected\ScenarioDef\AdditionalTranslations.xml
+- [x] DefInjected\ScenarioDef\Scenarios_Classic.xml
+- [x] DefInjected\SitePartDef\AdditionalTranslations.xml
+- [x] DefInjected\SitePartDef\AmbushEdge.xml
+- [x] DefInjected\SitePartDef\AmbushHidden.xml
 - [x] DefInjected\SitePartDef\Manhunters.xml
+- [x] DefInjected\SitePartDef\Outpost.xml
+- [x] DefInjected\SitePartDef\SleepingMechanoids.xml
+- [x] DefInjected\SkillDef\Skills.xml
+- [x] DefInjected\SpecialThingFilterDef\AdditionalTranslations.xml
 - [x] DefInjected\SpecialThingFilterDef\SpecialThingFilters.xml
+- [x] DefInjected\StatCategoryDef\AdditionalTranslations.xml
 - [x] DefInjected\StatCategoryDef\StatCategories.xml
+- [x] DefInjected\StatDef\AdditionalTranslations.xml
 - [x] DefInjected\StatDef\Stats_Apparel.xml
 - [x] DefInjected\StatDef\Stats_Basics_General.xml
 - [x] DefInjected\StatDef\Stats_Basics_Special.xml
 - [x] DefInjected\StatDef\Stats_Building_Special.xml
+- [x] DefInjected\StatDef\Stats_Pawns_Combat.xml
+- [x] DefInjected\StatDef\Stats_Pawns_General.xml
+- [x] DefInjected\StatDef\Stats_Pawns_Social.xml
+- [x] DefInjected\StatDef\Stats_Pawns_WorkGeneral.xml
+- [x] DefInjected\StatDef\Stats_Pawns_WorkMedical.xml
+- [x] DefInjected\StatDef\Stats_Pawns_WorkRecipes.xml
+- [x] DefInjected\StatDef\Stats_Stuff.xml
 - [x] DefInjected\StatDef\Stats_Weapons_Melee.xml
+- [x] DefInjected\StatDef\Stats_Weapons_Ranged.xml
+- [x] DefInjected\StorytellerDef\Storytellers.xml
+- [x] DefInjected\StuffCategoryDef\AdditionalTranslations.xml
+- [x] DefInjected\StuffCategoryDef\StuffCategories.xml
+- [x] DefInjected\StyleItemCategoryDef\StyleItemCategoryDef.xml
+- [x] DefInjected\SurgeryOutcomeEffectDef\SurgeryOutcomeEffectDef.xml
+- [x] DefInjected\TaleDef\AdditionalTranslations.xml
 - [x] DefInjected\TaleDef\Tales_Caravan.xml
 - [x] DefInjected\TaleDef\Tales_DoublePawn.xml
+- [x] DefInjected\TaleDef\Tales_DoublePawn_Relationships.xml
+- [x] DefInjected\TaleDef\Tales_Event.xml
+- [x] DefInjected\TaleDef\Tales_Health.xml
 - [x] DefInjected\TaleDef\Tales_Incident.xml
+- [x] DefInjected\TaleDef\Tales_Job.xml
+- [x] DefInjected\TaleDef\Tales_SinglePawn.xml
+- [x] DefInjected\TattooDef\TattooDef.xml
+- [x] DefInjected\TerrainAffordanceDef\AdditionalTranslations.xml
 - [x] DefInjected\TerrainAffordanceDef\TerrainAffordances.xml
+- [x] DefInjected\TerrainDef\AdditionalTranslations.xml
 - [x] DefInjected\TerrainDef\Terrain_Floors.xml
+- [x] DefInjected\TerrainDef\Terrain_Floors_Burned.xml
+- [x] DefInjected\TerrainDef\Terrain_Floors_StoneTile.xml
+- [x] DefInjected\TerrainDef\Terrain_Natural.xml
+- [x] DefInjected\TerrainDef\Terrain_Road.xml
+- [x] DefInjected\TerrainDef\Terrain_Special.xml
+- [x] DefInjected\TerrainDef\Terrain_Water.xml
+- [x] DefInjected\TerrainTemplateDef\TerrainTemplateDef.xml
+- [x] DefInjected\ThingCategoryDef\AdditionalTranslations.xml
 - [x] DefInjected\ThingCategoryDef\ThingCategories.xml
+- [x] DefInjected\ThingDef\AdditionalTranslations.xml
+- [x] DefInjected\ThingDef\Alcohol_Beer.xml
+- [x] DefInjected\ThingDef\Ambrosia.xml
+- [x] DefInjected\ThingDef\Apparel_Belts.xml
+- [x] DefInjected\ThingDef\Apparel_Headgear.xml
 - [x] DefInjected\ThingDef\Apparel_Various.xml
+- [x] DefInjected\ThingDef\Buildings_Ancient.xml
+- [x] DefInjected\ThingDef\Buildings_Art.xml
 - [x] DefInjected\ThingDef\Buildings_Furniture.xml
+- [x] DefInjected\ThingDef\Buildings_Joy.xml
+- [x] DefInjected\ThingDef\Buildings_Misc.xml
+- [x] DefInjected\ThingDef\Buildings_Natural.xml
+- [x] DefInjected\ThingDef\Buildings_Power.xml
 - [x] DefInjected\ThingDef\Buildings_Production.xml
+- [x] DefInjected\ThingDef\Buildings_Security.xml
+- [x] DefInjected\ThingDef\Buildings_Ship.xml
+- [x] DefInjected\ThingDef\Buildings_Special.xml
+- [x] DefInjected\ThingDef\Buildings_Structure.xml
+- [x] DefInjected\ThingDef\Buildings_Temperature.xml
 - [x] DefInjected\ThingDef\Ethereal_OrbitalStrikes.xml
+- [x] DefInjected\ThingDef\Ethereal_Skyfallers.xml
+- [x] DefInjected\ThingDef\Ethereal_Various.xml
+- [x] DefInjected\ThingDef\Filth_Various.xml
+- [x] DefInjected\ThingDef\GoJuice.xml
+- [x] DefInjected\ThingDef\Items_Artifacts.xml
+- [x] DefInjected\ThingDef\Items_BodyParts.xml
+- [x] DefInjected\ThingDef\Items_Exotic.xml
+- [x] DefInjected\ThingDef\Items_Food.xml
+- [x] DefInjected\ThingDef\Items_Implants.xml
+- [x] DefInjected\ThingDef\Items_Luxury.xml
+- [x] DefInjected\ThingDef\Items_Resource_AnimalProduct.xml
+- [x] DefInjected\ThingDef\Items_Resource_Manufactured.xml
+- [x] DefInjected\ThingDef\Items_Resource_RawPlant.xml
+- [x] DefInjected\ThingDef\Items_Resource_Shell.xml
+- [x] DefInjected\ThingDef\Items_Resource_Stuff.xml
+- [x] DefInjected\ThingDef\Items_Resource_Stuff_Leather.xml
+- [x] DefInjected\ThingDef\Items_Unfinished.xml
+- [x] DefInjected\ThingDef\Luciferium.xml
+- [x] DefInjected\ThingDef\MeleeMedieval.xml
+- [x] DefInjected\ThingDef\MeleeNeolithic.xml
+- [x] DefInjected\ThingDef\Penoxycyline.xml
+- [x] DefInjected\ThingDef\Plants_Cave.xml
+- [x] DefInjected\ThingDef\Plants_Cultivated_Decorative.xml
+- [x] DefInjected\ThingDef\Plants_Cultivated_Farm.xml
 - [x] DefInjected\ThingDef\Plants_Special.xml
+- [x] DefInjected\ThingDef\Plants_Wild_Arid.xml
+- [x] DefInjected\ThingDef\Plants_Wild_General.xml
+- [x] DefInjected\ThingDef\Plants_Wild_Swamp.xml
+- [x] DefInjected\ThingDef\Plants_Wild_Temperate.xml
+- [x] DefInjected\ThingDef\Plants_Wild_Tropical.xml
+- [x] DefInjected\ThingDef\Psychite_Flake.xml
+- [x] DefInjected\ThingDef\Psychite_Tea.xml
+- [x] DefInjected\ThingDef\Psychite_Yayo.xml
 - [x] DefInjected\ThingDef\Races_Animal_Arid.xml
+- [x] DefInjected\ThingDef\Races_Animal_Bears.xml
+- [x] DefInjected\ThingDef\Races_Animal_BigCats.xml
 - [x] DefInjected\ThingDef\Races_Animal_Birds.xml
 - [x] DefInjected\ThingDef\Races_Animal_Farm.xml
+- [x] DefInjected\ThingDef\Races_Animal_Giant.xml
+- [x] DefInjected\ThingDef\Races_Animal_Hares.xml
 - [x] DefInjected\ThingDef\Races_Animal_Insect.xml
+- [x] DefInjected\ThingDef\Races_Animal_Pet.xml
 - [x] DefInjected\ThingDef\Races_Animal_Rodentlike.xml
 - [x] DefInjected\ThingDef\Races_Animal_Temperate.xml
+- [x] DefInjected\ThingDef\Races_Animal_Tropical.xml
+- [x] DefInjected\ThingDef\Races_Animal_WildCanines.xml
 - [x] DefInjected\ThingDef\Races_Humanlike.xml
+- [x] DefInjected\ThingDef\Races_Mechanoid.xml
+- [x] DefInjected\ThingDef\RangedIndustrial.xml
+- [x] DefInjected\ThingDef\RangedIndustrialConsumable.xml
+- [x] DefInjected\ThingDef\RangedIndustrialGrenades.xml
+- [x] DefInjected\ThingDef\RangedNeolithic.xml
+- [x] DefInjected\ThingDef\RangedSpacer.xml
+- [x] DefInjected\ThingDef\RangedSpecial.xml
+- [x] DefInjected\ThingDef\Smokeleaf.xml
+- [x] DefInjected\ThingDef\Things_Special.xml
+- [x] DefInjected\ThingDef\Various_Stone.xml
 - [x] DefInjected\ThingDef\_Terrain_Extra.xml
+- [x] DefInjected\ThinkTreeDef\ThinkTreeDef.xml
+- [x] DefInjected\ThoughtDef\AdditionalTranslations.xml
 - [x] DefInjected\ThoughtDef\Alcohol_Beer.xml
+- [x] DefInjected\ThoughtDef\Ambrosia.xml
+- [x] DefInjected\ThoughtDef\GoJuice.xml
+- [x] DefInjected\ThoughtDef\Psychite_Flake.xml
+- [x] DefInjected\ThoughtDef\Psychite_Tea.xml
+- [x] DefInjected\ThoughtDef\Psychite_Yayo.xml
+- [x] DefInjected\ThoughtDef\Smokeleaf.xml
+- [x] DefInjected\ThoughtDef\Thoughts_Memory_Death.xml
+- [x] DefInjected\ThoughtDef\Thoughts_Memory_Debug.xml
+- [x] DefInjected\ThoughtDef\Thoughts_Memory_Eating.xml
+- [x] DefInjected\ThoughtDef\Thoughts_Memory_Gatherings.xml
+- [x] DefInjected\ThoughtDef\Thoughts_Memory_Misc.xml
+- [x] DefInjected\ThoughtDef\Thoughts_Memory_RoomStats.xml
+- [x] DefInjected\ThoughtDef\Thoughts_Memory_Social.xml
+- [x] DefInjected\ThoughtDef\Thoughts_Memory_Special.xml
 - [x] DefInjected\ThoughtDef\Thoughts_Situation_General.xml
+- [x] DefInjected\ThoughtDef\Thoughts_Situation_Needs.xml
+- [x] DefInjected\ThoughtDef\Thoughts_Situation_RoomStats.xml
+- [x] DefInjected\ThoughtDef\Thoughts_Situation_Social.xml
 - [x] DefInjected\ThoughtDef\Thoughts_Situation_Special.xml
+- [x] DefInjected\ThoughtDef\Thoughts_Situation_Traits.xml
+- [x] DefInjected\ThoughtDef\Thoughts_Situation_TraitsPerm.xml
+- [x] DefInjected\ThoughtDef\WakeUp.xml
+- [x] DefInjected\TileMutatorDef\TileMutatorDef.xml
 - [x] DefInjected\TimeAssignmentDef\TimeAssignments.xml
+- [x] DefInjected\TipSetDef\TipSetDef.xml
+- [x] DefInjected\ToolCapacityDef\ToolCapacityDef.xml
 - [x] DefInjected\TraderKindDef\TraderKinds_Caravan_Neolithic.xml
 - [x] DefInjected\TraderKindDef\TraderKinds_Caravan_Outlander.xml
 - [x] DefInjected\TraderKindDef\TraderKinds_Orbital_Misc.xml
@@ -158,61 +405,34 @@ z
 - [x] DefInjected\TraderKindDef\TraderKinds_Visitor_Outlander.xml
 - [x] DefInjected\TrainabilityDef\TrainabilityDefs.xml
 - [x] DefInjected\TrainableDef\Trainables.xml
+- [x] DefInjected\TraitDef\AdditionalTranslations.xml
+- [x] DefInjected\TraitDef\Traits_Singular.xml
+- [x] DefInjected\TraitDef\Traits_Spectrum.xml
 - [x] DefInjected\TransferableSorterDef\TransferableSorters.xml
+- [x] DefInjected\WeaponClassDef\WeaponClassDef.xml
+- [x] DefInjected\WeatherDef\AdditionalTranslations.xml
 - [x] DefInjected\WeatherDef\Weathers.xml
+- [x] DefInjected\WorkGiverDef\AdditionalTranslations.xml
 - [x] DefInjected\WorkGiverDef\WorkGivers.xml
 - [x] DefInjected\WorkTypeDef\WorkTypes.xml
+- [x] DefInjected\WorldObjectDef\AdditionalTranslations.xml
 - [x] DefInjected\WorldObjectDef\Incidents_Caravan_All.xml
-- [ ] DefInjected\ConceptDef\Example_Concepts.xml
-- [ ] DefInjected\HediffDef\Penoxycyline.xml
-- [ ] DefInjected\NeedDef\Alcohol_Beer.xml
-- [ ] DefInjected\NeedDef\Ambrosia.xml
-- [ ] DefInjected\NeedDef\GoJuice.xml
-- [ ] DefInjected\NeedDef\Luciferium.xml
-- [ ] DefInjected\NeedDef\Psychite_Yayo.xml
-- [ ] DefInjected\NeedDef\Smokeleaf.xml
-- [ ] DefInjected\NeedDef\WakeUp.xml
-- [ ] DefInjected\PawnCapacityDef\PawnCapacity.xml
+- [x] DefInjected\WorldObjectDef\WorldObjects.xml
+- [ ] DefInjected\ApparelLayerDef\AdditionalTranslations.xml
+- [ ] DefInjected\DutyDef\DutyDef.xml
+- [ ] DefInjected\GeneCategoryDef\GeneCategoryDef.xml
+- [ ] DefInjected\HistoryAutoRecorderDef\AdditionalTranslations.xml
+- [ ] DefInjected\OrderedTakeGroupDef\OrderedTakeGroupDef.xml
 - [ ] DefInjected\PawnColumnDef\PawnColumns_Add.xml
-- [ ] DefInjected\PawnColumnDef\PawnColumns_Checkbox.xml
 - [ ] DefInjected\PawnColumnDef\PawnColumns_Icon.xml
-- [ ] DefInjected\PawnColumnDef\PawnColumns_Misc.xml
-- [ ] DefInjected\PawnKindDef\PawnKinds_Mercenary.xml
-- [ ] DefInjected\PawnKindDef\PawnKinds_Outlander.xml
-- [ ] DefInjected\PawnKindDef\PawnKinds_Pirate.xml
-- [ ] DefInjected\PawnKindDef\PawnKinds_Spacer.xml
-- [ ] DefInjected\PawnKindDef\PawnKinds_Special.xml
-- [ ] DefInjected\PawnKindDef\Races_Animal_Arid.xml
-- [ ] DefInjected\PawnKindDef\Races_Animal_Bears.xml
-- [ ] DefInjected\PawnKindDef\Races_Animal_BigCats.xml
-- [ ] DefInjected\PawnKindDef\Races_Animal_Birds.xml
 - [ ] DefInjected\PawnKindDef\Races_Animal_Farm.xml
-- [ ] DefInjected\PawnKindDef\Races_Animal_Giant.xml
 - [ ] DefInjected\PawnKindDef\Races_Animal_Hares.xml
-- [ ] DefInjected\PawnKindDef\Races_Animal_Pet.xml
-- [ ] DefInjected\PawnKindDef\Races_Animal_Rodentlike.xml
-- [ ] DefInjected\PawnKindDef\Races_Animal_Temperate.xml
 - [ ] DefInjected\PawnKindDef\Races_Animal_Tropical.xml
-- [ ] DefInjected\PawnKindDef\Races_Animal_WildCanines.xml
 - [ ] DefInjected\PawnKindDef\Races_Mechanoid.xml
-- [ ] DefInjected\PawnRelationDef\PawnRelations_FamilyByChoice.xml
 - [ ] DefInjected\PawnRelationDef\PawnRelations_Misc.xml
 - [ ] DefInjected\PrisonerInteractionModeDef\PrisonerInteractionMode.xml
-- [ ] DefInjected\RaidStrategyDef\RaidStrategies.xml
 - [ ] DefInjected\RecipeDef\Alcohol_Beer.xml
 - [ ] DefInjected\RecipeDef\Recipes_Add_Administer.xml
-- [ ] DefInjected\RecipeDef\Recipes_Butchery.xml
-- [ ] DefInjected\RecipeDef\Recipes_Cremation.xml
-- [ ] DefInjected\RecipeDef\Recipes_Meals.xml
-- [ ] DefInjected\RecipeDef\Recipes_Production.xml
-- [ ] DefInjected\RecipeDef\Recipes_Surgery_Installations.xml
-- [ ] DefInjected\RecipeDef\Recipes_Surgery_Misc.xml
-- [ ] DefInjected\RecipeDef\Various_Stone.xml
-- [ ] DefInjected\ResearchProjectDef\ResearchProjects_2_Electricity.xml
-- [ ] DefInjected\ResearchProjectDef\ResearchProjects_3_Microelectronics.xml
-- [ ] DefInjected\ResearchProjectDef\ResearchProjects_4_MultiAnalyzer.xml
-- [ ] DefInjected\ResearchTabDef\ResearchTabs.xml
-- [ ] DefInjected\RiverDef\RiverDefs.xml
 - [ ] DefInjected\RoofDef\Roofs.xml
 - [ ] DefInjected\RulePackDef\RulePacks_Art_DescriptionsPhysical.xml
 - [ ] DefInjected\RulePackDef\RulePacks_Art_ImagesTaleless.xml
@@ -232,132 +452,18 @@ z
 - [ ] DefInjected\RulePackDef\RulePacks_Seeds.xml
 - [ ] DefInjected\RulePackDef\RulePacks_Transitions.xml
 - [ ] DefInjected\RulePackDef\RulePacks_Utility.xml
-- [ ] DefInjected\ScenarioDef\Scenarios_Classic.xml
 - [ ] DefInjected\SiteCoreDef\DownedRefugee.xml
 - [ ] DefInjected\SiteCoreDef\ItemStash.xml
 - [ ] DefInjected\SiteCoreDef\Nothing.xml
 - [ ] DefInjected\SiteCoreDef\PreciousLump.xml
 - [ ] DefInjected\SiteCoreDef\PrisonerWillingToJoin.xml
-- [ ] DefInjected\SitePartDef\AmbushEdge.xml
-- [ ] DefInjected\SitePartDef\AmbushHidden.xml
-- [ ] DefInjected\SitePartDef\Outpost.xml
-- [ ] DefInjected\SitePartDef\SleepingMechanoids.xml
 - [ ] DefInjected\SitePartDef\Turrets.xml
-- [ ] DefInjected\SkillDef\Skills.xml
-- [ ] DefInjected\StatDef\Stats_Pawns_Combat.xml
-- [ ] DefInjected\StatDef\Stats_Pawns_General.xml
-- [ ] DefInjected\StatDef\Stats_Pawns_Social.xml
-- [ ] DefInjected\StatDef\Stats_Pawns_WorkGeneral.xml
-- [ ] DefInjected\StatDef\Stats_Pawns_WorkMedical.xml
-- [ ] DefInjected\StatDef\Stats_Pawns_WorkRecipes.xml
-- [ ] DefInjected\StatDef\Stats_Stuff.xml
-- [ ] DefInjected\StatDef\Stats_Weapons_Ranged.xml
-- [ ] DefInjected\StorytellerDef\Storytellers.xml
-- [ ] DefInjected\StuffCategoryDef\StuffCategories.xml
-- [ ] DefInjected\TaleDef\Tales_DoublePawn_Relationships.xml
-- [ ] DefInjected\TaleDef\Tales_Event.xml
-- [ ] DefInjected\TaleDef\Tales_Health.xml
-- [ ] DefInjected\TaleDef\Tales_Job.xml
-- [ ] DefInjected\TaleDef\Tales_SinglePawn.xml
 - [ ] DefInjected\TerrainDef\Terrain_Add.xml
-- [ ] DefInjected\TerrainDef\Terrain_Floors_Burned.xml
-- [ ] DefInjected\TerrainDef\Terrain_Floors_StoneTile.xml
-- [ ] DefInjected\TerrainDef\Terrain_Natural.xml
-- [ ] DefInjected\TerrainDef\Terrain_Road.xml
-- [ ] DefInjected\TerrainDef\Terrain_Special.xml
-- [ ] DefInjected\TerrainDef\Terrain_Water.xml
-- [ ] DefInjected\ThingDef\Alcohol_Beer.xml
-- [ ] DefInjected\ThingDef\Ambrosia.xml
-- [ ] DefInjected\ThingDef\Apparel_Belts.xml
-- [ ] DefInjected\ThingDef\Apparel_Headgear.xml
-- [ ] DefInjected\ThingDef\Buildings_Ancient.xml
-- [ ] DefInjected\ThingDef\Buildings_Art.xml
 - [ ] DefInjected\ThingDef\Buildings_Exotic.xml
-- [ ] DefInjected\ThingDef\Buildings_Joy.xml
-- [ ] DefInjected\ThingDef\Buildings_Misc.xml
-- [ ] DefInjected\ThingDef\Buildings_Natural.xml
-- [ ] DefInjected\ThingDef\Buildings_Power.xml
-- [ ] DefInjected\ThingDef\Buildings_Security.xml
-- [ ] DefInjected\ThingDef\Buildings_Ship.xml
-- [ ] DefInjected\ThingDef\Buildings_Special.xml
-- [ ] DefInjected\ThingDef\Buildings_Structure.xml
-- [ ] DefInjected\ThingDef\Buildings_Temperature.xml
 - [ ] DefInjected\ThingDef\Ethereal_SignalActions.xml
-- [ ] DefInjected\ThingDef\Ethereal_Skyfallers.xml
-- [ ] DefInjected\ThingDef\Ethereal_Various.xml
-- [ ] DefInjected\ThingDef\Filth_Various.xml
 - [ ] DefInjected\ThingDef\Gas_Various.xml
-- [ ] DefInjected\ThingDef\GoJuice.xml
-- [ ] DefInjected\ThingDef\Items_Artifacts.xml
-- [ ] DefInjected\ThingDef\Items_BodyParts.xml
-- [ ] DefInjected\ThingDef\Items_Exotic.xml
-- [ ] DefInjected\ThingDef\Items_Food.xml
-- [ ] DefInjected\ThingDef\Items_Implants.xml
-- [ ] DefInjected\ThingDef\Items_Luxury.xml
-- [ ] DefInjected\ThingDef\Items_Resource_AnimalProduct.xml
-- [ ] DefInjected\ThingDef\Items_Resource_Manufactured.xml
-- [ ] DefInjected\ThingDef\Items_Resource_RawPlant.xml
-- [ ] DefInjected\ThingDef\Items_Resource_Shell.xml
-- [ ] DefInjected\ThingDef\Items_Resource_Stuff.xml
-- [ ] DefInjected\ThingDef\Items_Resource_Stuff_Leather.xml
-- [ ] DefInjected\ThingDef\Items_Unfinished.xml
-- [ ] DefInjected\ThingDef\Luciferium.xml
-- [ ] DefInjected\ThingDef\MeleeMedieval.xml
-- [ ] DefInjected\ThingDef\MeleeNeolithic.xml
-- [ ] DefInjected\ThingDef\Penoxycyline.xml
-- [ ] DefInjected\ThingDef\Plants_Cave.xml
-- [ ] DefInjected\ThingDef\Plants_Cultivated_Decorative.xml
-- [ ] DefInjected\ThingDef\Plants_Cultivated_Farm.xml
-- [ ] DefInjected\ThingDef\Plants_Wild_Arid.xml
-- [ ] DefInjected\ThingDef\Plants_Wild_General.xml
-- [ ] DefInjected\ThingDef\Plants_Wild_Swamp.xml
-- [ ] DefInjected\ThingDef\Plants_Wild_Temperate.xml
-- [ ] DefInjected\ThingDef\Plants_Wild_Tropical.xml
-- [ ] DefInjected\ThingDef\Psychite_Flake.xml
-- [ ] DefInjected\ThingDef\Psychite_Tea.xml
-- [ ] DefInjected\ThingDef\Psychite_Yayo.xml
-- [ ] DefInjected\ThingDef\Races_Animal_Bears.xml
-- [ ] DefInjected\ThingDef\Races_Animal_BigCats.xml
-- [ ] DefInjected\ThingDef\Races_Animal_Giant.xml
-- [ ] DefInjected\ThingDef\Races_Animal_Hares.xml
-- [ ] DefInjected\ThingDef\Races_Animal_Pet.xml
-- [ ] DefInjected\ThingDef\Races_Animal_Tropical.xml
-- [ ] DefInjected\ThingDef\Races_Animal_WildCanines.xml
-- [ ] DefInjected\ThingDef\Races_Mechanoid.xml
-- [ ] DefInjected\ThingDef\RangedIndustrial.xml
-- [ ] DefInjected\ThingDef\RangedIndustrialConsumable.xml
-- [ ] DefInjected\ThingDef\RangedIndustrialGrenades.xml
 - [ ] DefInjected\ThingDef\RangedMechanoid.xml
-- [ ] DefInjected\ThingDef\RangedNeolithic.xml
-- [ ] DefInjected\ThingDef\RangedSpacer.xml
-- [ ] DefInjected\ThingDef\RangedSpecial.xml
-- [ ] DefInjected\ThingDef\Smokeleaf.xml
-- [ ] DefInjected\ThingDef\Things_Special.xml
-- [ ] DefInjected\ThingDef\Various_Stone.xml
 - [ ] DefInjected\ThingDef\WakeUp.xml
 - [ ] DefInjected\ThingDef\_Things_Mote.xml
-- [ ] DefInjected\ThoughtDef\Ambrosia.xml
 - [ ] DefInjected\ThoughtDef\Expectations.xml
-- [ ] DefInjected\ThoughtDef\GoJuice.xml
-- [ ] DefInjected\ThoughtDef\Psychite_Flake.xml
-- [ ] DefInjected\ThoughtDef\Psychite_Tea.xml
-- [ ] DefInjected\ThoughtDef\Psychite_Yayo.xml
-- [ ] DefInjected\ThoughtDef\Smokeleaf.xml
-- [ ] DefInjected\ThoughtDef\Thoughts_Memory_Death.xml
-- [ ] DefInjected\ThoughtDef\Thoughts_Memory_Debug.xml
-- [ ] DefInjected\ThoughtDef\Thoughts_Memory_Eating.xml
-- [ ] DefInjected\ThoughtDef\Thoughts_Memory_Gatherings.xml
-- [ ] DefInjected\ThoughtDef\Thoughts_Memory_Misc.xml
-- [ ] DefInjected\ThoughtDef\Thoughts_Memory_RoomStats.xml
-- [ ] DefInjected\ThoughtDef\Thoughts_Memory_Social.xml
-- [ ] DefInjected\ThoughtDef\Thoughts_Memory_Special.xml
-- [ ] DefInjected\ThoughtDef\Thoughts_Situation_Needs.xml
-- [ ] DefInjected\ThoughtDef\Thoughts_Situation_RoomStats.xml
-- [ ] DefInjected\ThoughtDef\Thoughts_Situation_Social.xml
-- [ ] DefInjected\ThoughtDef\Thoughts_Situation_Traits.xml
-- [ ] DefInjected\ThoughtDef\Thoughts_Situation_TraitsPerm.xml
-- [ ] DefInjected\ThoughtDef\WakeUp.xml
 - [ ] DefInjected\TraitDef\Example_Traits.xml
-- [ ] DefInjected\TraitDef\Traits_Singular.xml
-- [ ] DefInjected\TraitDef\Traits_Spectrum.xml
-- [ ] DefInjected\WorldObjectDef\WorldObjects.xml

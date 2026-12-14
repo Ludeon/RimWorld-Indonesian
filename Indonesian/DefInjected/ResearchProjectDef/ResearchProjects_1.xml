@@ -3,80 +3,80 @@
 
   <!-- Column 1 -->
 
-  <PsychoidBrewing.label>psychoid brewing</PsychoidBrewing.label>
-  <PsychoidBrewing.description>Prepare psychoid leaves into a mildly euphoria-inducing and addictive tea at the campfire or cooking stove.</PsychoidBrewing.description>
+  <PsychoidBrewing.label>seduhan psikoid</PsychoidBrewing.label>
+  <PsychoidBrewing.description>Siapkan daun psikoid menjadi teh yang sedikit menimbulkan euforia dan membuat ketagihan di api unggun atau kompor memasak.</PsychoidBrewing.description>
 
-  <TreeSowing.label>tree sowing</TreeSowing.label>
-  <TreeSowing.description>Sow the local biome's natural trees in your fields.</TreeSowing.description>
+  <TreeSowing.label>penaburan pohon</TreeSowing.label>
+  <TreeSowing.description>Tabur pohon alami bioma lokal di ladang Anda.</TreeSowing.description>
 
-  <Brewing.label>beer brewing</Brewing.label>
-  <Brewing.description>Build a brewery and fermenting vats to transform hops into tasty, tasty beer.</Brewing.description>
+  <Brewing.label>pembuatan bir</Brewing.label>
+  <Brewing.description>Bangun tempat pembuatan bir dan tong fermentasi untuk mengubah hop menjadi bir yang lezat.</Brewing.description>
 
-  <ComplexFurniture.label>complex furniture</ComplexFurniture.label>
+  <ComplexFurniture.label>perabot rumit</ComplexFurniture.label>
   <ComplexFurniture.description>Build complex furniture like beds, end tables, dining chairs, armchairs, dressers, tool cabinets, billiard tables, and poker tables, vents, sarcophagi, and more.</ComplexFurniture.description>
 
-  <PassiveCooler.label>passive cooler</PassiveCooler.label>
+  <PassiveCooler.label>pendingin pasif</PassiveCooler.label>
   <PassiveCooler.description>Make passive coolers, to cool indoor spaces without using electricity.</PassiveCooler.description>
 
-  <Stonecutting.label>stonecutting</Stonecutting.label>
-  <Stonecutting.description>Cut rock chunks into stone blocks for use in construction. Build beautiful stone tile floors or ugly concrete walkways.</Stonecutting.description>
+  <Stonecutting.label>pemotongan batu</Stonecutting.label>
+  <Stonecutting.description>Potong bongkahan batu menjadi blok batu untuk konstruksi. Bangun lantai ubin batu yang indah atau jalan beton yang buruk.</Stonecutting.description>
 
-  <ComplexClothing.label>complex clothing</ComplexClothing.label>
-  <ComplexClothing.description>Tailor complicated garments like pants, dusters, and cowboy hats.</ComplexClothing.description>
+  <ComplexClothing.label>pakaian rumit</ComplexClothing.label>
+  <ComplexClothing.description>Jahit pakaian rumit seperti celana, duster, dan topi koboi.</ComplexClothing.description>
 
 
   <!-- Column 2 -->
 
-  <DrugProduction.label>drug production</DrugProduction.label>
-  <DrugProduction.description>Build a drug lab for basic drug synthesis. Further research is required to make specific drugs.</DrugProduction.description>
+  <DrugProduction.label>produksi obat</DrugProduction.label>
+  <DrugProduction.description>Bangun laboratorium obat untuk sintesis obat dasar. Penelitian lebih lanjut diperlukan untuk membuat obat tertentu.</DrugProduction.description>
 
-  <Cocoa.label>cocoa</Cocoa.label>
+  <Cocoa.label>kakao</Cocoa.label>
   <Cocoa.description>Sow cocoa trees to create your own delicious chocolate. Eating chocolate fulfills the need for recreation, and it's valuable on the market too.</Cocoa.description>
 
   <Devilstrand.label>devilstrand</Devilstrand.label>
-  <Devilstrand.description>Plant devilstrand, a slow-growing mushroom that yields an exceptionally tough, heat-resistant plant fiber.</Devilstrand.description>
+  <Devilstrand.description>Tanam devilstrand, jamur tumbuh lambat yang menghasilkan serat tanaman sangat tangguh dan tahan panas.</Devilstrand.description>
 
   <CarpetMaking.label>carpet making</CarpetMaking.label>
-  <CarpetMaking.description>Weave beautiful carpets from cloth.</CarpetMaking.description>
+  <CarpetMaking.description>Tenun karpet indah dari kain.</CarpetMaking.description>
 
-  <Pemmican.label>pemmican</Pemmican.label>
+  <Pemmican.label>pemikan</Pemmican.label>
   <Pemmican.description>Make pemmican, a preserved mixture of meat and plant matter that doesn't go bad for a long time. Great for traveling.</Pemmican.description>
 
 
   <!-- Column 3+ -->
 
-  <Smithing.label>smithing</Smithing.label>
+  <Smithing.label>pandai besi</Smithing.label>
   <Smithing.description>Build smithies for crafting metal weapons like knives, gladii, and maces. Work metal into clean, beautiful floor tiles.</Smithing.description>
 
-  <RecurveBow.label>recurve bow</RecurveBow.label>
-  <RecurveBow.description>Build the recurve bow, an effective and inexpensive ranged weapon.</RecurveBow.description>
+  <RecurveBow.label>busur recurve</RecurveBow.label>
+  <RecurveBow.description>Bangun busur recurve, senjata jarak jauh yang efektif dan murah.</RecurveBow.description>
 
 
   <!-- Drugs -->
 
-  <PsychiteRefining.label>psychite refining</PsychiteRefining.label>
-  <PsychiteRefining.description>Refine psychoid leaves into flake and yayo, different forms of the euphoric psychite drug.</PsychiteRefining.description>
+  <PsychiteRefining.label>pemurnian psychite</PsychiteRefining.label>
+  <PsychiteRefining.description>Murnikan daun psychoid menjadi flake dan yayo, bentuk berbeda dari obat psychite yang memabukkan.</PsychiteRefining.description>
 
-  <WakeUpProduction.label>wake-up production</WakeUpProduction.label>
-  <WakeUpProduction.description>Synthesize wake-up, a work performance-enhancing drug which replaces the need for sleep.</WakeUpProduction.description>
+  <WakeUpProduction.label>produksi wake-up</WakeUpProduction.label>
+  <WakeUpProduction.description>Sintesis wake-up, obat peningkat performa kerja yang menggantikan kebutuhan tidur.</WakeUpProduction.description>
 
-  <GoJuiceProduction.label>go-juice production</GoJuiceProduction.label>
-  <GoJuiceProduction.description>Produce go-juice, a synthetic combat-performance-enhancing drug which improves shooting, melee, and movement ability, and dulls pain.</GoJuiceProduction.description>
+  <GoJuiceProduction.label>produksi go-juice</GoJuiceProduction.label>
+  <GoJuiceProduction.description>Produksi go-juice, obat sintetis peningkat performa tempur yang meningkatkan kemampuan menembak, jarak dekat, dan bergerak, serta menumpulkan rasa sakit.</GoJuiceProduction.description>
 
-  <PenoxycylineProduction.label>penoxycyline production</PenoxycylineProduction.label>
+  <PenoxycylineProduction.label>produksi penoxycyline</PenoxycylineProduction.label>
   <PenoxycylineProduction.description>Produce penoxycline, a disease prevention drug which blocks plague, malaria, and more before they start.</PenoxycylineProduction.description>
 
 
   <!-- Medieval weapons -->
 
-  <LongBlades.label>long blades</LongBlades.label>
-  <LongBlades.description>Craft longswords and spears.</LongBlades.description>
+  <LongBlades.label>bilah panjang</LongBlades.label>
+  <LongBlades.description>Buat pedang panjang dan tombak.</LongBlades.description>
 
-  <PlateArmor.label>plate armor</PlateArmor.label>
-  <PlateArmor.description>Smith suits of plate armor from metal or wood. This heavy armor noticeably slows movement, but protects very effectively.</PlateArmor.description>
+  <PlateArmor.label>armor lempeng</PlateArmor.label>
+  <PlateArmor.description>Tempa setelan armor lempeng dari logam atau kayu. Armor berat ini terasa memperlambat gerakan, tetapi melindungi dengan sangat efektif.</PlateArmor.description>
 
-  <Greatbow.label>greatbow</Greatbow.label>
-  <Greatbow.description>Craft greatbows for killing enemies at great range.</Greatbow.description>
+  <Greatbow.label>busur besar</Greatbow.label>
+  <Greatbow.description>Buat busur besar untuk membunuh musuh dari jarak jauh.</Greatbow.description>
 
 
 </LanguageData>

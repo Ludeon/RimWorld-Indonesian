@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AttendedSpeech.comps.0.label>dampak sosial {PAWN_labelShort}</AttendedSpeech.comps.0.label>
+  <AttendedSpeech.comps.0.labelAbstract>dampak sosial pembicara</AttendedSpeech.comps.0.labelAbstract>
+  <AttendedSpeech.comps.1.label>jumlah peserta</AttendedSpeech.comps.1.label>
+  <AttendedSpeech.comps.2.label>kesan ruangan</AttendedSpeech.comps.2.label>
+  <AttendedSpeech.description>Bergantung pada kualitas ritual, peserta akan mendapatkan suasana hati antara {MINMOOD} dan {MAXMOOD} untuk hari {MOODDAYS}.</AttendedSpeech.description>
+  <AttendedSpeech.outcomeChances.0.label>sangat buruk</AttendedSpeech.outcomeChances.0.label>
+  <AttendedSpeech.outcomeChances.1.label>tidak menginspirasi</AttendedSpeech.outcomeChances.1.label>
+  <AttendedSpeech.outcomeChances.2.label>mendorong</AttendedSpeech.outcomeChances.2.label>
+  <AttendedSpeech.outcomeChances.3.label>inspiratif</AttendedSpeech.outcomeChances.3.label>
+</LanguageData>

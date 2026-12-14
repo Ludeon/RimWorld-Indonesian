@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <Master.label>master</Master.label>
-  <MedicalCare.headerTip>Medical care</MedicalCare.headerTip>
-  <AllowedArea.label>allowed area</AllowedArea.label>
-  <AllowedAreaWide.label>allowed area</AllowedAreaWide.label>
-  <HostilityResponse.headerTip>Hostility response</HostilityResponse.headerTip>
+  <Master.label>pemilik</Master.label>
+  <MedicalCare.headerTip>Perawatan medis</MedicalCare.headerTip>
+  <AllowedArea.label>area yang diizinkan</AllowedArea.label>
+  <AllowedAreaWide.label>area yang diizinkan</AllowedAreaWide.label>
+  <HostilityResponse.headerTip>Respons terhadap permusuhan</HostilityResponse.headerTip>
   <Outfit.label>current outfit</Outfit.label>
-  <DrugPolicy.label>drug policy</DrugPolicy.label>
+  <DrugPolicy.label>kebijakan obat</DrugPolicy.label>
   <FoodRestriction.label>food restriction</FoodRestriction.label>
 
 

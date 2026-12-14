@@ -3,50 +3,50 @@
 
   <!-- Food crops -->
 
-  <Plant_Rice.label>rice plant</Plant_Rice.label>
+  <Plant_Rice.label>tanaman padi</Plant_Rice.label>
   <Plant_Rice.description>A short, fast-growing crop that yields small edible grains. Its great nutritional ouput and ease of cultivation has made it the economic core of many great civilizations. While rice grows quickly, it is sensitive to soil fertility and will not fare well in poor soil.</Plant_Rice.description>
 
-  <Plant_Potato.label>potato plant</Plant_Potato.label>
-  <Plant_Potato.description>A highly nutritious tuber. Potatoes grow well even in somewhat poor soil, and form a delicious crispy outer coating when fried in oil.</Plant_Potato.description>
+  <Plant_Potato.label>tanaman kentang</Plant_Potato.label>
+  <Plant_Potato.description>Umbi yang sangat bergizi. Kentang tumbuh baik bahkan di tanah yang agak kemalang, dan membentuk crip yang lezat.</Plant_Potato.description>
 
-  <Plant_Corn.label>corn plant</Plant_Corn.label>
-  <Plant_Corn.description>A tall grain plant which produces ears of soft, edible seeds. While corn takes a long time to grow, it yields lots of food compared to other crops. Harvested corn takes a long time to spoil.</Plant_Corn.description>
+  <Plant_Corn.label>tanaman jagung</Plant_Corn.label>
+  <Plant_Corn.description>Tanaman biji-bijian tinggi yang menghasilkan tongkol berisi biji lunak yang dapat dimakan. Jagung membutuhkan waktu lama untuk tumbuh, tetapi hasilnya banyak dibandingkan tanaman lain. Jagung yang dipanen juga lama membusuk.</Plant_Corn.description>
 
-  <Plant_Strawberry.label>strawberry plant</Plant_Strawberry.label>
-  <Plant_Strawberry.description>A low bush-like plant that yields fragile but delicious strawberries. While it isn't quite as productive calorie-for-calorie as other crops, strawberries are delicious even when raw.</Plant_Strawberry.description>
+  <Plant_Strawberry.label>tanaman stroberi</Plant_Strawberry.label>
+  <Plant_Strawberry.description>Tanaman rendah mirip semak yang menghasilkan stroberi rapuh tetapi lezat. Meskipun tidak seproduktif tanaman lain per kalori, stroberi tetap lezat bahkan saat dimakan mentah.</Plant_Strawberry.description>
 
-  <Plant_Haygrass.label>haygrass</Plant_Haygrass.label>
-  <Plant_Haygrass.description>A mixture of nutrient-rich grasses which yield large amounts of hay. Hay is edible for animals, but not humans.</Plant_Haygrass.description>
+  <Plant_Haygrass.label>jerami</Plant_Haygrass.label>
+  <Plant_Haygrass.description>Campuran rumput kaya nutrisi yang menghasilkan banyak jerami. Jerami dapat dimakan hewan, tetapi tidak oleh manusia.</Plant_Haygrass.description>
 
 
   <!-- Production crops -->
 
-  <Plant_Cotton.label>cotton plant</Plant_Cotton.label>
-  <Plant_Cotton.description>A mid-size crop that yields fine white cotton fibers. These are used to make cloth.</Plant_Cotton.description>
+  <Plant_Cotton.label>tanaman kapas</Plant_Cotton.label>
+  <Plant_Cotton.description>Tanaman berukuran sedang yang menghasilkan serat katun putih halus. Ini digunakan untuk membuat kain.</Plant_Cotton.description>
 
   <Plant_Devilstrand.label>devilstrand</Plant_Devilstrand.label>
-  <Plant_Devilstrand.description>This fragile mushroom was genetically engineered to produce a silk net that is both difficult to tear and soft to the touch. While the mushroom takes a very long time to grow, only exotic ultra-tech fabrics outperform its devilstrand fibers.\n\nSome say it's called devilstrand because of its red color. Others think it owes its name to the greed it inspires in people.</Plant_Devilstrand.description>
+  <Plant_Devilstrand.description>Jamur rapuh ini yang dimodifikasi genetik untuk menghasilkan jaringan sutra yang sulit dicabut dan lembut disentuh.\n\nBeberapa menyebutnya devilstrand karena warnanya merah. Yang lain berpikir namanya berasal dari kerusakan yang dia inspirasi pada orang.</Plant_Devilstrand.description>
 
   <Plant_Healroot.label>healroot</Plant_Healroot.label>
-  <Plant_Healroot.description>A slow-growing plant which yields herbal medicine when harvested. Sowing and harvesting healroot are both very labor-intensive tasks because of its delicate shoots.\n\nHealroot was selectively bred for centuries by settlers. It is sometimes also called "healer's hand" by tribespeople - a nickname it owes to its five major medicinal virtues.</Plant_Healroot.description>
+  <Plant_Healroot.description>Tanaman yang tumbuh lambat yang menghasilkan obat herbal saat dipanen. Menanam dan memanen healroot keduanya merupakan tugas yang sangat memakan tenaga karena tunas yang rapuhnya.\n\nHealroot secara selektif dibudidayakan oleh pendatang selama berabad-abad. Kadang juga disebut "tangan penyembuh" oleh orang suku - julukan yang dikarenakan lima pengobatan utamanya.</Plant_Healroot.description>
 
 
   <!-- Drug crops -->
 
-  <Plant_Hops.label>hop plant</Plant_Hops.label>
-  <Plant_Hops.description>A flowering crop that yields hops, an essential ingredient in beer.</Plant_Hops.description>
+  <Plant_Hops.label>tanaman chops</Plant_Hops.label>
+  <Plant_Hops.description>Tanaman bungah yang menghasilkan chops, bahan penting dalam pembuatan bir.</Plant_Hops.description>
 
-  <Plant_Smokeleaf.label>smokeleaf plant</Plant_Smokeleaf.label>
-  <Plant_Smokeleaf.description>A leafy crop grown for the psychological effects of chemicals in its leaves. Smokeleaf leaves can be prepared into joints at the crafting spot. Smokeleaf makes a user feel relaxed, but reduces motivation, and can be addictive.</Plant_Smokeleaf.description>
+  <Plant_Smokeleaf.label>tanaman smokeleaf</Plant_Smokeleaf.label>
+  <Plant_Smokeleaf.description>Tanaman berdaun yang ditanam untuk efek psikologis dari bahan kimia di daunnya. Daun smokeleaf dapat diolah menjadi joint di tempat meracik. Smokeleaf membuat penggunanya merasa rileks, tetapi mengurangi motivasi dan dapat menyebabkan ketergantungan.</Plant_Smokeleaf.description>
 
-  <Plant_Psychoid.label>psychoid plant</Plant_Psychoid.label>
-  <Plant_Psychoid.description>A leafy plant which generates the chemical compound psychite. Originally evolved as a defense mechanism to ward off plant-eating animals by overstimulating and sickening them, the psychite drug can be extracted and refined into various forms for recreational use. It is addictive.</Plant_Psychoid.description>
+  <Plant_Psychoid.label>tanaman psychite</Plant_Psychoid.label>
+  <Plant_Psychoid.description>Tanaman berdaun yang menghasilkan senyawa kimia psikit. Awalnya berkembang sebagai mekanisme pertahanan untuk mengusir hewan pemakan tumbuhan dengan membuat mereka terlalu terangsang dan sakit; obat psikit dapat diekstrak dan diolah menjadi berbagai bentuk untuk penggunaan rekreasional. Tanaman ini menyebabkan ketergantungan.</Plant_Psychoid.description>
 
 
   <!-- Tree crops -->
 
-  <Plant_TreeCocoa.label>cocoa tree</Plant_TreeCocoa.label>
-  <Plant_TreeCocoa.description>A tropical tree that produces chocolate, genetically engineered to sweeten its own product, and survive in slightly less-warm climates.</Plant_TreeCocoa.description>
+  <Plant_TreeCocoa.label>pohon cokelat</Plant_TreeCocoa.label>
+  <Plant_TreeCocoa.description>Pohon tropis yang menghasilkan cokelat, dimodifikasi genetik untuk memaniskan produknya sendiri, dan bertahan.</Plant_TreeCocoa.description>
 
 
 </LanguageData>

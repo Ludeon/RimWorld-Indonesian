@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BanditCamp.approachOrderString>Serang {0}</BanditCamp.approachOrderString>
+  <BanditCamp.approachingReportString>Menyerang {0}.</BanditCamp.approachingReportString>
+  <BanditCamp.arrivedLetter>Ada pos terdepan musuh di area ini.</BanditCamp.arrivedLetter>
+  <BanditCamp.description>Kamp bandit.</BanditCamp.description>
+  <BanditCamp.label>kamp bandit</BanditCamp.label>
+  <DownedRefugee.description>Pengungsi yang terlantar dan tak berdaya, memohon pertolongan.</DownedRefugee.description>
+  <DownedRefugee.label>pengungsi tak berdaya</DownedRefugee.label>
+  <ItemStash.description>Simpanan barang berharga.</ItemStash.description>
+  <ItemStash.label>simpanan barang</ItemStash.label>
+  <Manhunters.arrivedLetter>Ada hewan pemburu manusia yang terinfeksi scaria di area ini.</Manhunters.arrivedLetter>
+  <Outpost.approachOrderString>Serang {0}</Outpost.approachOrderString>
+  <Outpost.approachingReportString>Menyerang {0}.</Outpost.approachingReportString>
+  <Outpost.arrivedLetter>Ada pos terdepan musuh di area ini.</Outpost.arrivedLetter>
+  <PossibleUnknownThreatMarker.description>Kemungkinan ada ancaman tak dikenal.</PossibleUnknownThreatMarker.description>
+  <PossibleUnknownThreatMarker.label>kemungkinan ancaman tak dikenal</PossibleUnknownThreatMarker.label>
+  <PreciousLump.description>Bongkahan sumber daya berharga yang dapat ditambang.</PreciousLump.description>
+  <PreciousLump.label>bongkahan sumber daya berharga</PreciousLump.label>
+  <PreciousLump.mainPartAllThreatsLabel>Aktivitas musuh terdeteksi.</PreciousLump.mainPartAllThreatsLabel>
+  <PrisonerWillingToJoin.description>Tahanan yang ditawan musuh. Selamatkan mereka dan mereka akan bergabung dengan Anda.</PrisonerWillingToJoin.description>
+  <PrisonerWillingToJoin.label>kamp tahanan</PrisonerWillingToJoin.label>
+  <SleepingMechanoids.arrivedLetter>Ada beberapa mekanoid musuh yang sedang tidur di area ini.\n\nMekanoid itu mungkin terbangun atau mungkin juga tidak saat Anda mendekat, jadi berhati-hatilah.</SleepingMechanoids.arrivedLetter>
+  <Turrets.arrivedLetter>Ada turret musuh di area ini.</Turrets.arrivedLetter>
+</LanguageData>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Accept.label>terima</Accept.label>
+  <Cancel.label>batal</Cancel.label>
+  <Command_ColonistDraft.label>perintahkan bertempur</Command_ColonistDraft.label>
+  <Command_ItemForbid.label>alihkan terlarang</Command_ItemForbid.label>
+  <Command_TogglePower.label>alihkan daya</Command_TogglePower.label>
+  <Designator_Cancel.label>batal</Designator_Cancel.label>
+  <Designator_Deconstruct.label>bongkar</Designator_Deconstruct.label>
+  <Designator_NextDrawStyle.label>gaya gambar berikutnya</Designator_NextDrawStyle.label>
+  <Designator_PreviousDrawStyle.label>gaya gambar sebelumnya</Designator_PreviousDrawStyle.label>
+  <Designator_RotateLeft.label>putar kiri</Designator_RotateLeft.label>
+  <Designator_RotateRight.label>putar kanan</Designator_RotateRight.label>
+  <Designator_ShapeSnap.label>paksa dimensi persegi</Designator_ShapeSnap.label>
+  <Dev_ChangeSelectedDebugAction.label>ubah aksi debug terpilih</Dev_ChangeSelectedDebugAction.label>
+  <Dev_TickOnce.label>tick sekali</Dev_TickOnce.label>
+  <Dev_ToggleDebugActionsMenu.label>alihkan menu aksi debug</Dev_ToggleDebugActionsMenu.label>
+  <Dev_ToggleDebugInspector.label>alihkan inspektur debug</Dev_ToggleDebugInspector.label>
+  <Dev_ToggleDebugLog.label>alihkan log debug</Dev_ToggleDebugLog.label>
+  <Dev_ToggleDebugLogMenu.label>alihkan menu log debug</Dev_ToggleDebugLogMenu.label>
+  <Dev_ToggleDebugSettingsMenu.label>alihkan menu pengaturan debug</Dev_ToggleDebugSettingsMenu.label>
+  <Dev_ToggleDevPalette.label>alihkan palet dev</Dev_ToggleDevPalette.label>
+  <Dev_ToggleGodMode.label>alihkan mode dewa</Dev_ToggleGodMode.label>
+  <MapDolly_Down.label>geser bawah</MapDolly_Down.label>
+  <MapDolly_Left.label>geser kiri</MapDolly_Left.label>
+  <MapDolly_Right.label>geser kanan</MapDolly_Right.label>
+  <MapDolly_Up.label>geser kamera naik</MapDolly_Up.label>
+  <MapZoom_In.label>perbesar</MapZoom_In.label>
+  <MapZoom_Out.label>perkecil</MapZoom_Out.label>
+  <Misc1.label>lain-lain 1</Misc1.label>
+  <Misc10.label>lain-lain 10</Misc10.label>
+  <Misc11.label>lain-lain 11</Misc11.label>
+  <Misc12.label>lain-lain 12</Misc12.label>
+  <Misc2.label>lain-lain 2</Misc2.label>
+  <Misc3.label>lain-lain 3</Misc3.label>
+  <Misc4.label>lain-lain 4</Misc4.label>
+  <Misc5.label>lain-lain 5</Misc5.label>
+  <Misc6.label>lain-lain 6</Misc6.label>
+  <Misc7.label>lain-lain 7</Misc7.label>
+  <Misc8.label>lain-lain 8</Misc8.label>
+  <Misc9.label>lain-lain 9</Misc9.label>
+  <ModifierIncrement_100x.label>tambah 100x</ModifierIncrement_100x.label>
+  <ModifierIncrement_10x.label>tambah 10x</ModifierIncrement_10x.label>
+  <NextColonist.label>kolonis berikutnya</NextColonist.label>
+  <OpenMapSearch.label>buka jendela pencarian</OpenMapSearch.label>
+  <PreviousColonist.label>kolonis sebelumnya</PreviousColonist.label>
+  <QueueOrder.label>antrekan perintah</QueueOrder.label>
+  <SelectNextInCell.label>pilih berikutnya di sel</SelectNextInCell.label>
+  <ShowCellInspector.label>tampilkan pemeriksa sel</ShowCellInspector.label>
+  <ShowEyedropper.label>tampilkan pipet</ShowEyedropper.label>
+  <TakeScreenshot.label>ambil tangkapan layar</TakeScreenshot.label>
+  <TimeSpeed_Fast.label>kecepatan permainan: Cepat</TimeSpeed_Fast.label>
+  <TimeSpeed_Faster.label>kecepatan permainan: Lebih cepat</TimeSpeed_Faster.label>
+  <TimeSpeed_Normal.label>kecepatan permainan: Normal</TimeSpeed_Normal.label>
+  <TimeSpeed_Slower.label>kecepatan permainan: Lebih lambat</TimeSpeed_Slower.label>
+  <TimeSpeed_Superfast.label>kecepatan permainan: Sangat cepat</TimeSpeed_Superfast.label>
+  <TimeSpeed_Ultrafast.label>kecepatan permainan: Ultra cepat (debug)</TimeSpeed_Ultrafast.label>
+  <ToggleBeautyDisplay.label>alihkan tampilan keindahan</ToggleBeautyDisplay.label>
+  <TogglePause.label>jeda/lanjutkan permainan</TogglePause.label>
+  <ToggleRoomStatsDisplay.label>alihkan tampilan statistik ruangan</ToggleRoomStatsDisplay.label>
+  <ToggleScreenshotMode.label>alihkan mode tangkapan layar</ToggleScreenshotMode.label>
+</LanguageData>

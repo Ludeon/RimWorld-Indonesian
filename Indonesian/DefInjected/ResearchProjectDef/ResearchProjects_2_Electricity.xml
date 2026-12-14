@@ -1,80 +1,80 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <Electricity.label>electricity</Electricity.label>
-  <Electricity.description>Harness the power of electricity for a hundred different tasks.</Electricity.description>
+  <Electricity.label>listrik</Electricity.label>
+  <Electricity.description>Manfaatkan kuasa listrik untuk ratusan tugas berbeda.</Electricity.description>
 
-  <Batteries.label>battery</Batteries.label>
-  <Batteries.description>Build batteries for storing electricity.</Batteries.description>
+  <Batteries.label>baterai</Batteries.label>
+  <Batteries.description>Bangun baterai untuk menyimpan listrik.</Batteries.description>
 
-  <BiofuelRefining.label>biofuel refining</BiofuelRefining.label>
-  <BiofuelRefining.description>Build biofuel refineries to make chemfuel from biological matter like wood or foodstuffs.</BiofuelRefining.description>
+  <BiofuelRefining.label>pemurnian biofuel</BiofuelRefining.label>
+  <BiofuelRefining.description>Bangun kilang biofuel untuk membuat bahan bakar kimia dari bahan biologis seperti kayu atau bahan makanan.</BiofuelRefining.description>
 
-  <WatermillGenerator.label>watermill generator</WatermillGenerator.label>
+  <WatermillGenerator.label>generator kincir air</WatermillGenerator.label>
   <WatermillGenerator.description>Build watermill generators on rivers to generate a steady supply of power.</WatermillGenerator.description>
 
-  <NutrientPaste.label>nutrient paste</NutrientPaste.label>
-  <NutrientPaste.description>Build nutrient paste dispensers which efficiently produce edible meals from raw nutritive feedstocks, while requiring no labor at all.</NutrientPaste.description>
+  <NutrientPaste.label>pasta nutrisi</NutrientPaste.label>
+  <NutrientPaste.description>Bangun dispenser pasta nutrisi yang secara efisien menghasilkan hidangan layak makan dari bahan baku bergizi mentah, tanpa memerlukan tenaga kerja sama sekali.</NutrientPaste.description>
 
-  <SolarPanels.label>solar panel</SolarPanels.label>
-  <SolarPanels.description>Build solar panels for electricity generation.</SolarPanels.description>
+  <SolarPanels.label>panel surya</SolarPanels.label>
+  <SolarPanels.description>Bangun panel surya untuk pembangkit listrik.</SolarPanels.description>
 
-  <AirConditioning.label>air conditioning</AirConditioning.label>
-  <AirConditioning.description>Build coolers to make people comfortable in hot weather, or to construct freezers for storing perishable goods.</AirConditioning.description>
+  <AirConditioning.label>pendingin udara</AirConditioning.label>
+  <AirConditioning.description>Bangun pendingin agar orang nyaman dalam cuaca panas, atau untuk membuat ruang pendingin bagi barang yang mudah rusak.</AirConditioning.description>
 
-  <Autodoors.label>autodoor</Autodoors.label>
-  <Autodoors.description>Build autodoors which automatically open when someone approaches, without slowing anyone down.</Autodoors.description>
+  <Autodoors.label>pintu otomatis</Autodoors.label>
+  <Autodoors.description>Bangun pintu otomatis yang terbuka sendiri saat seseorang mendekat, tanpa memperlambat siapa pun.</Autodoors.description>
 
-  <Hydroponics.label>hydroponics</Hydroponics.label>
-  <Hydroponics.description>Build hydroponics basins to rapidly grow crops indoors regardless of the terrain or weather outside.</Hydroponics.description>
+  <Hydroponics.label>hidroponik</Hydroponics.label>
+  <Hydroponics.description>Bangun bak hidroponik untuk menanam tanaman dengan cepat di dalam ruangan, terlepas dari medan atau cuaca di luar.</Hydroponics.description>
 
-  <TubeTelevision.label>tube television</TubeTelevision.label>
+  <TubeTelevision.label>televisi tabung</TubeTelevision.label>
   <TubeTelevision.description>Produce tube televisions for recreational watching.</TubeTelevision.description>
 
-  <PackagedSurvivalMeal.label>packaged survival meal</PackagedSurvivalMeal.label>
-  <PackagedSurvivalMeal.description>Produce packaged survival meals which never go bad. Great for traveling.</PackagedSurvivalMeal.description>
+  <PackagedSurvivalMeal.label>hidangan bertahan hidup kemasan</PackagedSurvivalMeal.label>
+  <PackagedSurvivalMeal.description>Produksi hidangan bertahan hidup kemasan yang tidak pernah basi. Cocok untuk perjalanan.</PackagedSurvivalMeal.description>
 
-  <Firefoam.label>firefoam</Firefoam.label>
-  <Firefoam.description>Construct firefoam poppers, automatic fire-safety devices which spread fire-retardant foam in response to encroaching flames.</Firefoam.description>
+  <Firefoam.label>busa pemadam</Firefoam.label>
+  <Firefoam.description>Bangun pelempar busa pemadam, perangkat keselamatan kebakaran otomatis yang menyebarkan busa tahan api sebagai respons terhadap api yang mendekat.</Firefoam.description>
 
-  <IEDs.label>IEDs</IEDs.label>
-  <IEDs.description>Build improvised traps from any kind of mortar shell.</IEDs.description>
+  <IEDs.label>IED</IEDs.label>
+  <IEDs.description>Bangun jebakan improvisasi dari segala jenis peluru mortir.</IEDs.description>
 
-  <GeothermalPower.label>geothermal power</GeothermalPower.label>
-  <GeothermalPower.description>Build geothermal power plants on top of steam geysers, for uninterrupted power.</GeothermalPower.description>
+  <GeothermalPower.label>tenaga panas bumi</GeothermalPower.label>
+  <GeothermalPower.description>Bangun pembangkit listrik panas bumi di atas geiser uap, untuk listrik tanpa henti.</GeothermalPower.description>
 
-  <SterileMaterials.label>sterile materials</SterileMaterials.label>
-  <SterileMaterials.description>Construct sterile tiles to make cleanrooms for safer and more effective medical treatment, research, and cooking.</SterileMaterials.description>
+  <SterileMaterials.label>bahan steril</SterileMaterials.label>
+  <SterileMaterials.description>Bangun ubin steril untuk membuat ruang bersih demi perawatan medis, penelitian, dan memasak yang lebih aman dan efektif.</SterileMaterials.description>
 
 
   <!-- Machining and its children sub-tier -->
 
-  <Machining.label>machining</Machining.label>
+  <Machining.label>permesinan</Machining.label>
   <Machining.description>Build machining tables to craft guns, grenades, flak armor, and to disassemble dead mechanoids for resources.</Machining.description>
 
   <SmokepopBelt.label>smokepop belts</SmokepopBelt.label>
   <SmokepopBelt.description>Build smokepop belts which generate an automatic defensive smokescreen when the user is shot.</SmokepopBelt.description>
 
-  <Prosthetics.label>prosthetics</Prosthetics.label>
-  <Prosthetics.description>Build inexpensive prosthetic body parts to replace lost limbs. Requires a skilled doctor to attach.</Prosthetics.description>
+  <Prosthetics.label>prostetik</Prosthetics.label>
+  <Prosthetics.description>Bangun bagian tubuh prostetik yang murah untuk menggantikan anggota tubuh yang hilang. Memerlukan dokter terampil untuk memasangnya.</Prosthetics.description>
 
-  <Gunsmithing.label>gunsmithing</Gunsmithing.label>
-  <Gunsmithing.description>Craft simple manually-operated guns like revolvers, pump shotguns, bolt-action rifles, and incendiary launchers.</Gunsmithing.description>
+  <Gunsmithing.label>pandai senjata</Gunsmithing.label>
+  <Gunsmithing.description>Buat senjata sederhana yang dioperasikan manual seperti revolver, senapan pompa, senapan bolt-action, dan peluncur pembakar.</Gunsmithing.description>
 
-  <FlakArmor.label>flak armor</FlakArmor.label>
-  <FlakArmor.description>Craft clothing with metal armor sewn in to resist bullets and explosions. This weighty armor slows movement slightly.</FlakArmor.description>
+  <FlakArmor.label>armor flak</FlakArmor.label>
+  <FlakArmor.description>Buat pakaian dengan armor logam yang dijahit untuk menahan peluru dan ledakan. Armor yang berat ini sedikit memperlambat gerakan.</FlakArmor.description>
 
-  <Mortars.label>mortars</Mortars.label>
-  <Mortars.description>Build mortars which can lob shells long distances - even over walls.</Mortars.description>
+  <Mortars.label>mortir</Mortars.label>
+  <Mortars.description>Bangun mortir yang dapat melontarkan peluru jarak jauh - bahkan melewati dinding.</Mortars.description>
 
-  <BlowbackOperation.label>blowback operation</BlowbackOperation.label>
-  <BlowbackOperation.description>Craft low-power blowback-operated guns like autopistols and machine pistols.</BlowbackOperation.description>
+  <BlowbackOperation.label>operasi blok-belakang</BlowbackOperation.label>
+  <BlowbackOperation.description>Buat senjata blok-belakang berdaya rendah seperti pistol otomatis dan pistol mesin.</BlowbackOperation.description>
 
-  <GasOperation.label>gas operation</GasOperation.label>
-  <GasOperation.description>Craft high-power guns like chain shotguns, LMGs, and heavy SMGs.</GasOperation.description>
+  <GasOperation.label>operasi gas</GasOperation.label>
+  <GasOperation.description>Buat senjata berdaya tinggi seperti senapan rantai, LMG, dan SMG berat.</GasOperation.description>
 
-  <GunTurrets.label>gun turrets</GunTurrets.label>
-  <GunTurrets.description>Produce simple automated gun turrets.</GunTurrets.description>
+  <GunTurrets.label>turret senjata</GunTurrets.label>
+  <GunTurrets.description>Produksi turret senjata otomatis sederhana.</GunTurrets.description>
 
 
 </LanguageData>

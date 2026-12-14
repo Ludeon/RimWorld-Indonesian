@@ -5,8 +5,8 @@
 
   <Warg.label>warg</Warg.label>
   <Warg.labelPlural>wargs</Warg.labelPlural>
-  <Warg.lifeStages.0.label>warg puppy</Warg.lifeStages.0.label>
-  <Warg.lifeStages.0.labelPlural>warg puppies</Warg.lifeStages.0.labelPlural>
+  <Warg.lifeStages.0.label>anak warg</Warg.lifeStages.0.label>
+  <Warg.lifeStages.0.labelPlural>anak-anak warg</Warg.lifeStages.0.labelPlural>
   <Warg.lifeStages.0.labelMale>male warg puppy</Warg.lifeStages.0.labelMale>
   <Warg.lifeStages.0.labelMalePlural>male warg puppies</Warg.lifeStages.0.labelMalePlural>
   <Warg.lifeStages.0.labelFemale>female warg puppy</Warg.lifeStages.0.labelFemale>
@@ -31,10 +31,10 @@
 
   <!-- Wolves -->
 
-  <Wolf_Timber.label>timber wolf</Wolf_Timber.label>
-  <Wolf_Timber.labelPlural>timber wolves</Wolf_Timber.labelPlural>
-  <Wolf_Timber.lifeStages.0.label>timber wolf puppy</Wolf_Timber.lifeStages.0.label>
-  <Wolf_Timber.lifeStages.0.labelPlural>timber wolf puppies</Wolf_Timber.lifeStages.0.labelPlural>
+  <Wolf_Timber.label>timber serigala</Wolf_Timber.label>
+  <Wolf_Timber.labelPlural>serigala kayu</Wolf_Timber.labelPlural>
+  <Wolf_Timber.lifeStages.0.label>anak serigala kayu</Wolf_Timber.lifeStages.0.label>
+  <Wolf_Timber.lifeStages.0.labelPlural>anak-anak serigala kayu</Wolf_Timber.lifeStages.0.labelPlural>
   <Wolf_Timber.lifeStages.0.labelMale>male timber wolf puppy</Wolf_Timber.lifeStages.0.labelMale>
   <Wolf_Timber.lifeStages.0.labelMalePlural>male timber wolf puppies</Wolf_Timber.lifeStages.0.labelMalePlural>
   <Wolf_Timber.lifeStages.0.labelFemale>female timber wolf puppy</Wolf_Timber.lifeStages.0.labelFemale>
@@ -56,10 +56,10 @@
   <Wolf_Timber.labelFemale>female timber wolf</Wolf_Timber.labelFemale>
   <Wolf_Timber.labelFemalePlural>female timber wolves</Wolf_Timber.labelFemalePlural>
 
-  <Wolf_Arctic.label>arctic wolf</Wolf_Arctic.label>
-  <Wolf_Arctic.labelPlural>arctic wolves</Wolf_Arctic.labelPlural>
-  <Wolf_Arctic.lifeStages.0.label>arctic wolf puppy</Wolf_Arctic.lifeStages.0.label>
-  <Wolf_Arctic.lifeStages.0.labelPlural>arctic wolf puppies</Wolf_Arctic.lifeStages.0.labelPlural>
+  <Wolf_Arctic.label>serigala arktik</Wolf_Arctic.label>
+  <Wolf_Arctic.labelPlural>serigala arktik</Wolf_Arctic.labelPlural>
+  <Wolf_Arctic.lifeStages.0.label>anak serigala arktik</Wolf_Arctic.lifeStages.0.label>
+  <Wolf_Arctic.lifeStages.0.labelPlural>anak serigala arktik</Wolf_Arctic.lifeStages.0.labelPlural>
   <Wolf_Arctic.lifeStages.0.labelMale>male arctic wolf puppy</Wolf_Arctic.lifeStages.0.labelMale>
   <Wolf_Arctic.lifeStages.0.labelMalePlural>male arctic wolf puppies</Wolf_Arctic.lifeStages.0.labelMalePlural>
   <Wolf_Arctic.lifeStages.0.labelFemale>female arctic wolf puppy</Wolf_Arctic.lifeStages.0.labelFemale>
@@ -84,10 +84,10 @@
 
   <!-- Fox fennec -->
 
-  <Fox_Fennec.label>fennec fox</Fox_Fennec.label>
-  <Fox_Fennec.labelPlural>fennec foxes</Fox_Fennec.labelPlural>
-  <Fox_Fennec.lifeStages.0.label>fennec fox puppy</Fox_Fennec.lifeStages.0.label>
-  <Fox_Fennec.lifeStages.0.labelPlural>fennec fox puppies</Fox_Fennec.lifeStages.0.labelPlural>
+  <Fox_Fennec.label>rubah fennec</Fox_Fennec.label>
+  <Fox_Fennec.labelPlural>rubah fennec</Fox_Fennec.labelPlural>
+  <Fox_Fennec.lifeStages.0.label>anak rubah fennec</Fox_Fennec.lifeStages.0.label>
+  <Fox_Fennec.lifeStages.0.labelPlural>anak rubah fennec</Fox_Fennec.lifeStages.0.labelPlural>
   <Fox_Fennec.lifeStages.0.labelMale>male fennec fox puppy</Fox_Fennec.lifeStages.0.labelMale>
   <Fox_Fennec.lifeStages.0.labelMalePlural>male fennec fox puppies</Fox_Fennec.lifeStages.0.labelMalePlural>
   <Fox_Fennec.lifeStages.0.labelFemale>female fennec fox puppy</Fox_Fennec.lifeStages.0.labelFemale>
@@ -112,10 +112,10 @@
 
   <!-- Fox red -->
 
-  <Fox_Red.label>red fox</Fox_Red.label>
-  <Fox_Red.labelPlural>red foxes</Fox_Red.labelPlural>
-  <Fox_Red.lifeStages.0.label>red fox puppy</Fox_Red.lifeStages.0.label>
-  <Fox_Red.lifeStages.0.labelPlural>red fox puppies</Fox_Red.lifeStages.0.labelPlural>
+  <Fox_Red.label>rubah merah</Fox_Red.label>
+  <Fox_Red.labelPlural>rubah merah</Fox_Red.labelPlural>
+  <Fox_Red.lifeStages.0.label>anak rubah merah</Fox_Red.lifeStages.0.label>
+  <Fox_Red.lifeStages.0.labelPlural>anak rubah merah</Fox_Red.lifeStages.0.labelPlural>
   <Fox_Red.lifeStages.0.labelMale>male red fox puppy</Fox_Red.lifeStages.0.labelMale>
   <Fox_Red.lifeStages.0.labelMalePlural>male red fox puppies</Fox_Red.lifeStages.0.labelMalePlural>
   <Fox_Red.lifeStages.0.labelFemale>female red fox puppy</Fox_Red.lifeStages.0.labelFemale>
@@ -140,10 +140,10 @@
 
   <!-- Fox arctic -->
 
-  <Fox_Arctic.label>arctic fox</Fox_Arctic.label>
-  <Fox_Arctic.labelPlural>arctic foxes</Fox_Arctic.labelPlural>
-  <Fox_Arctic.lifeStages.0.label>arctic fox puppy</Fox_Arctic.lifeStages.0.label>
-  <Fox_Arctic.lifeStages.0.labelPlural>arctic fox puppies</Fox_Arctic.lifeStages.0.labelPlural>
+  <Fox_Arctic.label>rubah arktik</Fox_Arctic.label>
+  <Fox_Arctic.labelPlural>rubah arktik</Fox_Arctic.labelPlural>
+  <Fox_Arctic.lifeStages.0.label>anak rubah arktik</Fox_Arctic.lifeStages.0.label>
+  <Fox_Arctic.lifeStages.0.labelPlural>anak rubah arktik</Fox_Arctic.lifeStages.0.labelPlural>
   <Fox_Arctic.lifeStages.0.labelMale>male arctic fox puppy</Fox_Arctic.lifeStages.0.labelMale>
   <Fox_Arctic.lifeStages.0.labelMalePlural>male arctic fox puppies</Fox_Arctic.lifeStages.0.labelMalePlural>
   <Fox_Arctic.lifeStages.0.labelFemale>female arctic fox puppy</Fox_Arctic.lifeStages.0.labelFemale>

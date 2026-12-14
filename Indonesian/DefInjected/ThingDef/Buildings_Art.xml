@@ -3,23 +3,23 @@
 
   <!-- Sculptures -->
 
-  <SculptureSmall.label>small sculpture</SculptureSmall.label>
-  <SculptureSmall.description>A torso-sized piece of material sculpted into an artistic form.</SculptureSmall.description>
+  <SculptureSmall.label>patung kecil</SculptureSmall.label>
+  <SculptureSmall.description>Bahan seukuran torso yang dipahat menjadi bentuk artistik.</SculptureSmall.description>
   <SculptureSmall_Blueprint_Install.label>small sculpture (blueprint)</SculptureSmall_Blueprint_Install.label>
 
-  <SculptureLarge.label>large sculpture</SculptureLarge.label>
-  <SculptureLarge.description>A person-sized piece of material sculpted into an artistic form.</SculptureLarge.description>
+  <SculptureLarge.label>patung besar</SculptureLarge.label>
+  <SculptureLarge.description>Bahan sebesar manusia yang dipahat menjadi bentuk artistik.</SculptureLarge.description>
   <SculptureLarge_Blueprint_Install.label>large sculpture (blueprint)</SculptureLarge_Blueprint_Install.label>
 
-  <SculptureGrand.label>grand sculpture</SculptureGrand.label>
-  <SculptureGrand.description>A huge sculpture sized to dominate a room.</SculptureGrand.description>
+  <SculptureGrand.label>patung raksasa</SculptureGrand.label>
+  <SculptureGrand.description>Patung raksasa yang dirancang untuk mendominasi sebuah ruangan.</SculptureGrand.description>
   <SculptureGrand_Blueprint_Install.label>grand sculpture (blueprint)</SculptureGrand_Blueprint_Install.label>
 
 
   <!-- Snowman -->
 
-  <Snowman.label>snowman</Snowman.label>
-  <Snowman.description>A set of large snowballs piled and shaped to resemble a person. People make these for the fun of it.</Snowman.description>
+  <Snowman.label>manusia salju</Snowman.label>
+  <Snowman.description>Tumpukan bola salju besar yang dibentuk menyerupai manusia. Orang membuatnya untuk bersenang-senang.</Snowman.description>
 
 
 </LanguageData>

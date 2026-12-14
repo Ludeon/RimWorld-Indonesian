@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <Deer.label>deer</Deer.label>
-  <Deer.labelPlural>deer</Deer.labelPlural>
+  <Deer.label>rusa</Deer.label>
+  <Deer.labelPlural>rusa</Deer.labelPlural>
   <Deer.lifeStages.0.label>deer</Deer.lifeStages.0.label>
   <Deer.lifeStages.0.labelPlural>deer</Deer.lifeStages.0.labelPlural>
   <Deer.lifeStages.0.labelMale>buck</Deer.lifeStages.0.labelMale>
@@ -21,9 +21,9 @@
   <Deer.lifeStages.2.labelMalePlural>male deers</Deer.lifeStages.2.labelMalePlural>
   <Deer.lifeStages.2.labelFemale>doe</Deer.lifeStages.2.labelFemale>
   <Deer.lifeStages.2.labelFemalePlural>female deers</Deer.lifeStages.2.labelFemalePlural>
-  <Deer.labelMale>buck</Deer.labelMale>
+  <Deer.labelMale>rusa jantan</Deer.labelMale>
   <Deer.labelMalePlural>male deer</Deer.labelMalePlural>
-  <Deer.labelFemale>doe</Deer.labelFemale>
+  <Deer.labelFemale>rusa betina</Deer.labelFemale>
   <Deer.labelFemalePlural>female deer</Deer.labelFemalePlural>
 
   <Ibex.label>ibex</Ibex.label>
@@ -46,15 +46,15 @@
   <Ibex.lifeStages.2.labelMalePlural>male ibexs</Ibex.lifeStages.2.labelMalePlural>
   <Ibex.lifeStages.2.labelFemale>ibex doe</Ibex.lifeStages.2.labelFemale>
   <Ibex.lifeStages.2.labelFemalePlural>female ibexs</Ibex.lifeStages.2.labelFemalePlural>
-  <Ibex.labelMale>ibex ram</Ibex.labelMale>
+  <Ibex.labelMale>ibex jantan</Ibex.labelMale>
   <Ibex.labelMalePlural>male ibex</Ibex.labelMalePlural>
-  <Ibex.labelFemale>ibex doe</Ibex.labelFemale>
+  <Ibex.labelFemale>ibex betina</Ibex.labelFemale>
   <Ibex.labelFemalePlural>female ibex</Ibex.labelFemalePlural>
 
-  <Elk.label>elk</Elk.label>
-  <Elk.labelPlural>elk</Elk.labelPlural>
-  <Elk.lifeStages.0.label>elk calf</Elk.lifeStages.0.label>
-  <Elk.lifeStages.0.labelPlural>elk calves</Elk.lifeStages.0.labelPlural>
+  <Elk.label>rusa elk</Elk.label>
+  <Elk.labelPlural>rusa elk</Elk.labelPlural>
+  <Elk.lifeStages.0.label>anak rusa elk</Elk.lifeStages.0.label>
+  <Elk.lifeStages.0.labelPlural>anak rusa elk</Elk.lifeStages.0.labelPlural>
   <Elk.lifeStages.0.labelMale>male elk calf</Elk.lifeStages.0.labelMale>
   <Elk.lifeStages.0.labelMalePlural>male elk calves</Elk.lifeStages.0.labelMalePlural>
   <Elk.lifeStages.0.labelFemale>female elk calf</Elk.lifeStages.0.labelFemale>
@@ -76,10 +76,10 @@
   <Elk.labelFemale>female elk</Elk.labelFemale>
   <Elk.labelFemalePlural>female elk</Elk.labelFemalePlural>
 
-  <Caribou.label>caribou</Caribou.label>
-  <Caribou.labelPlural>caribou</Caribou.labelPlural>
-  <Caribou.lifeStages.0.label>caribou calf</Caribou.lifeStages.0.label>
-  <Caribou.lifeStages.0.labelPlural>caribou calves</Caribou.lifeStages.0.labelPlural>
+  <Caribou.label>karibu</Caribou.label>
+  <Caribou.labelPlural>karibu</Caribou.labelPlural>
+  <Caribou.lifeStages.0.label>anak karibu</Caribou.lifeStages.0.label>
+  <Caribou.lifeStages.0.labelPlural>anak karibu</Caribou.lifeStages.0.labelPlural>
   <Caribou.lifeStages.0.labelMale>male caribou calf</Caribou.lifeStages.0.labelMale>
   <Caribou.lifeStages.0.labelMalePlural>male caribou calves</Caribou.lifeStages.0.labelMalePlural>
   <Caribou.lifeStages.0.labelFemale>female caribou calf</Caribou.lifeStages.0.labelFemale>
@@ -101,7 +101,7 @@
   <Caribou.labelFemale>female caribou</Caribou.labelFemale>
   <Caribou.labelFemalePlural>female caribou</Caribou.labelFemalePlural>
 
-  <WildBoar.label>wild boar</WildBoar.label>
+  <WildBoar.label>babi hutan</WildBoar.label>
   <WildBoar.labelPlural>wild boars</WildBoar.labelPlural>
   <WildBoar.lifeStages.0.label>wild boar</WildBoar.lifeStages.0.label>
   <WildBoar.lifeStages.0.labelPlural>wild boar</WildBoar.lifeStages.0.labelPlural>
@@ -126,7 +126,7 @@
   <WildBoar.labelFemale>female wild boar</WildBoar.labelFemale>
   <WildBoar.labelFemalePlural>female wild boars</WildBoar.labelFemalePlural>
 
-  <Tortoise.label>tortoise</Tortoise.label>
+  <Tortoise.label>kura-kura darat</Tortoise.label>
   <Tortoise.labelPlural>tortoises</Tortoise.labelPlural>
   <Tortoise.lifeStages.0.label>tortoise</Tortoise.lifeStages.0.label>
   <Tortoise.lifeStages.0.labelPlural>tortoise</Tortoise.lifeStages.0.labelPlural>

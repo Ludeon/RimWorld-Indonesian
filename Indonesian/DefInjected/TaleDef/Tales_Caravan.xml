@@ -42,7 +42,7 @@
   <CaravanFled.rulePack.rulesStrings.18>desc_sentence->[PAWN_nameDef] is sweating.</CaravanFled.rulePack.rulesStrings.18>
   <CaravanFled.rulePack.rulesStrings.19>desc_sentence->[PAWN_nameDef] is gasping for breath.</CaravanFled.rulePack.rulesStrings.19>
 
-  <CaravanAmbushDefeated.label>caravan ambush defeated</CaravanAmbushDefeated.label>
+  <CaravanAmbushDefeated.label>mengalahkan penyergap karavan</CaravanAmbushDefeated.label>
   <CaravanAmbushDefeated.rulePack.rulesStrings.0>tale_noun->a successful defense of [PAWN_nameDef]'s caravan</CaravanAmbushDefeated.rulePack.rulesStrings.0>
   <CaravanAmbushDefeated.rulePack.rulesStrings.1>tale_noun->[PAWN_nameDef]'s caravan fighting off an ambush</CaravanAmbushDefeated.rulePack.rulesStrings.1>
   <CaravanAmbushDefeated.rulePack.rulesStrings.2>image->[PAWN_nameFull] organizing resistance while [circumstance_group]</CaravanAmbushDefeated.rulePack.rulesStrings.2>
@@ -66,7 +66,7 @@
   <CaravanAmbushDefeated.rulePack.rulesStrings.20>desc_sentence->[Quantity_adjphrase] [PersonJob]s flee the area.</CaravanAmbushDefeated.rulePack.rulesStrings.20>
   <CaravanAmbushDefeated.rulePack.rulesStrings.21>desc_sentence->[Quantity_adjphrase] [Animal]s flee the area.</CaravanAmbushDefeated.rulePack.rulesStrings.21>
 
-  <CaravanRemoteMining.label>caravan remote mining</CaravanRemoteMining.label>
+  <CaravanRemoteMining.label>penambangan jarak jauh oleh karavan</CaravanRemoteMining.label>
   <CaravanRemoteMining.rulePack.rulesStrings.0>tale_noun->[PAWN_nameDef]'s caravan mining a rich vein of [MATERIAL_label] in a foreign land</CaravanRemoteMining.rulePack.rulesStrings.0>
   <CaravanRemoteMining.rulePack.rulesStrings.1>image->[PAWN_nameFull] working a [MATERIAL_label] wall with mining tools, [circumstance_group]</CaravanRemoteMining.rulePack.rulesStrings.1>
   <CaravanRemoteMining.rulePack.rulesStrings.2>image->[PAWN_nameFull] holding up a chunk of [MATERIAL_label], [circumstance_group]</CaravanRemoteMining.rulePack.rulesStrings.2>
@@ -85,7 +85,7 @@
   <CaravanRemoteMining.rulePack.rulesStrings.15>desc_sentence->A [TerrainFeature] is visible in the distance.</CaravanRemoteMining.rulePack.rulesStrings.15>
   <CaravanRemoteMining.rulePack.rulesStrings.16>desc_sentence->[PAWN_nameDef] is sweaty and dirty from work.</CaravanRemoteMining.rulePack.rulesStrings.16>
 
-  <CaravanAssaultSuccessful.label>caravan assault successful</CaravanAssaultSuccessful.label>
+  <CaravanAssaultSuccessful.label>serangan karavan berhasil</CaravanAssaultSuccessful.label>
   <CaravanAssaultSuccessful.rulePack.rulesStrings.0>tale_noun->[PAWN_nameDef]'s caravan defeating an enemy stronghold</CaravanAssaultSuccessful.rulePack.rulesStrings.0>
   <CaravanAssaultSuccessful.rulePack.rulesStrings.1>image->[PAWN_nameFull] running towards a [Enemy], [circumstance_group]</CaravanAssaultSuccessful.rulePack.rulesStrings.1>
   <CaravanAssaultSuccessful.rulePack.rulesStrings.2>image->[PAWN_nameFull] wielding a [Weapon], [circumstance_group]</CaravanAssaultSuccessful.rulePack.rulesStrings.2>

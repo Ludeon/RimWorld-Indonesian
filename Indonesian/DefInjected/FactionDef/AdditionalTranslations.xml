@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Ancients.leaderTitle>pemimpin</Ancients.leaderTitle>
+  <Ancients.messageDefendersAttacking>Tentara kuno sedang menyerang.</Ancients.messageDefendersAttacking>
+  <Ancients.pawnSingular>kuno</Ancients.pawnSingular>
+  <AncientsHostile.leaderTitle>pemimpin</AncientsHostile.leaderTitle>
+  <AncientsHostile.messageDefendersAttacking>Tentara kuno sedang menyerang.</AncientsHostile.messageDefendersAttacking>
+  <AncientsHostile.pawnSingular>kuno</AncientsHostile.pawnSingular>
+  <Insect.description>Makhluk raksasa mirip serangga ini hidup di bawah tanah dan menggali ke permukaan untuk menyerang saat tertarik oleh suara atau sinyal feromon. Berasal dari planet Sorne, para pengusaha antarbintang berhasil menangkap, memodifikasi secara genetik, dan membiakkan koloni serangga ini di dalam tangki untuk dijadikan senjata. Tidak jelas siapa yang membawa serangga Sorne ke planet ini, tetapi mereka ada di sini dan tetap sama berbahayanya.</Insect.description>
+  <Insect.leaderTitle>pemimpin</Insect.leaderTitle>
+  <Insect.messageDefendersAttacking>{0} dari {1} menyerang {2} Anda.</Insect.messageDefendersAttacking>
+  <Insect.pawnSingular>serangga</Insect.pawnSingular>
+  <Mechanoid.description>Mesin pembunuh yang asal-usulnya tak diketahui. Tersembunyi di bangunan kuno, di bawah gundukan debu, atau di dasar laut, mekanoid dapat merawat dirinya sendiri selama ribuan tahun. Kelompok mekanoid ini tampaknya memiliki tujuan yang sama, tetapi tindakannya tidak terkoordinasi dengan baik. Cendekiawan setempat menduga mereka adalah senjata otonom peninggalan perang kuno, sementara legenda suku menggambarkan mereka sebagai pelayan iblis dari dewa yang tertidur.</Mechanoid.description>
+  <Mechanoid.leaderTitle>pemimpin</Mechanoid.leaderTitle>
+  <Mechanoid.messageDefendersAttacking>{0} dari {1} menyerang {2} Anda.</Mechanoid.messageDefendersAttacking>
+  <Mechanoid.pawnSingular>mekanis</Mechanoid.pawnSingular>
+  <OutlanderCivil.messageDefendersAttacking>{0} dari {1} menyerang {2} Anda.</OutlanderCivil.messageDefendersAttacking>
+  <OutlanderCivil.pawnSingular>orang asing</OutlanderCivil.pawnSingular>
+  <OutlanderRough.messageDefendersAttacking>{0} dari {1} menyerang {2} Anda.</OutlanderRough.messageDefendersAttacking>
+  <OutlanderRough.pawnSingular>orang asing</OutlanderRough.pawnSingular>
+  <Pirate.messageDefendersAttacking>{0} dari {1} menyerang {2} Anda.</Pirate.messageDefendersAttacking>
+  <Pirate.pawnSingular>bajak laut</Pirate.pawnSingular>
+  <PlayerColony.leaderTitle>pemimpin</PlayerColony.leaderTitle>
+  <PlayerColony.messageDefendersAttacking>{0} dari {1} menyerang {2} Anda.</PlayerColony.messageDefendersAttacking>
+  <PlayerColony.pawnSingular>kolonis</PlayerColony.pawnSingular>
+  <PlayerTribe.leaderTitle>pemimpin</PlayerTribe.leaderTitle>
+  <PlayerTribe.messageDefendersAttacking>{0} dari {1} menyerang {2} Anda.</PlayerTribe.messageDefendersAttacking>
+  <PlayerTribe.pawnSingular>anggota suku</PlayerTribe.pawnSingular>
+  <TribeCivil.messageDefendersAttacking>{0} dari {1} menyerang {2} Anda.</TribeCivil.messageDefendersAttacking>
+  <TribeCivil.pawnSingular>anggota suku</TribeCivil.pawnSingular>
+  <TribeRough.messageDefendersAttacking>{0} dari {1} menyerang {2} Anda.</TribeRough.messageDefendersAttacking>
+  <TribeRough.pawnSingular>anggota suku</TribeRough.pawnSingular>
+  <TribeSavage.description>Orang-orang ini telah tinggal di sini sejak lama. Mungkin nenek moyang mereka mendarat darurat di sini seribu tahun lalu. Mungkin mereka selamat dari bencana yang menghancurkan peradaban berteknologi di planet ini. Apa pun asalnya, para anggota suku umumnya hidup nomaden dan mengandalkan alam dengan peralatan serta senjata primitif.\n\nMeski tampak lemah secara teknologi, mereka bisa menjadi musuh berbahaya berkat kemampuan bertempur dengan teknologi sederhana, jumlah mereka, dan daya tahannya.\n\nSuku ini digerakkan oleh budaya darah dan kehormatan; Anda tidak akan bisa bersekutu dengan mereka!</TribeSavage.description>
+  <TribeSavage.label>suku buas</TribeSavage.label>
+  <TribeSavage.leaderTitle>kepala suku</TribeSavage.leaderTitle>
+  <TribeSavage.messageDefendersAttacking>{0} dari {1} menyerang {2} Anda.</TribeSavage.messageDefendersAttacking>
+  <TribeSavage.pawnSingular>anggota suku</TribeSavage.pawnSingular>
+  <TribeSavage.pawnsPlural>anggota suku</TribeSavage.pawnsPlural>
+</LanguageData>

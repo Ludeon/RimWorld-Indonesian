@@ -3,38 +3,38 @@
 
   <!-- Anesthetize -->
 
-  <Anesthetize.label>anesthetize</Anesthetize.label>
-  <Anesthetize.description>Render a creature unconscious by administering general anesthetic.</Anesthetize.description>
-  <Anesthetize.jobString>Anesthetizing.</Anesthetize.jobString>
+  <Anesthetize.label>bius</Anesthetize.label>
+  <Anesthetize.description>Buat makhluk pingsan dengan memberikan anestesi umum.</Anesthetize.description>
+  <Anesthetize.jobString>membius.</Anesthetize.jobString>
 
 
   <!-- Euthanasia -->
 
-  <Euthanize.label>euthanize by cut</Euthanize.label>
-  <Euthanize.description>Euthanize a creature by cutting.</Euthanize.description>
-  <Euthanize.jobString>Euthanizing by cutting.</Euthanize.jobString>
+  <Euthanize.label>eutanasia dengan sayatan</Euthanize.label>
+  <Euthanize.description>Lakukan eutanasia pada makhluk dengan sayatan.</Euthanize.description>
+  <Euthanize.jobString>melakukan eutanasia dengan sayatan.</Euthanize.jobString>
 
 
   <!-- removing hediffs (e.g. diseases) -->
 
-  <ExciseCarcinoma.label>excise carcinoma</ExciseCarcinoma.label>
-  <ExciseCarcinoma.description>Excise a carcinoma.</ExciseCarcinoma.description>
-  <ExciseCarcinoma.jobString>Excising carcinoma.</ExciseCarcinoma.jobString>
-  <ExciseCarcinoma.successfullyRemovedHediffMessage>{0} has successfully excised {1}'s carcinoma.</ExciseCarcinoma.successfullyRemovedHediffMessage>
+  <ExciseCarcinoma.label>angkat karsinoma</ExciseCarcinoma.label>
+  <ExciseCarcinoma.description>Mengangkat karsinoma.</ExciseCarcinoma.description>
+  <ExciseCarcinoma.jobString>Mengangkat karsinoma.</ExciseCarcinoma.jobString>
+  <ExciseCarcinoma.successfullyRemovedHediffMessage>{0} telah berhasil mengeksisi karsinoma {1}.</ExciseCarcinoma.successfullyRemovedHediffMessage>
 
 
   <!-- removing body parts -->
 
-  <RemoveBodyPart.label>remove part</RemoveBodyPart.label>
-  <RemoveBodyPart.description>Remove a body part.</RemoveBodyPart.description>
-  <RemoveBodyPart.jobString>Removing body part.</RemoveBodyPart.jobString>
+  <RemoveBodyPart.label>angkat bagian tubuh</RemoveBodyPart.label>
+  <RemoveBodyPart.description>Angkat bagian tubuh.</RemoveBodyPart.description>
+  <RemoveBodyPart.jobString>mengangkat bagian tubuh.</RemoveBodyPart.jobString>
 
 
   <!-- special administer -->
 
-  <AdministerMechSerumHealer.label>administer healer mech serum</AdministerMechSerumHealer.label>
-  <AdministerMechSerumHealer.description>Administer a healer mech serum.</AdministerMechSerumHealer.description>
-  <AdministerMechSerumHealer.jobString>Administering healer mech serum.</AdministerMechSerumHealer.jobString>
+  <AdministerMechSerumHealer.label>berikan serum mech penyembuh</AdministerMechSerumHealer.label>
+  <AdministerMechSerumHealer.description>Berikan serum mech penyembuh.</AdministerMechSerumHealer.description>
+  <AdministerMechSerumHealer.jobString>Memberikan serum mech penyembuh.</AdministerMechSerumHealer.jobString>
 
 
 </LanguageData>

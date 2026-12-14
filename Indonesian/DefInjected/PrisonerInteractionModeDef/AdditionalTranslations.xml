@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AttemptRecruit.description>Sipir akan mencoba merekrut tahanan. Jika tahanan masih memiliki perlawanan, sipir akan berbicara dengannya untuk mengurangi perlawanan itu.</AttemptRecruit.description>
+  <Execution.description>Sipir akan langsung mengeksekusi tahanan dengan sayatan. Tindakan ini dapat memengaruhi suasana hati tahanan dan kolonis lain.</Execution.description>
+  <MaintainOnly.description>Beri tahanan makanan dan penuhi kebutuhan dasarnya saja, tanpa melakukan interaksi lain.</MaintainOnly.description>
+  <MaintainOnly.label>rawat saja</MaintainOnly.label>
+  <ReduceResistance.description>Jika tahanan masih memiliki perlawanan, sipir akan berbicara dengannya untuk mengurangi perlawanan itu. Tidak ada upaya perekrutan.</ReduceResistance.description>
+  <Release.description>Sipir akan membebaskan tahanan.</Release.description>
+</LanguageData>

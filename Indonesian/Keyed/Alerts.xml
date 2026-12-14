@@ -77,8 +77,8 @@
   <BrawlerHasRangedWeapon>Pemburu memiliki senjata jarak jauh</BrawlerHasRangedWeapon>
   <BrawlerHasRangedWeaponDesc>Seorang kolonis Anda memiliki sifat kepribadian Pemburu, tetapi sedang membawa senjata jarak jauh. Ini akan membuat mereka sangat tidak senang.</BrawlerHasRangedWeaponDesc>
 
-  <ShieldUser HasRangedWeapon>Pengguna perisai memiliki senjata jarak jauh</ShieldUser HasRangedWeapon>
-  <ShieldUser HasRangedWeaponDesc>Seorang kolonis Anda memiliki sabuk perisai dan sedang membawa senjata jarak jauh. Mereka tidak akan dapat menembakkan senjata mereka melalui perisai (kecuali pada target yang sudah menyentuh mereka).</ShieldUser HasRangedWeaponDesc>
+  <ShieldUserHasRangedWeapon>Pengguna perisai memiliki senjata jarak jauh</ShieldUserHasRangedWeapon>
+  <ShieldUserHasRangedWeaponDesc>Seorang kolonis Anda memiliki sabuk perisai dan sedang membawa senjata jarak jauh. Mereka tidak akan dapat menembakkan senjata mereka melalui perisai (kecuali pada target yang sudah menyentuh mereka).</ShieldUserHasRangedWeaponDesc>
 
   <NeedResearchProject>Perlu proyek penelitian</NeedResearchProject>
   <NeedResearchProjectDesc>Anda memiliki peralatan untuk melakukan penelitian tetapi belum memilih proyek.\n\nBuka menu penelitian dan pilih proyek.</NeedResearchProjectDesc>

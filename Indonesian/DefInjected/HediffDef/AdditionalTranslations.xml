@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AcidBurn.comps.0.labelSolidTendedWell>dirawat</AcidBurn.comps.0.labelSolidTendedWell>
+  <AcidBurn.comps.0.labelTendedWell>dibalut</AcidBurn.comps.0.labelTendedWell>
+  <AcidBurn.comps.0.labelTendedWellInner>dirawat</AcidBurn.comps.0.labelTendedWellInner>
+  <AcidBurn.comps.2.permanentLabel>bekas luka asam</AcidBurn.comps.2.permanentLabel>
+  <AcidBurn.description>Luka bakar akibat asam.</AcidBurn.description>
+  <AcidBurn.injuryProps.destroyedLabel>Meleleh</AcidBurn.injuryProps.destroyedLabel>
+  <AcidBurn.injuryProps.destroyedOutLabel>Meleleh</AcidBurn.injuryProps.destroyedOutLabel>
+  <AcidBurn.label>luka asam</AcidBurn.label>
+  <AcidBurn.labelNoun>luka asam</AcidBurn.labelNoun>
+  <AcidBurn.labelNounPretty>{0} di {1}</AcidBurn.labelNounPretty>
+  <AlcoholAddiction.description>Kecanduan kimia terhadap alkohol. Kehadiran jangka panjang alkohol telah menyebabkan adaptasi neurologis di tingkat seluler, sehingga otak tidak lagi bisa berfungsi dengan baik tanpa alkohol.\n\nTanpa minuman alkohol secara teratur, gejala penarikan akan mulai. Namun, abstinensi yang diperpanjang akan memaksa otak untuk beradaptasi kembali ke keadaan normalnya, menyelesaikan kecanduan.</AlcoholAddiction.description>
+  <AlcoholHigh.description>Alkohol dalam aliran darah. Itu membuat orang bahagia, tapi mengurangi kapasitas.</AlcoholHigh.description>
+  <AlcoholTolerance.description>Toleransi bawaan terhadap alkohol. Semakin parah toleransi ini, semakin banyak alkohol yang dibutuhi.</AlcoholTolerance.description>
+  <Alzheimers.description>Penyakit otak yang biasanya terkait dengan penuaan. Penyakit Alzheimer menyebabkan kemunduran progresif dalam kemampuan berpikir dan mengingat. Penderita dikenal melupakan kerabat dekat dan kadang berkeliaran dalam kebingungan.</Alzheimers.description>
+  <AmbrosiaAddiction.description>Kecanduan kimia terhadap ambrosia. Paparan ambrosia dalam jangka panjang menyebabkan adaptasi neurologis pada tingkat sel, sehingga otak tidak lagi dapat berfungsi dengan baik tanpa obat ini.\n\nTanpa dosis ambrosia secara teratur, gejala putus zat akan mulai muncul. Namun, berhenti menggunakannya dalam waktu lama akan memaksa otak beradaptasi kembali ke kondisi normal dan mengatasi kecanduan.</AmbrosiaAddiction.description>
+  <AmbrosiaHigh.description>Zat ambrosia di dalam aliran darah. Zat ini memperbaiki suasana hati.</AmbrosiaHigh.description>
+  <AmbrosiaTolerance.description>Toleransi terhadap ambrosia yang meningkat. Semakin parah toleransi ini, semakin banyak ambrosia yang dibutuhkan untuk memperoleh efek yang sama.</AmbrosiaTolerance.description>
+  <Anesthetic.description>Obat tidur di aliran darah. Anestesi membuat makhluk tidak sadarkan diri.</Anesthetic.description>
+  <Anesthetic.stages.0.label>mulai hilang</Anesthetic.stages.0.label>
+  <Anesthetic.stages.1.label>pusing</Anesthetic.stages.1.label>
+  <Anesthetic.stages.2.label>tertidur</Anesthetic.stages.2.label>
+  <Animal_Flu.description>Penyakit menular yang disebabkan oleh virus influenza. Galur ini diadaptasi untuk menginfeksi spesies non-manusia.</Animal_Flu.description>
+  <Animal_Plague.description>Penyakit menular yang disebabkan oleh bakteri. Galur ini diadaptasi untuk menginfeksi spesies non-manusia.</Animal_Plague.description>
+  <ArchotechArm.description>Lengan archotech yang terpasang. Cukup kuat untuk meremukkan cabang kayu keras yang tebal di tangannya, dan cukup presisi untuk menulis soneta di atas sebutir beras. Terlihat dan terasa seperti daging alami, tetapi lebih sulit dirusak daripada plasteel. Bahkan jika rusak, lengan ini memperbaiki dirinya sendiri seiring waktu. Cara kerja internalnya adalah misteri bagi semua pikiran manusia.</ArchotechArm.description>
+  <ArchotechEye.description>Mata archotech yang terpasang. Mata ini merasakan setiap jenis radiasi elektromagnetik, termasuk gelombang radio, inframerah, cahaya, sinar-x, dan sinar gamma. Ketajaman visualnya cukup presisi untuk membaca tulisan tangan dari jarak dua puluh meter. Mata ini dapat memancarkan berbagai panjang gelombang radiasi seperti lampu senter, dan memiliki AI subpersona internal yang membantu menonjolkan informasi visual yang berguna. Cara kerja internalnya adalah misteri bagi pikiran manusia.</ArchotechEye.description>
+  <ArchotechLeg.description>Kaki archotech yang terpasang. Terlihat dan terasa seperti daging alami, tetapi sepasang kaki ini dapat menggerakkan penggunanya secepat mobil yang layak, dan lebih sulit dirusak daripada plasteel. Bahkan jika rusak, kaki ini memperbaiki dirinya sendiri seiring waktu. Cara kerja internalnya adalah misteri bagi semua pikiran manusia.</ArchotechLeg.description>
+  <Asthma.description>Penyakit peradangan jangka panjang pada saluran napas di paru-paru. Perlu perawatan teratur untuk mencegah gejala.</Asthma.description>
+  <BadBack.description>Degradasi pada tulang belakang dan otot sekitarnya. Hal ini membuatnya sulit untuk digerakkan dan ditekuk dengan mulus.</BadBack.description>
+  <BeamWound.comps.0.labelSolidTendedWell>dipasang</BeamWound.comps.0.labelSolidTendedWell>
+  <BeamWound.comps.0.labelTendedWell>dibalut</BeamWound.comps.0.labelTendedWell>
+  <BeamWound.comps.0.labelTendedWellInner>dijahit</BeamWound.comps.0.labelTendedWellInner>
+  <BeamWound.comps.1.instantlyPermanentLabel>cedera berkas permanen</BeamWound.comps.1.instantlyPermanentLabel>
+  <BeamWound.comps.1.permanentLabel>luka sinar lama</BeamWound.comps.1.permanentLabel>
+  <BeamWound.description>Luka bakar akibat sinar.</BeamWound.description>
+  <BeamWound.injuryProps.destroyedLabel>Terbakar</BeamWound.injuryProps.destroyedLabel>
+  <BeamWound.injuryProps.destroyedOutLabel>Hangus</BeamWound.injuryProps.destroyedOutLabel>
+  <BeamWound.label>luka sinar</BeamWound.label>
+  <BeamWound.labelNoun>luka sinar</BeamWound.labelNoun>
+  <BeamWound.labelNounPretty>{0} di {1}</BeamWound.labelNounPretty>
+  <BionicArm.description>Lengan bionik yang terpasang. Servo mini yang senyap memberikan kekuatan besar, sementara sambungan saraf biogel memberikan kendali yang sangat halus. Sistem penyembuhan debu kisi memungkinkannya pulih dari kerusakan. Dalam hampir segala hal, ini lebih baik daripada lengan biologis.</BionicArm.description>
+  <BionicEar.description>Telinga bionik yang terpasang. Kumpulan mikrofon subdermal tak terlihat menangkap suara dan mengirimkannya ke antarmuka saraf biogel yang terhubung langsung dengan saraf pendengaran. Telinga ini cukup peka untuk mendengar kucing sebelum Anda melihatnya, tidak dapat rusak oleh suara keras, dan secara otomatis menyetel dirinya untuk menangkap suara-suara penting di lingkungan yang bising.</BionicEar.description>
+  <BionicEye.description>Mata bionik yang terpasang. Dengan penghubung saraf biogel, pra-pemroses sinyal internal, dan sensor spektrum luas, ini lebih baik daripada mata biologis dalam hampir semua cara. Sistem penyembuhan debu kisi memungkinkannya pulih dari kerusakan.</BionicEye.description>
+  <BionicHeart.description>Jantung bionik yang terpasang. Jantung ini memiliki serat otot sintetis untuk detak yang realistis, ditambah pompa berdebit tinggi untuk sirkulasi cepat saat stres berat. Dalam hampir segala hal, ini lebih baik daripada jantung biologis.</BionicHeart.description>
+  <BionicJaw.description>Rahang bionik yang terpasang. Terbuat dari tulang biosintetis, dengan pengganti gigi plasteel dan serangkaian servomotor mini untuk rentang gerak penuh.</BionicJaw.description>
+  <BionicJaw.label>rahang bionik</BionicJaw.label>
+  <BionicJaw.labelNoun>rahang bionik</BionicJaw.labelNoun>
+  <BionicLeg.description>Kaki bionik yang terpasang. Dengan sambungan saraf biogel, servo mini yang kuat, dan sistem penyembuhan debu kisi, kaki ini lebih baik daripada kaki biologis dalam hampir segala hal.</BionicLeg.description>
+  <BionicSpine.description>Tulang punggung bionik yang terpasang. Berkas saraf biogel mengalir di sepanjang inti plasteel berartikulasi, dikelilingi sistem penyembuhan debu kisi. Kemampuannya setara dengan tulang punggung biologis.</BionicSpine.description>
+  <BionicStomach.description>Lambung bionik yang terpasang. Pemiliknya jauh lebih kecil kemungkinannya mengalami keracunan makanan, dan kebal terhadap beberapa penyakit lambung. Sistem penyembuhan debu kisi terintegrasi secara otomatis memperbaiki kerusakan pada organ buatan ini. Dalam hampir segala hal, ini lebih baik daripada lambung biologis.</BionicStomach.description>
+  <BionicTongue.description>Lidah bionik yang terpasang. Terbuat dari serat halus sintetis dan terhubung melalui antarmuka neurogel, lidah ini mampu menyamai lidah alami dalam berbicara, makan, dan merasakan.</BionicTongue.description>
+  <BionicTongue.label>lidah bionik</BionicTongue.label>
+  <BionicTongue.labelNoun>lidah bionik</BionicTongue.labelNoun>
+  <Bite.comps.2.permanentLabel>bekas luka gigitan</Bite.comps.2.permanentLabel>
+  <Bite.description>Luka gigitan.</Bite.description>
+  <Bite.labelNounPretty>{0} di {1}</Bite.labelNounPretty>
+  <Blindness.description>Ketidakmampuan total untuk melihat.</Blindness.description>
+  <BloodLoss.description>Pengurangan volume darah normal. Kehilangan darah dalam jumlah kecil mempunyai efek yang relatif ringan, tetapi ketika kehilangan darah menjadi parah, transportasi oksigen menjadi sangat terganggu dan korban kehilangan kemampuan untuk bergerak. Kehilangan darah yang ekstrim menyebabkan kematian.\n\nKehilangan darah secara alami pulih seiring waktu karena tubuh secara perlahan meregenerasi suplai darahnya.</BloodLoss.description>
+  <BrainShock.description>Efek samping setelah sengatan listrik ke otak. Ini umumnya disebabkan oleh umpan balik dari implan otak yang terkena pulsa EMP.</BrainShock.description>
+  <BrainShock.label>syok otak</BrainShock.label>
+  <BrainShock.labelNoun>syok otak</BrainShock.labelNoun>
+  <Bruise.description>Memar.</Bruise.description>
+  <Bruise.labelNounPretty>{0} di {1}</Bruise.labelNounPretty>
+  <Burn.comps.2.permanentLabel>bekas luka bakar</Burn.comps.2.permanentLabel>
+  <Burn.description>Luka bakar.</Burn.description>
+  <Burn.labelNounPretty>{0} di {1}</Burn.labelNounPretty>
+  <Carcinoma.description>Gumpalan jaringan kanker. Tanpa pengobatan, karsinoma akan tumbuh seiring waktu, menyebabkan gejala yang memburuk dan akhirnya membunuh penderita.\nDokter yang terampil dapat mengangkat karsinoma. Dokter yang kurang terampil mungkin hanya dapat mengamputasi bagian tubuh yang mengandung karsinoma.</Carcinoma.description>
+  <Cataract.description>Kekeruhan seperti susu di mata. Katarak mengganggu penglihatan.</Cataract.description>
+  <CatatonicBreakdown.description>Keadaan syok mental yang menyebabkan ketidakmampuan total untuk berfungsi. Penderitanya tumbang, praktis tidak sadarkan diri.</CatatonicBreakdown.description>
+  <ChemicalBurn.comps.0.labelSolidTendedWell>dirawat</ChemicalBurn.comps.0.labelSolidTendedWell>
+  <ChemicalBurn.comps.0.labelTendedWell>dibalut</ChemicalBurn.comps.0.labelTendedWell>
+  <ChemicalBurn.comps.0.labelTendedWellInner>dirawat</ChemicalBurn.comps.0.labelTendedWellInner>
+  <ChemicalBurn.comps.2.permanentLabel>bekas luka bakar kimia</ChemicalBurn.comps.2.permanentLabel>
+  <ChemicalBurn.description>Luka bakar akibat bahan kimia.</ChemicalBurn.description>
+  <ChemicalBurn.injuryProps.destroyedLabel>Terbakar (kimia)</ChemicalBurn.injuryProps.destroyedLabel>
+  <ChemicalBurn.injuryProps.destroyedOutLabel>Hangus (kimia)</ChemicalBurn.injuryProps.destroyedOutLabel>
+  <ChemicalBurn.label>luka bakar kimia</ChemicalBurn.label>
+  <ChemicalBurn.labelNoun>luka bakar kimia</ChemicalBurn.labelNoun>
+  <ChemicalBurn.labelNounPretty>{0} di {1}</ChemicalBurn.labelNounPretty>
+  <ChemicalDamageModerate.description>Kerusakan kimia pada tingkat seluler.</ChemicalDamageModerate.description>
+  <ChemicalDamageSevere.description>Kerusakan kimia pada tingkat seluler.</ChemicalDamageSevere.description>
+  <Cirrhosis.description>Penyakit hati degenereatif yang disebabkan oleh konsumsi alkohol berlebihan.</Cirrhosis.description>
+  <CochlearImplant.description>Implan koklea yang terpasang. Mikrofon eksternal mengirimkan sinyal suara ke elektroda yang melilit saraf pendengaran telinga bagian dalam. Elektroda merangsang saraf sesuai suara, menciptakan sensasi pendengaran. Ini tidak sebaik telinga alami, tetapi jauh lebih baik daripada tuli.</CochlearImplant.description>
+  <CoveredInFirefoam.description>Tertutup busa pemadam api.</CoveredInFirefoam.description>
+  <CoveredInFirefoam.label>tertutup busa pemadam</CoveredInFirefoam.label>
+  <Crack.comps.1.permanentLabel>retak permanen</Crack.comps.1.permanentLabel>
+  <Crack.description>Retak.</Crack.description>
+  <Crack.labelNounPretty>{0} di {1}</Crack.labelNounPretty>
+  <Crush.description>Luka akibat remukan.</Crush.description>
+  <Crush.labelNounPretty>{0} di {1}</Crush.labelNounPretty>
+  <CryptosleepSickness.description>Efek samping setelah menggunakan pod kriptosleep. Kriptosleep menangguhkan dan menggantikan banyak fungsi tubuh untuk mencegah penuaan dan kematian. Setelah keluar dari kriptosleep, tubuh membutuhkan waktu untuk memulai kembali dan menyeimbangkan proses metabolisme alaminya. Saat itu berlangsung, penderita mengalami mual, pusing, dan pikiran yang terasa kabur.</CryptosleepSickness.description>
+  <CryptosleepSickness.descriptionShort>Efek setelah penggunaan cryptosleep pod termasuk pusing, mual, dan muntah</CryptosleepSickness.descriptionShort>
+  <Cut.comps.2.permanentLabel>bekas luka sayatan</Cut.comps.2.permanentLabel>
+  <Cut.description>Luka sayatan.</Cut.description>
+  <Cut.labelNounPretty>{0} di {1}</Cut.labelNounPretty>
+  <DEV_Unburnable.description>Tidak dapat terbakar.</DEV_Unburnable.description>
+  <DEV_Unburnable.label>antiapi</DEV_Unburnable.label>
+  <DeathAcidifier.description>Penghancur asam kematian yang terpasang. Saat pemakainya mati, implan ini melepaskan bahan kimia kuat yang melarutkan perlengkapan yang bersentuhan dengan tubuh pemakainya. Implan ini tidak melukai orang lain.</DeathAcidifier.description>
+  <DeathAcidifier.label>penghancur asam kematian</DeathAcidifier.label>
+  <DeathAcidifier.labelNoun>penghancur asam kematian</DeathAcidifier.labelNoun>
+  <Decayed.description>Organ ini telah membusuk sepenuhnya.</Decayed.description>
+  <Decayed.injuryProps.destroyedLabel>Membusuk</Decayed.injuryProps.destroyedLabel>
+  <Decayed.label>organ membusuk</Decayed.label>
+  <Decayed.labelNoun>organ membusuk</Decayed.labelNoun>
+  <Decayed.labelNounPretty>membusuk {1}</Decayed.labelNounPretty>
+  <Dementia.description>Kemunduran saraf yang menyebabkan defisit dalam kemampuan berpikir dan mengingat. Demensia memiliki berbagai penyebab termasuk penuaan, penyakit tertentu, dan racun.</Dementia.description>
+  <Denture.description>Gigi palsu yang dipasang. Memungkinkan beberapa fungsionalitas dasar seperti makan dan berbicara.</Denture.description>
+  <DirtInEyes.battleStateLabel>buta</DirtInEyes.battleStateLabel>
+  <DirtInEyes.description>Kotoran di mata. Ini mengganggu penglihatan, tetapi dapat dibersihkan dalam beberapa saat.</DirtInEyes.description>
+  <DrugOverdose.description>Efek toksik umum akibat konsentrasi obat yang berlebihan di aliran darah.</DrugOverdose.description>
+  <ElectricalBurn.comps.0.labelSolidTendedWell>dirawat</ElectricalBurn.comps.0.labelSolidTendedWell>
+  <ElectricalBurn.comps.0.labelTendedWell>dibalut</ElectricalBurn.comps.0.labelTendedWell>
+  <ElectricalBurn.comps.0.labelTendedWellInner>dirawat</ElectricalBurn.comps.0.labelTendedWellInner>
+  <ElectricalBurn.comps.2.permanentLabel>bekas luka bakar listrik</ElectricalBurn.comps.2.permanentLabel>
+  <ElectricalBurn.description>Luka bakar akibat listrik.</ElectricalBurn.description>
+  <ElectricalBurn.injuryProps.destroyedLabel>Terbakar</ElectricalBurn.injuryProps.destroyedLabel>
+  <ElectricalBurn.injuryProps.destroyedOutLabel>Hangus</ElectricalBurn.injuryProps.destroyedOutLabel>
+  <ElectricalBurn.label>luka bakar listrik</ElectricalBurn.label>
+  <ElectricalBurn.labelNoun>luka bakar listrik</ElectricalBurn.labelNoun>
+  <ElectricalBurn.labelNounPretty>{0} di {1}</ElectricalBurn.labelNounPretty>
+  <ExecutionCut.description>Sayatan yang dibuat saat eksekusi.</ExecutionCut.description>
+  <ExecutionCut.injuryProps.destroyedLabel>Terpotong</ExecutionCut.injuryProps.destroyedLabel>
+  <ExecutionCut.injuryProps.destroyedOutLabel>Terpotong</ExecutionCut.injuryProps.destroyedOutLabel>
+  <ExecutionCut.label>sayatan</ExecutionCut.label>
+  <ExecutionCut.labelNoun>luka sayatan</ExecutionCut.labelNoun>
+  <ExecutionCut.labelNounPretty>{0} di {1}</ExecutionCut.labelNounPretty>
+  <FibrousMechanites.description>Mekanit semi-koheren yang membentuk ikatan berserat di jaringan otot. Mereka meningkatkan kekuatan penderita, tetapi juga menyebabkan rasa sakit hebat. Ini mungkin galur mutan dari mekanit peningkat kekuatan.</FibrousMechanites.description>
+  <FlakeHigh.description>Flake aktif di dalam aliran darah. Menimbulkan euforia yang melemahkan tubuh.</FlakeHigh.description>
+  <Flu.description>Penyakit menular yang disebabkan oleh virus influenza.</Flu.description>
+  <FoodPoisoning.description>Penyakit saluran cerna akibat mengonsumsi makanan busuk atau tidak bersih. Ini dapat disebabkan oleh makan makanan busuk, koki tidak kompeten yang tanpa sengaja meracuni hidangan, atau makan dari sumber liar yang tidak aman. Penderita akan muntah dan merasa mual untuk beberapa waktu.</FoodPoisoning.description>
+  <Frail.description>Kehilangan umum pada massa otot dan kepadatan tulang.</Frail.description>
+  <Frostbite.comps.2.permanentLabel>bekas luka radang dingin</Frostbite.comps.2.permanentLabel>
+  <Frostbite.description>Jaringan yang membeku akibat paparan dingin tanpa perlindungan yang memadai. Radang dingin sangat menyakitkan, dan bagian tubuh yang terkena radang dingin sering kali hilang.</Frostbite.description>
+  <Frostbite.labelNounPretty>{0} di {1}</Frostbite.labelNounPretty>
+  <GoJuiceAddiction.description>Kecanduan kimia terhadap go-juice. Kehadiran jangka panjang go-juice telah menyebabkan adaptasi neurologis di tingkat seluler, sehingga otak tidak lagi bisa berfungsi dengan baik tanpa obat.\n\nTanpa dosis go-juice secara teratur, gejala penarikan akan mulai. Namun, abstinensi yang diperpanjang akan memaksa otak untuk beradaptasi kembali ke keadaan normalnya, menyelesaikan kecanduan.</GoJuiceAddiction.description>
+  <GoJuiceHigh.description>Go-juice dalam aliran darah. Ini mengaktifkan kemampuan terkait pertarungan, dan segera meningkatkan fokus psikis.</GoJuiceHigh.description>
+  <GoJuiceTolerance.description>Toleransi bawaan terhadap go-juice. Semakin parah toleransi ini, semakin banyak go-juice yang dibutuhkan untuk mencapai efek yang sama.</GoJuiceTolerance.description>
+  <GravelInEyes.battleStateLabel>buta</GravelInEyes.battleStateLabel>
+  <GravelInEyes.description>Kerikil di mata. Ini mengganggu penglihatan, tetapi dapat dibersihkan dalam beberapa saat.</GravelInEyes.description>
+  <Gunshot.comps.2.instantlyPermanentLabel>luka tembak permanen</Gunshot.comps.2.instantlyPermanentLabel>
+  <Gunshot.comps.2.permanentLabel>bekas tembakan lama</Gunshot.comps.2.permanentLabel>
+  <Gunshot.description>Luka tembak.</Gunshot.description>
+  <Gunshot.labelNounPretty>{0} di {1}</Gunshot.labelNounPretty>
+  <GutWorms.description>Cacing parasit di usus. Mereka menyebabkan muntah. Mereka juga mengonsumsi makanan korban, yang meningkatkan rasa lapar.</GutWorms.description>
+  <Hangover.description>Efek samping tidak menyenangkan setelah mabuk alkohol.</Hangover.description>
+  <HearingLoss.description>Ketidakmampuan mendengar suara pelan akibat kemunduran sel rambut di koklea.</HearingLoss.description>
+  <HeartArteryBlockage.description>Penyumbatan di salah satu arteri penting di jantung. Penyumbatan arteri jantung secara acak memicu serangan jantung.</HeartArteryBlockage.description>
+  <HeartAttack.description>Gangguan pada ritme detak jantung normal. Serangan jantung dapat sangat menyakitkan hingga melumpuhkan. Kondisinya dapat memburuk dan berujung kematian, atau pulih.</HeartAttack.description>
+  <Heatstroke.description>Gangguan umum pada fungsi tubuh yang disebabkan oleh paparan panas dan matahari secara berlebihan. Korban menjadi pusing, lemah, dan linglung. Pemulihan berlangsung cepat setelah berada di area sejuk, tetapi jika paparan panas berlanjut, sengatan panas makin parah hingga berakhir dengan kematian.</Heatstroke.description>
+  <Hypothermia.description>Suhu inti tubuh yang berbahaya rendah. Jika tidak dihangatkan, hipotermia memburuk dan berakhir dengan kematian. Pemulihan berlangsung cepat setelah korban dihangatkan. Hindari hipotermia dengan memakai pakaian hangat di lingkungan dingin.</Hypothermia.description>
+  <HypothermicSlowdown.description>Keadaan biologis khusus yang digunakan beberapa makhluk untuk bertahan di dingin ekstrem. Alih-alih berusaha tetap hangat, kimia tubuh makhluk beradaptasi untuk mencegah pembekuan internal meskipun suhu sangat rendah. Fungsi tubuh melambat dan kapasitas menurun, tetapi dingin tidak menyebabkan kerusakan permanen. Beberapa ahli biologi menyebutnya bentuk hibernasi yang tetap sadar.</HypothermicSlowdown.description>
+  <Joywire.description>Implan joywire yang terpasang. Meskipun sangat meningkatkan suasana hati penggunanya, selimut kebahagiaan itu membuatnya sulit berkonsentrasi pada hal yang nyata. Joywire ilegal di banyak dunia, dan dikenal karena menghancurkan seluruh budaya.</Joywire.description>
+  <LuciferiumAddiction.description>Mekanit luciferium di dalam tubuh. Kohesi mekanit luciferium akan hilang seiring waktu; hanya dosis luciferium baru yang diminum secara rutin dapat mencegah proses ini.\n\nTanpa luciferium, penguraian mekanit akan mencapai tahap kritis, menyebabkan korbannya menjadi gila dan meninggal.</LuciferiumAddiction.description>
+  <LuciferiumHigh.description>Mekanit luciferium aktif di dalam tubuh. Mekanit ini meningkatkan fungsi tubuh dalam segala hal. Namun, jika tidak rutin diisi ulang dengan dosis luciferium, kohesinya akan hilang dan penggunanya menjadi gila.</LuciferiumHigh.description>
+  <LungRot.description>Penyakit bakteri yang menyerang paru-paru seseorang. Kasus ringan tidak lebih dari iritasi, tetapi jika dibiarkan, pertumbuhan bakteri menyebabkan penumpukan cairan yang meningkat di paru-paru penderita, yang akhirnya berujung pada kematian.\n\nJika ditangani dengan benar, sistem kekebalan tubuh akhirnya akan membersihkan busuk paru.</LungRot.description>
+  <LungRot.descriptionShort>Penyakit bakteri yang menyakitkan yang disebabkan oleh paparan gas berbau busuk. Setelah mencapai saturasi penuh, itu akan membunuh individu yang terkena dampak</LungRot.descriptionShort>
+  <LungRot.label>busuk paru</LungRot.label>
+  <LungRot.stages.0.label>ringan</LungRot.stages.0.label>
+  <LungRot.stages.1.label>berat</LungRot.stages.1.label>
+  <LungRot.stages.2.label>ekstrem</LungRot.stages.2.label>
+  <LungRotExposure.comps.2.surgicalDetectionDesc>{PAWN_nameDef} mulai terkena paparan gas berbau busuk. Jauhkan {PAWN_objective} dari mayat yang membusuk dan sumber bau busuk lainnya.</LungRotExposure.comps.2.surgicalDetectionDesc>
+  <LungRotExposure.description>Paparan jangka panjang terhadap gas bau busuk. Paparan bau busuk tidak memiliki efek kesehatan langsung. Namun, paparan bau busuk yang serius memiliki peluang menyebabkan infeksi bakteri menyakitkan yang dikenal sebagai busuk paru. Jika tidak terpapar gas bau busuk, paparan bau busuk akan perlahan menurun.</LungRotExposure.description>
+  <LungRotExposure.label>paparan bau busuk</LungRotExposure.label>
+  <LungRotExposure.stages.1.label>ringan</LungRotExposure.stages.1.label>
+  <LungRotExposure.stages.2.label>berat</LungRotExposure.stages.2.label>
+  <LungRotExposure.stages.3.label>serius</LungRotExposure.stages.3.label>
+  <Malaria.description>Penyakit menular yang disebabkan oleh parasit yang dibawa nyamuk.</Malaria.description>
+  <Malnutrition.description>Lemak dan berat badan yang sangat rendah, biasanya akibat kekurangan makanan. Malnutrisi selalu terasa sangat buruk, tetapi dampak awalnya ringan. Tanpa makanan, tubuh makhluk yang kekurangan gizi akan terus menyusut, kehilangan massa otot dan kemampuan. Malnutrisi berujung pada kematian. Setelah kembali diberi makan, kondisi ini akan pulih dengan sendirinya seiring waktu. Makhluk yang kekurangan gizi memiliki nafsu makan lebih besar daripada biasanya.</Malnutrition.description>
+  <Misc.description>Berbagai cedera.</Misc.description>
+  <Misc.labelNounPretty>{0} di {1}</Misc.labelNounPretty>
+  <MissingBodyPart.description>Satu bagian tubuh hilang seluruhnya.</MissingBodyPart.description>
+  <MissingBodyPart.labelNounPretty>kehilangan {1}</MissingBodyPart.labelNounPretty>
+  <MudInEyes.battleStateLabel>buta</MudInEyes.battleStateLabel>
+  <MudInEyes.description>Lumpur di mata. Ini mengganggu penglihatan, tetapi dapat dibersihkan dalam beberapa saat.</MudInEyes.description>
+  <MuscleParasites.description>Makhluk parasit di otot. Ini menyebabkan kelemahan dan kurangnya koordinasi.</MuscleParasites.description>
+  <OrganDecay.comps.0.messageText>{1} milik {PAWN_labelShort} dihancurkan oleh pembusukan organ.</OrganDecay.comps.0.messageText>
+  <OrganDecay.description>Penyakit degeneratif tak tersembuhkan yang menyerang satu organ. Penyebabnya bisa bakteri atau virus. Penyakit ini tampaknya menyerang secara acak dari reservoir alami yang tidak diketahui; tidak menular langsung antar manusia.\n\nOrgan ini akan perlahan kehilangan fungsi sebelum mati sepenuhnya. Ganti dengan organ bionik atau alami.</OrganDecay.description>
+  <OrganDecay.label>pembusukan organ</OrganDecay.label>
+  <OrganDecay.stages.0.label>ringan</OrganDecay.stages.0.label>
+  <OrganDecay.stages.1.label>sedang</OrganDecay.stages.1.label>
+  <OrganDecay.stages.2.label>parah</OrganDecay.stages.2.label>
+  <OrganDecay.stages.3.label>ekstrem</OrganDecay.stages.3.label>
+  <Painstopper.description>Implan penahan nyeri yang terpasang. Meskipun memungkinkan penggunanya berbuat lebih banyak, ternyata rasa sakit memiliki tujuan. Saat Anda tidak merasakannya, Anda bisa terluka sangat parah dengan sangat mudah.</Painstopper.description>
+  <PegLeg.description>Kaki kayu yang dipasang. Memungkinkan pengguna untuk berjalan lagi, meskipun tidak begitu baik.</PegLeg.description>
+  <PenoxycylineHigh.description>Kekebalan terhadap penyakit tertentu akibat penoksisiklin. Ini hanya mencegah infeksi baru; tidak berpengaruh bagi mereka yang sudah terinfeksi, meskipun infeksinya sedang dorman.</PenoxycylineHigh.description>
+  <Plague.description>Penyakit menular yang disebabkan oleh bakteri.</Plague.description>
+  <PowerClaw.description>Cakar daya yang terpasang, terdiri dari tangan mekanis dengan cakar berkait di setiap jari. Cakarnya memotong dalam, dan cukup kuat untuk meremukkan tengkorak seperti tangan meremukkan telur. Cakar dapat ditarik, membuatnya sama bergunanya dengan tangan alami untuk tugas non-tempur, namun bentuknya yang keseluruhan canggung sedikit memperlambat gerakan.</PowerClaw.description>
+  <Pregnant.comps.0.message>{0} sedang hamil!</Pregnant.comps.0.message>
+  <Pregnant.description>Makhluk ini sedang mengandung keturunan. Ia akan melahirkan jika kehamilannya mencapai cukup bulan. Jika kelaparan atau terluka, bisa terjadi keguguran.</Pregnant.description>
+  <PsychicAmplifier.description>Sambungan organik ke medan psikis yang lebih luas. Ini memungkinkan seseorang memengaruhi realitas secara psikis melalui superinteligensi arkoteknologi yang jauh, dengan cara yang tampak mustahil.\n\nTingkat psylink yang lebih tinggi memungkinkan penggunaan lebih banyak kekuatan. Apa pun tingkat psylink-nya, seseorang hanya dapat menggunakan kekuatan tertentu yang telah dipelajarinya.\n\nPsylink dapat diperoleh dari berbagai sumber. Perangkat neuroformer psylink sekali pakai dapat membentuk psylink. Masyarakat suku juga mengetahui cara mengembangkannya melalui ritual penyambungan dengan pohon anima legendaris.\n\nSebagai fenomena fisik di otak, psylink belum banyak dipahami ilmuwan, terutama karena tampaknya aktif menyembunyikan dirinya jika diteliti terlalu dekat. Kebanyakan orang sepakat bahwa entah bagaimana psylink menghubungkan manusia dengan arkoteknologi dan memanfaatkan kekuatannya, mungkin melalui mekanisme negosiasi atau simpati tertentu.</PsychicAmplifier.description>
+  <PsychicAmplifier.descriptionShort>Memungkinkan seseorang memengaruhi realitas secara psikis melalui arkoteknologi dengan cara yang tampak mustahil. Tingkat psylink yang lebih tinggi memungkinkan penggunaan lebih banyak kekuatan.</PsychicAmplifier.descriptionShort>
+  <PsychicAmplifier.label>psilink</PsychicAmplifier.label>
+  <PsychicComa.description>Bentuk koma jinak selama otak pulih dari kelebihan beban psikis.</PsychicComa.description>
+  <PsychicComa.label>koma psikis</PsychicComa.label>
+  <PsychicComa.labelNoun>koma psikis</PsychicComa.labelNoun>
+  <PsychicHangover.description>Efek samping panas neural. Mabuk psikis mengganggu, tetapi tidak berbahaya.</PsychicHangover.description>
+  <PsychicHangover.label>mabuk psikis</PsychicHangover.label>
+  <PsychicHangover.labelNoun>mabuk psikis</PsychicHangover.labelNoun>
+  <PsychicHangover.stages.0.label>terbentuk</PsychicHangover.stages.0.label>
+  <PsychicHangover.stages.1.label>berdengung</PsychicHangover.stages.1.label>
+  <PsychicInvisibility.description>Ketidaklihatan yang diinduksi secara psikis. Ini sebenarnya memengaruhi orang lain di sekitar, membuat otak mereka tidak mampu mempersepsikan keberadaan individu ini, bahkan jika mata mereka tidak terpengaruh.</PsychicInvisibility.description>
+  <PsychicInvisibility.label>ketidaklihatan psikis</PsychicInvisibility.label>
+  <PsychicShock.description>Keadaan kekacauan psikis di otak dan pikiran. Disebabkan oleh serangan psikis atau tingkat panas neural yang kritis, efek ini melumpuhkan sampai hilang.</PsychicShock.description>
+  <PsychiteAddiction.description>Kecanduan kimia terhadap psychite. Kehadiran jangka panjang psychite telah menyebabkan adaptasi neurologis di tingkat seluler, sehingga otak tidak lagi bisa berfungsi dengan baik tanpa obat.\n\nTanpa dosis psychite dari obat seperti flake atau yayo secara teratur, gejala penarikan akan mulai. Namun, abstinensi yang diperpanjang akan memaksa otak untuk beradaptasi kembali ke keadaan normalnya, menyelesaikan kecanduan.</PsychiteAddiction.description>
+  <PsychiteTeaHigh.description>Teh psikite aktif di dalam aliran darah. Menimbulkan efek euforia ringan.</PsychiteTeaHigh.description>
+  <PsychiteTolerance.description>Toleransi bawaan terhadap psychite. Semakin parah toleransi ini, semakin banyak obat berbasis psychite yang dibutuhkan.</PsychiteTolerance.description>
+  <ResurrectionPsychosis.comps.1.surgicalDetectionDesc>{PAWN_nameDef} menderita kasus terminal psikosis kebangkitan, kondisi yang disebabkan oleh dekoherensi mekanisme kebangkitan. Kondisi ini akan perlahan memburuk dan akhirnya menyebabkan kematian.</ResurrectionPsychosis.comps.1.surgicalDetectionDesc>
+  <ResurrectionPsychosis.description>Pola pemikiran kaotik yang disebabkan oleh dekoherensi mekanite kebangkitan. Psikosis kebangkitan berkembang dan akhirnya menyebabkan psikosis total dan kematian.\n\nOrang yang dibangkitkan memerlukan mekanite untuk membangun kembali fungsi tubuh mereka pada tingkat seluler. Mekanite selalu memiliki kesempatan untuk kehilangan kohesi, dan jika demikian, mereka merusak sistem saraf pusat. Semakin tua mayat, semakin banyak aksi mekanite yang diperlukan untuk membangkitkannya, dan semakin besar kemungkinan dekoherensi akhir.</ResurrectionPsychosis.description>
+  <ResurrectionPsychosis.descriptionShort>Pola pikir kacau yang disebabkan oleh efek sisa kebangkitan. Psikosis kebangkitan bersifat progresif dan akhirnya menyebabkan psikosis total serta kematian.</ResurrectionPsychosis.descriptionShort>
+  <ResurrectionSickness.description>Efek samping kebangkitan kembali. Proses tubuh yang dimulai ulang secara artifisial membutuhkan waktu untuk menyeimbangkan diri.</ResurrectionSickness.description>
+  <SandInEyes.battleStateLabel>buta</SandInEyes.battleStateLabel>
+  <SandInEyes.description>Pasir di mata. Ini mengganggu penglihatan, tetapi dapat dibersihkan dalam beberapa saat.</SandInEyes.description>
+  <Scaria.description>Penyakit menular yang dapat mendorong manusia dan hewan ke dalam amok marah. Scaria dapat disembuhkan melalui operasi medis khusus, tetapi makhluk harus pertama kali dijatuhkan untuk memungkinkan operasi. Penyakit ini meracuni daging, sehingga makhluk yang terbunuh dengan scaria sering terlihat busuk setelah mati dan tidak dapat dipotong untuk daging atau kulit. Setelah amok marah scaria telah dimulai, makhluk akan bertahan beberapa hari sebelum mati karena kelelahan. Hewan yang terinfeksi scaria tidak dapat ditamen.</Scaria.description>
+  <Scaria.descriptionShort>Penyakit menular yang dapat mendorong manusia dan hewan ke dalam amok marah. Hewan yang terinfeksi scaria tidak dapat ditamen.</Scaria.descriptionShort>
+  <Scaria.inspectString>Terinfeksi skaria.</Scaria.inspectString>
+  <Scaria.label>skaria</Scaria.label>
+  <ScariaInfection.comps.3.letterLabel>Scaria: {PAWN_nameDef}</ScariaInfection.comps.3.letterLabel>
+  <ScariaInfection.comps.3.letterText>{PAWN_nameDef} mengidap skaria akibat infeksi {PAWN_possessive}, membuat {PAWN_objective} mengamuk. Skaria dapat disembuhkan dengan operasi medis khusus, tetapi {PAWN_nameDef} harus ditumbangkan terlebih dahulu.</ScariaInfection.comps.3.letterText>
+  <ScariaInfection.description>Infeksi yang disebabkan oleh bakteri skaria. Jika tidak dirawat, infeksi tersebut akhirnya akan membuat inangnya mengamuk.</ScariaInfection.description>
+  <ScariaInfection.label>infeksi skaria</ScariaInfection.label>
+  <ScariaInfection.labelNoun>infeksi skaria</ScariaInfection.labelNoun>
+  <ScariaInfection.stages.0.label>ringan</ScariaInfection.stages.0.label>
+  <ScariaInfection.stages.1.label>berat</ScariaInfection.stages.1.label>
+  <ScariaInfection.stages.2.label>ekstrem</ScariaInfection.stages.2.label>
+  <Scratch.comps.2.permanentLabel>bekas luka goresan</Scratch.comps.2.permanentLabel>
+  <Scratch.description>Goresan atau robekan.</Scratch.description>
+  <Scratch.labelNounPretty>{0} di {1}</Scratch.labelNounPretty>
+  <SensoryMechanites.description>Mekanit semi-koheren yang bersemayam di sistem saraf. Mereka meningkatkan indra penderita, tetapi juga menyebabkan rasa sakit hebat. Ini mungkin galur mutan dari mekanit peningkat indra.</SensoryMechanites.description>
+  <Shredded.comps.2.permanentLabel>bekas luka terkoyak</Shredded.comps.2.permanentLabel>
+  <Shredded.description>Bagian tubuh telah terkoyak dan robek.</Shredded.description>
+  <Shredded.labelNounPretty>{0} di {1}</Shredded.labelNounPretty>
+  <SimpleProstheticArm.description>Lengan prostetik yang terpasang. Meskipun tidak memiliki antarmuka saraf, susunan sendi internalnya yang rumit memungkinkannya meniru gerakan alami dengan cukup meyakinkan. Namun, ini tetap lebih rendah daripada lengan sungguhan.</SimpleProstheticArm.description>
+  <SimpleProstheticHeart.description>Jantung prostetik yang terpasang. Jantung ini berisi motor listrik yang memompa darah dengan lancar ke seluruh tubuh. Penggunanya sering melaporkan merasa lelah, tetapi ini lebih baik daripada alternatifnya.</SimpleProstheticHeart.description>
+  <SimpleProstheticLeg.description>Kaki palsu yang terpasang. Meskipun tidak memiliki antarmuka saraf, susunan sendi internalnya yang kompleks memungkinkannya meniru gerakan alami dengan cukup meyakinkan. Tetap saja, ini lebih rendah daripada kaki asli.</SimpleProstheticLeg.description>
+  <SleepingSickness.description>Penyakit menular yang disebabkan oleh parasit yang dibawa serangga. Penyakit tidur tidak seberbahaya beberapa penyakit lain, tetapi berkembang dengan lambat. Tubuh membutuhkan waktu lama untuk membersihkan infeksi.</SleepingSickness.description>
+  <SmokeleafAddiction.description>Kecanduan kimia terhadap smokeleaf. Penggunaan jangka panjang smokeleaf telah menyebabkan adaptasi neurologis pada otak.\n\nTanpa dosis smokeleaf secara teratur, gejala penarikan akan mulai. Namun, abstinensi yang diperpanjang akan memaksa otak untuk beradaptasi kembali ke keadaan normalnya.</SmokeleafAddiction.description>
+  <SmokeleafHigh.description>Kimia aktif smokeleaf dalam aliran darah. Menghasilkan perasaan fuzzy kesejahteraan yang lembut.</SmokeleafHigh.description>
+  <SmokeleafTolerance.description>Toleransi bawaan terhadap smokeleaf. Semakin parah toleransi ini, semakin banyak smokeleaf yang dibutuhkan.</SmokeleafTolerance.description>
+  <Stab.comps.2.permanentLabel>bekas luka tusukan</Stab.comps.2.permanentLabel>
+  <Stab.description>Luka tusukan.</Stab.description>
+  <Stab.labelNounPretty>{0} di {1}</Stab.labelNounPretty>
+  <Sterilized.description>Sistem reproduksi makhluk ini telah secara permanen dimatikan.</Sterilized.description>
+  <Sterilized.label>steril</Sterilized.label>
+  <SurgicalCut.comps.1.permanentLabel>bekas luka operasi</SurgicalCut.comps.1.permanentLabel>
+  <SurgicalCut.description>Sayatan yang dibuat saat operasi.</SurgicalCut.description>
+  <SurgicalCut.labelNounPretty>{0} di {1}</SurgicalCut.labelNounPretty>
+  <ToxicBuildup.comps.1.surgicalDetectionDesc>{PAWN_nameDef} menunjukkan tanda-tanda penumpukan racun dengan cepat. Jauhkan {PAWN_objective} dari sumber racun.</ToxicBuildup.comps.1.surgicalDetectionDesc>
+  <ToxicBuildup.description>Racun di aliran darah. Ini dapat berasal dari berbagai sumber, termasuk racun lingkungan, gigitan berbisa, atau senjata beracun.\nPada dosis tinggi, penumpukan racun bisa mematikan. Bahkan pada dosis rendah, ini dapat memicu kanker.\nJika makhluk mati dengan penumpukan racun, ada peluang mereka tidak dapat dimakan. Semakin tinggi penumpukan racun, semakin tinggi peluangnya.</ToxicBuildup.description>
+  <TraumaSavant.description>Kondisi luar biasa yang disebabkan oleh trauma pada otak. Saat mengalami cedera, otak mengembangkan kemampuan ekstrem di beberapa bidang, tetapi kehilangan kemampuan berbicara.</TraumaSavant.description>
+  <WakeUpAddiction.description>Kecanduan kimia terhadap wake-up. Paparan wake-up dalam jangka panjang menyebabkan adaptasi neurologis pada tingkat sel, sehingga otak tidak lagi dapat berfungsi dengan baik tanpa obat ini.\n\nTanpa dosis wake-up secara teratur, gejala putus zat akan mulai muncul. Namun, berhenti menggunakannya dalam waktu lama akan memaksa otak beradaptasi kembali ke kondisi normal dan mengatasi kecanduan.</WakeUpAddiction.description>
+  <WakeUpHigh.description>Wake-up di dalam aliran darah. Zat ini merangsang otak untuk memenuhi kebutuhan istirahat dan meningkatkan fokus sehingga pekerjaan selesai lebih cepat. Zat ini juga meningkatkan perolehan fokus psikis dari meditasi.</WakeUpHigh.description>
+  <WakeUpTolerance.description>Toleransi terhadap wake-up yang meningkat. Semakin parah toleransi ini, semakin banyak wake-up yang dibutuhkan untuk memperoleh efek yang sama.</WakeUpTolerance.description>
+  <WaterInEyes.battleStateLabel>buta</WaterInEyes.battleStateLabel>
+  <WaterInEyes.description>Air di mata. Ini mengganggu penglihatan, tetapi dapat dibersihkan dalam beberapa saat.</WaterInEyes.description>
+  <WoodenFoot.description>Kaki kayu yang dipasang. Memulihkan beberapa stabilitas pada pengguna, namun tanpa keterampilan motorik halus.</WoodenFoot.description>
+  <WoodenHand.description>Tangan kayu yang dipasang. Lebih baik dari tonggak, namun tidak banyak.</WoodenHand.description>
+  <WoodenHand.label>tangan kayu</WoodenHand.label>
+  <WoodenHand.labelNoun>sepasang tangan kayu</WoodenHand.labelNoun>
+  <WoundInfection.description>Infeksi bakteri pada luka. Tanpa perawatan, bakteri akan berkembang biak, membunuh jaringan lokal, dan akhirnya menyebabkan keracunan darah dan kematian.\nMelalui ribuan tahun peperangan manusia, infeksi sering kali lebih banyak merenggut nyawa daripada luka itu sendiri.</WoundInfection.description>
+  <YayoHigh.description>Yayo aktif dalam aliran darah. Menghasilkan kegembiraan intens.</YayoHigh.description>
+</LanguageData>

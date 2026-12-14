@@ -10,7 +10,7 @@
   <CannotDoThisWork>{1_labelShort} tidak dapat melakukan jenis pekerjaan ini.</CannotDoThisWork>
   <NoneBrackets>(tidak ada)</NoneBrackets>
   <IncapableOfWorkTypeBecauseOfCapacities>Kolonis ini tidak dapat melakukan pekerjaan jenis ini karena kondisi kesehatannya.</IncapableOfWorkTypeBecauseOfCapacities>
-  <EmergencyWorkMarker>E</EmergencyWorkMarker>
+  <EmergencyWorkMarker>D</EmergencyWorkMarker>
   <SelectedWorkTypeWithVeryBadSkill>Peringatan: Rata-rata keterampilan yang relevan sangat rendah.</SelectedWorkTypeWithVeryBadSkill>
 
   <!-- Tab Penugasan -->

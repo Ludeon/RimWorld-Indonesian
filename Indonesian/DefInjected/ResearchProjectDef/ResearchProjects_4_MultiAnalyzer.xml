@@ -1,38 +1,38 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <MultiAnalyzer.label>multi-analyzer</MultiAnalyzer.label>
+  <MultiAnalyzer.label>multi-analisistor</MultiAnalyzer.label>
   <MultiAnalyzer.description>Build multi-analyzers which increase research speed and allow higher-level research projects.</MultiAnalyzer.description>
 
-  <GroundPenetratingScanner.label>ground-penetrating scanner</GroundPenetratingScanner.label>
+  <GroundPenetratingScanner.label>pemindai tanah yang menembus</GroundPenetratingScanner.label>
   <GroundPenetratingScanner.description>Build ground-penetrating scanners that can detect drillable resources under the surface. Requires advanced components to construct.</GroundPenetratingScanner.description>
 
-  <DeepDrilling.label>deep drilling</DeepDrilling.label>
-  <DeepDrilling.description>Build deep drills for extracting resources from underground. You'll need a ground-penetrating scanner to find the resources.</DeepDrilling.description>
+  <DeepDrilling.label>boring dalam</DeepDrilling.label>
+  <DeepDrilling.description>Borin dalam untuk mengekstraksi sumber daya dari bawah tanah. Anda perlu pemindai tanah yang menembus.</DeepDrilling.description>
 
-  <VitalsMonitor.label>vitals monitor</VitalsMonitor.label>
+  <VitalsMonitor.label>monitor tanda vital</VitalsMonitor.label>
   <VitalsMonitor.description>Build vitals monitors which improve medical outcomes when placed next to hospital beds.</VitalsMonitor.description>
 
-  <Fabrication.label>fabrication</Fabrication.label>
-  <Fabrication.description>Build fabrication benches, capable of high-tech projects ranging from component assembly to power armor construction.</Fabrication.description>
+  <Fabrication.label>fabrikasi</Fabrication.label>
+  <Fabrication.description>Buat meja fabrikasi yang mampu proyek high-tech mulai dari pemasangan komponen hingga tenaga listrik.</Fabrication.description>
 
-  <AdvancedFabrication.label>advanced fabrication</AdvancedFabrication.label>
-  <AdvancedFabrication.description>Fabricate advanced components from standard components and other materials.</AdvancedFabrication.description>
+  <AdvancedFabrication.label>fabrikasi canggih</AdvancedFabrication.label>
+  <AdvancedFabrication.description>Buat komponen canggih dari komponen standar dan bahan lain.</AdvancedFabrication.description>
 
-  <Cryptosleep.label>cryptosleep casket</Cryptosleep.label>
-  <Cryptosleep.description>Construct cryptosleep caskets, which can put living beings in a state of indefinite suspended animation.</Cryptosleep.description>
+  <Cryptosleep.label>sarkofagus tidur krio</Cryptosleep.label>
+  <Cryptosleep.description>Buat sarkofagus tidur krio, yang dapat memasukkan makhluk hidup ke dalam keadaan tertangguh tak terbatas.</Cryptosleep.description>
 
   <PoweredArmor.label>powered armor</PoweredArmor.label>
   <PoweredArmor.description>Build the power armor and power armor helmets. Note that these also require advanced components.</PoweredArmor.description>
 
-  <ChargedShot.label>pulse-charged munitions</ChargedShot.label>
-  <ChargedShot.description>Build weapons which fire pulse-charged munitions for extra damage. Note that these also require advanced components.</ChargedShot.description>
+  <ChargedShot.label>munisi berkunci pulsa</ChargedShot.label>
+  <ChargedShot.description>Buat senjata yang menembakan munisi berkunci pulsa untuk kerusakan tambahan. Perhatikan bahwa ini juga membutuhkan komponen canggih.</ChargedShot.description>
 
   <Bionics.label>bionics</Bionics.label>
-  <Bionics.description>Build high-tech bionic body parts to replace lost limbs and eyes. Requires a skilled doctor to attach.</Bionics.description>
+  <Bionics.description>Buat bagian tubuh bionik high-tech untuk mengganti anggota badan dan mata yang hilang. Membutuhkan dokter terampil untuk memasangnya.</Bionics.description>
 
-  <SniperTurret.label>uranium slug turret</SniperTurret.label>
-  <SniperTurret.description>Produce the armor-penetrating uranium slug turret. It fires uranium slugs which tear through plasteel like paper, but it's less effective at close range.</SniperTurret.description>
+  <SniperTurret.label>turret peluru uranium</SniperTurret.label>
+  <SniperTurret.description>Hasilkan turret slug uranium yang menembus armor. Ini menembakkan slug uranium yang merobek plastik dan logam.</SniperTurret.description>
 
 
 </LanguageData>

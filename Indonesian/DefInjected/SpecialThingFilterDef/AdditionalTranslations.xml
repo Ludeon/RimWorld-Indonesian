@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AllowAdultOnlyApparel.description>Izinkan pakaian yang hanya dapat dikenakan oleh orang dewasa.</AllowAdultOnlyApparel.description>
+  <AllowAdultOnlyApparel.label>izinkan pakaian khusus dewasa</AllowAdultOnlyApparel.label>
+  <AllowBiocodedApparel.label>izinkan pakaian terbiokode</AllowBiocodedApparel.label>
+  <AllowBiocodedWeapons.label>izinkan senjata terbiokode</AllowBiocodedWeapons.label>
+  <AllowBookAnimals.description>Izinkan buku yang mengajarkan keterampilan terkait hewan.</AllowBookAnimals.description>
+  <AllowBookAnimals.label>hewan</AllowBookAnimals.label>
+  <AllowBookArtistic.description>Izinkan buku yang mengajarkan keterampilan seni.</AllowBookArtistic.description>
+  <AllowBookArtistic.label>seni</AllowBookArtistic.label>
+  <AllowBookConstruction.description>Izinkan buku yang mengajarkan keterampilan konstruksi.</AllowBookConstruction.description>
+  <AllowBookConstruction.label>konstruksi</AllowBookConstruction.label>
+  <AllowBookCooking.description>Izinkan buku yang mengajarkan keterampilan memasak.</AllowBookCooking.description>
+  <AllowBookCooking.label>memasak</AllowBookCooking.label>
+  <AllowBookCrafting.description>Izinkan buku yang mengajarkan keterampilan kerajinan.</AllowBookCrafting.description>
+  <AllowBookCrafting.label>kerajinan</AllowBookCrafting.label>
+  <AllowBookIntellectual.description>Izinkan buku yang mengajarkan keterampilan intelektual.</AllowBookIntellectual.description>
+  <AllowBookIntellectual.label>intelektual</AllowBookIntellectual.label>
+  <AllowBookMedicine.description>Izinkan buku yang mengajarkan keterampilan medis.</AllowBookMedicine.description>
+  <AllowBookMedicine.label>medis</AllowBookMedicine.label>
+  <AllowBookMelee.description>Izinkan buku yang mengajarkan keterampilan jarak dekat.</AllowBookMelee.description>
+  <AllowBookMelee.label>jarak dekat</AllowBookMelee.label>
+  <AllowBookMining.description>Izinkan buku yang mengajarkan keterampilan penambangan.</AllowBookMining.description>
+  <AllowBookMining.label>penambangan</AllowBookMining.label>
+  <AllowBookPlants.description>Izinkan buku yang mengajarkan keterampilan terkait tanaman.</AllowBookPlants.description>
+  <AllowBookPlants.label>tanaman</AllowBookPlants.label>
+  <AllowBookShooting.description>Izinkan buku yang mengajarkan keterampilan menembak.</AllowBookShooting.description>
+  <AllowBookShooting.label>menembak</AllowBookShooting.label>
+  <AllowBookSocial.description>Izinkan buku yang mengajarkan keterampilan sosial.</AllowBookSocial.description>
+  <AllowBookSocial.label>sosial</AllowBookSocial.label>
+  <AllowBurnableApparel.label>izinkan mudah terbakar</AllowBurnableApparel.label>
+  <AllowBurnableWeapons.label>izinkan mudah terbakar</AllowBurnableWeapons.label>
+  <AllowChildOnlyApparel.description>Izinkan pakaian yang hanya dapat dikenakan oleh anak-anak.</AllowChildOnlyApparel.description>
+  <AllowChildOnlyApparel.label>izinkan pakaian khusus anak</AllowChildOnlyApparel.label>
+  <AllowFemaleGender.description>Izinkan individu perempuan.</AllowFemaleGender.description>
+  <AllowFemaleGender.label>izinkan perempuan</AllowFemaleGender.label>
+  <AllowLargeCorpses.description>Izinkan mayat berukuran besar.</AllowLargeCorpses.description>
+  <AllowLargeCorpses.label>izinkan mayat besar</AllowLargeCorpses.label>
+  <AllowMainResearch.description>Izinkan buku yang memajukan penelitian proyek penelitian normal.</AllowMainResearch.description>
+  <AllowMainResearch.label>penelitian normal</AllowMainResearch.label>
+  <AllowMaleGender.description>Izinkan individu laki-laki.</AllowMaleGender.description>
+  <AllowMaleGender.label>izinkan laki-laki</AllowMaleGender.label>
+  <AllowNonBiocodedApparel.label>izinkan pakaian non-terbiokode</AllowNonBiocodedApparel.label>
+  <AllowNonBiocodedWeapons.label>izinkan senjata non-terbiokode</AllowNonBiocodedWeapons.label>
+  <AllowNonBurnableApparel.label>izinkan tidak mudah terbakar</AllowNonBurnableApparel.label>
+  <AllowNonBurnableWeapons.label>izinkan tidak mudah terbakar</AllowNonBurnableWeapons.label>
+  <AllowNonSmeltableApparel.label>izinkan tidak dapat dilebur</AllowNonSmeltableApparel.label>
+  <AllowSmeltableApparel.label>izinkan dapat dilebur</AllowSmeltableApparel.label>
+  <AllowUnfinished.description>Izinkan barang yang belum selesai.</AllowUnfinished.description>
+  <AllowUnfinished.label>izinkan belum selesai</AllowUnfinished.label>
+</LanguageData>

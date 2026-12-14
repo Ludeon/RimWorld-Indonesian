@@ -3,70 +3,70 @@
 
   <!-- Pure stuffs: Basics -->
 
-  <Silver.label>silver</Silver.label>
-  <Silver.description>This metal is mostly used as a commodity currency. It can also be used for making decorations.</Silver.description>
+  <Silver.label>perak</Silver.label>
+  <Silver.description>Logam ini banyak digunakan sebagai mata uang komoditas. Bisa juga digunakan untuk membuat dekorasi.</Silver.description>
   <Silver.stuffProps.stuffAdjective>silver</Silver.stuffProps.stuffAdjective>
 
-  <Gold.label>gold</Gold.label>
-  <Gold.description>The most seductive metal of them all. While it is too soft to be of much practical use, it is strikingly beautiful and never tarnishes. Millions have died in attempting to feed the endless human thirst for gold.</Gold.description>
-  <Gold.stuffProps.stuffAdjective>golden</Gold.stuffProps.stuffAdjective>
+  <Gold.label>emas</Gold.label>
+  <Gold.description>Logam paling memikat dari semuanya. Meskipun terlalu lunak untuk banyak kegunaan praktis, logam ini sangat indah dan tidak pernah kehilangan kilaunya. Jutaan orang telah mati saat berusaha memuaskan dahaga manusia yang tak berujung akan emas.</Gold.description>
+  <Gold.stuffProps.stuffAdjective>keemasan</Gold.stuffProps.stuffAdjective>
 
-  <Steel.label>steel</Steel.label>
-  <Steel.description>An iron-carbon metal alloy used for building a huge variety of structures, weapons, and machines.</Steel.description>
+  <Steel.label>baja</Steel.label>
+  <Steel.description>Logam kombinasi baja-karbon yang digunakan untuk membangun berbagai struktur, senjata, dan mesin.</Steel.description>
   <Steel.stuffProps.stuffAdjective>steel</Steel.stuffProps.stuffAdjective>
 
   <Plasteel.label>plasteel</Plasteel.label>
-  <Plasteel.description>Advanced spacer tech structural material. Plasteel is extremely strong due to its unique molecular structure.</Plasteel.description>
+  <Plasteel.description>Bahan struktural teknologi spacer tingkat lanjut. Plasteel sangat kuat karena struktur molekulnya yang unik.</Plasteel.description>
   <Plasteel.stuffProps.stuffAdjective>plasteel</Plasteel.stuffProps.stuffAdjective>
 
-  <WoodLog.label>wood</WoodLog.label>
-  <WoodLog.description>Wood from trees or other fibrous plants. Useful for building structures and weapons. It is a good fuel for campfires and generators, and can be refined into chemfuel. In a pinch, a piece of wood can be used as a weapon or a leg.</WoodLog.description>
-  <WoodLog.tools.0.label>log</WoodLog.tools.0.label>
-  <WoodLog.stuffProps.stuffAdjective>wooden</WoodLog.stuffProps.stuffAdjective>
+  <WoodLog.label>kayu</WoodLog.label>
+  <WoodLog.description>Kayu dari pohon atau tanaman serat lainnya. Berguna untuk membangun struktur dan senjata. Ini adalah bahan bakar yang baik.</WoodLog.description>
+  <WoodLog.tools.0.label>catatan</WoodLog.tools.0.label>
+  <WoodLog.stuffProps.stuffAdjective>kayu</WoodLog.stuffProps.stuffAdjective>
 
   <Uranium.label>uranium</Uranium.label>
-  <Uranium.description>A dark, heavy metal. While it is best known as a fuel for nuclear devices, its extreme density and hardness also make it good for making certain weapons, armor, and ammunition.</Uranium.description>
+  <Uranium.description>Logam gelap dan berat. Meskipun paling dikenal sebagai bahan bakar perangkat nuklir, kepadatan dan kekerasannya yang ekstrem juga membuatnya bagus untuk membuat senjata, armor, dan amunisi tertentu.</Uranium.description>
   <Uranium.stuffProps.stuffAdjective>uranium</Uranium.stuffProps.stuffAdjective>
 
   <Jade.label>jade</Jade.label>
-  <Jade.description>A hard, green stone. Because of its beauty and rarity, jade is often used for ornaments and decorations. Its hardness and density also makes it a good material for blunt weapons.</Jade.description>
+  <Jade.description>Batu hijau yang keras. Karena keindahan dan kelangkaannya, jade sering digunakan untuk ornamen dan dekorasi. Kekerasan dan kepadatannya juga membuatnya bahan yang baik untuk senjata tumpul.</Jade.description>
   <Jade.stuffProps.stuffAdjective>jade</Jade.stuffProps.stuffAdjective>
 
 
   <!-- Pure stuffs: Fabric, leather, etc -->
 
-  <Cloth.label>cloth</Cloth.label>
-  <Cloth.description>Cloth woven from organic fibers.</Cloth.description>
+  <Cloth.label>kain</Cloth.label>
+  <Cloth.description>Kain yang ditenun dari serat organik.</Cloth.description>
   <Cloth.stuffProps.stuffAdjective>cloth</Cloth.stuffProps.stuffAdjective>
 
-  <Synthread.label>synthread</Synthread.label>
-  <Synthread.description>Spacer-tech synthetic fabric designed for making ordinary clothes. It is soft, light, strong, and insulates well.</Synthread.description>
+  <Synthread.label>sintread</Synthread.label>
+  <Synthread.description>Kain sintetis teknologi spacer yang dirancang untuk membuat pakaian biasa. Kain ini lembut, ringan, kuat, dan mengisolasi dengan baik.</Synthread.description>
   <Synthread.stuffProps.stuffAdjective>synthread</Synthread.stuffProps.stuffAdjective>
 
   <DevilstrandCloth.label>devilstrand</DevilstrandCloth.label>
-  <DevilstrandCloth.description>Fabric spun from microfibers extracted from devilstrand mushrooms. It is very tough, good at insulating, and protects exceptionally well against flame.</DevilstrandCloth.description>
+  <DevilstrandCloth.description>Kain yang dipintal dari mikroserat diekstrak dari jamur devilstrand. Ini sangat kuat, baik untuk mengisolasi.</DevilstrandCloth.description>
   <DevilstrandCloth.stuffProps.stuffAdjective>devilstrand</DevilstrandCloth.stuffProps.stuffAdjective>
 
   <Hyperweave.label>hyperweave</Hyperweave.label>
-  <Hyperweave.description>Nano-fibers woven into sheets molecule-by-molecule using specialized production mechanites. While it flexes freely most of the time, it stiffens to absorb blows as they land, and is incredibly difficult to break. The secrets of its production are known only to the most advanced glitterworld cultures.</Hyperweave.description>
+  <Hyperweave.description>Nano-serat yang ditenun menjadi lembaran molekul demi molekul menggunakan mekanites produksi khusus. Meskipun sebagian besar waktu lentur dengan bebas, kain ini mengeras untuk menyerap pukulan saat menghantam, dan sangat sulit dirobek. Rahasia produksinya hanya diketahui oleh budaya glitterworld paling maju.</Hyperweave.description>
   <Hyperweave.stuffProps.stuffAdjective>hyperweave</Hyperweave.stuffProps.stuffAdjective>
 
 
   <!-- Wool -->
 
-  <WoolMegasloth.label>megasloth wool</WoolMegasloth.label>
-  <WoolMegasloth.description>While somewhat coarse, megasloth wool's long fibers make it very strong. It is exceptionally warm.</WoolMegasloth.description>
+  <WoolMegasloth.label>wol megasloth</WoolMegasloth.label>
+  <WoolMegasloth.description>Sementara agak kasar, serat panjang wol megasloth membuatnya sangat kuat. Ini sangat hangat.</WoolMegasloth.description>
   <WoolMegasloth.stuffProps.stuffAdjective>megasloth wool</WoolMegasloth.stuffProps.stuffAdjective>
 
-  <WoolMuffalo.label>muffalo wool</WoolMuffalo.label>
-  <WoolMuffalo.description>Soft, light and provides very good insulation. Muffalo wool clothes can keep the body warm even in very cold conditions.</WoolMuffalo.description>
+  <WoolMuffalo.label>wol muffalo</WoolMuffalo.label>
+  <WoolMuffalo.description>Lembut, ringan, dan memberikan isolasi yang sangat baik. Pakaian wol muffalo dapat menjaga tubuh tetap hangat bahkan dalam kondisi yang sangat dingin.</WoolMuffalo.description>
   <WoolMuffalo.stuffProps.stuffAdjective>muffalo wool</WoolMuffalo.stuffProps.stuffAdjective>
 
   <WoolCamel.label>camelhair</WoolCamel.label>
   <WoolCamel.description>Camelhair clothing is usually worn by desert travelers to protect them from the heat. It provides excellent heat insulation due to its thermostatic properties.</WoolCamel.description>
   <WoolCamel.stuffProps.stuffAdjective>camelhair</WoolCamel.stuffProps.stuffAdjective>
 
-  <WoolAlpaca.label>alpaca wool</WoolAlpaca.label>
+  <WoolAlpaca.label>wol alpaca</WoolAlpaca.label>
   <WoolAlpaca.description>The remarkably soft wool of an alpaca. It is very warm.</WoolAlpaca.description>
   <WoolAlpaca.stuffProps.stuffAdjective>alpaca wool</WoolAlpaca.stuffProps.stuffAdjective>
 

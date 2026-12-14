@@ -3,8 +3,8 @@
 
   <Muffalo.label>muffalo</Muffalo.label>
   <Muffalo.labelPlural>muffalos</Muffalo.labelPlural>
-  <Muffalo.lifeStages.0.label>muffalo calf</Muffalo.lifeStages.0.label>
-  <Muffalo.lifeStages.0.labelPlural>muffalo calves</Muffalo.lifeStages.0.labelPlural>
+  <Muffalo.lifeStages.0.label>anak muffalo</Muffalo.lifeStages.0.label>
+  <Muffalo.lifeStages.0.labelPlural>anak muffalo</Muffalo.lifeStages.0.labelPlural>
   <Muffalo.lifeStages.0.labelMale>male muffalo calf</Muffalo.lifeStages.0.labelMale>
   <Muffalo.lifeStages.0.labelMalePlural>male muffalo calves</Muffalo.lifeStages.0.labelMalePlural>
   <Muffalo.lifeStages.0.labelFemale>female muffalo calf</Muffalo.lifeStages.0.labelFemale>
@@ -26,7 +26,7 @@
   <Muffalo.labelFemale>female muffalo</Muffalo.labelFemale>
   <Muffalo.labelFemalePlural>female muffalos</Muffalo.labelFemalePlural>
 
-  <Gazelle.label>gazelle</Gazelle.label>
+  <Gazelle.label>gazel</Gazelle.label>
   <Gazelle.labelPlural>gazelles</Gazelle.labelPlural>
   <Gazelle.lifeStages.0.label>gazelle</Gazelle.lifeStages.0.label>
   <Gazelle.lifeStages.0.labelPlural>gazelle</Gazelle.lifeStages.0.labelPlural>
@@ -76,10 +76,10 @@
   <Iguana.labelFemale>female iguana</Iguana.labelFemale>
   <Iguana.labelFemalePlural>female iguanas</Iguana.labelFemalePlural>
 
-  <Dromedary.label>dromedary</Dromedary.label>
-  <Dromedary.labelPlural>dromedaries</Dromedary.labelPlural>
-  <Dromedary.lifeStages.0.label>dromedary calf</Dromedary.lifeStages.0.label>
-  <Dromedary.lifeStages.0.labelPlural>dromedary calves</Dromedary.lifeStages.0.labelPlural>
+  <Dromedary.label>unta dromedari</Dromedary.label>
+  <Dromedary.labelPlural>unta dromedari</Dromedary.labelPlural>
+  <Dromedary.lifeStages.0.label>anak unta dromedari</Dromedary.lifeStages.0.label>
+  <Dromedary.lifeStages.0.labelPlural>anak unta dromedari</Dromedary.lifeStages.0.labelPlural>
   <Dromedary.lifeStages.0.labelMale>male dromedary calf</Dromedary.lifeStages.0.labelMale>
   <Dromedary.lifeStages.0.labelMalePlural>male dromedary calves</Dromedary.lifeStages.0.labelMalePlural>
   <Dromedary.lifeStages.0.labelFemale>female dromedary calf</Dromedary.lifeStages.0.labelFemale>

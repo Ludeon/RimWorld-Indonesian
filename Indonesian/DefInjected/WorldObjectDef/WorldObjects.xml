@@ -1,32 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <Caravan.label>caravan</Caravan.label>
-  <Caravan.description>A group of traveling people.</Caravan.description>
+  <Caravan.label>karavan</Caravan.label>
+  <Caravan.description>Sekelompok orang yang sedang bepergian.</Caravan.description>
 
-  <Settlement.label>settlement</Settlement.label>
-  <Settlement.description>A base of one of the factions.</Settlement.description>
+  <Settlement.label>permukiman</Settlement.label>
+  <Settlement.description>Markas salah satu faksi.</Settlement.description>
 
-  <AbandonedSettlement.label>abandoned settlement</AbandonedSettlement.label>
-  <AbandonedSettlement.description>An abandoned settlement.</AbandonedSettlement.description>
+  <AbandonedSettlement.label>permukiman terbengkalai</AbandonedSettlement.label>
+  <AbandonedSettlement.description>Permukiman yang telah ditinggalkan.</AbandonedSettlement.description>
 
-  <DestroyedSettlement.label>destroyed settlement</DestroyedSettlement.label>
-  <DestroyedSettlement.description>A destroyed settlement.</DestroyedSettlement.description>
+  <DestroyedSettlement.label>permukiman hancur</DestroyedSettlement.label>
+  <DestroyedSettlement.description>Permukiman yang telah hancur.</DestroyedSettlement.description>
 
-  <EscapeShip.label>landed ship</EscapeShip.label>
-  <EscapeShip.description>The location of a hidden ship which can help you escape the planet.</EscapeShip.description>
+  <EscapeShip.label>kapal yang mendarat</EscapeShip.label>
+  <EscapeShip.description>Lokasi kapal tersembunyi yang dapat membantu Anda melarikan diri dari planet ini.</EscapeShip.description>
 
-  <AttackedNonPlayerCaravan.label>attacked caravan</AttackedNonPlayerCaravan.label>
-  <AttackedNonPlayerCaravan.description>A caravan under attack.</AttackedNonPlayerCaravan.description>
+  <AttackedNonPlayerCaravan.label>karavan yang diserang</AttackedNonPlayerCaravan.label>
+  <AttackedNonPlayerCaravan.description>Karavan yang sedang diserang.</AttackedNonPlayerCaravan.description>
 
   <TravelingTransportPods.label>transport pods</TravelingTransportPods.label>
   <TravelingTransportPods.description>Transport pods in flight.</TravelingTransportPods.description>
 
-  <RoutePlannerWaypoint.label>waypoint</RoutePlannerWaypoint.label>
-  <RoutePlannerWaypoint.description>A temporary waypoint.</RoutePlannerWaypoint.description>
+  <RoutePlannerWaypoint.label>titik rute</RoutePlannerWaypoint.label>
+  <RoutePlannerWaypoint.description>Titik rute sementara.</RoutePlannerWaypoint.description>
 
-  <PeaceTalks.label>peace talks</PeaceTalks.label>
-  <PeaceTalks.description>A site designated for peace talks.</PeaceTalks.description>
+  <PeaceTalks.label>perundingan damai</PeaceTalks.label>
+  <PeaceTalks.description>Lokasi yang ditetapkan untuk perundingan damai.</PeaceTalks.description>
 
 
 </LanguageData>
