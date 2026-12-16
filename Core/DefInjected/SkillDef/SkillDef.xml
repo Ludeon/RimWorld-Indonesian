@@ -1,0 +1,239 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Shooting.description>Pertempuran jarak jauh, dengan senjata berteknologi tinggi dan berteknologi rendah.</Shooting.description>
+  <Shooting.skillLabel>Penembakan</Shooting.skillLabel>
+  <Melee.description>Pertarungan dekat, baik bersenjata maupun tidak.</Melee.description>
+  <Melee.skillLabel>Pertarungan dekat</Melee.skillLabel>
+  <Construction.description>Membangun dan mendekonstruksi struktur serta furnitur.</Construction.description>
+  <Construction.skillLabel>Konstruksi</Construction.skillLabel>
+  <Mining.description>Menggali terowongan dan mengekstraksi sumber daya terkubur.</Mining.description>
+  <Mining.skillLabel>Pertambangan</Mining.skillLabel>
+  <Cooking.description>Membuat hidangan dari bahan mentah dengan cepat dan tanpa racun makanan secara tidak sengaja.</Cooking.description>
+  <Cooking.skillLabel>Memasak</Cooking.skillLabel>
+  <Plants.description>Menanam, merawat, dan memanen tanaman, serta memetik makanan saat bepergian.</Plants.description>
+  <Plants.skillLabel>Tanaman</Plants.skillLabel>
+  <Animals.description>Memelihara, melatih, dan mengontrol hewan.</Animals.description>
+  <Animals.skillLabel>Hewan</Animals.skillLabel>
+  <Crafting.description>Membuat barang umum termasuk senjata, komponen, dan sumber daya yang disempurnakan.</Crafting.description>
+  <Crafting.skillLabel>Kerajinan</Crafting.skillLabel>
+  <Artistic.description>Membuat seni.</Artistic.description>
+  <Artistic.skillLabel>Artistik</Artistic.skillLabel>
+  <Medicine.description>Mengatasi luka dan penyakit serta melakukan bedah.</Medicine.description>
+  <Medicine.skillLabel>Medis</Medicine.skillLabel>
+  <Social.description>Bernegosiasi, meyakinkan, memanipulasi, memimpin, dan membahagiakan orang lain.</Social.description>
+  <Social.skillLabel>Sosial</Social.skillLabel>
+  <Intellectual.description>Penelitian dan sintesis obat.</Intellectual.description>
+  <Intellectual.skillLabel>Intelektual</Intellectual.skillLabel>
+  <Animals.generalRules.rulesStrings>
+    <li>subject-&gt;binatang</li>
+    <li>subject-&gt;menggiring</li>
+    <li>subject-&gt;penjinakan</li>
+    <li>subject-&gt;ternak</li>
+    <li>subject-&gt;pembiakan</li>
+    <li>subject-&gt;ilmu hewan</li>
+    <li>subject-&gt;peternakan</li>
+    <li>subject-&gt;menggiring</li>
+    <li>subject-&gt;domestikasi</li>
+    <li>subject-&gt;fauna</li>
+    <li>subject-&gt;margasatwa</li>
+    <li>subject-&gt;unggas</li>
+  </Animals.generalRules.rulesStrings>
+  <Artistic.generalRules.rulesStrings>
+    <li>subject-&gt;seni</li>
+    <li>subject-&gt;tembikar</li>
+    <li>subject-&gt;patung</li>
+    <li>subject-&gt;lukisan</li>
+    <li>subject-&gt;kreativitas</li>
+    <li>subject-&gt;ekspresi</li>
+    <li>subject-&gt;estetika</li>
+    <li>subject-&gt;desain</li>
+    <li>subject-&gt;patung</li>
+    <li>subject-&gt;impresionisme</li>
+    <li>subject-&gt;kesenian</li>
+  </Artistic.generalRules.rulesStrings>
+  <Construction.generalRules.rulesStrings>
+    <li>subject-&gt;konstruksi</li>
+    <li>subject-&gt;bangunan</li>
+    <li>subject-&gt;arsitektur</li>
+    <li>subject-&gt;rekayasa</li>
+    <li>subject-&gt;desain</li>
+    <li>subject-&gt;renovasi</li>
+    <li>subject-&gt;struktur</li>
+    <li>subject-&gt;dasar</li>
+    <li>subject-&gt;pekerjaan tukang kayu</li>
+    <li>subject-&gt;infrastruktur</li>
+  </Construction.generalRules.rulesStrings>
+  <Cooking.generalRules.rulesStrings>
+    <li>subject-&gt;memasak</li>
+    <li>subject-&gt;makanan</li>
+    <li>subject-&gt;pembakaran</li>
+    <li>subject-&gt;masakan</li>
+    <li>subject-&gt;resep</li>
+    <li>subject-&gt;keahlian memasak</li>
+    <li>subject-&gt;rasa</li>
+    <li>subject-&gt;bahan-bahan</li>
+    <li>subject-&gt;rempah-rempah</li>
+    <li>subject-&gt;nutrisi</li>
+    <li>subject-&gt;mencicipi</li>
+    <li>subject-&gt;saus</li>
+    <li>subject-&gt;makanan</li>
+  </Cooking.generalRules.rulesStrings>
+  <Crafting.generalRules.rulesStrings>
+    <li>subject-&gt;kerajinan</li>
+    <li>subject-&gt;perakitan</li>
+    <li>subject-&gt;manufaktur</li>
+    <li>subject-&gt;kerajinan tangan</li>
+    <li>subject-&gt;pembuatan</li>
+    <li>subject-&gt;produksi</li>
+    <li>subject-&gt;keahlian</li>
+    <li>subject-&gt;permesinan</li>
+    <li>subject-&gt;kerajinan tangan</li>
+  </Crafting.generalRules.rulesStrings>
+  <Intellectual.generalRules.rulesStrings>
+    <li>subject-&gt;fisika</li>
+    <li>subject-&gt;kimia</li>
+    <li>subject-&gt;dinamika orbit</li>
+    <li>subject-&gt;matematika</li>
+    <li>subject-&gt;biologi</li>
+    <li>subject-&gt;sains</li>
+    <li>subject-&gt;riset</li>
+    <li>subject-&gt;inovasi</li>
+    <li>subject-&gt;penemuan</li>
+    <li>subject-&gt;analisis</li>
+    <li>subject-&gt;percobaan</li>
+    <li>subject-&gt;pengetahuan</li>
+    <li>subject-&gt;eksplorasi</li>
+    <li>subject-&gt;fisika</li>
+    <li>subject-&gt;kimia</li>
+    <li>subject-&gt;analisis data</li>
+    <li>subject-&gt;penyelidikan ilmiah</li>
+    <li>subject-&gt;pertumbuhan intelektual</li>
+    <li>subject-&gt;kegiatan akademis</li>
+    <li>subject-&gt;analisis kuantitatif</li>
+    <li>subject-&gt;desain percobaan</li>
+    <li>subject-&gt;metode penelitian</li>
+    <li>subject-&gt;penyelidikan intelektual</li>
+  </Intellectual.generalRules.rulesStrings>
+  <Medicine.generalRules.rulesStrings>
+    <li>subject-&gt;obat</li>
+    <li>subject-&gt;operasi</li>
+    <li>subject-&gt;bakteri</li>
+    <li>subject-&gt;perbaikan kulit</li>
+    <li>subject-&gt;kesehatan</li>
+    <li>subject-&gt;ilmu kedokteran</li>
+    <li>subject-&gt;fisiologi</li>
+    <li>subject-&gt;farmakologi</li>
+    <li>subject-&gt;perlakuan</li>
+    <li>subject-&gt;diagnosa</li>
+    <li>subject-&gt;operasi</li>
+    <li>subject-&gt;anatomi</li>
+    <li>subject-&gt;bakteri</li>
+    <li>subject-&gt;patologi</li>
+    <li>subject-&gt;manajemen penyakit</li>
+    <li>subject-&gt;perawatan pasien</li>
+    <li>subject-&gt;pengobatan darurat</li>
+    <li>subject-&gt;perawatan</li>
+    <li>subject-&gt;penelitian medis</li>
+    <li>subject-&gt;kesehatan masyarakat</li>
+    <li>subject-&gt;ilmu pengetahuan virus</li>
+    <li>subject-&gt;ilmu kesehatan</li>
+  </Medicine.generalRules.rulesStrings>
+  <Melee.generalRules.rulesStrings>
+    <li>subject-&gt;berkelahi</li>
+    <li>subject-&gt;perkelahian</li>
+    <li>subject-&gt;tempur</li>
+    <li>subject-&gt;seni bela diri</li>
+    <li>subject-&gt;permainan anggar</li>
+    <li>subject-&gt;persenjataan</li>
+    <li>subject-&gt;tawuran</li>
+    <li>subject-&gt;hal bertinju</li>
+    <li>subject-&gt;pagar</li>
+    <li>subject-&gt;kekesatrian</li>
+    <li>subject-&gt;duel</li>
+  </Melee.generalRules.rulesStrings>
+  <Mining.generalRules.rulesStrings>
+    <li>subject-&gt;pertambangan</li>
+    <li>subject-&gt;penggalian</li>
+    <li>subject-&gt;penggalian</li>
+    <li>subject-&gt;penambangan terbuka</li>
+    <li>subject-&gt;penggalian</li>
+    <li>subject-&gt;pencarian</li>
+    <li>subject-&gt;bijih</li>
+    <li>subject-&gt;terowongan</li>
+    <li>subject-&gt;pengeboran</li>
+    <li>subject-&gt;mineral</li>
+    <li>subject-&gt;gemologi</li>
+    <li>subject-&gt;geologi</li>
+    <li>subject-&gt;pemindahan tanah</li>
+  </Mining.generalRules.rulesStrings>
+  <Plants.generalRules.rulesStrings>
+    <li>subject-&gt;tanaman</li>
+    <li>subject-&gt;herbal</li>
+    <li>subject-&gt;sayuran</li>
+    <li>subject-&gt;tumbuhan</li>
+    <li>subject-&gt;penanaman</li>
+    <li>subject-&gt;hortikultura</li>
+    <li>subject-&gt;pertanian</li>
+    <li>subject-&gt;berkebun</li>
+    <li>subject-&gt;pertanian</li>
+    <li>subject-&gt;pemanenan</li>
+    <li>subject-&gt;permakultur</li>
+    <li>subject-&gt;botani</li>
+    <li>subject-&gt;pengelolaan tanaman</li>
+    <li>subject-&gt;pengayaan tanah</li>
+    <li>subject-&gt;pertanian organik</li>
+    <li>subject-&gt;produksi makanan</li>
+    <li>subject-&gt;ilmu tanaman</li>
+  </Plants.generalRules.rulesStrings>
+  <Shooting.generalRules.rulesStrings>
+    <li>subject-&gt;senjata</li>
+    <li>subject-&gt;senjata</li>
+    <li>subject-&gt;membidik</li>
+    <li>subject-&gt;penembakan</li>
+    <li>subject-&gt;perkelahian senapan</li>
+    <li>subject-&gt;keahlian menembak</li>
+    <li>subject-&gt;senjata api</li>
+    <li>subject-&gt;menembak</li>
+    <li>subject-&gt;ilmu balistik</li>
+    <li>subject-&gt;pertarungan jarak jauh</li>
+    <li>subject-&gt;penembakan presisi</li>
+    <li>subject-&gt;penguasaan senapan</li>
+    <li>subject-&gt;latihan sasaran</li>
+    <li>subject-&gt;penembakan tajam</li>
+    <li>subject-&gt;taktik jarak jauh</li>
+    <li>subject-&gt;penempatan tembakan</li>
+    <li>subject-&gt;penanganan senjata</li>
+    <li>subject-&gt;penembakan jarak jauh</li>
+  </Shooting.generalRules.rulesStrings>
+  <Social.generalRules.rulesStrings>
+    <li>subject-&gt;komunikasi</li>
+    <li>subject-&gt;jaringan</li>
+    <li>subject-&gt;resolusi konflik</li>
+    <li>subject-&gt;kolaborasi</li>
+    <li>subject-&gt;kepemimpinan</li>
+    <li>subject-&gt;empati</li>
+    <li>subject-&gt;perundingan</li>
+    <li>subject-&gt;berdagang</li>
+    <li>subject-&gt;mendengarkan</li>
+    <li>subject-&gt;diplomasi</li>
+    <li>subject-&gt;kerja sama</li>
+    <li>subject-&gt;etiket</li>
+    <li>subject-&gt;karisma</li>
+    <li>subject-&gt;kecerdasan sosial</li>
+    <li>subject-&gt;ketegasan</li>
+    <li>subject-&gt;kecerdasan emosional</li>
+    <li>subject-&gt;keterampilan komunikasi</li>
+  </Social.generalRules.rulesStrings>
+  <Shooting.label>shooting</Shooting.label>
+  <Melee.label>pertarungan dekat</Melee.label>
+  <Construction.label>construction</Construction.label>
+  <Mining.label>pertambangan</Mining.label>
+  <Cooking.label>cooking</Cooking.label>
+  <Plants.label>tanaman</Plants.label>
+  <Animals.label>hewan</Animals.label>
+  <Crafting.label>crafting</Crafting.label>
+  <Artistic.label>artistik</Artistic.label>
+  <Medicine.label>medical</Medicine.label>
+  <Social.label>social</Social.label>
+  <Intellectual.label>intellectual</Intellectual.label>
+</LanguageData>

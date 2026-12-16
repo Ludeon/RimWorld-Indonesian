@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <LongRangeMineralScannerLump.questNameRules.rulesStrings>
+    <li>questName-&gt;[lump] [targetMineableThing_label]</li>
+    <li>questName-&gt;[lump] [targetMineableThing_label]</li>
+    <li>questName-&gt;[lump] [targetMineableThing_label]</li>
+    <li>questName-&gt;[targetMineableThing_label] [adj]</li>
+    <li>questName-&gt;[targetMineableThing_label] [discovered]</li>
+    <li>lump-&gt;bongkahan</li>
+    <li>lump-&gt;tumpukan</li>
+    <li>lump-&gt;endapan</li>
+    <li>lump-&gt;lapisan</li>
+    <li>lump-&gt;gumpalan</li>
+    <li>lump-&gt;tumpukan</li>
+    <li>adj-&gt;jauh</li>
+    <li>adj-&gt;jauh</li>
+    <li>adj-&gt;tidak dikenal</li>
+    <li>adj-&gt;terpindai</li>
+    <li>discovered-&gt;terdeteksi</li>
+    <li>discovered-&gt;terdeteksi</li>
+    <li>discovered-&gt;ditemukan</li>
+    <li>discovered-&gt;terpindai</li>
+  </LongRangeMineralScannerLump.questNameRules.rulesStrings>
+  <LongRangeMineralScannerLump.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Dengan menggunakan pemindai mineral jarak jauh Anda, [worker_definite] telah menemukan bongkahan [targetMineable_label] di dekat sini.\n\nSayangnya, bongkahan itu tidak akan bertahan lama - pihak lain akan menambangnya lebih dulu dalam [timeoutTicks_duration] jika kita tidak bergerak.[lumpThreatDescription]</li>
+  </LongRangeMineralScannerLump.questDescriptionRules.rulesStrings>
+</LanguageData>

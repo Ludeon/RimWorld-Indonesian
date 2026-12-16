@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <PreferredXenotype.stages.preferred_xenotype.label>xenotipe yang disukai</PreferredXenotype.stages.preferred_xenotype.label>
+  <PreferredXenotype.stages.disliked_xenotype.label>xenotipe yang tidak disukai</PreferredXenotype.stages.disliked_xenotype.label>
+  <PreferredXenotypeMakeup.stages.all_preferred_xenotypes.label>semua xenotipe yang disukai</PreferredXenotypeMakeup.stages.all_preferred_xenotypes.label>
+  <PreferredXenotypeMakeup.stages.all_preferred_xenotypes.description>Kita telah membangun komunitas yang hanya dihuni xenotipe baik dan kuat.</PreferredXenotypeMakeup.stages.all_preferred_xenotypes.description>
+  <PreferredXenotypeMakeup.stages.some_disliked_xenotypes.label>beberapa xenotipe yang tidak disukai</PreferredXenotypeMakeup.stages.some_disliked_xenotypes.label>
+  <PreferredXenotypeMakeup.stages.some_disliked_xenotypes.description>Xenotipe itu ada di komunitas kita. Aku tidak ingin mereka di sini.</PreferredXenotypeMakeup.stages.some_disliked_xenotypes.description>
+  <PreferredXenotypeMakeup.stages.many_disliked_xenotypes.label>banyak xenotipe yang tidak disukai</PreferredXenotypeMakeup.stages.many_disliked_xenotypes.label>
+  <PreferredXenotypeMakeup.stages.many_disliked_xenotypes.description>Ada begitu banyak xenotipe itu di komunitas kita. Mereka seharusnya tidak berada di sini.</PreferredXenotypeMakeup.stages.many_disliked_xenotypes.description>
+  <PreferredXenotypeMakeup.stages.tons_of_disliked_xenotypes.label>sangat banyak xenotipe yang tidak disukai</PreferredXenotypeMakeup.stages.tons_of_disliked_xenotypes.label>
+  <PreferredXenotypeMakeup.stages.tons_of_disliked_xenotypes.description>Aku dikelilingi xenotipe itu. Mereka tidak pantas berada di sini.</PreferredXenotypeMakeup.stages.tons_of_disliked_xenotypes.description>
+  <SelfDislikedXenotype.stages.I_am_disliked_xenotype.label>aku xenotipe yang tidak disukai</SelfDislikedXenotype.stages.I_am_disliked_xenotype.label>
+  <SelfDislikedXenotype.stages.I_am_disliked_xenotype.description>Aku seorang {XENOTYPENAME}. Aku bukan salah satu jenis yang baik.</SelfDislikedXenotype.stages.I_am_disliked_xenotype.description>
+</LanguageData>

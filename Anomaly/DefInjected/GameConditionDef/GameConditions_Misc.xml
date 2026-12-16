@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: blood rain frenzy -->
+  <BloodRain.label>kegilaan hujan darah</BloodRain.label>
+  <!-- EN: Blood-like fluid falls from the sky. Anyone outside will be driven into a berserk frenzy. -->
+  <BloodRain.description>Cairan mirip darah jatuh dari langit. Siapa pun di luar akan didorong ke kegilaan mengamuk.</BloodRain.description>
+  <!-- EN: The blood rain is ending. -->
+  <BloodRain.endMessage>Hujan darah berakhir.</BloodRain.endMessage>
+  <!-- EN: Drops of thick blood-like fluid have begun falling from the sky.\n\nAnyone exposed feels a growing anger which strengthens melee attacks but will eventually become a berserk rage. Exposed animals will eventually become manhunters. The intensity of the effect varies between individuals depending on their traits, psychic sensitivity, and random individual factors. -->
+  <BloodRain.letterText>Tetesan cairan kental mirip darah mulai jatuh dari langit.\n\nSiapa pun yang terpapar merasakan amarah tumbuh yang memperkuat serangan melee tetapi akhirnya menjadi amukan mengamuk. Hewan yang terpapar akhirnya akan menjadi manhunter. Intensitas efeknya bervariasi antar individu tergantung sifat, sensitivitas psikis, dan faktor individu acak.</BloodRain.letterText>
+  <!-- EN: death pall resurrection -->
+  <DeathPall.label>kebangkitan selubung kematian</DeathPall.label>
+  <!-- EN: The dead will rise! Burn, bury, destroy, or move corpses indoors to prevent them from resurrecting. -->
+  <DeathPall.description>Orang mati akan bangkit! Bakar, kubur, hancurkan, atau pindahkan mayat ke dalam ruangan untuk mencegah mereka bangkit kembali.</DeathPall.description>
+  <!-- EN: A death-gray cloud has descended on the area.\n\nThe cloud is made of microscopic self-powered archites created by some unknown superintelligence. Where they land on dead flesh, they will enter the body and reanimate it to create a twisted imitation of life.\n\nThe dead will rise! Burn, bury, destroy, or move corpses indoors to prevent them from resurrecting. -->
+  <DeathPall.letterText>Awan kelabu kematian telah turun ke area ini.\n\nAwan terbuat dari archite mikroskopis berdaya sendiri yang diciptakan oleh kecerdasan super tak dikenal. Di mana mereka mendarat pada daging mati, mereka akan memasuki tubuh dan menghidupkannya kembali untuk menciptakan tiruan kehidupan yang bengkok.\n\nOrang mati akan bangkit! Bakar, kubur, hancurkan, atau pindahkan mayat ke dalam ruangan untuk mencegah mereka bangkit kembali.</DeathPall.letterText>
+  <!-- EN: gray pall stench -->
+  <GrayPall.label>bau selubung kelabu</GrayPall.label>
+  <!-- EN: A putrid stench fills the air, making people unhappy. The smell is worse outside. -->
+  <GrayPall.description>Bau busuk memenuhi udara, membuat orang tidak bahagia. Baunya lebih buruk di luar ruangan.</GrayPall.description>
+  <!-- EN: A blanket of gritty fog has descended on this area. It smells somehow ancient and stings the skin. The unnatural grayness of it invokes a sense of dread. -->
+  <GrayPall.letterText>Selimut kabut berpasir telah turun ke area ini. Baunya terasa kuno dan menyengat kulit. Keabu-abuan gaibnya menimbulkan rasa ngeri.</GrayPall.letterText>
+  <!-- EN: hate chanting -->
+  <HateChantDrone.label>nyanyian kebencian</HateChantDrone.label>
+  <!-- EN: Cultists of Horax are performing a psychically tuned chant. The ominous chanting conveys a dark and dreamlike hatred. It makes your head pound and your skin crawl. So long as the drone continues, colonists will be unhappy.\n\nThe chant will continue to grow more powerful as long as the cultists are not stopped. -->
+  <HateChantDrone.description>Pemuja Horax melakukan nyanyian yang diselaraskan secara psikis. Nyanyian mengancam itu menyampaikan kebencian gelap dan seperti mimpi. Itu membuat kepala Anda berdenyut dan kulit Anda merinding. Selama dengungan berlanjut, pemukim akan tidak bahagia.\n\nNyanyian akan terus tumbuh lebih kuat selama pemuja tidak dihentikan.</HateChantDrone.description>
+  <!-- EN: unnatural darkness -->
+  <UnnaturalDarkness.label>kegelapan gaib</UnnaturalDarkness.label>
+  <!-- EN: The world is blanketed by a layer of unnatural darkness. From the inky blackness, one can hear the inhuman groaning of deadly creatures. Stay in the light. -->
+  <UnnaturalDarkness.description>Dunia diselimuti lapisan kegelapan gaib. Dari kehitaman pekat, seseorang dapat mendengar erangan tak manusiawi makhluk mematikan. Tetaplah di tempat terang.</UnnaturalDarkness.description>
+  <!-- EN: unnatural heat -->
+  <UnnaturalHeat.label>panas gaib</UnnaturalHeat.label>
+  <!-- EN: A thermal projection device is agitating gas molecules in the atmosphere, raising outdoor temperatures. -->
+  <UnnaturalHeat.description>Perangkat proyeksi termal mengaduk molekul gas di atmosfer, menaikkan suhu luar ruangan.</UnnaturalHeat.description>
+</LanguageData>

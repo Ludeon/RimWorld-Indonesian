@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: agony pulse -->
+  <AgonyPulse.label>denyut siksaan</AgonyPulse.label>
+  <!-- EN: Generate a pulse of psychic pain emanating from a target location. -->
+  <AgonyPulse.description>Hasilkan denyut rasa sakit psikis yang memancar dari lokasi target.</AgonyPulse.description>
+  <!-- EN: consume leap -->
+  <ConsumeLeap_Devourer.label>lompatan konsumsi</ConsumeLeap_Devourer.label>
+  <!-- EN: Leap onto a target and begin digesting it. -->
+  <ConsumeLeap_Devourer.description>Lompat ke target dan mulai mencernanya.</ConsumeLeap_Devourer.description>
+  <!-- EN: consume leap -->
+  <ConsumeLeap_Devourer.verbProperties.label>lompatan konsumsi</ConsumeLeap_Devourer.verbProperties.label>
+  <!-- EN: corrosive spray -->
+  <CorrosiveSpray.label>semprotan korosif</CorrosiveSpray.label>
+  <!-- EN: Use the corrosive heart to spray acid a short distance. The heart pumps the corrosive fluid through a surgically implanted duct, allowing the ghoul to spew it from their mouth at high velocity. -->
+  <CorrosiveSpray.description>Gunakan jantung korosif untuk menyemprotkan asam jarak dekat. Jantung memompa cairan korosif melalui saluran yang diimplantasikan secara bedah, memungkinkan ghoul memuntahkannya dari mulut dengan kecepatan tinggi.</CorrosiveSpray.description>
+  <!-- EN: entity skip -->
+  <EntitySkip.label>skip entitas</EntitySkip.label>
+  <!-- EN: Teleport to a target destination. -->
+  <EntitySkip.description>Teleportasi ke tujuan target.</EntitySkip.description>
+  <!-- EN: fleshmelter bolt -->
+  <FleshmelterBolt.label>baut pelebur daging</FleshmelterBolt.label>
+  <!-- EN: Launch a large bolt of energy which generates a high-temperature explosion. -->
+  <FleshmelterBolt.description>Luncurkan baut energi besar yang menghasilkan ledakan bersuhu tinggi.</FleshmelterBolt.description>
+  <!-- EN: ghoul frenzy -->
+  <GhoulFrenzy.label>kegilaan ghoul</GhoulFrenzy.label>
+  <!-- EN: Use the adrenal heart to saturate the bloodstream with stress hormones and liquid energy, permitting the ghoul to move and attack at incredible speeds for a short time. -->
+  <GhoulFrenzy.description>Gunakan jantung adrenal untuk menjenuhkan aliran darah dengan hormon stres dan energi cair, memungkinkan ghoul bergerak dan menyerang dengan kecepatan luar biasa untuk waktu singkat.</GhoulFrenzy.description>
+  <!-- EN: heatspikes -->
+  <Heatspikes.label>duri panas</Heatspikes.label>
+  <!-- EN: Fire a burst of low-accuracy energy bolts. -->
+  <Heatspikes.description>Tembakkan semburan baut energi tidak akurat.</Heatspikes.description>
+  <!-- EN: metalblood injection -->
+  <MetalbloodInjection.label>injeksi metalblood</MetalbloodInjection.label>
+  <!-- EN: Use the metalblood heart to release metalblood serum into the bloodstream, reducing incoming damage for a short period of time. -->
+  <MetalbloodInjection.description>Gunakan jantung metalblood untuk melepaskan serum metalblood ke aliran darah, mengurangi kerusakan masuk untuk sementara waktu.</MetalbloodInjection.description>
+  <!-- EN: psychic slaughter -->
+  <PsychicSlaughter.label>pembantaian psikis</PsychicSlaughter.label>
+  <!-- EN: Use dark psychic power to induce chaotic reconfiguration of flesh. This kills a flesh creature in seconds and converts its body into a pile of twisted flesh. -->
+  <PsychicSlaughter.description>Gunakan kekuatan psikis gelap untuk menginduksi rekonfigurasi daging yang kacau. Hal ini membunuh makhluk daging dalam hitungan detik dan mengubah tubuhnya menjadi tumpukan daging bengkok.</PsychicSlaughter.description>
+  <!-- EN: release deadlife dust -->
+  <ReleaseDeadlifeDust.label>lepaskan debu deadlife</ReleaseDeadlifeDust.label>
+  <!-- EN: Release a cloud of dust-like substance that will settle on nearby corpses and raise them as shamblers. The shamblers will only attack your enemies. Deadlife dust is made of nano-scale archites that penetrate and reanimate dead tissue at the cellular level. -->
+  <ReleaseDeadlifeDust.description>Lepaskan awan zat seperti debu yang akan menetap pada mayat di dekatnya dan membangkitkannya sebagai shambler. Shambler hanya akan menyerang musuh Anda. Debu deadlife terbuat dari archite berskala nano yang menembus dan menghidupkan ulang jaringan mati pada tingkat sel.</ReleaseDeadlifeDust.description>
+  <!-- EN: release deadlife dust -->
+  <ReleaseDeadlifeDust.verbProperties.label>lepaskan debu deadlife</ReleaseDeadlifeDust.verbProperties.label>
+  <!-- EN: revenant invisibility -->
+  <RevenantInvisibility.label>ketidakmindangan revenant</RevenantInvisibility.label>
+  <!-- EN: Use the revenant vertebrae to temporarily turn invisible. The prosthetic manipulates the visual centers of those nearby, letting the user pass unnoticed. -->
+  <RevenantInvisibility.description>Gunakan vertebra revenant untuk menjadi tidak terlihat sementara. Prostetik memanipulasi pusat visual orang-orang di dekatnya, membuat pengguna lewat tanpa disadari.</RevenantInvisibility.description>
+  <!-- EN: shape flesh -->
+  <ShapeFlesh.label>bentuk daging</ShapeFlesh.label>
+  <!-- EN: Induce a dark archotech to reconfigure a corpse into a horrendous fleshbeast. The fleshbeast will be hostile to all humans, including the one who created it. -->
+  <ShapeFlesh.description>Buat archotech gelap merekonfigurasi mayat menjadi fleshbeast mengerikan. Fleshbeast akan bermusuhan terhadap semua manusia, termasuk yang menciptakannya.</ShapeFlesh.description>
+  <!-- EN: spike launch -->
+  <SpikeLaunch_Fingerspike.label>luncuran duri</SpikeLaunch_Fingerspike.label>
+  <!-- EN: Launch a bone spike at a target. -->
+  <SpikeLaunch_Fingerspike.description>Luncurkan duri tulang ke target.</SpikeLaunch_Fingerspike.description>
+  <!-- EN: spike launch -->
+  <SpikeLaunch_Toughspike.label>luncuran duri</SpikeLaunch_Toughspike.label>
+  <!-- EN: Launch a bone spike at a target. -->
+  <SpikeLaunch_Toughspike.description>Luncurkan duri tulang ke target.</SpikeLaunch_Toughspike.description>
+  <!-- EN: spine launch -->
+  <SpineLaunch_Gorehulk.label>luncuran tulang belakang</SpineLaunch_Gorehulk.label>
+  <!-- EN: Launch a keratin spine at a target to do damage. -->
+  <SpineLaunch_Gorehulk.description>Luncurkan tulang belakang keratin ke target untuk menimbulkan kerusakan.</SpineLaunch_Gorehulk.description>
+  <!-- EN: transmute steel -->
+  <TransmuteSteel.label>transmutasi baja</TransmuteSteel.label>
+  <!-- EN: Reconfigure steel at the atomic level, turning it into a random valuable material. Can target steel, steel slag chunks, steel buildings, or steel items. -->
+  <TransmuteSteel.description>Rekonfigurasi baja pada tingkat atom, mengubahnya menjadi material berharga acak. Dapat menargetkan baja, bongkahan terak baja, bangunan baja, atau item baja.</TransmuteSteel.description>
+  <!-- EN: Must target steel, steel slag chunks, steel buildings, or steel items. -->
+  <TransmuteSteel.comps.CompAbilityEffect_Transmute.failedMessage>Harus menargetkan baja, bongkahan terak baja, bangunan baja, atau item baja.</TransmuteSteel.comps.CompAbilityEffect_Transmute.failedMessage>
+  <!-- EN: entity skip -->
+  <UnnaturalCorpseSkip.label>skip entitas</UnnaturalCorpseSkip.label>
+  <!-- EN: Teleport to a target destination. -->
+  <UnnaturalCorpseSkip.description>Teleportasi ke tujuan target.</UnnaturalCorpseSkip.description>
+  <!-- EN: unnatural healing -->
+  <UnnaturalHealing.label>penyembuhan gaib</UnnaturalHealing.label>
+  <!-- EN: Use dark psychic influence to heal someone. The process will stop bleeding, restore blood loss, and can even heal significant injuries. However, it may also have unexpected side effects. -->
+  <UnnaturalHealing.description>Gunakan pengaruh psikis gelap untuk menyembuhkan seseorang. Proses ini akan menghentikan pendarahan, memulihkan kehilangan darah, dan bahkan dapat menyembuhkan cedera signifikan. Namun, dapat juga memiliki efek samping tak terduga.</UnnaturalHealing.description>
+  <!-- EN: void terror -->
+  <VoidTerror.label>teror kehampaan</VoidTerror.label>
+  <!-- EN: Psychically induce terrifying hallucinations, causing a person to flee in terror. -->
+  <VoidTerror.description>Secara psikis induksi halusinasi mengerikan, menyebabkan seseorang kabur ketakutan.</VoidTerror.description>
+</LanguageData>

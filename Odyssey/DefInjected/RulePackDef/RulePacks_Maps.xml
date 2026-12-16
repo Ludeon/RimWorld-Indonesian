@@ -1,0 +1,446 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Description_Map.rulePack.rulesStrings>
+    <li>desc-&gt;peta [physicalDescription] yang menunjukkan lokasi yang diinginkan. [maybe_specialFact] [maybe_authorInfo] [maybe_condition]\n\n[maybe_questInfo]</li>
+    <li>desc-&gt;[physicalDescription], ini [mapType] [has] [mapContents]. [maybe_specialFact] [maybe_authorInfo] [maybe_condition]\n\n[maybe_questInfo]</li>
+    <li>desc-&gt;[mapType] ini adalah [physicalDescription] dan [has] [mapContents]. [maybe_specialFact] [maybe_authorInfo] [maybe_condition]\n\n[maybe_questInfo]</li>
+    <li>desc-&gt;[mapType] berisi [mapContents]. [maybe_specialFact] [maybe_authorInfo] [maybe_condition]\n\n[maybe_questInfo]</li>
+    <li>desc-&gt;kumpulan peta dengan [mapContents]. [maybe_specialFact] [maybe_authorInfo] [maybe_condition]\n\n[maybe_questInfo]</li>
+    <li>desc-&gt;peta dari [place] dengan [mapContents]. [maybe_specialFact] [maybe_authorInfo] [maybe_condition]\n\n[maybe_questInfo]</li>
+    <li>physicalDescription-&gt;dicetak pada polimer tipis dan tahan panas</li>
+    <li>physicalDescription-&gt;dicetak laser pada hyperweave</li>
+    <li>physicalDescription-&gt;ditarik ke dalam apa yang tampak seperti darah kering</li>
+    <li>physicalDescription-&gt;disatukan dengan tali</li>
+    <li>physicalDescription-&gt;diikat dengan kulit usang</li>
+    <li>physicalDescription-&gt;digambar pada kulit tipis</li>
+    <li>physicalDescription-&gt;diikat dengan vinil</li>
+    <li>physicalDescription-&gt;diukir pada lembaran perkamen tipis</li>
+    <li>physicalDescription-&gt;terukir di arang</li>
+    <li>physicalDescription-&gt;terukir di atas kanvas yang tergenang air</li>
+    <li>physicalDescription-&gt;tergores pada kulit binatang yang busuk</li>
+    <li>physicalDescription-&gt;ditulis dengan tinta hitam</li>
+    <li>physicalDescription-&gt;dijahit menjadi kulit rusa</li>
+    <li>physicalDescription-&gt;ditulis di kulit [Animal] kering</li>
+    <li>physicalDescription-&gt;dibuat dari perkamen yang dihitamkan</li>
+    <li>physicalDescription-&gt;dilipat dengan hati-hati menjadi enam belas bagian</li>
+    <li>physicalDescription-&gt;dicetak oleh pers industri</li>
+    <li>physicalDescription-&gt;dicetak pada hyperweave</li>
+    <li>physicalDescription-&gt;dibuat dengan halus pada hyperweave halus</li>
+    <li>physicalDescription-&gt;dihiasi dengan stiker holografik</li>
+    <li>physicalDescription-&gt;ditulis dengan tulisan tangan laba-laba</li>
+    <li>physicalDescription-&gt;bertinta di atas kertas yang menguning</li>
+    <li>physicalDescription-&gt;bertinta dengan warna-warna cerah</li>
+    <li>physicalDescription-&gt;jelas rusak akibat kebakaran</li>
+    <li>physicalDescription-&gt;digambar di atas kanvas yang kokoh</li>
+    <li>physicalDescription-&gt;dilipat berkali-kali dan diolesi tanah dan arang</li>
+    <li>physicalDescription-&gt;digambar di atas perkamen yang hancur dengan tulisan laba-laba yang samar</li>
+    <li>physicalDescription-&gt;terukir pada perkamen yang menguning dengan tepi yang compang-camping dan hancur</li>
+    <li>mapContents-&gt;ratusan gambar kecil [mapSubjectAdj] [mapSubject]</li>
+    <li>mapContents-&gt;sketsa cepat [mapSubjectAdj] [mapSubject]</li>
+    <li>mapContents-&gt;daftar [mapSubject] yang terkenal. Daftar terpanjang diberi judul '[AdjectiveBadass]!' Itu dilingkari dengan tinta merah</li>
+    <li>mapContents-&gt;tepi terbakar dan garis tercoreng. Peta pusat menunjukkan [mapSubjectAdj] [mapSubject] tetapi garisnya tertutup oleh noda [stain]</li>
+    <li>mapContents-&gt;diagram baru di setiap halaman. Beberapa diagram menjelaskan dengan sangat detail tentang [mapSubject], yang terbesar tidak dapat disangkal adalah [mapSubjectAdj]</li>
+    <li>mapContents-&gt;perpaduan [mapSubject] yang fantastis dan [mapSubject] yang bersejarah</li>
+    <li>mapContents-&gt;lusinan diagram kuno [mapSubjectAdj] [mapSubject]</li>
+    <li>mapContents-&gt;gambar bertema. [depiction] tengah yang besar menyerupai [Animal], digambar dengan gaya [artstyle_adj]</li>
+    <li>mapContents-&gt;ribuan simbol aneh, banyak di antaranya menyerupai [mapSubject]. Simbol yang paling umum terlihat seperti [emotionalState] [Animal] yang digambar dengan gaya [artstyle_adj]</li>
+    <li>mapContents-&gt;tanda-tanda usia yang jelas. Satu diagram, digambar dengan tangan yang berbeda, menunjukkan [mapSubject] kuno dari [place]</li>
+    <li>mapContents-&gt;diagram detail [place] [mapSubject] dan kaitannya dengan [mapSubjectAdj] [mapSubject]</li>
+    <li>mapContents-&gt;empat sketsa besar [place] [mapSubject]</li>
+    <li>mapContents-&gt;banyak diagram kecil. Satu diagram diberi label '[place] [RomanNumeral]' dan berisi survei rinci [place] [mapSubject]</li>
+    <li>mapContents-&gt;banyak gambar kecil [mapSubjectAdj] [mapSubject] dan [mapSubjectAdj] [mapSubject]</li>
+    <li>mapContents-&gt;gambar detail planet ini. Beberapa lokasi terdekat diberi label '[Enemy]' dengan tinta merah</li>
+    <li>mapContents-&gt;koordinat bilangan [mapSubjectAdj] [mapSubject]</li>
+    <li>mapContents-&gt;koordinat disorot dengan spidol kuning</li>
+    <li>mapContents-&gt;gambar wilayah terdekat. Simbol kasar menandai tempat berlindung yang aman dan tempat persembunyian yang tersembunyi</li>
+    <li>mapContents-&gt;lokasi cagar alam [Quantity_adjphrase] [Animal]. Tanda X merah juga menandakan beberapa kuburan</li>
+    <li>mapContents-&gt;tidak ada yang penting. Atau begitulah tampaknya</li>
+    <li>mapContents-&gt;garis kisi memudar. Setiap kuadran berisi [mapSubjectAdj] [mapSubject]</li>
+    <li>mapContents-&gt;[Quantity_adjphrase] [mapSubject] dirender dalam gaya [artstyle_adj]. Di bawahnya masing-masing ada [AdjectiveAny] [Animal]</li>
+    <li>maybe_specialFact-&gt;</li>
+    <li>maybe_specialFact-&gt;[specialFact]</li>
+    <li>specialFact-&gt;Tanda-tandanya tidak terlihat dalam cahaya normal. Namun, dalam kegelapan total, simbol-simbol hantu dan garis-garis spektral muncul, memancarkan cahaya perak pucat.</li>
+    <li>specialFact-&gt;Tanda muncul dan hilang tergantung pada sudut cahaya.</li>
+    <li>specialFact-&gt;Halaman-halamannya bersinar redup dengan lambang merah tua yang bergeser dan berputar saat dipegang di atas api.</li>
+    <li>specialFact-&gt;Anotasinya menggunakan dialek regional, menunjukkan bahwa penulisnya berasal dari [place].</li>
+    <li>specialFact-&gt;Setiap lipatan berisi satu huruf dan beberapa angka tetapi maknanya tidak jelas.</li>
+    <li>specialFact-&gt;Sesuatu tentang tanda-tanda itu menakutkan.</li>
+    <li>specialFact-&gt;Ini berisi anotasi dari bahasa yang sudah lama terlupakan.</li>
+    <li>specialFact-&gt;Tanda-tanda yang kasar dan tidak rata perlahan berubah seiring waktu, mengungkapkan makna tersembunyi.</li>
+    <li>specialFact-&gt;Ia mengklaim mengungkap sumber kehidupan dari tanah itu sendiri, membimbing pembaca ke tempat dengan kekuatan alam yang besar.</li>
+    <li>specialFact-&gt;Tersembunyi di antara sekian banyak lipatan adalah secarik kertas bergambar [emotionalState] [Animal].</li>
+    <li>specialFact-&gt;Menyentuh peta terlalu lama akan meninggalkan noda merah samar di ujung jari pembaca.</li>
+    <li>specialFact-&gt;Butiran pasir dapat ditemukan di antara lipatan peta.</li>
+    <li>specialFact-&gt;Anotasi pada peta menunjukkan bahwa peta tersebut menyimpan kunci suatu rahasia yang lebih besar.</li>
+    <li>specialFact-&gt;Terjemahan kasar beberapa [mapSubject] dari [place] dibuat sketsa di pinggirnya.</li>
+    <li>specialFact-&gt;Tintanya memudar, dan noda samar mengaburkan beberapa detail, sehingga sulit menguraikan detailnya.</li>
+    <li>specialFact-&gt;Jahitan halus menunjukkan bahwa peta tersebut digunakan kembali dari beberapa peta yang lebih besar.</li>
+    <li>specialFact-&gt;Peta ini mungkin merupakan peringatan sekaligus panduan.</li>
+    <li>specialFact-&gt;Penandaannya tidak rapi di beberapa tempat, menunjukkan bahwa peta dibuat dengan tergesa-gesa.</li>
+    <li>specialFact-&gt;Detailnya menunjukkan bahwa itu dipesan oleh seseorang yang memiliki kemampuan, dan kerahasiaannya menyiratkan bahwa itu berisi sesuatu yang pantas disembunyikan.</li>
+    <li>specialFact-&gt;[Quantity_adjphrase] [Character] ditarik [noteLocation]. Mereka terlihat [emotionalState].</li>
+    <li>specialFact-&gt;Kaligrafi elegan memberi label beberapa [mapSubject], namun satu gambar terisolasi hanya memiliki tanda samar - simbol [mapSymbol].</li>
+    <li>specialFact-&gt;Peta tersebut berisi biografi singkat penulisnya - [PersonJob] terkenal dari [place].</li>
+    <li>specialFact-&gt;Peta itu dibuat oleh [PersonBadass] yang terkenal.</li>
+    <li>specialFact-&gt;Peta ini dibuat oleh [emotionalState] [PersonBadass].</li>
+    <li>specialFact-&gt;Kesederhanaan peta menunjukkan bahwa peta itu dibuat dengan tergesa-gesa oleh [PersonBadass] yang perlu selangkah lebih maju dari pihak berwenang.</li>
+    <li>specialFact-&gt;Area utama dilingkari, dengan anotasi seperti 'hindari [Enemy]' dan 'kuat seperti [Animal]'.</li>
+    <li>specialFact-&gt;Pada peta, [mapSymbol] dilingkari dan diberi label '[smell] dan [stain]'.</li>
+    <li>specialFact-&gt;Di pinggirnya tertulis puisi berusia seribu tahun berjudul 'Diabolus'.</li>
+    <li>specialFact-&gt;Legenda peta mengidentifikasi [Color] [mapSymbol] sebagai sarang [Enemy] dan [Color] [mapSymbol] sebagai tempat berburu [Animal].</li>
+    <li>specialFact-&gt;Skala petanya jelas salah.</li>
+    <li>specialFact-&gt;Peta tersebut memiliki segel lilin [noteLocation] yang sudah pudar. Ini menyerupai [emotionalState] [Animal].</li>
+    <li>maybe_questInfo-&gt;</li>
+    <li>maybe_questInfo(p=3)-&gt;[questInfo]</li>
+    <li>questInfo-&gt;Area peta dilingkari dan diberi label: '[mapText]!'</li>
+    <li>questInfo-&gt;Catatan terlampir diberi label '[mapText]?'</li>
+    <li>questInfo-&gt;'[mapText]' ditulis dengan tinta pudar [noteLocation].</li>
+    <li>questInfo-&gt;Catatan [noteLocation] berbunyi: '[mapText].'</li>
+    <li>questInfo-&gt;Catatan yang ditulis dengan tergesa-gesa [noteLocation] berbunyi: '[mapText]!'</li>
+    <li>questInfo-&gt;Teka-teki samar telah ditulis [noteLocation]. Itu diakhiri dengan '...[mapText].'</li>
+    <li>questInfo-&gt;Di samping [Color] [mapSymbol] terdapat tulisan '[mapText].'</li>
+    <li>questInfo-&gt;Terbakar di peta adalah kata-kata '[mapText].'</li>
+    <li>questInfo-&gt;[mapSymbol] besar digambar di dekat [mapFeature]. Itu diberi label '[mapText].'</li>
+    <li>questInfo-&gt;Mawar kompas [Color] terukir di peta. Anehnya, utara dan selatan diberi label yang salah. Di tengah kompas terdapat tulisan: '[mapText].'</li>
+    <li>questInfo-&gt;Pemilik peta sebelumnya jelas sedang mencari sesuatu. Sebuah area dilingkari di sebelah tulisan: '[mapText].'</li>
+    <li>questInfo-&gt;Sambil memegang peta menghadap cahaya, Anda dapat melihat tulisan '[mapText].'</li>
+    <li>questInfo-&gt;[noteLocation], [Color] [mapSymbol] diberi label '[mapText]!'</li>
+    <li>questInfo-&gt;[noteLocation], [mapSymbol] diberi label '[mapText]?'</li>
+    <li>questInfo-&gt;[noteLocation], beberapa catatan tercoreng. Satu-satunya hal yang terbaca adalah: 'dikonfirmasi - [mapText].'</li>
+    <li>questInfo-&gt;[noteLocation] adalah gambar kasar dari [emotionalState] [PersonBadass]. Di bawahnya ada tulisan: '[mapText].'</li>
+    <li>questInfo-&gt;[Animal] digambar dengan pensil [noteLocation]. Di bawahnya ada tulisan: '[mapText].'</li>
+    <li>questInfo-&gt;Legenda peta memberi label [Color] [mapSymbol] sebagai '[mapText].'</li>
+    <li>questInfo-&gt;X merah tebal tergores di suatu lokasi. Di sebelahnya, '[mapText]' ditulis dengan skrip kecil.</li>
+    <li>questInfo-&gt;Setelah diperiksa lebih dekat, tampaknya seseorang mencoba menghapus kata '[mapText]' dari peta.</li>
+    <li>questInfo-&gt;Di dekat ikon tengkorak [Color], seseorang menulis dengan huruf tebal: '[mapText].'</li>
+    <li>questInfo-&gt;Simbol yang tidak biasa digambar [noteLocation]. Di bawahnya ada tulisan '[mapText]'.</li>
+    <li>questInfo-&gt;Belati [Color] terukir di peta, menunjuk ke arah tulisan '[mapText].'</li>
+    <li>questInfo-&gt;[noteLocation] adalah daftar periksa. Setiap item dalam daftar telah dicoret. Hanya satu yang tersisa: '[mapText].'</li>
+    <li>maybe_condition-&gt;</li>
+    <li>maybe_condition-&gt;[conditionSmell]</li>
+    <li>maybe_condition-&gt;[conditionStains]</li>
+    <li>maybe_condition-&gt;[conditionTouch]</li>
+    <li>conditionSmell-&gt;Baunya seperti [smell].</li>
+    <li>conditionSmell-&gt;Sedikit berbau [smell].</li>
+    <li>conditionSmell-&gt;Peta itu sedikit berbau [smell], petunjuk perdagangan pemilik sebelumnya.</li>
+    <li>smell-&gt;air garam dan rumput laut</li>
+    <li>smell-&gt;mawar</li>
+    <li>smell-&gt;sulfur</li>
+    <li>smell-&gt;bahan bakar kimia</li>
+    <li>smell-&gt;jerami dan pupuk kandang</li>
+    <li>smell-&gt;daging yang terbakar</li>
+    <li>smell-&gt;jeli serangga</li>
+    <li>smell-&gt;parfum</li>
+    <li>smell-&gt;minyak dan bubuk mesiu</li>
+    <li>smell-&gt;racun kentang busuk</li>
+    <li>smell-&gt;kacang almond</li>
+    <li>smell-&gt;pemutih</li>
+    <li>smell-&gt;[Animal] kotoran</li>
+    <li>conditionStains-&gt;Goresan dan noda [stain] mengaburkan beberapa detail sehingga sulit dibaca.</li>
+    <li>conditionStains-&gt;[stain] Noda dan bekas luka bakar mengisyaratkan penggunaan rutin dalam kondisi sulit.</li>
+    <li>conditionStains-&gt;Diagramnya dikaburkan oleh apa yang tampak seperti [stain].</li>
+    <li>conditionStains-&gt;Peta tidak lengkap dan ternoda [stain].</li>
+    <li>conditionTouch-&gt;Noda [stain] dan pinggiran yang berjumbai memberikan kesan usang dan bermanfaat.</li>
+    <li>stain-&gt;darah</li>
+    <li>stain-&gt;minyak</li>
+    <li>stain-&gt;gemuk</li>
+    <li>stain-&gt;tinta merah</li>
+    <li>stain-&gt;air garam</li>
+    <li>stain-&gt;lilin</li>
+    <li>stain-&gt;kopi</li>
+    <li>stain-&gt;karat</li>
+    <li>stain-&gt;bahan bakar kimia</li>
+    <li>conditionTouch-&gt;Halaman-halamannya kasar saat disentuh.</li>
+    <li>conditionTouch-&gt;Petanya rapuh saat disentuh.</li>
+    <li>conditionTouch-&gt;Bekas luka bakar di tepinya menunjukkan bahwa itu telah diselamatkan dari misi yang gagal.</li>
+    <li>conditionTouch-&gt;Peta tersebut terasa rapuh namun mengandung pengetahuan yang diperoleh dengan susah payah selama bertahun-tahun.</li>
+    <li>conditionTouch-&gt;Ujung-ujungnya tergores dan pudar. Salah satu sudutnya sudah ditambal dengan perekat.</li>
+    <li>maybe_authorInfo-&gt;</li>
+    <li>maybe_authorInfo-&gt;\n\n[authorInfo]</li>
+    <li>authorInfo-&gt;Tidak jelas siapa yang membuat peta tersebut.</li>
+    <li>authorInfo-&gt;Peta ini dibuat oleh [ANYPAWN_nameFull], [ANYPAWN_kind] terkenal dari [ANYPAWN_factionName].</li>
+    <li>authorInfo-&gt;[noteLocation], peta ditandatangani oleh [ANYPAWN_nameIndef] [PersonJob].</li>
+    <li>authorInfo-&gt;Termasuk dalam peta adalah biografi kecil penulisnya, [ANYPAWN_nameIndef], seorang [ANYPAWN_kind].</li>
+    <li>authorInfo-&gt;Pemilik peta sebelumnya tampaknya adalah seseorang bernama [ANYPAWN_nameIndef].</li>
+    <li>authorInfo-&gt;Peta tersebut pernah dimiliki oleh [ANYPAWN_kind] anonim. Tandanya menunjukkan [ANYPAWN_pronoun] adalah anggota [ANYPAWN_factionName].</li>
+    <li>has-&gt;memiliki</li>
+    <li>has-&gt;berisi</li>
+    <li>has-&gt;fitur</li>
+    <li>emotionalState-&gt;senang</li>
+    <li>emotionalState-&gt;tertekan</li>
+    <li>emotionalState-&gt;marah</li>
+    <li>emotionalState-&gt;sensual</li>
+    <li>mapType(p=4)-&gt;peta</li>
+    <li>mapType-&gt;bagan</li>
+    <li>mapType-&gt;atlas</li>
+    <li>mapType-&gt;survei</li>
+    <li>mapSymbol-&gt;kunci</li>
+    <li>mapSymbol-&gt;'X'</li>
+    <li>mapSymbol-&gt;bintang</li>
+    <li>mapSymbol-&gt;bulan</li>
+    <li>mapSymbol-&gt;menara</li>
+    <li>mapSymbol-&gt;tengkorak</li>
+    <li>mapSymbol-&gt;[Animal]</li>
+    <li>mapText(p=10)-&gt;[questMapText]</li>
+    <li>mapText(p=2)-&gt;[subject]</li>
+    <li>mapText-&gt;bahaya ekstrim</li>
+    <li>mapText-&gt;waspadalah terhadap [Enemy]</li>
+    <li>mapText-&gt;kelaparan ada di depan</li>
+    <li>mapText-&gt;tidak meninggalkan jejak</li>
+    <li>mapText-&gt;[Animal] gila</li>
+    <li>mapText-&gt;serangan perampok</li>
+    <li>mapText-&gt;karavan terakhir kami</li>
+    <li>mapText-&gt;tidak ada yang selamat</li>
+    <li>mapText-&gt;itu di sini</li>
+    <li>mapText-&gt;di sinilah letak [ANYPAWN_nameIndef]</li>
+    <li>mapText-&gt;Makam [ANYPAWN_nameIndef]</li>
+    <li>mapText-&gt;milik [ANYPAWN_factionName]</li>
+    <li>mapFeature(p=8)-&gt;[questMapFeature]</li>
+    <li>mapFeature-&gt;sungai</li>
+    <li>mapFeature-&gt;pertemuan dua sungai</li>
+    <li>mapFeature-&gt;persimpangan</li>
+    <li>mapFeature-&gt;pegunungan</li>
+    <li>mapFeature-&gt;garis pantai</li>
+    <li>mapFeature-&gt;danau</li>
+    <li>mapFeature-&gt;saluran masuk pantai</li>
+    <li>mapFeature-&gt;pulau pesisir</li>
+    <li>noteLocation-&gt;di sudut</li>
+    <li>noteLocation-&gt;di sudut peta</li>
+    <li>noteLocation-&gt;di satu sudut</li>
+    <li>noteLocation-&gt;di sisi kiri</li>
+    <li>noteLocation-&gt;di belakang</li>
+    <li>noteLocation-&gt;di bagian bawah</li>
+    <li>noteLocation-&gt;dekat [mapFeature]</li>
+    <li>noteLocation-&gt;di sebelah [mapFeature]</li>
+    <li>noteLocation-&gt;di bawah [mapFeature] besar</li>
+    <li>noteLocation-&gt;di sepanjang tepi peta</li>
+  </Description_Map.rulePack.rulesStrings>
+  <MapUtility.rulePack.rulesStrings>
+    <li>place-&gt;[PlaceOutlander]</li>
+    <li>place-&gt;[direction] [PlaceOutlander]</li>
+    <li>PlaceOutlander-&gt;[CapSylE][place_end]</li>
+    <li>PlaceOutlander-&gt;[CapSylE][place_end]</li>
+    <li>PlaceOutlander-&gt;[CapSylE][place_end]</li>
+    <li>PlaceOutlander-&gt;[CapSylE][SylE][place_end]</li>
+    <li>PlaceOutlander-&gt;[CapSylE][SylE][place_end]</li>
+    <li>PlaceOutlander-&gt;[CapSylE][SylE][SylE][place_end]</li>
+    <li>mapSubjectAdj(p=6)-&gt;[direction]</li>
+    <li>mapSubjectAdj-&gt;kuno</li>
+    <li>mapSubjectAdj-&gt;historis</li>
+    <li>mapSubjectAdj-&gt;tua</li>
+    <li>mapSubjectAdj-&gt;terlupakan</li>
+    <li>mapSubjectAdj-&gt;rahasia</li>
+    <li>mapSubjectAdj-&gt;pribadi</li>
+    <li>mapSubjectAdj-&gt;tersembunyi</li>
+    <li>mapSubjectAdj-&gt;gaib</li>
+    <li>mapSubjectAdj-&gt;tidak dikenal</li>
+    <li>mapSubjectAdj-&gt;aneh</li>
+    <li>mapSubjectAdj-&gt;aneh</li>
+    <li>mapSubjectAdj-&gt;aneh</li>
+    <li>mapSubjectAdj-&gt;luar biasa</li>
+    <li>mapSubjectAdj-&gt;bermanfaat</li>
+    <li>mapSubjectAdj-&gt;berharga</li>
+    <li>mapSubjectAdj-&gt;mempesona</li>
+    <li>mapSubjectAdj-&gt;glamor</li>
+    <li>mapSubjectAdj-&gt;memalukan</li>
+    <li>mapSubjectAdj-&gt;liar</li>
+    <li>mapSubjectAdj-&gt;Besar</li>
+    <li>mapSubjectAdj-&gt;agung</li>
+    <li>mapSubjectAdj-&gt;lebih rendah</li>
+    <li>mapSubjectAdj-&gt;kecil</li>
+    <li>mapSubjectAdj-&gt;buruk</li>
+    <li>mapSubjectAdj-&gt;mengerikan</li>
+    <li>mapSubjectAdj-&gt;mistik</li>
+    <li>mapSubjectAdj-&gt;suci</li>
+    <li>mapSubjectAdj-&gt;lokal</li>
+    <li>mapSubjectAdj-&gt;regional</li>
+    <li>mapSubjectAdj-&gt;warga asli</li>
+    <li>mapSubjectAdj-&gt;di dekat sini</li>
+    <li>mapSubjectAdj-&gt;planet</li>
+    <li>mapSubjectAdj-&gt;berbahaya</li>
+    <li>mapSubjectAdj-&gt;mematikan</li>
+    <li>mapSubjectAdj-&gt;beracun</li>
+    <li>mapSubjectAdj-&gt;memilih</li>
+    <li>mapSubjectAdj-&gt;unik</li>
+    <li>mapSubjectAdj-&gt;penting</li>
+    <li>direction-&gt;utara</li>
+    <li>direction-&gt;timur</li>
+    <li>direction-&gt;selatan</li>
+    <li>direction-&gt;barat</li>
+    <li>direction(p=0.2)-&gt;di bawah tanah</li>
+    <li>direction(p=0.2)-&gt;bawah tanah</li>
+    <li>mapSubject-&gt;jalan raya</li>
+    <li>mapSubject-&gt;jalan setapak</li>
+    <li>mapSubject-&gt;jalur</li>
+    <li>mapSubject-&gt;gua</li>
+    <li>mapSubject-&gt;perbukitan</li>
+    <li>mapSubject-&gt;pegunungan</li>
+    <li>mapSubject-&gt;sungai</li>
+    <li>mapSubject-&gt;hutan</li>
+    <li>mapSubject-&gt;rawa-rawa</li>
+    <li>mapSubject-&gt;tanah tandus</li>
+    <li>mapSubject-&gt;landmark</li>
+    <li>mapSubject-&gt;daerah aliran sungai</li>
+    <li>mapSubject-&gt;danau</li>
+    <li>mapSubject-&gt;lembah</li>
+    <li>mapSubject-&gt;tempat</li>
+    <li>mapSubject-&gt;situs</li>
+    <li>mapSubject-&gt;legenda</li>
+    <li>mapSubject-&gt;rahasia</li>
+    <li>mapSubject-&gt;perbatasan</li>
+    <li>mapSubject-&gt;perbatasan</li>
+    <li>mapSubject-&gt;lokasi</li>
+    <li>mapSubject-&gt;sumber daya</li>
+    <li>mapSubject-&gt;artefak</li>
+    <li>mapSubject-&gt;peninggalan</li>
+    <li>mapSubject-&gt;kota-kota</li>
+    <li>mapSubject-&gt;permukiman</li>
+    <li>mapSubject-&gt;benteng</li>
+    <li>mapSubject-&gt;reruntuhan</li>
+    <li>mapSubject-&gt;klan</li>
+    <li>mapSubject-&gt;masyarakat</li>
+    <li>mapSubject-&gt;sejarah</li>
+    <li>mapSubject-&gt;wilayah</li>
+    <li>mapSubject-&gt;daratan</li>
+    <li>CapSylE-&gt;Al</li>
+    <li>CapSylE-&gt;Semua</li>
+    <li>CapSylE-&gt;Sebuah</li>
+    <li>CapSylE-&gt;Dan</li>
+    <li>CapSylE-&gt;Ar</li>
+    <li>CapSylE-&gt;Adalah</li>
+    <li>CapSylE-&gt;Sebagai</li>
+    <li>CapSylE-&gt;Pada</li>
+    <li>CapSylE-&gt;Melarang</li>
+    <li>CapSylE-&gt;Tempat sampah</li>
+    <li>CapSylE-&gt;Selamat</li>
+    <li>CapSylE-&gt;Tetapi</li>
+    <li>CapSylE-&gt;Ca</li>
+    <li>CapSylE-&gt;Bersama</li>
+    <li>CapSylE-&gt;Ya</li>
+    <li>CapSylE-&gt;Del</li>
+    <li>CapSylE-&gt;Keriuhan</li>
+    <li>CapSylE-&gt;Melakukan</li>
+    <li>CapSylE-&gt;Ya</li>
+    <li>CapSylE-&gt;Ed</li>
+    <li>CapSylE-&gt;En</li>
+    <li>CapSylE-&gt;masuk</li>
+    <li>CapSylE-&gt;Eh</li>
+    <li>CapSylE-&gt;Era</li>
+    <li>CapSylE-&gt;Sebelum</li>
+    <li>CapSylE-&gt;Ya</li>
+    <li>CapSylE-&gt;Malam</li>
+    <li>CapSylE-&gt;Jauh</li>
+    <li>CapSylE-&gt;Rawa</li>
+    <li>CapSylE-&gt;Sirip</li>
+    <li>CapSylE-&gt;Untuk</li>
+    <li>CapSylE-&gt;Seru</li>
+    <li>CapSylE-&gt;Ga</li>
+    <li>CapSylE-&gt;Pergi</li>
+    <li>CapSylE-&gt;Ha</li>
+    <li>CapSylE-&gt;Telah</li>
+    <li>CapSylE-&gt;Topi</li>
+    <li>CapSylE-&gt;Dia</li>
+    <li>CapSylE-&gt;Induk ayam</li>
+    <li>CapSylE-&gt;Dia</li>
+    <li>CapSylE-&gt;Hai</li>
+    <li>CapSylE-&gt;Hai</li>
+    <li>CapSylE-&gt;Hin</li>
+    <li>CapSylE-&gt;Miliknya</li>
+    <li>CapSylE-&gt;Di dalam</li>
+    <li>CapSylE-&gt;Adalah</li>
+    <li>CapSylE-&gt;Dia</li>
+    <li>CapSylE-&gt;itu</li>
+    <li>CapSylE-&gt;Ya</li>
+    <li>CapSylE-&gt;Ka</li>
+    <li>CapSylE-&gt;Ko</li>
+    <li>CapSylE-&gt;La</li>
+    <li>CapSylE-&gt;Lan</li>
+    <li>CapSylE-&gt;Le</li>
+    <li>CapSylE-&gt;Len</li>
+    <li>CapSylE-&gt;Lon</li>
+    <li>CapSylE-&gt;Bu</li>
+    <li>CapSylE-&gt;Aku</li>
+    <li>CapSylE-&gt;Laki-laki</li>
+    <li>CapSylE-&gt;Minimal</li>
+    <li>CapSylE-&gt;Senin</li>
+    <li>CapSylE-&gt;Tidak</li>
+    <li>CapSylE-&gt;Tidak</li>
+    <li>CapSylE-&gt;Bukan</li>
+    <li>CapSylE-&gt;Ome</li>
+    <li>CapSylE-&gt;Pada</li>
+    <li>CapSylE-&gt;Atau</li>
+    <li>CapSylE-&gt;Aduh</li>
+    <li>CapSylE-&gt;jalang</li>
+    <li>CapSylE-&gt;Kita</li>
+    <li>CapSylE-&gt;Pa</li>
+    <li>CapSylE-&gt;Sebagai</li>
+    <li>CapSylE-&gt;Ra</li>
+    <li>CapSylE-&gt;Ulang</li>
+    <li>CapSylE-&gt;Ro</li>
+    <li>CapSylE-&gt;Ya</li>
+    <li>CapSylE-&gt;Sho</li>
+    <li>CapSylE-&gt;St</li>
+    <li>CapSylE-&gt;Te</li>
+    <li>CapSylE-&gt;Ted</li>
+    <li>CapSylE-&gt;Ter</li>
+    <li>CapSylE-&gt;Itu</li>
+    <li>CapSylE-&gt;Itu</li>
+    <li>CapSylE-&gt;Ini</li>
+    <li>CapSylE-&gt;Ini</li>
+    <li>CapSylE-&gt;Ti</li>
+    <li>CapSylE-&gt;Ke</li>
+    <li>CapSylE-&gt;Tidak</li>
+    <li>CapSylE-&gt;Ve</li>
+    <li>CapSylE-&gt;Ver</li>
+    <li>CapSylE-&gt;Wa</li>
+    <li>CapSylE-&gt;Dulu</li>
+    <li>CapSylE-&gt;Akal</li>
+    <li>CapSylE-&gt;Anda</li>
+  </MapUtility.rulePack.rulesStrings>
+  <Namer_Map.rulePack.rulesStrings>
+    <li>title(p=2)-&gt;[mapType] [mapNoun] dari [subject]</li>
+    <li>title(p=2)-&gt;[maybeThe] [mapType] [map]</li>
+    <li>title(p=2)-&gt;[maybeAdjective] [ANYPAWN_nameIndef] [maybeAdjective] [map]</li>
+    <li>title-&gt;[mapType] [mapNoun]: [subject]</li>
+    <li>title-&gt;[mapNoun] dari [mapSubjectAdj] [mapSubject]</li>
+    <li>title-&gt;[maybeThe] [AdjectiveAny] [map]</li>
+    <li>title(p=0.5)-&gt;peta untuk [mapSubjectAdj] [mapSubject]</li>
+    <li>title(p=0.5)-&gt;[place] [mapNoun]</li>
+    <li>maybeAdjective-&gt;</li>
+    <li>maybeAdjective-&gt;[adjective]</li>
+    <li>adjective-&gt;[AdjectiveAny]</li>
+    <li>adjective-&gt;[Color]</li>
+    <li>adjective-&gt;[AdjectiveLarge]</li>
+    <li>maybeThe-&gt;</li>
+    <li>maybeThe-&gt;itu</li>
+    <li>map-&gt;[mapNoun]</li>
+    <li>map(p=2)-&gt;[mapNoun] dari [place]</li>
+    <li>map-&gt;[mapNoun] dari [mapSubject]</li>
+    <li>map-&gt;[mapNoun] dari [mapSubjectAdj] [mapSubject]</li>
+    <li>mapNoun(p=5)-&gt;peta</li>
+    <li>mapNoun(p=2)-&gt;atlas</li>
+    <li>mapNoun-&gt;almanak</li>
+    <li>mapNoun-&gt;bagan</li>
+    <li>mapNoun-&gt;survei</li>
+    <li>mapNoun-&gt;belajar</li>
+    <li>mapNoun-&gt;pamflet</li>
+    <li>mapType(p=2)-&gt;[Animal]</li>
+    <li>mapType(p=2)-&gt;[TreeType]</li>
+    <li>mapType-&gt;kontur</li>
+    <li>mapType-&gt;topografi</li>
+    <li>mapType-&gt;lega</li>
+    <li>mapType-&gt;populasi</li>
+    <li>mapType-&gt;harta karun</li>
+    <li>mapType-&gt;beranotasi</li>
+    <li>mapType-&gt;bergambar</li>
+    <li>mapType-&gt;konfederasi</li>
+    <li>mapType-&gt;koalisi</li>
+    <li>mapType-&gt;federasi</li>
+    <li>mapType-&gt;historis</li>
+    <li>mapType-&gt;kertas</li>
+    <li>mapType-&gt;kulit</li>
+    <li>mapType-&gt;kulit babi</li>
+    <li>mapType-&gt;dilaminasi</li>
+    <li>mapType-&gt;holografik</li>
+  </Namer_Map.rulePack.rulesStrings>
+</LanguageData>

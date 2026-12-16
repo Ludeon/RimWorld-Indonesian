@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>questDescription-&gt;You've detected a [siteLabel] nearby controlled by [faction_name].\n\nIf you wish, you can raid the camp to collect loot ([loot]). [raidConsequences]\n\nThe camp will pack up and move on in [timeout_duration].</li>
+    <li>raidConsequences(faction_temporary==false)-&gt;If you do, [faction_name] will become hostile if they are not already.</li>
+    <li>raidConsequences(faction_temporary==true)-&gt;Since [faction_name] is just a small, independent group, you can attack them without any broader diplomatic consequences.</li>
+  -->
+  <OpportunitySite_WorkSite.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Anda telah mendeteksi [siteLabel] di dekatnya yang dikendalikan [faction_name].\n\nBila Anda mau, Anda dapat menyerbu kamp untuk mengumpulkan jarahan ([loot]). [raidConsequences]\n\nKamp akan berkemas dan pergi dalam [timeout_duration].</li>
+    <li>raidConsequences(faction_temporary==false)-&gt;Bila Anda melakukannya, [faction_name] akan menjadi bermusuhan bila belum.</li>
+    <li>raidConsequences(faction_temporary==true)-&gt;Karena [faction_name] hanyalah kelompok kecil independen, Anda dapat menyerang mereka tanpa konsekuensi diplomatik yang lebih luas.</li>
+  </OpportunitySite_WorkSite.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName-&gt;[site_label] [detected]</li>
+    <li>detected-&gt;detected</li>
+    <li>detected-&gt;discovered</li>
+    <li>detected-&gt;nearby</li>
+    <li>detected-&gt;found</li>
+    <li>detected-&gt;identified</li>
+    <li>detected-&gt;noticed</li>
+    <li>detected-&gt;observed</li>
+    <li>detected-&gt;revealed</li>
+    <li>detected-&gt;uncovered</li>
+  -->
+  <OpportunitySite_WorkSite.questNameRules.rulesStrings>
+    <li>questName-&gt;[site_label] [detected]</li>
+    <li>detected-&gt;terdeteksi</li>
+    <li>detected-&gt;ditemukan</li>
+    <li>detected-&gt;terdekat</li>
+    <li>detected-&gt;ditemukan</li>
+    <li>detected-&gt;teridentifikasi</li>
+    <li>detected-&gt;diperhatikan</li>
+    <li>detected-&gt;teramati</li>
+    <li>detected-&gt;terungkap</li>
+    <li>detected-&gt;terungkap</li>
+  </OpportunitySite_WorkSite.questNameRules.rulesStrings>
+</LanguageData>

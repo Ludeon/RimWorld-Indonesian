@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>dangersDescription(priority=1)->\n\nThe pods contain these dangers:\n\n[allThreats]</li>
+    <li>dangersDescription-></li>
+    <li>questDescription(asker_factionLeader==True)->[asker_nameDef], [asker_faction_leaderTitle] of [asker_faction_name], is making a request. [commonMainPart]</li>
+    <li>questDescription(asker_royalInCurrentFaction==True)->[asker_nameDef], a [asker_royalTitleInCurrentFaction] of [asker_faction_name], is making a request. [commonMainPart]</li>
+    <li>commonMainPart->A mechanoid swarm has been attacking [asker_possessive] settlements. [asker_pronoun] wants you to signal the mechs to distract them while [asker_pronoun] clears the hive. If you do, (*Threat)a mechanoid cluster(/Threat) will land at [map_definite].[dangersDescription]\n\nThe mechanoid cluster will be initially dormant. It may have a countdown activator, or it may stay dormant forever until disturbed.[helpersParagraph]</li>
+  -->
+  <ThreatReward_MechPods_MiscReward.questDescriptionRules.rulesStrings>
+    <li>dangersDescription(priority=1)-&gt;\n\nPod mengandung bahaya berikut: \n\n[allThreats]</li>
+    <li>dangersDescription-&gt;</li>
+    <li>questDescription(asker_factionLeader==True)-&gt;[asker_nameDef], [asker_faction_leaderTitle] dari [asker_faction_name], sedang membuat permintaan. [commonMainPart]</li>
+    <li>questDescription(asker_royalInCurrentFaction==True)-&gt;[asker_nameDef], [asker_royalTitleInCurrentFaction] dari [asker_faction_name], sedang membuat permintaan. [commonMainPart]</li>
+    <li>commonMainPart-&gt;Kawanan mekanoid telah menyerang permukiman [asker_possessive]. [asker_pronoun] ingin Anda memberi sinyal pada mekanoid untuk mengalihkan perhatian mereka sementara [asker_pronoun] membersihkan sarang. Jika Anda melakukannya, (*Threat)klaster mekanoid(/Threat) akan mendarat di [map_definite].[dangersDescription]\n\nKlaster mekanoid pada awalnya akan tidak aktif. Ia mungkin memiliki penggerak hitung mundur, atau mungkin tetap tidak aktif selamanya sampai diganggu.[helpersParagraph]</li>
+  </ThreatReward_MechPods_MiscReward.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->[menace] cluster</li>
+    <li>questName->[menace] pods</li>
+    <li>questName->[nameBased]</li>
+    <li>nameBased->[asker_nameDef]'s mechs</li>
+    <li>nameBased->[asker_nameDef]'s mechanoids</li>
+    <li>nameBased->[asker_nameDef]'s mech cluster</li>
+    <li>nameBased->[asker_nameDef]'s mech [menace]</li>
+    <li>menace->threat</li>
+    <li>menace->menace</li>
+    <li>menace->scourge</li>
+    <li>menace->danger</li>
+    <li>menace->terror</li>
+    <li>menace->fear</li>
+  -->
+  <ThreatReward_MechPods_MiscReward.questNameRules.rulesStrings>
+    <li>questName-&gt;Klaster [menace]</li>
+    <li>questName-&gt;Pod [menace]</li>
+    <li>questName-&gt;[nameBased]</li>
+    <li>nameBased-&gt;Mekanoid [asker_nameDef]</li>
+    <li>nameBased-&gt;Mekanoid [asker_nameDef]</li>
+    <li>nameBased-&gt;Klaster mekanoid [asker_nameDef]</li>
+    <li>nameBased-&gt;Mekanoid [asker_nameDef] [menace]</li>
+    <li>menace-&gt;ancaman</li>
+    <li>menace-&gt;ancaman</li>
+    <li>menace-&gt;momok</li>
+    <li>menace-&gt;bahaya</li>
+    <li>menace-&gt;teror</li>
+    <li>menace-&gt;takut</li>
+  </ThreatReward_MechPods_MiscReward.questNameRules.rulesStrings>
+</LanguageData>

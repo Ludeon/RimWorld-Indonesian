@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: orbital mech cluster targeter -->
+  <OrbitalTargeterMechCluster.label>penarget klaster mekanoid orbital</OrbitalTargeterMechCluster.label>
+  <!-- EN: An ancient military targeting device. It signals an orbital platform to drop a mechanoid combat cluster at the targeted point. The cluster may include any mixture of mechanoids and mech defense structures.\n\nThough they may have once had some allegiance to the ancient army that created this unit, any mechs dropped now will indiscriminately attack any human they see - including the one that summoned them.\n\nThe unit only contains one usage code, so it can only be used once. -->
+  <OrbitalTargeterMechCluster.description>Perangkat penargetan militer kuno. Perangkat ini memberi sinyal ke platform orbit untuk menurunkan klaster tempur mekanoid pada titik yang ditargetkan. Klaster itu dapat memuat campuran mekanoid dan struktur pertahanan mek apa pun.\n\nMeski mereka mungkin pernah memiliki kesetiaan kepada tentara kuno yang menciptakan unit ini, mek apa pun yang diturunkan sekarang akan menyerang manusia apa pun yang mereka lihat tanpa pandang bulu — termasuk orang yang memanggil mereka.\n\nUnit ini hanya berisi satu kode penggunaan, jadi hanya dapat digunakan sekali.</OrbitalTargeterMechCluster.description>
+  <!-- EN: charge -->
+  <OrbitalTargeterMechCluster.comps.CompApparelReloadable.chargeNoun>muatan</OrbitalTargeterMechCluster.comps.CompApparelReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <OrbitalTargeterMechCluster.comps.CompApparelReloadable.cooldownGerund>masih dingin</OrbitalTargeterMechCluster.comps.CompApparelReloadable.cooldownGerund>
+  <!-- EN: orbital mech cluster targeter -->
+  <OrbitalTargeterMechCluster.verbs.Verb_MechCluster.label>penarget klaster mekanoid orbital</OrbitalTargeterMechCluster.verbs.Verb_MechCluster.label>
+</LanguageData>

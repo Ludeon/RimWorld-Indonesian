@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: classic -->
+  <Classic.label>klasik</Classic.label>
+  <!-- EN: Classic RimWorld without the ideoligion system. Good for your first few games, or when you're not trying to do something specific. All Ideology expansion content remains active. -->
+  <Classic.description>RimWorld klasik tanpa sistem ideologi. Bagus untuk beberapa game pertama Anda, atau ketika Anda tidak mencoba melakukan sesuatu yang spesifik. Semua konten ekspansi Ideology tetap aktif.</Classic.description>
+  <!-- EN: Classic -->
+  <Classic.groupLabel>Klasik</Classic.groupLabel>
+  <!-- EN: custom -->
+  <Custom.label>khusus</Custom.label>
+  <!-- EN: Customize a new ideoligion and control every detail. This can take a while. -->
+  <Custom.description>Sesuaikan ideologi baru dan kendalikan setiap detail. Ini dapat memakan waktu.</Custom.description>
+  <!-- EN: Custom -->
+  <Custom.groupLabel>Khusus</Custom.groupLabel>
+  <!-- EN: fluid -->
+  <Fluid.label>fluid</Fluid.label>
+  <!-- EN: Begin with a simple ideoligion and develop it over time. -->
+  <Fluid.description>Mulai dengan ideologi sederhana dan kembangkan dari waktu ke waktu.</Fluid.description>
+  <!-- EN: Fluid -->
+  <Fluid.groupLabel>Fluid</Fluid.groupLabel>
+  <!-- EN: intense -->
+  <Intense.label>intens</Intense.label>
+  <!-- EN: Extremely disruptive beliefs which make the game very different from classic RimWorld. These add significant difficulty. -->
+  <Intense.description>Keyakinan sangat mengganggu yang membuat game sangat berbeda dari RimWorld klasik. Ini menambah kesulitan signifikan.</Intense.description>
+  <!-- EN: Preset ideoligions -->
+  <Intense.groupLabel>Ideologi preset</Intense.groupLabel>
+  <!-- EN: mild -->
+  <Mild.label>ringan</Mild.label>
+  <!-- EN: Classic-like gameplay with small variations. -->
+  <Mild.description>Gameplay mirip klasik dengan variasi kecil.</Mild.description>
+  <!-- EN: Preset ideoligions -->
+  <Mild.groupLabel>Ideologi preset</Mild.groupLabel>
+  <!-- EN: strong -->
+  <Strong.label>kuat</Strong.label>
+  <!-- EN: Strong beliefs which support playstyles significantly different from classic RimWorld. -->
+  <Strong.description>Keyakinan kuat yang mendukung gaya bermain yang sangat berbeda dari RimWorld klasik.</Strong.description>
+  <!-- EN: Preset ideoligions -->
+  <Strong.groupLabel>Ideologi preset</Strong.groupLabel>
+</LanguageData>

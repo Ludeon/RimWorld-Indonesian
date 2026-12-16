@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NamerMech.rulePack.rulesStrings>
+    <li>r_name(p=6)-&gt;[namefile]</li>
+    <li>r_name-&gt;[exoticname]</li>
+    <li>exoticname(p=2)-&gt;[AdjectiveBadass]</li>
+    <li>exoticname(p=2)-&gt;[PersonBadass]</li>
+    <li>exoticname-&gt;[Enemy]</li>
+    <li>exoticname-&gt;[ConceptAny]</li>
+    <li>exoticname-&gt;[Color]</li>
+  </NamerMech.rulePack.rulesStrings>
+</LanguageData>

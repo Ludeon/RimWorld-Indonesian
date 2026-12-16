@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Combat_MeleeIncludes.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[action], [result].</li>
+    <li>r_logentry(priority=-10)-&gt;[action].</li>
+    <li>implement(IMPLEMENTOWNER_type==weapon,p=2)-&gt;[INITIATOR_possessive] [WEAPON_label] [TOOL_label]</li>
+    <li>implement(IMPLEMENTOWNER_type==weapon,p=1)-&gt;[INITIATOR_possessive] [WEAPON_label]</li>
+    <li>implement(IMPLEMENTOWNER_type==weapon,p=1)-&gt;[TOOL_label] dari [WEAPON_label]</li>
+    <li>implement(IMPLEMENTOWNER_type==weapon,p=0.5)-&gt;sebuah [WEAPON_label]</li>
+    <li>implement(IMPLEMENTOWNER_type==bodypart,p=2)-&gt;[INITIATOR_possessive] [TOOL_label]</li>
+    <li>implement(IMPLEMENTOWNER_type==hediff,p=2)-&gt;[INITIATOR_possessive] [WEAPON_label] [TOOL_label]</li>
+    <li>implement(IMPLEMENTOWNER_type==hediff,p=1)-&gt;[INITIATOR_possessive] [WEAPON_label]</li>
+    <li>implement(IMPLEMENTOWNER_type==hediff,p=1)-&gt;[INITIATOR_possessive] [TOOL_label]</li>
+    <li>targetlist(recipient_part_count==1)-&gt;[recipient_part0_label]</li>
+    <li>targetlist(recipient_part_count==2)-&gt;[recipient_part0_label] dan [recipient_part1_label]</li>
+    <li>targetlist(recipient_part_count==3)-&gt;[recipient_part0_label], [recipient_part1_label], dan [recipient_part2_label]</li>
+    <li>targetlist-&gt;[recipient_part0_label], [recipient_part1_label], [recipient_part2_label], dan [recipient_part3_label]</li>
+    <li>damaged_present(deflected!=True)-&gt;melukai</li>
+    <li>damaged_present(deflected!=True)-&gt;melukai</li>
+    <li>destroyed(p=0.5)-&gt;hancur</li>
+    <li>destroyed(p=0.5)-&gt;musnah</li>
+    <li>destroyed(p=0.5)-&gt;hancur</li>
+    <li>destroyed(p=0.5)-&gt;hancur</li>
+    <li>wince(RECIPIENT_flesh==Normal)-&gt;menggerenyet</li>
+    <li>wince(RECIPIENT_flesh==Normal)-&gt;meringis</li>
+    <li>wince(RECIPIENT_flesh==Normal)-&gt;jijik</li>
+    <li>wince(RECIPIENT_flesh==Normal)-&gt;mengerang</li>
+    <li>wince(RECIPIENT_flesh!=Mechanoid)-&gt;berteriak</li>
+    <li>wince(RECIPIENT_flesh!=Mechanoid)-&gt;berteriak</li>
+    <li>wince-&gt;mundur</li>
+    <li>wince-&gt;tersandung</li>
+    <li>painstate-&gt;di dalam</li>
+    <li>painstate-&gt;dengan</li>
+    <li>painstate-&gt;dari</li>
+    <li>painevent(RECIPIENT_flesh!=Mechanoid)-&gt;[painstate] sakit</li>
+    <li>painevent(RECIPIENT_flesh!=Mechanoid)-&gt;[painstate] penderitaan</li>
+    <li>painevent(RECIPIENT_flesh==Normal)-&gt;dengan kesengsaraan</li>
+    <li>painevent-&gt;dari cedera tersebut</li>
+    <li>painevent-&gt;dari lukanya</li>
+    <li>to-&gt;ke</li>
+    <li>to-&gt;ke dalam</li>
+  </Combat_MeleeIncludes.rulePack.rulesStrings>
+  <Combat_MeleeDamageIncludes.rulePack.rulesStrings>
+    <li>result(p=1)-&gt;[damaged_present] [RECIPIENT_possessive] [targetlist]</li>
+    <li>result(p=0.2)-&gt;[damaged_present] [RECIPIENT_possessive] [targetlist] dan [flavortext_consequence]</li>
+    <li>result(p=0.1)-&gt;[damaged_present] [RECIPIENT_possessive] [targetlist] [adverb_flavortext]</li>
+    <li>strikeAdv-&gt;menyakitkan</li>
+    <li>strikeAdv-&gt;sangat buruk</li>
+    <li>strikeAdv-&gt;dengan kejam</li>
+    <li>strikeAdv-&gt;dengan kejam</li>
+    <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;meninggalkan luka yang menjijikkan</li>
+    <li>flavortext_consequence-&gt;meninggalkan luka yang sangat parah</li>
+    <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;membuat [RECIPIENT_objective] [wince] [painevent]</li>
+    <li>flavortext_consequence(p=0.2)-&gt;membuat [RECIPIENT_objective] kehilangan keseimbangan</li>
+  </Combat_MeleeDamageIncludes.rulePack.rulesStrings>
+  <Combat_WoundIncludes.rulePack.rulesStrings>
+    <li>destroyed_targets(recipient_part_destroyed_count==1)-&gt;[recipient_part_destroyed0_label]</li>
+    <li>destroyed_targets(recipient_part_destroyed_count==2)-&gt;[recipient_part_destroyed0_label] dan [recipient_part_destroyed1_label]</li>
+    <li>destroyed_targets(recipient_part_destroyed_count==3)-&gt;[recipient_part_destroyed0_label], [recipient_part_destroyed1_label], dan [recipient_part_destroyed2_label]</li>
+    <li>destroyed_targets-&gt;[recipient_part_destroyed0_label], [recipient_part_destroyed1_label], [recipient_part_destroyed2_label], dan [recipient_part_destroyed3_label]</li>
+    <li>damaged_targets(recipient_part_damaged_count==1)-&gt;[recipient_part_damaged0_label]</li>
+    <li>damaged_targets(recipient_part_damaged_count==2)-&gt;[recipient_part_damaged0_label] dan [recipient_part_damaged1_label]</li>
+    <li>damaged_targets(recipient_part_damaged_count==3)-&gt;[recipient_part_damaged0_label], [recipient_part_damaged1_label], dan [recipient_part_damaged2_label]</li>
+    <li>damaged_targets-&gt;[recipient_part_damaged0_label], [recipient_part_damaged1_label], [recipient_part_damaged2_label], dan [recipient_part_damaged3_label]</li>
+  </Combat_WoundIncludes.rulePack.rulesStrings>
+  <Combat_SkillIncludes.rulePack.rulesStrings>
+    <li>skillDescMelee-&gt;[wielding] [INITIATOR_possessive] [WEAPON_label] [skillAdv]</li>
+    <li>skillDescMelee-&gt;[using] [implement] [skillAdv]</li>
+    <li>wielding(p=4)-&gt;memegang</li>
+    <li>wielding(p=3)-&gt;menggunakan</li>
+    <li>wielding(p=2)-&gt;penanganan</li>
+    <li>wielding-&gt;mengacungkan</li>
+    <li>wielding-&gt;memanipulasi</li>
+    <li>using(p=4)-&gt;menggunakan</li>
+    <li>using-&gt;penggerak</li>
+    <li>using-&gt;dorongan</li>
+    <li>using-&gt;memanfaatkan</li>
+    <li>using-&gt;bergerak</li>
+    <li>skillAdv(INITIATOR_skill&lt;=3)-&gt;tidak kompeten</li>
+    <li>skillAdv(INITIATOR_skill&lt;=3)-&gt;tidak kompeten</li>
+    <li>skillAdv(INITIATOR_skill&lt;=3)-&gt;dengan liar</li>
+    <li>skillAdv(INITIATOR_skill&lt;=3)-&gt;secara acak</li>
+    <li>skillAdv(INITIATOR_skill&lt;=3)-&gt;dengan cepat</li>
+    <li>skillAdv(INITIATOR_skill&lt;=4)-&gt;dengan canggung</li>
+    <li>skillAdv(INITIATOR_skill&lt;=4)-&gt;dengan kikuk</li>
+    <li>skillAdv(INITIATOR_skill&lt;=5)-&gt;dengan ketakutan</li>
+    <li>skillAdv(INITIATOR_skill&lt;=5)-&gt;dgn gagap</li>
+    <li>skillAdv(INITIATOR_skill&lt;=5)-&gt;dengan bodohnya</li>
+    <li>skillAdv(INITIATOR_skill&lt;=6)-&gt;dengan ragu-ragu</li>
+    <li>skillAdv(INITIATOR_skill&lt;=6)-&gt;dengan enggan</li>
+    <li>skillAdv(INITIATOR_skill&lt;=6)-&gt;perlahan-lahan</li>
+    <li>skillAdv(INITIATOR_skill&lt;=6)-&gt;untuk sementara</li>
+    <li>skillAdv(INITIATOR_skill&lt;=6)-&gt;tidak ahli</li>
+    <li>skillAdv(INITIATOR_skill&lt;=6)-&gt;secara amatiran</li>
+    <li>skillAdv(INITIATOR_skill&lt;=6)-&gt;dengan takut-takut</li>
+    <li>skillAdv(INITIATOR_skill&lt;=8)-&gt;dengan antusias</li>
+    <li>skillAdv(INITIATOR_skill&gt;=6,INITIATOR_skill&lt;=10)-&gt;dengan mahir</li>
+    <li>skillAdv(INITIATOR_skill&gt;=6,INITIATOR_skill&lt;=10)-&gt;kompeten</li>
+    <li>skillAdv(INITIATOR_skill&gt;=8)-&gt;secara profesional</li>
+    <li>skillAdv(INITIATOR_skill&gt;=8)-&gt;dengan cekatan</li>
+    <li>skillAdv(INITIATOR_skill&gt;=8)-&gt;tepat</li>
+    <li>skillAdv(INITIATOR_skill&gt;=8)-&gt;dengan cerdik</li>
+    <li>skillAdv(INITIATOR_skill&gt;=8)-&gt;dengan cekatan</li>
+    <li>skillAdv(INITIATOR_skill&gt;=8)-&gt;dengan terampil</li>
+    <li>skillAdv(INITIATOR_skill&gt;=10)-&gt;dengan mahir</li>
+    <li>skillAdv(INITIATOR_skill&gt;=10)-&gt;dengan licin</li>
+    <li>skillAdv(INITIATOR_skill&gt;=12)-&gt;dengan ahli</li>
+    <li>skillAdv(INITIATOR_skill&gt;=12)-&gt;dengan tepat</li>
+    <li>skillAdv(INITIATOR_skill&gt;=14)-&gt;dengan ahli</li>
+    <li>skillAdv(INITIATOR_skill&gt;=16)-&gt;secara artistik</li>
+    <li>skillAdv(INITIATOR_skill&gt;=16)-&gt;dengan anggun</li>
+    <li>skillAdv(INITIATOR_flesh==Mechanoid)-&gt;secara mekanis</li>
+    <li>skillAdv(INITIATOR_flesh==Mechanoid)-&gt;secara robotik</li>
+    <li>skillAdv(INITIATOR_flesh==Mechanoid)-&gt;secara langsung</li>
+  </Combat_SkillIncludes.rulePack.rulesStrings>
+  <Combat_FailIncludes.rulePack.rulesStrings>
+    <li>action-&gt;[INITIATOR_definite] [tried] hingga [damaged_inf] [RECIPIENT_definite]</li>
+    <li>action-&gt;[INITIATOR_definite] [tried] ke [damaged_inf] [RECIPIENT_definite] dengan [implement]</li>
+    <li>action-&gt;[INITIATOR_definite] [tried] untuk menggunakan [implement] ke [damaged_inf] [RECIPIENT_definite]</li>
+    <li>action-&gt;[INITIATOR_definite] mengayunkan [INITIATOR_possessive] [WEAPON_label] di [RECIPIENT_definite]</li>
+    <li>action(p=0.3)-&gt;[INITIATOR_definite] [verb_genericattack] [towardsat] [RECIPIENT_definite] dengan [implement]</li>
+    <li>action(p=0.3)-&gt;[INITIATOR_definite] [verb_genericattack] [towardsat] [RECIPIENT_definite]</li>
+    <li>action(p=0.3)-&gt;[INITIATOR_definite] [verb_genericattack] dengan [implement]</li>
+    <li>towardsat-&gt;terhadap</li>
+    <li>towardsat-&gt;pada</li>
+    <li>verb_genericattack-&gt;berayun</li>
+    <li>verb_genericattack-&gt;gagal</li>
+    <li>verb_genericattack-&gt;meronta-ronta</li>
+    <li>tried-&gt;dicoba</li>
+    <li>tried-&gt;dicoba</li>
+  </Combat_FailIncludes.rulePack.rulesStrings>
+  <Combat_DeflectIncludes.rulePack.rulesStrings>
+    <li>scraped_present-&gt;melirik</li>
+    <li>scraped_present-&gt;memantul</li>
+    <li>scraped_present-&gt;penggembalaan</li>
+    <li>scraped_present-&gt;karoming</li>
+    <li>scraped_present-&gt;melewatkan</li>
+    <li>scraped_present-&gt;berseluncur</li>
+    <li>scraped_past-&gt;melirik</li>
+    <li>scraped_past-&gt;memantul</li>
+    <li>scraped_past-&gt;digembalakan</li>
+    <li>scraped_past-&gt;karam</li>
+    <li>scraped_past-&gt;dilewati</li>
+    <li>scraped_past-&gt;berseluncur</li>
+  </Combat_DeflectIncludes.rulePack.rulesStrings>
+</LanguageData>

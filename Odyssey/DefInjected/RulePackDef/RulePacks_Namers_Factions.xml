@@ -1,0 +1,203 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>r_name->Penyelamat [spaceAdj]</li>
+    <li>r_name->Pemulung [spaceAdj]</li>
+    <li>r_name->[spaceAdj] [AnimalBadass]</li>
+    <li>r_name->[spaceAdj] [AnimalBadass]</li>
+    <li>r_name->[spaceAdj] [Enemy]</li>
+    <li>r_name->[spaceNoun] [Enemy]</li>
+    <li>r_name->[spaceNoun] [groupname]</li>
+    <li>r_name->[spaceAdj] [groupname]</li>
+    <li>r_name->[ColorBadass] [spaceNoun]</li>
+    <li>r_name->[AdjectiveBadass] [spaceNoun]</li>
+    <li>r_name->[ColorBadass] [spaceCollectiveNoun]</li>
+    <li>r_name->[AdjectiveBadass] [spaceCollectiveNoun]</li>
+    <li>r_name->[spaceNoun] dari [ConceptBadass]</li>
+    <li>r_name(p=2)->[spaceNoun] milik [NamePerson]</li>
+    <li>r_name(p=2)->[spaceCollectiveNoun] [NamePerson]</li>
+    <li>r_name(p=2)->[NamePerson] [spaceAdj] [spaceCollectiveNoun]</li>
+    <li>spaceAdj->orbital</li>
+    <li>spaceAdj->Kosmik</li>
+    <li>spaceAdj->Astral</li>
+    <li>spaceAdj->Tenaga surya</li>
+    <li>spaceAdj->Surgawi</li>
+    <li>spaceNoun->Bintang</li>
+    <li>spaceNoun->Bulan</li>
+    <li>spaceNoun->Komet</li>
+    <li>spaceNoun->Asteroid</li>
+    <li>spaceNoun->Gerhana</li>
+    <li>spaceCollectiveNoun->Armada</li>
+    <li>spaceCollectiveNoun->Armada</li>
+    <li>spaceCollectiveNoun->armada</li>
+    <li>spaceCollectiveNoun->Armada</li>
+    <li>spaceCollectiveNoun->Corsair</li>
+    <li>spaceCollectiveNoun->Bajak laut</li>
+    <li>spaceCollectiveNoun->Perampok</li>
+    <li>spaceCollectiveNoun->mesin penuai</li>
+  -->
+  <NamerFactionSalvagers.rulePack.rulesStrings>
+    <li>r_name-&gt;Penyelamat [spaceAdj]</li>
+    <li>r_name-&gt;Pemulung [spaceAdj]</li>
+    <li>r_name-&gt;[spaceAdj] [AnimalBadass]</li>
+    <li>r_name-&gt;[spaceAdj] [AnimalBadass]</li>
+    <li>r_name-&gt;[spaceAdj] [Enemy]</li>
+    <li>r_name-&gt;[spaceNoun] [Enemy]</li>
+    <li>r_name-&gt;[spaceNoun] [groupname]</li>
+    <li>r_name-&gt;[spaceAdj] [groupname]</li>
+    <li>r_name-&gt;[ColorBadass] [spaceNoun]</li>
+    <li>r_name-&gt;[AdjectiveBadass] [spaceNoun]</li>
+    <li>r_name-&gt;[ColorBadass] [spaceCollectiveNoun]</li>
+    <li>r_name-&gt;[AdjectiveBadass] [spaceCollectiveNoun]</li>
+    <li>r_name-&gt;[spaceNoun] dari [ConceptBadass]</li>
+    <li>r_name(p=2)-&gt;[spaceNoun] milik [NamePerson]</li>
+    <li>r_name(p=2)-&gt;[spaceCollectiveNoun] [NamePerson]</li>
+    <li>r_name(p=2)-&gt;[NamePerson] [spaceAdj] [spaceCollectiveNoun]</li>
+    <li>spaceAdj-&gt;orbital</li>
+    <li>spaceAdj-&gt;Kosmik</li>
+    <li>spaceAdj-&gt;Astral</li>
+    <li>spaceAdj-&gt;Tenaga surya</li>
+    <li>spaceAdj-&gt;Surgawi</li>
+    <li>spaceNoun-&gt;Bintang</li>
+    <li>spaceNoun-&gt;Bulan</li>
+    <li>spaceNoun-&gt;Komet</li>
+    <li>spaceNoun-&gt;Asteroid</li>
+    <li>spaceNoun-&gt;Gerhana</li>
+    <li>spaceCollectiveNoun-&gt;Armada</li>
+    <li>spaceCollectiveNoun-&gt;Armada</li>
+    <li>spaceCollectiveNoun-&gt;armada</li>
+    <li>spaceCollectiveNoun-&gt;Armada</li>
+    <li>spaceCollectiveNoun-&gt;Corsair</li>
+    <li>spaceCollectiveNoun-&gt;Bajak laut</li>
+    <li>spaceCollectiveNoun-&gt;Perampok</li>
+    <li>spaceCollectiveNoun-&gt;mesin penuai</li>
+  </NamerFactionSalvagers.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name->[tradeAdj] [tradeNoun]</li>
+    <li>tradeAdj->milik pedagang</li>
+    <li>tradeAdj->orbital</li>
+    <li>tradeAdj->berdagang</li>
+    <li>tradeAdj->pengatur jarak</li>
+    <li>tradeAdj->ruang angkasa</li>
+    <li>tradeAdj->kosmik</li>
+    <li>tradeAdj->penerbangan angkasa</li>
+    <li>tradeAdj->lahir kosong</li>
+    <li>tradeAdj->ekso</li>
+    <li>tradeNoun->serikat</li>
+    <li>tradeNoun->konsorsium</li>
+    <li>tradeNoun->sindikat</li>
+    <li>tradeNoun->persekutuan</li>
+    <li>tradeNoun->kartel</li>
+    <li>tradeNoun->koalisi</li>
+    <li>tradeNoun->federasi</li>
+    <li>tradeNoun->konglomerat</li>
+    <li>tradeNoun->perusahaan</li>
+    <li>tradeNoun->perusahaan</li>
+    <li>tradeNoun->jaringan</li>
+    <li>tradeNoun->menukarkan</li>
+    <li>tradeNoun->pasar</li>
+    <li>tradeNoun->emporium</li>
+    <li>tradeNoun->perhubungan</li>
+  -->
+  <NamerFactionTradersGuild.rulePack.rulesStrings>
+    <li>r_name-&gt;[tradeAdj] [tradeNoun]</li>
+    <li>tradeAdj-&gt;milik pedagang</li>
+    <li>tradeAdj-&gt;orbital</li>
+    <li>tradeAdj-&gt;berdagang</li>
+    <li>tradeAdj-&gt;pengatur jarak</li>
+    <li>tradeAdj-&gt;ruang angkasa</li>
+    <li>tradeAdj-&gt;kosmik</li>
+    <li>tradeAdj-&gt;penerbangan angkasa</li>
+    <li>tradeAdj-&gt;lahir kosong</li>
+    <li>tradeAdj-&gt;ekso</li>
+    <li>tradeNoun-&gt;serikat</li>
+    <li>tradeNoun-&gt;konsorsium</li>
+    <li>tradeNoun-&gt;sindikat</li>
+    <li>tradeNoun-&gt;persekutuan</li>
+    <li>tradeNoun-&gt;kartel</li>
+    <li>tradeNoun-&gt;koalisi</li>
+    <li>tradeNoun-&gt;federasi</li>
+    <li>tradeNoun-&gt;konglomerat</li>
+    <li>tradeNoun-&gt;perusahaan</li>
+    <li>tradeNoun-&gt;perusahaan</li>
+    <li>tradeNoun-&gt;jaringan</li>
+    <li>tradeNoun-&gt;menukarkan</li>
+    <li>tradeNoun-&gt;pasar</li>
+    <li>tradeNoun-&gt;emporium</li>
+    <li>tradeNoun-&gt;perhubungan</li>
+  </NamerFactionTradersGuild.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name->[platAdj] [platform]</li>
+    <li>platAdj->cahaya bintang</li>
+    <li>platAdj->cahaya matahari</li>
+    <li>platAdj->nebula</li>
+    <li>platAdj->debu bintang</li>
+    <li>platAdj->orion</li>
+    <li>platAdj->horison</li>
+    <li>platAdj->galaksi</li>
+    <li>platAdj->kosmos</li>
+    <li>platAdj->ruang kosong</li>
+    <li>platAdj->asteroid</li>
+    <li>platAdj->komet</li>
+    <li>platAdj->gerhana</li>
+    <li>platAdj->quasar</li>
+    <li>platAdj->pulsar</li>
+    <li>platAdj->meteor</li>
+    <li>platAdj->puncak</li>
+    <li>platAdj->bulan</li>
+    <li>platAdj->tenaga surya</li>
+    <li>platAdj->surgawi</li>
+    <li>platAdj->cahaya bulan</li>
+    <li>platAdj->sinar matahari</li>
+    <li>platAdj->bintang</li>
+    <li>platAdj->kosmik</li>
+    <li>platAdj->astral</li>
+    <li>platAdj->aurora</li>
+    <li>platAdj->orang termasyhur</li>
+    <li>platAdj->korona</li>
+    <li>platform->platform</li>
+    <li>platform->stasiun</li>
+    <li>platform->pusat</li>
+    <li>platform->stasiun</li>
+    <li>platform->basis</li>
+    <li>platform->dermaga</li>
+    <li>platform->cincin</li>
+  -->
+  <NamerSettlementTradersGuild.rulePack.rulesStrings>
+    <li>r_name-&gt;[platAdj] [platform]</li>
+    <li>platAdj-&gt;cahaya bintang</li>
+    <li>platAdj-&gt;cahaya matahari</li>
+    <li>platAdj-&gt;nebula</li>
+    <li>platAdj-&gt;debu bintang</li>
+    <li>platAdj-&gt;orion</li>
+    <li>platAdj-&gt;horison</li>
+    <li>platAdj-&gt;galaksi</li>
+    <li>platAdj-&gt;kosmos</li>
+    <li>platAdj-&gt;ruang kosong</li>
+    <li>platAdj-&gt;asteroid</li>
+    <li>platAdj-&gt;komet</li>
+    <li>platAdj-&gt;gerhana</li>
+    <li>platAdj-&gt;quasar</li>
+    <li>platAdj-&gt;pulsar</li>
+    <li>platAdj-&gt;meteor</li>
+    <li>platAdj-&gt;puncak</li>
+    <li>platAdj-&gt;bulan</li>
+    <li>platAdj-&gt;tenaga surya</li>
+    <li>platAdj-&gt;surgawi</li>
+    <li>platAdj-&gt;cahaya bulan</li>
+    <li>platAdj-&gt;sinar matahari</li>
+    <li>platAdj-&gt;bintang</li>
+    <li>platAdj-&gt;kosmik</li>
+    <li>platAdj-&gt;astral</li>
+    <li>platAdj-&gt;aurora</li>
+    <li>platAdj-&gt;orang termasyhur</li>
+    <li>platAdj-&gt;korona</li>
+    <li>platform-&gt;platform</li>
+    <li>platform-&gt;stasiun</li>
+    <li>platform-&gt;pusat</li>
+    <li>platform-&gt;stasiun</li>
+    <li>platform-&gt;basis</li>
+    <li>platform-&gt;dermaga</li>
+    <li>platform-&gt;cincin</li>
+  </NamerSettlementTradersGuild.rulePack.rulesStrings>
+</LanguageData>

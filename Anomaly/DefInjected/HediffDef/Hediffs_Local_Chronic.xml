@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: organ decay -->
+  <OrganDecayCreepjoiner.label>pembusukan organ</OrganDecayCreepjoiner.label>
+  <!-- EN: An untreatable degenerative disease affecting a single organ. The cause may be bacterial or viral. The illness seems to strike randomly from an unknown natural reservoir; it is not directly contagious between people.\n\nThis organ will slowly lose function before dying completely. Replace it with a bionic or natural organ. -->
+  <OrganDecayCreepjoiner.description>Penyakit degeneratif tak terobati yang mempengaruhi satu organ. Penyebabnya mungkin bakteri atau virus. Penyakit ini tampaknya menyerang secara acak dari reservoir alami tak dikenal; tidak langsung menular antar orang.\n\nOrgan ini akan perlahan kehilangan fungsi sebelum mati total. Gantikan dengan organ bionik atau alami.</OrganDecayCreepjoiner.description>
+  <!-- EN: {PAWN_labelShort}'s {1} was destroyed by organ decay. -->
+  <OrganDecayCreepjoiner.comps.HediffComp_DestroyOrgan.messageText>{1} {PAWN_labelShort} hancur oleh pembusukan organ.</OrganDecayCreepjoiner.comps.HediffComp_DestroyOrgan.messageText>
+  <!-- EN: minor -->
+  <OrganDecayCreepjoiner.stages.minor.label>minor</OrganDecayCreepjoiner.stages.minor.label>
+  <!-- EN: moderate -->
+  <OrganDecayCreepjoiner.stages.moderate.label>sedang</OrganDecayCreepjoiner.stages.moderate.label>
+  <!-- EN: severe -->
+  <OrganDecayCreepjoiner.stages.severe.label>parah</OrganDecayCreepjoiner.stages.severe.label>
+  <!-- EN: extreme -->
+  <OrganDecayCreepjoiner.stages.extreme.label>ekstrem</OrganDecayCreepjoiner.stages.extreme.label>
+  <!-- EN: organ decay -->
+  <OrganDecayUndiagnosedCreepjoiner.label>pembusukan organ</OrganDecayUndiagnosedCreepjoiner.label>
+  <!-- EN: This person is showing early signs of a severe condition which will cause their organs to rapidly deteriorate. They will begin to display symptoms within a matter of days. -->
+  <OrganDecayUndiagnosedCreepjoiner.description>Orang ini menunjukkan tanda-tanda awal kondisi parah yang akan menyebabkan organnya membusuk dengan cepat. Ia akan mulai menunjukkan gejala dalam beberapa hari.</OrganDecayUndiagnosedCreepjoiner.description>
+  <!-- EN: {PAWN_nameDef} is showing early signs of a severe condition which will cause their organs to rapidly deteriorate. {SURGEON_nameDef} can't yet tell exactly what is causing this, but {PAWN_nameDef} will become very ill within the next few days. -->
+  <OrganDecayUndiagnosedCreepjoiner.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>{PAWN_nameDef} menunjukkan tanda-tanda awal kondisi parah yang akan menyebabkan organnya membusuk dengan cepat. {SURGEON_nameDef} belum bisa memastikan persis apa penyebabnya, tetapi {PAWN_nameDef} akan menjadi sangat sakit dalam beberapa hari ke depan.</OrganDecayUndiagnosedCreepjoiner.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>
+  <!-- EN: {PAWN_nameDef} can no longer hide {PAWN_possessive} crippling condition. {PAWN_possessive} body is riddled with rotting organs - {PAWN_pronoun} is little more than a walking corpse. {PAWN_nameDef} has organ decay affecting the following body parts:\n\n{ORGANS}\n\nReplace the organs soon to keep {PAWN_nameDef} healthy. You can use bionic organs or natural ones taken from donors. -->
+  <OrganDecayUndiagnosedCreepjoiner.comps.HediffComp_ReplaceHediff.letterDesc>{PAWN_nameDef} tidak lagi bisa menyembunyikan kondisi melumpuhkan {PAWN_possessive}. Tubuh {PAWN_possessive} dipenuhi organ busuk - {PAWN_pronoun} sedikit lebih dari mayat berjalan. {PAWN_nameDef} menderita pembusukan organ yang mempengaruhi bagian tubuh berikut:\n\n{ORGANS}\n\nSegera ganti organ untuk menjaga {PAWN_nameDef} sehat. Anda dapat menggunakan organ bionik atau organ alami dari donor.</OrganDecayUndiagnosedCreepjoiner.comps.HediffComp_ReplaceHediff.letterDesc>
+  <!-- EN: Organ decay: {PAWN_nameDef} -->
+  <OrganDecayUndiagnosedCreepjoiner.comps.HediffComp_ReplaceHediff.letterLabel>Pembusukan organ: {PAWN_nameDef}</OrganDecayUndiagnosedCreepjoiner.comps.HediffComp_ReplaceHediff.letterLabel>
+  <!-- EN: diagnosed -->
+  <OrganDecayUndiagnosedCreepjoiner.stages.diagnosed.label>terdiagnosis</OrganDecayUndiagnosedCreepjoiner.stages.diagnosed.label>
+  <!-- EN: organ decay -->
+  <OrganDecayUndiagnosedDuplicaton.label>pembusukan organ</OrganDecayUndiagnosedDuplicaton.label>
+  <!-- EN: This person is showing early signs of a severe condition which will cause their organs to rapidly deteriorate. They will begin to display symptoms within a matter of days. -->
+  <OrganDecayUndiagnosedDuplicaton.description>Orang ini menunjukkan tanda-tanda awal kondisi parah yang akan menyebabkan organnya membusuk dengan cepat. Ia akan mulai menunjukkan gejala dalam beberapa hari.</OrganDecayUndiagnosedDuplicaton.description>
+  <!-- EN: {PAWN_nameDef} is showing early signs of a severe condition which will cause their organs to rapidly deteriorate. {SURGEON_nameDef} can't yet tell exactly what is causing this, but {PAWN_nameDef} will become very ill within the next few days. -->
+  <OrganDecayUndiagnosedDuplicaton.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>{PAWN_nameDef} menunjukkan tanda-tanda awal kondisi parah yang akan menyebabkan organnya membusuk dengan cepat. {SURGEON_nameDef} belum bisa memastikan persis apa penyebabnya, tetapi {PAWN_nameDef} akan menjadi sangat sakit dalam beberapa hari ke depan.</OrganDecayUndiagnosedDuplicaton.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>
+  <!-- EN: {PAWN_nameDef} can no longer hide {PAWN_possessive} crippling condition. The duplication process has left {PAWN_possessive} body riddled with rotting organs. {PAWN_nameDef} has organ decay affecting the following body parts:\n\n{ORGANS}\n\nReplace the organs soon to keep {PAWN_nameDef} healthy. You can use bionic organs or natural ones taken from donors. -->
+  <OrganDecayUndiagnosedDuplicaton.comps.HediffComp_ReplaceHediff.letterDesc>{PAWN_nameDef} tidak lagi bisa menyembunyikan kondisi melumpuhkan {PAWN_possessive}. Proses duplikasi telah membuat tubuh {PAWN_possessive} dipenuhi organ busuk. {PAWN_nameDef} menderita pembusukan organ yang mempengaruhi bagian tubuh berikut:\n\n{ORGANS}\n\nSegera ganti organ untuk menjaga {PAWN_nameDef} sehat. Anda dapat menggunakan organ bionik atau organ alami dari donor.</OrganDecayUndiagnosedDuplicaton.comps.HediffComp_ReplaceHediff.letterDesc>
+  <!-- EN: Organ decay: {PAWN_nameDef} -->
+  <OrganDecayUndiagnosedDuplicaton.comps.HediffComp_ReplaceHediff.letterLabel>Pembusukan organ: {PAWN_nameDef}</OrganDecayUndiagnosedDuplicaton.comps.HediffComp_ReplaceHediff.letterLabel>
+  <!-- EN: diagnosed -->
+  <OrganDecayUndiagnosedDuplicaton.stages.diagnosed.label>terdiagnosis</OrganDecayUndiagnosedDuplicaton.stages.diagnosed.label>
+</LanguageData>

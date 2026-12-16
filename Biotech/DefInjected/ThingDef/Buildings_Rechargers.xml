@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: mech recharger -->
+  <BasicRecharger.label>pengisi ulang mek</BasicRecharger.label>
+  <!-- EN: Lightweight mechanoids can recharge here. During recharge, this recharger produces toxic wastepacks and stores them internally. Haulers must remove the wastepacks from time to time. -->
+  <BasicRecharger.description>Mekanoid ringan dapat mengisi ulang daya di sini. Saat mengisi ulang, alat ini menghasilkan paket limbah beracun dan menyimpannya di dalam. Pengangkut harus membuang paket limbah itu dari waktu ke waktu.</BasicRecharger.description>
+  <!-- EN: large mech recharger -->
+  <StandardRecharger.label>pengisi ulang mek besar</StandardRecharger.label>
+  <!-- EN: Medium, heavy, and ultraheavy mechanoids can recharge here. During recharge, this recharger produces toxic wastepacks and stores them internally. Haulers must remove the wastepacks from time to time. -->
+  <StandardRecharger.description>Mekanoid menengah, berat, dan ultra berat dapat mengisi ulang daya di sini. Saat mengisi ulang, alat ini menghasilkan paket limbah beracun dan menyimpannya di dalam. Pengangkut harus membuang paket limbah itu dari waktu ke waktu.</StandardRecharger.description>
+</LanguageData>

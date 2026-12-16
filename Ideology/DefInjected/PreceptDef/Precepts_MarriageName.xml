@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: always man's -->
+  <MarriageName_AlwaysMans.label>selalu nama laki-laki</MarriageName_AlwaysMans.label>
+  <!-- EN: Couples must share the man's name. -->
+  <MarriageName_AlwaysMans.description>Pasangan harus berbagi nama laki-laki.</MarriageName_AlwaysMans.description>
+  <!-- EN: always woman's -->
+  <MarriageName_AlwaysWomans.label>selalu nama perempuan</MarriageName_AlwaysWomans.label>
+  <!-- EN: Couples must share the woman's name. -->
+  <MarriageName_AlwaysWomans.description>Pasangan harus berbagi nama perempuan.</MarriageName_AlwaysWomans.description>
+  <!-- EN: keep names -->
+  <MarriageName_KeepNames.label>pertahankan nama</MarriageName_KeepNames.label>
+  <!-- EN: Both partners keep their names upon marriage. -->
+  <MarriageName_KeepNames.description>Kedua pasangan mempertahankan nama mereka saat menikah.</MarriageName_KeepNames.description>
+  <!-- EN: random -->
+  <MarriageName_Random.label>acak</MarriageName_Random.label>
+  <!-- EN: Couples randomly choose whether to share a name, and which name to share. -->
+  <MarriageName_Random.description>Pasangan secara acak memilih apakah berbagi nama, dan nama mana yang dibagikan.</MarriageName_Random.description>
+  <!-- EN: usually woman's -->
+  <MarriageName_UsuallyWomans.label>biasanya nama perempuan</MarriageName_UsuallyWomans.label>
+  <!-- EN: Most couples share the woman's name. -->
+  <MarriageName_UsuallyWomans.description>Kebanyakan pasangan berbagi nama perempuan.</MarriageName_UsuallyWomans.description>
+</LanguageData>

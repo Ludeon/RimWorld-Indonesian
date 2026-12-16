@@ -1,0 +1,852 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Affair.stages.0.label>perselingkuhan</Affair.stages.0.label>
+  <AmbrosiaHigh.stages.0.description>Ambrosia membuatku merasa lebih rileks sekaligus berenergi.</AmbrosiaHigh.stages.0.description>
+  <AmbrosiaHigh.stages.0.label>kehangatan ambrosia</AmbrosiaHigh.stages.0.label>
+  <AmbrosiaWithdrawal.stages.1.description>Aku selalu merasa berat dan kedinginan. Tak pernah kusangka aku akan begitu menginginkan sepotong buah.</AmbrosiaWithdrawal.stages.1.description>
+  <AmbrosiaWithdrawal.stages.1.label>putus zat ambrosia</AmbrosiaWithdrawal.stages.1.label>
+  <AnestheticHigh.stages.1.description>Rasanya tubuhku berat... tapi rileks sekali...</AnestheticHigh.stages.1.description>
+  <AnestheticHigh.stages.1.label>linglung akibat anestesi</AnestheticHigh.stages.1.label>
+  <ApparelDamaged.stages.1.description>Hal ini sepertinya akan berantakan. Tidak bisakah aku memakai sesuatu yang bukan miliknya di tumpukan sampah?</ApparelDamaged.stages.1.description>
+  <ApparelDamaged.stages.1.label>pakaian compang-camping</ApparelDamaged.stages.1.label>
+  <ArtifactMoodBoost.stages.0.description>Perasaanku aneh, tetapi juga sangat rileks.</ArtifactMoodBoost.stages.0.description>
+  <ArtifactMoodBoost.stages.0.label>perasaan aneh</ArtifactMoodBoost.stages.0.label>
+  <Ascetic.stages.10.description>Saya tidak suka memiliki kamar tidur yang mengesankan.</Ascetic.stages.10.description>
+  <Ascetic.stages.10.label>petapa memiliki kamar tidur yang mengesankan</Ascetic.stages.10.label>
+  <Ascetic.stages.11.description>Saya tidak suka memiliki kamar tidur yang mengesankan.</Ascetic.stages.11.description>
+  <Ascetic.stages.11.label>petapa memiliki kamar tidur yang mengesankan</Ascetic.stages.11.label>
+  <Ascetic.stages.6.description>Saya tidak suka memiliki kamar tidur yang mengesankan.</Ascetic.stages.6.description>
+  <Ascetic.stages.6.label>petapa memiliki kamar tidur yang mengesankan</Ascetic.stages.6.label>
+  <Ascetic.stages.7.description>Saya tidak suka memiliki kamar tidur yang mengesankan.</Ascetic.stages.7.description>
+  <Ascetic.stages.7.label>petapa memiliki kamar tidur yang mengesankan</Ascetic.stages.7.label>
+  <Ascetic.stages.8.description>Saya tidak suka memiliki kamar tidur yang mengesankan.</Ascetic.stages.8.description>
+  <Ascetic.stages.8.label>petapa memiliki kamar tidur yang mengesankan</Ascetic.stages.8.label>
+  <Ascetic.stages.9.description>Saya tidak suka memiliki kamar tidur yang mengesankan.</Ascetic.stages.9.description>
+  <Ascetic.stages.9.label>petapa memiliki kamar tidur yang mengesankan</Ascetic.stages.9.label>
+  <AteInImpressiveDiningRoom.stages.3.description>Aku makan di ruang makan yang lumayan.</AteInImpressiveDiningRoom.stages.3.description>
+  <AteInImpressiveDiningRoom.stages.3.label>ruang makan lumayan</AteInImpressiveDiningRoom.stages.3.label>
+  <AteInImpressiveDiningRoom.stages.4.description>Aku makan di ruang makan yang agak mengesankan.</AteInImpressiveDiningRoom.stages.4.description>
+  <AteInImpressiveDiningRoom.stages.4.label>ruang makan agak mengesankan</AteInImpressiveDiningRoom.stages.4.label>
+  <AteInImpressiveDiningRoom.stages.5.description>Aku makan di ruang makan yang mengesankan.</AteInImpressiveDiningRoom.stages.5.description>
+  <AteInImpressiveDiningRoom.stages.5.label>ruang makan cukup mengesankan</AteInImpressiveDiningRoom.stages.5.label>
+  <AteInImpressiveDiningRoom.stages.6.description>Aku makan di ruang makan yang sangat mengesankan.</AteInImpressiveDiningRoom.stages.6.description>
+  <AteInImpressiveDiningRoom.stages.6.label>ruang makan sangat mengesankan</AteInImpressiveDiningRoom.stages.6.label>
+  <AteInImpressiveDiningRoom.stages.7.description>Aku makan di ruang makan yang luar biasa mengesankan. Aku bisa tinggal di sana selamanya.</AteInImpressiveDiningRoom.stages.7.description>
+  <AteInImpressiveDiningRoom.stages.7.label>ruang makan luar biasa mengesankan</AteInImpressiveDiningRoom.stages.7.label>
+  <AteInImpressiveDiningRoom.stages.8.description>Aku makan di ruang makan yang tak terbayangkan mengesankannya. Aku bisa tinggal di sana selamanya.</AteInImpressiveDiningRoom.stages.8.description>
+  <AteInImpressiveDiningRoom.stages.8.label>ruang makan tak terbayangkan mengesankan</AteInImpressiveDiningRoom.stages.8.label>
+  <AteInImpressiveDiningRoom.stages.9.description>Aku makan di ruang makan yang menakjubkan. Aku bisa tinggal di sana selamanya.</AteInImpressiveDiningRoom.stages.9.description>
+  <AteInImpressiveDiningRoom.stages.9.label>ruang makan menakjubkan</AteInImpressiveDiningRoom.stages.9.label>
+  <AteNutrientPasteMeal.stages.0.description>Aku terpaksa makan hidangan hambar yang menjijikkan. Aku tahu makanan itu membuatku tetap hidup, tetapi tak seorang pun mau menelan bubur seperti itu.</AteNutrientPasteMeal.stages.0.description>
+  <AteNutrientPasteMeal.stages.0.label>memakan hidangan pasta nutrien</AteNutrientPasteMeal.stages.0.label>
+  <AteWithoutTable.stages.0.description>Saya harus makan makanan dari tanah. Tidak bisakah kita mendapatkan meja di sekitar sini?</AteWithoutTable.stages.0.description>
+  <AteWithoutTable.stages.0.label>makan tanpa meja</AteWithoutTable.stages.0.label>
+  <BondedAnimalMaster.stages.1.description>Bersama hewan-hewan terikatku membuatku merasa lebih baik.</BondedAnimalMaster.stages.1.description>
+  <Chitchat.stages.0.label>mengobrol</Chitchat.stages.0.label>
+  <ColonistLost.stages.0.description>Kita baru saja kehilangan seseorang dari koloni kita dengan cara yang tragis.</ColonistLost.stages.0.description>
+  <ColonistLost.stages.0.label>colonist hilang</ColonistLost.stages.0.label>
+  <DeadMansApparel.stages.2.description>Aku memakai tiga potong pakaian yang dipakai saat seseorang meninggal. Itu membuatku merinding dan terasa kotor.</DeadMansApparel.stages.2.description>
+  <DeadMansApparel.stages.2.label>tercemar {0} (+2)</DeadMansApparel.stages.2.label>
+  <DeadMansApparel.stages.3.description>Aku memakai empat potong pakaian atau lebih yang dipakai saat seseorang meninggal. Itu membuatku merinding dan terasa kotor.</DeadMansApparel.stages.3.description>
+  <DeadMansApparel.stages.3.label>tercemar {0} dan seterusnya</DeadMansApparel.stages.3.label>
+  <DebugBad.stages.0.description>Pemikiran uji untuk debugging.</DebugBad.stages.0.description>
+  <DebugBad.stages.0.label>pemikiran debug buruk</DebugBad.stages.0.label>
+  <DebugGood.stages.0.description>Pemikiran uji untuk debugging.</DebugGood.stages.0.description>
+  <DebugGood.stages.0.label>pemikiran debug baik</DebugGood.stages.0.label>
+  <EnvironmentDark.stages.0.description>Aku sudah berada dalam kegelapan cukup lama. Aku tidak menyukainya.</EnvironmentDark.stages.0.description>
+  <EnvironmentDark.stages.0.label>kegelapan</EnvironmentDark.stages.0.label>
+  <FlakeHigh.stages.0.description>Nikmat sekali, nikmat sekali.</FlakeHigh.stages.0.description>
+  <FlakeHigh.stages.0.label>mabuk flake</FlakeHigh.stages.0.label>
+  <Inebriated.stages.0.description>Saya merasa sedikit lebih santai setelah meminum minuman itu. Bagus.</Inebriated.stages.0.description>
+  <Inebriated.stages.0.label>kehangatan alkohol</Inebriated.stages.0.label>
+  <Inebriated.stages.1.description>Saya sudah mulai miring! Lumayan asik.</Inebriated.stages.1.description>
+  <Inebriated.stages.1.label>sedikit mabuk</Inebriated.stages.1.label>
+  <Inebriated.stages.2.description>Saya merasa tidak terhambat dan tidak takut! Ini saat yang sangat mantap!</Inebriated.stages.2.description>
+  <Inebriated.stages.2.label>mabuk</Inebriated.stages.2.label>
+  <Inebriated.stages.3.description>Wooo! Apa yang terjadi?</Inebriated.stages.3.description>
+  <Inebriated.stages.3.label>teler</Inebriated.stages.3.label>
+  <InsultedMood.stages.0.description>Saya telah dihina secara langsung! Orang yang mengerikan!</InsultedMood.stages.0.description>
+  <KnowGuestExecuted.stages.0.description>Seorang tahanan atau tamu dieksekusi. Itu dibenarkan, tapi tetap saja menyedihkan.</KnowGuestExecuted.stages.0.description>
+  <KnowGuestExecuted.stages.0.label>eksekusi yang dibenarkan</KnowGuestExecuted.stages.0.label>
+  <KnowGuestExecuted.stages.1.description>Seorang tahanan atau tamu disuntik mati. Itu manusiawi, tapi tetap saja menyedihkan.</KnowGuestExecuted.stages.1.description>
+  <KnowGuestExecuted.stages.1.label>seseorang disuntik mati</KnowGuestExecuted.stages.1.label>
+  <KnowGuestExecuted.stages.2.description>Seorang tahanan atau tamu dibunuh dalam darah dingin. Tampaknya agak jahat.</KnowGuestExecuted.stages.2.description>
+  <KnowGuestExecuted.stages.2.label>seseorang dieksekusi</KnowGuestExecuted.stages.2.label>
+  <KnowGuestExecuted.stages.3.description>A prisoner or guest died because the colony took body parts from him. It's horrible.</KnowGuestExecuted.stages.3.description>
+  <KnowGuestExecuted.stages.3.label>seseorang terbunuh organnya</KnowGuestExecuted.stages.3.label>
+  <KnowGuestExecuted.stages.4.description>Seorang penghuni meninggal di ripscanner kami. Otak mereka dibakar untuk memberi makan mesin. Ini mengerikan.</KnowGuestExecuted.stages.4.description>
+  <KnowGuestExecuted.stages.4.label>seseorang telah di-ripscan</KnowGuestExecuted.stages.4.label>
+  <MasochistPain.stages.0.description>Aduh... Heh heh heh... Aku bisa terbiasa dengan ini!</MasochistPain.stages.0.description>
+  <MasochistPain.stages.0.label>masokis dalam kesakitan ringan</MasochistPain.stages.0.label>
+  <MasochistPain.stages.1.description>Ughhh... Sakit, tapi aku menyukainya! Teruskan datang!</MasochistPain.stages.1.description>
+  <MasochistPain.stages.1.label>masokis dalam kesakitan yang serius</MasochistPain.stages.1.label>
+  <MasochistPain.stages.2.description>Aduh... Sepertinya ada yang rusak... Tapi sungguh perasaan yang luar biasa!</MasochistPain.stages.2.description>
+  <MasochistPain.stages.2.label>masokis dalam kesakitan yang hebat</MasochistPain.stages.2.label>
+  <MasochistPain.stages.3.description>Ahhh... Apa aku di surga?</MasochistPain.stages.3.description>
+  <MasochistPain.stages.3.label>masokis dalam rasa sakit yang menghancurkan pikiran</MasochistPain.stages.3.label>
+  <MoodOffsetDepressive.stages.0.description>Penalti alami dari sifat 'depresif'.</MoodOffsetDepressive.stages.0.description>
+  <MoodOffsetDepressive.stages.0.label>depresif</MoodOffsetDepressive.stages.0.label>
+  <MoodOffsetOptimist.stages.0.description>Bonus alami dari sifat 'optimis'.</MoodOffsetOptimist.stages.0.description>
+  <MoodOffsetOptimist.stages.0.label>optimis</MoodOffsetOptimist.stages.0.label>
+  <MoodOffsetPessimist.stages.0.description>Penalti alami dari sifat 'pesimis'.</MoodOffsetPessimist.stages.0.description>
+  <MoodOffsetPessimist.stages.0.label>pesimis</MoodOffsetPessimist.stages.0.label>
+  <MoodOffsetSanguine.stages.0.description>Bonus alami dari sifat 'riang'.</MoodOffsetSanguine.stages.0.description>
+  <MoodOffsetSanguine.stages.0.label>riang</MoodOffsetSanguine.stages.0.label>
+  <MoodOffsetTorturedArtist.stages.0.description>Penalti alami dari sifat 'seniman tersiksa'.</MoodOffsetTorturedArtist.stages.0.description>
+  <MoodOffsetTorturedArtist.stages.0.label>seniman tersiksa</MoodOffsetTorturedArtist.stages.0.label>
+  <NeedFood.stages.0.description>Aku sangat lapar.</NeedFood.stages.0.description>
+  <NeedFood.stages.0.label>lapar</NeedFood.stages.0.label>
+  <NeedFood.stages.1.description>Rasa lapar ini sulit untuk diabaikan.</NeedFood.stages.1.description>
+  <NeedFood.stages.1.label>sangat kelaparan</NeedFood.stages.1.label>
+  <NeedFood.stages.2.description>Sudah lama sekali aku tidak makan. Aku semua kabur dan sulit untuk fokus. Tubuhku mulai melemah.</NeedFood.stages.2.description>
+  <NeedFood.stages.2.label>kurang gizi</NeedFood.stages.2.label>
+  <NeedFood.stages.3.description>Aku bisa merasakan tubuhku melemah. Perutku sakit tidak seperti sebelumnya.</NeedFood.stages.3.description>
+  <NeedFood.stages.3.label>sangat kurang gizi</NeedFood.stages.3.label>
+  <NeedFood.stages.4.description>Saya hampir tidak bisa memikirkan apa pun selain makanan. Kulitku meregang sampai ke tulang-tulangku. Apakah saya akan mati?</NeedFood.stages.4.description>
+  <NeedFood.stages.4.label>kelaparan</NeedFood.stages.4.label>
+  <NeedFood.stages.5.description>Saya hampir tidak bisa bergerak atau memikirkan apa pun selain makanan. Perutku sakit tidak seperti sebelumnya. Aku merasa seperti aku akan pingsan.</NeedFood.stages.5.description>
+  <NeedFood.stages.5.label>kelaparan lanjut</NeedFood.stages.5.label>
+  <NeedFood.stages.6.description>Makanan... makanan... apa saja... kumohon...</NeedFood.stages.6.description>
+  <NeedFood.stages.6.label>kelaparan ekstrem</NeedFood.stages.6.label>
+  <Nuzzled.stages.1.description>Itu sangat lucu, suportif, dan penuh kasih sayang... Saya merasa puas dan segar.</Nuzzled.stages.1.description>
+  <Nuzzled.stages.1.label>dielus</Nuzzled.stages.1.label>
+  <OpinionOfMyLover.stages.0.description>Being with my lover makes me feel this way.</OpinionOfMyLover.stages.0.description>
+  <Pain.stages.1.description>Ughhh... Kapan itu akan berakhir?</Pain.stages.1.description>
+  <Pain.stages.1.label>nyeri serius</Pain.stages.1.label>
+  <Pain.stages.2.description>Hentikan... hentikan... hentikan...</Pain.stages.2.description>
+  <Pain.stages.2.label>nyeri hebat</Pain.stages.2.label>
+  <Pain.stages.3.description>AAAAAHHH!</Pain.stages.3.description>
+  <Pain.stages.3.label>nyeri yang menghancurkan pikiran</Pain.stages.3.label>
+  <Pretty.stages.1.label>beautiful</Pretty.stages.1.label>
+  <PrisonBarracks.stages.1.description>I'm living in a dull barrack.</PrisonBarracks.stages.1.description>
+  <PrisonBarracks.stages.1.label>dull barrack</PrisonBarracks.stages.1.label>
+  <PrisonCell.stages.0.description>Sel penjaraku adalah tempat yang buruk.</PrisonCell.stages.0.description>
+  <PrisonCell.stages.0.label>sel penjara buruk</PrisonCell.stages.0.label>
+  <PrisonCell.stages.2.description>Sel penjaraku membosankan. Namun, bisa jadi lebih buruk.</PrisonCell.stages.2.description>
+  <PrisonCell.stages.2.label>sel penjara biasa</PrisonCell.stages.2.label>
+  <PrisonCell.stages.3.description>Sel penjaraku lumayan bagus.</PrisonCell.stages.3.description>
+  <PrisonCell.stages.3.label>sel penjara lumayan</PrisonCell.stages.3.label>
+  <PrisonCell.stages.4.description>Sel penjaraku sepertinya tempat yang bagus.</PrisonCell.stages.4.description>
+  <PrisonCell.stages.4.label>sel penjara agak mengesankan</PrisonCell.stages.4.label>
+  <PrisonCell.stages.5.description>Sel penjaraku mengesankan. Aku tidak percaya mereka menempatkanku di kamar seperti ini.</PrisonCell.stages.5.description>
+  <PrisonCell.stages.5.label>sel penjara mengesankan</PrisonCell.stages.5.label>
+  <PrisonCell.stages.6.description>Sel penjaraku sangat mengesankan. Aku tidak percaya mereka menempatkanku di kamar seperti ini. Aku menyukainya!</PrisonCell.stages.6.description>
+  <PrisonCell.stages.6.label>sel penjara sangat mengesankan</PrisonCell.stages.6.label>
+  <PrisonCell.stages.7.description>Sel penjaraku luar biasa mengesankan. Aku tidak percaya mereka menempatkanku di kamar seperti ini. Aku menyukainya!</PrisonCell.stages.7.description>
+  <PrisonCell.stages.7.label>sel penjara luar biasa mengesankan</PrisonCell.stages.7.label>
+  <PrisonCell.stages.8.description>Sel penjaraku luar biasa mengesankan. Ini tempat terbaik yang pernah ada!</PrisonCell.stages.8.description>
+  <PrisonCell.stages.8.label>sel penjara tak terbayangkan mengesankan</PrisonCell.stages.8.label>
+  <PrisonCell.stages.9.description>Sel penjaraku adalah tempat terbaik yang pernah dibayangkan. Aku bisa tinggal di sini selamanya.</PrisonCell.stages.9.description>
+  <PrisonCell.stages.9.label>sel penjara menakjubkan</PrisonCell.stages.9.label>
+  <ProsthophileHappy.stages.4.description>Five artificial body parts! How could an enhanced being like me ever feel sad?</ProsthophileHappy.stages.4.description>
+  <ProsthophileHappy.stages.4.label>transhumanist overjoyed</ProsthophileHappy.stages.4.label>
+  <ProsthophileHappy.stages.5.description>Saya meminta ini.</ProsthophileHappy.stages.5.description>
+  <ProsthophileHappy.stages.5.label>mesin tubuh lengkap</ProsthophileHappy.stages.5.label>
+  <PsychicDrone.stages.4.description>Jantungku berdebar kencang dan aku berkeringat. Yang bisa aku pikirkan hanyalah rasa sakit dan penderitaan dan semua musuh ini di sekitarku. mereka adalah ku mimpi buruk, ku mimpi buruk, ku mimpi buruk...</PsychicDrone.stages.4.description>
+  <PsychicDrone.stages.4.label>drone psikis ekstrem</PsychicDrone.stages.4.label>
+  <PsychiteTeaHigh.stages.0.description>Teh itu membuatku merasa sangat enak. Aku suka punya tenaga sebanyak ini!</PsychiteTeaHigh.stages.0.description>
+  <PsychiteTeaHigh.stages.0.label>teh psikite</PsychiteTeaHigh.stages.0.label>
+  <SharedBed.stages.0.description>Aku harus berbagi tempat tidur dengan seseorang yang sebenarnya tidak ingin kusharingi.</SharedBed.stages.0.description>
+  <SharedBed.stages.0.label>berbagi tempat tidur</SharedBed.stages.0.label>
+  <SleptInBarracks.stages.1.description>I had to sleep in a dull barrack. Not only that, but I also had to share it with other people.</SleptInBarracks.stages.1.description>
+  <SleptInBarracks.stages.1.label>dull barrack</SleptInBarracks.stages.1.label>
+  <SleptInBedroom.stages.0.description>Aku harus tidur di kamar yang buruk.</SleptInBedroom.stages.0.description>
+  <SleptInBedroom.stages.0.label>kamar tidur buruk</SleptInBedroom.stages.0.label>
+  <SleptInBedroom.stages.2.description>Aku tidur di kamar tidur yang biasa saja. Lebih baik daripada alternatifnya.</SleptInBedroom.stages.2.description>
+  <SleptInBedroom.stages.2.label>kamar tidur biasa</SleptInBedroom.stages.2.label>
+  <SoldMyLovedOne.stages.0.labelSocial>orang yang kucintai dijual</SoldMyLovedOne.stages.0.labelSocial>
+  <TranshumanistAppreciation.stages.2.label>transhumanist appreciation</TranshumanistAppreciation.stages.2.label>
+  <TranshumanistAppreciation.stages.3.label>transhumanist appreciation</TranshumanistAppreciation.stages.3.label>
+  <TranshumanistAppreciation.stages.4.label>transhumanist appreciation</TranshumanistAppreciation.stages.4.label>
+  <WakeUpWithdrawal.stages.1.description>Kepalaku terasa berkabut dan sulit berkonsentrasi. Aku juga sangat lelah.</WakeUpWithdrawal.stages.1.description>
+  <WakeUpWithdrawal.stages.1.label>putus zat wake-up</WakeUpWithdrawal.stages.1.label>
+  <GotMarried.stages.0.description>Aku menikah! Sangat luar biasa untuk memulai hidup baru bersama!</GotMarried.stages.0.description>
+  <GotMarried.stages.0.label>menikah dengan {0}</GotMarried.stages.0.label>
+  <AttendedWedding.stages.0.description>Luar biasa melihat dua orang berkumpul untuk membangun masa depan seperti itu.</AttendedWedding.stages.0.description>
+  <AttendedWedding.stages.0.label>menghadiri pernikahan</AttendedWedding.stages.0.label>
+  <AttendedParty.stages.0.description>Aku bersenang-senang di pesta itu.</AttendedParty.stages.0.description>
+  <AttendedParty.stages.0.label>menghadiri pesta</AttendedParty.stages.0.label>
+  <AttendedConcert.stages.0.description>Aku menikmati mendengarkan pertunjukan itu.</AttendedConcert.stages.0.description>
+  <AttendedConcert.stages.0.label>menghadiri konser</AttendedConcert.stages.0.label>
+  <HeldConcert.stages.0.description>Mereka mencintaiku. Mereka benar-benar mencintaiku.</HeldConcert.stages.0.description>
+  <HeldConcert.stages.0.label>menyelenggarakan konser</HeldConcert.stages.0.label>
+  <TerribleSpeech.stages.0.description>Pidato itu sangat buruk. Itu membuatku menyadari seberapa sedikit harapan yang benar-benar kita miliki.</TerribleSpeech.stages.0.description>
+  <TerribleSpeech.stages.0.label>pidato buruk</TerribleSpeech.stages.0.label>
+  <UninspiringSpeech.stages.0.description>Pidato itu lebih canggung daripada menginspirasi. Jika itu siapa yang kita dengarkan, aku khawatir.</UninspiringSpeech.stages.0.description>
+  <UninspiringSpeech.stages.0.label>pidato tidak menginspirasi</UninspiringSpeech.stages.0.label>
+  <EncouragingSpeech.stages.0.description>Pidato itu membuatku merasa kita memiliki jalur yang kuat ke depan.</EncouragingSpeech.stages.0.description>
+  <EncouragingSpeech.stages.0.label>pidato mendorong</EncouragingSpeech.stages.0.label>
+  <InspirationalSpeech.stages.0.description>Pidato itu sangat menyentuh secara emosional dan intelektual. Aku dipenuhi dengan tujuan.</InspirationalSpeech.stages.0.description>
+  <InspirationalSpeech.stages.0.label>pidato inspirasional</InspirationalSpeech.stages.0.label>
+  <AteLavishMeal.stages.0.description>Makanan mewah itu luar biasa. Itu memuji tubuh dan jiwaku.</AteLavishMeal.stages.0.description>
+  <AteLavishMeal.stages.0.label>makan makanan mewah</AteLavishMeal.stages.0.label>
+  <AteFineMeal.stages.0.description>Aku makan makanan lezat yang sangat enak. Nyam!</AteFineMeal.stages.0.description>
+  <AteFineMeal.stages.0.label>makan makanan lezat</AteFineMeal.stages.0.label>
+  <AteRawFood.stages.0.description>Saya harus makan makanan mentah. Kita harus memasak jenis makanan itu sebelum makannya. Kita bukan hewan.</AteRawFood.stages.0.description>
+  <AteRawFood.stages.0.label>makan makanan mentah</AteRawFood.stages.0.label>
+  <AteKibble.stages.0.description>Saya harus makan pakan hewan kibble. Seperti saya tidak dapat menjadi manusia lagi.</AteKibble.stages.0.description>
+  <AteKibble.stages.0.label>makan kibble</AteKibble.stages.0.label>
+  <AteCorpse.stages.0.description>Saya harus makan daging makhluk mati tanpa memotong atau memasaknya.</AteCorpse.stages.0.description>
+  <AteCorpse.stages.0.label>makan mayat</AteCorpse.stages.0.label>
+  <AteHumanlikeMeatDirect.stages.0.description>Saya makan daging manusia lain, mentah, seperti hewan. Ini adalah alam semesta.</AteHumanlikeMeatDirect.stages.0.description>
+  <AteHumanlikeMeatDirect.stages.0.label>kanibalisme mentah</AteHumanlikeMeatDirect.stages.0.label>
+  <AteHumanlikeMeatDirectCannibal.stages.0.description>Saya makan daging manusia lain, mentah, seperti hewan. Itu sangat... segar.</AteHumanlikeMeatDirectCannibal.stages.0.description>
+  <AteHumanlikeMeatDirectCannibal.stages.0.label>kanibalisme mentah</AteHumanlikeMeatDirectCannibal.stages.0.label>
+  <AteHumanlikeMeatAsIngredient.stages.0.description>Saya makan hidangan yang terbuat dari daging manusia lain. Ini adalah hal yang mengerikan.</AteHumanlikeMeatAsIngredient.stages.0.description>
+  <AteHumanlikeMeatAsIngredient.stages.0.label>kanibalisme masak</AteHumanlikeMeatAsIngredient.stages.0.label>
+  <AteHumanlikeMeatAsIngredientCannibal.stages.0.description>Saya makan hidangan yang terbuat dari daging manusia lain. Sangat menyenangkan. Kalau saja saya punya beberapa kacang fava dan chianti yang nikmat.</AteHumanlikeMeatAsIngredientCannibal.stages.0.description>
+  <AteHumanlikeMeatAsIngredientCannibal.stages.0.label>kanibalisme masak</AteHumanlikeMeatAsIngredientCannibal.stages.0.label>
+  <AteInsectMeatDirect.stages.0.description>Saya makan daging sericoklat yang lama dan lendir. Ini mungkin hal yang paling menjerap yang pernah saya rasakan.</AteInsectMeatDirect.stages.0.description>
+  <AteInsectMeatDirect.stages.0.label>makan daging serangga</AteInsectMeatDirect.stages.0.label>
+  <AteInsectMeatAsIngredient.stages.0.description>Saya makan hidangan yang dimasak dari daging sericoklat yang lama dan lendir. Bumbu sebagian menutupi rasa, namun ada.</AteInsectMeatAsIngredient.stages.0.description>
+  <AteInsectMeatAsIngredient.stages.0.label>makan daging serangga matang</AteInsectMeatAsIngredient.stages.0.label>
+  <AteRottenFood.stages.0.description>Saya makan makanan yang mengerikan dan busuk. Itu meleleh di mulutku - namun tidak dengan cara yang baik.</AteRottenFood.stages.0.description>
+  <AteRottenFood.stages.0.label>makan makanan busuk</AteRottenFood.stages.0.label>
+  <GoJuiceWithdrawal.stages.1.description>Saya semua blur dan tidak bisa berpikir lurus. Lenganku terasa berat, saya lelah dan lapar, semuanya sakit.</GoJuiceWithdrawal.stages.1.description>
+  <GoJuiceWithdrawal.stages.1.label>penarikan go-juice</GoJuiceWithdrawal.stages.1.label>
+  <PsychiteWithdrawal.stages.1.description>Ya Allah saya lelah. Semuanya sangat lambat dan membosankan. Khususnya saya.</PsychiteWithdrawal.stages.1.description>
+  <PsychiteWithdrawal.stages.1.label>penarikan psychite</PsychiteWithdrawal.stages.1.label>
+  <SmokeleafWithdrawal.stages.1.description>Saya sangat berharap bisa merokok. Saya merasa goyah, dan perut saya memiliki sensasi cemas sepanjang waktu.</SmokeleafWithdrawal.stages.1.description>
+  <SmokeleafWithdrawal.stages.1.label>penarikan smokeleaf</SmokeleafWithdrawal.stages.1.label>
+  <Hungover.stages.0.description>Sakit kepala hampir hilang.</Hungover.stages.0.description>
+  <Hungover.stages.0.label>sedikit hangover</Hungover.stages.0.label>
+  <Hungover.stages.1.description>Kepalaku sakit dari semua liquor itu.</Hungover.stages.1.description>
+  <Hungover.stages.1.label>mabuk berat</Hungover.stages.1.label>
+  <Hungover.stages.2.description>Seperti kumpulan angsa sedang menusuk tengkukku.</Hungover.stages.2.description>
+  <Hungover.stages.2.label>mabuk pounding</Hungover.stages.2.label>
+  <AlcoholWithdrawal.stages.1.description>Merasa goyah. Semua membuatku marah. Saya terus memikirkan minuman.</AlcoholWithdrawal.stages.1.description>
+  <AlcoholWithdrawal.stages.1.label>penarikan alkohol</AlcoholWithdrawal.stages.1.label>
+  <GoJuiceHigh.stages.0.description>Saya merasa dipompa namun stabil. Saya adalah peluru dalam terbang, siap memotong Anda.</GoJuiceHigh.stages.0.description>
+  <GoJuiceHigh.stages.0.label>terjun go-juice</GoJuiceHigh.stages.0.label>
+  <YayoHigh.stages.0.description>Merasa dipompa! Ayo kita lakukan!</YayoHigh.stages.0.description>
+  <YayoHigh.stages.0.label>terjun yayo</YayoHigh.stages.0.label>
+  <SmokeleafHigh.stages.0.description>Saya, seperti, terjun, sayang.</SmokeleafHigh.stages.0.description>
+  <SmokeleafHigh.stages.0.label>terjun smokeleaf</SmokeleafHigh.stages.0.label>
+  <Expectations.stages.0.description>Saya harus dibuat sangat nyaman di sini.</Expectations.stages.0.description>
+  <Expectations.stages.0.label>harapan sangat tinggi</Expectations.stages.0.label>
+  <Expectations.stages.1.description>Tidak ada alasan saya tidak boleh memiliki hal yang saya inginkan.</Expectations.stages.1.description>
+  <Expectations.stages.1.label>harapan tinggi</Expectations.stages.1.label>
+  <Expectations.stages.2.description>Saya tidak bisa berharap untuk dirayakan sepenuhnya.</Expectations.stages.2.description>
+  <Expectations.stages.2.label>harapan sedang</Expectations.stages.2.label>
+  <Expectations.stages.3.description>Saya tidak bisa berharap kenyamanan yang hebat.</Expectations.stages.3.description>
+  <Expectations.stages.3.label>harapan rendah</Expectations.stages.3.label>
+  <Expectations.stages.4.description>Saya harus menjaga diri saya tetap kuat untuk bertahan.</Expectations.stages.4.description>
+  <Expectations.stages.4.label>harapan rendah sekali</Expectations.stages.4.label>
+  <Expectations.stages.5.description>Saya sebaiknya menegaskan diri untuk bertahan.</Expectations.stages.5.description>
+  <Expectations.stages.5.label>harapan sangat rendah</Expectations.stages.5.label>
+  <Expectations.stages.6.description>Saya di atas orang kecil dan harus dibuat bahagia setiap saat.</Expectations.stages.6.description>
+  <Expectations.stages.6.label>harapan bangsawan</Expectations.stages.6.label>
+  <Expectations.stages.7.description>Kemuliaanku... Aku hampir tidak percaya sendiri. Ketidaknyamanan sesaat berada di bawahku.</Expectations.stages.7.description>
+  <Expectations.stages.7.label>harapan kerajaan</Expectations.stages.7.label>
+  <Expectations.stages.8.description>Saya tidak boleh mengalami ketidaknyamanan yang mengganggu saya dari peran penting saya.</Expectations.stages.8.description>
+  <Expectations.stages.8.label>harapan elite</Expectations.stages.8.label>
+  <Expectations.stages.9.description>Pentingnya saya di sini tidak dipertanyakan lagi, jadi kenyamanan saya harus menjadi prioritas kritis untuk rakyat saya.</Expectations.stages.9.description>
+  <Expectations.stages.9.label>harapan tertinggi</Expectations.stages.9.label>
+  <BondedAnimalBanished.stages.0.description>Hewan kesayanganku diasingkan!</BondedAnimalBanished.stages.0.description>
+  <BondedAnimalBanished.stages.0.label>hewan kesayangan {0} diasingkan</BondedAnimalBanished.stages.0.label>
+  <ButcheredHumanlikeCorpse.stages.0.description>Aku menyembelih seseorang seperti hewan.</ButcheredHumanlikeCorpse.stages.0.description>
+  <ButcheredHumanlikeCorpse.stages.0.label>aku menyembelih humanoid</ButcheredHumanlikeCorpse.stages.0.label>
+  <ButcheredHumanlikeCorpseOpinion.stages.0.label>menyembelih mayat humanoid</ButcheredHumanlikeCorpseOpinion.stages.0.label>
+  <Catharsis.stages.0.description>Rasanya lega akhirnya bisa meluapkan perasaanku.</Catharsis.stages.0.description>
+  <Catharsis.stages.0.label>katarsis</Catharsis.stages.0.label>
+  <ColonistBanished.stages.0.description>We just banished someone. I hope they'll make it, but I'm worried.</ColonistBanished.stages.0.description>
+  <ColonistBanished.stages.0.label>kolonis diasingkan</ColonistBanished.stages.0.label>
+  <ColonistBanishedToDie.stages.0.description>Kami mengasingkan seseorang dengan cara yang hampir mustahil untuk bertahan hidup.</ColonistBanishedToDie.stages.0.description>
+  <ColonistBanishedToDie.stages.0.label>kolonis diasingkan hingga mati</ColonistBanishedToDie.stages.0.label>
+  <ColonyPrisonerEscaped.stages.0.description>Tidak bisakah kami menjaga kendali atas orang-orang kami sendiri? Rasanya apa pun bisa terjadi padaku di sini.</ColonyPrisonerEscaped.stages.0.description>
+  <ColonyPrisonerEscaped.stages.0.label>tahanan kolonis kabur</ColonyPrisonerEscaped.stages.0.label>
+  <DefeatedHostileFactionLeader.stages.0.description>Mereka memimpin upaya untuk menghancurkan kami, dan aku mengalahkan mereka!</DefeatedHostileFactionLeader.stages.0.description>
+  <DefeatedHostileFactionLeader.stages.0.label>mengalahkan pemimpin musuh {0}</DefeatedHostileFactionLeader.stages.0.label>
+  <DefeatedHostileFactionLeaderOpinion.stages.0.label>mengalahkan pemimpin musuh</DefeatedHostileFactionLeaderOpinion.stages.0.label>
+  <DefeatedInsectHive.stages.0.description>Serangga yang baik hanyalah serangga yang mati!</DefeatedInsectHive.stages.0.description>
+  <DefeatedInsectHive.stages.0.label>mengalahkan sarang serangga</DefeatedInsectHive.stages.0.label>
+  <DefeatedMechCluster.stages.0.description>Darah mengalahkan logam, dasar mesin sialan!</DefeatedMechCluster.stages.0.description>
+  <DefeatedMechCluster.stages.0.label>mengalahkan klaster mech</DefeatedMechCluster.stages.0.label>
+  <DeniedJoining.stages.0.description>Kami baru saja menolak permintaan seseorang untuk bergabung. Kuharap dia bertahan.</DeniedJoining.stages.0.description>
+  <DeniedJoining.stages.0.label>menolak bergabung</DeniedJoining.stages.0.label>
+  <FailedToRescueRelative.stages.0.description>Kami punya kesempatan menyelamatkan kerabatku, tapi gagal. Aku bisa saja menolong!</FailedToRescueRelative.stages.0.description>
+  <FailedToRescueRelative.stages.0.label>gagal menyelamatkan {0}</FailedToRescueRelative.stages.0.label>
+  <FreedFromSlavery.stages.0.description>Aku telah dibebaskan dari perbudakan. Aku sangat bersyukur!</FreedFromSlavery.stages.0.description>
+  <FreedFromSlavery.stages.0.label>dibebaskan dari perbudakan</FreedFromSlavery.stages.0.label>
+  <HarvestedOrgan_Bloodlust.stages.0.description>Mengeluarkan daging dari tubuh mereka begitu berdarah dan memuaskan.</HarvestedOrgan_Bloodlust.stages.0.description>
+  <HarvestedOrgan_Bloodlust.stages.0.label>organ dipanen (haus darah)</HarvestedOrgan_Bloodlust.stages.0.label>
+  <KilledHumanlikeBloodlust.stages.0.description>Aku membunuh seseorang! Sensasinya luar biasa!</KilledHumanlikeBloodlust.stages.0.description>
+  <KilledHumanlikeBloodlust.stages.0.label>membunuh seseorang</KilledHumanlikeBloodlust.stages.0.label>
+  <KnowBuriedInSarcophagus.stages.0.description>Koloni ini menguburkan seseorang di sarkofagus berhias. Semoga jiwanya beristirahat dengan tenang.</KnowBuriedInSarcophagus.stages.0.description>
+  <KnowBuriedInSarcophagus.stages.0.label>dikuburkan di sarkofagus</KnowBuriedInSarcophagus.stages.0.label>
+  <KnowButcheredHumanlikeCorpse.stages.0.description>Kami menyembelih seseorang seperti hewan.</KnowButcheredHumanlikeCorpse.stages.0.description>
+  <KnowButcheredHumanlikeCorpse.stages.0.label>kami menyembelih humanoid</KnowButcheredHumanlikeCorpse.stages.0.label>
+  <KnowColonistOrganHarvested.stages.0.description>Seseorang mengambil bagian tubuh dari seorang kolonis. Mengerikan, membongkar tubuh seseorang untuk diambil bagiannya saat mereka tidak punya pilihan.</KnowColonistOrganHarvested.stages.0.description>
+  <KnowColonistOrganHarvested.stages.0.label>organ kolonis dipanen</KnowColonistOrganHarvested.stages.0.label>
+  <KnowGuestOrganHarvested.stages.0.description>Koloni mengambil bagian tubuh dari tamu atau tahanan. Mengerikan, membongkar tubuh seseorang untuk diambil bagiannya saat mereka tidak punya pilihan.</KnowGuestOrganHarvested.stages.0.description>
+  <KnowGuestOrganHarvested.stages.0.label>organ seseorang dipanen</KnowGuestOrganHarvested.stages.0.label>
+  <KnowPrisonerSold.stages.0.description>Koloni ini menjual tahanan ke perbudakan. Pikiran yang mengkhawatirkan.</KnowPrisonerSold.stages.0.description>
+  <KnowPrisonerSold.stages.0.label>a prisoner was sold</KnowPrisonerSold.stages.0.label>
+  <MyOrganHarvested.stages.0.description>Koloni memanen bagian tubuhku! Mereka membongkarku seperti mesin tua!</MyOrganHarvested.stages.0.description>
+  <MyOrganHarvested.stages.0.label>organku dipanen</MyOrganHarvested.stages.0.label>
+  <NewColonyHope.stages.0.description>Aku mulai terbiasa, tapi ini masih situasi baru yang mendebarkan. Kuharap semuanya berjalan baik...</NewColonyHope.stages.0.description>
+  <NewColonyHope.stages.0.label>harapan awal</NewColonyHope.stages.0.label>
+  <NewColonyOptimism.stages.0.description>Situasinya sulit, tapi aku bersemangat mendirikan permukiman baru.</NewColonyOptimism.stages.0.description>
+  <NewColonyOptimism.stages.0.label>optimisme awal</NewColonyOptimism.stages.0.label>
+  <Nuzzled.stages.0.description>Hewan lucu menyenggol-nyenggolku.</Nuzzled.stages.0.description>
+  <Nuzzled.stages.0.label>disenggol hewan</Nuzzled.stages.0.label>
+  <ObservedLayingCorpse.stages.0.description>Aku melihat mayat tergeletak di tanah. Itu mengganggu.</ObservedLayingCorpse.stages.0.description>
+  <ObservedLayingCorpse.stages.0.label>melihat mayat</ObservedLayingCorpse.stages.0.label>
+  <ObservedLayingRottingCorpse.stages.0.description>Aku melihat mayat membusuk tergeletak di tanah. Itu menjijikkan.</ObservedLayingRottingCorpse.stages.0.description>
+  <ObservedLayingRottingCorpse.stages.0.label>melihat mayat membusuk</ObservedLayingRottingCorpse.stages.0.label>
+  <OnDuty.stages.0.description>Aku punya tugas yang harus dilakukan.</OnDuty.stages.0.description>
+  <OnDuty.stages.0.label>sedang bertugas</OnDuty.stages.0.label>
+  <PrisonerBanishedToDie.stages.0.description>Kami mengasingkan seorang tahanan dengan cara yang hampir mustahil untuk bertahan hidup.</PrisonerBanishedToDie.stages.0.description>
+  <PrisonerBanishedToDie.stages.0.label>tahanan diasingkan hingga mati</PrisonerBanishedToDie.stages.0.label>
+  <PyroUsed.stages.0.description>Panas yang membara akan membuat musuhku indah!</PyroUsed.stages.0.description>
+  <PyroUsed.stages.0.label>menggunakan senjata api</PyroUsed.stages.0.label>
+  <ReleasedHealthyPrisoner.stages.0.description>Kami membebaskan tahanan yang sehat. Rasanya menyenangkan tahu kami memperlakukan tahanan dengan baik.</ReleasedHealthyPrisoner.stages.0.description>
+  <ReleasedHealthyPrisoner.stages.0.label>tahanan dibebaskan</ReleasedHealthyPrisoner.stages.0.label>
+  <Rescued.stages.0.description>Aku diselamatkan! Aku hampir mengira ajal sudah dekat di sana. Aku sangat bersyukur.</Rescued.stages.0.description>
+  <Rescued.stages.0.label>diselamatkan</Rescued.stages.0.label>
+  <RescuedRelative.stages.0.description>Kami menyelamatkan salah satu kerabatku. Akhirnya, aku bisa bernapas lega.</RescuedRelative.stages.0.description>
+  <RescuedRelative.stages.0.label>menyelamatkan {0}</RescuedRelative.stages.0.label>
+  <SleepDisturbed.stages.0.description>Tidurku terganggu oleh orang-orang yang bergerak di sekitar. Kamar pribadi akan menyelesaikan ini.</SleepDisturbed.stages.0.description>
+  <SleepDisturbed.stages.0.label>tidur terganggu</SleepDisturbed.stages.0.label>
+  <SleptInCold.stages.0.description>Aku harus tidur dalam kedinginan. Kami benar-benar butuh pemanas.</SleptInCold.stages.0.description>
+  <SleptInCold.stages.0.label>tidur dalam kedinginan</SleptInCold.stages.0.label>
+  <SleptInHeat.stages.0.description>Aku harus tidur dalam panas yang tak tertahankan. Tidak bisakah kami punya pendingin udara?</SleptInHeat.stages.0.description>
+  <SleptInHeat.stages.0.label>tidur dalam kepanasan</SleptInHeat.stages.0.label>
+  <SleptOnGround.stages.0.description>Aku harus tidur di tanah seperti hewan.</SleptOnGround.stages.0.description>
+  <SleptOnGround.stages.0.label>tidur di tanah</SleptOnGround.stages.0.label>
+  <SleptOutside.stages.0.description>Aku harus tidur di luar tanpa perlindungan dari cuaca.</SleptOutside.stages.0.description>
+  <SleptOutside.stages.0.label>tidur di luar</SleptOutside.stages.0.label>
+  <SoakingWet.stages.0.description>Aku basah kuyup.</SoakingWet.stages.0.description>
+  <SoakingWet.stages.0.label>basah kuyup</SoakingWet.stages.0.label>
+  <TravelAnticipation.stages.0.description>Aku sudah lama menyiapkan karavan ini. Aku menantikan perjalanan yang akan datang.</TravelAnticipation.stages.0.description>
+  <TravelAnticipation.stages.0.label>ingin bepergian</TravelAnticipation.stages.0.label>
+  <TravelAnticipation.stages.1.description>Begitu banyak pemikiran dan persiapan tercurah untuk petualangan ini. Aku tidak sabar untuk berangkat!</TravelAnticipation.stages.1.description>
+  <TravelAnticipation.stages.1.label>bersemangat bepergian</TravelAnticipation.stages.1.label>
+  <WasImprisoned.stages.0.description>Koloni memenjarakanku untuk sementara, seperti hewan dalam kandang.</WasImprisoned.stages.0.description>
+  <WasImprisoned.stages.0.label>dipenjarakan</WasImprisoned.stages.0.label>
+  <WitnessedDeathAlly.stages.0.description>Aku melihat salah satu orangku mati. Mereka hidup sesaat yang lalu, lalu mati.</WitnessedDeathAlly.stages.0.description>
+  <WitnessedDeathAlly.stages.0.label>melihat kematian sekutu</WitnessedDeathAlly.stages.0.label>
+  <WitnessedDeathBloodlust.stages.0.description>Aku melihat seseorang mati! Itu sangat menegangkan!</WitnessedDeathBloodlust.stages.0.description>
+  <WitnessedDeathBloodlust.stages.0.label>melihat kematian dengan haus darah</WitnessedDeathBloodlust.stages.0.label>
+  <WitnessedDeathFamily.stages.0.description>Aku melihat anggota keluargaku mati. Darah dagingku sendiri...</WitnessedDeathFamily.stages.0.description>
+  <WitnessedDeathFamily.stages.0.label>melihat kematian anggota keluarga</WitnessedDeathFamily.stages.0.label>
+  <WitnessedDeathNonAlly.stages.0.description>Aku melihat seseorang mati. Mereka hidup sesaat yang lalu, lalu mati.</WitnessedDeathNonAlly.stages.0.description>
+  <WitnessedDeathNonAlly.stages.0.label>melihat kematian orang luar</WitnessedDeathNonAlly.stages.0.label>
+  <DrugDesireFascination.stages.0.description>Aku terpesona oleh obat-obatan. Aku ingin mencobanya lebih sering.</DrugDesireFascination.stages.0.description>
+  <DrugDesireFascination.stages.0.label>keinginan kimia</DrugDesireFascination.stages.0.label>
+  <DrugDesireFascination.stages.1.description>Aku terpesona oleh obat-obatan. Aku ingin merasakannya jauh lebih kuat.</DrugDesireFascination.stages.1.description>
+  <DrugDesireFascination.stages.1.label>rasa lapar kimia</DrugDesireFascination.stages.1.label>
+  <DrugDesireFascination.stages.2.description>Aku terpesona oleh obat-obatan. Aku ingin obatnya! Intensitas lebih!</DrugDesireFascination.stages.2.description>
+  <DrugDesireFascination.stages.2.label>kelaparan kimia</DrugDesireFascination.stages.2.label>
+  <DrugDesireFascinationSatisfied.stages.0.description>Aku terpesona oleh obat-obatan, dan aku senang memuaskan hasratku.</DrugDesireFascinationSatisfied.stages.0.description>
+  <DrugDesireFascinationSatisfied.stages.0.label>kenyamanan kimia</DrugDesireFascinationSatisfied.stages.0.label>
+  <DrugDesireFascinationSatisfied.stages.1.description>Aku terpesona oleh obat-obatan, dan aku sepenuhnya puas dengan konsumsi obatku.</DrugDesireFascinationSatisfied.stages.1.description>
+  <DrugDesireFascinationSatisfied.stages.1.label>kepuasan kimia</DrugDesireFascinationSatisfied.stages.1.label>
+  <DrugDesireInterest.stages.0.description>Aku tertarik pada obat-obatan. Aku ingin mencoba lebih banyak.</DrugDesireInterest.stages.0.description>
+  <DrugDesireInterest.stages.0.label>keinginan kimia</DrugDesireInterest.stages.0.label>
+  <DrugDesireInterest.stages.1.description>Aku tertarik pada obat-obatan. Aku ingin merasakan jauh lebih banyak.</DrugDesireInterest.stages.1.description>
+  <DrugDesireInterest.stages.1.label>rasa lapar kimia</DrugDesireInterest.stages.1.label>
+  <DrugDesireInterest.stages.2.description>Aku tertarik pada obat-obatan. Aku sangat ingin mengonsumsi obat.</DrugDesireInterest.stages.2.description>
+  <DrugDesireInterest.stages.2.label>kelaparan kimia</DrugDesireInterest.stages.2.label>
+  <DrugDesireInterestSatisfied.stages.0.description>Aku tertarik pada obat-obatan. Aku menikmati memuaskan hasratku.</DrugDesireInterestSatisfied.stages.0.description>
+  <DrugDesireInterestSatisfied.stages.0.label>kenyamanan kimia</DrugDesireInterestSatisfied.stages.0.label>
+  <DrugDesireInterestSatisfied.stages.1.description>Aku tertarik pada obat-obatan. Aku sangat puas dengan semua obat yang kudapatkan belakangan ini.</DrugDesireInterestSatisfied.stages.1.description>
+  <DrugDesireInterestSatisfied.stages.1.label>kepuasan kimia</DrugDesireInterestSatisfied.stages.1.label>
+  <NeedBeauty.stages.0.description>Tempat ini sangat mengerikan hingga tak tertahankan. Aku tidak tahan melihatnya lagi.</NeedBeauty.stages.0.description>
+  <NeedBeauty.stages.0.label>lingkungan mengerikan</NeedBeauty.stages.0.label>
+  <NeedBeauty.stages.1.description>Tempat ini benar-benar jelek. Kuharap aku tidak perlu melihatnya lagi.</NeedBeauty.stages.1.description>
+  <NeedBeauty.stages.1.label>lingkungan jelek</NeedBeauty.stages.1.label>
+  <NeedBeauty.stages.2.description>Tempat ini agak tidak enak dipandang. Kuharap aku tidak perlu melihat semua ini.</NeedBeauty.stages.2.description>
+  <NeedBeauty.stages.2.label>lingkungan tidak enak dipandang</NeedBeauty.stages.2.label>
+  <NeedBeauty.stages.3.description>Tempat ini terlihat bagus.</NeedBeauty.stages.3.description>
+  <NeedBeauty.stages.3.label>lingkungan cantik</NeedBeauty.stages.3.label>
+  <NeedBeauty.stages.4.description>Aku sangat menyukai tempat ini. Indah.</NeedBeauty.stages.4.description>
+  <NeedBeauty.stages.4.label>lingkungan indah</NeedBeauty.stages.4.label>
+  <NeedBeauty.stages.5.description>Tempat ini sangat indah. Ia mengangkat semangatku dan membuatku mencintai hidup.</NeedBeauty.stages.5.description>
+  <NeedBeauty.stages.5.label>lingkungan memesona</NeedBeauty.stages.5.label>
+  <NeedComfort.stages.0.description>Akhir-akhir ini aku agak tidak nyaman. Kita perlu sesuatu yang lembut untuk diduduki di sini.</NeedComfort.stages.0.description>
+  <NeedComfort.stages.0.label>tidak nyaman</NeedComfort.stages.0.label>
+  <NeedComfort.stages.1.description>Akhir-akhir ini aku nyaman.</NeedComfort.stages.1.description>
+  <NeedComfort.stages.1.label>nyaman</NeedComfort.stages.1.label>
+  <NeedComfort.stages.2.description>Akhir-akhir ini aku sangat nyaman.</NeedComfort.stages.2.description>
+  <NeedComfort.stages.2.label>cukup nyaman</NeedComfort.stages.2.label>
+  <NeedComfort.stages.3.description>Akhir-akhir ini aku sangat nyaman. Tempat ini begitu empuk!</NeedComfort.stages.3.description>
+  <NeedComfort.stages.3.label>sangat nyaman</NeedComfort.stages.3.label>
+  <NeedComfort.stages.4.description>Aku beristirahat di atas awan surga.</NeedComfort.stages.4.description>
+  <NeedComfort.stages.4.label>nyaman mewah</NeedComfort.stages.4.label>
+  <NeedIndoors.stages.0.description>Aku seharusnya tidak berada di luar.</NeedIndoors.stages.0.description>
+  <NeedIndoors.stages.0.label>baru di luar</NeedIndoors.stages.0.label>
+  <NeedIndoors.stages.1.description>Akhir-akhir ini aku terlalu sering di luar.</NeedIndoors.stages.1.description>
+  <NeedIndoors.stages.1.label>di luar</NeedIndoors.stages.1.label>
+  <NeedIndoors.stages.2.description>Terlalu sering berada di luar itu tidak baik untukku.</NeedIndoors.stages.2.description>
+  <NeedIndoors.stages.2.label>lama di luar</NeedIndoors.stages.2.label>
+  <NeedIndoors.stages.3.description>Akhir-akhir ini aku terlalu lama di luar. Ruang terbuka ini sangat mengganggu.</NeedIndoors.stages.3.description>
+  <NeedIndoors.stages.3.label>sangat lama di luar</NeedIndoors.stages.3.label>
+  <NeedIndoors.stages.4.description>Ruang terbuka ini membuatku gila!</NeedIndoors.stages.4.description>
+  <NeedIndoors.stages.4.label>di luar secara brutal</NeedIndoors.stages.4.label>
+  <NeedJoy.stages.0.description>Sudah lama sekali sejak aku melakukan sesuatu untuk bersenang-senang di waktu luangku.</NeedJoy.stages.0.description>
+  <NeedJoy.stages.0.label>kelaparan rekreasi</NeedJoy.stages.0.label>
+  <NeedJoy.stages.1.description>Kita perlu lebih banyak variasi kegiatan rekreasi, dan aku perlu waktu untuk menikmatinya. Tempat ini benar-benar membosankan.</NeedJoy.stages.1.description>
+  <NeedJoy.stages.1.label>kekurangan rekreasi</NeedJoy.stages.1.label>
+  <NeedJoy.stages.2.description>Kita perlu lebih banyak variasi kegiatan rekreasi, dan aku perlu waktu untuk menikmatinya.</NeedJoy.stages.2.description>
+  <NeedJoy.stages.2.label>rekreasi belum terpenuhi</NeedJoy.stages.2.label>
+  <NeedJoy.stages.3.description>Aku bersenang-senang melakukan berbagai hal yang kusukai.</NeedJoy.stages.3.description>
+  <NeedJoy.stages.3.label>rekreasi terpenuhi</NeedJoy.stages.3.label>
+  <NeedJoy.stages.4.description>Aku sangat menikmati diriku, aku menyukainya!</NeedJoy.stages.4.description>
+  <NeedJoy.stages.4.label>rekreasi sepenuhnya terpenuhi</NeedJoy.stages.4.label>
+  <NeedOutdoors.stages.0.description>Aku sudah terlalu lama di bawah tanah. Rasanya beban gunung ini menghancurkanku. Aku perlu melihat langit dan merasakan angin.</NeedOutdoors.stages.0.description>
+  <NeedOutdoors.stages.0.label>terkubur di bawah tanah</NeedOutdoors.stages.0.label>
+  <NeedOutdoors.stages.1.description>Sudah berapa lama aku di bawah tanah? Aku perlu keluar ke udara segar dan menghabiskan waktu di bawah langit.</NeedOutdoors.stages.1.description>
+  <NeedOutdoors.stages.1.label>terjebak di bawah tanah</NeedOutdoors.stages.1.label>
+  <NeedOutdoors.stages.2.description>Aku sudah terlalu lama di dalam ruangan hingga rasanya atap menekanku. Aku perlu keluar dan melihat langit.</NeedOutdoors.stages.2.description>
+  <NeedOutdoors.stages.2.label>demam kabin</NeedOutdoors.stages.2.label>
+  <NeedOutdoors.stages.3.description>Sudah terlalu lama sejak aku melihat langit.</NeedOutdoors.stages.3.description>
+  <NeedOutdoors.stages.3.label>terjebak di dalam ruangan</NeedOutdoors.stages.3.label>
+  <NeedOutdoors.stages.4.description>Aku ingin keluar dan menghirup udara segar.</NeedOutdoors.stages.4.description>
+  <NeedOutdoors.stages.4.label>terkurung di dalam</NeedOutdoors.stages.4.label>
+  <NeedRest.stages.0.description>Aku belum tidur sejak lama. Sulit menjaga fokus.</NeedRest.stages.0.description>
+  <NeedRest.stages.0.label>mengantuk</NeedRest.stages.0.label>
+  <NeedRest.stages.1.description>Aku sangat lelah. Aku hanya ingin berbaring dan beristirahat beberapa menit...</NeedRest.stages.1.description>
+  <NeedRest.stages.1.label>lelah</NeedRest.stages.1.label>
+  <NeedRest.stages.2.description>Aku sangat kelelahan hingga hampir tidak bisa berdiri. Kelopak mataku seperti diberi pemberat. Biarkan aku tidur...</NeedRest.stages.2.description>
+  <NeedRest.stages.2.label>kelelahan</NeedRest.stages.2.label>
+  <NeedRoomSize.stages.0.description>Ruang ini begitu sempit. Rasanya seperti tikus dalam kandang.</NeedRoomSize.stages.0.description>
+  <NeedRoomSize.stages.0.label>interior sempit</NeedRoomSize.stages.0.label>
+  <NeedRoomSize.stages.1.description>Ruangan ini terlalu kecil. Kuharap aku punya lebih banyak ruang untuk bergerak dan bernapas.</NeedRoomSize.stages.1.description>
+  <NeedRoomSize.stages.1.label>interior sesak</NeedRoomSize.stages.1.label>
+  <NeedRoomSize.stages.2.description>Ruangan ini sangat luas, aku merasa bebas.</NeedRoomSize.stages.2.description>
+  <NeedRoomSize.stages.2.label>interior lapang</NeedRoomSize.stages.2.label>
+  <BotchedMySurgery.stages.0.label>operasiku gagal</BotchedMySurgery.stages.0.label>
+  <BrokeUpWithMe.stages.0.label>memutuskan hubungan denganku</BrokeUpWithMe.stages.0.label>
+  <BrokeUpWithMeMood.stages.0.label>diputus oleh {0}</BrokeUpWithMeMood.stages.0.label>
+  <BrokeUpWithMeMood.stages.0.description>Aku baru saja dibuang seperti sampah.</BrokeUpWithMeMood.stages.0.description>
+  <CheatedOnMe.stages.0.label>berselingkuh dariku</CheatedOnMe.stages.0.label>
+  <CheatedOnMeMood.stages.0.label>diselingkuhi oleh {0}</CheatedOnMeMood.stages.0.label>
+  <CheatedOnMeMood.stages.0.description>Bagaimana bisa seseorang berselingkuh dariku!</CheatedOnMeMood.stages.0.description>
+  <CrashedTogether.stages.0.label>tertidur bersama</CrashedTogether.stages.0.label>
+  <DeepTalk.stages.0.label>obrolan mendalam</DeepTalk.stages.0.label>
+  <DivorcedMe.stages.0.label>menceraikanku</DivorcedMe.stages.0.label>
+  <DivorcedMeMood.stages.0.label>diceraikan oleh {0}</DivorcedMeMood.stages.0.label>
+  <DivorcedMeMood.stages.0.description>Kami membuat komitmen, dan mereka begitu saja menghancurkannya.</DivorcedMeMood.stages.0.description>
+  <FailedRomanceAttemptOnMe.stages.0.label>gagal merayuku</FailedRomanceAttemptOnMe.stages.0.label>
+  <FailedRomanceAttemptOnMeLowOpinionMood.stages.0.label>harus menolak {0}</FailedRomanceAttemptOnMeLowOpinionMood.stages.0.label>
+  <FailedRomanceAttemptOnMeLowOpinionMood.stages.0.description>Seseorang yang tidak kusukai mencoba merayuku.</FailedRomanceAttemptOnMeLowOpinionMood.stages.0.description>
+  <ForcedMeToTakeDrugs.stages.0.label>memaksaku memakai obat</ForcedMeToTakeDrugs.stages.0.label>
+  <ForcedMeToTakeDrugsMood.stages.0.label>dipaksa memakai obat</ForcedMeToTakeDrugsMood.stages.0.label>
+  <ForcedMeToTakeDrugsMood.stages.0.description>Aku anti-obat; aku tidak akan pernah memakai obat atas kemauanku sendiri. Tapi aku dipaksa! Aku merasa kotor.</ForcedMeToTakeDrugsMood.stages.0.description>
+  <ForcedMeToTakeLuciferium.stages.0.label>memaksaku memakai luciferium</ForcedMeToTakeLuciferium.stages.0.label>
+  <ForcedMeToTakeLuciferiumMood.stages.0.label>dipaksa memakai luciferium</ForcedMeToTakeLuciferiumMood.stages.0.label>
+  <ForcedMeToTakeLuciferiumMood.stages.0.description>Aku penganut kemurnian tubuh; aku tidak akan pernah memakai luciferium atas kemauanku sendiri. Tapi aku dipaksa! Aku merasa kotor.</ForcedMeToTakeLuciferiumMood.stages.0.description>
+  <GotSomeLovin.stages.0.label>got some lovin’</GotSomeLovin.stages.0.label>
+  <GotSomeLovin.stages.0.description>Tidak ada yang lebih membangkitkan suasana hati daripada bercinta di balik selimut.</GotSomeLovin.stages.0.description>
+  <HadAngeringFight.stages.0.label>perkelahian yang memancing amarah</HadAngeringFight.stages.0.label>
+  <HadCatharticFight.stages.0.label>perkelahian yang melegakan</HadCatharticFight.stages.0.label>
+  <HarmedMe.stages.0.label>melukaiku</HarmedMe.stages.0.label>
+  <HoneymoonPhase.stages.0.label>fase bulan madu</HoneymoonPhase.stages.0.label>
+  <IRejectedTheirProposal.stages.0.label>aku menolak lamarannya</IRejectedTheirProposal.stages.0.label>
+  <Insulted.stages.0.label>dihina</Insulted.stages.0.label>
+  <InsultedMood.stages.0.label>dihina</InsultedMood.stages.0.label>
+  <KilledMyBondedAnimal.stages.0.label>membunuh hewan kesayanganku</KilledMyBondedAnimal.stages.0.label>
+  <KilledMyBrother.stages.0.label>membunuh saudara laki-lakiku</KilledMyBrother.stages.0.label>
+  <KilledMyDaughter.stages.0.label>membunuh putriku</KilledMyDaughter.stages.0.label>
+  <KilledMyFather.stages.0.label>membunuh ayahku</KilledMyFather.stages.0.label>
+  <KilledMyFiance.stages.0.label>membunuh tunanganku</KilledMyFiance.stages.0.label>
+  <KilledMyFriend.stages.0.label>membunuh temanku</KilledMyFriend.stages.0.label>
+  <KilledMyKin.stages.0.label>membunuh kerabatku</KilledMyKin.stages.0.label>
+  <KilledMyLover.stages.0.label>membunuh kekasihku</KilledMyLover.stages.0.label>
+  <KilledMyMother.stages.0.label>membunuh ibuku</KilledMyMother.stages.0.label>
+  <KilledMyRival.stages.0.label>membunuh sainganku</KilledMyRival.stages.0.label>
+  <KilledMySister.stages.0.label>membunuh saudara perempuanku</KilledMySister.stages.0.label>
+  <KilledMySon.stages.0.label>membunuh putraku</KilledMySon.stages.0.label>
+  <KilledMySpouse.stages.0.label>membunuh pasanganku</KilledMySpouse.stages.0.label>
+  <KindWords.stages.0.label>kata-kata baik</KindWords.stages.0.label>
+  <KindWordsMood.stages.0.label>kata-kata baik</KindWordsMood.stages.0.label>
+  <KindWordsMood.stages.0.description>Aku mendapat kata-kata baik! Orang yang sangat menyenangkan!</KindWordsMood.stages.0.description>
+  <RapportBuilt.stages.0.label>hubungan terbangun</RapportBuilt.stages.0.label>
+  <RebuffedMyRomanceAttempt.stages.0.label>menolakku</RebuffedMyRomanceAttempt.stages.0.label>
+  <RebuffedMyRomanceAttemptMood.stages.0.label>ditolak oleh {0}</RebuffedMyRomanceAttemptMood.stages.0.label>
+  <RebuffedMyRomanceAttemptMood.stages.0.description>Aku mencoba membangun romansa, tapi aku mendapat penolakan dingin. Rasanya buruk.</RebuffedMyRomanceAttemptMood.stages.0.description>
+  <RecruitedMe.stages.0.label>merekrutku</RecruitedMe.stages.0.label>
+  <RejectedMyProposal.stages.0.label>menolak lamaranku</RejectedMyProposal.stages.0.label>
+  <RejectedMyProposalMood.stages.0.label>lamaranku ditolak oleh {0}</RejectedMyProposalMood.stages.0.label>
+  <RejectedMyProposalMood.stages.0.description>Kupikir kami ditakdirkan menikah. Tapi aku hanya ditolak.</RejectedMyProposalMood.stages.0.description>
+  <RescuedMe.stages.0.label>menyelamatkanku</RescuedMe.stages.0.label>
+  <RescuedMeByOfferingHelp.stages.0.label>menyelamatkanku</RescuedMeByOfferingHelp.stages.0.label>
+  <RescuedMeByOfferingHelp.stages.0.description>Aku diselamatkan seseorang! Aku hampir mengira ajal sudah dekat di sana. Aku sangat bersyukur.</RescuedMeByOfferingHelp.stages.0.description>
+  <Slighted.stages.0.label>dihina halus</Slighted.stages.0.label>
+  <SoldMyBondedAnimal.stages.0.label>bonded animal sold</SoldMyBondedAnimal.stages.0.label>
+  <SoldMyBondedAnimal.stages.0.description>My special bonded animal was sold to a trader!</SoldMyBondedAnimal.stages.0.description>
+  <SoldMyBondedAnimalMood.stages.0.label>hewan kesayangan diberikan</SoldMyBondedAnimalMood.stages.0.label>
+  <SoldMyBondedAnimalMood.stages.0.description>Hewan kesayanganku diberikan!</SoldMyBondedAnimalMood.stages.0.description>
+  <SoldMyLovedOne.stages.0.label>orang tercinta dijual</SoldMyLovedOne.stages.0.label>
+  <SoldMyLovedOne.stages.0.description>Seseorang yang kucintai dijual ke pedagang seperti sepotong daging!</SoldMyLovedOne.stages.0.description>
+  <SoldMyBondedAnimal.stages.0.labelSocial>sold my bonded animal</SoldMyBondedAnimal.stages.0.labelSocial>
+  <SoldMyBondedAnimalMood.stages.0.labelSocial>memberikan hewan kesayanganku</SoldMyBondedAnimalMood.stages.0.labelSocial>
+  <BrawlerUnhappy.stages.0.label>petarung jarak dekat membawa senjata jarak jauh</BrawlerUnhappy.stages.0.label>
+  <BrawlerUnhappy.stages.0.description>Aku benci menembak dari jauh. Aku ingin bertarung jarak dekat!</BrawlerUnhappy.stages.0.description>
+  <ClothedNudist.stages.0.label>pakaian yang mengikat</ClothedNudist.stages.0.label>
+  <ClothedNudist.stages.0.description>Aku nudis tapi aku harus memakai pakaian ini. Ini tidak tak tertahankan - tapi aku masih merasa terkekang dan tidak nyaman.</ClothedNudist.stages.0.description>
+  <Greedy.stages.0.label>tamak akan kamar mewah</Greedy.stages.0.label>
+  <Greedy.stages.0.description>Aku tamak. Aku ingin kamar tidur yang benar-benar mewah.</Greedy.stages.0.description>
+  <Greedy.stages.1.label>tamak akan kamar mewah</Greedy.stages.1.label>
+  <Greedy.stages.1.description>Aku tamak. Kamarku menyedihkan! Aku ingin kamar tidur yang benar-benar mewah.</Greedy.stages.1.description>
+  <Greedy.stages.2.label>tamak akan kamar mewah</Greedy.stages.2.label>
+  <Greedy.stages.2.description>Aku tamak. Kamarku jauh dari cukup baik. Aku ingin kamar tidur yang benar-benar mewah.</Greedy.stages.2.description>
+  <Greedy.stages.3.label>tamak akan kamar mewah</Greedy.stages.3.label>
+  <Greedy.stages.3.description>Aku tamak. Kamarku belum cukup baik. Aku ingin kamar tidur yang benar-benar mewah.</Greedy.stages.3.description>
+  <Greedy.stages.4.label>tamak akan kamar mewah</Greedy.stages.4.label>
+  <Greedy.stages.4.description>Aku tamak. Kamarku hampir cukup baik. Aku ingin kamar tidur yang benar-benar mewah.</Greedy.stages.4.description>
+  <HappyNude.stages.0.label>bahagia telanjang</HappyNude.stages.0.label>
+  <HappyNude.stages.0.description>Aku telanjang dan menyukainya! Aku merasa sangat bebas dan tidak terkekang dan terhubung dengan sekitarku!</HappyNude.stages.0.description>
+  <Jealous.stages.0.label>cemburu pada kamar {0}</Jealous.stages.0.label>
+  <Jealous.stages.0.description>Aku harus memiliki yang terbaik!</Jealous.stages.0.description>
+  <NightOwlDuringTheDay.stages.0.label>burung hantu malam di siang hari</NightOwlDuringTheDay.stages.0.label>
+  <NightOwlDuringTheDay.stages.0.description>Aku tidak suka bekerja pada siang hari.</NightOwlDuringTheDay.stages.0.description>
+  <NightOwlDuringTheNight.stages.0.label>burung hantu malam di malam hari</NightOwlDuringTheNight.stages.0.label>
+  <NightOwlDuringTheNight.stages.0.description>Aku merasa jauh lebih baik pada malam hari.</NightOwlDuringTheNight.stages.0.description>
+  <ProsthophileHappy.stages.0.label>transhumanist pleased</ProsthophileHappy.stages.0.label>
+  <ProsthophileHappy.stages.0.description>This artificial part is cool. I want more.</ProsthophileHappy.stages.0.description>
+  <ProsthophileHappy.stages.1.label>transhumanist quite pleased</ProsthophileHappy.stages.1.label>
+  <ProsthophileHappy.stages.1.description>Two artificial parts are better than one. I wish I had more.</ProsthophileHappy.stages.1.description>
+  <ProsthophileHappy.stages.2.label>transhumanist delighted</ProsthophileHappy.stages.2.label>
+  <ProsthophileHappy.stages.2.description>Three artificial parts, and my weak human flesh is receding. But I still want more machine power.</ProsthophileHappy.stages.2.description>
+  <ProsthophileHappy.stages.3.label>transhumanist enchanted</ProsthophileHappy.stages.3.label>
+  <ProsthophileHappy.stages.3.description>Four artificial body parts and I am becoming more than human. But there's still some flesh that needs replacing.</ProsthophileHappy.stages.3.description>
+  <ProsthophileNoProsthetic.stages.0.label>transhumanist frustrated</ProsthophileNoProsthetic.stages.0.label>
+  <ProsthophileNoProsthetic.stages.0.description>Daging sangat membatasi. Kuharap aku punya semacam bagian tubuh buatan.</ProsthophileNoProsthetic.stages.0.description>
+  <ProsthophobeUnhappy.stages.0.label>penganut kemurnian tubuh geli</ProsthophobeUnhappy.stages.0.label>
+  <ProsthophobeUnhappy.stages.0.description>I hate having this unnatural thing attached to me. It feels so filthy!</ProsthophobeUnhappy.stages.0.description>
+  <ProsthophobeUnhappy.stages.1.label>penganut kemurnian tubuh jijik</ProsthophobeUnhappy.stages.1.label>
+  <ProsthophobeUnhappy.stages.1.description>Two artificial parts are sullying my natural, pure body. It makes me sick to think of it.</ProsthophobeUnhappy.stages.1.description>
+  <ProsthophobeUnhappy.stages.2.label>penganut kemurnian tubuh dilanggar</ProsthophobeUnhappy.stages.2.label>
+  <ProsthophobeUnhappy.stages.2.description>Three artificial parts violate my body's pure flesh. I shudder when I think of it... and these objects shudder with me.</ProsthophobeUnhappy.stages.2.description>
+  <ProsthophobeUnhappy.stages.3.label>penganut kemurnian tubuh ngeri</ProsthophobeUnhappy.stages.3.label>
+  <ProsthophobeUnhappy.stages.3.description>I have four artificial body parts; it's like I'm becoming a robot. What a horrifying sensation.</ProsthophobeUnhappy.stages.3.description>
+  <ProsthophobeUnhappy.stages.4.label>penganut kemurnian tubuh mimpi buruk</ProsthophobeUnhappy.stages.4.label>
+  <ProsthophobeUnhappy.stages.4.description>Five artificial body parts... Is there anything left of me? Or am I just a robot that thinks it's human?</ProsthophobeUnhappy.stages.4.description>
+  <ProsthophobeUnhappy.stages.5.label>aku telah menjadi apa yang kubenci</ProsthophobeUnhappy.stages.5.label>
+  <ProsthophobeUnhappy.stages.5.description>Aku meminta yang persis kebalikan dari ini!</ProsthophobeUnhappy.stages.5.description>
+  <PyromaniacHappy.stages.0.label>piromania membawa senjata pembakar</PyromaniacHappy.stages.0.label>
+  <PyromaniacHappy.stages.0.description>It makes me think of flame and fire. I'm so happy.</PyromaniacHappy.stages.0.description>
+  <PyromaniacNearFire.stages.0.label>api yang indah</PyromaniacNearFire.stages.0.label>
+  <PyromaniacNearFire.stages.0.description>Nyala yang berkelok-kelok menari, hangat seperti cinta, terang seperti kebebasan, menghabiskan segalanya.</PyromaniacNearFire.stages.0.description>
+  <UndergrounderIndoors.stages.0.label>penghuni bawah tanah di dalam ruangan</UndergrounderIndoors.stages.0.label>
+  <UndergrounderIndoors.stages.0.description>Aku suka bekerja atau sekadar berada di dalam ruangan.</UndergrounderIndoors.stages.0.description>
+  <UndergrounderOutdoors.stages.0.label>penghuni bawah tanah di luar ruangan</UndergrounderOutdoors.stages.0.label>
+  <UndergrounderOutdoors.stages.0.description>Aku tidak suka berada di luar. Aku ingin kembali ke bawah tanah.</UndergrounderOutdoors.stages.0.description>
+  <UndergrounderUnderground.stages.0.label>bawah tanah</UndergrounderUnderground.stages.0.label>
+  <UndergrounderUnderground.stages.0.description>Aku suka bekerja atau sekadar berada di bawah tanah.</UndergrounderUnderground.stages.0.description>
+  <Ascetic.stages.0.label>asketis punya kamar buruk</Ascetic.stages.0.label>
+  <Ascetic.stages.0.description>Kamar tidurku persis seperti yang kuinginkan. Sangat sederhana dan bersahaja.</Ascetic.stages.0.description>
+  <Ascetic.stages.1.label>asketis punya kamar membosankan</Ascetic.stages.1.label>
+  <Ascetic.stages.1.description>Kamar tidurku persis seperti yang kuinginkan. Sangat sederhana dan bersahaja.</Ascetic.stages.1.description>
+  <Ascetic.stages.2.label>asketis punya kamar biasa</Ascetic.stages.2.label>
+  <Ascetic.stages.2.description>Kamar tidurku sangat sederhana dan bersahaja. Aku menyukainya.</Ascetic.stages.2.description>
+  <Ascetic.stages.5.label>asketis punya kamar mewah</Ascetic.stages.5.label>
+  <Ascetic.stages.5.description>Aku tidak suka memiliki kamar tidur yang mewah.</Ascetic.stages.5.description>
+  <BondedAnimalDied.stages.0.description>Hewan yang begitu lembut dan istimewa. Alam semesta ini kejam!</BondedAnimalDied.stages.0.description>
+  <BondedAnimalDied.stages.0.label>hewan kesayangan {0} mati</BondedAnimalDied.stages.0.label>
+  <KnowColonistDied.stages.0.description>Salah satu orang kami meninggal. Seharusnya kami mampu merawat orang-orang kami.</KnowColonistDied.stages.0.description>
+  <KnowColonistDied.stages.0.label>kolonis meninggal</KnowColonistDied.stages.0.label>
+  <KnowColonistExecuted.stages.0.description>Seorang kolonis yang bersalah telah dieksekusi. Itu adil, tapi tetap menyedihkan.</KnowColonistExecuted.stages.0.description>
+  <KnowColonistExecuted.stages.0.label>eksekusi kolonis yang adil</KnowColonistExecuted.stages.0.label>
+  <KnowColonistExecuted.stages.1.description>Seorang kolonis dieutanasia. Itu manusiawi, tapi tetap menyedihkan.</KnowColonistExecuted.stages.1.description>
+  <KnowColonistExecuted.stages.1.label>kolonis dieutanasia</KnowColonistExecuted.stages.1.label>
+  <KnowColonistExecuted.stages.2.description>Seorang kolonis dibunuh dengan darah dingin. Itu tampak agak jahat.</KnowColonistExecuted.stages.2.description>
+  <KnowColonistExecuted.stages.2.label>kolonis dieksekusi</KnowColonistExecuted.stages.2.label>
+  <KnowColonistExecuted.stages.3.description>A colonist died because someone took body parts from him. It's horrible.</KnowColonistExecuted.stages.3.description>
+  <KnowColonistExecuted.stages.3.label>organ kolonis dipanen</KnowColonistExecuted.stages.3.label>
+  <KnowColonistExecuted.stages.4.description>Seorang kolonis meninggal di pemindai rip kami. Otaknya dibakar untuk memberi makan mesin. Itu mengerikan.</KnowColonistExecuted.stages.4.description>
+  <KnowColonistExecuted.stages.4.label>kolonis dipindai rip</KnowColonistExecuted.stages.4.label>
+  <KnowPrisonerDiedInnocent.stages.0.description>Salah satu tahanan kami meninggal meskipun tidak berbahaya. Seharusnya kami mampu merawat tahanan kami. Jika kami ingin mereka mati, setidaknya kami bisa melakukan eksekusi yang tertib daripada membiarkan kebiadaban itu.</KnowPrisonerDiedInnocent.stages.0.description>
+  <KnowPrisonerDiedInnocent.stages.0.label>tahanan tak bersalah meninggal</KnowPrisonerDiedInnocent.stages.0.label>
+  <MyAuntDied.stages.0.description>Bibiku meninggal.</MyAuntDied.stages.0.description>
+  <MyAuntDied.stages.0.label>bibiku {0} mati</MyAuntDied.stages.0.label>
+  <MyBrotherDied.stages.0.description>Saudara laki-lakiku meninggal. Darah dagingku sendiri...</MyBrotherDied.stages.0.description>
+  <MyBrotherDied.stages.0.label>saudara laki-lakiku {0} mati</MyBrotherDied.stages.0.label>
+  <MyCousinDied.stages.0.description>Sepupuku meninggal. Darah dagingku sendiri...</MyCousinDied.stages.0.description>
+  <MyCousinDied.stages.0.label>sepupuku {0} mati</MyCousinDied.stages.0.label>
+  <MyDaughterDied.stages.0.description>Putriku meninggal. Darah dagingku sendiri...</MyDaughterDied.stages.0.description>
+  <MyDaughterDied.stages.0.label>putriku {0} mati</MyDaughterDied.stages.0.label>
+  <MyFatherDied.stages.0.description>Ayahku meninggal. Dia pergi selamanya.</MyFatherDied.stages.0.description>
+  <MyFatherDied.stages.0.label>ayahku {0} mati</MyFatherDied.stages.0.label>
+  <MyFianceDied.stages.0.description>Tunanganku meninggal. Pria yang luar biasa... masa depanku hilang.</MyFianceDied.stages.0.description>
+  <MyFianceDied.stages.0.label>tunanganku {0} mati</MyFianceDied.stages.0.label>
+  <MyFianceeDied.stages.0.description>Tunanganku meninggal. Wanita yang luar biasa... masa depanku hilang.</MyFianceeDied.stages.0.description>
+  <MyFianceeDied.stages.0.label>tunanganku {0} mati</MyFianceeDied.stages.0.label>
+  <MyGrandchildDied.stages.0.description>Cucuku meninggal. Darah dagingku sendiri...</MyGrandchildDied.stages.0.description>
+  <MyGrandchildDied.stages.0.label>cucuku {0} mati</MyGrandchildDied.stages.0.label>
+  <MyGrandparentDied.stages.0.description>Kakek-nenekku meninggal.</MyGrandparentDied.stages.0.description>
+  <MyGrandparentDied.stages.0.label>kakek-nenekku {0} mati</MyGrandparentDied.stages.0.label>
+  <MyHalfSiblingDied.stages.0.description>Saudara tiriku meninggal. Darah dagingku sendiri...</MyHalfSiblingDied.stages.0.description>
+  <MyHalfSiblingDied.stages.0.label>saudara tiriku {0} mati</MyHalfSiblingDied.stages.0.label>
+  <MyHusbandDied.stages.0.description>Suamiku meninggal. Aku sendirian.</MyHusbandDied.stages.0.description>
+  <MyHusbandDied.stages.0.label>suamiku {0} mati</MyHusbandDied.stages.0.label>
+  <MyKinDied.stages.0.description>Kerabatku meninggal.</MyKinDied.stages.0.description>
+  <MyKinDied.stages.0.label>kerabatku {0} mati</MyKinDied.stages.0.label>
+  <MyLoverDied.stages.0.description>Kekasihku meninggal. Aku sangat sendirian.</MyLoverDied.stages.0.description>
+  <MyLoverDied.stages.0.label>kekasihku {0} mati</MyLoverDied.stages.0.label>
+  <MyMotherDied.stages.0.description>Ibuku meninggal. Dia pergi selamanya.</MyMotherDied.stages.0.description>
+  <MyMotherDied.stages.0.label>ibuku {0} mati</MyMotherDied.stages.0.label>
+  <MyNephewDied.stages.0.description>Keponakan laki-lakiku meninggal. Anak yang begitu luar biasa.</MyNephewDied.stages.0.description>
+  <MyNephewDied.stages.0.label>keponakan laki-lakiku {0} mati</MyNephewDied.stages.0.label>
+  <MyNieceDied.stages.0.description>Keponakan perempuanku meninggal. Anak yang begitu luar biasa.</MyNieceDied.stages.0.description>
+  <MyNieceDied.stages.0.label>keponakan perempuanku {0} mati</MyNieceDied.stages.0.label>
+  <MySisterDied.stages.0.description>Saudara perempuanku meninggal. Darah dagingku sendiri...</MySisterDied.stages.0.description>
+  <MySisterDied.stages.0.label>saudara perempuanku {0} mati</MySisterDied.stages.0.label>
+  <MySonDied.stages.0.description>Putraku meninggal. Darah dagingku sendiri...</MySonDied.stages.0.description>
+  <MySonDied.stages.0.label>putraku {0} mati</MySonDied.stages.0.label>
+  <MyUncleDied.stages.0.description>Pamanku meninggal.</MyUncleDied.stages.0.description>
+  <MyUncleDied.stages.0.label>pamanku {0} mati</MyUncleDied.stages.0.label>
+  <MyWifeDied.stages.0.description>Istriku meninggal. Aku sendirian.</MyWifeDied.stages.0.description>
+  <MyWifeDied.stages.0.label>istriku {0} mati</MyWifeDied.stages.0.label>
+  <PawnWithBadOpinionDied.stages.0.description>Rasakan sendiri. Setidaknya ada sedikit keadilan di dunia ini.</PawnWithBadOpinionDied.stages.0.description>
+  <PawnWithBadOpinionDied.stages.0.label>sainganku {0} mati</PawnWithBadOpinionDied.stages.0.label>
+  <PawnWithGoodOpinionDied.stages.0.description>Orang yang begitu luar biasa, hilang selamanya. Alam semesta semakin gelap setiap hari.</PawnWithGoodOpinionDied.stages.0.description>
+  <PawnWithGoodOpinionDied.stages.0.label>temanku {0} mati</PawnWithGoodOpinionDied.stages.0.label>
+  <ApparelDamaged.stages.0.label>pakaian lusuh</ApparelDamaged.stages.0.label>
+  <ApparelDamaged.stages.0.description>Lubang-lubang di pakaianku besar dan mengganggu. Tidak bisakah aku mendapatkan pakaian baru?</ApparelDamaged.stages.0.description>
+  <DeadMansApparel.stages.0.label>tercemar {0}</DeadMansApparel.stages.0.label>
+  <DeadMansApparel.stages.0.description>Aku memakai sepotong pakaian yang dipakai seseorang saat mati. Itu membuatku merinding dan terasa kotor.</DeadMansApparel.stages.0.description>
+  <DeadMansApparel.stages.1.label>tercemar {0} (+1)</DeadMansApparel.stages.1.label>
+  <DeadMansApparel.stages.1.description>Aku memakai dua potong pakaian yang dipakai seseorang saat mati. Itu membuatku merinding dan terasa kotor.</DeadMansApparel.stages.1.description>
+  <EnvironmentCold.stages.0.label>dingin</EnvironmentCold.stages.0.label>
+  <EnvironmentCold.stages.0.description>Aku kedinginan yang tidak nyaman.</EnvironmentCold.stages.0.description>
+  <EnvironmentCold.stages.1.label>kedinginan</EnvironmentCold.stages.1.label>
+  <EnvironmentCold.stages.1.description>Aku sangat kedinginan, aku menggigil.</EnvironmentCold.stages.1.description>
+  <EnvironmentCold.stages.2.label>dingin menusuk</EnvironmentCold.stages.2.label>
+  <EnvironmentCold.stages.2.description>Aku tidak bisa berhenti menggigil. Gigiku bergemeletuk. Yang kupikirkan hanya bagaimana menjadi hangat.</EnvironmentCold.stages.2.description>
+  <EnvironmentCold.stages.3.label>sangat membeku</EnvironmentCold.stages.3.label>
+  <EnvironmentCold.stages.3.description>Gigiku bergemeletuk begitu keras sampai aku hampir tidak bisa bicara. Jari-jari kakiku mati rasa. Aku harus menjadi hangat.</EnvironmentCold.stages.3.description>
+  <EnvironmentHot.stages.0.label>berkeringat</EnvironmentHot.stages.0.label>
+  <EnvironmentHot.stages.0.description>Terlalu panas di sini. Aku berkeringat.</EnvironmentHot.stages.0.description>
+  <EnvironmentHot.stages.1.label>panas</EnvironmentHot.stages.1.label>
+  <EnvironmentHot.stages.1.description>Terlalu panas sekali di sini. Andai aku bisa menghirup udara sejuk...</EnvironmentHot.stages.1.description>
+  <EnvironmentHot.stages.2.label>panas terik</EnvironmentHot.stages.2.label>
+  <EnvironmentHot.stages.2.description>Rasanya seperti aku berada di dalam oven! Aku tidak yakin berapa lama aku bisa menahan ini.</EnvironmentHot.stages.2.description>
+  <EnvironmentHot.stages.3.label>panas membara</EnvironmentHot.stages.3.label>
+  <EnvironmentHot.stages.3.description>Tempat ini panas membara. Kurasa aku bisa mati karena panas ini!</EnvironmentHot.stages.3.description>
+  <HumanLeatherApparelHappy.stages.0.label>kulit manusia {0}</HumanLeatherApparelHappy.stages.0.label>
+  <HumanLeatherApparelHappy.stages.0.description>Aku menikmati mengenakan penderitaan orang lain.</HumanLeatherApparelHappy.stages.0.description>
+  <HumanLeatherApparelHappy.stages.1.label>kulit manusia {0} (+1)</HumanLeatherApparelHappy.stages.1.label>
+  <HumanLeatherApparelHappy.stages.1.description>Ini akan menakuti mereka. Semua akan tahu kekuatanku.</HumanLeatherApparelHappy.stages.1.description>
+  <HumanLeatherApparelHappy.stages.2.label>kulit manusia {0} (+2)</HumanLeatherApparelHappy.stages.2.label>
+  <HumanLeatherApparelHappy.stages.2.description>Wajah-wajah di pakaianku tidak tersenyum, tapi mereka membuat *aku* bahagia.</HumanLeatherApparelHappy.stages.2.description>
+  <HumanLeatherApparelHappy.stages.3.label>kulit manusia {0} dll</HumanLeatherApparelHappy.stages.3.label>
+  <HumanLeatherApparelHappy.stages.3.description>Daging! Daging menandakan kemenanganku!</HumanLeatherApparelHappy.stages.3.description>
+  <HumanLeatherApparelSad.stages.0.label>kulit manusia {0}</HumanLeatherApparelSad.stages.0.label>
+  <HumanLeatherApparelSad.stages.0.description>Wearing human leather is disturbing. Who could do this?</HumanLeatherApparelSad.stages.0.description>
+  <HumanLeatherApparelSad.stages.1.label>kulit manusia {0} (+1)</HumanLeatherApparelSad.stages.1.label>
+  <HumanLeatherApparelSad.stages.1.description>Aku berpakaian seperti orang gila.</HumanLeatherApparelSad.stages.1.description>
+  <HumanLeatherApparelSad.stages.2.label>kulit manusia {0} (+2)</HumanLeatherApparelSad.stages.2.label>
+  <HumanLeatherApparelSad.stages.2.description>I think there may be a face on my clothes. Oh, no... my clothes *are* a face.</HumanLeatherApparelSad.stages.2.description>
+  <HumanLeatherApparelSad.stages.3.label>kulit manusia {0} dll</HumanLeatherApparelSad.stages.3.label>
+  <HumanLeatherApparelSad.stages.3.description>I look like a freak from a horror show, and I feel like I'm in a horror show.</HumanLeatherApparelSad.stages.3.description>
+  <LoveReading.stages.0.label>aku suka membaca</LoveReading.stages.0.label>
+  <LoveReading.stages.0.description>Membaca benar-benar melibatkan gairah intelektualku.</LoveReading.stages.0.description>
+  <LoveReading.stages.1.label>aku sangat suka membaca</LoveReading.stages.1.label>
+  <LoveReading.stages.1.description>Membaca menggairahkan gairah intelektualku yang membara! Aku benar-benar suka belajar dengan cara ini.</LoveReading.stages.1.description>
+  <Sick.stages.0.label>sakit</Sick.stages.0.label>
+  <Sick.stages.0.description>Aku tidak merasa terlalu sehat.</Sick.stages.0.description>
+  <SkillBookPassion.stages.0.label>buku teks menarik</SkillBookPassion.stages.0.label>
+  <SkillBookPassion.stages.0.description>Buku ini membahas topik yang kugemari. Ini menarik.</SkillBookPassion.stages.0.description>
+  <SkillBookPassion.stages.1.label>buku teks luar biasa</SkillBookPassion.stages.1.label>
+  <SkillBookPassion.stages.1.description>Buku ini membahas topik yang sangat kugemari. Ini memikat.</SkillBookPassion.stages.1.description>
+  <WrongApparelGender.stages.0.label>memakai pakaian {0}</WrongApparelGender.stages.0.label>
+  <WrongApparelGender.stages.0.description>Aku memakai pakaian yang jelas dibuat untuk {0}!</WrongApparelGender.stages.0.description>
+  <BondedAnimalLost.stages.0.label>hewan kesayangan {0} hilang</BondedAnimalLost.stages.0.label>
+  <BondedAnimalLost.stages.0.description>Hewan yang begitu lembut dan istimewa. Alam semesta ini kejam!</BondedAnimalLost.stages.0.description>
+  <BondedAnimalReleased.stages.0.label>hewan kesayangan {0} dilepas</BondedAnimalReleased.stages.0.label>
+  <BondedAnimalReleased.stages.0.description>Hewan yang begitu lembut dan istimewa. Mengapa harus pergi?</BondedAnimalReleased.stages.0.description>
+  <MyAuntLost.stages.0.label>bibiku {0} hilang</MyAuntLost.stages.0.label>
+  <MyAuntLost.stages.0.description>Bibiku hilang. Kuharap dia kembali kepada kami suatu hari.</MyAuntLost.stages.0.description>
+  <MyBrotherLost.stages.0.label>saudara laki-lakiku {0} hilang</MyBrotherLost.stages.0.label>
+  <MyBrotherLost.stages.0.description>Saudara laki-lakiku hilang. Kuharap dia kembali kepada kami suatu hari.</MyBrotherLost.stages.0.description>
+  <MyCousinLost.stages.0.label>sepupuku {0} hilang</MyCousinLost.stages.0.label>
+  <MyCousinLost.stages.0.description>Sepupuku hilang.</MyCousinLost.stages.0.description>
+  <MyDaughterLost.stages.0.label>putriku {0} hilang</MyDaughterLost.stages.0.label>
+  <MyDaughterLost.stages.0.description>Putriku hilang. Kuharap dia kembali kepada kami suatu hari.</MyDaughterLost.stages.0.description>
+  <MyFatherLost.stages.0.label>ayahku {0} hilang</MyFatherLost.stages.0.label>
+  <MyFatherLost.stages.0.description>Ayahku hilang. Kuharap dia kembali kepada kami suatu hari.</MyFatherLost.stages.0.description>
+  <MyFianceLost.stages.0.label>tunanganku {0} hilang</MyFianceLost.stages.0.label>
+  <MyFianceLost.stages.0.description>Tunanganku hilang. Kuharap dia kembali kepada kami suatu hari.</MyFianceLost.stages.0.description>
+  <MyFianceeLost.stages.0.label>tunanganku {0} hilang</MyFianceeLost.stages.0.label>
+  <MyFianceeLost.stages.0.description>Tunanganku hilang. Kuharap dia kembali kepada kami suatu hari.</MyFianceeLost.stages.0.description>
+  <MyGrandchildLost.stages.0.label>cucuku {0} hilang</MyGrandchildLost.stages.0.label>
+  <MyGrandchildLost.stages.0.description>Cucuku hilang. Kuharap dia kembali kepada kami suatu hari.</MyGrandchildLost.stages.0.description>
+  <MyGrandparentLost.stages.0.label>kakek-nenekku {0} hilang</MyGrandparentLost.stages.0.label>
+  <MyGrandparentLost.stages.0.description>Kakek-nenekku hilang.</MyGrandparentLost.stages.0.description>
+  <MyHalfSiblingLost.stages.0.label>saudara tiriku {0} hilang</MyHalfSiblingLost.stages.0.label>
+  <MyHalfSiblingLost.stages.0.description>Saudara tiriku hilang.</MyHalfSiblingLost.stages.0.description>
+  <MyHusbandLost.stages.0.label>suamiku {0} hilang</MyHusbandLost.stages.0.label>
+  <MyHusbandLost.stages.0.description>Suamiku hilang. Kuharap dia kembali kepada kami suatu hari.</MyHusbandLost.stages.0.description>
+  <MyKinLost.stages.0.label>kerabatku {0} hilang</MyKinLost.stages.0.label>
+  <MyKinLost.stages.0.description>Kerabatku hilang.</MyKinLost.stages.0.description>
+  <MyLoverLost.stages.0.label>kekasihku {0} hilang</MyLoverLost.stages.0.label>
+  <MyLoverLost.stages.0.description>Kekasihku hilang. Kuharap dia kembali kepada kami suatu hari.</MyLoverLost.stages.0.description>
+  <MyMotherLost.stages.0.label>ibuku {0} hilang</MyMotherLost.stages.0.label>
+  <MyMotherLost.stages.0.description>Ibuku hilang. Kuharap dia kembali kepada kami suatu hari.</MyMotherLost.stages.0.description>
+  <MyNephewLost.stages.0.label>keponakan laki-lakiku {0} hilang</MyNephewLost.stages.0.label>
+  <MyNephewLost.stages.0.description>Keponakan laki-lakiku hilang. Kuharap dia kembali kepada kami suatu hari.</MyNephewLost.stages.0.description>
+  <MyNieceLost.stages.0.label>keponakan perempuanku {0} hilang</MyNieceLost.stages.0.label>
+  <MyNieceLost.stages.0.description>Keponakan perempuanku hilang. Kuharap dia kembali kepada kami suatu hari.</MyNieceLost.stages.0.description>
+  <MySisterLost.stages.0.label>saudara perempuanku {0} hilang</MySisterLost.stages.0.label>
+  <MySisterLost.stages.0.description>Saudara perempuanku hilang. Kuharap dia kembali kepada kami suatu hari.</MySisterLost.stages.0.description>
+  <MySonLost.stages.0.label>putraku {0} hilang</MySonLost.stages.0.label>
+  <MySonLost.stages.0.description>Putraku hilang. Kuharap dia kembali kepada kami suatu hari.</MySonLost.stages.0.description>
+  <MyUncleLost.stages.0.label>pamanku {0} hilang</MyUncleLost.stages.0.label>
+  <MyUncleLost.stages.0.description>Pamanku hilang. Kuharap dia kembali kepada kami suatu hari.</MyUncleLost.stages.0.description>
+  <MyWifeLost.stages.0.label>istriku {0} hilang</MyWifeLost.stages.0.label>
+  <MyWifeLost.stages.0.description>Istriku hilang. Kuharap dia kembali kepada kami suatu hari.</MyWifeLost.stages.0.description>
+  <PawnWithBadOpinionLost.stages.0.label>sainganku {0} hilang</PawnWithBadOpinionLost.stages.0.label>
+  <PawnWithBadOpinionLost.stages.0.description>Rasakan sendiri. Setidaknya ada sedikit keadilan di dunia ini.</PawnWithBadOpinionLost.stages.0.description>
+  <PawnWithGoodOpinionLost.stages.0.label>temanku {0} hilang</PawnWithGoodOpinionLost.stages.0.label>
+  <PawnWithGoodOpinionLost.stages.0.description>Orang yang begitu luar biasa, hilang. Alam semesta semakin gelap setiap hari.</PawnWithGoodOpinionLost.stages.0.description>
+  <JoyActivityInImpressiveRecRoom.stages.3.label>ruang rekreasi layak</JoyActivityInImpressiveRecRoom.stages.3.label>
+  <JoyActivityInImpressiveRecRoom.stages.3.description>Aku bersenang-senang di ruang rekreasi yang layak.</JoyActivityInImpressiveRecRoom.stages.3.description>
+  <JoyActivityInImpressiveRecRoom.stages.4.label>ruang rekreasi agak mengesankan</JoyActivityInImpressiveRecRoom.stages.4.label>
+  <JoyActivityInImpressiveRecRoom.stages.4.description>Aku bersenang-senang di ruang rekreasi yang bagus.</JoyActivityInImpressiveRecRoom.stages.4.description>
+  <JoyActivityInImpressiveRecRoom.stages.5.label>ruang rekreasi mengesankan</JoyActivityInImpressiveRecRoom.stages.5.label>
+  <JoyActivityInImpressiveRecRoom.stages.5.description>Aku bersenang-senang di ruang rekreasi yang mengesankan.</JoyActivityInImpressiveRecRoom.stages.5.description>
+  <JoyActivityInImpressiveRecRoom.stages.6.label>ruang rekreasi sangat mengesankan</JoyActivityInImpressiveRecRoom.stages.6.label>
+  <JoyActivityInImpressiveRecRoom.stages.6.description>Aku bersenang-senang di ruang rekreasi yang sangat mengesankan.</JoyActivityInImpressiveRecRoom.stages.6.description>
+  <JoyActivityInImpressiveRecRoom.stages.7.label>ruang rekreasi luar biasa mengesankan</JoyActivityInImpressiveRecRoom.stages.7.label>
+  <JoyActivityInImpressiveRecRoom.stages.7.description>Aku bersenang-senang di ruang rekreasi yang luar biasa mengesankan. Aku bisa tinggal di sana selamanya.</JoyActivityInImpressiveRecRoom.stages.7.description>
+  <JoyActivityInImpressiveRecRoom.stages.8.label>ruang rekreasi mengesankan tak terbayangkan</JoyActivityInImpressiveRecRoom.stages.8.label>
+  <JoyActivityInImpressiveRecRoom.stages.8.description>Aku bersenang-senang di ruang rekreasi yang mengesankan tak terbayangkan. Aku bisa tinggal di sana selamanya.</JoyActivityInImpressiveRecRoom.stages.8.description>
+  <JoyActivityInImpressiveRecRoom.stages.9.label>ruang rekreasi mengagumkan</JoyActivityInImpressiveRecRoom.stages.9.label>
+  <JoyActivityInImpressiveRecRoom.stages.9.description>Aku bersenang-senang di ruang rekreasi yang menakjubkan. Aku bisa tinggal di sana selamanya.</JoyActivityInImpressiveRecRoom.stages.9.description>
+  <SleptInBarracks.stages.0.label>awful barrack</SleptInBarracks.stages.0.label>
+  <SleptInBarracks.stages.0.description>I had to sleep in an awful barrack. Not only was it a horrible room, but I also had to share it!</SleptInBarracks.stages.0.description>
+  <SleptInBarracks.stages.2.label>mediocre barrack</SleptInBarracks.stages.2.label>
+  <SleptInBarracks.stages.2.description>I had to sleep in a mediocre barrack with other people around. I really don't like this.</SleptInBarracks.stages.2.description>
+  <SleptInBarracks.stages.3.label>decent barrack</SleptInBarracks.stages.3.label>
+  <SleptInBarracks.stages.3.description>I slept in a decent barrack, but I really dislike sharing a sleeping space.</SleptInBarracks.stages.3.description>
+  <SleptInBarracks.stages.4.label>slightly impressive barrack</SleptInBarracks.stages.4.label>
+  <SleptInBarracks.stages.4.description>I got to sleep in a pretty nice barrack. But I really don't like sharing a room with others.</SleptInBarracks.stages.4.description>
+  <SleptInBarracks.stages.5.label>impressive barrack</SleptInBarracks.stages.5.label>
+  <SleptInBarracks.stages.5.description>I got to sleep in an impressive barrack. It sucks that I had to share it, though.</SleptInBarracks.stages.5.description>
+  <SleptInBarracks.stages.6.label>very impressive barrack</SleptInBarracks.stages.6.label>
+  <SleptInBarracks.stages.6.description>I slept in a very impressive barrack. I don't even mind sharing it.</SleptInBarracks.stages.6.description>
+  <SleptInBarracks.stages.7.label>extremely impressive barrack</SleptInBarracks.stages.7.label>
+  <SleptInBarracks.stages.7.description>I slept in an extremely impressive barrack. I don't even mind sharing it.</SleptInBarracks.stages.7.description>
+  <SleptInBarracks.stages.8.label>unbelievably impressive barrack</SleptInBarracks.stages.8.label>
+  <SleptInBarracks.stages.8.description>The barrack I slept in was so impressive that I don't even mind sharing it.</SleptInBarracks.stages.8.description>
+  <SleptInBarracks.stages.9.label>wondrously impressive barrack</SleptInBarracks.stages.9.label>
+  <SleptInBarracks.stages.9.description>I slept in a barrack that was simply wondrous. Even sharing such a space makes me happy.</SleptInBarracks.stages.9.description>
+  <SleptInBedroom.stages.3.label>kamar tidur layak</SleptInBedroom.stages.3.label>
+  <SleptInBedroom.stages.3.description>Aku bisa tidur di kamar tidur yang cukup layak.</SleptInBedroom.stages.3.description>
+  <SleptInBedroom.stages.4.label>kamar tidur agak mengesankan</SleptInBedroom.stages.4.label>
+  <SleptInBedroom.stages.4.description>Aku bisa tidur di kamar tidur yang agak mengesankan. Aku menyukainya.</SleptInBedroom.stages.4.description>
+  <SleptInBedroom.stages.5.label>kamar tidur mengesankan</SleptInBedroom.stages.5.label>
+  <SleptInBedroom.stages.5.description>Aku tidur di kamar tidur yang mengesankan. Itu luar biasa.</SleptInBedroom.stages.5.description>
+  <SleptInBedroom.stages.6.label>kamar tidur sangat mengesankan</SleptInBedroom.stages.6.label>
+  <SleptInBedroom.stages.6.description>Aku tidur di kamar tidur yang sangat mengesankan. Aku menyukainya.</SleptInBedroom.stages.6.description>
+  <SleptInBedroom.stages.7.label>kamar tidur luar biasa mengesankan</SleptInBedroom.stages.7.label>
+  <SleptInBedroom.stages.7.description>Aku tidur di kamar tidur yang luar biasa mengesankan. Itu menakjubkan.</SleptInBedroom.stages.7.description>
+  <SleptInBedroom.stages.8.label>kamar tidur mengesankan tak terbayangkan</SleptInBedroom.stages.8.label>
+  <SleptInBedroom.stages.8.description>Aku tidur di kamar tidur yang mengesankan tak terbayangkan. Itu benar-benar memukau.</SleptInBedroom.stages.8.description>
+  <SleptInBedroom.stages.9.label>kamar tidur mengagumkan</SleptInBedroom.stages.9.label>
+  <SleptInBedroom.stages.9.description>Aku tidur di kamar tidur yang seperti surga. Itu menakjubkan.</SleptInBedroom.stages.9.description>
+  <AnnoyingVoice.stages.0.label>suara menjengkelkan</AnnoyingVoice.stages.0.label>
+  <AteRawHumanlikeMeat.stages.0.label>memakan daging manusia mentah</AteRawHumanlikeMeat.stages.0.label>
+  <ChemicalInterestVsTeetotaler.stages.0.label>ketertarikan kimia vs anti-obat</ChemicalInterestVsTeetotaler.stages.0.label>
+  <CreepyBreathing.stages.0.label>napas menyeramkan</CreepyBreathing.stages.0.label>
+  <Disfigured.stages.0.label>cacat</Disfigured.stages.0.label>
+  <Drunk.stages.0.label>mabuk</Drunk.stages.0.label>
+  <ExecutedPrisoner.stages.0.label>tahanan dieksekusi</ExecutedPrisoner.stages.0.label>
+  <HardWorkerVsLazy.stages.0.label>pekerja keras vs pemalas</HardWorkerVsLazy.stages.0.label>
+  <HoldingMePrisoner.stages.0.label>menahanku sebagai tahanan</HoldingMePrisoner.stages.0.label>
+  <Incestuous.stages.0.label>inses</Incestuous.stages.0.label>
+  <KilledColonist.stages.0.label>membunuh kolonis</KilledColonist.stages.0.label>
+  <KilledColonyAnimal.stages.0.label>membunuh hewan koloni</KilledColonyAnimal.stages.0.label>
+  <Man.stages.0.label>pria</Man.stages.0.label>
+  <OpinionOfMyLover.stages.0.label>pendapat tentang {0} {1}</OpinionOfMyLover.stages.0.label>
+  <Pretty.stages.0.label>pretty</Pretty.stages.0.label>
+  <SoldPrisoner.stages.0.label>menjual tahanan ke perbudakan</SoldPrisoner.stages.0.label>
+  <TeetotalerVsAddict.stages.0.label>anti-obat vs pecandu</TeetotalerVsAddict.stages.0.label>
+  <TeetotalerVsChemicalInterest.stages.0.label>anti-obat vs ketertarikan kimia</TeetotalerVsChemicalInterest.stages.0.label>
+  <Ugly.stages.0.label>ugly</Ugly.stages.0.label>
+  <WantToSleepWithSpouseOrLover.stages.0.label>tidur sendirian</WantToSleepWithSpouseOrLover.stages.0.label>
+  <Woman.stages.0.label>wanita</Woman.stages.0.label>
+  <Ugly.stages.1.label>staggeringly ugly</Ugly.stages.1.label>
+  <BondedAnimalMaster.stages.0.description>Bersama hewan kesayanganku membuatku merasa lebih baik.</BondedAnimalMaster.stages.0.description>
+  <BondedAnimalMaster.stages.0.label>{0} adalah tuanku</BondedAnimalMaster.stages.0.label>
+  <BondedAnimalMaster.stages.1.label>tuan dari {0}</BondedAnimalMaster.stages.1.label>
+  <NotBondedAnimalMaster.stages.0.description>Aku seharusnya bersama hewan kesayanganku.</NotBondedAnimalMaster.stages.0.description>
+  <NotBondedAnimalMaster.stages.0.label>bukan tuan {0}</NotBondedAnimalMaster.stages.0.label>
+  <NotBondedAnimalMaster.stages.1.description>Aku seharusnya bersama hewan-hewan kesayanganku.</NotBondedAnimalMaster.stages.1.description>
+  <NotBondedAnimalMaster.stages.1.label>bukan tuan dari {0}</NotBondedAnimalMaster.stages.1.label>
+  <WantToSleepWithSpouseOrLover.stages.0.description>I don't like sleeping apart from my partner.</WantToSleepWithSpouseOrLover.stages.0.description>
+  <BodyPuristDisgust.stages.0.label>jijik penganut kemurnian tubuh</BodyPuristDisgust.stages.0.label>
+  <BodyPuristDisgust.stages.1.label>jijik penganut kemurnian tubuh</BodyPuristDisgust.stages.1.label>
+  <BodyPuristDisgust.stages.2.label>jijik penganut kemurnian tubuh</BodyPuristDisgust.stages.2.label>
+  <BodyPuristDisgust.stages.3.label>jijik penganut kemurnian tubuh</BodyPuristDisgust.stages.3.label>
+  <BodyPuristDisgust.stages.4.label>jijik penganut kemurnian tubuh</BodyPuristDisgust.stages.4.label>
+  <TranshumanistAppreciation.stages.0.label>transhumanist appreciation</TranshumanistAppreciation.stages.0.label>
+  <TranshumanistAppreciation.stages.1.label>transhumanist appreciation</TranshumanistAppreciation.stages.1.label>
+  <Aurora.stages.0.label>aurora indah</Aurora.stages.0.label>
+  <Aurora.stages.0.description>Pemandangannya menakjubkan.</Aurora.stages.0.description>
+  <ColonistLeftUnburied.stages.0.label>kolonis dibiarkan tidak terkubur</ColonistLeftUnburied.stages.0.label>
+  <ColonistLeftUnburied.stages.0.description>Salah satu dari kami meninggal dan kami hanya membiarkan mereka terbaring di tempat terbuka. Tidak ada yang boleh ditinggalkan seperti itu. Orang berhak dimakamkan dengan layak.</ColonistLeftUnburied.stages.0.description>
+  <Joywire.stages.0.label>joywire</Joywire.stages.0.label>
+  <Joywire.stages.0.description>Rasanya luar biasa.</Joywire.stages.0.description>
+  <MissingTongue.stages.0.label>kehilangan lidah</MissingTongue.stages.0.label>
+  <MissingTongue.stages.0.description>Aku kehilangan lidahku. Sangat menjengkelkan tidak bisa berbicara!</MissingTongue.stages.0.description>
+  <Naked.stages.0.label>telanjang</Naked.stages.0.label>
+  <Naked.stages.0.description>Aku telanjang. Ini memalukan.</Naked.stages.0.description>
+  <Pain.stages.0.label>nyeri ringan</Pain.stages.0.label>
+  <Pain.stages.0.description>Aduh... Itu sakit.</Pain.stages.0.description>
+  <PsychicEmanatorSoothe.stages.0.label>penenteraman pemancar psikis</PsychicEmanatorSoothe.stages.0.label>
+  <PsychicEmanatorSoothe.stages.0.description>Pemancar psikis membuatku merasa aneh, tetapi juga sangat rileks.</PsychicEmanatorSoothe.stages.0.description>
+  <RotStinkLingering.stages.0.label>bau busuk yang bertahan</RotStinkLingering.stages.0.label>
+  <RotStinkLingering.stages.0.description>Bau busuk itu mengerikan - dan rasanya masih menempel padaku.</RotStinkLingering.stages.0.description>
+  <ToxicFallout.stages.0.label>jatuhan beracun</ToxicFallout.stages.0.label>
+  <ToxicFallout.stages.0.description>Serpihan beracun kuning pucat melayang di sekitarku seperti salju. Udara membakar kulit, tenggorokan, dan paru-paruku di mana pun ia menyentuh.</ToxicFallout.stages.0.description>
+  <DoingPassionateWork.stages.0.label>gairah kecil terhadap pekerjaanku</DoingPassionateWork.stages.0.label>
+  <DoingPassionateWork.stages.0.description>Aku menikmati pekerjaanku.</DoingPassionateWork.stages.0.description>
+  <DoingPassionateWork.stages.1.label>gairah membara terhadap pekerjaanku</DoingPassionateWork.stages.1.label>
+  <DoingPassionateWork.stages.1.description>Aku mencintai pekerjaanku. Aku bisa melakukan ini sepanjang hari, setiap hari.</DoingPassionateWork.stages.1.description>
+  <PsychicDrone.stages.0.label>penenteraman psikis</PsychicDrone.stages.0.label>
+  <PsychicDrone.stages.0.description>Rasanya seperti suara yang menenangkan di belakang pikiranku, menenangkanku, menenangkan sarafku.</PsychicDrone.stages.0.description>
+  <PsychicDrone.stages.1.label>drone psikis rendah</PsychicDrone.stages.1.label>
+  <PsychicDrone.stages.1.description>Rasanya seperti goresan di belakang pikiranku. Sebuah suara, berbisik. Aku hanya bisa menangkap beberapa kata, dan aku tidak menyukainya.</PsychicDrone.stages.1.description>
+  <PsychicDrone.stages.2.label>drone psikis sedang</PsychicDrone.stages.2.label>
+  <PsychicDrone.stages.2.description>Aku merasa seperti seseorang selalu berada di luar pandangan, berbicara kepadaku. Suaranya berubah tetapi pesannya tetap. Aku seharusnya melukai orang. Usir pergi!</PsychicDrone.stages.2.description>
+  <PsychicDrone.stages.3.label>drone psikis tinggi</PsychicDrone.stages.3.label>
+  <PsychicDrone.stages.3.description>Suaranya sangat keras hingga tak tertahankan. Sulit berkonsentrasi. Aku mendapati diriku membalasnya, membentaknya. Tapi ia terus berteriak!</PsychicDrone.stages.3.description>
+  <RotStink.stages.0.label>bau busuk</RotStink.stages.0.label>
+  <RotStink.stages.0.description>Bau busuk menyerbu lubang hidungku dan menempel di kulitku. Itu membuatku mual.</RotStink.stages.0.description>
+  <RotStink.stages.1.label>bau busuk mengerikan</RotStink.stages.1.label>
+  <RotStink.stages.1.description>Bau busuk begitu pekat sampai aku hampir merasa berenang di dalamnya. Aku hampir tidak bisa bernapas dalam kotoran ini!</RotStink.stages.1.description>
+  <HospitalPatientRoomStats.stages.0.description>Rumah sakit ini buruk.</HospitalPatientRoomStats.stages.0.description>
+  <HospitalPatientRoomStats.stages.0.label>rumah sakit buruk</HospitalPatientRoomStats.stages.0.label>
+  <HospitalPatientRoomStats.stages.1.description>Aku terjebak di rumah sakit yang membosankan.</HospitalPatientRoomStats.stages.1.description>
+  <HospitalPatientRoomStats.stages.1.label>rumah sakit membosankan</HospitalPatientRoomStats.stages.1.label>
+  <HospitalPatientRoomStats.stages.4.description>Rumah sakitku agak mengesankan. Ini membuatku merasa sedikit lebih baik.</HospitalPatientRoomStats.stages.4.description>
+  <HospitalPatientRoomStats.stages.4.label>rumah sakit agak mengesankan</HospitalPatientRoomStats.stages.4.label>
+  <HospitalPatientRoomStats.stages.5.description>Rumah sakitku mengesankan. Ini membuatku merasa lebih baik.</HospitalPatientRoomStats.stages.5.description>
+  <HospitalPatientRoomStats.stages.5.label>rumah sakit mengesankan</HospitalPatientRoomStats.stages.5.label>
+  <HospitalPatientRoomStats.stages.6.description>Rumah sakitku sangat mengesankan. Ini membuatku merasa lebih baik.</HospitalPatientRoomStats.stages.6.description>
+  <HospitalPatientRoomStats.stages.6.label>rumah sakit sangat mengesankan</HospitalPatientRoomStats.stages.6.label>
+  <HospitalPatientRoomStats.stages.7.description>Rumah sakitku luar biasa mengesankan. Ini sudah membuatku merasa lebih baik.</HospitalPatientRoomStats.stages.7.description>
+  <HospitalPatientRoomStats.stages.7.label>rumah sakit luar biasa mengesankan</HospitalPatientRoomStats.stages.7.label>
+  <HospitalPatientRoomStats.stages.8.description>Rumah sakitku mengesankan tak terbayangkan. Ini sudah membuatku merasa lebih baik.</HospitalPatientRoomStats.stages.8.description>
+  <HospitalPatientRoomStats.stages.8.label>rumah sakit mengesankan tak terbayangkan</HospitalPatientRoomStats.stages.8.label>
+  <HospitalPatientRoomStats.stages.9.description>Rumah sakitku menakjubkan! Ini sudah membuatku merasa lebih baik.</HospitalPatientRoomStats.stages.9.description>
+  <HospitalPatientRoomStats.stages.9.label>rumah sakit mengagumkan</HospitalPatientRoomStats.stages.9.label>
+  <PrisonBarracks.stages.0.description>My prison barrack is an awful place.</PrisonBarracks.stages.0.description>
+  <PrisonBarracks.stages.0.label>awful barrack</PrisonBarracks.stages.0.label>
+  <PrisonBarracks.stages.4.description>My prison barrack is slightly impressive.</PrisonBarracks.stages.4.description>
+  <PrisonBarracks.stages.4.label>slightly impressive barrack</PrisonBarracks.stages.4.label>
+  <PrisonBarracks.stages.5.description>My prison barrack is impressive. I like it.</PrisonBarracks.stages.5.description>
+  <PrisonBarracks.stages.5.label>somewhat impressive barrack</PrisonBarracks.stages.5.label>
+  <PrisonBarracks.stages.6.description>My prison barrack is very impressive. I like it.</PrisonBarracks.stages.6.description>
+  <PrisonBarracks.stages.6.label>very impressive barrack</PrisonBarracks.stages.6.label>
+  <PrisonBarracks.stages.7.description>My prison barrack is extremely impressive. I can't believe they are keeping me in a place like this.</PrisonBarracks.stages.7.description>
+  <PrisonBarracks.stages.7.label>extremely impressive barrack</PrisonBarracks.stages.7.label>
+  <PrisonBarracks.stages.8.description>My prison barrack is unbelievably impressive. I can't believe they are keeping me in a place like this.</PrisonBarracks.stages.8.description>
+  <PrisonBarracks.stages.8.label>unbelievably impressive barrack</PrisonBarracks.stages.8.label>
+  <PrisonBarracks.stages.9.description>My prison barrack is wonderful! I can't believe they are keeping me in a place like this.</PrisonBarracks.stages.9.description>
+  <PrisonBarracks.stages.9.label>wondrously impressive barrack</PrisonBarracks.stages.9.label>
+</LanguageData>

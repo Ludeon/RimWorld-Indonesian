@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: adrenal heart -->
+  <AdrenalHeart.label>jantung adrenal</AdrenalHeart.label>
+  <!-- EN: A modified human heart that can release stress hormones and liquid energy into the bloodstream, allowing a ghoul to move and attack at incredible speeds. -->
+  <AdrenalHeart.description>Jantung manusia yang dimodifikasi yang dapat melepaskan hormon stres dan energi cair ke aliran darah, memungkinkan ghoul bergerak dan menyerang dengan kecepatan luar biasa.</AdrenalHeart.description>
+  <!-- EN: corrosive heart -->
+  <CorrosiveHeart.label>jantung korosif</CorrosiveHeart.label>
+  <!-- EN: A modified human heart that allows a ghoul to spray corrosive fluid. -->
+  <CorrosiveHeart.description>Jantung manusia yang dimodifikasi yang memungkinkan ghoul menyemprotkan cairan korosif.</CorrosiveHeart.description>
+  <!-- EN: fleshmass lung -->
+  <FleshmassLung.label>paru fleshmass</FleshmassLung.label>
+  <!-- EN: A cancerous mass of semi-sentient flesh. The tissue constantly regrows and replaces itself, making it immune to effects like lung rot and asthma.\n\nThe organ has its own neural structures and may become dangerous if removed. -->
+  <FleshmassLung.description>Massa daging semi-sadaran yang bersifat kanker. Jaringan ini terus beregenerasi dan menggantikan dirinya sendiri, membuatnya kebal terhadap efek seperti pembusukan paru dan asma.\n\nOrgan ini memiliki struktur saraf sendiri dan dapat menjadi berbahaya jika diangkat.</FleshmassLung.description>
+  <!-- EN: Fleshmass operation -->
+  <FleshmassLung.comps.HediffComp_FleshbeastEmerge.letterLabel>Operasi fleshmass</FleshmassLung.comps.HediffComp_FleshbeastEmerge.letterLabel>
+  <!-- EN: Attempting to remove {PAWN_nameDef}'s fleshmass lung has caused the twisting mass of flesh to attack. The fleshmass has detached from {PAWN_nameDef} and transformed into a fleshbeast! -->
+  <FleshmassLung.comps.HediffComp_FleshbeastEmerge.letterText>Percobaan mengangkat paru fleshmass {PAWN_nameDef} telah menyebabkan massa daging yang berputar menyerang. Fleshmass telah melepaskan diri dari {PAWN_nameDef} dan berubah menjadi fleshbeast!</FleshmassLung.comps.HediffComp_FleshbeastEmerge.letterText>
+  <!-- EN: a fleshmass lung -->
+  <FleshmassLung.labelNoun>paru fleshmass</FleshmassLung.labelNoun>
+  <!-- EN: fleshmass stomach -->
+  <FleshmassStomach.label>lambung fleshmass</FleshmassStomach.label>
+  <!-- EN: A cancerous mass of semi-sentient flesh. The harsh acid it produces is painful, but strong enough to prevent most food poisoning.\n\nThe organ has its own neural structures and may become dangerous if removed. -->
+  <FleshmassStomach.description>Massa daging semi-sadaran yang bersifat kanker. Asam keras yang dihasilkannya menyakitkan, tetapi cukup kuat untuk mencegah sebagian besar keracunan makanan.\n\nOrgan ini memiliki struktur saraf sendiri dan dapat menjadi berbahaya jika diangkat.</FleshmassStomach.description>
+  <!-- EN: Fleshmass operation -->
+  <FleshmassStomach.comps.HediffComp_FleshbeastEmerge.letterLabel>Operasi fleshmass</FleshmassStomach.comps.HediffComp_FleshbeastEmerge.letterLabel>
+  <!-- EN: Attempting to remove {PAWN_nameDef}'s fleshmass stomach has caused the twisting mass of flesh to attack. The fleshmass has detached from {PAWN_nameDef} and transformed into a fleshbeast! -->
+  <FleshmassStomach.comps.HediffComp_FleshbeastEmerge.letterText>Percobaan mengangkat lambung fleshmass {PAWN_nameDef} telah menyebabkan massa daging yang berputar menyerang. Fleshmass telah melepaskan diri dari {PAWN_nameDef} dan berubah menjadi fleshbeast!</FleshmassStomach.comps.HediffComp_FleshbeastEmerge.letterText>
+  <!-- EN: a fleshmass stomach -->
+  <FleshmassStomach.labelNoun>lambung fleshmass</FleshmassStomach.labelNoun>
+  <!-- EN: flesh whip -->
+  <FleshWhip.label>cambuk daging</FleshWhip.label>
+  <!-- EN: A fleshy, muscled tentacle with a blade at the end. The flesh whip makes an excellent melee weapon.\n\nIt has its own neural structures and may become dangerous if removed. -->
+  <FleshWhip.description>Tentakel berdaging dan berotot dengan bilah di ujungnya. Cambuk daging adalah senjata melee yang sangat baik.\n\nIa memiliki struktur saraf sendiri dan dapat menjadi berbahaya jika diangkat.</FleshWhip.description>
+  <!-- EN: blade -->
+  <FleshWhip.comps.HediffComp_VerbGiver.tools.blade.label>bilah</FleshWhip.comps.HediffComp_VerbGiver.tools.blade.label>
+  <!-- EN: Fleshmass operation -->
+  <FleshWhip.comps.HediffComp_FleshbeastEmerge.letterLabel>Operasi fleshmass</FleshWhip.comps.HediffComp_FleshbeastEmerge.letterLabel>
+  <!-- EN: Attempting to remove {PAWN_nameDef}'s flesh whip has caused the twisting mass of flesh to attack. The fleshmass has detached from {PAWN_nameDef} and transformed into a fleshbeast! -->
+  <FleshWhip.comps.HediffComp_FleshbeastEmerge.letterText>Percobaan mengangkat cambuk daging {PAWN_nameDef} telah menyebabkan massa daging yang berputar menyerang. Fleshmass telah melepaskan diri dari {PAWN_nameDef} dan berubah menjadi fleshbeast!</FleshWhip.comps.HediffComp_FleshbeastEmerge.letterText>
+  <!-- EN: a flesh whip -->
+  <FleshWhip.labelNoun>cambuk daging</FleshWhip.labelNoun>
+  <!-- EN: ghoul barbs -->
+  <GhoulBarbs.label>duri ghoul</GhoulBarbs.label>
+  <!-- EN: A number of barbed bioferrite spikes have been surgically attached to this ghoul. -->
+  <GhoulBarbs.description>Sejumlah duri bioferrit berduri telah dipasang secara bedah pada ghoul ini.</GhoulBarbs.description>
+  <!-- EN: Ghoul spikes -->
+  <GhoulBarbs.renderNodeProperties.0.debugLabel>Duri ghoul</GhoulBarbs.renderNodeProperties.0.debugLabel>
+  <!-- EN: Ghoul spikes -->
+  <GhoulBarbs.renderNodeProperties.1.debugLabel>Duri ghoul</GhoulBarbs.renderNodeProperties.1.debugLabel>
+  <!-- EN: ghoul plating -->
+  <GhoulPlating.label>pelat ghoul</GhoulPlating.label>
+  <!-- EN: A number of large bioferrite plates have been surgically attached to this ghoul. -->
+  <GhoulPlating.description>Sejumlah pelat bioferrit besar telah dipasang secara bedah pada ghoul ini.</GhoulPlating.description>
+  <!-- EN: Ghoul plates -->
+  <GhoulPlating.renderNodeProperties.0.debugLabel>Pelat ghoul</GhoulPlating.renderNodeProperties.0.debugLabel>
+  <!-- EN: metalblood heart -->
+  <MetalbloodHeart.label>jantung metalblood</MetalbloodHeart.label>
+  <!-- EN: A modified human heart that can pump metalblood into the bloodstream, making the ghoul more resistant to damage for a short period of time. Metalblood also makes the ghoul more vulnerable to fire. -->
+  <MetalbloodHeart.description>Jantung manusia yang dimodifikasi yang dapat memompa metalblood ke aliran darah, membuat ghoul lebih tahan terhadap kerusakan untuk sementara waktu. Metalblood juga membuat ghoul lebih rentan terhadap api.</MetalbloodHeart.description>
+  <!-- EN: revenant vertebrae -->
+  <RevenantVertebrae.label>vertebra revenant</RevenantVertebrae.label>
+  <!-- EN: An installed prosthetic that allows the user to temporarily become invisible. The prosthetic is crafted from a modified revenant spine, using archotech shards to restrain the dormant revenant. The user can manipulate the visual centers of those nearby, effectively turning themself invisible for a short time. -->
+  <RevenantVertebrae.description>Prostetik yang dipasang yang memungkinkan penggunanya menjadi tidak terlihat sementara. Prostetik ini dibuat dari tulang belakang revenant yang dimodifikasi, menggunakan pecahan archotech untuk menahan revenant yang tertidur. Pengguna dapat memanipulasi pusat visual orang-orang di dekatnya, secara efektif membuat dirinya tidak terlihat untuk waktu singkat.</RevenantVertebrae.description>
+  <!-- EN: flesh tentacle -->
+  <Tentacle.label>tentakel daging</Tentacle.label>
+  <!-- EN: A fleshy, muscled tentacle resembling a partial transformation into a fleshbeast. The tentacle is excellent at manipulation.\n\nThe flesh tentacle has its own neural structures and may become dangerous if removed. -->
+  <Tentacle.description>Tentakel berdaging dan berotot menyerupai transformasi parsial menjadi fleshbeast. Tentakel ini sangat baik dalam manipulasi.\n\nTentakel daging memiliki struktur saraf sendiri dan dapat menjadi berbahaya jika diangkat.</Tentacle.description>
+  <!-- EN: Fleshmass operation -->
+  <Tentacle.comps.HediffComp_FleshbeastEmerge.letterLabel>Operasi fleshmass</Tentacle.comps.HediffComp_FleshbeastEmerge.letterLabel>
+  <!-- EN: Attempting to remove {PAWN_nameDef}'s tentacle has caused the twisting mass of flesh to attack. The fleshmass has detached from {PAWN_nameDef} and transformed into a fleshbeast! -->
+  <Tentacle.comps.HediffComp_FleshbeastEmerge.letterText>Percobaan mengangkat tentakel {PAWN_nameDef} telah menyebabkan massa daging yang berputar menyerang. Fleshmass telah melepaskan diri dari {PAWN_nameDef} dan berubah menjadi fleshbeast!</Tentacle.comps.HediffComp_FleshbeastEmerge.letterText>
+  <!-- EN: a flesh tentacle -->
+  <Tentacle.labelNoun>tentakel daging</Tentacle.labelNoun>
+</LanguageData>

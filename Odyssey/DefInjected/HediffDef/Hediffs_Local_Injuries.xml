@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: porcupine quill -->
+  <PorcupineQuill.label>duri landak</PorcupineQuill.label>
+  <!-- EN: A sharp spine from a porcupine. While generally not fatal, these are incredibly painful. It must be surgically removed. -->
+  <PorcupineQuill.description>Duri tajam dari landak. Meskipun umumnya tidak berakibat fatal, hal ini sangat menyakitkan. Itu harus diangkat melalui pembedahan.</PorcupineQuill.description>
+  <!-- EN: vacuum burn -->
+  <VacuumBurn.label>pembakaran vakum</VacuumBurn.label>
+  <!-- EN: Tissue damage caused by exposure to the vacuum of space. It can be extremely painful. -->
+  <VacuumBurn.description>Kerusakan jaringan akibat paparan ruang hampa. Ini bisa sangat menyakitkan.</VacuumBurn.description>
+  <!-- EN: a vacuum burn -->
+  <VacuumBurn.labelNoun>luka bakar vakum</VacuumBurn.labelNoun>
+  <VacuumBurn.labelNounPretty>{0} di {1}</VacuumBurn.labelNounPretty>
+</LanguageData>

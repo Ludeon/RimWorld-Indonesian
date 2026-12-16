@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: deactivated. -->
+  <Deactivated.reportString>dinonaktifkan</Deactivated.reportString>
+  <!-- EN: fishing. -->
+  <Fish.reportString>penangkapan ikan</Fish.reportString>
+  <!-- EN: fishing. -->
+  <FishAnimal.reportString>penangkapan ikan</FishAnimal.reportString>
+  <!-- EN: foraging for food. -->
+  <Forage.reportString>mencari makan</Forage.reportString>
+  <!-- EN: seeking oxygen. -->
+  <GotoOxygenatedArea.reportString>mencari oksigen</GotoOxygenatedArea.reportString>
+  <!-- EN: patrolling. -->
+  <GotoPatrolDest.reportString>ronda</GotoPatrolDest.reportString>
+  <!-- EN: going to ship. -->
+  <GotoShip.reportString>akan dikirim</GotoShip.reportString>
+  <!-- EN: inspecting TargetA. -->
+  <InspectGravEngine.reportString>memeriksa TargetA</InspectGravEngine.reportString>
+  <!-- EN: leaving ship. -->
+  <LeaveShip.reportString>meninggalkan kapal</LeaveShip.reportString>
+  <!-- EN: operating TargetA. -->
+  <PilotConsole.reportString>target operasiA</PilotConsole.reportString>
+  <!-- EN: putting TargetA on TargetB. -->
+  <PutApparelOnOutfitStand.reportString>menempatkan TargetA di TargetB</PutApparelOnOutfitStand.reportString>
+  <!-- EN: sealing TargetA. -->
+  <Seal.reportString>menyegel TargetA</Seal.reportString>
+  <!-- EN: swapping outfit with TargetA. -->
+  <UseOutfitStand.reportString>bertukar pakaian dengan TargetA</UseOutfitStand.reportString>
+</LanguageData>

@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>r_name->[adj] [group]</li>
+    <li>group->survivors</li>
+    <li>group->refugees</li>
+    <li>group->runaways</li>
+    <li>group->castaways</li>
+    <li>group->trekkers</li>
+    <li>group->roamers</li>
+    <li>group->wanderers</li>
+    <li>group->travelers</li>
+    <li>group->nomads</li>
+    <li>adj->weary</li>
+    <li>adj->drained</li>
+    <li>adj->tired</li>
+    <li>adj->exhausted</li>
+    <li>adj->displaced</li>
+    <li>adj->resilient</li>
+    <li>adj->tough</li>
+    <li>adj->dogged</li>
+    <li>adj->tenacious</li>
+  -->
+  <NamerFactionRefugee.rulePack.rulesStrings>
+    <li>r_name-&gt;[adj] [group]</li>
+    <li>group-&gt;selamat</li>
+    <li>group-&gt;pengungsi</li>
+    <li>group-&gt;pelarian</li>
+    <li>group-&gt;orang terbuang</li>
+    <li>group-&gt;trekker</li>
+    <li>group-&gt;penjelajah</li>
+    <li>group-&gt;pengembara</li>
+    <li>group-&gt;wisatawan</li>
+    <li>group-&gt;pengembara</li>
+    <li>adj-&gt;lelah</li>
+    <li>adj-&gt;terkuras</li>
+    <li>adj-&gt;lelah</li>
+    <li>adj-&gt;lelah</li>
+    <li>adj-&gt;terlantar</li>
+    <li>adj-&gt;ulet</li>
+    <li>adj-&gt;keras</li>
+    <li>adj-&gt;mantap</li>
+    <li>adj-&gt;gigih</li>
+  </NamerFactionRefugee.rulePack.rulesStrings>
+</LanguageData>

@@ -1,0 +1,121 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>r_name(p=2)->[empire] of [ofThing]</li>
+    <li>r_name(p=2)->The [empire] of [ofThing]</li>
+    <li>r_name->The Exodus [empire]</li>
+    <li>r_name->The Refugee [empire]</li>
+    <li>r_name->The Broken [empire]</li>
+    <li>r_name->The Shattered [empire]</li>
+    <li>r_name->The Fallen [empire]</li>
+    <li>r_name->The [Color] [empire]</li>
+    <li>empire(p=4)->Empire</li>
+    <li>empire->Commonwealth</li>
+    <li>empire->Imperium</li>
+    <li>empire->Dominion</li>
+    <li>empire->Sovereignty</li>
+    <li>ofThing(p=4)->[WordImperial]</li>
+    <li>ofThing->the Sun</li>
+    <li>ofThing->the Moon</li>
+    <li>ofThing->the Universe</li>
+    <li>ofThing->God</li>
+    <li>ofThing->Perfection</li>
+    <li>ofThing->Eternity</li>
+    <li>ofThing->the Spirit</li>
+  -->
+  <NamerFactionEmpire.rulePack.rulesStrings>
+    <li>r_name(p=2)-&gt;[empire] dari [ofThing]</li>
+    <li>r_name(p=2)-&gt;[empire] dari [ofThing]</li>
+    <li>r_name-&gt;Keluaran [empire]</li>
+    <li>r_name-&gt;Pengungsi [empire]</li>
+    <li>r_name-&gt;[empire] yang Rusak</li>
+    <li>r_name-&gt;[empire] yang Hancur</li>
+    <li>r_name-&gt;[empire] yang Jatuh</li>
+    <li>r_name-&gt;[Color] [empire]</li>
+    <li>empire(p=4)-&gt;Kerajaan</li>
+    <li>empire-&gt;Persemakmuran</li>
+    <li>empire-&gt;Kekaisaran</li>
+    <li>empire-&gt;Kekuasaan</li>
+    <li>empire-&gt;Kedaulatan</li>
+    <li>ofThing(p=4)-&gt;[WordImperial]</li>
+    <li>ofThing-&gt;Matahari</li>
+    <li>ofThing-&gt;bulan</li>
+    <li>ofThing-&gt;alam semesta</li>
+    <li>ofThing-&gt;Tuhan</li>
+    <li>ofThing-&gt;Kesempurnaan</li>
+    <li>ofThing-&gt;Keabadian</li>
+    <li>ofThing-&gt;Roh</li>
+  </NamerFactionEmpire.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=3)->[ImperialNameFirstMale] [ImperialNameLast]</li>
+    <li>r_name(p=2)->[ImperialNameFirstMale] [WordImperial]</li>
+    <li>r_name(p=2)->[WordImperial] [WordImperial]</li>
+  -->
+  <NamerPersonSophian.rulePack.rulesStrings>
+    <li>r_name(p=3)-&gt;[ImperialNameFirstMale] [ImperialNameLast]</li>
+    <li>r_name(p=2)-&gt;[ImperialNameFirstMale] [WordImperial]</li>
+    <li>r_name(p=2)-&gt;[WordImperial] [WordImperial]</li>
+  </NamerPersonSophian.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=3)->[ImperialNameFirstFemale] [ImperialNameLast]</li>
+    <li>r_name(p=2)->[ImperialNameFirstFemale] [WordImperial]</li>
+    <li>r_name(p=2)->[WordImperial] [WordImperial]</li>
+  -->
+  <NamerPersonSophianFemale.rulePack.rulesStrings>
+    <li>r_name(p=3)-&gt;[ImperialNameFirstFemale] [ImperialNameLast]</li>
+    <li>r_name(p=2)-&gt;[ImperialNameFirstFemale] [WordImperial]</li>
+    <li>r_name(p=2)-&gt;[WordImperial] [WordImperial]</li>
+  </NamerPersonSophianFemale.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name->[townname_wordgen]</li>
+    <li>r_name->[townname_fixed]</li>
+    <li>townname_wordgen->[WordImperial]</li>
+    <li>townname_wordgen->[WordImperial][townend]</li>
+    <li>townend(p=3)->ium</li>
+    <li>townend(p=3)->ior</li>
+    <li>townend(p=3)->polis</li>
+    <li>townend->nor</li>
+    <li>townend->lan</li>
+    <li>townend->lax</li>
+    <li>townend->lix</li>
+    <li>townend->lin</li>
+    <li>townend->lian</li>
+    <li>townend->phrum</li>
+    <li>townend->phor</li>
+    <li>townend->teor</li>
+    <li>townend->ople</li>
+    <li>townend->opium</li>
+    <li>townend->or</li>
+    <li>townend->aetor</li>
+    <li>townend->aeum</li>
+    <li>townend->aetium</li>
+    <li>townend->am</li>
+    <li>townend->aeum</li>
+  -->
+  <NamerSettlementEmpire.rulePack.rulesStrings>
+    <li>r_name-&gt;[townname_wordgen]</li>
+    <li>r_name-&gt;[townname_fixed]</li>
+    <li>townname_wordgen-&gt;[WordImperial]</li>
+    <li>townname_wordgen-&gt;[WordImperial][townend]</li>
+    <li>townend(p=3)-&gt;ium</li>
+    <li>townend(p=3)-&gt;ior</li>
+    <li>townend(p=3)-&gt;polis</li>
+    <li>townend-&gt;juga bukan</li>
+    <li>townend-&gt;lan</li>
+    <li>townend-&gt;longgar</li>
+    <li>townend-&gt;lix</li>
+    <li>townend-&gt;lin</li>
+    <li>townend-&gt;Lian</li>
+    <li>townend-&gt;phrum</li>
+    <li>townend-&gt;phor</li>
+    <li>townend-&gt;teor</li>
+    <li>townend-&gt;ople</li>
+    <li>townend-&gt;candu</li>
+    <li>townend-&gt;atau</li>
+    <li>townend-&gt;aetor</li>
+    <li>townend-&gt;aeum</li>
+    <li>townend-&gt;aetium</li>
+    <li>townend-&gt;pagi</li>
+    <li>townend-&gt;aeum</li>
+  </NamerSettlementEmpire.rulePack.rulesStrings>
+</LanguageData>

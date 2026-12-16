@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: install drill arm -->
+  <InstallDrillArm.label>pasang lengan bor</InstallDrillArm.label>
+  <!-- EN: Install a drill arm. -->
+  <InstallDrillArm.description>Pasang lengan bor.</InstallDrillArm.description>
+  <!-- EN: Installing drill arm. -->
+  <InstallDrillArm.jobString>Memasang lengan bor.</InstallDrillArm.jobString>
+  <!-- EN: install elbow blade -->
+  <InstallElbowBlade.label>pasang bilah siku</InstallElbowBlade.label>
+  <!-- EN: Install an elbow blade. -->
+  <InstallElbowBlade.description>Pasang bilah siku.</InstallElbowBlade.description>
+  <!-- EN: Installing elbow blade. -->
+  <InstallElbowBlade.jobString>Memasang bilah siku.</InstallElbowBlade.jobString>
+  <!-- EN: install field hand -->
+  <InstallFieldHand.label>pasang tangan ladang</InstallFieldHand.label>
+  <!-- EN: Install a field hand. -->
+  <InstallFieldHand.description>Pasang tangan ladang.</InstallFieldHand.description>
+  <!-- EN: Installing field hand. -->
+  <InstallFieldHand.jobString>Memasang tangan ladang.</InstallFieldHand.jobString>
+  <!-- EN: install hand talon -->
+  <InstallHandTalon.label>pasang cakar tangan</InstallHandTalon.label>
+  <!-- EN: Install a hand talon. -->
+  <InstallHandTalon.description>Pasang cakar tangan.</InstallHandTalon.description>
+  <!-- EN: Installing hand talon. -->
+  <InstallHandTalon.jobString>Memasang cakar tangan.</InstallHandTalon.jobString>
+  <!-- EN: install knee spike -->
+  <InstallKneeSpike.label>pasang duri lutut</InstallKneeSpike.label>
+  <!-- EN: Install a knee spike. -->
+  <InstallKneeSpike.description>Pasang duri lutut.</InstallKneeSpike.description>
+  <!-- EN: Installing knee spike. -->
+  <InstallKneeSpike.jobString>Memasang duri lutut.</InstallKneeSpike.jobString>
+  <!-- EN: install mindscrew -->
+  <InstallMindscrew.label>pasang sekrup pikiran</InstallMindscrew.label>
+  <!-- EN: Install a mindscrew. -->
+  <InstallMindscrew.description>Pasang sekrup pikiran.</InstallMindscrew.description>
+  <!-- EN: Installing mindscrew. -->
+  <InstallMindscrew.jobString>Memasang sekrup pikiran.</InstallMindscrew.jobString>
+  <!-- EN: install venom fangs -->
+  <InstallVenomFangs.label>pasang taring berbisa</InstallVenomFangs.label>
+  <!-- EN: Install venom fangs. -->
+  <InstallVenomFangs.description>Pasang taring berbisa.</InstallVenomFangs.description>
+  <!-- EN: Installing venom fangs. -->
+  <InstallVenomFangs.jobString>Memasang taring berbisa.</InstallVenomFangs.jobString>
+  <!-- EN: install venom talon -->
+  <InstallVenomTalon.label>pasang cakar berbisa</InstallVenomTalon.label>
+  <!-- EN: Install a venom talon. -->
+  <InstallVenomTalon.description>Pasang cakar berbisa.</InstallVenomTalon.description>
+  <!-- EN: Installing venom talon. -->
+  <InstallVenomTalon.jobString>Memasang cakar berbisa.</InstallVenomTalon.jobString>
+  <!-- EN: remove elbow blade -->
+  <RemoveElbowBlade.label>lepas bilah siku</RemoveElbowBlade.label>
+  <!-- EN: Remove elbow blade. -->
+  <RemoveElbowBlade.description>Lepas bilah siku.</RemoveElbowBlade.description>
+  <!-- EN: Removing elbow blade. -->
+  <RemoveElbowBlade.jobString>Melepas bilah siku.</RemoveElbowBlade.jobString>
+  <!-- EN: remove hand talon -->
+  <RemoveHandTalon.label>lepas cakar tangan</RemoveHandTalon.label>
+  <!-- EN: Remove hand talon. -->
+  <RemoveHandTalon.description>Lepas cakar tangan.</RemoveHandTalon.description>
+  <!-- EN: Removing hand talon. -->
+  <RemoveHandTalon.jobString>Melepas cakar tangan.</RemoveHandTalon.jobString>
+  <!-- EN: remove knee spike -->
+  <RemoveKneeSpike.label>lepas duri lutut</RemoveKneeSpike.label>
+  <!-- EN: Remove knee spike. -->
+  <RemoveKneeSpike.description>Lepas duri lutut.</RemoveKneeSpike.description>
+  <!-- EN: Removing knee spike. -->
+  <RemoveKneeSpike.jobString>Melepas duri lutut.</RemoveKneeSpike.jobString>
+  <!-- EN: remove venom fangs -->
+  <RemoveVenomFangs.label>lepas taring berbisa</RemoveVenomFangs.label>
+  <!-- EN: Remove venom fangs. -->
+  <RemoveVenomFangs.description>Lepas taring berbisa.</RemoveVenomFangs.description>
+  <!-- EN: Removing venom fangs. -->
+  <RemoveVenomFangs.jobString>Melepas taring berbisa.</RemoveVenomFangs.jobString>
+  <!-- EN: remove venom talon -->
+  <RemoveVenomTalon.label>lepas cakar berbisa</RemoveVenomTalon.label>
+  <!-- EN: Remove venom talon. -->
+  <RemoveVenomTalon.description>Lepas cakar berbisa.</RemoveVenomTalon.description>
+  <!-- EN: Removing venom talon. -->
+  <RemoveVenomTalon.jobString>Melepas cakar berbisa.</RemoveVenomTalon.jobString>
+</LanguageData>

@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <ScenarioTitle>Judul</ScenarioTitle>
+  <ScenPart_PlayerFaction>Faksi Anda akan menjadi {0}.</ScenPart_PlayerFaction>
+  <ScenPart_StartWithPawn>Mulai dengan 1 orang.</ScenPart_StartWithPawn>
+  <ScenPart_StartWithPawns>Mulai dengan {0} orang.</ScenPart_StartWithPawns>
+  <ScenPart_StartWithPawns_OutOf>dipilih dari</ScenPart_StartWithPawns_OutOf>
+  <RandomPet>hewan peliharaan acak</RandomPet>
+  <ScenPart_StartingResearchFinished>Mulai dengan riset: {0}</ScenPart_StartingResearchFinished>
+  <ScenPart_ArriveInDropPods>Tiba dengan drop pod.</ScenPart_ArriveInDropPods>
+  <ScenPart_StatFactor>Statistik "{0}" akan dikalikan secara universal dengan {1}.</ScenPart_StatFactor>
+  <ScenPart_SelectQuestDef>Pilih</ScenPart_SelectQuestDef>
+  <ScenPart_PawnsHaveHediff>{0} memiliki peluang {1} untuk memulai dengan {2}.</ScenPart_PawnsHaveHediff>
+  <ConfigurableSeverity>tingkat keparahan: {0}</ConfigurableSeverity>
+  <ScenPart_SetNeed>{0} memiliki peluang {1} untuk kebutuhan {2} diatur antara {3} dan {4}.</ScenPart_SetNeed>
+  <ConfigurableLevel>tingkat: {0}</ConfigurableLevel>
+  <ScenPart_PawnsHaveTrait>{0} memiliki peluang {1} untuk memulai dengan sifat: {2}</ScenPart_PawnsHaveTrait>
+  <ScenPart_OnPawnDeathExplode>Karakter dan makhluk meledak saat mati ({0}, radius {1}).</ScenPart_OnPawnDeathExplode>
+  <ScenPart_PawnsAreNaked>{0} memiliki peluang {1} untuk memulai tanpa pakaian.</ScenPart_PawnsAreNaked>
+  <ScenPart_StartingPawnAgeMin>Orang-orang Anda akan berusia minimal {0} tahun.</ScenPart_StartingPawnAgeMin>
+  <ScenPart_StartingPawnAgeMax>Orang-orang Anda akan berusia maksimal {0} tahun.</ScenPart_StartingPawnAgeMax>
+  <ScenPart_StartingPawnAgeRange>Orang-orang Anda akan berusia antara {0} dan {1} tahun.</ScenPart_StartingPawnAgeRange>
+  <ScenPart_StartWithSpecificColonists>Mulai dengan {0}.</ScenPart_StartWithSpecificColonists>
+  <PawnCount>{COUNT} {KINDLABEL}</PawnCount>
+  <ScenPart_Error>Satu atau beberapa bagian dalam skenario ini tidak dapat dimuat karena konten dari mod tidak tersedia.\n\nMuat skenario bersama semua mod yang dibutuhkan, atau tetap muat tanpa bagian skenario yang hilang.</ScenPart_Error>
+  <ScenPart_StartWith>Mulai dengan</ScenPart_StartWith>
+  <ScenPart_MapScatteredWith>Peta tersebar dengan</ScenPart_MapScatteredWith>
+  <ScenPart_PermaGameCondition>Kondisi permainan permanen</ScenPart_PermaGameCondition>
+  <ScenPart_DisableIncident>Insiden dinonaktifkan</ScenPart_DisableIncident>
+  <ScenPart_CreateIncident>Insiden dibuat</ScenPart_CreateIncident>
+  <ScenPart_DisallowBuilding>Tidak pernah bisa membangun</ScenPart_DisallowBuilding>
+  <ScenPart_PlanetLayerTag>Tag</ScenPart_PlanetLayerTag>
+  <ScenPart_PlanetLayerTag_Error>Tag harus unik</ScenPart_PlanetLayerTag_Error>
+  <ScenPart_PlanetLayerSettings>Pengaturan</ScenPart_PlanetLayerSettings>
+  <ScenPart_PlanetLayerSettings_UseDef>Gunakan definisi pengaturan</ScenPart_PlanetLayerSettings_UseDef>
+  <ScenPart_PlanetLayerSettings_SelectDef>Pilih</ScenPart_PlanetLayerSettings_SelectDef>
+  <ScenPart_PlanetLayerSettings_Position>Posisi</ScenPart_PlanetLayerSettings_Position>
+  <ScenPart_PlanetLayerSettings_Radius>Radius</ScenPart_PlanetLayerSettings_Radius>
+  <ScenPart_PlanetLayerSettings_UseSurfaceViewAngle>Gunakan sudut pandang permukaan</ScenPart_PlanetLayerSettings_UseSurfaceViewAngle>
+  <ScenPart_PlanetLayerSettings_ViewAngle>Sudut pandang</ScenPart_PlanetLayerSettings_ViewAngle>
+  <ScenPart_PlanetLayerSettings_ExtraCameraAltitude>Ketinggian kamera tambahan</ScenPart_PlanetLayerSettings_ExtraCameraAltitude>
+  <ScenPart_PlanetLayerSettings_Subdivisions>Pembagian</ScenPart_PlanetLayerSettings_Subdivisions>
+  <ScenPart_PlanetLayerSettings_BackgroundOffset>Offset kamera latar belakang</ScenPart_PlanetLayerSettings_BackgroundOffset>
+  <ScenPart_PlanetLayerSettings_BackgroundParallaxPerHundred>Paralaks latar belakang per 100 sel</ScenPart_PlanetLayerSettings_BackgroundParallaxPerHundred>
+  <ScenPart_PlanetLayerConnections>Koneksi</ScenPart_PlanetLayerConnections>
+  <ScenPart_PlanetLayerConnections_Add>Tambah koneksi</ScenPart_PlanetLayerConnections_Add>
+  <ScenPart_PlanetLayerConnections_Zoom>Tanpa zoom</ScenPart_PlanetLayerConnections_Zoom>
+  <ScenPart_PlanetLayerConnections_ZoomIn>Perbesar</ScenPart_PlanetLayerConnections_ZoomIn>
+  <ScenPart_PlanetLayerConnections_ZoomOut>Perkecil</ScenPart_PlanetLayerConnections_ZoomOut>
+  <ScenPart_PlanetLayerConnections_Fuel>Biaya bahan bakar</ScenPart_PlanetLayerConnections_Fuel>
+  <ScenPart_ForcedMapPlanetLayer>Lapisan planet</ScenPart_ForcedMapPlanetLayer>
+</LanguageData>

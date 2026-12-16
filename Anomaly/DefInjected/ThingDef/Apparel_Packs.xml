@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: deadlife pack -->
+  <Apparel_DeadlifePack.label>paket deadlife</Apparel_DeadlifePack.label>
+  <!-- EN: A single-use pack that launches a capsule which explodes into deadlife dust. The dust animates human and animal corpses as shamblers that will only attack your enemies.\n\nDeadlife dust is composed of microscopic machine-like archites which hang in the air. Where they touch a corpse, they induce a chaotic and violent resurrection. -->
+  <Apparel_DeadlifePack.description>Paket sekali pakai yang meluncurkan kapsul yang meledak menjadi debu deadlife. Debu menghidupkan mayat manusia dan hewan sebagai shambler yang hanya akan menyerang musuh Anda.\n\nDebu deadlife tersusun dari archite mirip mesin mikroskopis yang menggantung di udara. Di mana mereka menyentuh mayat, mereka menginduksi kebangkitan kacau dan kejam.</Apparel_DeadlifePack.description>
+  <!-- EN: charge -->
+  <Apparel_DeadlifePack.comps.CompApparelVerbOwner_Charged.chargeNoun>muatan</Apparel_DeadlifePack.comps.CompApparelVerbOwner_Charged.chargeNoun>
+  <!-- EN: deploy deadlife dust -->
+  <Apparel_DeadlifePack.verbs.deploy_deadlife_dust.label>deploy debu deadlife</Apparel_DeadlifePack.verbs.deploy_deadlife_dust.label>
+  <!-- EN: disruptor flare pack -->
+  <Apparel_DisruptorFlarePack.label>paket suar pengganggu</Apparel_DisruptorFlarePack.label>
+  <!-- EN: A utility pack that shoots disruptor flares. On impact, the flare burns a capsule of bioferrite, which creates a bright flash and a local psychic disruption. This stuns psychically sensitive creatures, revealing those that are invisible, and reducing their consciousness and movement speed for a short while. Afterwards, the flare continues to burn, lighting up a wide area for some time. -->
+  <Apparel_DisruptorFlarePack.description>Paket utilitas yang menembakkan suar pengganggu. Saat berdampak, suar membakar kapsul bioferrit, yang menciptakan kilat terang dan gangguan psikis lokal. Ini menyetrum makhluk sensitif secara psikis, mengungkapkan yang tak terlihat, dan mengurangi kesadaran serta kecepatan gerak mereka untuk sementara waktu. Setelahnya, suar terus terbakar, menerangi area luas untuk beberapa waktu.</Apparel_DisruptorFlarePack.description>
+  <!-- EN: flare -->
+  <Apparel_DisruptorFlarePack.comps.CompApparelReloadable.chargeNoun>suar</Apparel_DisruptorFlarePack.comps.CompApparelReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Apparel_DisruptorFlarePack.comps.CompApparelReloadable.cooldownGerund>dalam cooldown</Apparel_DisruptorFlarePack.comps.CompApparelReloadable.cooldownGerund>
+  <!-- EN: deploy flare -->
+  <Apparel_DisruptorFlarePack.verbs.deploy_flare.label>deploy suar</Apparel_DisruptorFlarePack.verbs.deploy_flare.label>
+  <!-- EN: turret pack -->
+  <Apparel_PackTurret.label>paket turret</Apparel_PackTurret.label>
+  <!-- EN: A wearable pack that allows the user to deploy a battery-powered turret. The pack contains a propulsion device, letting the user launch the turret a short distance. These turrets are effective for flanking and distracting enemies. However, the turret's limited AI can't be directly controlled, so it can cause friendly fire incidents. The turret battery lasts for several hours. -->
+  <Apparel_PackTurret.description>Paket yang dapat dipakai yang memungkinkan pengguna men-deploy turret bertenaga baterai. Paket berisi perangkat propulsi, memungkinkan pengguna meluncurkan turret jarak dekat. Turret ini efektif untuk manuver flank dan mengalihkan musuh. Namun, AI turret yang terbatas tidak dapat dikendalikan langsung, sehingga dapat menyebabkan insiden tembakan kawan. Baterai turret bertahan beberapa jam.</Apparel_PackTurret.description>
+  <!-- EN: charge -->
+  <Apparel_PackTurret.comps.CompApparelVerbOwner_Charged.chargeNoun>muatan</Apparel_PackTurret.comps.CompApparelVerbOwner_Charged.chargeNoun>
+  <!-- EN: deploy turret -->
+  <Apparel_PackTurret.verbs.deploy_turret.label>deploy turret</Apparel_PackTurret.verbs.deploy_turret.label>
+  <!-- EN: disruptor flare -->
+  <DisruptorFlare.label>suar pengganggu</DisruptorFlare.label>
+  <!-- EN: deadlife capsule -->
+  <Grenade_Deadlife.label>kapsul deadlife</Grenade_Deadlife.label>
+  <!-- EN: disruptor flare -->
+  <Grenade_DisruptorFlare.label>suar pengganggu</Grenade_DisruptorFlare.label>
+  <!-- EN: turret pack capsule -->
+  <Grenade_TurretPack.label>kapsul paket turret</Grenade_TurretPack.label>
+</LanguageData>

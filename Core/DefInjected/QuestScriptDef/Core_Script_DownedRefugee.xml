@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <OpportunitySite_DownedRefugee.questNameRules.rulesStrings>
+    <li>questName-&gt;Menyelamatkan [refugee_nameDef]</li>
+    <li>questName-&gt;Penyelamatan [refugee_nameDef]</li>
+    <li>questName-&gt;Penyelamatan [refugee_nameDef]</li>
+    <li>questName-&gt;Penyelamatan [refugee_nameDef]</li>
+  </OpportunitySite_DownedRefugee.questNameRules.rulesStrings>
+  <OpportunitySite_DownedRefugee.questDescriptionRules.rulesStrings>
+    <li>questDescription(askerIsNull==true)-&gt;[refugee_nameDef] menghubungi Anda dan meminta bantuan. [refugee_pronoun] terluka dan tidak dapat bergerak.\n\n[refugee_nameDef] berusia [refugee_age] tahun dan berprofesi sebagai [refugee_title]. [refugee_pronoun] berjanji akan bergabung dengan Anda jika Anda menyelamatkan [refugee_objective].\n\n[refugee_nameDef] mengatakan bahwa [allSitePartsDescriptionsExceptFirst][pawnInvolvedInQuestInfo]</li>
+    <li>questDescription(asker_factionLeader==True)-&gt;[asker_nameDef], [asker_faction_leaderTitle] dari [asker_faction_name], mengatakan bahwa teman [asker_possessive] terluka saat bepergian. Korbannya adalah [refugee_nameIndef], berusia [refugee_age] tahun, seorang [refugee_title].\n\n[asker_nameDef] tidak memiliki orang yang bisa diutus untuk menyelamatkan [refugee_nameDef], tetapi mengatakan bahwa jika Anda dapat sampai ke posisi [refugee_nameDef] dan menyelamatkan [refugee_objective], [refugee_pronoun] akan bergabung dengan Anda.\n\n[asker_nameDef] mengatakan bahwa [allSitePartsDescriptionsExceptFirst][pawnInvolvedInQuestInfo]</li>
+    <li>pawnInvolvedInQuestInfo(priority=1)-&gt;[refugee_pawnInvolvedInQuestInfo]</li>
+    <li>pawnInvolvedInQuestInfo-&gt;</li>
+  </OpportunitySite_DownedRefugee.questDescriptionRules.rulesStrings>
+</LanguageData>

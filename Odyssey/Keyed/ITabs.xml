@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: do X times -->
+  <FishRepeatMode_RepeatCount>lakukan X kali</FishRepeatMode_RepeatCount>
+  <!-- EN: do until you have X -->
+  <FishRepeatMode_TargetCount>lakukan sampai Anda memiliki X</FishRepeatMode_TargetCount>
+  <!-- EN: do forever -->
+  <FishRepeatMode_Forever>lakukan selamanya</FishRepeatMode_Forever>
+  <!-- EN: Fish population -->
+  <FishPopulation>Populasi ikan</FishPopulation>
+  <!-- EN: How many fish are in this body of water. Larger bodies of water have more fish and will recover fish populations faster. -->
+  <FishPopulationDesc>Berapa banyak ikan yang ada di perairan ini. Perairan yang lebih besar memiliki lebih banyak ikan dan akan memulihkan populasi ikan lebih cepat.</FishPopulationDesc>
+  <!-- EN: Minimum population -->
+  <MinimumPopulation>Populasi minimal</MinimumPopulation>
+  <!-- EN: Colonists won't fish if the fish population is under this limit. Fishing yields are lower if there are less than 300 fish. -->
+  <MinimumPopulationDesc>Penjajah tidak akan menangkap ikan jika populasi ikan berada di bawah batas ini. Hasil penangkapan ikan lebih rendah jika jumlah ikan kurang dari 300 ekor.</MinimumPopulationDesc>
+  <!-- EN: uncommon -->
+  <Uncommon>luar biasa</Uncommon>
+  <!-- EN: When toggled off, colonists will avoid catching this fish. -->
+  <ToggleFishAvoid>Jika dimatikan, kolonis akan menghindari penangkapan ikan ini.</ToggleFishAvoid>
+</LanguageData>

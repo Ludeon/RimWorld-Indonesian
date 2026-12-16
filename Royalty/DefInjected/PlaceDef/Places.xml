@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>place_name->Sophiamunda</li>
+    <li>place_adjective->Sophian</li>
+    <li>place_summary->techno-feudal world</li>
+    <li>place_community->castle</li>
+    <li>place_community->palace</li>
+    <li>place_job->knight</li>
+    <li>place_job->squire</li>
+    <li>place_job->duke</li>
+    <li>place_job->maid</li>
+    <li>place_job->swordsmith</li>
+    <li>place_personalWeapon->persona plasmasword</li>
+    <li>place_personalWeapon->warhammer</li>
+    <li>place_massWeapon->an orbital mech cluster targeter</li>
+    <li>place_massWeapon->a bio-engineered plague</li>
+    <li>place_massWeapon->an army of fallen knights</li>
+    <li>place_foeLeader->revolutionist</li>
+    <li>place_foeSoldiers->rebels</li>
+  -->
+  <Sophiamunda.placeRules.rulesStrings>
+    <li>place_name-&gt;Sophiamunda</li>
+    <li>place_adjective-&gt;Sophian</li>
+    <li>place_summary-&gt;dunia tekno-feodal</li>
+    <li>place_community-&gt;kastil</li>
+    <li>place_community-&gt;istana</li>
+    <li>place_job-&gt;ksatria</li>
+    <li>place_job-&gt;pengawal</li>
+    <li>place_job-&gt;adipati</li>
+    <li>place_job-&gt;pembantu</li>
+    <li>place_job-&gt;ahli pedang</li>
+    <li>place_personalWeapon-&gt;pedang plasma persona</li>
+    <li>place_personalWeapon-&gt;palu perang</li>
+    <li>place_massWeapon-&gt;target klaster mekanoid orbital</li>
+    <li>place_massWeapon-&gt;wabah yang direkayasa secara biologis</li>
+    <li>place_massWeapon-&gt;pasukan ksatria yang gugur</li>
+    <li>place_foeLeader-&gt;revolusioner</li>
+    <li>place_foeSoldiers-&gt;pemberontak</li>
+  </Sophiamunda.placeRules.rulesStrings>
+</LanguageData>

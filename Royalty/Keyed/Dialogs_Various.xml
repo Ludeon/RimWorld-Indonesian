@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: The amount of {FACTION_royalFavorLabel} that your negotiator will personally receive as a result of this deal. -->
+  <RoyalFavorDescription>Jumlah {FACTION_royalFavorLabel} yang akan diterima langsung oleh negosiator Anda sebagai hasil kesepakatan ini.</RoyalFavorDescription>
+  <!-- EN: Required apparel -->
+  <RoyalTitleTooltipRequiredApparel>Pakaian yang disyaratkan</RoyalTitleTooltipRequiredApparel>
+  <!-- EN: Minimum apparel quality -->
+  <RoyalTitleTooltipRequiredApparelQuality>Kualitas pakaian minimum</RoyalTitleTooltipRequiredApparelQuality>
+  <!-- EN: Bedroom requirements -->
+  <RoyalTitleTooltipBedroomRequirements>Syarat kamar tidur</RoyalTitleTooltipBedroomRequirements>
+  <!-- EN: Throneroom requirements -->
+  <RoyalTitleTooltipThroneroomRequirements>Syarat ruang takhta</RoyalTitleTooltipThroneroomRequirements>
+  <!-- EN: Title privileges -->
+  <RoyalTitleTooltipPermits>Hak istimewa gelar</RoyalTitleTooltipPermits>
+  <!-- EN: Holders of this title must be covered in some combination of -->
+  <RoyalTitleRequiredApparelStatDescription>Pemegang gelar ini harus mengenakan salah satu kombinasi berikut</RoyalTitleRequiredApparelStatDescription>
+  <!-- EN: Any prestige armor -->
+  <ApparelRequirementAnyPrestigeArmor>Zirah prestise apa pun</ApparelRequirementAnyPrestigeArmor>
+  <!-- EN: Any psycaster apparel -->
+  <ApparelRequirementAnyPsycasterApparel>Pakaian psikaster apa pun</ApparelRequirementAnyPsycasterApparel>
+  <!-- EN: or any psycaster or prestige apparel -->
+  <ApparelRequirementOrAnyPsycasterOrPrestigeApparel>atau pakaian psikaster atau prestise apa pun</ApparelRequirementOrAnyPsycasterOrPrestigeApparel>
+  <!-- EN: Disallowed work types -->
+  <DisabledWorkTypes>Jenis pekerjaan yang dilarang</DisabledWorkTypes>
+  <!-- EN: Allowed foods -->
+  <RoyalTitleRequiredMeals>Makanan yang diizinkan</RoyalTitleRequiredMeals>
+  <!-- EN: A holder of this title will only eat these foods, unless they are starving or on a caravan. -->
+  <RoyalTitleRequiredMealsDesc>Pemegang gelar ini hanya akan makan makanan berikut, kecuali jika mereka kelaparan atau sedang dalam karavan.</RoyalTitleRequiredMealsDesc>
+  <!-- EN: According to laws of {FACTION_name}, one must have the title of {TITLE} to legally use a {IMPLANT}.\n\n{VIOLATIONTRIGGER}, there is a chance {FACTION_name} will detect its psychic signature. This will lead to diplomatic consequences. -->
+  <RoyalImplantIllegalUseWarning>Menurut hukum {FACTION_name}, seseorang harus memiliki gelar {TITLE} untuk menggunakan {IMPLANT} secara sah.\n\n{VIOLATIONTRIGGER}, ada kemungkinan {FACTION_name} mendeteksi tanda tangan psikisnya. Hal ini akan menimbulkan konsekuensi diplomatik.</RoyalImplantIllegalUseWarning>
+  <!-- EN: Install this implant anyway? -->
+  <RoyalImplantInstallConfirmation>Tetap pasang implan ini?</RoyalImplantInstallConfirmation>
+  <!-- EN: Upgrade this implant anyway? -->
+  <RoyalImplantUpgradeConfirmation>Tetap tingkatkan implan ini?</RoyalImplantUpgradeConfirmation>
+  <!-- EN: Once bonded to a wielder, the weapon's persona will refuse to be wielded by anyone else. -->
+  <BladelinkEquipWarning>Setelah terikat dengan penggunanya, persona senjata akan menolak dipegang oleh siapa pun lain.</BladelinkEquipWarning>
+  <!-- EN: The weapon has the following traits -->
+  <BladelinkEquipWarningTraits>Senjata ini memiliki ciri berikut</BladelinkEquipWarningTraits>
+  <!-- EN: Are you sure you want to equip this item? -->
+  <RoyalWeaponEquipConfirmation>Yakin ingin memakai barang ini?</RoyalWeaponEquipConfirmation>
+  <!-- EN: Target is psychically deaf. -->
+  <AbilityTargetPsychicallyDeaf>Target tuli secara psikis.</AbilityTargetPsychicallyDeaf>
+  <!-- EN: This is illegal for {PAWN_labelShort}. Requires {TITLE} title. -->
+  <PsycastIsIllegal>Ini ilegal untuk {PAWN_labelShort}. Memerlukan gelar {TITLE}.</PsycastIsIllegal>
+  <!-- EN: Cannot skip {PAWN_labelShort} -->
+  <CannotSkipTarget>Tidak dapat melompati {PAWN_labelShort}</CannotSkipTarget>
+  <!-- EN: Too large -->
+  <CannotSkipTargetTooLarge>Terlalu besar</CannotSkipTargetTooLarge>
+  <!-- EN: Psychic resistance -->
+  <CannotSkipTargetPsychicResistant>Ketahanan psikis</CannotSkipTargetPsychicResistant>
+  <!-- EN: This quest will reward {FACTION_royalFavorLabel} and thus royal titles for {PAWN_labelShort}. -->
+  <QuestGivesRoyalFavor>Misi ini akan memberikan {FACTION_royalFavorLabel} dan karena itu gelar kerajaan untuk {PAWN_labelShort}.</QuestGivesRoyalFavor>
+  <!-- EN: {PAWN_labelShort} is incapable of social tasks. Those with royal titles have great need of social skills, so if {PAWN_labelShort} gains a title, {PAWN_pronoun} may have a difficult time. Another colonist might be more socially-adept. -->
+  <RoyalIncapableOfSocial>{PAWN_labelShort} tidak mampu melakukan tugas sosial. Mereka yang memiliki gelar kerajaan sangat membutuhkan keterampilan sosial, jadi jika {PAWN_labelShort} memperoleh gelar, {PAWN_pronoun} mungkin akan kesulitan. Kolonis lain mungkin lebih lihai dalam sosial.</RoyalIncapableOfSocial>
+  <!-- EN: Since {PAWN_labelShort} is {2}, {PAWN_pronoun} will demand that the title's privileges be fully respected. {PAWN_labelShort} may refuse to do certain work types or eat low-class food, and will issue decrees. Another colonist would probably be more flexible. -->
+  <RoyalWithConceitedTrait>Karena {PAWN_labelShort} adalah {2}, {PAWN_pronoun} akan menuntut agar hak istimewa gelar ini dihormati sepenuhnya. {PAWN_labelShort} dapat menolak melakukan jenis pekerjaan tertentu atau makan makanan kelas rendah, dan akan mengeluarkan dekrit. Kolonis lain mungkin lebih fleksibel.</RoyalWithConceitedTrait>
+  <!-- EN: Since {PAWN_labelShort} is {2}, the psylink might not be useful for {PAWN_objective}. -->
+  <RoyalWithTraitAffectingPsylinkNegatively>Karena {PAWN_labelShort} adalah {2}, psilink mungkin tidak berguna untuk {PAWN_objective}.</RoyalWithTraitAffectingPsylinkNegatively>
+  <!-- EN: {PAWN_labelShort}'s psylink is not at a high enough level to use {ABILITY}.\n\nGain this power anyways? -->
+  <PsylinkTooLowForGainAbility>Psilink {PAWN_labelShort} belum cukup tinggi untuk menggunakan {ABILITY}.\n\nTetap peroleh kekuatan ini?</PsylinkTooLowForGainAbility>
+  <!-- EN: This shuttle is empty. If you send it away, you won't be able to use it again.\n\nSend it anyways? -->
+  <SendShuttleWithNoContents>Pesawat ulang alik ini kosong. Jika Anda mengirimnya pergi, Anda tidak akan dapat menggunakannya lagi.\n\nTetap kirim?</SendShuttleWithNoContents>
+  <!-- EN: These resources would weigh the caravan down and make it unable to move.\n\nCall for them anyways? -->
+  <DropResourcesOverweightConfirm>Sumber daya ini akan membebani karavan dan membuatnya tidak dapat bergerak.\n\nTetap minta mereka?</DropResourcesOverweightConfirm>
+</LanguageData>

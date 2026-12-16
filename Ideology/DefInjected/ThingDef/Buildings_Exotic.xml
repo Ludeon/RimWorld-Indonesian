@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: spacedrone -->
+  <Spacedrone.label>spacedrone</Spacedrone.label>
+  <!-- EN: An ancient ultratech spacedrone. -->
+  <Spacedrone.description>Spacedrone ultratech kuno.</Spacedrone.description>
+  <!-- EN: Hack to access computer. -->
+  <Spacedrone.comps.CompHackable.notHackedInspectString>Retas untuk mengakses komputer.</Spacedrone.comps.CompHackable.notHackedInspectString>
+</LanguageData>

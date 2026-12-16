@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: decree failed -->
+  <DecreeFailed.stages.decree_failed.label>dekrit gagal</DecreeFailed.stages.decree_failed.label>
+  <!-- EN: My noble authority has not been respected as it should be. -->
+  <DecreeFailed.stages.decree_failed.description>Otoritas muliaku tidak dihormati sebagaimana mestinya.</DecreeFailed.stages.decree_failed.description>
+  <!-- EN: decree satisfied -->
+  <DecreeMet.stages.decree_satisfied.label>dekrit terpenuhi</DecreeMet.stages.decree_satisfied.label>
+  <!-- EN: My noble authority has been respected as it should be. -->
+  <DecreeMet.stages.decree_satisfied.description>Otoritas muliaku telah dihormati sebagaimana mestinya.</DecreeMet.stages.decree_satisfied.description>
+  <!-- EN: disinherited -->
+  <Disinherited.stages.disinherited.label>dicabut warisan</Disinherited.stages.disinherited.label>
+  <!-- EN: I was disinherited of my title. Do I need to get medieval on these people? -->
+  <Disinherited.stages.disinherited.description>Aku dicabut dari gelarku. Apakah aku harus bertindak keras kepada orang-orang ini?</Disinherited.stages.disinherited.description>
+  <!-- EN: neuroquake echo -->
+  <NeuroquakeEcho.stages.neuroquake_echo.label>gema neurogempa</NeuroquakeEcho.stages.neuroquake_echo.label>
+  <!-- EN: Distant, unfamilliar echoes of terror and grief. It makes me feel nervous and shaky. -->
+  <NeuroquakeEcho.stages.neuroquake_echo.description>Gema ketakutan dan duka yang jauh dan tak dikenal. Hal itu membuatku gugup dan gemetar.</NeuroquakeEcho.stages.neuroquake_echo.description>
+</LanguageData>

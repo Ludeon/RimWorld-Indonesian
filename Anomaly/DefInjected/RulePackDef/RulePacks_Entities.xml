@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_definite] leaped onto [SUBJECT_definite] and began digesting [SUBJECT_objective].</li>
+  -->
+  <Event_DevourerConsumeLeap.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_definite] melompat ke [SUBJECT_definite] dan mulai mencerna [SUBJECT_objective].</li>
+  </Event_DevourerConsumeLeap.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_definite] vomited [SUBJECT_definite] up.</li>
+  -->
+  <Event_DevourerDigestionAborted.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_definite] memuntahkan [SUBJECT_definite].</li>
+  </Event_DevourerDigestionAborted.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_definite] digested [SUBJECT_definite].</li>
+  -->
+  <Event_DevourerDigestionCompleted.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_definite] mencerna [SUBJECT_definite].</li>
+  </Event_DevourerDigestionCompleted.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_definite] put [SUBJECT_definite] into a trance.</li>
+  -->
+  <Event_Hypnotized.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_definite] menempatkan [SUBJECT_definite] dalam trans.</li>
+  </Event_Hypnotized.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_definite] emerged from [SUBJECT_definite].</li>
+  -->
+  <Event_MetalhorrorEmerged.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_definite] muncul dari [SUBJECT_definite].</li>
+  </Event_MetalhorrorEmerged.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_definite] psychically incinerated [SUBJECT_definite]'s brain.</li>
+  -->
+  <Event_UnnaturalCorpseAttack.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_definite] membakar otak [SUBJECT_definite] secara psikis.</li>
+  </Event_UnnaturalCorpseAttack.rulePack.rulesStrings>
+  <!-- EN:
+    <li>verb-&gt;breathing</li>
+    <li>verb-&gt;shuddering</li>
+    <li>verb-&gt;shivering</li>
+    <li>verb-&gt;creaking</li>
+    <li>verb-&gt;rasping</li>
+    <li>verb-&gt;scraping</li>
+    <li>verb-&gt;hissing</li>
+    <li>verb-&gt;groaning</li>
+    <li>verb-&gt;grumbling</li>
+    <li>verb-&gt;chattering</li>
+    <li>verb-&gt;clicking</li>
+    <li>verb-&gt;wheezing</li>
+    <li>verb-&gt;rattling</li>
+    <li>verb-&gt;twitching</li>
+    <li>verb-&gt;gnashing</li>
+    <li>verb-&gt;coughing</li>
+  -->
+  <RevenantNoises.rulePack.rulesStrings>
+    <li>verb-&gt;bernapas</li>
+    <li>verb-&gt;menggigil hebat</li>
+    <li>verb-&gt;gemetar</li>
+    <li>verb-&gt;berderit</li>
+    <li>verb-&gt;mengerang serak</li>
+    <li>verb-&gt;menggesek</li>
+    <li>verb-&gt;mendesis</li>
+    <li>verb-&gt;mengerang</li>
+    <li>verb-&gt;menggerutu</li>
+    <li>verb-&gt;menggertakkan gigi</li>
+    <li>verb-&gt;mengklik</li>
+    <li>verb-&gt;mengi</li>
+    <li>verb-&gt;berderak</li>
+    <li>verb-&gt;berkedut</li>
+    <li>verb-&gt;mengertakkan</li>
+    <li>verb-&gt;batuk</li>
+  </RevenantNoises.rulePack.rulesStrings>
+</LanguageData>

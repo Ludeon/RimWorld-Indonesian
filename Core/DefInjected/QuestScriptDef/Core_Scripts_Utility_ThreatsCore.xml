@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Util_Raid.questDescriptionRules.rulesStrings>
+    <li>threatDescription-&gt;[enemyFaction_pawnsPlural] dari [enemyFaction_name] akan menyerang Anda. Kelompok mereka terdiri dari:\n\n[raidPawnKinds]\n\n[raidArrivalModeInfo]</li>
+  </Util_Raid.questDescriptionRules.rulesStrings>
+  <Util_MechCluster.questDescriptionRules.rulesStrings>
+    <li>threatDescription-&gt;klaster mekanoid akan mendarat di [map_definite] berisi:\n\n[allThreats]</li>
+  </Util_MechCluster.questDescriptionRules.rulesStrings>
+  <Util_RaidDelayRepeatable.questDescriptionRules.rulesStrings>
+    <li>pawnKindsParagraph(raidCount==1)-&gt;Kelompok [enemyFaction_pawnsPlural] terdiri dari: \n\n[raid0/raidPawnKinds]\n\n[raid0/raidArrivalModeInfo]</li>
+    <li>pawnKindsParagraph(raidCount==2)-&gt;Kelompok pertama [enemyFaction_pawnsPlural] terdiri dari: \n\n[raid0/raidPawnKinds]\n\nKelompok kedua yang seukuran akan menyusul sebentar lagi.</li>
+    <li>pawnKindsParagraph(raidCount==3)-&gt;Kelompok pertama [enemyFaction_pawnsPlural] terdiri dari: \n\n[raid0/raidPawnKinds]\n\nDua kelompok seukuran akan menyusul sebentar lagi.</li>
+    <li>pawnKindsParagraph(raidCount&gt;=4)-&gt;Kelompok pertama [enemyFaction_pawnsPlural] terdiri dari: \n\n[raid0/raidPawnKinds]\n\n[raidCountMinusOne] kelompok seukuran akan menyusul sebentar lagi.</li>
+    <li>numGroupsOf(raidCount==1)-&gt;</li>
+    <li>numGroupsOf(raidCount==2)-&gt;dua kelompok</li>
+    <li>numGroupsOf(raidCount==3)-&gt;tiga kelompok</li>
+    <li>numGroupsOf(raidCount&gt;=4)-&gt;[raidCount] kelompok</li>
+  </Util_RaidDelayRepeatable.questDescriptionRules.rulesStrings>
+</LanguageData>

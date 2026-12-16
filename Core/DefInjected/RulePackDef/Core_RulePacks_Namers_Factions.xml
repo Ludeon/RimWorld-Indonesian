@@ -1,0 +1,179 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NamerInitialSettlementColony.rulePack.rulesStrings>
+    <li>r_name-&gt;Koloni</li>
+  </NamerInitialSettlementColony.rulePack.rulesStrings>
+  <NamerInitialSettlementTribe.rulePack.rulesStrings>
+    <li>r_name-&gt;Desa</li>
+  </NamerInitialSettlementTribe.rulePack.rulesStrings>
+  <NamerFactionOutlander.rulePack.rulesStrings>
+    <li>r_name(p=3)-&gt;[nearnameinitial]</li>
+    <li>r_name-&gt;[nearnameinitial] [political_union_outlander]</li>
+    <li>r_name-&gt;[nearnameinitial] [political_adjective] [political_union_outlander]</li>
+    <li>r_name-&gt;[political_union_outlander] dari [nearnameinitial]</li>
+    <li>r_name-&gt;[political_adjective] [political_union_outlander] dari [nearnameinitial]</li>
+    <li>nearnameinitial(p=3)-&gt;[PlaceOutlander]</li>
+    <li>nearnameinitial-&gt;[Direction] [PlaceOutlander]</li>
+  </NamerFactionOutlander.rulePack.rulesStrings>
+  <NamerSettlementOutlander.rulePack.rulesStrings>
+    <li>r_name(p=12)-&gt;[townname_wordgen]</li>
+    <li>r_name(p=6)-&gt;[townname_fixed]</li>
+    <li>r_name(p=4)-&gt;[townname_combo]</li>
+    <li>r_name-&gt;[townname_near]</li>
+    <li>topicalnoun-&gt;[Vegetable]</li>
+    <li>topicalnoun-&gt;[Game]</li>
+    <li>topicalnoun-&gt;[BodyPart]</li>
+    <li>townname_combo-&gt;[topicalnoun] [TerrainFeature]</li>
+    <li>townname_combo-&gt;[topicalnoun] [Community]</li>
+    <li>townname_combo-&gt;[TerrainFeature] [topicalnoun]</li>
+    <li>townname_combo-&gt;[Community] [topicalnoun]</li>
+    <li>townname_combo(p=2)-&gt;[TerrainFeature] [concept_positive]</li>
+    <li>townname_combo(p=2)-&gt;[concept_positive] [TerrainFeature]</li>
+    <li>townname_combo(p=2)-&gt;[concept_positive] [Community]</li>
+    <li>townname_combo(p=3)-&gt;[TerrainFeature] [Character]</li>
+    <li>townname_combo(p=3)-&gt;[Community] [Character]</li>
+    <li>townname_near-&gt;[nearnameinitial]-di-[TerrainFeature]</li>
+    <li>townname_near-&gt;[nearnameinitial]-dekat-[TerrainFeature]</li>
+    <li>townname_near-&gt;[nearnameinitial]-atas-[TerrainFeature]</li>
+    <li>nearnameinitial-&gt;[townname_wordgen]</li>
+    <li>nearnameinitial-&gt;[Community]</li>
+    <li>townname_wordgen(p=2)-&gt;[SylE][SylE]</li>
+    <li>townname_wordgen(p=2)-&gt;[SylE][SylE][SylE]</li>
+    <li>townname_wordgen(p=2)-&gt;[SylE][townend]</li>
+    <li>townname_wordgen(p=2)-&gt;[SylE][SylE][townend]</li>
+    <li>townname_wordgen-&gt;[TerrainFeature][townend]</li>
+    <li>townname_wordgen-&gt;[topicalnoun][townend]</li>
+    <li>townend-&gt;ville</li>
+    <li>townend-&gt;town</li>
+    <li>townend-&gt;hurst</li>
+    <li>townend-&gt;bourne</li>
+    <li>townend-&gt;brad</li>
+    <li>townend-&gt;dale</li>
+    <li>townend-&gt;hope</li>
+    <li>townend-&gt;ing</li>
+    <li>townend-&gt;ness</li>
+    <li>townend-&gt;mere</li>
+    <li>townend-&gt;shaw</li>
+    <li>townend-&gt;wick</li>
+    <li>townend-&gt;ton</li>
+    <li>townend-&gt;ston</li>
+    <li>townend-&gt;os</li>
+    <li>townend-&gt;den</li>
+    <li>townend-&gt;tas</li>
+    <li>townend-&gt;wood</li>
+    <li>townend-&gt;land</li>
+    <li>townend-&gt;worth</li>
+    <li>townend-&gt;roon</li>
+    <li>townend-&gt;ron</li>
+    <li>townend-&gt;well</li>
+  </NamerSettlementOutlander.rulePack.rulesStrings>
+  <NamerFactionTribal.rulePack.rulesStrings>
+    <li>r_name-&gt;[tribalworld] [political_union_tribal]</li>
+    <li>r_name-&gt;The [tribalworld] [political_union_tribal]</li>
+    <li>r_name-&gt;The [WordTribal] of the [TerrainFeature]</li>
+    <li>r_name-&gt;[political_union_tribal] dari [WordTribal]</li>
+    <li>r_name-&gt;[Color] [Animal] [WordTribal]</li>
+    <li>r_name-&gt;[political_union_tribal] dari [TerrainFeature]</li>
+  </NamerFactionTribal.rulePack.rulesStrings>
+  <NamerSettlementTribal.rulePack.rulesStrings>
+    <li>r_name(p=2)-&gt;[WordTribal]</li>
+    <li>r_name-&gt;[Color] [WordTribal]</li>
+    <li>r_name-&gt;[Color] [TerrainFeature]</li>
+    <li>r_name-&gt;[WordTribal] [TerrainFeature]</li>
+  </NamerSettlementTribal.rulePack.rulesStrings>
+  <NamerFactionPirate.rulePack.rulesStrings>
+    <li>r_name-&gt;[AnimalBadass]</li>
+    <li>r_name-&gt;[AnimalBadass] Pria</li>
+    <li>r_name-&gt;[AnimalBadass] dari [ConceptBadass]</li>
+    <li>r_name-&gt;[PersonBadass] dari [ConceptBadass]</li>
+    <li>r_name-&gt;[PersonBadass]</li>
+    <li>r_name-&gt;[Enemy]</li>
+    <li>r_name-&gt;[Weapon] Pria</li>
+    <li>r_name-&gt;[Weapon]</li>
+    <li>r_name-&gt;[Weapon] [AnimalBadass]</li>
+    <li>r_name-&gt;[Weapon] [Enemy]</li>
+    <li>r_name-&gt;[ColorBadass] [Weapon]</li>
+    <li>r_name-&gt;[ColorBadass] [AnimalBadass]</li>
+    <li>r_name-&gt;[ColorBadass] [PersonBadass]</li>
+    <li>r_name-&gt;[ColorBadass] [Enemy]</li>
+    <li>r_name-&gt;[PersonBadass] [groupname]</li>
+    <li>r_name-&gt;[Enemy] [Enemy]</li>
+    <li>r_name-&gt;[AdjectiveBadass] [groupname]</li>
+    <li>r_name-&gt;[AdjectiveBadass] [AnimalBadass]</li>
+    <li>r_name-&gt;[AdjectiveBadass] [Enemy]</li>
+    <li>r_name-&gt;[AdjectiveBadass] [PersonBadass]</li>
+    <li>r_name-&gt;[PersonAlly] dari [ConceptBadass]</li>
+    <li>r_name(p=0.4)-&gt;Para Pemakan [Gore]</li>
+    <li>r_name-&gt;[Enemy] milik [NamePerson]</li>
+    <li>r_name-&gt;[AnimalBadass] milik [NamePerson]</li>
+    <li>r_name-&gt;[Weapon] milik [NamePerson]</li>
+    <li>r_name-&gt;[Weapon] [groupname]</li>
+    <li>r_name-&gt;[ConceptBadass] [groupname]</li>
+  </NamerFactionPirate.rulePack.rulesStrings>
+  <NamerSettlementPirate.rulePack.rulesStrings>
+    <li>r_name(p=4)-&gt;[townname_combo]</li>
+    <li>r_name-&gt;[townname_wordgen]</li>
+    <li>townname_combo-&gt;[ConceptBadass]'s' [geography]</li>
+    <li>townname_combo-&gt;[geography] [AnimalBadass]</li>
+    <li>townname_combo-&gt;[ConceptBadass] [geography]</li>
+    <li>townname_combo-&gt;[geography] [ConceptBadass]</li>
+    <li>townname_combo-&gt;[PersonBadass] [geography]</li>
+    <li>townname_combo-&gt;[geography] [PersonBadass]</li>
+    <li>townname_combo-&gt;[geography] [Enemy]</li>
+    <li>townname_combo-&gt;[Enemy] [geography]</li>
+    <li>townname_combo-&gt;[geography] [Weapon]</li>
+    <li>townname_combo-&gt;[Weapon] [geography]</li>
+    <li>townname_combo-&gt;[ColorBadass] [geography]</li>
+    <li>geography(p=2)-&gt;[TerrainFeature]</li>
+    <li>geography-&gt;[Community]</li>
+    <li>townname_wordgen(p=2)-&gt;[SylE][SylE]</li>
+    <li>townname_wordgen(p=2)-&gt;[SylE][SylE][SylE]</li>
+    <li>townname_wordgen(p=2)-&gt;[SylE][townendevil]</li>
+    <li>townname_wordgen(p=2)-&gt;[SylE][SylE][townendevil]</li>
+    <li>townendevil-&gt;vast</li>
+    <li>townendevil-&gt;varg</li>
+    <li>townendevil-&gt;vix</li>
+    <li>townendevil-&gt;tor</li>
+    <li>townendevil-&gt;tear</li>
+    <li>townendevil-&gt;cut</li>
+    <li>townendevil-&gt;lop</li>
+    <li>townendevil-&gt;oze</li>
+    <li>townendevil-&gt;ozzle</li>
+    <li>townendevil-&gt;latch</li>
+    <li>townendevil-&gt;lock</li>
+    <li>townendevil-&gt;burn</li>
+    <li>townendevil-&gt;sear</li>
+    <li>townendevil-&gt;shank</li>
+    <li>townendevil-&gt;hurt</li>
+    <li>townendevil-&gt;vash</li>
+    <li>townendevil-&gt;warg</li>
+    <li>townendevil-&gt;wug</li>
+    <li>townendevil-&gt;thot</li>
+    <li>townendevil-&gt;thard</li>
+    <li>townendevil-&gt;thad</li>
+  </NamerSettlementPirate.rulePack.rulesStrings>
+  <NamerFactionMechanoid.rulePack.rulesStrings>
+    <li>r_name-&gt;[msyl][msyl] [mechhive]</li>
+    <li>mechhive-&gt;sarang lebah</li>
+    <li>msyl-&gt;nyar</li>
+    <li>msyl-&gt;alg</li>
+    <li>msyl-&gt;xan</li>
+    <li>msyl-&gt;zel</li>
+    <li>msyl-&gt;kil</li>
+    <li>msyl-&gt;len</li>
+    <li>msyl-&gt;lax</li>
+    <li>msyl-&gt;alph</li>
+    <li>msyl-&gt;ome</li>
+    <li>msyl-&gt;iri</li>
+    <li>msyl-&gt;slin</li>
+    <li>msyl-&gt;toth</li>
+    <li>msyl-&gt;arth</li>
+    <li>msyl-&gt;unth</li>
+    <li>msyl-&gt;ox</li>
+    <li>msyl-&gt;arm</li>
+    <li>msyl-&gt;murd</li>
+    <li>msyl-&gt;zen</li>
+    <li>msyl-&gt;yoth</li>
+    <li>msyl-&gt;lite</li>
+  </NamerFactionMechanoid.rulePack.rulesStrings>
+</LanguageData>

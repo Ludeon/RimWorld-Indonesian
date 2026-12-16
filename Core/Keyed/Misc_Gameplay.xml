@@ -1,0 +1,988 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HitPointsBasic>Poin Kesehatan</HitPointsBasic>
+  <WorkLeft>Pekerjaan Tersisa</WorkLeft>
+  <Contents>Isi</Contents>
+  <ContainedResources>Sumber Daya Terkandung</ContainedResources>
+  <ForPrisonerUse>Untuk Tahanan</ForPrisonerUse>
+  <InPrisonCell>Di Sel Penjara: Untuk Tahanan</InPrisonCell>
+  <ForColonistUse>Untuk Kolonis</ForColonistUse>
+  <MedicalBed>Medis</MedicalBed>
+  <Owner>Pemilik</Owner>
+  <Owners>Para Pemilik</Owners>
+  <AssignedColonist>Kolonis yang Ditugaskan</AssignedColonist>
+  <BedUncomfortableTemperature>Suhu ruangan tidak nyaman</BedUncomfortableTemperature>
+  <BedUnsafeTemperature>Suhu ruangan berbahaya</BedUnsafeTemperature>
+  <DiedOn>Meninggal pada {0}</DiedOn>
+  <Nobody>Tidak Ada</Nobody>
+  <Unowned>Tidak Dimiliki</Unowned>
+  <DeadTime>Sudah Mati Selama {0}</DeadTime>
+  <WalkSpeed>Kecepatan Jalan {0}</WalkSpeed>
+  <FertShort>kesub.</FertShort>
+  <DyingLower>Sekarat</DyingLower>
+  <FilthOnFeet>Kotoran di Kaki:</FilthOnFeet>
+  <NotEnoughStoredLower>Tidak Cukup Tersimpan</NotEnoughStoredLower>
+  <NothingLower>Tidak Ada</NothingLower>
+  <Nothing>Tidak ada</Nothing>
+  <Adapted>Beradaptasi</Adapted>
+  <FreshMissingBodyPart>Segar</FreshMissingBodyPart>
+  <DevelopedImmunityLower>Imunitas Berkembang</DevelopedImmunityLower>
+  <NeedsTendingNow>Perlu Dirawat Sekarang</NeedsTendingNow>
+  <CanTendNow>Bisa Dirawat Sekarang</CanTendNow>
+  <TreatmentExpiresIn>Perawatan Berakhir dalam {0}</TreatmentExpiresIn>
+  <NextTendIn>Bisa Dirawat dalam {0}</NextTendIn>
+  <TendQuality>Kualitas Perawatan</TendQuality>
+  <DisappearsAtTotalTendQuality>Total kualitas perawatan</DisappearsAtTotalTendQuality>
+  <MissingMedicalBillIngredient>Tidak ada {0}</MissingMedicalBillIngredient>
+  <Immunity>Imunitas</Immunity>
+  <DaysToRecover>{0} hari untuk pulih</DaysToRecover>
+  <Ineffective>Tidak efektif</Ineffective>
+  <Illegal>ilegal</Illegal>
+  <DetectionChance>peluang terdeteksi</DetectionChance>
+  <Race>Ras</Race>
+  <Description>Deskripsi</Description>
+  <Equipment>Peralatan</Equipment>
+  <Apparel>Pakaian</Apparel>
+  <Inventory>Inventaris</Inventory>
+  <ThingInfo>Informasi</ThingInfo>
+  <DropThing>Jatuhkan</DropThing>
+  <DropThingLodger>Anggota faksi sementara tidak akan menjatuhkan barangnya.</DropThingLodger>
+  <DropThingLocked>Orang ini menolak menjatuhkannya.</DropThingLocked>
+  <Rename>Ganti Nama</Rename>
+  <RenameAnimal>Ganti Nama Hewan</RenameAnimal>
+  <RenameColonist>Ganti Nama Kolonis</RenameColonist>
+  <RenounceTitle>Lepas gelar</RenounceTitle>
+  <Execute>Eksekusi</Execute>
+  <ExecuteColonist>Eksekusi kolonis bersalah\n\nJika ini diaktifkan, sipir akan melanjutkan eksekusi orang ini.</ExecuteColonist>
+  <MessageColonistMarkedForExecution>{0_labelShort} kini ditandai untuk dieksekusi. Sipir yang tersedia berikutnya akan mengeksekusi {0_objective}.</MessageColonistMarkedForExecution>
+  <TitleOfFaction>{0} dari {1}</TitleOfFaction>
+  <RenounceTitleDescription>Tindakan ini akan membuat {PAWN_nameDef} kehilangan gelar yang dimiliki {PAWN_possessive}, yaitu {TITLE}. Anda tidak akan mendapat kompensasi karena melepas gelar tersebut.\n\nDampaknya sebagai berikut:\n\n{EFFECTS}</RenounceTitleDescription>
+  <RenounceTitleWillLoosePermits>{PAWN_pronoun} akan kehilangan izin berikut</RenounceTitleWillLoosePermits>
+  <RenounceTitleWillLosePermitPoints>{PAWN_nameDef} akan kehilangan {POINTS} poin izin yang belum digunakan bersama {FACTION_name}.</RenounceTitleWillLosePermitPoints>
+  <RenounceTitleWillKeepPsylinkLevels>{PAWN_pronoun} akan mempertahankan semua tingkat psylink dan psycast {PAWN_possessive}.</RenounceTitleWillKeepPsylinkLevels>
+  <UnknownLower>tidak diketahui</UnknownLower>
+  <On>Aktif</On>
+  <Off>Nonaktif</Off>
+  <SourceToolLabel>{0} {1}</SourceToolLabel>
+  <PowerSwitch_Power>Daya</PowerSwitch_Power>
+  <JoyTolerances>Toleransi jenis rekreasi</JoyTolerances>
+  <MilkFullness>Kepenuhan susu</MilkFullness>
+  <WoolGrowth>Perkembangan wol</WoolGrowth>
+  <EggProgress>Progres telur</EggProgress>
+  <Fertilized>Terfertilisasi</Fertilized>
+  <ProgressStoppedUntilFertilized>Progres terhenti sampai terfertilisasi</ProgressStoppedUntilFertilized>
+  <HatchesIn>Menetas dalam</HatchesIn>
+  <SkillTooLow>butuh {0} level {2}, punya {1}</SkillTooLow>
+  <Freezing>Kedinginan</Freezing>
+  <Overheating>Kepanasan</Overheating>
+  <RuinedByTemperature>Rusak karena suhu.</RuinedByTemperature>
+  <CorpsePercentMissing>Bagian tubuh yang hilang</CorpsePercentMissing>
+  <HiveReproducesIn>Bereproduksi dalam</HiveReproducesIn>
+  <DormantHiveNotReproducing>Dormant: Tidak bereproduksi.</DormantHiveNotReproducing>
+  <NextSpawnedItemIn>Selanjutnya {0} dalam</NextSpawnedItemIn>
+  <NextSpawnedResourceIn>Sumber daya berikutnya dalam</NextSpawnedResourceIn>
+  <BrokenDown>Rusak</BrokenDown>
+  <BondBrackets>(ikatan)</BondBrackets>
+  <Fuel>Bahan Bakar</Fuel>
+  <FuelLevelGizmoLabel>Bahan Bakar</FuelLevelGizmoLabel>
+  <SetTargetFuelLevel>Atur target bahan bakar ke {0}</SetTargetFuelLevel>
+  <SetPodLauncherTargetFuelLevel>Atur target bahan bakar ke {0}\nJarak maksimum: {1} petak</SetPodLauncherTargetFuelLevel>
+  <ConfiguredTargetFuelLevel>Target bahan bakar: {0}</ConfiguredTargetFuelLevel>
+  <Enemies>musuh</Enemies>
+  <People>orang</People>
+  <TimePassed>waktu berlalu</TimePassed>
+  <CurrentRadius>radius saat ini</CurrentRadius>
+  <RadiusExpandsIn>radius akan meluas dalam</RadiusExpandsIn>
+  <Permanent>permanen</Permanent>
+  <CaravanResting>Beristirahat</CaravanResting>
+  <UsingBedroll>menggunakan 1 kasur gulung</UsingBedroll>
+  <UsingBedrolls>menggunakan {0} kasur gulung</UsingBedrolls>
+  <CaravanEstimatedTimeToDestination>Perkiraan waktu ke tujuan: {0} hari</CaravanEstimatedTimeToDestination>
+  <CaravanEstimatedDaysToDestination>Perkiraan hari untuk tiba: {0}</CaravanEstimatedDaysToDestination>
+  <CaravanImmobilizedByMass>Terhalang: Terlalu banyak berat.</CaravanImmobilizedByMass>
+  <CaravanOutOfFood>Habis makanan.</CaravanOutOfFood>
+  <CaravanDaysOfFood>Hari makanan: {0}</CaravanDaysOfFood>
+  <CaravanDaysOfFoodRot>Hari makanan: {0} (busuk dalam {1} hari)</CaravanDaysOfFoodRot>
+  <AllCaravanMembersDowned>Berhenti karena: Semua terjatuh.</AllCaravanMembersDowned>
+  <AllCaravanMembersMentalBreak>Berhenti karena: Semua mengalami gangguan mental.</AllCaravanMembersMentalBreak>
+  <CaravanColonistsCount>{0} {1}</CaravanColonistsCount>
+  <CaravanAnimal>1 hewan</CaravanAnimal>
+  <CaravanAnimalsCount>{0} hewan</CaravanAnimalsCount>
+  <CaravanPrisoner>1 tahanan</CaravanPrisoner>
+  <CaravanPrisonersCount>{0} tahanan</CaravanPrisonersCount>
+  <CaravanPawnsInMentalState>{0} dalam keadaan mental</CaravanPawnsInMentalState>
+  <CaravanPawnsDowned>{0} terjatuh</CaravanPawnsDowned>
+  <CaravanTraveling>Dalam perjalanan.</CaravanTraveling>
+  <CaravanWaiting>Menunggu.</CaravanWaiting>
+  <BeingCarriedDueToIllness>Terbawa karena sakit</BeingCarriedDueToIllness>
+  <UsingBedrollsDueToIllness>Menggunakan kasur gulung karena sakit</UsingBedrollsDueToIllness>
+  <CurrentTileMovementTime>Waktu gerakan ubin saat ini</CurrentTileMovementTime>
+  <Visibility>Visibilitas</Visibility>
+  <Temperature>Suhu</Temperature>
+  <BadTemperature>suhu buruk</BadTemperature>
+  <IdealFermentingTemperature>Suhu fermentasi ideal</IdealFermentingTemperature>
+  <DrugEffectMultiplier>{0} efek penggandaan: {1}</DrugEffectMultiplier>
+  <CaravanVisiting>Mengunjungi {0}.</CaravanVisiting>
+  <CaravanEntering>Masuk ke {0}.</CaravanEntering>
+  <CaravanAttacking>Menyerang {0}.</CaravanAttacking>
+  <CaravanOfferingGifts>Memberikan hadiah kepada {0}.</CaravanOfferingGifts>
+  <CaravanTrading>Berdagang dengan {0}.</CaravanTrading>
+  <WasWornByCorpse>Tercemar karena dipakai oleh mayat.</WasWornByCorpse>
+  <WornByCorpseChar>T</WornByCorpseChar>
+  <DeterioratingUnroofed>tanpa atap</DeterioratingUnroofed>
+  <DeterioratingOutdoors>di luar ruangan</DeterioratingOutdoors>
+  <DeterioratingRaining>hujan</DeterioratingRaining>
+  <Protected>terlindungi</Protected>
+  <DeterioratingBecauseOf>Memburuk karena</DeterioratingBecauseOf>
+  <DeteriorateInDuration>Akan memburuk dalam {0}.</DeteriorateInDuration>
+  <Map>Peta</Map>
+  <CaravanDetectedRaidCountdown>{0} hingga musuh tiba</CaravanDetectedRaidCountdown>
+  <CaravanDetectedRaidCountdownTip>Musuh telah mengetahui lokasi Anda. Mereka akan tiba dalam {0}.</CaravanDetectedRaidCountdownTip>
+  <Room>Kamar</Room>
+  <BeautyHere>Keindahan di sini</BeautyHere>
+  <NoPower>Tidak ada daya</NoPower>
+  <NotInRoomRole>bukan di {0}</NotInRoomRole>
+  <WorkSpeedPenalty>Penalti kecepatan kerja</WorkSpeedPenalty>
+  <DisabledCommand>DINONAKTIFKAN</DisabledCommand>
+  <Deactivated>Tidak aktif</Deactivated>
+  <ReadyForLaunch>Siap untuk diluncurkan.</ReadyForLaunch>
+  <NotReadyForLaunch>Belum siap untuk diluncurkan</NotReadyForLaunch>
+  <NotAllInGroupConnectedToFuelingPort>tidak ada port pengisian bahan bakar</NotAllInGroupConnectedToFuelingPort>
+  <NotAllLaunchablesInGroupHaveAnyFuel>tidak ada bahan bakar</NotAllLaunchablesInGroupHaveAnyFuel>
+  <LaunchableInGroupHasSomethingLeftToLoad>pemuatan sedang berlangsung</LaunchableInGroupHasSomethingLeftToLoad>
+  <TransportPodDestinationBeyondMaximumRange>Di luar jangkauan maksimum</TransportPodDestinationBeyondMaximumRange>
+  <TransportPodDestinationNoPath>Tidak ada jalur ke {LAYER_label}</TransportPodDestinationNoPath>
+  <TransportPodNotEnoughFuel>Tidak cukup bahan bakar</TransportPodNotEnoughFuel>
+  <SettlementTrader>{0} dari {1}</SettlementTrader>
+  <RoomSurgerySuccessChanceFactor>Faktor penggandaan keberhasilan operasi dari kamar</RoomSurgerySuccessChanceFactor>
+  <RoomInfectionChanceFactor>Faktor penggandaan kemungkinan infeksi dari kamar</RoomInfectionChanceFactor>
+  <VentClosed>Tertutup</VentClosed>
+  <WornBy>dikenakan oleh {1_labelShort}</WornBy>
+  <EquippedBy>dikenakan oleh {1_labelShort}</EquippedBy>
+  <QuestTargetDestroyInspectString>{0} ingin dihancurkan.\n    Reward: {1} ({2})</QuestTargetDestroyInspectString>
+  <QuestTargetDestroyInspectStringShort>{0} menginginkan ini dihancurkan.</QuestTargetDestroyInspectStringShort>
+  <ShuttleDelayInspectString>Berangkat dengan pesawat ulang-alik dalam {0}</ShuttleDelayInspectString>
+  <ShuttleLeaveDelayInspectString>Berangkat dalam {0}</ShuttleLeaveDelayInspectString>
+  <ShouldDepartOnShuttleInspectString>Sebaiknya berangkat dengan pesawat ulang-alik</ShouldDepartOnShuttleInspectString>
+  <WorldObjectTimeout>Waktu tersisa: {0}</WorldObjectTimeout>
+  <ClickToSortByThisColumn>Klik untuk mengurutkan berdasarkan kolom ini.</ClickToSortByThisColumn>
+  <WorkPriorityShiftClickTip>Shift + klik: Tingkatkan prioritas\nShift + klik kanan: Kurangi prioritas</WorkPriorityShiftClickTip>
+  <WorkPriorityShiftClickEnableDisableTip>Shift + klik: Aktifkan semua\nShift + klik kanan: Nonaktifkan semua</WorkPriorityShiftClickEnableDisableTip>
+  <AllowedAreaShiftClickTip>Shift + klik: Atur semua ke rumah\nShift + klik kanan: Atur semua ke tidak terbatas</AllowedAreaShiftClickTip>
+  <CheckboxShiftClickTip>Shift + klik: Centang semua\nShift + klik kanan: Hapus centang semua</CheckboxShiftClickTip>
+  <KnownSiteThreatEnemyCountAppend>{0} {1}</KnownSiteThreatEnemyCountAppend>
+  <SkillRequirements>Persyaratan Keterampilan</SkillRequirements>
+  <Products>Produk</Products>
+  <Requires>Memerlukan</Requires>
+  <Replaces>Menggantikan</Replaces>
+  <MissingPartWithLabel>{0} hilang</MissingPartWithLabel>
+  <NumAnyOf>{0}x salah satu dari</NumAnyOf>
+  <Relationship>{0} dari {1}</Relationship>
+  <Prisoner>Tahanan</Prisoner>
+  <Refugee>Pengungsi</Refugee>
+  <TileMovementDifficulty>Kesulitan pergerakan medan</TileMovementDifficulty>
+  <Impassable>Tidak dapat dilalui</Impassable>
+  <CaravanMovementSpeedFull>Kecepatan pergerakan karavan</CaravanMovementSpeedFull>
+  <DownedLower>tumbang</DownedLower>
+  <Carried>dibawa</Carried>
+  <RideableAnimalsPerPeople>Hewan tunggangan / orang</RideableAnimalsPerPeople>
+  <MultiplierFromRiddenAnimals>Pengali dari hewan tunggangan</MultiplierFromRiddenAnimals>
+  <MultiplierFromMoveSpeedBonus>Pengali dari bonus</MultiplierFromMoveSpeedBonus>
+  <MultiplierForCarriedMass>penggandaan untuk massa yang dibawa: {0}</MultiplierForCarriedMass>
+  <RideableAnimalTip>Hewan ini dapat ditunggangi. Orang dalam karavan akan menunggangi hewan tercepat yang tersedia, sehingga meningkatkan kecepatan seluruh karavan.</RideableAnimalTip>
+  <CaravanBonusTip>Orang ini memberi bonus pada kecepatan karavan. Peningkatan kecepatan adalah rata-rata bonus semua anggota karavan.</CaravanBonusTip>
+  <EncumberedCaravanTilesPerDayTip>Karavan ini tidak dapat bergerak karena membawa terlalu banyak beban.</EncumberedCaravanTilesPerDayTip>
+  <FinalCaravanPawnsMovementSpeed>Kecepatan anggota karavan</FinalCaravanPawnsMovementSpeed>
+  <FinalCaravanMovementSpeed>Kecepatan akhir</FinalCaravanMovementSpeed>
+  <Winter>Musim Dingin</Winter>
+  <MovementDifficultyOffsetInWinter>{0} di musim dingin</MovementDifficultyOffsetInWinter>
+  <RangeTo>ke</RangeTo>
+  <CausedBy>Disebabkan oleh</CausedBy>
+  <NoDietCategoryLetter>Tidak ada huruf</NoDietCategoryLetter>
+  <ExpiresIn>Berakhir dalam</ExpiresIn>
+  <CaravanLeaderCaravanName>karavan {1_labelShort}</CaravanLeaderCaravanName>
+  <Reason>Alasan</Reason>
+  <RelationsWith>Hubungan dengan {0}</RelationsWith>
+  <capturedBy>ditangkap oleh {0}</capturedBy>
+  <yourCaravan>karavan Anda</yourCaravan>
+  <CreatureWildness>{0} liar</CreatureWildness>
+  <CreatureTrainability>{0} dapat dilatih</CreatureTrainability>
+  <CreatureFollowDrafted>Ikuti majikan saat siaga tempur</CreatureFollowDrafted>
+  <CreatureFollowFieldwork>Ikuti majikan saat melakukan pekerjaan lapangan</CreatureFollowFieldwork>
+  <ProximitySingleGoodwillChange>{0} dengan {1}</ProximitySingleGoodwillChange>
+  <EnterCooldown>Anda tidak dapat masuk lagi selama {0} hari.</EnterCooldown>
+  <Caravan>Karavan</Caravan>
+  <HiddenOrNoSitePartDescription>mungkin ada bahaya di sana</HiddenOrNoSitePartDescription>
+  <PreciousLumpHostileThreat>Pemindai mendeteksi aktivitas di sekitar bongkahan. Kemungkinan ada pihak bermusuhan.</PreciousLumpHostileThreat>
+  <PreciousLumpLabel>gumpalan {0}</PreciousLumpLabel>
+  <NoActiveResearchProjectToFinish>tidak ada proyek penelitian aktif</NoActiveResearchProjectToFinish>
+  <CurrentProject>Proyek saat ini</CurrentProject>
+  <ResearchProgress>Progres penelitian</ResearchProgress>
+  <AlreadyHasHediff>sudah memiliki {0}</AlreadyHasHediff>
+  <Turret>menara bersenjata</Turret>
+  <Turrets>beberapa menara bersenjata</Turrets>
+  <Mortar>mortir</Mortar>
+  <Mortars>mortir-mortir</Mortars>
+  <Enemy>musuh</Enemy>
+  <Location>lokasi</Location>
+  <AnimalsLower>hewan</AnimalsLower>
+  <ItemsLower>barang</ItemsLower>
+  <FilthLabel>{0} x{1}</FilthLabel>
+  <FilthLabelWithSource>{0} dari {1} x{2}</FilthLabelWithSource>
+  <Required>Diperlukan</Required>
+  <GiveGiftViaTransportPodsTradeRequestWarning>Peringatan: Anda tidak dapat memenuhi permintaan perdagangan menggunakan kapsul transportasi.\nJika barang dikirim, permukiman akan menerimanya sebagai hadiah tetapi tidak akan memberi Anda imbalan.\n\nUntuk berdagang, datangi permukiman dengan karavan!\n\nYakin ingin menghadiahkan barang yang dimuat kepada faksi?</GiveGiftViaTransportPodsTradeRequestWarning>
+  <PrisonerLower>tahanan</PrisonerLower>
+  <PrisonersLower>para tahanan</PrisonersLower>
+  <ClickToViewInQuestsTab>Klik untuk melihat misi ini di tab misi</ClickToViewInQuestsTab>
+  <Mood>Suasana hati</Mood>
+  <Quest>Misi</Quest>
+  <BringsRaidsEvery>Mendatangkan serangan setiap {0}</BringsRaidsEvery>
+  <GeneratesResourcesEvery>Menghasilkan {0} setiap {1}</GeneratesResourcesEvery>
+  <FoliageKillRadius>Radius pemusnahan dedaunan</FoliageKillRadius>
+  <ViewHyperlink>Lihat: {0}</ViewHyperlink>
+  <DetonationCountdown>Meledak dalam {0} hari</DetonationCountdown>
+  <ExplosionOnDamageWarning>Akan terjadi ledakan besar jika rusak.</ExplosionOnDamageWarning>
+  <MechCluster>Klaster mekanoid</MechCluster>
+  <SpawningNextPawnIn>Memunculkan dalam {0}</SpawningNextPawnIn>
+  <MechAssemblyCompleteIn>Gestasi {0} selesai dalam {1}.</MechAssemblyCompleteIn>
+  <MechAssemblyNextType>Akan menjalani gestasi</MechAssemblyNextType>
+  <ThingsProduced>diproduksi</ThingsProduced>
+  <PlantsHarvested>dipanen</PlantsHarvested>
+  <PawnsKilled>{0} terbunuh</PawnsKilled>
+  <PawnsLent>Mengirim {0}, akan kembali dalam {1}</PawnsLent>
+  <DormantCompInactive>Tidak aktif</DormantCompInactive>
+  <DormantCompSealed>Tersegel</DormantCompSealed>
+  <DormantCompBeacon>Siap menerjunkan mekanoid</DormantCompBeacon>
+  <DormantCompExpired>Kedaluwarsa</DormantCompExpired>
+  <InitiatesIn>Dimulai dalam</InitiatesIn>
+  <SendSignalOnCountdownCompTime>Aktif dalam {0}</SendSignalOnCountdownCompTime>
+  <PsychicEntropy>Panas saraf</PsychicEntropy>
+  <PsychicEntropyShort>Panas</PsychicEntropyShort>
+  <PsychicEntropyPainFocus>{0} peningkatan rasa sakit</PsychicEntropyPainFocus>
+  <ConditionCauserRadius>radius {0}</ConditionCauserRadius>
+  <LowPsyfocus>fokus psi rendah</LowPsyfocus>
+  <DurationLeft>tersisa {0}</DurationLeft>
+  <AnyOf>Salah satu dari</AnyOf>
+  <TraitRequired>Memerlukan ciri {0}</TraitRequired>
+  <Goodwill>Niat baik</Goodwill>
+  <NaturalGoodwill>Niat baik alami</NaturalGoodwill>
+  <NaturalGoodwillRange>Rentang niat baik alami</NaturalGoodwillRange>
+  <NaturalGoodwillDescription>Niat baik alami didasarkan pada identitas dan kepercayaan faksi. Jika niat baik saat ini jauh dari nilai alaminya, nilainya akan perlahan bergeser ke arah tersebut.\n\nSemua efek niat baik dikalikan {0} saat bergerak menuju nilai alaminya.</NaturalGoodwillDescription>
+  <JobReport_ReduceResistance>mengurangi perlawanan {0_nameIndef}</JobReport_ReduceResistance>
+  <TooLargeForBed>Terlalu besar</TooLargeForBed>
+  <Warning>Peringatan</Warning>
+  <HasSubquest>Memiliki submisi</HasSubquest>
+  <SubquestOf>Submisi dari</SubquestOf>
+  <Raid>Serangan</Raid>
+  <ApparelRequirementDisabledLabel>Dinonaktifkan oleh</ApparelRequirementDisabledLabel>
+  <Nudism>Nudisme</Nudism>
+  <StudyProgress>Progres belajar</StudyProgress>
+  <StudyCompleted>selesai</StudyCompleted>
+  <AttackToDestroy>Serang ini untuk menghancurkannya.</AttackToDestroy>
+  <RemoveByAttackingTooltip>Hancurkan ini dengan menyerangnya.</RemoveByAttackingTooltip>
+  <ThoughtFoodEatenFood>Makanan</ThoughtFoodEatenFood>
+  <ThoughtFoodEatenIngredients>Bahan-bahan</ThoughtFoodEatenIngredients>
+  <ShieldInbuilt>Paket perisai</ShieldInbuilt>
+  <PuncturedWillExplode>Tertusuk - akan segera meledak.</PuncturedWillExplode>
+  <ClickToOpenResearchTab>Klik untuk membuka jendela penelitian</ClickToOpenResearchTab>
+  <TargetBelongsToNPCFaction>Sasaran milik faksi lain.</TargetBelongsToNPCFaction>
+  <MoreLower>lebih banyak</MoreLower>
+  <RequiredTechprintTip>Memerlukan</RequiredTechprintTip>
+  <Size>ukuran</Size>
+  <TotalPlanningArea>Total area perencanaan</TotalPlanningArea>
+  <Cost>biaya</Cost>
+  <StunnedByEMP>Terpana oleh EMP</StunnedByEMP>
+  <BackstoryTitle>Gelar</BackstoryTitle>
+  <Person>orang</Person>
+  <Activated>diaktifkan.</Activated>
+  <Contains>Berisi</Contains>
+  <Hostiles>Musuh</Hostiles>
+  <Investigate>Selidiki</Investigate>
+  <Activate>Aktifkan</Activate>
+  <Deactivate>Nonaktifkan</Deactivate>
+  <Activation>Aktivasi</Activation>
+  <Complete>selesai</Complete>
+  <RequiresImprisonment>Harus dipenjara.</RequiresImprisonment>
+  <HaulFromSource>Prioritaskan mengangkut isinya</HaulFromSource>
+  <UseGizmo>Gunakan</UseGizmo>
+  <UseGizmoTooltip>Perintahkan seseorang untuk menggunakan {0}.</UseGizmoTooltip>
+  <UseGizmoMouse>Pilih siapa yang akan menggunakan ini</UseGizmoMouse>
+  <TargetGizmoMouse>Pilih sasaran</TargetGizmoMouse>
+  <CannotUseGizmoMouse>Tidak dapat menggunakan ini</CannotUseGizmoMouse>
+  <Buildings>Bangunan</Buildings>
+  <NotYetDiscovered>belum ditemukan</NotYetDiscovered>
+  <ReportStringCrawlingToSafety>Merangkak ke tempat aman.</ReportStringCrawlingToSafety>
+  <ReportStringCrawlingToBed>Merangkak ke tempat tidur.</ReportStringCrawlingToBed>
+  <Flying>terbang</Flying>
+  <PreventCutting>Cegah penebangan</PreventCutting>
+  <PreventCuttingDesc>Jika aktif, kolonis tidak akan menebang tanaman ini.</PreventCuttingDesc>
+  <ComesFromTrait>Berasal dari ciri</ComesFromTrait>
+  <ComesFromHediff>Berasal dari kondisi</ComesFromHediff>
+  <AddsNeed>Menambahkan kebutuhan</AddsNeed>
+  <AddsNeeds>Menambahkan kebutuhan</AddsNeeds>
+  <DisablesNeed>Menonaktifkan kebutuhan</DisablesNeed>
+  <DisablesNeeds>Menonaktifkan kebutuhan</DisablesNeeds>
+  <UserScanAbility>Kecepatan pemindaian pengguna</UserScanAbility>
+  <ScanAverageInterval>Interval penemuan acak</ScanAverageInterval>
+  <ScanningProgressToGuaranteedFind>Progres menuju penemuan terjamin</ScanningProgressToGuaranteedFind>
+  <MeditatingAt>bermeditasi di</MeditatingAt>
+  <ContainsWort>Berisi {0} / {1} wort.</ContainsWort>
+  <ContainsBeer>Berisi {0} / {1} bir.</ContainsBeer>
+  <Fermented>Terfermentasi</Fermented>
+  <FermentationProgress>Progres: {0} (sisa {1})</FermentationProgress>
+  <FermentationBarrelOutOfIdealTemperature>Suhu tidak ideal. Kecepatan fermentasi: {0}</FermentationBarrelOutOfIdealTemperature>
+  <Headshot>Tembakan kepala</Headshot>
+  <TextMote_TreatSuccess>Perawatan berhasil!\n{0} peluang</TextMote_TreatSuccess>
+  <TextMote_TreatFailed>Perawatan gagal\n{0} peluang</TextMote_TreatFailed>
+  <TextMote_HarvestFailed>Panen\ngagal</TextMote_HarvestFailed>
+  <TextMote_YieldWasted>Hasil\nterbuang</TextMote_YieldWasted>
+  <TextMote_ProductWasted>Produk\nterbuang</TextMote_ProductWasted>
+  <TextMote_RecruitFail>Rekrut gagal!\n{0} peluang</TextMote_RecruitFail>
+  <TextMote_ResistanceReduced>Resistensi\n{0} ke {1}</TextMote_ResistanceReduced>
+  <TextMote_TameFail>Jinakkan gagal\n{0} peluang</TextMote_TameFail>
+  <TextMote_TameSuccess>Dijinakkan!</TextMote_TameSuccess>
+  <TextMote_TrainFail>Latihan gagal: {0}\n{1} peluang</TextMote_TrainFail>
+  <TextMote_TrainSuccess>Berhasil dilatih: {0}\n{1} peluang</TextMote_TrainSuccess>
+  <TextMote_FixBrokenDownBuildingFail>Perbaikan\ngagal</TextMote_FixBrokenDownBuildingFail>
+  <TextMote_ConstructionFail>Konstruksi\ngagal</TextMote_ConstructionFail>
+  <TextMote_Dodge>Menghindar</TextMote_Dodge>
+  <TextMote_Immune>Kebal</TextMote_Immune>
+  <TextMote_Tended>{0} dirawat</TextMote_Tended>
+  <TextMote_SkillUp>tingkat {0}</TextMote_SkillUp>
+  <lowMood>suasana hati rendah</lowMood>
+  <lowOpinion>pendapat rendah</lowOpinion>
+  <Home>Rumah</Home>
+  <BuildRoof>Membangun atap</BuildRoof>
+  <NoRoof>Tidak ada atap</NoRoof>
+  <SnowClear>Salju bersih</SnowClear>
+  <AreaDefaultLabel>Area {0}</AreaDefaultLabel>
+  <NoAreaAllowed>Tanpa batas</NoAreaAllowed>
+  <NewArea>Area baru</NewArea>
+  <InvertArea>Balik</InvertArea>
+  <ExpandArea>Perluas</ExpandArea>
+  <ShrinkArea>Perkecil</ShrinkArea>
+  <MaxAreasReached>Maksimal {0} area diizinkan.</MaxAreasReached>
+  <PenUnenclosedLabel>Tidak tertutup</PenUnenclosedLabel>
+  <PenOpenDoorLabel>pintu terbuka</PenOpenDoorLabel>
+  <RenameAnimalPen>Ubah nama kandang</RenameAnimalPen>
+  <AnimalPenMarkerDefaultLabel>Penanda kandang {0}</AnimalPenMarkerDefaultLabel>
+  <InPen>Di kandang</InPen>
+  <Unpenned>tidak berada di kandang</Unpenned>
+  <UnpennedTooltip>Kandang hewan dapat dibuat dengan membangun penanda kandang di area tertutup. Pawang Anda akan membawa hewan ke kandang yang sesuai. Kandang dapat ditutup dengan pagar, barikade, tembok, dan pintu.</UnpennedTooltip>
+  <RopedByPawn>Diikat oleh</RopedByPawn>
+  <RopedToThing>Diikat ke</RopedToThing>
+  <RopedToSpot>Diikat ke lokasi.</RopedToSpot>
+  <PenSizeLabel>Ukuran kandang</PenSizeLabel>
+  <PenSizeDesc_VerySmall>Kandang sangat kecil</PenSizeDesc_VerySmall>
+  <PenSizeDesc_Small>Kandang kecil</PenSizeDesc_Small>
+  <PenSizeDesc_Medium>Kandang sedang</PenSizeDesc_Medium>
+  <PenSizeDesc_Large>Kandang besar</PenSizeDesc_Large>
+  <PenSizeDesc_Unenclosed>Tidak tertutup - bangun pagar</PenSizeDesc_Unenclosed>
+  <PenCapacityDesc>Kapasitas {ANIMALDEF_label}</PenCapacityDesc>
+  <PenExampleAnimals>Contoh hewan</PenExampleAnimals>
+  <NoExteriorAccess>Tidak ada akses ke luar - hewan tidak dapat dipindahkan masuk atau keluar.</NoExteriorAccess>
+  <DoorMustBeEnclosedByWalls>Harus tersambung ke tembok di kedua sisi agar berfungsi.</DoorMustBeEnclosedByWalls>
+  <Beauty_Label>Keindahan</Beauty_Label>
+  <Zone_Label>Zona</Zone_Label>
+  <Roof_Label>Atap</Roof_Label>
+  <Terrain_Label>Medan</Terrain_Label>
+  <Snow_Label>Salju</Snow_Label>
+  <WalkSpeed_Label>Kecepatan berjalan</WalkSpeed_Label>
+  <Fertility_Label>Kesuburan</Fertility_Label>
+  <Temperature_Label>Suhu</Temperature_Label>
+  <LightLevel_Label>Tingkat cahaya</LightLevel_Label>
+  <Biome_Label>Bioma</Biome_Label>
+  <Hilliness_Label>Kecuraman</Hilliness_Label>
+  <Road_Label>Jalan</Road_Label>
+  <River_Label>Sungai</River_Label>
+  <MovementDifficulty_Label>Kesulitan pergerakan</MovementDifficulty_Label>
+  <Pollution_Label>Polusi</Pollution_Label>
+  <Filth_Label>Kotoran</Filth_Label>
+  <Features_Label>Fitur</Features_Label>
+  <Faction_Label>Faksi</Faction_Label>
+  <Relationship_Label>Hubungan</Relationship_Label>
+  <CaravanColonists_Label>Kolonis</CaravanColonists_Label>
+  <CaravanStatus_Label>Status</CaravanStatus_Label>
+  <CaravanTTD_Label>Waktu menuju tujuan</CaravanTTD_Label>
+  <CannotOrderNonControlled>Tidak dapat memberi perintah pada karakter yang tidak Anda kontrol.</CannotOrderNonControlled>
+  <IsIncapableOfViolence>{1_labelShort} tidak mampu melakukan kekerasan.</IsIncapableOfViolence>
+  <IsIncapableOfViolenceShort>tidak mampu melakukan kekerasan</IsIncapableOfViolenceShort>
+  <IsNotDrafted>{1_labelShort} belum ditugaskan.</IsNotDrafted>
+  <ApparelPreventsShooting>{PAWN_nameDef} tidak dapat menggunakan senjata jarak jauh karena {PAWN_possessive} {APPAREL_label}.</ApparelPreventsShooting>
+  <CannotUseReason_PocketMap>Tidak dapat digunakan di {0}</CannotUseReason_PocketMap>
+  <WeatherMaxRangeCap>Jangkauan berkurang</WeatherMaxRangeCap>
+  <Snow>Salju</Snow>
+  <SnowNone>Tidak ada salju</SnowNone>
+  <SnowDusting>Salju (halus)</SnowDusting>
+  <SnowThin>Salju (tipis)</SnowThin>
+  <SnowMedium>Salju (sedang)</SnowMedium>
+  <SnowThick>Salju (tebal)</SnowThick>
+  <GunInstalled>Terpasang</GunInstalled>
+  <MinimumRange>Jarak minimum</MinimumRange>
+  <CanFireIn>Dapat menembak dalam</CanFireIn>
+  <CannotFire>Tidak dapat menembak</CannotFire>
+  <Roofed>beratap</Roofed>
+  <ShellLoaded>Peluru terpasang: {1_label}</ShellLoaded>
+  <ShellNotLoaded>Belum terpasang</ShellNotLoaded>
+  <AlreadyActive>Sudah aktif</AlreadyActive>
+  <OrderActivation>Perintahkan aktivasi</OrderActivation>
+  <OrderActivationDesc>Perintahkan kolonis untuk mengaktifkan {THING_definite}.</OrderActivationDesc>
+  <MustBeActivatedByColonist>Kirim kolonis untuk mengaktifkan ini.</MustBeActivatedByColonist>
+  <NoNearbyFire>Tidak ada api di dekatnya</NoNearbyFire>
+  <NoNearbyFireNoFuelUsed>Tidak ada api di dekatnya. Bahan bakar tidak digunakan.</NoNearbyFireNoFuelUsed>
+  <ChooseWhoShouldActivate>Pilih siapa yang akan mengaktifkan ini.</ChooseWhoShouldActivate>
+  <NoFuel>Tidak ada bahan bakar</NoFuel>
+  <ReportHaulingTo>mengangkut {THING_label} ke {DESTINATION}.</ReportHaulingTo>
+  <ReportHaulingToGrave>mengubur {THING_label} di {DESTINATION}.</ReportHaulingToGrave>
+  <ReportHauling>mengangkut {1_label}.</ReportHauling>
+  <ReportHaulingUnknown>mengangkut.</ReportHaulingUnknown>
+  <ReportSleeping>tidur.</ReportSleeping>
+  <ReportResting>istirahat.</ReportResting>
+  <ReportLayingDown>berbaring.</ReportLayingDown>
+  <WatchingSunrise>menyaksikan matahari terbit.</WatchingSunrise>
+  <CloudWatching>menyaksikan awan.</CloudWatching>
+  <WatchingSunset>menyaksikan matahari terbenam.</WatchingSunset>
+  <Stargazing>menyaksikan bintang.</Stargazing>
+  <WatchingEclipse>menyaksikan gerhana.</WatchingEclipse>
+  <WatchingAurora>menyaksikan aurora.</WatchingAurora>
+  <UsingVerb>menggunakan {0} pada {1}.</UsingVerb>
+  <UsingVerbNoTarget>menggunakan {0}.</UsingVerbNoTarget>
+  <AreaLower>area</AreaLower>
+  <ReportCowering>bersembunyi.</ReportCowering>
+  <ReportStanding>berdiri.</ReportStanding>
+  <ReportExtinguishingFire>memadamkan api.</ReportExtinguishingFire>
+  <ReportExtinguishingFireOn>memadamkan api pada {TARGET_label}.</ReportExtinguishingFireOn>
+  <ReportDiggingUpCorpse>menggali mayat.</ReportDiggingUpCorpse>
+  <CarriedBy>digendong oleh {0_labelShort}.</CarriedBy>
+  <InContainer>di dalam {0_labelShort}.</InContainer>
+  <DownedCannotCrawl>terkapar, tidak dapat merangkak.</DownedCannotCrawl>
+  <DownedUnconscious>terkapar, tidak sadarkan diri.</DownedUnconscious>
+  <LordReportAttendingMarriageCeremony>Menghadiri acara pernikahan</LordReportAttendingMarriageCeremony>
+  <LordReportAttendingParty>Menghadiri pesta</LordReportAttendingParty>
+  <LordReportAttendingConcert>Menghadiri konser</LordReportAttendingConcert>
+  <LordReportHoldingConcert>Mengadakan konser</LordReportHoldingConcert>
+  <LordReportGivingSpeech>Menyampaikan pidato</LordReportGivingSpeech>
+  <LordReportListeningSpeech>Mendengarkan pidato {ORGANIZER_labelShort}</LordReportListeningSpeech>
+  <LordReportFormingCaravan>Membentuk karavan</LordReportFormingCaravan>
+  <WeaponMissRadius>Radius meleset senjata</WeaponMissRadius>
+  <ShootReportShooterAbility>Kemampuan penembak</ShootReportShooterAbility>
+  <ShootReportWeapon>Senjata</ShootReportWeapon>
+  <Darkness>Kegelapan</Darkness>
+  <TargetProne>Target sedang berbaring</TargetProne>
+  <TargetSize>Ukuran target</TargetSize>
+  <Weather>Cuaca</Weather>
+  <ShootingCover>Perlindungan</ShootingCover>
+  <CoverThingBlocksPercentOfShots>{COVER_label} menghentikan {1}</CoverThingBlocksPercentOfShots>
+  <NoCoverLower>tanpa perlindungan</NoCoverLower>
+  <Execution>Eksekusi</Execution>
+  <RecipeMake>buat {0}</RecipeMake>
+  <RecipeMakeDescription>Buat {0}.</RecipeMakeDescription>
+  <RecipeMakeJobString>Membuat {0}.</RecipeMakeJobString>
+  <RecipeAdminister>berikan {0}</RecipeAdminister>
+  <RecipeAdministerJobString>Memberikan {0}.</RecipeAdministerJobString>
+  <TeetotalerUnhappy>pemabuk akan tidak senang</TeetotalerUnhappy>
+  <ProsthophobeUnhappy>penganut tubuh alami akan tidak senang</ProsthophobeUnhappy>
+  <ThoughtExpiresIn>Berakhir dalam: {0}</ThoughtExpiresIn>
+  <ThoughtNullifiedBy>pikiran dinonaktifkan oleh</ThoughtNullifiedBy>
+  <ThoughtStartsExpiringIn>Mulai berakhir dalam: {0}</ThoughtStartsExpiringIn>
+  <ThoughtFinishesExpiringIn>Berakhir dalam: {0}</ThoughtFinishesExpiringIn>
+  <MentalBreakThresholdExtreme>Ambang merusak mental ekstrem</MentalBreakThresholdExtreme>
+  <MentalBreakThresholdMajor>Ambang merusak mental besar</MentalBreakThresholdMajor>
+  <MentalBreakThresholdMinor>Ambang merusak mental kecil</MentalBreakThresholdMinor>
+  <PawnMainDescGendered>{PAWN_gender} {1}</PawnMainDescGendered>
+  <PawnMainDescFactionedWrap>{0} dari {1}</PawnMainDescFactionedWrap>
+  <PawnTitleDescWrap>{0} di {1}</PawnTitleDescWrap>
+  <PawnMainDescUnderFactionedWrap>{0} di bawah {1}</PawnMainDescUnderFactionedWrap>
+  <PawnMainDescLifestageWrap>{2_lifeStageAdjective} {0}</PawnMainDescLifestageWrap>
+  <Faction>Faksi</Faction>
+  <FactionDesc>Faksi tempat {PAWN_labelShort} saat ini berada.</FactionDesc>
+  <ExtraFactionDesc>Faksi asal {PAWN_labelShort}.</ExtraFactionDesc>
+  <Equipped>Terpasang</Equipped>
+  <EquippedNothing>tidak ada</EquippedNothing>
+  <Dead>Mati</Dead>
+  <Unconscious>Tidak sadar</Unconscious>
+  <PainShock>Dalam keadaan syok karena rasa sakit</PainShock>
+  <PainShockShort>Syok rasa sakit</PainShockShort>
+  <Incapacitated>Tidak berdaya</Incapacitated>
+  <InRestraints>Dalam pembatasan (melambat)</InRestraints>
+  <Carrying>Membawa</Carrying>
+  <AffectedBy>Terpengaruh oleh:</AffectedBy>
+  <Queued>Dalam antrean</Queued>
+  <State>Keadaan</State>
+  <StunLower>terpana</StunLower>
+  <SlowedByDamage>Gerak melambat akibat cedera</SlowedByDamage>
+  <SelectNextInSquareTip>Pilih benda berikutnya di petak yang sama.\n\nTombol pintas: {0}\n\nAnda juga bisa melakukan ini dengan mengklik perlahan petak yang sama lagi.</SelectNextInSquareTip>
+  <DefInfoTip>Lihat informasi tentang objek ini.</DefInfoTip>
+  <SelectNextInSquareTipController>Pilih objek berikutnya di petak yang sama.\n\nAnda juga dapat melakukannya dengan mengeklik petak yang sama perlahan sekali lagi.</SelectNextInSquareTipController>
+  <HostilityReponseTip>Ubah bagaimana karakter ini bereaksi terhadap musuh di sekitar saat tidak ditugaskan.</HostilityReponseTip>
+  <HostilityResponseCurrentMode>Mode saat ini</HostilityResponseCurrentMode>
+  <OfLower>dari</OfLower>
+  <PowerNotConnected>Tidak terhubung ke listrik</PowerNotConnected>
+  <PowerConnectedRateStored>Kelebihan/tersimpan di grid: {0} W / {1} Wd</PowerConnectedRateStored>
+  <PowerNeeded>Daya yang dibutuhkan</PowerNeeded>
+  <PowerOutput>Output daya</PowerOutput>
+  <PowerActiveNeeded>{0} W saat aktif</PowerActiveNeeded>
+  <PowerBatteryStored>Disimpan</PowerBatteryStored>
+  <PowerBatteryEfficiency>Efisiensi</PowerBatteryEfficiency>
+  <SelfDischarging>Pengosongan sendiri</SelfDischarging>
+  <TargetTemperature>Temperatur target</TargetTemperature>
+  <PowerConsumptionMode>Penggunaan daya saat ini</PowerConsumptionMode>
+  <PowerConsumptionHigh>tinggi</PowerConsumptionHigh>
+  <PowerConsumptionLow>rendah</PowerConsumptionLow>
+  <PowerConsumptionOff>mati</PowerConsumptionOff>
+  <Indoors>Di dalam ruangan</Indoors>
+  <IndoorsUnroofed>Tanpa atap</IndoorsUnroofed>
+  <Outdoors>Di luar ruangan</Outdoors>
+  <RotStateFresh>Segar</RotStateFresh>
+  <RotStateRotting>Busuk</RotStateRotting>
+  <RotStateDessicated>Kering</RotStateDessicated>
+  <CurrentlyFrozen>Beku (tidak akan busuk)</CurrentlyFrozen>
+  <CurrentlyRefrigerated>Didinginkan (busuk dalam {0})</CurrentlyRefrigerated>
+  <NotRefrigerated>Tidak didinginkan (busuk dalam {0})</NotRefrigerated>
+  <OverADecade>lebih dari satu dekade</OverADecade>
+  <LessThanADay>kurang dari satu hari</LessThanADay>
+  <ShotBy>Tembakan oleh {1_labelShort}</ShotBy>
+  <CannotHit>Tidak dapat mengenai target.</CannotHit>
+  <ManhunterPerHit>Peluang manhunter per tembakan</ManhunterPerHit>
+  <Ingredients>Bahan-bahan</Ingredients>
+  <IngredientsDesc>Bahan yang digunakan untuk membuat makanan ini.</IngredientsDesc>
+  <DietaryType>Jenis makanan</DietaryType>
+  <DietaryTypeDesc>Jenis makanan yang dihasilkan. Sebagian orang menyukai jenis makanan tertentu.</DietaryTypeDesc>
+  <OnlyStacksWithCompatibleMeals>hanya dapat ditumpuk dengan makanan sejenis</OnlyStacksWithCompatibleMeals>
+  <PercentGrowth>{0} tumbuh</PercentGrowth>
+  <GrowthRate>Kecepatan pertumbuhan</GrowthRate>
+  <FullyGrownIn>Sepenuhnya tumbuh dalam {0} pertumbuhan.</FullyGrownIn>
+  <PlantNeedsLightLevel>Memerlukan tingkat cahaya</PlantNeedsLightLevel>
+  <PlantResting>Istirahat</PlantResting>
+  <OutOfIdealTemperatureRange>Temperatur non-ideal. Pengali pertumbuhan temperatur: {0}%</OutOfIdealTemperatureRange>
+  <OutOfIdealTemperatureRangeNotGrowing>Temperatur non-ideal. Tidak tumbuh.</OutOfIdealTemperatureRangeNotGrowing>
+  <ReadyToHarvest>Siap untuk dipanen.</ReadyToHarvest>
+  <Mature>Matang.</Mature>
+  <AveragePlantAge>Usia tanaman rata-rata</AveragePlantAge>
+  <OldestPlantAge>Usia tanaman tertua</OldestPlantAge>
+  <OutdoorGrowingPeriod>Periode pertumbuhan luar ruangan</OutdoorGrowingPeriod>
+  <NoGrowingPeriod>Tidak pernah</NoGrowingPeriod>
+  <GrowYearRound>Sepanjang tahun</GrowYearRound>
+  <GrowSeasonHereNow>Musim pertumbuhan di sini sekarang.</GrowSeasonHereNow>
+  <CannotGrowBadSeasonTemperature>Tidak dapat tumbuh (temperatur musiman buruk).</CannotGrowBadSeasonTemperature>
+  <Blighted>Terkena penyakit</Blighted>
+  <DyingBecauseExposedToLight>Sekarat karena terpapar cahaya</DyingBecauseExposedToLight>
+  <DyingBecauseOfTerrain>Mati karena kondisi medan tidak sesuai</DyingBecauseOfTerrain>
+  <AutoCutNow>Tebang sekarang</AutoCutNow>
+  <HarvestGerund>memanen</HarvestGerund>
+  <CutGerund>menebang</CutGerund>
+  <CutAllBlight>Tebang semua tanaman hawar</CutAllBlight>
+  <CutAllBlightDesc>Tandai semua tanaman yang terkena hawar untuk dihancurkan. Tanaman hawar tidak akan menghasilkan makanan atau sumber daya dan sebaiknya dihancurkan sebelum hawar menyebar.</CutAllBlightDesc>
+  <Zone>Zona</Zone>
+  <GrowingZone>Zona pertumbuhan</GrowingZone>
+  <GrowingGroup>bertani</GrowingGroup>
+  <Stockpile>Zona penyimpanan</Stockpile>
+  <StockpileGroup>gudang penyimpanan</StockpileGroup>
+  <DumpingStockpile>Zona pembuangan</DumpingStockpile>
+  <CorpseStockpile>Zona gudang mayat</CorpseStockpile>
+  <Priority>Prioritas</Priority>
+  <ClearAll>Hapus semua</ClearAll>
+  <AllowAll>Izinkan semua</AllowAll>
+  <StorageGroup>Kelompok</StorageGroup>
+  <StorageLabel>Nama</StorageLabel>
+  <StorageGroupLabel>Kelompok penyimpanan</StorageGroupLabel>
+  <HitPoints>{0} poin kesehatan</HitPoints>
+  <AnyQuality>kualitas apa pun</AnyQuality>
+  <OnlyQuality>{0} hanya</OnlyQuality>
+  <Undiscovered>Belum ditemukan</Undiscovered>
+  <AnimalSterilizeConfirm>Yakin ingin mensterilkan {PAWN_nameDef}? Ini akan membuat {FACTION_name} marah.</AnimalSterilizeConfirm>
+  <AnimalSlaughterConfirm>Yakin ingin menyembelih {PAWN_nameDef}? Ini akan membuat {FACTION_name} marah.</AnimalSlaughterConfirm>
+  <AnimalReleaseConfirm>Yakin ingin melepaskan {PAWN_nameDef}? Ini akan membuat {FACTION_name} marah.</AnimalReleaseConfirm>
+  <ShowLearningHelperWhenEmptyToggleButton>Ubah visibilitas pembantu pembelajaran saat kosong.\n\nPembantu pembelajaran selalu terlihat jika ada konsep yang diaktifkan untuk dipelajari. Tombol ini membuatnya hilang saat tidak ada konsep aktif.</ShowLearningHelperWhenEmptyToggleButton>
+  <ZoneVisibilityToggleButton>Ubah visibilitas zona.</ZoneVisibilityToggleButton>
+  <ShowBeautyToggleButton>Ubah tampilan keindahan.\n\nMenampilkan keindahan dunia seperti yang dirasakan karakter di lokasi kursor.</ShowBeautyToggleButton>
+  <ShowRoomStatsToggleButton>Ubah tampilan statistik ruangan.\n\nMenampilkan statistik ruangan di lokasi kursor.</ShowRoomStatsToggleButton>
+  <ShowColonistBarToggleButton>Ubah tampilan bar kolonis.\n\nMenampilkan ikon dan status dasar semua kolonis di bagian atas layar.\n\nAnda dapat mengurutkan ulang kolonis di bar dengan klik kanan dan seret.</ShowColonistBarToggleButton>
+  <ShowColonistBarToggleButtonController>Tampilkan atau sembunyikan bilah kolonis.\n\nMenampilkan ikon dan status dasar semua kolonis di bagian atas layar.\n\nAnda dapat mengurutkan ulang kolonis di bilah dengan menekan tombol pemicu kiri lalu menyeretnya.</ShowColonistBarToggleButtonController>
+  <AutoHomeAreaToggleButton>Ubah otomatis perluasan area rumah di sekitar konstruksi baru.</AutoHomeAreaToggleButton>
+  <AutoRebuildButton>Ubah pembangunan ulang otomatis struktur yang hancur di area rumah.</AutoRebuildButton>
+  <CategorizedResourceReadoutToggleButton>Ubah mode kategori pada tampilan sumber daya.</CategorizedResourceReadoutToggleButton>
+  <ShowAnimalNamesToggleButton>Ubah tampilan nama hewan untuk hewan jinak yang dinamai.</ShowAnimalNamesToggleButton>
+  <ShowRoofOverlayToggleButton>Ubah visibilitas atap.</ShowRoofOverlayToggleButton>
+  <ShowFertilityOverlayToggleButton>Tampilkan atau sembunyikan lapisan kesuburan.\n\nIni menunjukkan tingkat kesuburan tanah, yang memengaruhi jenis tanaman yang dapat tumbuh dan laju pertumbuhannya.</ShowFertilityOverlayToggleButton>
+  <ShowTerrainAffordanceOverlayToggleButton>Tampilkan atau sembunyikan lapisan kemampuan medan.\n\nIni berkaitan dengan jenis bangunan yang dapat dibangun di setiap lokasi.\n\nContohnya, sebagian jenis tanah hanya dapat menopang bangunan ringan atau sedang, bukan yang berat. Jembatan hanya dapat dibangun di atas air.</ShowTerrainAffordanceOverlayToggleButton>
+  <LockNorthUpToggleButton>Kunci rotasi kamera agar kutub utara selalu di atas.</LockNorthUpToggleButton>
+  <UsePlanetDayNightSystemToggleButton>Ubah sistem pencahayaan siang/malam.</UsePlanetDayNightSystemToggleButton>
+  <ShowBasesExpandingIconsToggleButton>Tampilkan atau sembunyikan ikon yang membesar untuk permukiman milik faksi lain.</ShowBasesExpandingIconsToggleButton>
+  <ShowImportantExpandingIconsToggleButton>Tampilkan atau sembunyikan ikon yang membesar untuk lokasi penting seperti koloni, lokasi misi, dan peta aktif.</ShowImportantExpandingIconsToggleButton>
+  <ShowWorldFeaturesToggleButton>Ubah visibilitas nama bentuk lahan.</ShowWorldFeaturesToggleButton>
+  <ShowTemperatureOverlayToggleButton>Aktifkan atau nonaktifkan lapisan panas. Ini menunjukkan suhu udara di setiap ruangan dan di luar ruangan.\n\nKolonis akan tidak senang jika suhu terlalu tinggi atau rendah. Paparan suhu ekstrem dapat menyebabkan hipotermia, radang dingin, sengatan panas, luka bakar, dan kematian.</ShowTemperatureOverlayToggleButton>
+  <HotKeyTip>Tombol pintasan</HotKeyTip>
+  <FireOn>api di {1_label}</FireOn>
+  <Burning>Terbakar</Burning>
+  <FireSizeLower>ukuran api {0}</FireSizeLower>
+  <GameConditionsTip>Kondisi khusus yang mempengaruhi area saat ini.</GameConditionsTip>
+  <TimeLeft>sisa waktu</TimeLeft>
+  <ImpactDate>tanggal dampak</ImpactDate>
+  <SourceUnknown>Sumber tidak diketahui.</SourceUnknown>
+  <ClickToJumpToSource>Klik untuk menuju sumber.</ClickToJumpToSource>
+  <ClickToJumpToFlashstorm>Klik untuk menuju badai kilat.</ClickToJumpToFlashstorm>
+  <CausedByQuest>Disebabkan oleh misi: {0}</CausedByQuest>
+  <NoStuffsToBuildWith>Anda tidak memiliki bahan yang dapat digunakan untuk membangun ini.</NoStuffsToBuildWith>
+  <WillGetWorkSpeedPenalty>{0} akan mendapatkan penalti kecepatan kerja</WillGetWorkSpeedPenalty>
+  <MustPlaceUnroofed>Tidak dapat ditempatkan di bawah atap.</MustPlaceUnroofed>
+  <MustPlaceUnderThickRoof>Harus ditempatkan di bawah atap tebal.</MustPlaceUnderThickRoof>
+  <MustPlaceOnWall>Harus ditempatkan menempel pada tembok.</MustPlaceOnWall>
+  <SomethingPlacedOnThisWall>Sesuatu sudah dipasang pada tembok ini.</SomethingPlacedOnThisWall>
+  <CannotSupportAttachment>Bangunan ini tidak dapat menopang perlengkapan tambahan.</CannotSupportAttachment>
+  <MustPlaceHeadOnShipBeam>Harus ditempatkan dengan kepala terpasang pada balok struktural kapal.</MustPlaceHeadOnShipBeam>
+  <MustPlaceNextToHopperAccepter>Harus ditempatkan di sebelah sesuatu yang membutuhkan hopper.</MustPlaceNextToHopperAccepter>
+  <MustPlaceOnSteamGeyser>Harus ditempatkan langsung di atas geyser uap.</MustPlaceOnSteamGeyser>
+  <MustPlaceCoolerWithFreeSpaces>Kedua sisi panas dan dingin dari pendingin harus terbuka.</MustPlaceCoolerWithFreeSpaces>
+  <MustPlaceVentWithFreeSpaces>Kedua sisi harus terbuka agar udara dapat mengalir.</MustPlaceVentWithFreeSpaces>
+  <MustPlaceAdjacentStandable>Harus ditempatkan dengan ruang yang dapat diduduki di semua sisi.</MustPlaceAdjacentStandable>
+  <MustPlaceNearFuelingPort>Harus ditempatkan di sebelah port pengisian peluncur pod.</MustPlaceNearFuelingPort>
+  <MustPlaceOnDrillable>Harus ditempatkan di atas sumber daya yang dapat dibor.</MustPlaceOnDrillable>
+  <CannotPlaceAdjacentTrap>Tidak dapat ditempatkan di sebelah jebakan.</CannotPlaceAdjacentTrap>
+  <CannotPlaceAdjacentSameDef>Tidak dapat ditempatkan bersebelahan dengan bangunan sejenis.</CannotPlaceAdjacentSameDef>
+  <WindTurbine_WindPathIsBlockedBy>Terhalang oleh</WindTurbine_WindPathIsBlockedBy>
+  <WindTurbine_WindPathIsBlockedByRoof>Terhalang oleh atap</WindTurbine_WindPathIsBlockedByRoof>
+  <Watermill_WaterUsedTwice>Aliran berkurang: Turbulensi dari kincir air lain</Watermill_WaterUsedTwice>
+  <CasketContains>Berisi</CasketContains>
+  <CasketWarning>Peringatan!\n\n{PAWN_nameDef} adalah kolonis terakhir yang berdiri bebas! Jika Anda membiarkan {PAWN_objective} melangkah ke dalam peti itu, Anda mungkin tidak dapat melanjutkan permainan. Apakah Anda yakin ingin melanjutkan?</CasketWarning>
+  <ShipReportCannotLaunch>Tidak dapat diluncurkan.</ShipReportCannotLaunch>
+  <ShipReportCanLaunch>Siap untuk diluncurkan.</ShipReportCanLaunch>
+  <ShipReportMissingPart>Komponen penting hilang</ShipReportMissingPart>
+  <ShipReportMissingPartRequires>memerlukan</ShipReportMissingPartRequires>
+  <ShipReportNoFullPods>Tidak ada peti cryptosleep yang penuh</ShipReportNoFullPods>
+  <ShipReportHibernating>Komponen hibernasi</ShipReportHibernating>
+  <ShipReportNotReady>Komponen belum siap</ShipReportNotReady>
+  <ShipNoSettlementToReturnTo>Tidak ada permukiman tujuan. Bentuk permukiman terlebih dahulu.</ShipNoSettlementToReturnTo>
+  <HibernateWarning>Charlon Whitestone siap memulai urutan pemulihan hibernasi reaktor.\n\nDia memperingatkan bahwa proses ini akan memakan waktu sekitar 15 hari, dan tanda energi akan terdeteksi dari jarak jauh.\n\nTanda energi seperti ini menunjukkan kemampuan terbang antarbintang, dan akan menarik geng perampok putus asa serta kawanan mechanoid mematikan.\n\nAnda akan diserang dengan intensitas yang belum pernah Anda lihat. Pastikan pertahanan Anda sudah siap.</HibernateWarning>
+  <HibernateWarningStandalone>Reaktor siap dinyalakan.\n\nProses ini akan memakan waktu sekitar 15 hari, dan tanda energi akan terdeteksi dari jarak jauh. Tanda energi seperti ini menunjukkan kemampuan terbang antarbintang, dan akan menarik geng perampok putus asa serta kawanan mechanoid mematikan.\n\nAnda akan diserang dengan intensitas yang belum pernah Anda lihat. Pastikan pertahanan Anda sudah siap.</HibernateWarningStandalone>
+  <HibernateWarningPacifist>Charlon Whitestone siap memulai urutan pemulihan hibernasi reaktor. Dia memperingatkan bahwa proses ini akan memakan waktu sekitar 15 hari.</HibernateWarningPacifist>
+  <HibernateWarningStandalonePacifist>Reaktor siap dinyalakan. Proses ini akan memakan waktu sekitar 15 hari.</HibernateWarningStandalonePacifist>
+  <SkillNeurotrainerLabel>pelatih saraf keahlian ({0})</SkillNeurotrainerLabel>
+  <SkillNeurotrainerUseLabel>Gunakan pelatih saraf untuk mempelajari {0}</SkillNeurotrainerUseLabel>
+  <SkillNeurotrainerDescription>Dosis super mekanit sekali pakai yang melatih keahlian tertentu.\n\nDosis diberikan melalui rongga mata. Setelah dilepaskan ke otak, mekanit dengan cepat meningkatkan keahlian subjek di bidang tertentu dan mengubah dirinya menjadi jaringan saraf sesuai kebutuhan.</SkillNeurotrainerDescription>
+  <SkillNeurotrainerUsed>{USER_labelShort} menggunakan pelatih saraf {1}, meningkatkan tingkat keahlian dari {2} ke {3}.</SkillNeurotrainerUsed>
+  <Installed>Terpasang</Installed>
+  <NotInstalled>Belum terpasang</NotInstalled>
+  <MinifiedTreeWillDieIn>Pohon yang dicabut akan mati dalam {time} jika tidak ditanam kembali.</MinifiedTreeWillDieIn>
+  <Title>Judul</Title>
+  <Untitled>Tanpa judul</Untitled>
+  <UnfinishedItem>{0} belum selesai</UnfinishedItem>
+  <UnfinishedItemWithStuff>{0} {1} belum selesai</UnfinishedItemWithStuff>
+  <Quality>Kualitas</Quality>
+  <quality>kualitas</quality>
+  <QualityDescription>Kualitas suatu benda menunjukkan seberapa baik pembuatannya.</QualityDescription>
+  <QualityIs>Kualitas: {0}</QualityIs>
+  <Mood_MentalState>keadaan mental</Mood_MentalState>
+  <Mood_AboutToBreak>hampir pecah</Mood_AboutToBreak>
+  <Mood_OnEdge>tegang</Mood_OnEdge>
+  <Mood_Stressed>stres</Mood_Stressed>
+  <Mood_Neutral>netral</Mood_Neutral>
+  <Mood_Content>puas</Mood_Content>
+  <Mood_Happy>bahagia</Mood_Happy>
+  <GameOver>Permainan Berakhir</GameOver>
+  <GameOverEveryoneDead>Semua sudah mati atau pergi. Cerita ini berakhir.\n\nMungkin seseorang akan menemukan kegunaan untuk reruntuhan tempat ini.</GameOverEveryoneDead>
+  <GameOverPlanetkillerImpact>Dengan kecepatan mendekati cahaya, senjata pemusnah planet menghantam tanah dengan kekuatan triliunan bom hidrogen. Seperti balon air yang ditembak senapan, dunia ini mencair dan menyemburkan isinya ke seluruh kosmos.\n\nBagian dari {0} kini menjadi sabuk asteroid kecil. Sisanya adalah neraka radioaktif yang meleleh, terus bergetar dengan gempa planet setinggi kilometer.\n\nAnda tidak selamat.</GameOverPlanetkillerImpact>
+  <GameOverShipLaunchedIntro>Anda telah meluncurkan kapal!</GameOverShipLaunchedIntro>
+  <GameOverShipLaunchedEnding>Persona mesin Anda kini akan mencoba memandu kapal ke tempat aman. Ia mungkin menemukan planet makmur di sistem ini. Atau ia dapat menempuh perjalanan berabad-abad menuju bintang lain. Bahkan mungkin ia bersembunyi di bawah es pada asteroid selama beberapa ribu tahun, menunggu seseorang membangun dunia baru yang gemilang di sini.\n\nAnda akan mengetahuinya saat terbangun.</GameOverShipLaunchedEnding>
+  <GameOverColonistsEscaped>Kolonis yang berhasil melarikan diri:\n\n{0}</GameOverColonistsEscaped>
+  <GameOverColonistsLeft>Kolonis yang tertinggal:\n\n{0}</GameOverColonistsLeft>
+  <GameOverInMemoryOf>Untuk mengenang:\n</GameOverInMemoryOf>
+  <GameOverKeepWatching>Terus amati</GameOverKeepWatching>
+  <GameOverKeepWatchingForNow>Untuk sementara, terus amati</GameOverKeepWatchingForNow>
+  <GameOverCreateNewWanderers>Buat pengelana baru</GameOverCreateNewWanderers>
+  <GameOverCreateNewWanderersText>Semua orang tewas atau pergi. Mungkin seseorang akan memanfaatkan reruntuhan tempat ini.\n\nPilih pengelana baru yang datang ke koloni Anda untuk melanjutkan kisah.</GameOverCreateNewWanderersText>
+  <GameOverMainMenu>Menu utama</GameOverMainMenu>
+  <NoColony>Tidak ada koloni</NoColony>
+  <NoWandererDestination>tidak dapat mencapai tujuan mana pun</NoWandererDestination>
+  <GameOverCreateNewWanderersWait>harus menunggu {0} jam</GameOverCreateNewWanderersWait>
+  <LifespanExpiry>Kadaluarsa dalam:</LifespanExpiry>
+  <InactiveFacility>tidak aktif</InactiveFacility>
+  <FacilityPotentiallyLinkedTo>Terhubung ke</FacilityPotentiallyLinkedTo>
+  <FacilityNoPotentialLinks>Tidak terhubung ke bangunan</FacilityNoPotentialLinks>
+  <FacilityMaxSimultaneousConnections>Jumlah maksimum koneksi per bangunan</FacilityMaxSimultaneousConnections>
+  <FacilityFrontBlocked>Bagian depan bangunan terhalang.</FacilityFrontBlocked>
+  <DiseaseGrowthModeChanged_Growing>{PAWN_labelShort} {1} sekarang tumbuh.</DiseaseGrowthModeChanged_Growing>
+  <DiseaseGrowthModeChanged_Stable>{PAWN_labelShort} {1} sekarang stabil.</DiseaseGrowthModeChanged_Stable>
+  <DiseaseGrowthModeChanged_Remission>{PAWN_labelShort} {1} sekarang remisi.</DiseaseGrowthModeChanged_Remission>
+  <MarriageSpotUsable>Bisa digunakan sekarang.</MarriageSpotUsable>
+  <MarriageSpotNotUsable>Tidak bisa digunakan: {0}.</MarriageSpotNotUsable>
+  <MarriageSpotNotStandable>terhalang</MarriageSpotNotStandable>
+  <MarriageSpotDangerous>terlalu berbahaya untuk {1_labelShort}</MarriageSpotDangerous>
+  <MarriageSpotForbidden>dilarang untuk {1_labelShort}</MarriageSpotForbidden>
+  <MarriageSpotReserved>terpesan</MarriageSpotReserved>
+  <MarriageSpotUnreachable>tidak dapat dijangkau oleh {1_labelShort}</MarriageSpotUnreachable>
+  <MarriageSpotInPrisonCell>di sel penjara</MarriageSpotInPrisonCell>
+  <NotEnjoyableOutsideTemperature>temperatur tidak nyaman</NotEnjoyableOutsideTemperature>
+  <ActivityIconMedicalRest>Istirahat medis</ActivityIconMedicalRest>
+  <ActivityIconSleeping>Tidur</ActivityIconSleeping>
+  <ActivityIconFleeing>Melarikan diri</ActivityIconFleeing>
+  <ActivityIconAttacking>Bertarung</ActivityIconAttacking>
+  <ActivityIconIdle>Menganggur</ActivityIconIdle>
+  <ActivityIconBurning>Terbakar</ActivityIconBurning>
+  <ActivityIconFormingCaravan>Membentuk karavan</ActivityIconFormingCaravan>
+  <DueForMaintenance>Perlu perawatan.</DueForMaintenance>
+  <DeterioratingDueToLackOfMaintenance>Memburuk karena kurang perawatan.</DeterioratingDueToLackOfMaintenance>
+  <ProgressToNextLump>Progres ke gumpalan berikutnya</ProgressToNextLump>
+  <ResourceBelow>Sumber daya di bawah</ResourceBelow>
+  <ProgressToNextPortion>Progres ke bagian berikutnya</ProgressToNextPortion>
+  <DeepDrillNoResources>Tidak ada sumber daya di bawah.</DeepDrillNoResources>
+  <DeepDrillExhausted>Sumber daya bor dalam habis, bor otomatis dilarang. Izinkan untuk mulai menambang {0}.</DeepDrillExhausted>
+  <DeepDrillExhaustedNoFallback>Sumber daya bor dalam habis.</DeepDrillExhaustedNoFallback>
+  <ChargesRemaining>Muatan tersisa</ChargesRemaining>
+  <LearningHelper>Pembantu pembelajaran</LearningHelper>
+  <LearningHelperTooltip>Tutor dalam game yang bertujuan mengajarkan informasi tentang topik yang relevan dengan kondisi koloni Anda saat ini</LearningHelperTooltip>
+  <MarkLearned>Tandai sebagai sudah dipelajari</MarkLearned>
+  <AlreadyLearned>Sudah dipelajari</AlreadyLearned>
+  <Filter>Filter</Filter>
+  <CompassTip>Menunjukkan arah utara. Klik untuk memutar kamera agar kutub utara di atas.</CompassTip>
+  <RoutePlannerButtonTip>Klik untuk masuk mode perencanaan, di mana Anda bisa merencanakan perjalanan dan menghitung jarak antar titik.</RoutePlannerButtonTip>
+  <RoutePlannerAddTwoOrMoreWaypoints>Tambahkan dua atau lebih titik.</RoutePlannerAddTwoOrMoreWaypoints>
+  <RoutePlannerAddOneOrMoreWaypoints>Tambahkan satu atau lebih titik.</RoutePlannerAddOneOrMoreWaypoints>
+  <RoutePlannerEstTimeToFinalDest>Total waktu rute: {0}</RoutePlannerEstTimeToFinalDest>
+  <RoutePlannerUsingAverageTicksPerMoveWarning>Mode perencanaan menggunakan kecepatan karavan standar. Kecepatan Anda bisa berbeda.</RoutePlannerUsingAverageTicksPerMoveWarning>
+  <RoutePlannerUsingTicksPerMoveOfCaravan>Menghitung untuk: {0}</RoutePlannerUsingTicksPerMoveOfCaravan>
+  <RoutePlannerPressRMBToAddAndRemoveWaypoints>Mouse kanan: Tambah/hapus titik.</RoutePlannerPressRMBToAddAndRemoveWaypoints>
+  <RoutePlannerPressRMBToAddAndRemoveWaypointsController>Tombol pemicu kiri: Tambah/hapus titik jalan.</RoutePlannerPressRMBToAddAndRemoveWaypointsController>
+  <RoutePlannerPressEscapeToExit>ESC: Keluar dari mode perencanaan.</RoutePlannerPressEscapeToExit>
+  <RoutePlannerPressEscapeToExitController>{Key:Cancel}: Keluar dari mode perencanaan.</RoutePlannerPressEscapeToExitController>
+  <RoutePlannerPressEscapeToReturnToCaravanFormationDialog>ESC: Kembali ke dialog pembentukan karavan.</RoutePlannerPressEscapeToReturnToCaravanFormationDialog>
+  <RoutePlannerPressEscapeToReturnToCaravanFormationDialogController>{Key:Cancel}: Kembali ke dialog pembentukan karavan.</RoutePlannerPressEscapeToReturnToCaravanFormationDialogController>
+  <EstimatedTimeToWaypoint>Estimasi waktu perjalanan: {0}</EstimatedTimeToWaypoint>
+  <EstimatedTimeToWaypointFromPrevious>Estimasi waktu perjalanan (dari titik sebelumnya): {0}</EstimatedTimeToWaypointFromPrevious>
+  <EstimatedTimeToTile>Estimasi waktu perjalanan: {0}</EstimatedTimeToTile>
+  <ForagedFoodAmount>Jumlah makanan hasil foraging</ForagedFoodAmount>
+  <OutfitAnything>Bebas</OutfitAnything>
+  <OutfitWorker>Pekerja</OutfitWorker>
+  <OutfitSoldier>Prajurit</OutfitSoldier>
+  <OutfitNudist>Nudis</OutfitNudist>
+  <OutfitSpacefarer>Penjelajah antariksa</OutfitSpacefarer>
+  <HibernatableHibernating>Hibernasi</HibernatableHibernating>
+  <HibernatableStartingUp>Memulai</HibernatableStartingUp>
+  <ClickToSeeAvailableOrders_WorldObject>{0}: Lihat perintah yang tersedia...</ClickToSeeAvailableOrders_WorldObject>
+  <ClickToSeeAvailableOrders_Empty>Lihat perintah yang tersedia...</ClickToSeeAvailableOrders_Empty>
+  <PawnTooltipWithDescAndPrimaryEquip>{0} ({1})\n{2}\n{3}</PawnTooltipWithDescAndPrimaryEquip>
+  <PawnTooltipWithDescNoPrimaryEquip>{0} ({1})\n{2}</PawnTooltipWithDescNoPrimaryEquip>
+  <PawnTooltipWithPrimaryEquipNoDesc>{0}\n{1}\n{2}</PawnTooltipWithPrimaryEquipNoDesc>
+  <PawnTooltipNoDescNoPrimaryEquip>{0}\n{1}</PawnTooltipNoDescNoPrimaryEquip>
+  <PawnTooltipPsychicEntropyStats>Laju penurunan: {0} / dtk ({1} dtk hingga nol)</PawnTooltipPsychicEntropyStats>
+  <PawnTooltipPsychicEntropyDesc>Panas saraf meningkat setelah menggunakan kekuatan psikis. Melebihi batas normal dapat menyebabkan gangguan psikis selama berhari-hari.\n\nPanas saraf berkurang secara alami seiring waktu. Proses ini dapat dipercepat dengan mengenakan pakaian eltex atau saat kesakitan.</PawnTooltipPsychicEntropyDesc>
+  <PawnTooltipPsychicEntropyPainFocus>Peningkatan rasa sakit\n\nRasa sakit memusatkan pikiran dan mempercepat pengurangan panas saraf.\n\nTingkat rasa sakit: {0}\nBonus pemulihan panas: {1}</PawnTooltipPsychicEntropyPainFocus>
+  <PawnTooltipPsychicEntropyLimit>Aktifkan atau nonaktifkan pembatas panas saraf. Melebihi batas panas dapat menyebabkan gangguan psikis selama berhari-hari. Ini tidak akan menyebabkan kerusakan permanen.</PawnTooltipPsychicEntropyLimit>
+  <PawnTooltipPsyfocus>Fokus psi: {0}</PawnTooltipPsyfocus>
+  <PawnTooltipGenderAndKindLabel>{0} {1}</PawnTooltipGenderAndKindLabel>
+  <Reward_Pawn_DropPod>seorang berusia {0_age} tahun dengan gelar {0_title}, bernama {0_nameDef}, akan tiba dengan kapsul transportasi {0_relationInfoInParentheses}</Reward_Pawn_DropPod>
+  <Reward_Pawn_WalkIn>seorang berusia {0_age} tahun dengan gelar {0_title}, bernama {0_nameDef}, akan tiba dan bergabung dengan Anda {0_relationInfoInParentheses}</Reward_Pawn_WalkIn>
+  <Reward_Pawn_Caravan>seorang berusia {0_age} tahun dengan gelar {0_title}, bernama {0_nameDef}, akan bergabung dengan Anda {0_relationInfoInParentheses}</Reward_Pawn_Caravan>
+  <Reward_Items>kapsul transportasi berisi sumber daya berikut akan tiba (nilai total {1}):\n\n{0}</Reward_Items>
+  <Reward_Items_Caravan>Anda akan menerima (nilai total {1}):\n\n{0}</Reward_Items_Caravan>
+  <Reward_Goodwill>niat baik faksi Anda dengan {0_name} akan meningkat sebesar {1}</Reward_Goodwill>
+  <Reward_PassageOffworld>Anda akan dibawa ke bintang-bintang</Reward_PassageOffworld>
+  <Reward_PassageOffworld_Label>Perjalanan ke luar dunia</Reward_PassageOffworld_Label>
+  <Reward_CampLoot>Anda dapat menjarah seluruh isi perkemahan</Reward_CampLoot>
+  <Reward_CampLoot_Label>Jarahan perkemahan</Reward_CampLoot_Label>
+  <Reward_Unknown>Tidak jelas apa yang akan terjadi jika Anda menerima misi ini</Reward_Unknown>
+  <Reward_Unknown_Label>Tidak diketahui</Reward_Unknown_Label>
+  <Reward_VisitorsHelp>para pengunjung akan bekerja dan bertarung untuk Anda</Reward_VisitorsHelp>
+  <Reward_VisitorsHelp_Label>Bantuan pengunjung</Reward_VisitorsHelp_Label>
+  <Reward_BestowingCeremony_Label>Tingkat psylink baru</Reward_BestowingCeremony_Label>
+  <Reward_BestowingCeremony>{PAWNNAME} memperoleh psylink</Reward_BestowingCeremony>
+  <Reward_ShuttleLoot_Label>Jarahan pesawat ulang-alik</Reward_ShuttleLoot_Label>
+  <Reward_ShuttleLoot>Anda dapat membongkar dan menjarah pesawat ulang-alik</Reward_ShuttleLoot>
+  <Reward_PossibleFutureReward_Label>Kemungkinan hadiah di masa depan</Reward_PossibleFutureReward_Label>
+  <Reward_PossibleFutureReward>hadiah yang mungkin diberikan kelak</Reward_PossibleFutureReward>
+  <Reward_Title_Label>Gelar {TITLE}</Reward_Title_Label>
+  <Reward_Title>{PAWNNAME} memperoleh gelar {TITLE} dari {FACTION}</Reward_Title>
+  <TotalValue>nilai {0}</TotalValue>
+  <BondedWith>Terikat dengan: {0}</BondedWith>
+  <NotBonded>Belum terikat</NotBonded>
+  <BladelinkBondedToSomeoneElse>terikat dengan orang lain</BladelinkBondedToSomeoneElse>
+  <BladelinkAlreadyBonded>(ikatan yang sudah ada)</BladelinkAlreadyBonded>
+  <BladelinkAlreadyBondedDialog>Seseorang hanya dapat terikat dengan satu senjata persona pada satu waktu.\n\nUntuk memakai dan terikat dengan {WEAPON_labelShort}, senjata yang saat ini terikat dengan {PAWN_nameDef}, yaitu {BONDEDWEAPON_labelShort}, harus dihancurkan terlebih dahulu.</BladelinkAlreadyBondedDialog>
+  <BladelinkAlreadyBondedMessage>{PAWN_nameDef} sudah terikat dengan {BONDEDWEAPON_labelShort}</BladelinkAlreadyBondedMessage>
+  <Biocoded>terkode biologis {0}</Biocoded>
+  <CodedFor>Kode biologis: {0}</CodedFor>
+  <BiocodedCodedForSomeoneElse>terkode biologis</BiocodedCodedForSomeoneElse>
+  <InterceptsProjectilesEvery>Mencegat {0} setiap {1}.</InterceptsProjectilesEvery>
+  <InterceptsProjectiles>Mencegat {0}.</InterceptsProjectiles>
+  <InterceptsProjectiles_BothProjectiles>proyektil darat dan udara</InterceptsProjectiles_BothProjectiles>
+  <InterceptsProjectiles_GroundProjectiles>proyektil darat</InterceptsProjectiles_GroundProjectiles>
+  <InterceptsProjectiles_AerialProjectiles>proyektil udara</InterceptsProjectiles_AerialProjectiles>
+  <AffectedGender>Jenis kelamin yang terpengaruh</AffectedGender>
+  <CausedByHediff>Disebabkan oleh: {0}</CausedByHediff>
+  <DamageFactorWeakness>kelemahan terhadap {DAMAGE_label}</DamageFactorWeakness>
+  <DamageFactorResistance>ketahanan terhadap {DAMAGE_label}</DamageFactorResistance>
+  <DamageFactor>Kerusakan {DAMAGE_label} yang diterima makhluk ini dikalikan dengan nilai ini.</DamageFactor>
+  <HealingHealHediff>{0_nameDef} sembuh dari {1}.</HealingHealHediff>
+  <HealingRestoreBodyPart>{0_nameDef} mendapatkan kembali {1}.</HealingRestoreBodyPart>
+  <WarningBuildingCausesHostility>Peringatan: Mendirikan bangunan di sini akan membuat {FACTION_name} marah!</WarningBuildingCausesHostility>
+  <ChooseLandingSite>Pilih lokasi pendaratan</ChooseLandingSite>
+  <LordJobOutcomeChances>Peluang hasil pada kualitas {0}</LordJobOutcomeChances>
+  <ExpectedLordJobDuration>Durasi yang diperkirakan</ExpectedLordJobDuration>
+  <Ritual>ritual</Ritual>
+  <RitualTakesPlaceAt>Berlangsung di</RitualTakesPlaceAt>
+  <RitualTargetThingDefsInfo>{0} apa saja</RitualTargetThingDefsInfo>
+  <LordReportAttending>Menghadiri {0}</LordReportAttending>
+  <RitualCalledOff>{0} telah dibatalkan.</RitualCalledOff>
+  <RitualNobodyAttended>{0} tidak selesai karena tidak ada yang hadir.</RitualNobodyAttended>
+  <RitualFinished>{0} telah selesai.</RitualFinished>
+  <RitualEndsIn>berakhir dalam {0}</RitualEndsIn>
+  <RitualStartAnyTime>Dapat dimulai kapan saja</RitualStartAnyTime>
+  <RitualStartEvent>Dapat dimulai setelah suatu peristiwa</RitualStartEvent>
+  <RitualFocusObjects>Objek fokus</RitualFocusObjects>
+  <RitualParticipatingRoles>Peran peserta</RitualParticipatingRoles>
+  <Organizers>Penyelenggara</Organizers>
+  <QualityFactors>Faktor kualitas</QualityFactors>
+  <QualityFactorTooltipUncertain>Kondisi ini mungkin terpenuhi, bergantung pada jalannya peristiwa.\n\nJika terpenuhi, bonus kualitas akan diterapkan.</QualityFactorTooltipUncertain>
+  <QualityFactorTooltipNotFulfilled>Kondisi ini tidak terpenuhi.\n\nBonus kualitas tidak akan diterapkan.</QualityFactorTooltipNotFulfilled>
+  <Spectators>Penonton</Spectators>
+  <NotParticipating>Tidak berpartisipasi</NotParticipating>
+  <DragPawnsToRolesInfo>Seret dan lepas atau klik kiri/kanan untuk memindahkan orang.</DragPawnsToRolesInfo>
+  <DragPawnsToRolesInfoController>Seret dan lepas atau klik untuk memindahkan orang.</DragPawnsToRolesInfoController>
+  <RitualBeginSlaveDesc>Seorang budak. Milik orang lain.</RitualBeginSlaveDesc>
+  <RitualBeginSleepingDesc>{0_labelShort} sedang tidur. Jika disertakan dalam acara, {0_pronoun} akan bangun untuk berpartisipasi.</RitualBeginSleepingDesc>
+  <RitualBeginSleepingWarning>Beberapa peserta yang dipilih sedang tidur. Mereka akan bangun saat acara dimulai.</RitualBeginSleepingWarning>
+  <RitualRoleRequiresSocialRole>Posisi ini sebaiknya diisi kolonis yang memegang peran sosial {0}.\n\nJika orang tanpa peran ini mengisi posisi tersebut, Anda tidak akan mendapat bonus berikut:</RitualRoleRequiresSocialRole>
+  <RitualRoleCantSubstitute>Tidak ada pengganti yang tersedia untuk peran {0}.</RitualRoleCantSubstitute>
+  <RitualOutcomeProgress>Progres {0}</RitualOutcomeProgress>
+  <RitualOutcomeQualityAbstract>Kualitas {0} ditentukan oleh</RitualOutcomeQualityAbstract>
+  <RitualOutcomeQualitySpecific>Total kualitas {0} adalah {1}, ditentukan oleh faktor berikut</RitualOutcomeQualitySpecific>
+  <RitualOutcomePerformedRecently>Baru-baru ini dilakukan</RitualOutcomePerformedRecently>
+  <RitualQualityExpectations>Ekspektasi {0}</RitualQualityExpectations>
+  <RitualAmbienceSound>Suara suasana ritual</RitualAmbienceSound>
+  <RitualQualityLowWarning>Total kualitas {0} di bawah {1}. Melanjutkan kemungkinan besar akan berdampak buruk pada koloni Anda.\n\nYakin ingin melanjutkan?</RitualQualityLowWarning>
+  <AbilitySpeechDisabledNoSpot>Tidak ada tempat bicara yang sesuai dan dapat dicapai.</AbilitySpeechDisabledNoSpot>
+  <AbilityDisabledNoCapacity>{0_labelShort} tidak mampu melakukan {1}.</AbilityDisabledNoCapacity>
+  <RitualOutcomeExtraDesc_Mood>Semua peserta ritual memperoleh {0} suasana hati selama {1} hari.</RitualOutcomeExtraDesc_Mood>
+  <RitualOutcomeNoQuality>Ritual ini tidak memiliki pengubah kualitas, jadi hasil terbaik selalu diharapkan</RitualOutcomeNoQuality>
+  <Begin>Mulai</Begin>
+  <BeginRitual>Mulai {0}</BeginRitual>
+  <BeginRitualFor>Mulai {0} untuk {1}</BeginRitualFor>
+  <QualityOutOf>{0} (dari {1})</QualityOutOf>
+  <DateRitualNoObligation>{0} adalah ritual khusus tanggal. Anda dapat memulainya pada {1}, tanggal {2}.</DateRitualNoObligation>
+  <PreceptReplaceWith>Ganti dengan</PreceptReplaceWith>
+  <RitualSeatOf>Tempat ritual {IDEOS}</RitualSeatOf>
+  <ExpectedLordJobQuality>Kualitas yang diharapkan</ExpectedLordJobQuality>
+  <StartingQuality>Kualitas awal</StartingQuality>
+  <RitualPredictedOutcomeDescPawnStat>{PAWN_labelShort}: {1}</RitualPredictedOutcomeDescPawnStat>
+  <RitualPredictedOutcomeDescRoomBeauty>Keindahan ruangan</RitualPredictedOutcomeDescRoomBeauty>
+  <RitualPredictedOutcomeDescPawnExpectations>Ekspektasi {PAWN_labelShort}</RitualPredictedOutcomeDescPawnExpectations>
+  <RitualOutcomeLovedOnePresentLabel>Orang tercinta hadir</RitualOutcomeLovedOnePresentLabel>
+  <RitualOutcomeLovedOnePresentTip>Orang yang dianggap teman atau orang terdekat oleh {PAWN_labelShort}.</RitualOutcomeLovedOnePresentTip>
+  <RitualOutcomeLabelAnyOfThese>Salah satu dari ini</RitualOutcomeLabelAnyOfThese>
+  <RitualRoleReplaces>Menggantikan {PAWN_labelShort}</RitualRoleReplaces>
+  <Present>hadir</Present>
+  <Used>{0} digunakan</Used>
+  <StartingRitualQuality>Kualitas awal {0}</StartingRitualQuality>
+  <OutcomeBonusDesc_Quality>hingga kualitas {0}</OutcomeBonusDesc_Quality>
+  <OutcomeBonusDesc_QualitySingleOffset>kualitas {0}</OutcomeBonusDesc_QualitySingleOffset>
+  <OutcomeLetterLabel>{OUTCOMELABEL} {RITUALLABEL}</OutcomeLetterLabel>
+  <MaxValue>maks. {0}</MaxValue>
+  <ThingOf>{0} dari</ThingOf>
+  <ThingOfSource>{0} dari {1}</ThingOfSource>
+  <ThingOfTwoSources>{0} dari {1} dan {2}</ThingOfTwoSources>
+  <BlindSmoke>asap pembutakan</BlindSmoke>
+  <ToxGas>gas beracun</ToxGas>
+  <RotStink>bau busuk</RotStink>
+  <DeadlifeDust>debu deadlife</DeadlifeDust>
+  <AbilityDisabledUndrafted>harus dalam siaga tempur.</AbilityDisabledUndrafted>
+  <AbilityOnCooldown>kemampuan sedang jeda. Tersedia dalam {0}.</AbilityOnCooldown>
+  <AbilityNoCharges>kemampuan kehabisan muatan.</AbilityNoCharges>
+  <AbilityAlreadyQueued>kemampuan sudah dalam antrean.</AbilityAlreadyQueued>
+  <AbilityReadyLabel>Kemampuan siap untuk {PAWN_nameDef}: {0}</AbilityReadyLabel>
+  <AbilitiesReadyLabel>Kemampuan siap untuk {PAWN_nameDef}: {0}</AbilitiesReadyLabel>
+  <AbilityReadyText>{0_nameDef} siap menggunakan {1}.</AbilityReadyText>
+  <AbilityDisabledInRitual>{0_labelShort} sedang berpartisipasi dalam {1}.</AbilityDisabledInRitual>
+  <Charges>Muatan</Charges>
+  <PawnIsInMentalState>{0_nameDef} sedang mengalami kondisi mental tertentu.</PawnIsInMentalState>
+  <PawnIsInAggroMentalState>{0_nameDef} sedang mengalami kondisi mental agresif.</PawnIsInAggroMentalState>
+  <DisabledWorkLabel>Pekerjaan dinonaktifkan</DisabledWorkLabel>
+  <DisabledNeedsLabel>Kebutuhan dinonaktifkan</DisabledNeedsLabel>
+  <GlowerChangeColor>ubah warna</GlowerChangeColor>
+  <GlowerChangeColorDescription>Ubah warna cahaya.</GlowerChangeColorDescription>
+  <GlowerChangeColorNeedsResearch>Anda harus meneliti {0} untuk mengubah warna cahaya.</GlowerChangeColorNeedsResearch>
+  <ShieldPersonalTip>Perisai pribadi yang berusaha menahan proyektil atau serpihan yang datang. Perisai ini mencegah pemakainya menembak keluar dan langsung mati jika terkena EMP.</ShieldPersonalTip>
+  <UnrecruitableDesc>{PAWN_nameDef} sangat setia kepada rumah {PAWN_possessive}, sehingga {PAWN_pronoun} akan menolak direkrut jika ditawan.</UnrecruitableDesc>
+  <Random>Acak</Random>
+  <PlantThing>Tanam {0_label}</PlantThing>
+  <PlantThingDesc>Tanam {0_label} di area yang dipilih.</PlantThingDesc>
+  <CancelPlantThing>Batalkan penanaman {0_label}</CancelPlantThing>
+  <CancelPlantThingDesc>Batalkan penanaman {0_label}.</CancelPlantThingDesc>
+  <AbilitySpeechDisabledAnotherGatheringInProgress>acara perkumpulan lain sedang berlangsung.</AbilitySpeechDisabledAnotherGatheringInProgress>
+  <AbilitySpeechCooldown>Pidato berikutnya siap dalam</AbilitySpeechCooldown>
+  <AbilitySpeechTargetsLabel>Dimulai di</AbilitySpeechTargetsLabel>
+  <Benefits>Manfaat</Benefits>
+  <Dangers>Bahaya</Dangers>
+  <AlreadyUnlocked>sudah dibuka</AlreadyUnlocked>
+  <WhenDiscovered>saat ditemukan</WhenDiscovered>
+  <BookMentalBreakMessage>Mengalami gangguan mental setelah membaca {0}.</BookMentalBreakMessage>
+  <BookReadProgress>{0} selesai (tuntas dalam {1} jam)</BookReadProgress>
+  <BookLearningModifier>kecepatan belajar</BookLearningModifier>
+  <BookMentalBreak>Peluang gangguan mental</BookMentalBreak>
+  <BookNotReadable>{BOOK_labelShort} tidak dapat dibaca</BookNotReadable>
+  <BookCantRead>{PAWN_nameDef} tidak dapat membaca</BookCantRead>
+  <BookCantBeStage>{PAWN_nameDef} harus berada pada tahap {STAGES}</BookCantBeStage>
+  <BookBlind>{PAWN_nameDef} buta</BookBlind>
+  <BookMaxLevel>tingkat maksimum {0}</BookMaxLevel>
+  <ReadingReportHeader>Membaca {0}: {1} selesai (tuntas dalam {2} jam)</ReadingReportHeader>
+  <ReadingDialogTitle>Tetapkan bacaan</ReadingDialogTitle>
+  <ReadingAssignTo>Tetapkan kepada {0}</ReadingAssignTo>
+  <ReadingAssign>Tetapkan</ReadingAssign>
+  <ContainedBooksDesc>Buku-buku yang saat ini berada di rak buku ini.</ContainedBooksDesc>
+  <BookshelfStoredInspect>Buku tersimpan</BookshelfStoredInspect>
+  <BookshelfReadingBonusInspect>Bonus membaca di ruangan</BookshelfReadingBonusInspect>
+  <EjectBookTooltip>Keluarkan buku ini dari rak buku.</EjectBookTooltip>
+  <CommandPushTo>Dorong ke...</CommandPushTo>
+  <RequiredCapacity>memerlukan kapasitas {0}</RequiredCapacity>
+  <UnableToEnterPortal>Tidak dapat memasuki {0}, tujuan terhalang</UnableToEnterPortal>
+  <ResearchNotDiscovered>Kategori penelitian ini belum ditemukan.</ResearchNotDiscovered>
+  <Emergence>Kemunculan</Emergence>
+  <RemovePart>hapus {0}</RemovePart>
+  <DoWorkAtThing>{GERUND} {TARGETLABEL} di</DoWorkAtThing>
+  <CanBeStudiedInDuration>dapat dipelajari dalam {0}</CanBeStudiedInDuration>
+  <AboutToExplode>Akan segera meledak</AboutToExplode>
+  <RefuelableNoFuelToEject>Tidak ada bahan bakar untuk dikeluarkan</RefuelableNoFuelToEject>
+  <MainScreen_AnomalyAvailableNow>Ekspansi Anomaly baru tersedia sekarang!</MainScreen_AnomalyAvailableNow>
+  <DisabledByScenario>Dinonaktifkan oleh skenario</DisabledByScenario>
+  <BlockedByRoof>terhalang atap</BlockedByRoof>
+  <BlockedByTerrain>Terhalang medan (memerlukan dukungan medan {0_label})</BlockedByTerrain>
+  <DesignatorFillIn>Timbun</DesignatorFillIn>
+  <DesignatorFillInDesc>Tandai kawah ini untuk ditimbun. Kolonis yang ditugaskan pada konstruksi akan menimbunnya.</DesignatorFillInDesc>
+  <HackProgress>Progres peretasan</HackProgress>
+  <HackingSpeed>kecepatan meretas</HackingSpeed>
+  <HackingLastUser>milik {0}</HackingLastUser>
+  <Hacked>diretas</Hacked>
+  <TerminalsHacked>Terminal yang diretas</TerminalsHacked>
+  <IntellectualSkillPrerequisite>Memerlukan keahlian Intelektual</IntellectualSkillPrerequisite>
+  <AutoHack>Retas otomatis</AutoHack>
+  <AutoHackDesc>Jika diaktifkan, peneliti akan meretas ini secara otomatis.</AutoHackDesc>
+  <WorldSelectLayer>Lihat {LAYER_label}</WorldSelectLayer>
+  <WorldJumpTo>Lompat ke lokasi</WorldJumpTo>
+  <WorldJumpToDesc>Temukan koloni, karavan, atau lokasi misi di peta dunia.</WorldJumpToDesc>
+  <NothingToJumpTo>Tidak ada lokasi tujuan.</NothingToJumpTo>
+  <CannotFunctionOnLayer>tidak dapat berfungsi di {0}</CannotFunctionOnLayer>
+  <NewSettlement>Permukiman baru</NewSettlement>
+  <Settled>Dihuni</Settled>
+  <Abandoned>Ditinggalkan</Abandoned>
+  <CannotPerformPlanetLayer>Tidak dapat melakukan {GERUND} {LAYER}</CannotPerformPlanetLayer>
+  <ThisWillNotAffectLayer>Ini tidak akan memengaruhi Anda saat {GERUND} {LAYER}.</ThisWillNotAffectLayer>
+  <EnterPortal>Masuki {0}</EnterPortal>
+  <EnteringPortal>Memasuki {0}</EnteringPortal>
+  <CommandEnterPortalDesc>Pilih orang dan barang untuk memasuki {0}.</CommandEnterPortalDesc>
+  <CommandCancelEnterPortal>Batalkan masuk</CommandCancelEnterPortal>
+  <CommandCancelExitPortal>Batalkan keluar</CommandCancelExitPortal>
+  <CommandCancelEnterPortalDesc>Batalkan pemuatan orang atau barang ke dalam ini.</CommandCancelEnterPortalDesc>
+  <ExitPortal>Keluar dari {0}</ExitPortal>
+  <ShieldEnergy>Energi perisai</ShieldEnergy>
+  <ShieldTimeToRecovery>Waktu pemulihan perisai</ShieldTimeToRecovery>
+  <ShieldDuration>Durasi perisai</ShieldDuration>
+  <ShieldOnCooldown>Sedang jeda</ShieldOnCooldown>
+  <ShieldBelowMinHitpoints>Di bawah energi minimum</ShieldBelowMinHitpoints>
+  <ProjectileInterceptorTip>Perisai proyeksi bersudut rendah yang berusaha menahan proyektil atau serpihan yang datang. Perisai ini langsung mati jika terkena EMP.</ProjectileInterceptorTip>
+  <MaxOf>maks. {0}</MaxOf>
+  <CannotUseDueToHediff>Tidak dapat menggunakan {TARGETABLE_label}: {TARGET_nameDef} sudah memiliki {2}.</CannotUseDueToHediff>
+  <CannotUseScannerRoofed>Terhalang atap</CannotUseScannerRoofed>
+  <CannotUseScannerNoBedrock>Bioma tidak memiliki sumber daya yang dapat dibor</CannotUseScannerNoBedrock>
+  <CannotAcceptQuestFromLayer>Tidak dapat menerima misi ini saat {GERUND} {LAYER}.</CannotAcceptQuestFromLayer>
+  <CannotAcceptQuestNoMap>Tidak dapat menerima misi ini tanpa koloni permanen.</CannotAcceptQuestNoMap>
+  <GuildTradeShipName>{0} dari {1}</GuildTradeShipName>
+</LanguageData>

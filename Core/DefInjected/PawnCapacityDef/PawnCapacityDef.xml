@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Consciousness.label>kesadaran</Consciousness.label>
+  <Consciousness.labelAnomalyEntity>Sapience</Consciousness.labelAnomalyEntity>
+  <Consciousness.labelDrones>Performa</Consciousness.labelDrones>
+  <Consciousness.labelMechanoids>pengolahan data</Consciousness.labelMechanoids>
+  <Moving.label>bergerak</Moving.label>
+  <Manipulation.label>manipulasi</Manipulation.label>
+  <Talking.label>berbicara</Talking.label>
+  <Talking.labelMechanoids>komunikasi</Talking.labelMechanoids>
+  <Eating.label>makan</Eating.label>
+  <Sight.label>pandangan</Sight.label>
+  <Hearing.label>pendengaran</Hearing.label>
+  <Breathing.label>bernapas</Breathing.label>
+  <BloodFiltration.label>filter darah</BloodFiltration.label>
+  <BloodFiltration.labelDrones>pneumatik</BloodFiltration.labelDrones>
+  <BloodFiltration.labelMechanoids>reproses cairan</BloodFiltration.labelMechanoids>
+  <BloodPumping.label>pemompaan darah</BloodPumping.label>
+  <BloodPumping.labelDrones>integritas baterai</BloodPumping.labelDrones>
+  <BloodPumping.labelMechanoids>penggenerasian daya</BloodPumping.labelMechanoids>
+  <Metabolism.label>metabolism</Metabolism.label>
+</LanguageData>

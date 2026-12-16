@@ -1,0 +1,236 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: fat body -->
+  <Body_Fat.label>tubuh gemuk</Body_Fat.label>
+  <!-- EN: Carriers can have fat bodies. A person can have more than one body type gene; one body type will be chosen among those that are allowed. -->
+  <Body_Fat.description>Pembawa gen ini dapat memiliki tubuh gemuk. Seseorang bisa memiliki lebih dari satu gen tipe tubuh; satu tipe tubuh akan dipilih dari yang tersedia.</Body_Fat.description>
+  <!-- EN: hulk body -->
+  <Body_Hulk.label>tubuh besar</Body_Hulk.label>
+  <!-- EN: Carriers can have large bodies. A person can have more than one body type gene; one body type will be chosen among those that are allowed. -->
+  <Body_Hulk.description>Pembawa gen ini dapat memiliki tubuh besar. Seseorang bisa memiliki lebih dari satu gen tipe tubuh; satu tipe tubuh akan dipilih dari yang tersedia.</Body_Hulk.description>
+  <!-- EN: standard body -->
+  <Body_Standard.label>tubuh standar</Body_Standard.label>
+  <!-- EN: Carriers can have average-shaped bodies. A person can have more than one body type gene; one body type will be chosen among those that are allowed. -->
+  <Body_Standard.description>Pembawa gen ini dapat memiliki bentuk tubuh rata-rata. Seseorang bisa memiliki lebih dari satu gen tipe tubuh; satu tipe tubuh akan dipilih dari yang tersedia.</Body_Standard.description>
+  <!-- EN: thin body -->
+  <Body_Thin.label>tubuh kurus</Body_Thin.label>
+  <!-- EN: Carriers can have thin bodies. A person can have more than one body type gene; one body type will be chosen among those that are allowed. -->
+  <Body_Thin.description>Pembawa gen ini dapat memiliki tubuh kurus. Seseorang bisa memiliki lebih dari satu gen tipe tubuh; satu tipe tubuh akan dipilih dari yang tersedia.</Body_Thin.description>
+  <!-- EN: cat ears -->
+  <Ears_Cat.label>telinga kucing</Ears_Cat.label>
+  <!-- EN: Carriers of this gene have cat-like ears. -->
+  <Ears_Cat.description>Pembawa gen ini memiliki telinga menyerupai kucing.</Ears_Cat.description>
+  <!-- EN: floppy ears -->
+  <Ears_Floppy.label>telinga terkulai</Ears_Floppy.label>
+  <!-- EN: Carriers of this gene grow long, floppy hound-like ears. -->
+  <Ears_Floppy.description>Pembawa gen ini menumbuhkan telinga panjang dan terkulai seperti anjing pemburu.</Ears_Floppy.description>
+  <!-- EN: human ears -->
+  <Ears_Human.label>telinga manusia</Ears_Human.label>
+  <!-- EN: Carriers of this gene have regular human ears. -->
+  <Ears_Human.description>Pembawa gen ini memiliki telinga manusia biasa.</Ears_Human.description>
+  <!-- EN: pig ears -->
+  <Ears_Pig.label>telinga babi</Ears_Pig.label>
+  <!-- EN: Carriers of this gene will grow pointed pig-like ears. -->
+  <Ears_Pig.description>Pembawa gen ini menumbuhkan telinga runcing seperti babi.</Ears_Pig.description>
+  <!-- EN: pointed ears -->
+  <Ears_Pointed.label>telinga runcing</Ears_Pointed.label>
+  <!-- EN: Carriers of this gene have pointed ears. -->
+  <Ears_Pointed.description>Pembawa gen ini memiliki telinga yang runcing.</Ears_Pointed.description>
+  <!-- EN: elongated fingers -->
+  <ElongatedFingers.label>jari panjang</ElongatedFingers.label>
+  <!-- EN: Long, delicate fingers improve the carrier's manipulation capacity. This aids with many tasks, especially crafting and construction. -->
+  <ElongatedFingers.description>Jari panjang dan ramping meningkatkan kemampuan manipulasi pembawa gen ini. Hal ini membantu banyak tugas, terutama kerajinan dan konstruksi.</ElongatedFingers.description>
+  <!-- EN: human hands -->
+  <Hands_Human.label>tangan manusia</Hands_Human.label>
+  <!-- EN: Carriers of this gene have regular human hands. -->
+  <Hands_Human.description>Pembawa gen ini memiliki tangan manusia biasa.</Hands_Human.description>
+  <!-- EN: trotter hands -->
+  <Hands_Pig.label>tangan berkuku belah</Hands_Pig.label>
+  <!-- EN: Carriers of this gene have hands that partially resemble pig trotters. This reduces their ability to manipulate objects. -->
+  <Hands_Pig.description>Tangan pembawa gen ini sebagian menyerupai kaki babi. Hal ini mengurangi kemampuannya memanipulasi benda.</Hands_Pig.description>
+  <!-- EN: gaunt head -->
+  <Head_Gaunt.label>wajah cekung</Head_Gaunt.label>
+  <!-- EN: Carriers of this gene have a pinched, gaunt appearance in their face and head. -->
+  <Head_Gaunt.description>Wajah dan kepala pembawa gen ini tampak tirus dan cekung.</Head_Gaunt.description>
+  <!-- EN: center-horn -->
+  <Headbone_CenterHorn.label>tanduk tengah</Headbone_CenterHorn.label>
+  <!-- EN: Carriers of this gene grow a single horn protruding from the center of the forehead. -->
+  <Headbone_CenterHorn.description>Pembawa gen ini menumbuhkan satu tanduk yang mencuat dari tengah dahi.</Headbone_CenterHorn.description>
+  <!-- EN: human headbone -->
+  <Headbone_Human.label>tulang kepala manusia</Headbone_Human.label>
+  <!-- EN: Carriers of this gene have regular human skulls. -->
+  <Headbone_Human.description>Pembawa gen ini memiliki tengkorak manusia biasa.</Headbone_Human.description>
+  <!-- EN: mini-horns -->
+  <Headbone_MiniHorns.label>tanduk mini</Headbone_MiniHorns.label>
+  <!-- EN: Carriers of this gene grow two small horns protruding from the forehead. -->
+  <Headbone_MiniHorns.description>Pembawa gen ini menumbuhkan dua tanduk kecil yang mencuat dari dahi.</Headbone_MiniHorns.description>
+  <!-- EN: human jaw -->
+  <Jaw_Baseline.label>rahang manusia</Jaw_Baseline.label>
+  <!-- EN: Carriers of this gene have regularly-shaped jaws. -->
+  <Jaw_Baseline.description>Pembawa gen ini memiliki bentuk rahang yang biasa.</Jaw_Baseline.description>
+  <!-- EN: heavy jaw -->
+  <Jaw_Heavy.label>rahang besar</Jaw_Heavy.label>
+  <!-- EN: Carriers of this gene have large jaws. -->
+  <Jaw_Heavy.description>Pembawa gen ini memiliki rahang yang besar.</Jaw_Heavy.description>
+  <!-- EN: human nose -->
+  <Nose_Human.label>hidung manusia</Nose_Human.label>
+  <!-- EN: Carriers of this gene have regular human noses. -->
+  <Nose_Human.description>Pembawa gen ini memiliki hidung manusia biasa.</Nose_Human.description>
+  <!-- EN: pig nose -->
+  <Nose_Pig.label>moncong babi</Nose_Pig.label>
+  <!-- EN: Carriers of this gene have pig-like snouts. -->
+  <Nose_Pig.description>Pembawa gen ini memiliki moncong menyerupai babi.</Nose_Pig.description>
+  <!-- EN: human voice -->
+  <Voice_Human.label>suara manusia</Voice_Human.label>
+  <!-- EN: Carriers of this gene have regular human vocal cords. -->
+  <Voice_Human.description>Pembawa gen ini memiliki pita suara manusia biasa.</Voice_Human.description>
+  <!-- EN: pig voice -->
+  <VoicePig.label>suara babi</VoicePig.label>
+  <!-- EN: Carriers have a squealing voice like that of a pig. -->
+  <VoicePig.description>Pembawa gen ini memiliki suara melengking seperti babi.</VoicePig.description>
+  <!-- EN: roar voice -->
+  <VoiceRoar.label>suara auman</VoiceRoar.label>
+  <!-- EN: Carriers have an animal-like roaring voice. -->
+  <VoiceRoar.description>Pembawa gen ini memiliki suara mengaum seperti hewan.</VoiceRoar.description>
+  <Body_Fat.symbolPack.prefixSymbols.0.symbol>fat</Body_Fat.symbolPack.prefixSymbols.0.symbol>
+  <Body_Fat.symbolPack.prefixSymbols.1.symbol>blub</Body_Fat.symbolPack.prefixSymbols.1.symbol>
+  <Body_Fat.symbolPack.prefixSymbols.2.symbol>heavy</Body_Fat.symbolPack.prefixSymbols.2.symbol>
+  <Body_Fat.symbolPack.prefixSymbols.3.symbol>stomp</Body_Fat.symbolPack.prefixSymbols.3.symbol>
+  <Body_Fat.symbolPack.prefixSymbols.4.symbol>flub</Body_Fat.symbolPack.prefixSymbols.4.symbol>
+  <Body_Fat.symbolPack.prefixSymbols.5.symbol>grease</Body_Fat.symbolPack.prefixSymbols.5.symbol>
+  <Body_Fat.symbolPack.prefixSymbols.6.symbol>bulk</Body_Fat.symbolPack.prefixSymbols.6.symbol>
+  <Body_Fat.symbolPack.prefixSymbols.7.symbol>flab</Body_Fat.symbolPack.prefixSymbols.7.symbol>
+  <Body_Fat.symbolPack.prefixSymbols.8.symbol>lard</Body_Fat.symbolPack.prefixSymbols.8.symbol>
+  <Body_Fat.symbolPack.suffixSymbols.0.symbol>lard</Body_Fat.symbolPack.suffixSymbols.0.symbol>
+  <Body_Fat.symbolPack.suffixSymbols.1.symbol>blub</Body_Fat.symbolPack.suffixSymbols.1.symbol>
+  <Body_Fat.symbolPack.suffixSymbols.2.symbol>stomp</Body_Fat.symbolPack.suffixSymbols.2.symbol>
+  <Body_Fat.symbolPack.suffixSymbols.3.symbol>ball</Body_Fat.symbolPack.suffixSymbols.3.symbol>
+  <Body_Thin.symbolPack.prefixSymbols.0.symbol>thin</Body_Thin.symbolPack.prefixSymbols.0.symbol>
+  <Body_Thin.symbolPack.prefixSymbols.1.symbol>scrawn</Body_Thin.symbolPack.prefixSymbols.1.symbol>
+  <Body_Thin.symbolPack.prefixSymbols.2.symbol>lean</Body_Thin.symbolPack.prefixSymbols.2.symbol>
+  <Body_Thin.symbolPack.prefixSymbols.3.symbol>slim</Body_Thin.symbolPack.prefixSymbols.3.symbol>
+  <Body_Thin.symbolPack.prefixSymbols.4.symbol>pole</Body_Thin.symbolPack.prefixSymbols.4.symbol>
+  <Body_Thin.symbolPack.prefixSymbols.5.symbol>wan</Body_Thin.symbolPack.prefixSymbols.5.symbol>
+  <Body_Thin.symbolPack.prefixSymbols.6.symbol>bony</Body_Thin.symbolPack.prefixSymbols.6.symbol>
+  <Body_Thin.symbolPack.prefixSymbols.7.symbol>lank</Body_Thin.symbolPack.prefixSymbols.7.symbol>
+  <Body_Thin.symbolPack.prefixSymbols.8.symbol>reed</Body_Thin.symbolPack.prefixSymbols.8.symbol>
+  <Body_Thin.symbolPack.prefixSymbols.9.symbol>slink</Body_Thin.symbolPack.prefixSymbols.9.symbol>
+  <Body_Thin.symbolPack.prefixSymbols.10.symbol>stilt</Body_Thin.symbolPack.prefixSymbols.10.symbol>
+  <Body_Thin.symbolPack.prefixSymbols.11.symbol>twig</Body_Thin.symbolPack.prefixSymbols.11.symbol>
+  <Body_Thin.symbolPack.suffixSymbols.0.symbol>stick</Body_Thin.symbolPack.suffixSymbols.0.symbol>
+  <Body_Thin.symbolPack.suffixSymbols.1.symbol>bone</Body_Thin.symbolPack.suffixSymbols.1.symbol>
+  <Body_Thin.symbolPack.suffixSymbols.2.symbol>pole</Body_Thin.symbolPack.suffixSymbols.2.symbol>
+  <Body_Thin.symbolPack.suffixSymbols.3.symbol>lank</Body_Thin.symbolPack.suffixSymbols.3.symbol>
+  <Body_Thin.symbolPack.suffixSymbols.4.symbol>reed</Body_Thin.symbolPack.suffixSymbols.4.symbol>
+  <Body_Thin.symbolPack.suffixSymbols.5.symbol>slink</Body_Thin.symbolPack.suffixSymbols.5.symbol>
+  <Body_Thin.symbolPack.suffixSymbols.6.symbol>stilt</Body_Thin.symbolPack.suffixSymbols.6.symbol>
+  <Body_Hulk.symbolPack.prefixSymbols.0.symbol>hulk</Body_Hulk.symbolPack.prefixSymbols.0.symbol>
+  <Body_Hulk.symbolPack.prefixSymbols.1.symbol>big</Body_Hulk.symbolPack.prefixSymbols.1.symbol>
+  <Body_Hulk.symbolPack.prefixSymbols.2.symbol>broad</Body_Hulk.symbolPack.prefixSymbols.2.symbol>
+  <Body_Hulk.symbolPack.prefixSymbols.3.symbol>hunk</Body_Hulk.symbolPack.prefixSymbols.3.symbol>
+  <Body_Hulk.symbolPack.suffixSymbols.0.symbol>hulk</Body_Hulk.symbolPack.suffixSymbols.0.symbol>
+  <Body_Hulk.symbolPack.suffixSymbols.1.symbol>chunk</Body_Hulk.symbolPack.suffixSymbols.1.symbol>
+  <Ears_Pig.symbolPack.prefixSymbols.0.symbol>pig</Ears_Pig.symbolPack.prefixSymbols.0.symbol>
+  <Ears_Pig.symbolPack.prefixSymbols.1.symbol>pork</Ears_Pig.symbolPack.prefixSymbols.1.symbol>
+  <Ears_Pig.symbolPack.suffixSymbols.0.symbol>pig</Ears_Pig.symbolPack.suffixSymbols.0.symbol>
+  <Ears_Pig.symbolPack.suffixSymbols.1.symbol>pork</Ears_Pig.symbolPack.suffixSymbols.1.symbol>
+  <Ears_Pig.symbolPack.suffixSymbols.2.symbol>ear</Ears_Pig.symbolPack.suffixSymbols.2.symbol>
+  <Ears_Floppy.symbolPack.prefixSymbols.0.symbol>flop</Ears_Floppy.symbolPack.prefixSymbols.0.symbol>
+  <Ears_Floppy.symbolPack.prefixSymbols.1.symbol>flap</Ears_Floppy.symbolPack.prefixSymbols.1.symbol>
+  <Ears_Floppy.symbolPack.prefixSymbols.2.symbol>dog</Ears_Floppy.symbolPack.prefixSymbols.2.symbol>
+  <Ears_Floppy.symbolPack.prefixSymbols.3.symbol>droop</Ears_Floppy.symbolPack.prefixSymbols.3.symbol>
+  <Ears_Floppy.symbolPack.prefixSymbols.4.symbol>sag</Ears_Floppy.symbolPack.prefixSymbols.4.symbol>
+  <Ears_Floppy.symbolPack.suffixSymbols.0.symbol>hound</Ears_Floppy.symbolPack.suffixSymbols.0.symbol>
+  <Ears_Floppy.symbolPack.suffixSymbols.1.symbol>ear</Ears_Floppy.symbolPack.suffixSymbols.1.symbol>
+  <Ears_Cat.symbolPack.prefixSymbols.0.symbol>cat</Ears_Cat.symbolPack.prefixSymbols.0.symbol>
+  <Ears_Cat.symbolPack.prefixSymbols.1.symbol>kitty</Ears_Cat.symbolPack.prefixSymbols.1.symbol>
+  <Ears_Cat.symbolPack.prefixSymbols.2.symbol>kit</Ears_Cat.symbolPack.prefixSymbols.2.symbol>
+  <Ears_Cat.symbolPack.prefixSymbols.3.symbol>tabby</Ears_Cat.symbolPack.prefixSymbols.3.symbol>
+  <Ears_Cat.symbolPack.prefixSymbols.4.symbol>tom</Ears_Cat.symbolPack.prefixSymbols.4.symbol>
+  <Ears_Cat.symbolPack.suffixSymbols.0.symbol>cat</Ears_Cat.symbolPack.suffixSymbols.0.symbol>
+  <Ears_Cat.symbolPack.suffixSymbols.1.symbol>kitten</Ears_Cat.symbolPack.suffixSymbols.1.symbol>
+  <Ears_Cat.symbolPack.suffixSymbols.2.symbol>tabby</Ears_Cat.symbolPack.suffixSymbols.2.symbol>
+  <Ears_Cat.symbolPack.suffixSymbols.3.symbol>tom</Ears_Cat.symbolPack.suffixSymbols.3.symbol>
+  <Ears_Cat.symbolPack.suffixSymbols.4.symbol>ear</Ears_Cat.symbolPack.suffixSymbols.4.symbol>
+  <Ears_Pointed.symbolPack.prefixSymbols.0.symbol>point</Ears_Pointed.symbolPack.prefixSymbols.0.symbol>
+  <Ears_Pointed.symbolPack.prefixSymbols.1.symbol>sharp</Ears_Pointed.symbolPack.prefixSymbols.1.symbol>
+  <Ears_Pointed.symbolPack.suffixSymbols.0.symbol>ear</Ears_Pointed.symbolPack.suffixSymbols.0.symbol>
+  <Ears_Pointed.symbolPack.suffixSymbols.1.symbol>point</Ears_Pointed.symbolPack.suffixSymbols.1.symbol>
+  <Nose_Pig.symbolPack.prefixSymbols.0.symbol>pig</Nose_Pig.symbolPack.prefixSymbols.0.symbol>
+  <Nose_Pig.symbolPack.prefixSymbols.1.symbol>pork</Nose_Pig.symbolPack.prefixSymbols.1.symbol>
+  <Nose_Pig.symbolPack.prefixSymbols.2.symbol>snout</Nose_Pig.symbolPack.prefixSymbols.2.symbol>
+  <Nose_Pig.symbolPack.prefixSymbols.3.symbol>boar</Nose_Pig.symbolPack.prefixSymbols.3.symbol>
+  <Nose_Pig.symbolPack.prefixSymbols.4.symbol>hog</Nose_Pig.symbolPack.prefixSymbols.4.symbol>
+  <Nose_Pig.symbolPack.suffixSymbols.0.symbol>pig</Nose_Pig.symbolPack.suffixSymbols.0.symbol>
+  <Nose_Pig.symbolPack.suffixSymbols.1.symbol>snout</Nose_Pig.symbolPack.suffixSymbols.1.symbol>
+  <Nose_Pig.symbolPack.suffixSymbols.2.symbol>swine</Nose_Pig.symbolPack.suffixSymbols.2.symbol>
+  <Nose_Pig.symbolPack.suffixSymbols.3.symbol>boar</Nose_Pig.symbolPack.suffixSymbols.3.symbol>
+  <Nose_Pig.symbolPack.suffixSymbols.4.symbol>hog</Nose_Pig.symbolPack.suffixSymbols.4.symbol>
+  <Nose_Pig.symbolPack.suffixSymbols.5.symbol>nose</Nose_Pig.symbolPack.suffixSymbols.5.symbol>
+  <Jaw_Heavy.symbolPack.prefixSymbols.0.symbol>grunt</Jaw_Heavy.symbolPack.prefixSymbols.0.symbol>
+  <Jaw_Heavy.symbolPack.prefixSymbols.1.symbol>jaw</Jaw_Heavy.symbolPack.prefixSymbols.1.symbol>
+  <Jaw_Heavy.symbolPack.prefixSymbols.2.symbol>lug</Jaw_Heavy.symbolPack.prefixSymbols.2.symbol>
+  <Jaw_Heavy.symbolPack.suffixSymbols.0.symbol>grunt</Jaw_Heavy.symbolPack.suffixSymbols.0.symbol>
+  <Jaw_Heavy.symbolPack.suffixSymbols.1.symbol>jaw</Jaw_Heavy.symbolPack.suffixSymbols.1.symbol>
+  <Jaw_Heavy.symbolPack.suffixSymbols.2.symbol>lug</Jaw_Heavy.symbolPack.suffixSymbols.2.symbol>
+  <Jaw_Heavy.symbolPack.suffixSymbols.3.symbol>thal</Jaw_Heavy.symbolPack.suffixSymbols.3.symbol>
+  <Head_Gaunt.symbolPack.prefixSymbols.0.symbol>gaunt</Head_Gaunt.symbolPack.prefixSymbols.0.symbol>
+  <Head_Gaunt.symbolPack.prefixSymbols.1.symbol>skull</Head_Gaunt.symbolPack.prefixSymbols.1.symbol>
+  <Head_Gaunt.symbolPack.prefixSymbols.2.symbol>dead</Head_Gaunt.symbolPack.prefixSymbols.2.symbol>
+  <Head_Gaunt.symbolPack.prefixSymbols.3.symbol>bone</Head_Gaunt.symbolPack.prefixSymbols.3.symbol>
+  <Hands_Pig.symbolPack.prefixSymbols.0.symbol>trot</Hands_Pig.symbolPack.prefixSymbols.0.symbol>
+  <Hands_Pig.symbolPack.prefixSymbols.1.symbol>pig</Hands_Pig.symbolPack.prefixSymbols.1.symbol>
+  <Hands_Pig.symbolPack.prefixSymbols.2.symbol>pork</Hands_Pig.symbolPack.prefixSymbols.2.symbol>
+  <Hands_Pig.symbolPack.prefixSymbols.3.symbol>boar</Hands_Pig.symbolPack.prefixSymbols.3.symbol>
+  <Hands_Pig.symbolPack.prefixSymbols.4.symbol>hog</Hands_Pig.symbolPack.prefixSymbols.4.symbol>
+  <Hands_Pig.symbolPack.suffixSymbols.0.symbol>trot</Hands_Pig.symbolPack.suffixSymbols.0.symbol>
+  <Hands_Pig.symbolPack.suffixSymbols.1.symbol>pig</Hands_Pig.symbolPack.suffixSymbols.1.symbol>
+  <Hands_Pig.symbolPack.suffixSymbols.2.symbol>swine</Hands_Pig.symbolPack.suffixSymbols.2.symbol>
+  <Hands_Pig.symbolPack.suffixSymbols.3.symbol>boar</Hands_Pig.symbolPack.suffixSymbols.3.symbol>
+  <Hands_Pig.symbolPack.suffixSymbols.4.symbol>hog</Hands_Pig.symbolPack.suffixSymbols.4.symbol>
+  <Hands_Pig.symbolPack.wholeNameSymbols.0.symbol>trotter</Hands_Pig.symbolPack.wholeNameSymbols.0.symbol>
+  <ElongatedFingers.symbolPack.prefixSymbols.0.symbol>long</ElongatedFingers.symbolPack.prefixSymbols.0.symbol>
+  <ElongatedFingers.symbolPack.prefixSymbols.1.symbol>elon</ElongatedFingers.symbolPack.prefixSymbols.1.symbol>
+  <ElongatedFingers.symbolPack.prefixSymbols.2.symbol>pencil</ElongatedFingers.symbolPack.prefixSymbols.2.symbol>
+  <ElongatedFingers.symbolPack.suffixSymbols.0.symbol>finger</ElongatedFingers.symbolPack.suffixSymbols.0.symbol>
+  <ElongatedFingers.symbolPack.suffixSymbols.1.symbol>dactyl</ElongatedFingers.symbolPack.suffixSymbols.1.symbol>
+  <ElongatedFingers.symbolPack.suffixSymbols.2.symbol>digit</ElongatedFingers.symbolPack.suffixSymbols.2.symbol>
+  <Headbone_MiniHorns.symbolPack.prefixSymbols.0.symbol>horn</Headbone_MiniHorns.symbolPack.prefixSymbols.0.symbol>
+  <Headbone_MiniHorns.symbolPack.prefixSymbols.1.symbol>knob</Headbone_MiniHorns.symbolPack.prefixSymbols.1.symbol>
+  <Headbone_MiniHorns.symbolPack.prefixSymbols.2.symbol>spike</Headbone_MiniHorns.symbolPack.prefixSymbols.2.symbol>
+  <Headbone_MiniHorns.symbolPack.prefixSymbols.3.symbol>devil</Headbone_MiniHorns.symbolPack.prefixSymbols.3.symbol>
+  <Headbone_MiniHorns.symbolPack.prefixSymbols.4.symbol>demon</Headbone_MiniHorns.symbolPack.prefixSymbols.4.symbol>
+  <Headbone_MiniHorns.symbolPack.prefixSymbols.5.symbol>luci</Headbone_MiniHorns.symbolPack.prefixSymbols.5.symbol>
+  <Headbone_MiniHorns.symbolPack.prefixSymbols.6.symbol>beelze</Headbone_MiniHorns.symbolPack.prefixSymbols.6.symbol>
+  <Headbone_MiniHorns.symbolPack.prefixSymbols.7.symbol>hell</Headbone_MiniHorns.symbolPack.prefixSymbols.7.symbol>
+  <Headbone_MiniHorns.symbolPack.suffixSymbols.0.symbol>horn</Headbone_MiniHorns.symbolPack.suffixSymbols.0.symbol>
+  <Headbone_MiniHorns.symbolPack.suffixSymbols.1.symbol>spike</Headbone_MiniHorns.symbolPack.suffixSymbols.1.symbol>
+  <Headbone_MiniHorns.symbolPack.suffixSymbols.2.symbol>vil</Headbone_MiniHorns.symbolPack.suffixSymbols.2.symbol>
+  <Headbone_CenterHorn.symbolPack.prefixSymbols.0.symbol>rhino</Headbone_CenterHorn.symbolPack.prefixSymbols.0.symbol>
+  <Headbone_CenterHorn.symbolPack.prefixSymbols.1.symbol>horn</Headbone_CenterHorn.symbolPack.prefixSymbols.1.symbol>
+  <Headbone_CenterHorn.symbolPack.prefixSymbols.2.symbol>knob</Headbone_CenterHorn.symbolPack.prefixSymbols.2.symbol>
+  <Headbone_CenterHorn.symbolPack.prefixSymbols.3.symbol>spike</Headbone_CenterHorn.symbolPack.prefixSymbols.3.symbol>
+  <Headbone_CenterHorn.symbolPack.suffixSymbols.0.symbol>horn</Headbone_CenterHorn.symbolPack.suffixSymbols.0.symbol>
+  <Headbone_CenterHorn.symbolPack.suffixSymbols.1.symbol>spike</Headbone_CenterHorn.symbolPack.suffixSymbols.1.symbol>
+  <VoicePig.symbolPack.prefixSymbols.0.symbol>squeal</VoicePig.symbolPack.prefixSymbols.0.symbol>
+  <VoicePig.symbolPack.prefixSymbols.1.symbol>oink</VoicePig.symbolPack.prefixSymbols.1.symbol>
+  <VoicePig.symbolPack.prefixSymbols.2.symbol>snuffle</VoicePig.symbolPack.prefixSymbols.2.symbol>
+  <VoicePig.symbolPack.prefixSymbols.3.symbol>snort</VoicePig.symbolPack.prefixSymbols.3.symbol>
+  <VoicePig.symbolPack.suffixSymbols.0.symbol>oinker</VoicePig.symbolPack.suffixSymbols.0.symbol>
+  <VoicePig.symbolPack.suffixSymbols.1.symbol>hog</VoicePig.symbolPack.suffixSymbols.1.symbol>
+  <VoicePig.symbolPack.suffixSymbols.2.symbol>pig</VoicePig.symbolPack.suffixSymbols.2.symbol>
+  <VoicePig.symbolPack.suffixSymbols.3.symbol>snorter</VoicePig.symbolPack.suffixSymbols.3.symbol>
+  <VoicePig.symbolPack.wholeNameSymbols.0.symbol>squealer</VoicePig.symbolPack.wholeNameSymbols.0.symbol>
+  <VoicePig.symbolPack.wholeNameSymbols.1.symbol>oinker</VoicePig.symbolPack.wholeNameSymbols.1.symbol>
+  <VoicePig.symbolPack.wholeNameSymbols.2.symbol>snorter</VoicePig.symbolPack.wholeNameSymbols.2.symbol>
+  <VoiceRoar.symbolPack.prefixSymbols.0.symbol>roar</VoiceRoar.symbolPack.prefixSymbols.0.symbol>
+  <VoiceRoar.symbolPack.prefixSymbols.1.symbol>growl</VoiceRoar.symbolPack.prefixSymbols.1.symbol>
+  <VoiceRoar.symbolPack.prefixSymbols.2.symbol>snarl</VoiceRoar.symbolPack.prefixSymbols.2.symbol>
+  <VoiceRoar.symbolPack.suffixSymbols.0.symbol>roar</VoiceRoar.symbolPack.suffixSymbols.0.symbol>
+  <VoiceRoar.symbolPack.suffixSymbols.1.symbol>snarl</VoiceRoar.symbolPack.suffixSymbols.1.symbol>
+  <VoiceRoar.symbolPack.suffixSymbols.2.symbol>growl</VoiceRoar.symbolPack.suffixSymbols.2.symbol>
+  <VoiceRoar.symbolPack.wholeNameSymbols.0.symbol>roarer</VoiceRoar.symbolPack.wholeNameSymbols.0.symbol>
+  <VoiceRoar.symbolPack.wholeNameSymbols.1.symbol>growler</VoiceRoar.symbolPack.wholeNameSymbols.1.symbol>
+  <VoiceRoar.symbolPack.wholeNameSymbols.2.symbol>snarler</VoiceRoar.symbolPack.wholeNameSymbols.2.symbol>
+  <VoiceRoar.symbolPack.wholeNameSymbols.3.symbol>bellower</VoiceRoar.symbolPack.wholeNameSymbols.3.symbol>
+</LanguageData>

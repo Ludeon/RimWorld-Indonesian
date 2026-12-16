@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Escape interval -->
+  <HoldingPlatformEscapeMTBDays>Interval pelarian</HoldingPlatformEscapeMTBDays>
+  <!-- EN: The average time between escapes. This is affected by containment strength, the type of entity, the entity's movement capability, and the duration of the entity's imprisonment. Some entities are also suppressed by cold. -->
+  <HoldingPlatformEscapeMTBDaysDesc>Waktu rata-rata antar pelarian. Dipengaruhi kekuatan penahanan, jenis entitas, kemampuan gerak entitas, dan durasi penahanan entitas. Beberapa entitas juga tertekan oleh dingin.</HoldingPlatformEscapeMTBDaysDesc>
+  <!-- EN: Entity -->
+  <TabEntity>Entitas</TabEntity>
+  <!-- EN: Study interval -->
+  <StudyInterval>Interval studi</StudyInterval>
+  <!-- EN: How often this entity can be studied. -->
+  <StudyIntervalDesc>Seberapa sering entitas ini dapat dipelajari.</StudyIntervalDesc>
+  <!-- EN: Maintain only -->
+  <EntityStudyMode_MaintainOnly>Pelihara saja</EntityStudyMode_MaintainOnly>
+  <!-- EN: Wardens will not perform special actions on this entity, but other interactions are still available. -->
+  <EntityStudyMode_MaintainOnlyDesc>Sipir tidak akan melakukan tindakan khusus pada entitas ini, tetapi interaksi lain tetap tersedia.</EntityStudyMode_MaintainOnlyDesc>
+  <!-- EN: Study -->
+  <EntityStudyMode_Study>Pelajari</EntityStudyMode_Study>
+  <!-- EN: Researchers will study the entity. -->
+  <EntityStudyMode_StudyDesc>Peneliti akan mempelajari entitas.</EntityStudyMode_StudyDesc>
+  <!-- EN: Release -->
+  <EntityStudyMode_Release>Lepaskan</EntityStudyMode_Release>
+  <!-- EN: A warden will release the entity from the holding platform. Entities may be hostile when released. -->
+  <EntityStudyMode_ReleaseDesc>Sipir akan melepaskan entitas dari platform penahanan. Entitas mungkin bermusuhan ketika dilepas.</EntityStudyMode_ReleaseDesc>
+  <!-- EN: Execute -->
+  <EntityStudyMode_Execute>Eksekusi</EntityStudyMode_Execute>
+  <!-- EN: A warden will execute the restrained entity. -->
+  <EntityStudyMode_ExecuteDesc>Sipir akan mengeksekusi entitas yang ditahan.</EntityStudyMode_ExecuteDesc>
+  <!-- EN: Extract bioferrite -->
+  <EntityStudyMode_Extract>Ekstrak bioferrit</EntityStudyMode_Extract>
+  <!-- EN: Doctors will extract bioferrite from the captured entity whenever possible. This extraction method is simple, but inefficient. Can't be done if the entity is attached to a bioferrite harvester. -->
+  <EntityStudyMode_ExtractDesc>Dokter akan mengekstrak bioferrit dari entitas tertangkap bila memungkinkan. Metode ekstraksi ini sederhana, tetapi tidak efisien. Tidak dapat dilakukan bila entitas terpasang ke pemanen bioferrit.</EntityStudyMode_ExtractDesc>
+  <!-- EN: Requires bioferrite extraction. -->
+  <RequiresBioferriteExtraction>Memerlukan ekstraksi bioferrit.</RequiresBioferriteExtraction>
+  <!-- EN: Blocked by bioferrite harvester. -->
+  <BioferriteHarvesterAttached>Terhalang pemanen bioferrit.</BioferriteHarvesterAttached>
+  <!-- EN: Can't be executed. -->
+  <CantBeExecuted>Tidak dapat dieksekusi.</CantBeExecuted>
+  <!-- EN: Knowledge gain -->
+  <StudyKnowledgeGain>Perolehan pengetahuan</StudyKnowledgeGain>
+  <!-- EN: Amount of knowledge gained per study interval. Better containment helps the researcher focus on study instead of safety, yielding more knowledge. -->
+  <StudyKnowledgeGainDesc>Jumlah pengetahuan diperoleh per interval studi. Penahanan lebih baik membantu peneliti fokus pada studi alih-alih keselamatan, menghasilkan lebih banyak pengetahuan.</StudyKnowledgeGainDesc>
+  <!-- EN: What type of medicine can be given to this entity. -->
+  <MedicineQualityDescriptionEntity>Jenis obat apa yang dapat diberikan kepada entitas ini.</MedicineQualityDescriptionEntity>
+  <!-- EN: Electroharvester -->
+  <FactorForElectroharvester>Electroharvester</FactorForElectroharvester>
+  <!-- EN: Long captivity -->
+  <FactorForDaysInCaptivity>Penahanan lama</FactorForDaysInCaptivity>
+  <!-- EN: Cold containment bonus -->
+  <FactorForColdCaptivity>Bonus penahanan dingin</FactorForColdCaptivity>
+  <!-- EN: Incapable of escaping -->
+  <IncapableOfEscaping>Tidak mampu kabur</IncapableOfEscaping>
+  <!-- EN: Entity downed -->
+  <EntityDowned>Entitas tumbang</EntityDowned>
+  <!-- EN: Containment strength -->
+  <FactorContainmentStrength>Kekuatan penahanan</FactorContainmentStrength>
+  <!-- EN: Electroharvester -->
+  <FactorElectroharvester>Electroharvester</FactorElectroharvester>
+  <!-- EN: Activity -->
+  <FactorActivity>Aktivitas</FactorActivity>
+</LanguageData>

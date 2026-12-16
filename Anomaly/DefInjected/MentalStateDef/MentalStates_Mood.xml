@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: dark visions -->
+  <DarkVisions.label>penglihatan gelap</DarkVisions.label>
+  <!-- EN: Mental state: Dark visions -->
+  <DarkVisions.baseInspectLine>Keadaan mental: Penglihatan gelap</DarkVisions.baseInspectLine>
+  <!-- EN: {PAWN_nameDef} has become overwhelmed with horrible visions, rambling about things that only {PAWN_pronoun} can see. {PAWN_pronoun} will snap out of it in a few hours. -->
+  <DarkVisions.beginLetter>{PAWN_nameDef} telah diliputi penglihatan mengerikan, mengoceh tentang hal-hal yang hanya {PAWN_pronoun} bisa lihat. {PAWN_pronoun} akan tersadar kembali dalam beberapa jam.</DarkVisions.beginLetter>
+  <!-- EN: dark visions -->
+  <DarkVisions.beginLetterLabel>penglihatan gelap</DarkVisions.beginLetterLabel>
+  <!-- EN: {PAWN_nameDef}'s dark visions have stopped. -->
+  <DarkVisions.recoveryMessage>Penglihatan gelap {PAWN_nameDef} telah berhenti.</DarkVisions.recoveryMessage>
+  <!-- EN: entity slayer -->
+  <EntityKiller.label>pembunuh entitas</EntityKiller.label>
+  <!-- EN: Mental state: Entity slayer -->
+  <EntityKiller.baseInspectLine>Keadaan mental: Pembunuh entitas</EntityKiller.baseInspectLine>
+  <!-- EN: {0} has snapped. {PAWN_pronoun} can no longer tolerate holding such dangerous entities in captivity and intends to destroy as many as {PAWN_pronoun} can. -->
+  <EntityKiller.beginLetter>{0} telah putus asa. {PAWN_pronoun} tidak lagi dapat menoleransi menahan entitas berbahaya seperti itu dalam penawanan dan bermaksud menghancurkan sebanyak yang {PAWN_pronoun} bisa.</EntityKiller.beginLetter>
+  <!-- EN: {0} is no longer slaughtering random entities. -->
+  <EntityKiller.recoveryMessage>{0} tidak lagi membantai entitas acak.</EntityKiller.recoveryMessage>
+  <!-- EN: entity liberator -->
+  <EntityLiberator.label>pembebas entitas</EntityLiberator.label>
+  <!-- EN: Mental state: Entity liberator -->
+  <EntityLiberator.baseInspectLine>Keadaan mental: Pembebas entitas</EntityLiberator.baseInspectLine>
+  <!-- EN: {0} has become suddenly allured by a captive entity and is convinced it must be freed. -->
+  <EntityLiberator.beginLetter>{0} tiba-tiba terpikat oleh entitas yang ditawan dan yakin ia harus dibebaskan.</EntityLiberator.beginLetter>
+  <!-- EN: {0} is no longer freeing entities. -->
+  <EntityLiberator.recoveryMessage>{0} tidak lagi membebaskan entitas.</EntityLiberator.recoveryMessage>
+  <!-- EN: insane ramblings -->
+  <InsaneRamblings.label>ocehan gila</InsaneRamblings.label>
+  <!-- EN: Mental state: Insane ramblings -->
+  <InsaneRamblings.baseInspectLine>Keadaan mental: Ocehan gila</InsaneRamblings.baseInspectLine>
+  <!-- EN: {PAWN_nameDef} has become completely untethered from reality, ranting about impossible subjects. {PAWN_pronoun} will snap out of it in a few hours. -->
+  <InsaneRamblings.beginLetter>{PAWN_nameDef} telah sepenuhnya terlepas dari realitas, mengoceh tentang hal-hal mustahil. {PAWN_pronoun} akan tersadar kembali dalam beberapa jam.</InsaneRamblings.beginLetter>
+  <!-- EN: insane ramblings -->
+  <InsaneRamblings.beginLetterLabel>ocehan gila</InsaneRamblings.beginLetterLabel>
+  <!-- EN: {PAWN_nameDef} has stopped rambling. -->
+  <InsaneRamblings.recoveryMessage>{PAWN_nameDef} telah berhenti mengoceh.</InsaneRamblings.recoveryMessage>
+  <!-- EN: terrifying hallucinations -->
+  <TerrifyingHallucinations.label>halusinasi mengerikan</TerrifyingHallucinations.label>
+  <!-- EN: Mental state: Terrifying hallucinations -->
+  <TerrifyingHallucinations.baseInspectLine>Keadaan mental: Halusinasi mengerikan</TerrifyingHallucinations.baseInspectLine>
+  <!-- EN: Vivid hallucinations swirl around {0}, twisting and distorting allies into horrifying abominations. {PAWN_pronoun} will flee from anyone {PAWN_pronoun} perceives as a threat. -->
+  <TerrifyingHallucinations.beginLetter>Halusinasi hidup berputar mengelilingi {0}, memutarbalikkan sekutu menjadi kekejian mengerikan. {PAWN_pronoun} akan kabur dari siapa pun yang {PAWN_pronoun} anggap ancaman.</TerrifyingHallucinations.beginLetter>
+  <!-- EN: terrifying hallucinations -->
+  <TerrifyingHallucinations.beginLetterLabel>halusinasi mengerikan</TerrifyingHallucinations.beginLetterLabel>
+  <!-- EN: {0} is no longer hallucinating. -->
+  <TerrifyingHallucinations.recoveryMessage>{0} tidak lagi berhalusinasi.</TerrifyingHallucinations.recoveryMessage>
+</LanguageData>

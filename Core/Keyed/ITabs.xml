@@ -1,0 +1,207 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <TabBills>Tagihan</TabBills>
+  <TabGrowing>Menanam</TabGrowing>
+  <TabCharacter>Biografi</TabCharacter>
+  <TabTraining>Pelatihan</TabTraining>
+  <TabPrisoner>Tahanan</TabPrisoner>
+  <TabGuest>Tamu</TabGuest>
+  <TabGear>Perlengkapan</TabGear>
+  <TabNeeds>Kebutuhan</TabNeeds>
+  <TabStorage>Penyimpanan</TabStorage>
+  <TabShells>Kerang</TabShells>
+  <TabHealth>Kesehatan</TabHealth>
+  <TabRace>Ras</TabRace>
+  <TabBasics>Dasar</TabBasics>
+  <TabStats>Statistik</TabStats>
+  <TabRecords>Rekaman</TabRecords>
+  <TabArt>Seni</TabArt>
+  <TabSocial>Sosial</TabSocial>
+  <TabLog>Log</TabLog>
+  <TabPenAnimals>Hewan</TabPenAnimals>
+  <TabPenFood>Makanan</TabPenFood>
+  <TabPenAutoCut>Potong otomatis</TabPenAutoCut>
+  <TabFormingCaravan>Karavan</TabFormingCaravan>
+  <TabTransporterContents>Kandungan</TabTransporterContents>
+  <TabMapPortalContents>Perjalanan</TabMapPortalContents>
+  <TabCasketContents>Isi</TabCasketContents>
+  <TabBookContents>Detail</TabBookContents>
+  <TabStudyNotesContents>Pelajari</TabStudyNotesContents>
+  <TabWindTurbineAutoCut>Potong otomatis</TabWindTurbineAutoCut>
+  <AddBill>Tambah tagihan</AddBill>
+  <RecipeRequiresSkills>Resep {0} memerlukan keterampilan di bawah ini. Tidak ada kolonis Anda yang memiliki keterampilan ini, jadi tidak ada yang akan melakukan tagihan ini.</RecipeRequiresSkills>
+  <MinimumSkill>Keterampilan minimum</MinimumSkill>
+  <SuspendedCaps>DITANGGUHKAN</SuspendedCaps>
+  <BoundWorkerIs>Pekerja: {1_labelShort}</BoundWorkerIs>
+  <PlantVerb>Tanam</PlantVerb>
+  <ClipboardBillNotAvailableHere>Tagihan yang disalin tidak dapat ditempel di sini.</ClipboardBillNotAvailableHere>
+  <ReorderBillUpTip>Pindahkan ke atas</ReorderBillUpTip>
+  <ReorderBillDownTip>Pindahkan ke bawah</ReorderBillDownTip>
+  <DeleteBillTip>Hapus</DeleteBillTip>
+  <CopyBillTip>Salin ke clipboard</CopyBillTip>
+  <SuspendBillTip>Tangguhkan</SuspendBillTip>
+  <PasteBillTip>Tempel</PasteBillTip>
+  <PasteBillTip_LimitReached>tidak bisa menambah lebih banyak</PasteBillTip_LimitReached>
+  <FinishesIn>Selesai dalam</FinishesIn>
+  <RecruitmentResistance>Resistensi tersisa</RecruitmentResistance>
+  <RecruitmentResistanceDesc>Keraguan tahanan untuk bergabung dengan faksi Anda. Jika nilainya mencapai nol, tahanan dapat direkrut.</RecruitmentResistanceDesc>
+  <RecruitmentResistanceFromPawnKind>Perlawanan dasar {0}</RecruitmentResistanceFromPawnKind>
+  <PrisonerReleasePotentialRelationGains>Peningkatan hubungan saat dibebaskan</PrisonerReleasePotentialRelationGains>
+  <PrisonerReleaseRelationGainsDesc>Niat baik yang akan Anda peroleh dari faksi tahanan jika membebaskannya. Nilainya dipengaruhi identitas, kesehatan, dan kondisi mental tahanan.</PrisonerReleaseRelationGainsDesc>
+  <PrisonBreakMTBDays>Jeda antar-pelarian penjara</PrisonBreakMTBDays>
+  <PrisonBreakMTBDaysDescription>Rata-rata jumlah hari saat terjaga di antara pelarian penjara. Nilai ini dipengaruhi suasana hati, mobilitas, jumlah pintu penjara, dan waktu sejak pelarian terakhir.\n\nWaktu saat tidur tidak dihitung.</PrisonBreakMTBDaysDescription>
+  <Never>Tidak pernah</Never>
+  <NotWhileAsleep>Tidak saat tidur</NotWhileAsleep>
+  <CurrentlyPrisonBreaking>Sedang melarikan diri</CurrentlyPrisonBreaking>
+  <FactorForDoorCount>Jumlah pintu</FactorForDoorCount>
+  <FactorForMovement>Pergerakan</FactorForMovement>
+  <SlavePrice>Harga budak</SlavePrice>
+  <SlavePriceDescription>Nilai pasar dasar budak ini jika dijual.</SlavePriceDescription>
+  <GetsFood>Mendapatkan makanan</GetsFood>
+  <DoctorsCare>Perawatan dokter</DoctorsCare>
+  <GetsMedicine>Mendapatkan obat</GetsMedicine>
+  <ShouldTryToRecruit>Coba untuk merekrut</ShouldTryToRecruit>
+  <ConsideredGuilty>Dianggap bersalah (berakhir dalam {0})</ConsideredGuilty>
+  <ConsideredGuiltyNoTimer>Dianggap bersalah</ConsideredGuiltyNoTimer>
+  <LastRecruitment>Pengurangan perlawanan terakhir</LastRecruitment>
+  <LastRecruitmentDescription>Perlawanan {0_nameDef} terakhir kali berkurang sebesar {1} saat {0_pronoun} direkrut.</LastRecruitmentDescription>
+  <OpinionOfRecruiter>Pendapat tentang perekrut</OpinionOfRecruiter>
+  <RecruiterNegotiationAbility>Kemampuan negosiasi perekrut</RecruiterNegotiationAbility>
+  <NonRecruitable>Loyalitas tak tergoyahkan</NonRecruitable>
+  <NonRecruitableTip>Tahanan ini begitu setia kepada tempat asalnya sehingga sama sekali menolak untuk direkrut.</NonRecruitableTip>
+  <MedicineQualityDescriptionPrisoner>Jenis obat yang dapat diberikan kepada tahanan ini.</MedicineQualityDescriptionPrisoner>
+  <MoveSpeed>Kecepatan bergerak</MoveSpeed>
+  <Efficiency>Efisiensi</Efficiency>
+  <PartEfficiency>Efisiensi bagian</PartEfficiency>
+  <BodyPartEfficiency>Efisiensi bagian tubuh</BodyPartEfficiency>
+  <MissingBodyPart>Hilang</MissingBodyPart>
+  <DestroyedBodyPart>Hancur</DestroyedBodyPart>
+  <ShatteredBodyPart>Patah</ShatteredBodyPart>
+  <RemovedBodyPart>Dihapus</RemovedBodyPart>
+  <Healthy>Sehat</Healthy>
+  <InPain>Dalam rasa sakit</InPain>
+  <PainLevel>Rasa sakit</PainLevel>
+  <Injured>Terluka</Injured>
+  <UntendedInjury>luka yang tidak dirawat</UntendedInjury>
+  <NoHealthConditions>tidak ada kondisi kesehatan</NoHealthConditions>
+  <WholeBody>Seluruh tubuh</WholeBody>
+  <DataProcessing>Pengolahan data</DataProcessing>
+  <Communication>Komunikasi</Communication>
+  <Affects>Mempengaruhi</Affects>
+  <BleedingRate>Perdarahan</BleedingRate>
+  <TimeToDeath>kematian dalam {0}</TimeToDeath>
+  <WontBleedOutSoon>tidak ada bahaya segera</WontBleedOutSoon>
+  <HealthOverview>Ikhtisar</HealthOverview>
+  <MedicalOperationsShort>Operasi</MedicalOperationsShort>
+  <MedicalOperationsMechanoidsShort>Modifikasi</MedicalOperationsMechanoidsShort>
+  <MedicalOperations>Operasi medis</MedicalOperations>
+  <Amputate>Amputasi</Amputate>
+  <HarvestOrgan>Panen</HarvestOrgan>
+  <RemoveOrgan>Hapus organ</RemoveOrgan>
+  <MemoryLower>Memori</MemoryLower>
+  <SocialInteractionsLower>Interaksi sosial</SocialInteractionsLower>
+  <HungerRate>Rasio kelaparan</HungerRate>
+  <FoodConsumption>Konsumsi makanan</FoodConsumption>
+  <Tiredness>Kelelahan</Tiredness>
+  <PainFactor>Rasa sakit</PainFactor>
+  <PreventsInfection>Mencegah infeksi</PreventsInfection>
+  <AllowSelfTend>Izinkan merawat diri</AllowSelfTend>
+  <AllowSelfTendTip>{0} yang diizinkan merawat diri akan langsung merawat dirinya sendiri dengan efisiensi {1} dari efisiensi normal.</AllowSelfTendTip>
+  <DeathIn>meninggal dalam {0}</DeathIn>
+  <AllowMedicine>Izinkan penggunaan obat</AllowMedicine>
+  <MedicineQualityDescription>Jenis obat yang dapat diberikan kepada orang ini.</MedicineQualityDescription>
+  <FoodRestrictionDescription>Jenis makanan yang dapat diberikan kepada orang ini.</FoodRestrictionDescription>
+  <None>Tidak ada</None>
+  <VeryPoor>Sangat buruk</VeryPoor>
+  <Poor>Buruk</Poor>
+  <Weakened>Melemah</Weakened>
+  <GoodCondition>Baik</GoodCondition>
+  <Enhanced>Ditingkatkan</Enhanced>
+  <SeriouslyImpaired>Serius terganggu</SeriouslyImpaired>
+  <Impaired>Terganggu</Impaired>
+  <SlightlyImpaired>Agak terganggu</SlightlyImpaired>
+  <NoPain>Tidak ada</NoPain>
+  <LittlePain>Sedikit</LittlePain>
+  <MediumPain>Sedang</MediumPain>
+  <SeverePain>Parah</SeverePain>
+  <ExtremePain>Ekstrem</ExtremePain>
+  <Trainability>Kemampuan untuk dilatih</Trainability>
+  <CannotTrainNotSmartEnough>Memerlukan kemampuan pelatihan {0}.</CannotTrainNotSmartEnough>
+  <CannotTrainTooSmall>{0} terlalu kecil untuk dilatih melakukan ini.</CannotTrainTooSmall>
+  <TrainingNeedsPrerequisite>Prasyarat yang dibutuhkan: {0}</TrainingNeedsPrerequisite>
+  <Kidnapped>Diculik</Kidnapped>
+  <Lent>Dipinjamkan ke {FACTION_name}, kembali dalam {1}</Lent>
+  <Missing>Hilangan</Missing>
+  <Slave>Budak</Slave>
+  <FactionLeader>Pemimpin faksi</FactionLeader>
+  <OpinionOf>Pendapat tentang {0}</OpinionOf>
+  <SomeonesOpinionOfMe>Pendapat {0} tentangku</SomeonesOpinionOfMe>
+  <IAmDead>Saya sudah mati</IAmDead>
+  <IAmPsychopath>Saya seorang psikopat</IAmPsychopath>
+  <OverallArmor>Armor keseluruhan</OverallArmor>
+  <MassCarried>Massa yang dibawa: {0} / {1} kg</MassCarried>
+  <ComfyTemperatureRange>Rentang suhu nyaman</ComfyTemperatureRange>
+  <ArmorBlunt>Tumpul</ArmorBlunt>
+  <ArmorSharp>Runcing</ArmorSharp>
+  <ArmorHeat>Panas</ArmorHeat>
+  <ShowAll>Tampilkan semua</ShowAll>
+  <ShowCombat>Tampilkan pertempuran</ShowCombat>
+  <ShowSocial>Tampilkan sosial</ShowSocial>
+  <NoRecentEntries>tidak ada entri terbaru</NoRecentEntries>
+  <CopyLogTip>Salin log ke clipboard.</CopyLogTip>
+  <FormingCaravanStatus_GatheringAnimals>Mengumpulkan hewan</FormingCaravanStatus_GatheringAnimals>
+  <FormingCaravanStatus_GatheringAnimals_Pause>Mengumpulkan hewan (menunggu)</FormingCaravanStatus_GatheringAnimals_Pause>
+  <FormingCaravanStatus_GatheringItems>Mengumpulkan barang</FormingCaravanStatus_GatheringItems>
+  <FormingCaravanStatus_GatheringItems_Pause>Mengumpulkan barang (menunggu)</FormingCaravanStatus_GatheringItems_Pause>
+  <FormingCaravanStatus_GatheringDownedPawns>Mengumpulkan orang yang terjatuh</FormingCaravanStatus_GatheringDownedPawns>
+  <FormingCaravanStatus_GatheringDownedPawns_Pause>Mengumpulkan orang yang terjatuh (menunggu)</FormingCaravanStatus_GatheringDownedPawns_Pause>
+  <FormingCaravanStatus_Leaving>Berangkat</FormingCaravanStatus_Leaving>
+  <FormingCaravanStatus_Leaving_Pause>Berangkat (menunggu)</FormingCaravanStatus_Leaving_Pause>
+  <FormingCaravanStatus_Waiting>Menunggu</FormingCaravanStatus_Waiting>
+  <CaravanMembers>Anggota</CaravanMembers>
+  <CaravanAnimals>Hewan</CaravanAnimals>
+  <ItemsToLoad>Barang yang akan dimuat</ItemsToLoad>
+  <LoadedItems>Barang yang dimuat</LoadedItems>
+  <PackAnimalsCountLower>hewan kemasan</PackAnimalsCountLower>
+  <InMentalStateCountLower>terganggu mental</InMentalStateCountLower>
+  <RemoveSliderText>Hapus {{0}}x {0}</RemoveSliderText>
+  <ContainedItems>Barang di dalam</ContainedItems>
+  <ConfirmRemoveItemDialog>Apakah Anda benar-benar ingin menghapus {0}?</ConfirmRemoveItemDialog>
+  <DismissQuest>Abaikan misi ini dan pindahkan ke tab riwayat.\n\nMisi dapat diaktifkan kembali kapan saja. Dampak dan waktu kedaluwarsanya tetap berjalan seperti biasa. Anda tidak akan menerima pemberitahuan tentang misi yang diabaikan.</DismissQuest>
+  <UnDismissQuest>Aktifkan kembali misi ini.\n\nMisi akan dikembalikan ke tab tersedia atau aktif, dan pemberitahuan akan diaktifkan kembali.</UnDismissQuest>
+  <QuestDismissed>Misi ini ada di sini karena telah diabaikan.\n\nAnda dapat mengaktifkannya kembali sebelum kedaluwarsa.</QuestDismissed>
+  <DeleteQuest>Hapus misi ini dan keluarkan selamanya dari daftar misi.</DeleteQuest>
+  <PenFoodTab_NotEnclosed>tutup penanda kandang untuk menghitung informasi makanan</PenFoodTab_NotEnclosed>
+  <PenFoodTab_StockpileTotal>Nutrisi tersimpan</PenFoodTab_StockpileTotal>
+  <PenFoodTab_StockpileTotalDescription>Jumlah total nutrisi dari makanan yang disimpan di kandang.</PenFoodTab_StockpileTotalDescription>
+  <PenFoodTab_StockpileEmptyDays>Hari hingga persediaan habis</PenFoodTab_StockpileEmptyDays>
+  <PenFoodTab_StockpileEmptyDaysDescription>Konsumsi nutrisi di kandang ini melebihi laju pertumbuhan nutrisi. Hewan pada akhirnya akan menghabiskan semua makanan yang disimpan dan kelaparan.</PenFoodTab_StockpileEmptyDaysDescription>
+  <PenFoodTab_AnimalType>Jenis hewan</PenFoodTab_AnimalType>
+  <PenFoodTab_Count>Jumlah</PenFoodTab_Count>
+  <PenFoodTab_CurrentDay>Hari ini</PenFoodTab_CurrentDay>
+  <PenFoodTab_Nutrition_Unit>nutrisi</PenFoodTab_Nutrition_Unit>
+  <PenFoodTab_NutritionPerDay_Unit>per hari</PenFoodTab_NutritionPerDay_Unit>
+  <PenFoodTab_AddAnimal>Paksa tampilkan hewan...</PenFoodTab_AddAnimal>
+  <PenFoodTab_NaturalNutritionGrowthRate>Pertumbuhan nutrisi</PenFoodTab_NaturalNutritionGrowthRate>
+  <PenFoodTab_GrowthPerSeason>Pertumbuhan per musim</PenFoodTab_GrowthPerSeason>
+  <PenFoodTab_TotalNutritionConsumptionRate>Konsumsi nutrisi</PenFoodTab_TotalNutritionConsumptionRate>
+  <PenFoodTab_NaturalNutritionGrowthRateDescription>Rata-rata nutrisi yang dihasilkan tanaman yang dapat dimakan di kandang ini.</PenFoodTab_NaturalNutritionGrowthRateDescription>
+  <PenFoodTab_NutritionConsumptionDescription>Nutrisi yang dibutuhkan hewan yang saat ini berada di kandang ini.\n\nUntuk menyediakan lebih banyak makanan, perluas kandang agar mencakup lebih banyak tanaman liar atau antarkan makanan simpanan seperti rumput kering ke kandang.</PenFoodTab_NutritionConsumptionDescription>
+  <PenFoodTab_NaturalNutritionGrowthRateSeasonal>Catatan: Laju pertumbuhan tanaman berubah sesuai musim, cuaca, dimakan hewan liar, dan faktor lainnya. Perhitungan ini hanya perkiraan.</PenFoodTab_NaturalNutritionGrowthRateSeasonal>
+  <PenFoodTab_NutritionConsumedPerDay_ColumLabel>Total konsumsi</PenFoodTab_NutritionConsumedPerDay_ColumLabel>
+  <PenFoodTab_NutritionConsumedPerDay_ColumnTooltip>Total nutrisi yang akan dikonsumsi setiap hari oleh tiap jenis hewan di kandang ini.</PenFoodTab_NutritionConsumedPerDay_ColumnTooltip>
+  <PenFoodTab_NutritionConsumedPerDay>Konsumsi harian per {ANIMALDEF_label}</PenFoodTab_NutritionConsumedPerDay>
+  <PenFoodTab_NutritionConsumedEachAnimalLabel>masing-masing {CONSUMEDAMOUNT}</PenFoodTab_NutritionConsumedEachAnimalLabel>
+  <PenFoodTab_AnimalTypeAnimalCapacity>Jumlah yang dapat ditampung jika tidak ada hewan lain di kandang</PenFoodTab_AnimalTypeAnimalCapacity>
+  <PenFoodTab_EdibleNow>Dapat dimakan sekarang</PenFoodTab_EdibleNow>
+  <PenAutoCut_EnabledCheckbox>Potong tanaman otomatis di kandang</PenAutoCut_EnabledCheckbox>
+  <PenAutoCut_EnabledCheckboxTip>Tandai otomatis tanaman tertentu yang tidak dapat dimakan untuk ditebang. Ini memberi ruang bagi tanaman yang dapat dimakan untuk tumbuh dan menjadi makanan hewan Anda.\n\nPenandaan otomatis ini dilakukan secara berkala dan hanya berlaku untuk tanaman tertentu.\n\nFitur ini hanya berfungsi jika kandang tertutup.</PenAutoCut_EnabledCheckboxTip>
+  <AutocutUnenclosedPen>Kandang tidak tertutup</AutocutUnenclosedPen>
+  <AutocutUnenclosedPenTip>Kandang belum tertutup, jadi pemotongan otomatis tidak akan dilakukan.</AutocutUnenclosedPenTip>
+  <WindTurbineAutoCut_EnabledCheckbox>Potong otomatis tanaman penghalang</WindTurbineAutoCut_EnabledCheckbox>
+  <StudyNotesTab_StudyProgress>Progres belajar</StudyNotesTab_StudyProgress>
+  <StudyNotesTab_StudyProgressOngoing>Berlangsung</StudyNotesTab_StudyProgressOngoing>
+  <StudyNotesTab_StudyProgressCompleted>Selesai</StudyNotesTab_StudyProgressCompleted>
+  <StudyNotesTab_ToggleStudy>Aktifkan/nonaktifkan belajar</StudyNotesTab_ToggleStudy>
+  <StudyNotesTab_NoDiscoveries>Belum ada penemuan</StudyNotesTab_NoDiscoveries>
+</LanguageData>

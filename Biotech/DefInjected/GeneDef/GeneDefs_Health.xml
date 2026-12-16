@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: fertile -->
+  <Fertile.label>subur</Fertile.label>
+  <!-- EN: Carriers of this gene have a higher chance of becoming pregnant or impregnating others. -->
+  <Fertile.description>Pembawa gen ini memiliki peluang lebih tinggi untuk hamil atau menghamili orang lain.</Fertile.description>
+  <!-- EN: strong immunity -->
+  <Immunity_Strong.label>kekebalan kuat</Immunity_Strong.label>
+  <!-- EN: Carriers of this gene gain immunity to diseases faster than normal. -->
+  <Immunity_Strong.description>Pembawa gen ini memperoleh kekebalan terhadap penyakit lebih cepat dari biasanya.</Immunity_Strong.description>
+  <!-- EN: immune -->
+  <Immunity_Strong.labelShortAdj>kebal</Immunity_Strong.labelShortAdj>
+  <!-- EN: super immunity -->
+  <Immunity_SuperStrong.label>kekebalan super</Immunity_SuperStrong.label>
+  <!-- EN: Carriers of this gene gain immunity to diseases considerably faster than normal. -->
+  <Immunity_SuperStrong.description>Pembawa gen ini memperoleh kekebalan terhadap penyakit jauh lebih cepat dari biasanya.</Immunity_SuperStrong.description>
+  <!-- EN: super-immune -->
+  <Immunity_SuperStrong.labelShortAdj>sangat kebal</Immunity_SuperStrong.labelShortAdj>
+  <!-- EN: weak immunity -->
+  <Immunity_Weak.label>kekebalan lemah</Immunity_Weak.label>
+  <!-- EN: Carriers of this gene gain immunity to diseases more slowly than normal. They may die from infections that others would survive. -->
+  <Immunity_Weak.description>Pembawa gen ini memperoleh kekebalan terhadap penyakit lebih lambat dari biasanya. Mereka bisa meninggal akibat infeksi yang dapat ditahan orang lain.</Immunity_Weak.description>
+  <!-- EN: susceptible -->
+  <Immunity_Weak.labelShortAdj>rentan</Immunity_Weak.labelShortAdj>
+  <!-- EN: sterile -->
+  <Sterile.label>mandul</Sterile.label>
+  <!-- EN: Carriers of this gene cannot reproduce by natural means. -->
+  <Sterile.description>Pembawa gen ini tidak dapat bereproduksi secara alami.</Sterile.description>
+  <!-- EN: superclotting -->
+  <Superclotting.label>pembekuan darah super</Superclotting.label>
+  <!-- EN: Carriers of this gene have extra-power coagulating factors in their blood, and will stop bleeding very quickly when wounded. -->
+  <Superclotting.description>Darah pembawa gen ini memiliki faktor pembekuan ekstra kuat, sehingga pendarahan berhenti dengan sangat cepat saat terluka.</Superclotting.description>
+  <Superclotting.customEffectDescriptions.0>Luka berdarah menutup dengan sangat cepat.</Superclotting.customEffectDescriptions.0>
+  <!-- EN: partial antitoxic lungs -->
+  <ToxicEnvironmentResistance_Partial.label>paru-paru antitoksin parsial</ToxicEnvironmentResistance_Partial.label>
+  <!-- EN: Carriers of this gene are resistant to environmental toxins. They get less toxic buildup from tox gas, polluted terrain, and toxic fallout, but are still vulnerable to direct attacks with venom or injected poison. Additionally, they build up rot stink exposure slower. -->
+  <ToxicEnvironmentResistance_Partial.description>Pembawa gen ini tahan terhadap toksin lingkungan. Mereka mengalami penumpukan toksin lebih sedikit akibat gas toksik, medan tercemar, dan hujan toksik, tetapi tetap rentan terhadap serangan langsung dengan bisa atau racun suntik. Selain itu, paparan bau pembusukan menumpuk lebih lambat.</ToxicEnvironmentResistance_Partial.description>
+  <!-- EN: tox-resistant -->
+  <ToxicEnvironmentResistance_Partial.labelShortAdj>tahan toksin</ToxicEnvironmentResistance_Partial.labelShortAdj>
+  <!-- EN: total antitoxic lungs -->
+  <ToxicEnvironmentResistance_Total.label>paru-paru antitoksin total</ToxicEnvironmentResistance_Total.label>
+  <!-- EN: Carriers of this gene are immune to environmental toxins, but not from direct toxic attacks. They get no toxic buildup from tox gas, polluted terrain, or toxic fallout, and they are not bothered by acidic smog. They are still vulnerable to direct attacks like venom and injected poison. Additionally, they are immune to rot stink exposure. -->
+  <ToxicEnvironmentResistance_Total.description>Pembawa gen ini kebal terhadap toksin lingkungan, tetapi tidak terhadap serangan toksik langsung. Mereka tidak mengalami penumpukan toksin akibat gas toksik, medan tercemar, atau hujan toksik, dan tidak terganggu oleh kabut asam. Namun, mereka tetap rentan terhadap serangan langsung seperti bisa dan racun suntik. Selain itu, mereka kebal terhadap paparan bau pembusukan.</ToxicEnvironmentResistance_Total.description>
+  <ToxicEnvironmentResistance_Total.customEffectDescriptions.0>Kebal terhadap gas toksik</ToxicEnvironmentResistance_Total.customEffectDescriptions.0>
+  <!-- EN: tox-immune -->
+  <ToxicEnvironmentResistance_Total.labelShortAdj>kebal toksin</ToxicEnvironmentResistance_Total.labelShortAdj>
+  <!-- EN: fast wound healing -->
+  <WoundHealing_Fast.label>penyembuhan luka cepat</WoundHealing_Fast.label>
+  <!-- EN: Carriers of this gene heal from wounds twice as fast as normal. -->
+  <WoundHealing_Fast.description>Pembawa gen ini sembuh dari luka dua kali lebih cepat dari biasanya.</WoundHealing_Fast.description>
+  <!-- EN: fast-heal -->
+  <WoundHealing_Fast.labelShortAdj>cepat sembuh</WoundHealing_Fast.labelShortAdj>
+  <!-- EN: slow wound healing -->
+  <WoundHealing_Slow.label>penyembuhan luka lambat</WoundHealing_Slow.label>
+  <!-- EN: Carriers of this gene heal from wounds half as fast as normal. -->
+  <WoundHealing_Slow.description>Pembawa gen ini sembuh dari luka dengan kecepatan setengah dari biasanya.</WoundHealing_Slow.description>
+  <!-- EN: slow-heal -->
+  <WoundHealing_Slow.labelShortAdj>lambat sembuh</WoundHealing_Slow.labelShortAdj>
+  <!-- EN: superfast wound healing -->
+  <WoundHealing_SuperFast.label>penyembuhan luka supercepat</WoundHealing_SuperFast.label>
+  <!-- EN: Carriers of this gene heal from wounds four times as fast as normal. -->
+  <WoundHealing_SuperFast.description>Pembawa gen ini sembuh dari luka empat kali lebih cepat dari biasanya.</WoundHealing_SuperFast.description>
+  <!-- EN: super-heal -->
+  <WoundHealing_SuperFast.labelShortAdj>supercepat sembuh</WoundHealing_SuperFast.labelShortAdj>
+  <WoundHealing_Slow.symbolPack.prefixSymbols.0.symbol>soft</WoundHealing_Slow.symbolPack.prefixSymbols.0.symbol>
+  <WoundHealing_Fast.symbolPack.prefixSymbols.0.symbol>stout</WoundHealing_Fast.symbolPack.prefixSymbols.0.symbol>
+  <WoundHealing_Fast.symbolPack.prefixSymbols.1.symbol>hard</WoundHealing_Fast.symbolPack.prefixSymbols.1.symbol>
+  <WoundHealing_SuperFast.symbolPack.prefixSymbols.0.symbol>stout</WoundHealing_SuperFast.symbolPack.prefixSymbols.0.symbol>
+  <WoundHealing_SuperFast.symbolPack.prefixSymbols.1.symbol>hard</WoundHealing_SuperFast.symbolPack.prefixSymbols.1.symbol>
+  <Immunity_Weak.symbolPack.prefixSymbols.0.symbol>sick</Immunity_Weak.symbolPack.prefixSymbols.0.symbol>
+  <Immunity_Weak.symbolPack.prefixSymbols.1.symbol>frail</Immunity_Weak.symbolPack.prefixSymbols.1.symbol>
+  <Immunity_Strong.symbolPack.prefixSymbols.0.symbol>stout</Immunity_Strong.symbolPack.prefixSymbols.0.symbol>
+  <Immunity_SuperStrong.symbolPack.prefixSymbols.0.symbol>stout</Immunity_SuperStrong.symbolPack.prefixSymbols.0.symbol>
+  <ToxicEnvironmentResistance_Partial.symbolPack.prefixSymbols.0.symbol>tox</ToxicEnvironmentResistance_Partial.symbolPack.prefixSymbols.0.symbol>
+  <ToxicEnvironmentResistance_Total.symbolPack.prefixSymbols.0.symbol>tox</ToxicEnvironmentResistance_Total.symbolPack.prefixSymbols.0.symbol>
+  <Superclotting.symbolPack.prefixSymbols.0.symbol>clot</Superclotting.symbolPack.prefixSymbols.0.symbol>
+  <Superclotting.symbolPack.prefixSymbols.1.symbol>scab</Superclotting.symbolPack.prefixSymbols.1.symbol>
+  <Superclotting.symbolPack.suffixSymbols.0.symbol>clot</Superclotting.symbolPack.suffixSymbols.0.symbol>
+  <Superclotting.symbolPack.suffixSymbols.1.symbol>scab</Superclotting.symbolPack.suffixSymbols.1.symbol>
+</LanguageData>

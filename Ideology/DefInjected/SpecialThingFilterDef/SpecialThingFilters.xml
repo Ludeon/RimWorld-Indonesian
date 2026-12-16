@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: allow food with human meat -->
+  <AllowCannibal.label>izinkan makanan berisi daging manusia</AllowCannibal.label>
+  <!-- EN: Allow food that is acceptable to cannibals (i.e. it contains human meat). This accounts for meals whose classification depends on their ingredients. -->
+  <AllowCannibal.description>Izinkan makanan yang dapat diterima kanibal (yaitu berisi daging manusia). Ini memperhitungkan hidangan yang klasifikasinya tergantung bahannya.</AllowCannibal.description>
+  <!-- EN: allow food with appetizing meat -->
+  <AllowCarnivore.label>izinkan makanan berisi daging menggugah selera</AllowCarnivore.label>
+  <!-- EN: Allow food that is generally acceptable to meat eaters but unacceptable to vegetarians. This accounts for meals whose classification depends on their ingredients. This does not control human and insect meat. -->
+  <AllowCarnivore.description>Izinkan makanan yang umumnya dapat diterima pemakan daging tetapi tidak dapat diterima vegetarian. Ini memperhitungkan hidangan yang klasifikasinya tergantung bahannya. Ini tidak mengendalikan daging manusia dan serangga.</AllowCarnivore.description>
+  <!-- EN: allow slave corpses -->
+  <AllowCorpsesSlave.label>izinkan mayat budak</AllowCorpsesSlave.label>
+  <!-- EN: Allow the dead bodies of slaves. -->
+  <AllowCorpsesSlave.description>Izinkan mayat budak.</AllowCorpsesSlave.description>
+  <!-- EN: allow food with insect meat -->
+  <AllowInsectMeat.label>izinkan makanan berisi daging serangga</AllowInsectMeat.label>
+  <!-- EN: Allow food that contains insect meat. This accounts for meals whose classification depends on their ingredients. -->
+  <AllowInsectMeat.description>Izinkan makanan yang berisi daging serangga. Ini memperhitungkan hidangan yang klasifikasinya tergantung bahannya.</AllowInsectMeat.description>
+  <!-- EN: allow vegetarian food -->
+  <AllowVegetarian.label>izinkan makanan vegetarian</AllowVegetarian.label>
+  <!-- EN: Allow food that is acceptable to vegetarians but unacceptable to those that only eat meat. This accounts for meals whose classification depends on their ingredients. -->
+  <AllowVegetarian.description>Izinkan makanan yang dapat diterima vegetarian tetapi tidak dapat diterima mereka yang hanya memakan daging. Ini memperhitungkan hidangan yang klasifikasinya tergantung bahannya.</AllowVegetarian.description>
+</LanguageData>

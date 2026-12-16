@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <ConfigPage_ConfigureStartingPawns.label>pengembara awal</ConfigPage_ConfigureStartingPawns.label>
+  <ForcedMap.label>peta wajib</ForcedMap.label>
+  <PlanetLayerFixed.label>jenis lapisan planet</PlanetLayerFixed.label>
+  <PlayerFaction.label>partai pemain</PlayerFaction.label>
+  <PlayerPawnsArriveMethod.label>metode kedatangan</PlayerPawnsArriveMethod.label>
+  <SurfaceLayerFixed.label>jenis lapisan permukaan</SurfaceLayerFixed.label>
+  <GameStartDialog.label>dialog awal game</GameStartDialog.label>
+  <PawnFilter_Age.label>jangka umur yang diperbolehkan</PawnFilter_Age.label>
+  <OnPawnDeathExplode.label>karatker meledak ketika mati</OnPawnDeathExplode.label>
+  <ForcedTrait.label>sifat yang dipaksa</ForcedTrait.label>
+  <ForcedHediff.label>kondisi kesehatan yang dipaksa</ForcedHediff.label>
+  <Naked.label>telanjang</Naked.label>
+  <SetNeedLevel.label>atur level kebutuhan</SetNeedLevel.label>
+  <StartingResearch.label>mulai dengan penelitian</StartingResearch.label>
+  <GameCondition_Planetkiller.label>senjata plantkiller akan datang</GameCondition_Planetkiller.label>
+  <Rule_DisallowDesignator_ZoneAdd_Growing.description>Tidak bisa menabur tanaman di tanah.</Rule_DisallowDesignator_ZoneAdd_Growing.description>
+  <Rule_DisallowDesignator_ZoneAdd_Growing.label>tidak bisa menabur</Rule_DisallowDesignator_ZoneAdd_Growing.label>
+  <Rule_DisallowDesignator_Mine.description>Tidak bisa menambang.</Rule_DisallowDesignator_Mine.description>
+  <Rule_DisallowDesignator_Mine.label>tidak bisa menambang</Rule_DisallowDesignator_Mine.label>
+  <Rule_DisallowDesignator_Hunt.description>Tidak bisa berburu.</Rule_DisallowDesignator_Hunt.description>
+  <Rule_DisallowDesignator_Hunt.label>tidak bisa berburu</Rule_DisallowDesignator_Hunt.label>
+  <Rule_DisallowDesignator_Tame.description>Tidak bisa menjinakan fauna.</Rule_DisallowDesignator_Tame.description>
+  <Rule_DisallowDesignator_Tame.label>tidak bisa menjinakan </Rule_DisallowDesignator_Tame.label>
+  <StatFactor.label>pengganda stat</StatFactor.label>
+  <NoPossessions.label>tanpa harta benda</NoPossessions.label>
+  <DisableIncident.label>nonaktifkan insiden</DisableIncident.label>
+  <CreateIncident.label>buat insiden</CreateIncident.label>
+  <DisableQuest.label>matikan quest</DisableQuest.label>
+  <CreateQuest.label>buat quest</CreateQuest.label>
+  <Rule_DisallowBuilding.label>dilarang membangun</Rule_DisallowBuilding.label>
+  <PermanentGameCondition.label>kondisi game permanen</PermanentGameCondition.label>
+  <StartingAnimal.label>mulai dengan fauna</StartingAnimal.label>
+  <StartingThing_Defined.label>mulai dengan</StartingThing_Defined.label>
+  <ScatterThingsNearPlayerStart.label>mulai dekat</ScatterThingsNearPlayerStart.label>
+  <ScatterThingsAnywhere.label>acak lokasi barang</ScatterThingsAnywhere.label>
+  <PlanetLayer.label>jenis lapisan planet</PlanetLayer.label>
+</LanguageData>

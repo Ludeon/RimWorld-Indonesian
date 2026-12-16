@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <IndefiniteArticle>sebuah</IndefiniteArticle>
+  <DefiniteArticle>yang</DefiniteArticle>
+  <IndefiniteForm>sebuah {0}</IndefiniteForm>
+  <DefiniteForm>yang {0}</DefiniteForm>
+  <Proits>itu</Proits>
+  <Prohis>dia (laki-laki)</Prohis>
+  <Proher>dia (perempuan)</Proher>
+  <ProitsCap>Itu</ProitsCap>
+  <ProhisCap>Dia (laki-laki)</ProhisCap>
+  <ProherCap>Dia (perempuan)</ProherCap>
+  <ProitObj>itu</ProitObj>
+  <ProhimObj>dia (laki-laki)</ProhimObj>
+  <ProherObj>dia (perempuan)</ProherObj>
+  <ProitObjCap>Itu</ProitObjCap>
+  <ProhimObjCap>Dia (laki-laki)</ProhimObjCap>
+  <ProherObjCap>Dia (perempuan)</ProherObjCap>
+  <Prohe>dia (laki-laki)</Prohe>
+  <Proshe>dia (perempuan)</Proshe>
+  <Proit>itu</Proit>
+  <ProheCap>Dia (laki-laki)</ProheCap>
+  <ProsheCap>Dia (perempuan)</ProsheCap>
+  <ProitCap>Itu</ProitCap>
+  <ProHeNoun>laki-laki</ProHeNoun>
+  <ProSheNoun>perempuan</ProSheNoun>
+  <ProItNoun>orang</ProItNoun>
+  <ClauseSequence2>{0} dan {1}.</ClauseSequence2>
+  <ClauseSequence3>{0}. Selain itu, {1} dan {2}.</ClauseSequence3>
+  <ClauseSequence4>{0} dan {1}. Selain itu, {2} dan {3}.</ClauseSequence4>
+  <ClauseSequence5>{0} dan {1}. Selain itu, {2} dan {3}. Terakhir, {4}.</ClauseSequence5>
+  <ClauseSequence6>{0}. {1} dan {2}. Selain itu, {3} dan {4}. Terakhir, {5}.</ClauseSequence6>
+  <ClauseSequence7>{0} dan {1}. {2} dan {3}. Selain itu, {4} dan {5}. Terakhir, {6}.</ClauseSequence7>
+  <ClauseSequence8>{0} dan {1}. Selain itu, {2} dan {3}. {4} dan {5}. Terakhir, {6} dan {7}.</ClauseSequence8>
+  <XorY>{0} atau {1}</XorY>
+</LanguageData>

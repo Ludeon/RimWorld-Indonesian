@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: bliss lobotomy -->
+  <BlissLobotomy.label>lobotomi nikmat</BlissLobotomy.label>
+  <!-- EN: Remove part of a person's brain, placing them in a state of bliss while rendering them incapable of intellectual and skilled labor. They will also learn more slowly, and be less likely to rebel or attempt a prison break. -->
+  <BlissLobotomy.description>Hilangkan sebagian otak seseorang, menempatkannya dalam keadaan nikmat tetapi membuatnya tidak mampu melakukan kerja intelektual dan terampil. Mereka juga akan belajar lebih lambat, dan kecil kemungkinannya untuk memberontak atau mencoba kabur dari penjara.</BlissLobotomy.description>
+  <!-- EN: Lobotomizing TargetA. -->
+  <BlissLobotomy.jobString>Melobotomi TargetA.</BlissLobotomy.jobString>
+  <!-- EN: ghoul infusion -->
+  <GhoulInfusion.label>infusi ghoul</GhoulInfusion.label>
+  <!-- EN: Infuse a living person with an archotech shard to create a terrifying creature known as a ghoul. Ghouls are ferocious melee fighters and are incapable of work. They eat raw meat to survive but never sleep. Hungry ghouls are dangerous.\n\nGhouls created by this operation will be a part of your colony. -->
+  <GhoulInfusion.description>Infuskan pecahan archotech ke orang hidup untuk menciptakan makhluk mengerikan yang dikenal sebagai ghoul. Ghoul adalah petarung jarak dekat yang ganas dan tidak mampu bekerja. Mereka memakan daging mentah untuk bertahan hidup tetapi tidak pernah tidur. Ghoul yang lapar berbahaya.\n\nGhoul yang diciptakan oleh operasi ini akan menjadi bagian koloni Anda.</GhoulInfusion.description>
+  <!-- EN: Ghoulizing TargetA. -->
+  <GhoulInfusion.jobString>Mengghoul-kan TargetA.</GhoulInfusion.jobString>
+  <!-- EN: surgical inspection -->
+  <SurgicalInspection.label>inspeksi bedah</SurgicalInspection.label>
+  <!-- EN: An invasive surgery to find any hidden abnormalities within a patient. -->
+  <SurgicalInspection.description>Operasi invasif untuk menemukan kelainan tersembunyi dalam diri pasien.</SurgicalInspection.description>
+  <!-- EN: Surgically inspecting TargetA. -->
+  <SurgicalInspection.jobString>Menginspeksi secara bedah TargetA.</SurgicalInspection.jobString>
+</LanguageData>

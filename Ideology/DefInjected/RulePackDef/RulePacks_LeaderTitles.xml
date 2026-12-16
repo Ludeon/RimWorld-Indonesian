@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>memeLeaderNoun(priority=1)-&gt;[cultureLeaderNoun]</li>
+    <li>cultureLeaderTitle-&gt;[cultureLeaderAdjective] [cultureLeaderNoun]</li>
+    <li>cultureLeaderAdjective-&gt;great</li>
+    <li>cultureLeaderAdjective-&gt;high</li>
+    <li>cultureLeaderAdjective-&gt;first</li>
+    <li>cultureLeaderAdjective-&gt;grand</li>
+    <li>cultureLeaderNoun-&gt;chief</li>
+  -->
+  <LeaderTitleMaker_Corunan.rulePack.rulesStrings>
+    <li>memeLeaderNoun(priority=1)-&gt;[cultureLeaderNoun]</li>
+    <li>cultureLeaderTitle-&gt;[cultureLeaderAdjective] [cultureLeaderNoun]</li>
+    <li>cultureLeaderAdjective-&gt;agung</li>
+    <li>cultureLeaderAdjective-&gt;tinggi</li>
+    <li>cultureLeaderAdjective-&gt;pertama</li>
+    <li>cultureLeaderAdjective-&gt;besar</li>
+    <li>cultureLeaderNoun-&gt;kepala suku</li>
+  </LeaderTitleMaker_Corunan.rulePack.rulesStrings>
+  <!-- EN:
+    <li>cultureLeaderAdjective-&gt;high</li>
+    <li>cultureLeaderAdjective-&gt;great</li>
+    <li>cultureLeaderAdjective-&gt;first</li>
+    <li>cultureLeaderAdjective-&gt;prime</li>
+    <li>cultureLeaderNoun-&gt;president</li>
+    <li>cultureLeaderNoun-&gt;director</li>
+    <li>cultureLeaderNoun-&gt;governor</li>
+    <li>cultureLeaderNoun-&gt;leader</li>
+  -->
+  <LeaderTitleMaker_GenericContent.rulePack.rulesStrings>
+    <li>cultureLeaderAdjective-&gt;tinggi</li>
+    <li>cultureLeaderAdjective-&gt;agung</li>
+    <li>cultureLeaderAdjective-&gt;pertama</li>
+    <li>cultureLeaderAdjective-&gt;utama</li>
+    <li>cultureLeaderNoun-&gt;presiden</li>
+    <li>cultureLeaderNoun-&gt;direktur</li>
+    <li>cultureLeaderNoun-&gt;gubernur</li>
+    <li>cultureLeaderNoun-&gt;pemimpin</li>
+  </LeaderTitleMaker_GenericContent.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_leaderTitle(p=6)-&gt;[memeLeaderAdjective] [memeLeaderNoun]</li>
+    <li>r_leaderTitle(p=3)-&gt;[cultureLeaderAdjective] [memeLeaderNoun]</li>
+    <li>r_leaderTitle(p=1)-&gt;[memeLeaderAdjective] [cultureLeaderNoun]</li>
+    <li>r_leaderTitle(p=1)-&gt;[cultureLeaderTitle]</li>
+  -->
+  <LeaderTitleMaker_GlobalStructure.rulePack.rulesStrings>
+    <li>r_leaderTitle(p=6)-&gt;[memeLeaderAdjective] [memeLeaderNoun]</li>
+    <li>r_leaderTitle(p=3)-&gt;[cultureLeaderAdjective] [memeLeaderNoun]</li>
+    <li>r_leaderTitle(p=1)-&gt;[memeLeaderAdjective] [cultureLeaderNoun]</li>
+    <li>r_leaderTitle(p=1)-&gt;[cultureLeaderTitle]</li>
+  </LeaderTitleMaker_GlobalStructure.rulePack.rulesStrings>
+  <!-- EN:
+    <li>memeLeaderNoun(priority=1)-&gt;[cultureLeaderNoun]</li>
+    <li>cultureLeaderTitle-&gt;[cultureLeaderAdjective] [cultureLeaderNoun]</li>
+    <li>cultureLeaderAdjective-&gt;big</li>
+    <li>cultureLeaderAdjective-&gt;top</li>
+    <li>cultureLeaderAdjective-&gt;full</li>
+    <li>cultureLeaderNoun-&gt;boss</li>
+    <li>cultureLeaderNoun-&gt;thug</li>
+    <li>cultureLeaderNoun-&gt;cheese</li>
+    <li>cultureLeaderNoun-&gt;gun</li>
+    <li>cultureLeaderNoun-&gt;dog</li>
+  -->
+  <LeaderTitleMaker_Kriminul.rulePack.rulesStrings>
+    <li>memeLeaderNoun(priority=1)-&gt;[cultureLeaderNoun]</li>
+    <li>cultureLeaderTitle-&gt;[cultureLeaderAdjective] [cultureLeaderNoun]</li>
+    <li>cultureLeaderAdjective-&gt;besar</li>
+    <li>cultureLeaderAdjective-&gt;atas</li>
+    <li>cultureLeaderAdjective-&gt;penuh</li>
+    <li>cultureLeaderNoun-&gt;bos</li>
+    <li>cultureLeaderNoun-&gt;preman</li>
+    <li>cultureLeaderNoun-&gt;keju</li>
+    <li>cultureLeaderNoun-&gt;senjata api</li>
+    <li>cultureLeaderNoun-&gt;anjing</li>
+  </LeaderTitleMaker_Kriminul.rulePack.rulesStrings>
+  <!-- EN:
+    <li>cultureLeaderTitle-&gt;[cultureLeaderAdjective] [cultureLeaderNoun]</li>
+    <li>cultureLeaderAdjective-&gt;prime</li>
+    <li>cultureLeaderAdjective-&gt;first</li>
+    <li>cultureLeaderNoun-&gt;councilor</li>
+    <li>cultureLeaderNoun-&gt;leader</li>
+    <li>cultureLeaderNoun-&gt;minister</li>
+    <li>cultureLeaderNoun-&gt;guide</li>
+    <li>cultureLeaderNoun-&gt;steersman</li>
+  -->
+  <LeaderTitleMaker_Rustican.rulePack.rulesStrings>
+    <li>cultureLeaderTitle-&gt;[cultureLeaderAdjective] [cultureLeaderNoun]</li>
+    <li>cultureLeaderAdjective-&gt;utama</li>
+    <li>cultureLeaderAdjective-&gt;pertama</li>
+    <li>cultureLeaderNoun-&gt;penasihat</li>
+    <li>cultureLeaderNoun-&gt;pemimpin</li>
+    <li>cultureLeaderNoun-&gt;menteri</li>
+    <li>cultureLeaderNoun-&gt;pembimbing</li>
+    <li>cultureLeaderNoun-&gt;jurumudi</li>
+  </LeaderTitleMaker_Rustican.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_leaderTitle-&gt;high stellarch</li>
+  -->
+  <LeaderTitleMaker_Sophian.rulePack.rulesStrings>
+    <li>r_leaderTitle-&gt;stellarch tinggi</li>
+  </LeaderTitleMaker_Sophian.rulePack.rulesStrings>
+</LanguageData>

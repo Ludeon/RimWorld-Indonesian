@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: crisis of belief -->
+  <IdeoChange.label>krisis keyakinan</IdeoChange.label>
+  <!-- EN: Mental state: Crisis of belief -->
+  <IdeoChange.baseInspectLine>Keadaan mental: Krisis keyakinan</IdeoChange.baseInspectLine>
+  <!-- EN: {PAWN_nameDef}'s spirit has broken. As a result, {PAWN_pronoun} was forced to question everything. -->
+  <IdeoChange.beginLetter>Roh {PAWN_nameDef} telah patah. Akibatnya, {PAWN_pronoun} dipaksa mempertanyakan segalanya.</IdeoChange.beginLetter>
+  <!-- EN: rebelling -->
+  <Rebellion.label>memberontak</Rebellion.label>
+  <!-- EN: Mental state: Rebelling -->
+  <Rebellion.baseInspectLine>Keadaan mental: Memberontak</Rebellion.baseInspectLine>
+  <!-- EN: {0} has reached a psychological limit and is going to induce other slaves to rebel. -->
+  <Rebellion.beginLetter>{0} telah mencapai batas psikologis dan akan membujuk budak lain untuk memberontak.</Rebellion.beginLetter>
+  <!-- EN: rebel -->
+  <Rebellion.beginLetterLabel>pemberontak</Rebellion.beginLetterLabel>
+</LanguageData>

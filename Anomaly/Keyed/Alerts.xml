@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Dangerous activity levels -->
+  <ActivityMultipleDangerous>Level aktivitas berbahaya</ActivityMultipleDangerous>
+  <!-- EN: These entities are at dangerously high activity levels -->
+  <ActivityDangerousDesc>Entitas-entitas ini berada pada level aktivitas yang sangat berbahaya</ActivityDangerousDesc>
+  <!-- EN: When an entity reaches 100% activity, it will become dangerous.\n\nSend your warden to suppress these entities, or enable automatic suppression using the entity's activity panel. -->
+  <ActivityDangerousDescAppended>Ketika entitas mencapai aktivitas 100%, ia akan menjadi berbahaya.\n\nKirim sipir Anda untuk menekan entitas ini, atau aktifkan penekanan otomatis menggunakan panel aktivitas entitas.</ActivityDangerousDescAppended>
+  <!-- EN: Need anomaly project -->
+  <NeedAnomalyProject>Butuh proyek anomali</NeedAnomalyProject>
+  <!-- EN: You have an entity marked for study but don't have a matching anomaly research project selected: -->
+  <NeedAnomalyProjectDesc>Anda memiliki entitas yang ditandai untuk dipelajari tetapi belum memiliki proyek riset anomali yang cocok dipilih:</NeedAnomalyProjectDesc>
+  <!-- EN: Need {NAME} anomaly research project -->
+  <NeedAnomalyProjectDescLine>Butuh proyek riset anomali {NAME}</NeedAnomalyProjectDescLine>
+  <!-- EN: Open the research menu and select a project on the anomaly tab.\n\nYou can have a basic and an advanced research project selected at the same time.\n\n(Click to open the research menu.) -->
+  <NeedAnomalyProjectDescAppended>Buka menu riset dan pilih proyek di tab anomali.\n\nAnda dapat memilih proyek riset dasar dan lanjutan pada waktu yang sama.\n\n(Klik untuk membuka menu riset.)</NeedAnomalyProjectDescAppended>
+  <!-- EN: Visitor ignored -->
+  <CreepJoinerTimeout>Pengunjung diabaikan</CreepJoinerTimeout>
+  <!-- EN: The following visitors feel ignored and are becoming increasingly upset -->
+  <CreepJoinerTimeoutDesc>Pengunjung berikut merasa diabaikan dan semakin kesal</CreepJoinerTimeoutDesc>
+  <!-- EN: Select a colonist and right-click on the visitor.\n\nAct quickly... they don't like being ignored. -->
+  <CreepJoinerTimeoutDescAppended>Pilih kolonis dan klik kanan pada pengunjung.\n\nBertindak cepat... mereka tidak suka diabaikan.</CreepJoinerTimeoutDescAppended>
+  <!-- EN: Undercave unstable -->
+  <Alert_UndercaveUnstable>Undercave tidak stabil</Alert_UndercaveUnstable>
+  <!-- EN: The undercave has become unstable and will collapse soon.\n\nGet your colonists out before it's too late. -->
+  <Alert_UndercaveUnstableDesc>Undercave telah menjadi tidak stabil dan akan segera runtuh.\n\nKeluarkan kolonista Anda sebelum terlambat.</Alert_UndercaveUnstableDesc>
+  <!-- EN: Cultist psychic ritual -->
+  <Alert_CultistPsychicRitual>Ritual psikis kultis</Alert_CultistPsychicRitual>
+  <!-- EN: {INVOKER_kindDef} {INVOKER_nameDef} has started to perform {RITUAL_definite} ritual. If you don't interrupt {INVOKER_objective}, the consequences could be dire. -->
+  <Alert_CultistPsychicRitualDesc>{INVOKER_kindDef} {INVOKER_nameDef} telah memulai melakukan ritual {RITUAL_definite}. Bila Anda tidak mengganggu {INVOKER_objective}, konsekuensinya bisa parah.</Alert_CultistPsychicRitualDesc>
+  <!-- EN: Ghoul starvation -->
+  <AlertMeatHunger>Ghoul kelaparan</AlertMeatHunger>
+  <!-- EN: These ghouls hunger for raw meat -->
+  <AlertMeatHungerDesc>Ghoul-ghoul ini lapar daging mentah</AlertMeatHungerDesc>
+  <!-- EN: They may attack if they're not fed soon. Get them some meat. -->
+  <AlertMeatHungerDescAppended>Mereka mungkin menyerang bila tidak segera diberi makan. Beri mereka daging.</AlertMeatHungerDescAppended>
+  <!-- EN: Pit gate opening -->
+  <AlertEmergingPitGate>Gerbang lubang terbuka</AlertEmergingPitGate>
+  <!-- EN: The ground is collapsing in on itself. A pit gate will soon form. -->
+  <AlertEmergingPitGateDesc>Tanah runtuh ke dalam dirinya. Gerbang lubang akan segera terbentuk.</AlertEmergingPitGateDesc>
+  <!-- EN: Insufficient containment -->
+  <Alert_InsufficientContainment>Penahanan tidak cukup</Alert_InsufficientContainment>
+  <!-- EN: The following entities are being held in rooms that do not meet their minimum containment strength -->
+  <Alert_InsufficientContainmentDesc>Entitas berikut ditahan di ruangan yang tidak memenuhi kekuatan penahanan minimum mereka</Alert_InsufficientContainmentDesc>
+  <!-- EN: They will escape soon. Build stronger walls, doors, or other containment devices to hold them. -->
+  <Alert_InsufficientContainmentDescAppended>Mereka akan segera kabur. Bangun dinding, pintu, atau perangkat penahanan lain yang lebih kuat untuk menahan mereka.</Alert_InsufficientContainmentDescAppended>
+  <!-- EN: Need holding platforms -->
+  <AlertHoldingPlatform>Butuh platform penahanan</AlertHoldingPlatform>
+  <!-- EN: Build holding platforms or place holding spots to contain and study captured entities. -->
+  <AlertHoldingPlatformDesc>Bangun platform penahanan atau tempatkan titik penahanan untuk menahan dan mempelajari entitas yang tertangkap.</AlertHoldingPlatformDesc>
+  <!-- EN: Cube withdrawal -->
+  <AlertCubeWithdrawal>Sakau kubus</AlertCubeWithdrawal>
+  <!-- EN: The following people are suffering from cube withdrawal -->
+  <AlertCubeWithdrawalDesc>Orang-orang berikut menderita sakau kubus</AlertCubeWithdrawalDesc>
+  <!-- EN: Their skin itches and their mind races, craving closeness to the golden cube. Their symptoms will worsen until they can play with the cube.\n\nEnsure that they have free time and can reach the golden cube. -->
+  <AlertCubeWithdrawalDescAppended>Kulit mereka gatal dan pikiran mereka berpacu, menginginkan kedekatan dengan kubus emas. Gejala mereka akan memburuk sampai mereka dapat bermain dengan kubus.\n\nPastikan mereka punya waktu luang dan dapat menjangkau kubus emas.</AlertCubeWithdrawalDescAppended>
+  <!-- EN: Devourer digestion -->
+  <AlertDigestion>Pencernaan devourer</AlertDigestion>
+  <!-- EN: The following people or creatures are being digested by a devourer -->
+  <AlertDigestionDesc>Orang-orang atau makhluk berikut sedang dicerna devourer</AlertDigestionDesc>
+  <!-- EN: Kill the devourer to release them before it's too late. -->
+  <AlertDigestionDescAppended>Bunuh devourer untuk membebaskan mereka sebelum terlambat.</AlertDigestionDescAppended>
+  <!-- EN: Inhibitor blocked -->
+  <AlertInhibitorBlocked>Inhibitor terhalang</AlertInhibitorBlocked>
+  <!-- EN: One of your electric inhibitors is not functional because it's blocked by another building.\n\nClear the space in front of the electric inhibitor. -->
+  <AlertInhibitorBlockedDesc>Salah satu inhibitor listrik Anda tidak berfungsi karena terhalang bangunan lain.\n\nBersihkan ruang di depan inhibitor listrik.</AlertInhibitorBlockedDesc>
+  <!-- EN: Entity treatment needed -->
+  <EntityNeedsTreatment>Perawatan entitas dibutuhkan</EntityNeedsTreatment>
+  <!-- EN: These entities need medical treatment. Without it, they may die in captivity.\n{0}\n\nSend a doctor to treat them. -->
+  <EntityNeedsTreatmentDesc>Entitas-entitas ini membutuhkan perawatan medis. Tanpanya, mereka mungkin mati dalam penahanan.\n{0}\n\nKirim dokter untuk merawat mereka.</EntityNeedsTreatmentDesc>
+  <!-- EN: Ghoul hypothermia -->
+  <AlertGhoulHypothermia>Hipotermia ghoul</AlertGhoulHypothermia>
+  <!-- EN: These ghouls are suffering from hypothermia:\n{0}\n\nGet them to warmer temperatures. -->
+  <AlertGhoulHypothermiaDesc>Ghoul-ghoul ini menderita hipotermia:\n{0}\n\nBawa mereka ke suhu lebih hangat.</AlertGhoulHypothermiaDesc>
+  <!-- EN: Gray flesh -->
+  <AlertGrayFleshSample>Daging abu-abu</AlertGrayFleshSample>
+  <!-- EN: You've discovered a strip of fleshy tissue. Analyze it to learn more about the biosignature. -->
+  <AlertGrayFleshSampleDesc>Anda telah menemukan strip jaringan berdaging. Analisis untuk mempelajari lebih lanjut tentang biosignature.</AlertGrayFleshSampleDesc>
+  <!-- EN: Neural lump -->
+  <AlertNeuralLump>Gumpalan neural</AlertNeuralLump>
+  <!-- EN: A fleshmass nerve bundle has dropped a neural lump. Analyze it to learn how to kill the fleshmass heart. -->
+  <AlertNeuralLumpDesc>Bundel saraf fleshmass telah menjatuhkan gumpalan neural. Analisis untuk mempelajari cara membunuh jantung fleshmass.</AlertNeuralLumpDesc>
+  <!-- EN: Revenant flesh -->
+  <AlertRevenantFlesh>Daging revenant</AlertRevenantFlesh>
+  <!-- EN: The wounded revenant left behind a piece of itself. Analyze it to learn how to track the revenant. -->
+  <AlertRevenantFleshDesc>Revenant yang terluka meninggalkan sepotong dirinya. Analisis untuk mempelajari cara melacak revenant.</AlertRevenantFleshDesc>
+</LanguageData>

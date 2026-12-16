@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: [PAWN_nameDef] spent most of [PAWN_possessive] childhood behind bars. Following an unsuccessful escape attempt, [PAWN_pronoun] was pressed into the military. -->
+  <Delinquent13.description>[PAWN_nameDef] menghabiskan sebagian besar masa kecil [PAWN_possessive] di balik jeruji besi. Setelah upaya melarikan diri yang gagal, [PAWN_pronoun] dimasukkan ke dalam militer.</Delinquent13.description>
+  <!-- EN: delinquent -->
+  <Delinquent13.title>nakal</Delinquent13.title>
+  <!-- EN: delinquent -->
+  <Delinquent13.titleShort>nakal</Delinquent13.titleShort>
+  <!-- EN: [PAWN_nameDef] had a knack for machinery. [PAWN_pronoun] supplemented [PAWN_possessive] family's income by repairing and modifying black market weapons. -->
+  <Machinist56.description>[PAWN_nameDef] memiliki keahlian dalam bidang permesinan. [PAWN_pronoun] menambah pendapatan keluarga [PAWN_possessive] dengan memperbaiki dan memodifikasi senjata pasar gelap.</Machinist56.description>
+  <!-- EN: machinist -->
+  <Machinist56.title>masinis</Machinist56.title>
+  <!-- EN: machinist -->
+  <Machinist56.titleShort>masinis</Machinist56.titleShort>
+  <!-- EN: [PAWN_nameDef] was levied from [PAWN_possessive] family at a young age to become a soldier. [PAWN_pronoun] lived in barracks with other military kids, learning about duty, weapons, pain, and victory.\n\nThe trainers sometimes let the kids escape the base to enjoy the wider world. They wanted soldiers who can think independently. -->
+  <MilitaryCadet46.description>[PAWN_nameDef] dipungut dari keluarga [PAWN_possessive] di usia muda untuk menjadi tentara. [PAWN_pronoun] tinggal di barak bersama anak-anak militer lainnya, belajar tentang tugas, senjata, rasa sakit, dan kemenangan. \n\nPara pelatih terkadang membiarkan anak-anak melarikan diri dari markas untuk menikmati dunia yang lebih luas. Mereka menginginkan tentara yang bisa berpikir mandiri.</MilitaryCadet46.description>
+  <!-- EN: military cadet -->
+  <MilitaryCadet46.title>kadet militer</MilitaryCadet46.title>
+  <!-- EN: cadet -->
+  <MilitaryCadet46.titleShort>kadet</MilitaryCadet46.titleShort>
+  <!-- EN: [PAWN_nameDef] was kidnapped by a rival family and held for ransom. To pass the time in captivity, [PAWN_pronoun] read books and practiced martial arts. [PAWN_nameDef] had few opportunities to develop [PAWN_possessive] social skills. -->
+  <PoliticalCaptive7.description>[PAWN_nameDef] diculik oleh keluarga saingannya dan ditahan untuk mendapatkan uang tebusan. Untuk mengisi waktu di penangkaran, [PAWN_pronoun] membaca buku dan berlatih seni bela diri. [PAWN_nameDef] memiliki sedikit kesempatan untuk mengembangkan keterampilan sosial [PAWN_possessive].</PoliticalCaptive7.description>
+  <!-- EN: political captive -->
+  <PoliticalCaptive7.title>tawanan politik</PoliticalCaptive7.title>
+  <!-- EN: captive -->
+  <PoliticalCaptive7.titleShort>tawanan</PoliticalCaptive7.titleShort>
+  <!-- EN: [PAWN_nameDef] came from a wealthy and influential bloodline. [PAWN_possessive] expensive education included lessons on dueling, leadership, and military strategy. -->
+  <RichKid61.description>[PAWN_nameDef] berasal dari garis keturunan yang kaya dan berpengaruh. Pendidikan mahal [PAWN_possessive] mencakup pelajaran duel, kepemimpinan, dan strategi militer.</RichKid61.description>
+  <!-- EN: rich kid -->
+  <RichKid61.title>anak orang kaya</RichKid61.title>
+  <!-- EN: rich kid -->
+  <RichKid61.titleShort>anak orang kaya</RichKid61.titleShort>
+  <!-- EN: [PAWN_nameDef] was born to low-ranked servants on an ancient starship. The ship's machine persona was like a third parent to [PAWN_objective], and the parts crafting crew [PAWN_pronoun] worked for was like a second family.\n\n[PAWN_nameDef] rarely saw plants or animals, and still finds them unnerving to touch. -->
+  <ShipBoy89.description>[PAWN_nameDef] lahir dari pelayan berpangkat rendah di kapal luar angkasa kuno. Persona mesin kapal seperti orang tua ketiga bagi [PAWN_objective], dan kru pembuat suku cadang tempat [PAWN_pronoun] bekerja seperti keluarga kedua. \n\n[PAWN_nameDef] jarang melihat tumbuhan atau hewan, dan masih merasa takut untuk menyentuhnya.</ShipBoy89.description>
+  <!-- EN: ship boy -->
+  <ShipBoy89.title>anak kapal</ShipBoy89.title>
+  <!-- EN: ship girl -->
+  <ShipBoy89.titleFemale>gadis kapal</ShipBoy89.titleFemale>
+  <!-- EN: ship boy -->
+  <ShipBoy89.titleShort>anak kapal</ShipBoy89.titleShort>
+  <!-- EN: ship girl -->
+  <ShipBoy89.titleShortFemale>gadis kapal</ShipBoy89.titleShortFemale>
+  <!-- EN: [PAWN_nameDef] was raised on the ancient starship where [PAWN_possessive] parents were stationed. [PAWN_pronoun] learned the basics of firearm operations and maintenance from the soldiers on board. [PAWN_nameDef] became accustomed to a strict routine and frequent discipline. -->
+  <SoldiersKid55.description>[PAWN_nameDef] dibesarkan di kapal luar angkasa kuno tempat orang tua [PAWN_possessive] ditempatkan. [PAWN_pronoun] mempelajari dasar-dasar pengoperasian dan pemeliharaan senjata api dari para prajurit di kapal. [PAWN_nameDef] menjadi terbiasa dengan rutinitas yang ketat dan disiplin yang sering.</SoldiersKid55.description>
+  <!-- EN: soldier's kid -->
+  <SoldiersKid55.title>anak tentara</SoldiersKid55.title>
+  <!-- EN: soldier kid -->
+  <SoldiersKid55.titleShort>anak tentara</SoldiersKid55.titleShort>
+  <!-- EN: [PAWN_nameDef] belonged to a gang of street thieves. [PAWN_possessive] days were spent picking pockets, settling disputes over territory, or high on whatever drugs [PAWN_pronoun] could get [PAWN_possessive] hands on. -->
+  <StreetRat81.description>[PAWN_nameDef] milik sekelompok pencuri jalanan. Hari-hari [PAWN_possessive] dihabiskan untuk mencopet, menyelesaikan perselisihan mengenai wilayah, atau mabuk-mabukan dengan obat apa pun yang [PAWN_pronoun] bisa dapatkan dari [PAWN_possessive].</StreetRat81.description>
+  <!-- EN: street rat -->
+  <StreetRat81.title>tikus jalanan</StreetRat81.title>
+  <!-- EN: street rat -->
+  <StreetRat81.titleShort>tikus jalanan</StreetRat81.titleShort>
+</LanguageData>

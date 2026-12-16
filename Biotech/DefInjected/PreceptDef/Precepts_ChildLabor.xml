@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: disapproved -->
+  <ChildLabor_Disapproved.label>tidak disetujui</ChildLabor_Disapproved.label>
+  <!-- EN: Childhood is sacred. We should let kids be kids. -->
+  <ChildLabor_Disapproved.description>Masa kanak-kanak itu sakral. Biarkan anak-anak menjadi anak-anak.</ChildLabor_Disapproved.description>
+  <ChildLabor_Disapproved.comps.0.description>Anak-anak ditugaskan bekerja</ChildLabor_Disapproved.comps.0.description>
+  <!-- EN: encouraged -->
+  <ChildLabor_Encouraged.label>didorong</ChildLabor_Encouraged.label>
+  <!-- EN: Children build character through work. It's important for everyone to contribute. -->
+  <ChildLabor_Encouraged.description>Anak-anak membangun karakter melalui kerja. Penting bagi semua orang untuk berkontribusi.</ChildLabor_Encouraged.description>
+  <ChildLabor_Encouraged.comps.0.description>Anak-anak ditugaskan rekreasi</ChildLabor_Encouraged.comps.0.description>
+</LanguageData>

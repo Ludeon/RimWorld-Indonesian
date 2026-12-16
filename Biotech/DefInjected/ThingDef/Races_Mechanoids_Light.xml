@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: agrihand -->
+  <Mech_Agrihand.label>tangan tani</Mech_Agrihand.label>
+  <!-- EN: A small mechanoid designed to sow and harvest crops. While it is better suited to labor than combat, it can fight with built-in cutting blades if necessary. -->
+  <Mech_Agrihand.description>Mekanoid kecil yang dirancang untuk menanam dan memanen tanaman. Mekanoid ini lebih cocok untuk bekerja daripada bertempur, tetapi dapat melawan dengan bilah pemotong bawaannya jika diperlukan.</Mech_Agrihand.description>
+  <Mech_Agrihand.tools.head.label>kepala</Mech_Agrihand.tools.head.label>
+  <Mech_Agrihand.tools.right_blade.label>bilah kanan</Mech_Agrihand.tools.right_blade.label>
+  <Mech_Agrihand.tools.right_blade.labelNoLocation>bilah</Mech_Agrihand.tools.right_blade.labelNoLocation>
+  <!-- EN: cleansweeper -->
+  <Mech_Cleansweeper.label>penyapu</Mech_Cleansweeper.label>
+  <!-- EN: A light mechanoid designed for cleaning. Lacking a ranged weapon, it can make only weak melee attacks. -->
+  <Mech_Cleansweeper.description>Mekanoid ringan yang dirancang untuk membersihkan. Karena tidak memiliki senjata jarak jauh, serangan jarak dekatnya lemah.</Mech_Cleansweeper.description>
+  <Mech_Cleansweeper.tools.head.label>kepala</Mech_Cleansweeper.tools.head.label>
+  <!-- EN: constructoid -->
+  <Mech_Constructoid.label>konstruktor</Mech_Constructoid.label>
+  <!-- EN: A small mechanoid designed to perform construction tasks. It can perform blunt melee attacks if necessary. -->
+  <Mech_Constructoid.description>Mekanoid kecil yang dirancang untuk melakukan pekerjaan konstruksi. Jika diperlukan, ia dapat melancarkan serangan tumpul dalam pertarungan jarak dekat.</Mech_Constructoid.description>
+  <Mech_Constructoid.tools.head.label>kepala</Mech_Constructoid.tools.head.label>
+  <Mech_Constructoid.tools.torso.label>badan</Mech_Constructoid.tools.torso.label>
+  <!-- EN: fabricor -->
+  <Mech_Fabricor.label>fabrikator</Mech_Fabricor.label>
+  <!-- EN: A small work mechanoid designed to craft all manner of manufactured objects. -->
+  <Mech_Fabricor.description>Mekanoid pekerja kecil yang dirancang untuk membuat berbagai macam barang olahan.</Mech_Fabricor.description>
+  <Mech_Fabricor.tools.head.label>kepala</Mech_Fabricor.tools.head.label>
+  <!-- EN: lifter -->
+  <Mech_Lifter.label>pengangkat</Mech_Lifter.label>
+  <!-- EN: A small mechanoid designed for hauling. Lacking a ranged weapon, it can make only weak melee attacks. -->
+  <Mech_Lifter.description>Mekanoid kecil yang dirancang untuk mengangkut barang. Karena tidak memiliki senjata jarak jauh, serangan jarak dekatnya lemah.</Mech_Lifter.description>
+  <Mech_Lifter.tools.head.label>kepala</Mech_Lifter.tools.head.label>
+  <!-- EN: A small combat mechanoid armed with a low-power mini-shotgun. Roughly four feet tall, militors lack the power, range, and toughness of more senior combat mechs. However, it is cheap to gestate and maintain, and so is often used as a rear guard or swarm attacker.\n\nIn war, mech armies are known to send militors into urban ruins to hunt down survivors after breaking the human defenses. For this reason, they are considered by some to be the most cruel of all mechanoid patterns. -->
+  <Mech_Militor.description>Mekanoid tempur kecil bersenjata senapan mini berdaya rendah. Tingginya sekitar 120 cm. Militor tidak sekuat, sejauh jangkauannya, atau setangguh mekanoid tempur tingkat tinggi. Namun, biaya gestasi dan perawatannya murah, sehingga sering digunakan sebagai penjaga belakang atau penyerang kawanan.\n\nDalam perang, pasukan mekanoid diketahui mengirim militor ke reruntuhan kota untuk memburu para penyintas setelah pertahanan manusia ditembus. Karena itu, sebagian orang menganggapnya sebagai pola mekanoid paling kejam.</Mech_Militor.description>
+  <Mech_Militor.tools.head.label>kepala</Mech_Militor.tools.head.label>
+  <!-- EN: paramedic -->
+  <Mech_Paramedic.label>paramedis</Mech_Paramedic.label>
+  <!-- EN: A small mechanoid designed for non-violent emergency situation management and medical care. The paramedic can rescue the wounded, fight fires, treat the sick, and even perform surgery when a more-qualified human is not available. Its built-in jump launcher allows it to jump into, and out of, emergency situations, and its built-in firefoam popper can quickly extinguish fires. -->
+  <Mech_Paramedic.description>Mekanoid kecil yang dirancang untuk menangani keadaan darurat tanpa kekerasan dan memberi perawatan medis. Paramedis dapat mengevakuasi korban luka, memadamkan api, merawat orang sakit, bahkan melakukan operasi saat tenaga medis yang lebih ahli tidak tersedia. Peluncur lompat bawaannya memungkinkannya bergerak cepat menuju atau menjauhi keadaan darurat, sementara penyembur busa pemadamnya dapat segera memadamkan api.</Mech_Paramedic.description>
+  <Mech_Paramedic.tools.head.label>kepala</Mech_Paramedic.tools.head.label>
+  <!-- EN: war urchin -->
+  <Mech_WarUrchin.label>landak perang</Mech_WarUrchin.label>
+  <!-- EN: A small, deployable combat mechanoid usually manufactured inside an ultra-heavy war queen mech. War urchins are expendable fighters designed to swarm-attack enemies. They are mounted with short-ranged spiner guns and have a non-rechargeable power source. -->
+  <Mech_WarUrchin.description>Mekanoid tempur kecil yang dapat dikerahkan, biasanya dibuat di dalam mek ratu perang ultra-berat. Landak perang adalah petarung sekali pakai yang dirancang untuk menyerbu musuh beramai-ramai. Mekanoid ini dilengkapi senapan berduri jarak pendek dan sumber daya yang tidak dapat diisi ulang.</Mech_WarUrchin.description>
+  <Mech_WarUrchin.tools.head.label>kepala</Mech_WarUrchin.tools.head.label>
+  <Mech_Militor.label>militan</Mech_Militor.label>
+</LanguageData>

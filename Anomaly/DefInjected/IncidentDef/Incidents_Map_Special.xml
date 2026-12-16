@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: harbinger tree -->
+  <HarbingerTreeSpawn.label>pohon harbinger</HarbingerTreeSpawn.label>
+  <!-- EN: Harbinger tree sprout -->
+  <HarbingerTreeSpawn.letterLabel>Tunas pohon harbinger</HarbingerTreeSpawn.letterLabel>
+  <!-- EN: A harbinger tree has sprouted nearby. These gnarled trees grow flesh-like coverings, and can feed on corpses and raw meat placed nearby. If well fed, the grove will continue to grow.\n\nIn a tribal myth, these trees are the emissaries of a shapeless god who rules an endless black ocean. The myth ends after the shapeless god reaches up from the water and tears down the sky. -->
+  <HarbingerTreeSpawn.letterText>Pohon harbinger telah bertunas di dekatnya. Pohon bengkok ini menumbuhkan penutup seperti daging, dan dapat memakan mayat dan daging mentah yang ditempatkan di dekatnya. Jika diberi makan dengan baik, rerumpunan akan terus tumbuh.\n\nDalam mitos suku, pohon-pohon ini adalah utusan dewa tak berbentuk yang menguasai samudra hitam tak berujung. Mitos berakhir setelah dewa tak berbentuk mengulurkan tangan dari air dan merobohkan langit.</HarbingerTreeSpawn.letterText>
+  <!-- EN: Harbinger trees have sprouted nearby. These gnarled trees grow flesh-like coverings and can feed on corpses and raw meat placed nearby. If well fed, the grove will continue to grow.\n\nIn a tribal myth, these trees are the emissaries of a shapeless god who rules an endless black ocean. The myth ends after the shapeless god reaches up from the water and tears down the sky. -->
+  <HarbingerTreeSpawn.letterTextPlural>Pohon-pohon harbinger telah bertunas di dekatnya. Pohon bengkok ini menumbuhkan penutup seperti daging dan dapat memakan mayat dan daging mentah yang ditempatkan di dekatnya. Jika diberi makan dengan baik, rerumpunan akan terus tumbuh.\n\nDalam mitos suku, pohon-pohon ini adalah utusan dewa tak berbentuk yang menguasai samudra hitam tak berujung. Mitos berakhir setelah dewa tak berbentuk mengulurkan tangan dari air dan merobohkan langit.</HarbingerTreeSpawn.letterTextPlural>
+  <!-- EN: Strange signal -->
+  <MonolithMigration.label>Sinyal aneh</MonolithMigration.label>
+  <!-- EN: Strange signal -->
+  <MonolithMigration.letterLabel>Sinyal aneh</MonolithMigration.letterLabel>
+  <!-- EN: Your colonists feel a strange psychic signal. It's possible to respond to the signal, although it is unclear what will happen if you do. -->
+  <MonolithMigration.letterText>Pemukim Anda merasakan sinyal psikis aneh. Mungkin merespons sinyal itu, meskipun tidak jelas apa yang akan terjadi jika Anda melakukannya.</MonolithMigration.letterText>
+  <!-- EN: ghoul transport pod crash -->
+  <RefugeePodCrash_Ghoul.label>kecelakaan kapsul transport ghoul</RefugeePodCrash_Ghoul.label>
+  <!-- EN: void curiosity -->
+  <VoidCuriosity.label>keingintahuan kehampaan</VoidCuriosity.label>
+  <!-- EN: Void curiosity -->
+  <VoidCuriosity.letterLabel>Keingintahuan kehampaan</VoidCuriosity.letterLabel>
+</LanguageData>

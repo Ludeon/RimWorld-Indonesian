@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: blindness cult -->
+  <Blindness_Cult.label>kultus kebutaan</Blindness_Cult.label>
+  <!-- EN: Blindless opens the inner eye, and suffering illuminates the true sight.\n\nUnlocks the medical specialist role. Will have sacrifices, ritual blindings and scarifications. These people have reduced comfort expectations. -->
+  <Blindness_Cult.description>Kebutaan membuka mata batin, dan penderitaan menerangi penglihatan sejati.\n\nMembuka peran spesialis medis. Akan memiliki pengorbanan, pembuatan buta ritual, dan skarifikasi. Orang-orang ini memiliki ekspektasi kenyamanan yang berkurang.</Blindness_Cult.description>
+  <!-- EN: cannibals -->
+  <Cannibals.label>kanibal</Cannibals.label>
+  <!-- EN: The flesh of man and woman is the highest form of sustenance. Also, it's just delicious.\n\nWill have gladiator duels, prisoner sacrifices, and human meat feasts. -->
+  <Cannibals.description>Daging manusia dan perempuan adalah bentuk nutrisi tertinggi. Juga, itu sungguh lezat.\n\nAkan memiliki duel gladiator, pengorbanan tahanan, dan pesta daging manusia.</Cannibals.description>
+  <!-- EN: classic-like -->
+  <ClassicLike.label>mirip klasik</ClassicLike.label>
+  <!-- EN: Your colonists get a belief system like classic RimWorld. The rest of the world has separate ideoligions generated for them. -->
+  <ClassicLike.description>Kolonista Anda mendapat sistem keyakinan seperti RimWorld klasik. Sisa dunia memiliki ideologi terpisah yang dihasilkan untuk mereka.</ClassicLike.description>
+  <!-- EN: cowboys -->
+  <Cowboys.label>koboi</Cowboys.label>
+  <!-- EN: Men should keep a strong grip over their herds and their women. Raising animals for food is much better than farming plants. We don't tolerate arguments about any of this.\n\nUnlocks the animals specialist role. -->
+  <Cowboys.description>Laki-laki harus memegang kendali kuat atas kawanan mereka dan perempuan mereka. Membesarkan hewan untuk makanan jauh lebih baik daripada bertani tumbuhan. Kami tidak mentoleransi argumen tentang hal ini.\n\nMembuka peran spesialis hewan.</Cowboys.description>
+  <!-- EN: criminal gang -->
+  <Criminal_Gang.label>geng kriminal</Criminal_Gang.label>
+  <!-- EN: Following someone else's ideas and working all day are for weaklings. This group thrives on raiding others and contact with diverse ideas.\n\nUnlocks melee and shooting specialist roles. Will have gladiator duels. -->
+  <Criminal_Gang.description>Mengikuti ide orang lain dan bekerja sepanjang hari adalah untuk pengecut. Kelompok ini berkembang dari menyerbu orang lain dan kontak dengan ide beragam.\n\nMembuka peran spesialis melee dan tembak. Akan memiliki duel gladiator.</Criminal_Gang.description>
+  <!-- EN: domination gang -->
+  <Domination_Gang.label>geng dominasi</Domination_Gang.label>
+  <!-- EN: Our beliefs are law and truth. We will try to convince them. Anyone who resists our teaching is a vile subhuman who must be crushed.\n\n Unlocks melee and shooting specialist roles. Will have gladiator duels. -->
+  <Domination_Gang.description>Keyakinan kami adalah hukum dan kebenaran. Kami akan mencoba meyakinkan mereka. Siapa pun yang menentang ajaran kami adalah sub-manusia hina yang harus diremukkan.\n\n Membuka peran spesialis melee dan tembak. Akan memiliki duel gladiator.</Domination_Gang.description>
+  <!-- EN: feminine ravagers -->
+  <Feminine_Ravagers.label>perampok feminin</Feminine_Ravagers.label>
+  <!-- EN: Women should assert their natural power by reigning over men and pillaging weaker peoples.\n\nUnlocks melee and shooting specialist roles. Will have gladiator duels. -->
+  <Feminine_Ravagers.description>Perempuan harus menegaskan kekuatan alami mereka dengan memerintah laki-laki dan menjarah rakyat yang lebih lemah.\n\nMembuka peran spesialis melee dan tembak. Akan memiliki duel gladiator.</Feminine_Ravagers.description>
+  <!-- EN: feral people -->
+  <Feral_People.label>orang liar</Feral_People.label>
+  <!-- EN: We are animals and animals are us. We are trees and we live by them and love them as us.\n\nUnlocks animal and plants specialist roles. Increases taming abilities of every member. Cutting trees and slaughtering animals are unacceptable. These people can connect more deeply with the Gauranlen trees. -->
+  <Feral_People.description>Kita adalah hewan dan hewan adalah kita. Kita adalah pohon dan kami hidup bersamanya dan mencintai mereka seperti kami.\n\nMembuka peran spesialis hewan dan tanaman. Meningkatkan kemampuan penjinakan setiap anggota. Menebang pohon dan menyembelih hewan tidak dapat diterima. Orang-orang ini dapat terhubung lebih dalam dengan pohon-pohon Gauranlen.</Feral_People.description>
+  <!-- EN: free ranchers -->
+  <Free_Ranchers.label>peternak bebas</Free_Ranchers.label>
+  <!-- EN: A community of ranchers who hunt and raise animals for food. They don't like eating plants. They welcome diverse ideas.\n\nUnlocks the animals specialist role. -->
+  <Free_Ranchers.description>Komunitas peternak yang berburu dan membesarkan hewan untuk makanan. Mereka tidak suka memakan tumbuhan. Mereka menyambut ide beragam.\n\nMembuka peran spesialis hewan.</Free_Ranchers.description>
+  <!-- EN: high collectivists -->
+  <High_Collectivists.label>kolektivis tinggi</High_Collectivists.label>
+  <!-- EN: Everyone must work hard and contribute to the community, so they can party in a smokeleaf circle together.\n\nUnlocks the plants specialist role. -->
+  <High_Collectivists.description>Semua orang harus bekerja keras dan berkontribusi kepada komunitas, agar mereka dapat berpesta bersama dalam lingkaran smokeleaf.\n\nMembuka peran spesialis tanaman.</High_Collectivists.description>
+  <!-- EN: human purists -->
+  <Human_Purists.label>puristis manusia</Human_Purists.label>
+  <!-- EN: The human race is superior and the human body is sacred. We disdain body modification, scarification and drug use.\n\nUnlocks the medical and production specialist roles. -->
+  <Human_Purists.description>Ras manusia unggul dan tubuh manusia suci. Kami memandang rendah modifikasi tubuh, skarifikasi, dan penggunaan obat.\n\nMembuka peran spesialis medis dan produksi.</Human_Purists.description>
+  <!-- EN: martyrs -->
+  <Martyrs.label>martir</Martyrs.label>
+  <!-- EN: Admitting our corrupt, sinful nature is as crucial as suffering for it. Pain and sacrifices are approved, while physical love and comfort are shameful. -->
+  <Martyrs.description>Mengakui sifat korup dan berdosa kami sama pentingnya dengan menderita karenanya. Rasa sakit dan pengorbanan disetujui, sedangkan cinta fisik dan kenyamanan memalukan.</Martyrs.description>
+  <!-- EN: mole people -->
+  <Mole_People.label>orang tikus tanah</Mole_People.label>
+  <!-- EN: The sun - it stuns, we shun! In the tunnels we shuffle, and snuffle for truffles. In our bubble there's no scuttling trouble. Never a kerfuffle.\n\nGrants increased mining efficiency but an aversion to outdoor light. -->
+  <Mole_People.description>Matahari — itu menakjubkan, kami hindari! Di terowongan kami beringsut, dan mengais truffle. Di gelembung kami tidak ada masalah bergegas. Tidak pernah ada keributan.\n\nMemberi efisiensi menambang meningkat tetapi keengganan terhadap cahaya luar ruangan.</Mole_People.description>
+  <!-- EN: naked maneaters -->
+  <Naked_Maneaters.label>pemakan manusia telanjang</Naked_Maneaters.label>
+  <!-- EN: Cannibal feasts are much better when both you and the meal are naked. It's almost like you can merge into one.\n\nIncludes sacrifices and gladiator duels. -->
+  <Naked_Maneaters.description>Pesta kanibal jauh lebih baik ketika baik Anda maupun hidangannya telanjang. Hampir seperti Anda dapat menyatu menjadi satu.\n\nTermasuk pengorbanan dan duel gladiator.</Naked_Maneaters.description>
+  <!-- EN: nature over man -->
+  <NatureOverMan.label>alam di atas manusia</NatureOverMan.label>
+  <!-- EN: We atone for humanity's crimes against nature by respecting her, and by performing acts of charity. Slaughtering animals and cutting trees are unacceptable.\n\nUnlocks plants specialist role. -->
+  <NatureOverMan.description>Kami menebus kejahatan umat manusia terhadap alam dengan menghormatinya, dan dengan melakukan tindakan amal. Menyembelih hewan dan menebang pohon tidak dapat diterima.\n\nMembuka peran spesialis tanaman.</NatureOverMan.description>
+  <!-- EN: nudist recruiters -->
+  <Nudist_Recruiters.label>perekrut nudist</Nudist_Recruiters.label>
+  <!-- EN: We must prance free of constraining clothes, and constantly invite others to join us. -->
+  <Nudist_Recruiters.description>Kita harus melompat bebas dari pakaian yang menyempitkan, dan terus-menerus mengundang orang lain bergabung dengan kami.</Nudist_Recruiters.description>
+  <!-- EN: purist flagellators -->
+  <Painful_Purists.label>flagelator puristis</Painful_Purists.label>
+  <!-- EN: Suffering purifies and ennobles. Modifying the body to ease your life is the way of the filthy.\n\nUnlocks the medical specialist role. These people have reduced comfort expectations. Will have gladiator duels and sacrifices. -->
+  <Painful_Purists.description>Penderitaan menyucikan dan memuliakan. Memodifikasi tubuh untuk memudahkan hidup Anda adalah jalan orang kotor.\n\nMembuka peran spesialis medis. Orang-orang ini memiliki ekspektasi kenyamanan yang berkurang. Akan memiliki duel gladiator dan pengorbanan.</Painful_Purists.description>
+  <!-- EN: transcendent humanists -->
+  <Progressive_Humanism.label>humanis transenden</Progressive_Humanism.label>
+  <!-- EN: The human race is at the peak of nature and must use technology to step beyond. We do this by enhancing our bodies with technology, but we like to hear others' view on the matter.\n\nUnlocks research and production specialist roles. -->
+  <Progressive_Humanism.description>Ras manusia berada di puncak alam dan harus menggunakan teknologi melampauinya. Kami melakukannya dengan meningkatkan tubuh kami dengan teknologi, tetapi kami suka mendengar pandangan orang lain tentang hal ini.\n\nMembuka peran spesialis riset dan produksi.</Progressive_Humanism.description>
+  <!-- EN: dark humans -->
+  <ProHuman_Darklovers.label>manusia gelap</ProHuman_Darklovers.label>
+  <!-- EN: The human race flourishes in the darkness of night and the underground.\n\nUnlocks mining and production specialist roles. Combat efficiency in the dark is increased. -->
+  <ProHuman_Darklovers.description>Ras manusia berkembang dalam kegelapan malam dan bawah tanah.\n\nMembuka peran spesialis tambang dan produksi. Efisiensi pertarungan dalam gelap meningkat.</ProHuman_Darklovers.description>
+  <!-- EN: techno-utopians -->
+  <Techno_Utopians.label>tekno-utopian</Techno_Utopians.label>
+  <!-- EN: The human body must be enhanced with technology so we can build a better future for everyone.\n\nUnlocks the research specialist role. -->
+  <Techno_Utopians.description>Tubuh manusia harus ditingkatkan dengan teknologi agar kami dapat membangun masa depan yang lebih baik untuk semua orang.\n\nMembuka peran spesialis riset.</Techno_Utopians.description>
+  <!-- EN: tree-worshippers -->
+  <Tree_Worshippers.label>penyembah pohon</Tree_Worshippers.label>
+  <!-- EN: We live in harmony with the Gauranlen trees. Trees should never be cut, and animals should not be harmed.\n\n Unlocks the plants specialist role. These people live in rough conditions without complains, and can connect more deeply with the Gauranlen trees. -->
+  <Tree_Worshippers.description>Kami hidup harmonis dengan pohon-pohon Gauranlen. Pohon tidak boleh pernah ditebang, dan hewan tidak boleh disakiti.\n\n Membuka peran spesialis tanaman. Orang-orang ini hidup dalam kondisi kasar tanpa mengeluh, dan dapat terhubung lebih dalam dengan pohon-pohon Gauranlen.</Tree_Worshippers.description>
+  <!-- EN: unity family -->
+  <Unity_Family.label>keluarga persatuan</Unity_Family.label>
+  <!-- EN: The community is a family of hard-working, like-minded people. Putting yourself first is not acceptable. -->
+  <Unity_Family.description>Komunitas adalah keluarga orang-orang pekerja keras dan sepikiran. Mendahulukan diri Anda sendiri tidak dapat diterima.</Unity_Family.description>
+  <!-- EN: bloody dominators -->
+  <Violent_Dominators.label>dominator berdarah</Violent_Dominators.label>
+  <!-- EN: The weak deserve to lose what they have to us. Raiding and enslaving are honorable.\n\nUnlocks melee and shooting specialist roles. Will have gladiator duels. -->
+  <Violent_Dominators.description>Yang lemah pantas kehilangan apa yang mereka punya kepada kami. Menyerbu dan memperbudak itu terhormat.\n\nMembuka peran spesialis melee dan tembak. Akan memiliki duel gladiator.</Violent_Dominators.description>
+</LanguageData>

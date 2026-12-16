@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Are you sure you want to launch?\n\nYour current map, as well as anything not on gravship substructure, will be permanently lost. The launch process is destructive, meaning you won't be able to return. Build a grav anchor to prevent this map from being destroyed. -->
+  <ConfirmGravEngineLaunch>Apakah Anda yakin ingin meluncurkannya?\n\nPeta Anda saat ini, serta apa pun yang tidak ada pada substruktur gravitasi, akan hilang secara permanen. Proses peluncurannya bersifat merusak, artinya Anda tidak akan dapat kembali lagi. Bangun jangkar grav untuk mencegah peta ini dihancurkan.</ConfirmGravEngineLaunch>
+  <!-- EN: Warning -->
+  <GravEngineWarning>Peringatan</GravEngineWarning>
+  <!-- EN: The following people will be left behind -->
+  <PeopleWillBeLeftBehind>Orang-orang berikut akan tertinggal</PeopleWillBeLeftBehind>
+  <!-- EN: The following will be left behind -->
+  <AnimalsWillBeLeftBehind>Yang berikut ini akan tertinggal</AnimalsWillBeLeftBehind>
+  <!-- EN: The following people and animals from another faction will be taken with you. This will upset their faction, potentially turning them hostile -->
+  <PawnsKidnappedOnGravship>Orang dan hewan berikut dari faksi lain akan dibawa bersama Anda. Hal ini akan membuat marah faksi mereka, dan berpotensi membuat mereka bermusuhan</PawnsKidnappedOnGravship>
+  <!-- EN: The following buildings are not fully on the gravship and will be left behind -->
+  <BuildingsWillBeLeftBehind>Bangunan-bangunan berikut ini belum sepenuhnya dalam kondisi gragship dan akan ditinggalkan</BuildingsWillBeLeftBehind>
+  <!-- EN: Some substructure has invalid placement and will be left behind -->
+  <SubstructureWillBeLeftBehind>Beberapa substruktur memiliki penempatan yang tidak valid dan akan tertinggal</SubstructureWillBeLeftBehind>
+  <!-- EN: Disconnected from grav engine -->
+  <DisconnectedSubstructure>Terputus dari mesin grav</DisconnectedSubstructure>
+  <!-- EN: Under rock roof -->
+  <SubstructureUnderRockRoof>Di bawah atap batu</SubstructureUnderRockRoof>
+  <!-- EN: Out of range -->
+  <SubstructureOutsideFootprint>Di luar jangkauan</SubstructureOutsideFootprint>
+  <!-- EN: {0} has high hopes for your new gravship and wants to christen it with a good name. What should your gravship be called? -->
+  <NamePlayerGravshipMessage>{0} menaruh harapan besar pada gravship baru Anda dan ingin membaptisnya dengan nama baik. Apa nama gravship Anda?</NamePlayerGravshipMessage>
+  <!-- EN: The gravship is now known as {0}. -->
+  <PlayerGravshipGainsName>Gravitasi tersebut sekarang dikenal sebagai {0}.</PlayerGravshipGainsName>
+  <!-- EN: That name isn't valid. -->
+  <PlayerGravshipNameIsInvalid>Nama itu tidak valid.</PlayerGravshipNameIsInvalid>
+  <!-- EN: Force visitors to leave -->
+  <GravshipForceVisitorsToLeaveLabel>Memaksa pengunjung untuk pergi</GravshipForceVisitorsToLeaveLabel>
+  <!-- EN: Wait for all visitors to leave the gravship before launching. This won’t affect enemies, prisoners, or downed visitors. -->
+  <GravshipForceVisitorsToLeaveTooltip>Tunggu hingga semua pengunjung meninggalkan gravship sebelum diluncurkan. Ini tidak akan mempengaruhi musuh, tahanan, atau pengunjung yang terjatuh.</GravshipForceVisitorsToLeaveTooltip>
+  <!-- EN: Board colony animals -->
+  <GravshipBoardColonyAnimalsLabel>Hewan koloni papan</GravshipBoardColonyAnimalsLabel>
+  <!-- EN: Order all colony animals to board the gravship. The gravship won’t launch until they are aboard. -->
+  <GravshipBoardColonyAnimalsTooltip>Perintahkan semua hewan koloni untuk menaiki gravship. Gravship tidak akan diluncurkan sampai mereka berada di atas kapal.</GravshipBoardColonyAnimalsTooltip>
+  <!-- EN: Board colony mechanoids -->
+  <GravshipBoardColonyMechsLabel>Mekanoid koloni papan</GravshipBoardColonyMechsLabel>
+  <!-- EN: Order all colony mechanoids to board the gravship. The gravship won’t launch until they are aboard. -->
+  <GravshipBoardColonyMechsTooltip>Perintahkan semua mekanoid koloni untuk menaiki kapal. Gravship tidak akan diluncurkan sampai mereka berada di atas kapal.</GravshipBoardColonyMechsTooltip>
+  <!-- EN: {0} are hostile. If you land here they will attack you. -->
+  <ConfirmLandOnHostileFactionBase>{0} bermusuhan. Jika Anda mendarat di sini, mereka akan menyerang Anda.</ConfirmLandOnHostileFactionBase>
+  <!-- EN: Landing here will be seen as an aggressive act by {0}. They will become hostile and attack. -->
+  <ConfirmLandOnNeutralFactionBase>Mendarat di sini akan dianggap sebagai tindakan agresif yang dilakukan {0}. Mereka akan menjadi bermusuhan dan menyerang.</ConfirmLandOnNeutralFactionBase>
+  <!-- EN: Land here anyway? -->
+  <ConfirmLand>Tetap mendarat di sini?</ConfirmLand>
+  <!-- EN: Orbital locations are dangerous. Make sure you're prepared:\n - Equip your colonists with vacsuits or other advanced armors.\n - Plan your return trip. Living in orbit for extended periods is extremely challenging. -->
+  <OrbitalWarning>Lokasi orbit berbahaya. Pastikan Anda siap:\n - Lengkapi kolonis Anda dengan pakaian vakum atau pelindung canggih lainnya.\n - Rencanakan perjalanan pulang Anda. Hidup di orbit dalam waktu lama sangatlah menantang.</OrbitalWarning>
+  <!-- EN: Prepare your gravship for orbit:\n- Use airtight walls and doors.\n- Ensure rooms are well heated and fully roofed.\n- Construct oxygen pumps. -->
+  <OrbitalWarning_Gravship>Persiapkan gravitasi Anda untuk orbit:\n- Gunakan dinding dan pintu kedap udara.\n- Pastikan ruangan memiliki pemanas yang baik dan beratap penuh.\n- Bangun pompa oksigen.</OrbitalWarning_Gravship>
+  <!-- EN: Warning -->
+  <OrbitalWarning_Warning>Peringatan</OrbitalWarning_Warning>
+  <!-- EN: Some exterior walls or doors are not airtight. -->
+  <OrbitalWarning_Vacuum>Beberapa dinding atau pintu eksterior tidak kedap udara.</OrbitalWarning_Vacuum>
+  <!-- EN: No functional heat sources. -->
+  <OrbitalWarning_NoHeatSources>Tidak ada sumber panas yang berfungsi.</OrbitalWarning_NoHeatSources>
+  <!-- EN: Few functional heat sources -->
+  <OrbitalWarning_FewHeatSources>Beberapa sumber panas yang berfungsi</OrbitalWarning_FewHeatSources>
+  <!-- EN: No functional oxygen pumps. -->
+  <OrbitalWarning_NoOxygenPumps>Tidak ada pompa oksigen yang berfungsi.</OrbitalWarning_NoOxygenPumps>
+  <!-- EN: Few functional oxygen pumps -->
+  <OrbitalWarning_FewOxygenPumps>Beberapa pompa oksigen yang berfungsi</OrbitalWarning_FewOxygenPumps>
+  <!-- EN: The shuttle does not have enough fuel to return from this destination. It may be stranded.\n\nYou currently have {0} fuel but need {1} fuel for a return flight.\n\nAre you sure you want to continue? -->
+  <ConfirmShuttleNotEnoughFuelToReturn>Pesawat ulang-alik tidak memiliki cukup bahan bakar untuk kembali dari tujuan ini. Mungkin terdampar.\n\nSaat ini Anda memiliki bahan bakar {0} tetapi memerlukan bahan bakar {1} untuk penerbangan pulang.\n\nApakah Anda yakin ingin melanjutkan?</ConfirmShuttleNotEnoughFuelToReturn>
+  <!-- EN: Caravan is immobile due to shuttle -->
+  <CaravanMovementSpeedShuttle>Karavan tidak bisa bergerak karena antar-jemput</CaravanMovementSpeedShuttle>
+  <!-- EN: Refuel {0}x chemfuel -->
+  <RefuelShuttleCount>Isi bahan bakar kimia {0}x</RefuelShuttleCount>
+  <!-- EN: Zoom range (gravship) {0} -->
+  <ZoomRangeGravshipCutscene>Rentang zoom (gravitasi) {0}</ZoomRangeGravshipCutscene>
+</LanguageData>

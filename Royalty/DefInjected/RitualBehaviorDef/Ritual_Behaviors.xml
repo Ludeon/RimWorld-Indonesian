@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: linker -->
+  <AnimaTreeLinking.roles.0.label>penghubung</AnimaTreeLinking.roles.0.label>
+  <!-- EN: Only adults can link with an anima tree. -->
+  <AnimaTreeLinking.roles.0.customChildDisallowMessage>Hanya orang dewasa yang dapat terhubung dengan pohon anima.</AnimaTreeLinking.roles.0.customChildDisallowMessage>
+  <!-- EN: Need a colonist with the natural meditation focus type who is below maximum psylink level and not psychically deaf. -->
+  <AnimaTreeLinking.roles.0.noCandidatesGizmoDesc>Butuh kolonis dengan jenis fokus meditasi alam yang berada di bawah level psilink maksimum dan tidak tuli secara psikis.</AnimaTreeLinking.roles.0.noCandidatesGizmoDesc>
+  <!-- EN: Must have natural focus type. -->
+  <AnimaTreeLinking.spectatorFilter.description>Harus memiliki jenis fokus alam.</AnimaTreeLinking.spectatorFilter.description>
+  <!-- EN: participate -->
+  <AnimaTreeLinking.spectatorGerund>berpartisipasi</AnimaTreeLinking.spectatorGerund>
+  <!-- EN: Participants -->
+  <AnimaTreeLinking.spectatorsLabel>Peserta</AnimaTreeLinking.spectatorsLabel>
+  <!-- EN: {ORGANIZER_labelShort} is giving a speech from the throne.\n\nIf all goes well, listeners will feel inspired, and gain respect for {ORGANIZER_labelShort}. If it goes poorly, the speech will do social damage. The outcome depends on {ORGANIZER_labelShort}'s social abilities. -->
+  <ThroneSpeech.letterText>{ORGANIZER_labelShort} sedang memberikan pidato dari takhta.\n\nJika semuanya berjalan baik, para pendengar akan merasa terinspirasi dan memperoleh penghormatan terhadap {ORGANIZER_labelShort}. Jika berjalan buruk, pidato akan menimbulkan kerusakan sosial. Hasilnya bergantung pada keterampilan sosial {ORGANIZER_labelShort}.</ThroneSpeech.letterText>
+  <!-- EN: Speech from the throne -->
+  <ThroneSpeech.letterTitle>Pidato dari takhta</ThroneSpeech.letterTitle>
+  <!-- EN: organizer -->
+  <ThroneSpeech.roles.0.label>penyelenggara</ThroneSpeech.roles.0.label>
+</LanguageData>

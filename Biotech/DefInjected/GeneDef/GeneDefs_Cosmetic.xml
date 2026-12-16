@@ -1,0 +1,238 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: unisex beards -->
+  <Beard_Always.label>jenggot tanpa batas gender</Beard_Always.label>
+  <!-- EN: Carriers of this gene always have thick facial hair, even women. -->
+  <Beard_Always.description>Pembawa gen ini selalu memiliki rambut wajah yang lebat, termasuk perempuan.</Beard_Always.description>
+  <!-- EN: bearded -->
+  <Beard_Always.labelShortAdj>berjenggot</Beard_Always.labelShortAdj>
+  <!-- EN: only bushy beards -->
+  <Beard_BushyOnly.label>jenggot lebat</Beard_BushyOnly.label>
+  <!-- EN: Male carriers of this gene experience rapid beard growth and are uncomfortable cutting their beards. -->
+  <Beard_BushyOnly.description>Pembawa gen laki-laki menumbuhkan jenggot dengan cepat dan merasa tidak nyaman jika jenggotnya dipotong.</Beard_BushyOnly.description>
+  <!-- EN: bushy -->
+  <Beard_BushyOnly.labelShortAdj>lebat</Beard_BushyOnly.labelShortAdj>
+  <!-- EN: beardless -->
+  <Beard_NoBeardOnly.label>tanpa rambut wajah</Beard_NoBeardOnly.label>
+  <!-- EN: Carriers of this gene grow no facial hair. -->
+  <Beard_NoBeardOnly.description>Pembawa gen ini tidak menumbuhkan rambut wajah.</Beard_NoBeardOnly.description>
+  <!-- EN: beardless -->
+  <Beard_NoBeardOnly.labelShortAdj>tanpa jenggot</Beard_NoBeardOnly.labelShortAdj>
+  <!-- EN: heavy brow -->
+  <Brow_Heavy.label>dahi menonjol</Brow_Heavy.label>
+  <!-- EN: Carriers of this gene have a prominent brow. -->
+  <Brow_Heavy.description>Pembawa gen ini memiliki tulang alis yang menonjol.</Brow_Heavy.description>
+  <!-- EN: gray eyes -->
+  <Eyes_Gray.label>mata abu-abu</Eyes_Gray.label>
+  <!-- EN: Carriers of this gene have pale white-gray eyes. -->
+  <Eyes_Gray.description>Pembawa gen ini memiliki mata berwarna putih keabu-abuan yang pucat.</Eyes_Gray.description>
+  <!-- EN: gray-eyed -->
+  <Eyes_Gray.labelShortAdj>bermata abu-abu</Eyes_Gray.labelShortAdj>
+  <!-- EN: red eyes -->
+  <Eyes_Red.label>mata merah</Eyes_Red.label>
+  <!-- EN: Carriers of this gene have deeply red-pigmented eyes. -->
+  <Eyes_Red.description>Pembawa gen ini memiliki mata dengan pigmen merah pekat.</Eyes_Red.description>
+  <!-- EN: red-eyed -->
+  <Eyes_Red.labelShortAdj>bermata merah</Eyes_Red.labelShortAdj>
+  <!-- EN: facial ridges -->
+  <FacialRidges.label>tonjolan wajah</FacialRidges.label>
+  <!-- EN: Carriers of this gene grow raised ridges of skin on their face. -->
+  <FacialRidges.description>Pembawa gen ini menumbuhkan tonjolan kulit di wajah.</FacialRidges.description>
+  <!-- EN: furskin -->
+  <Furskin.label>kulit berbulu</Furskin.label>
+  <!-- EN: Carriers of this gene grow thick fur all over their body, which protects them from cold temperatures. -->
+  <Furskin.description>Pembawa gen ini menumbuhkan bulu tebal di seluruh tubuh yang melindunginya dari suhu dingin.</Furskin.description>
+  <!-- EN: furskinned -->
+  <Furskin.labelShortAdj>berbulu</Furskin.labelShortAdj>
+  <!-- EN: no hair -->
+  <Hair_BaldOnly.label>tanpa rambut</Hair_BaldOnly.label>
+  <!-- EN: Carriers of this gene grow no hair on the head. -->
+  <Hair_BaldOnly.description>Pembawa gen ini tidak menumbuhkan rambut di kepala.</Hair_BaldOnly.description>
+  <!-- EN: bald -->
+  <Hair_BaldOnly.labelShortAdj>botak</Hair_BaldOnly.labelShortAdj>
+  <!-- EN: grayless hair -->
+  <Hair_Grayless.label>rambut tak beruban</Hair_Grayless.label>
+  <!-- EN: Carriers of this gene keep their natural hair color as they age. -->
+  <Hair_Grayless.description>Pembawa gen ini mempertahankan warna alami rambutnya seiring bertambahnya usia.</Hair_Grayless.description>
+  <Hair_Grayless.customEffectDescriptions.0>Tidak mengalami uban karena usia.</Hair_Grayless.customEffectDescriptions.0>
+  <!-- EN: long-haired -->
+  <Hair_LongOnly.label>rambut panjang</Hair_LongOnly.label>
+  <!-- EN: Carriers of this gene grow hair on the head very quickly. -->
+  <Hair_LongOnly.description>Rambut kepala pembawa gen ini tumbuh sangat cepat.</Hair_LongOnly.description>
+  <!-- EN: short-haired -->
+  <Hair_ShortOnly.label>rambut pendek</Hair_ShortOnly.label>
+  <!-- EN: Carriers of this gene can only grow short hair. -->
+  <Hair_ShortOnly.description>Rambut pembawa gen ini hanya bisa tumbuh pendek.</Hair_ShortOnly.description>
+  <!-- EN: crop -->
+  <Hair_ShortOnly.labelShortAdj>cepak</Hair_ShortOnly.labelShortAdj>
+  <!-- EN: blue skin -->
+  <Skin_Blue.label>kulit biru</Skin_Blue.label>
+  <!-- EN: Carriers of this gene produce a pigment that turns their skin a blue color. -->
+  <Skin_Blue.description>Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna biru.</Skin_Blue.description>
+  <!-- EN: blue -->
+  <Skin_Blue.labelShortAdj>biru</Skin_Blue.labelShortAdj>
+  <!-- EN: deep red skin -->
+  <Skin_DeepRed.label>kulit merah tua</Skin_DeepRed.label>
+  <!-- EN: Carriers of this gene produce a deep-red pigment that gives their skin an almost bloody appearance. -->
+  <Skin_DeepRed.description>Pembawa gen ini menghasilkan pigmen merah tua yang membuat kulitnya tampak hampir seperti darah.</Skin_DeepRed.description>
+  <!-- EN: red -->
+  <Skin_DeepRed.labelShortAdj>merah tua</Skin_DeepRed.labelShortAdj>
+  <!-- EN: deep yellow skin -->
+  <Skin_DeepYellow.label>kulit kuning tua</Skin_DeepYellow.label>
+  <!-- EN: Carriers of this gene produce a pigment that gives their skin a deep yellow color. -->
+  <Skin_DeepYellow.description>Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna kuning tua.</Skin_DeepYellow.description>
+  <!-- EN: yellow -->
+  <Skin_DeepYellow.labelShortAdj>kuning tua</Skin_DeepYellow.labelShortAdj>
+  <!-- EN: green skin -->
+  <Skin_Green.label>kulit hijau</Skin_Green.label>
+  <!-- EN: Carriers of this gene produce a pigment that gives their skin a green color. -->
+  <Skin_Green.description>Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna hijau.</Skin_Green.description>
+  <!-- EN: green -->
+  <Skin_Green.labelShortAdj>hijau</Skin_Green.labelShortAdj>
+  <!-- EN: ink black skin -->
+  <Skin_InkBlack.label>kulit hitam pekat</Skin_InkBlack.label>
+  <!-- EN: Carriers of this gene produce a pigment that turns their skin a pale black color almost as dark as ink. -->
+  <Skin_InkBlack.description>Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna hitam pekat, hampir segelap tinta.</Skin_InkBlack.description>
+  <!-- EN: noir -->
+  <Skin_InkBlack.labelShortAdj>hitam</Skin_InkBlack.labelShortAdj>
+  <!-- EN: light gray skin -->
+  <Skin_LightGray.label>kulit abu-abu muda</Skin_LightGray.label>
+  <!-- EN: Carriers of this produce a light-gray pigment in their skin. -->
+  <Skin_LightGray.description>Pembawa gen ini menghasilkan pigmen abu-abu muda di kulitnya.</Skin_LightGray.description>
+  <!-- EN: gray -->
+  <Skin_LightGray.labelShortAdj>abu-abu</Skin_LightGray.labelShortAdj>
+  <!-- EN: orange skin -->
+  <Skin_Orange.label>kulit jingga</Skin_Orange.label>
+  <!-- EN: Carriers of this gene produce a pigment that gives their skin an orange color. -->
+  <Skin_Orange.description>Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna jingga.</Skin_Orange.description>
+  <!-- EN: orange -->
+  <Skin_Orange.labelShortAdj>jingga</Skin_Orange.labelShortAdj>
+  <!-- EN: pale red skin -->
+  <Skin_PaleRed.label>kulit merah muda</Skin_PaleRed.label>
+  <!-- EN: Carriers of this gene produce a pigment that turns their skin a moderate red color. -->
+  <Skin_PaleRed.description>Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna merah sedang.</Skin_PaleRed.description>
+  <!-- EN: pink -->
+  <Skin_PaleRed.labelShortAdj>merah muda</Skin_PaleRed.labelShortAdj>
+  <!-- EN: pale yellow skin -->
+  <Skin_PaleYellow.label>kulit kuning pucat</Skin_PaleYellow.label>
+  <!-- EN: Carriers of this gene produce a pigment that turns their skin a grayish yellow color. -->
+  <Skin_PaleYellow.description>Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna kuning keabu-abuan.</Skin_PaleYellow.description>
+  <!-- EN: cream -->
+  <Skin_PaleYellow.labelShortAdj>krem</Skin_PaleYellow.labelShortAdj>
+  <!-- EN: purple skin -->
+  <Skin_Purple.label>kulit ungu</Skin_Purple.label>
+  <!-- EN: Carriers of this gene produce a pigment that gives their skin a purple color. -->
+  <Skin_Purple.description>Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna ungu.</Skin_Purple.description>
+  <!-- EN: purple -->
+  <Skin_Purple.labelShortAdj>ungu</Skin_Purple.labelShortAdj>
+  <!-- EN: sheer white skin -->
+  <Skin_SheerWhite.label>kulit putih bersih</Skin_SheerWhite.label>
+  <!-- EN: Carriers of this gene have sheer white skin, unlike natural skin tones, due to a special engineered reflective cell covering. -->
+  <Skin_SheerWhite.description>Pembawa gen ini memiliki kulit putih bersih yang berbeda dari warna kulit alami, berkat lapisan sel reflektif hasil rekayasa khusus.</Skin_SheerWhite.description>
+  <!-- EN: pale -->
+  <Skin_SheerWhite.labelShortAdj>pucat</Skin_SheerWhite.labelShortAdj>
+  <!-- EN: slate gray skin -->
+  <Skin_SlateGray.label>kulit abu-abu batu sabak</Skin_SlateGray.label>
+  <!-- EN: Carriers of this gene produce a pigment that turns their skin slate gray. -->
+  <Skin_SlateGray.description>Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna abu-abu batu sabak.</Skin_SlateGray.description>
+  <!-- EN: slate -->
+  <Skin_SlateGray.labelShortAdj>kelabu</Skin_SlateGray.labelShortAdj>
+  <!-- EN: furry tail -->
+  <Tail_Furry.label>ekor berbulu</Tail_Furry.label>
+  <!-- EN: Carriers of this gene grow a fluffy tail which partially protects them from cold temperatures. -->
+  <Tail_Furry.description>Pembawa gen ini menumbuhkan ekor lebat yang sebagian melindunginya dari suhu dingin.</Tail_Furry.description>
+  <!-- EN: smooth tail -->
+  <Tail_Smooth.label>ekor ramping</Tail_Smooth.label>
+  <!-- EN: Carriers of this gene grow a slender tail that can act as a dexterous fifth limb. -->
+  <Tail_Smooth.description>Pembawa gen ini menumbuhkan ekor ramping yang dapat berfungsi sebagai anggota gerak kelima yang luwes.</Tail_Smooth.description>
+  <Hair_BaldOnly.symbolPack.prefixSymbols.0.symbol>bald</Hair_BaldOnly.symbolPack.prefixSymbols.0.symbol>
+  <Hair_BaldOnly.symbolPack.prefixSymbols.1.symbol>chrome</Hair_BaldOnly.symbolPack.prefixSymbols.1.symbol>
+  <Hair_BaldOnly.symbolPack.prefixSymbols.2.symbol>dome</Hair_BaldOnly.symbolPack.prefixSymbols.2.symbol>
+  <Hair_BaldOnly.symbolPack.prefixSymbols.3.symbol>smooth</Hair_BaldOnly.symbolPack.prefixSymbols.3.symbol>
+  <Hair_BaldOnly.symbolPack.prefixSymbols.4.symbol>bare</Hair_BaldOnly.symbolPack.prefixSymbols.4.symbol>
+  <Hair_BaldOnly.symbolPack.suffixSymbols.0.symbol>dome</Hair_BaldOnly.symbolPack.suffixSymbols.0.symbol>
+  <Hair_BaldOnly.symbolPack.suffixSymbols.1.symbol>smooth</Hair_BaldOnly.symbolPack.suffixSymbols.1.symbol>
+  <Hair_BaldOnly.symbolPack.suffixSymbols.2.symbol>bare</Hair_BaldOnly.symbolPack.suffixSymbols.2.symbol>
+  <Hair_ShortOnly.symbolPack.prefixSymbols.0.symbol>crop</Hair_ShortOnly.symbolPack.prefixSymbols.0.symbol>
+  <Hair_ShortOnly.symbolPack.prefixSymbols.1.symbol>fuzz</Hair_ShortOnly.symbolPack.prefixSymbols.1.symbol>
+  <Hair_ShortOnly.symbolPack.prefixSymbols.2.symbol>stub</Hair_ShortOnly.symbolPack.prefixSymbols.2.symbol>
+  <Hair_ShortOnly.symbolPack.prefixSymbols.3.symbol>patch</Hair_ShortOnly.symbolPack.prefixSymbols.3.symbol>
+  <Hair_ShortOnly.symbolPack.suffixSymbols.0.symbol>crop</Hair_ShortOnly.symbolPack.suffixSymbols.0.symbol>
+  <Hair_ShortOnly.symbolPack.suffixSymbols.1.symbol>fuzz</Hair_ShortOnly.symbolPack.suffixSymbols.1.symbol>
+  <Hair_ShortOnly.symbolPack.suffixSymbols.2.symbol>stub</Hair_ShortOnly.symbolPack.suffixSymbols.2.symbol>
+  <Hair_ShortOnly.symbolPack.suffixSymbols.3.symbol>patch</Hair_ShortOnly.symbolPack.suffixSymbols.3.symbol>
+  <Beard_BushyOnly.symbolPack.prefixSymbols.0.symbol>beard</Beard_BushyOnly.symbolPack.prefixSymbols.0.symbol>
+  <Beard_BushyOnly.symbolPack.prefixSymbols.1.symbol>bush</Beard_BushyOnly.symbolPack.prefixSymbols.1.symbol>
+  <Beard_BushyOnly.symbolPack.prefixSymbols.2.symbol>lumber</Beard_BushyOnly.symbolPack.prefixSymbols.2.symbol>
+  <Beard_BushyOnly.symbolPack.prefixSymbols.3.symbol>bristle</Beard_BushyOnly.symbolPack.prefixSymbols.3.symbol>
+  <Beard_BushyOnly.symbolPack.suffixSymbols.0.symbol>beard</Beard_BushyOnly.symbolPack.suffixSymbols.0.symbol>
+  <Beard_BushyOnly.symbolPack.suffixSymbols.1.symbol>bush</Beard_BushyOnly.symbolPack.suffixSymbols.1.symbol>
+  <Beard_NoBeardOnly.symbolPack.prefixSymbols.0.symbol>smooth</Beard_NoBeardOnly.symbolPack.prefixSymbols.0.symbol>
+  <Beard_NoBeardOnly.symbolPack.prefixSymbols.1.symbol>bare</Beard_NoBeardOnly.symbolPack.prefixSymbols.1.symbol>
+  <Beard_NoBeardOnly.symbolPack.prefixSymbols.2.symbol>clean</Beard_NoBeardOnly.symbolPack.prefixSymbols.2.symbol>
+  <Beard_NoBeardOnly.symbolPack.suffixSymbols.0.symbol>chin</Beard_NoBeardOnly.symbolPack.suffixSymbols.0.symbol>
+  <Beard_NoBeardOnly.symbolPack.wholeNameSymbols.0.symbol>smoothchin</Beard_NoBeardOnly.symbolPack.wholeNameSymbols.0.symbol>
+  <Skin_InkBlack.symbolPack.prefixSymbols.0.symbol>ink</Skin_InkBlack.symbolPack.prefixSymbols.0.symbol>
+  <Skin_InkBlack.symbolPack.prefixSymbols.1.symbol>dark</Skin_InkBlack.symbolPack.prefixSymbols.1.symbol>
+  <Skin_InkBlack.symbolPack.prefixSymbols.2.symbol>coal</Skin_InkBlack.symbolPack.prefixSymbols.2.symbol>
+  <Skin_InkBlack.symbolPack.prefixSymbols.3.symbol>pitch</Skin_InkBlack.symbolPack.prefixSymbols.3.symbol>
+  <Skin_InkBlack.symbolPack.prefixSymbols.4.symbol>shadow</Skin_InkBlack.symbolPack.prefixSymbols.4.symbol>
+  <Skin_InkBlack.symbolPack.prefixSymbols.5.symbol>raven</Skin_InkBlack.symbolPack.prefixSymbols.5.symbol>
+  <Skin_InkBlack.symbolPack.prefixSymbols.6.symbol>jet</Skin_InkBlack.symbolPack.prefixSymbols.6.symbol>
+  <Skin_InkBlack.symbolPack.suffixSymbols.0.symbol>shadow</Skin_InkBlack.symbolPack.suffixSymbols.0.symbol>
+  <Skin_InkBlack.symbolPack.suffixSymbols.1.symbol>raven</Skin_InkBlack.symbolPack.suffixSymbols.1.symbol>
+  <Skin_InkBlack.symbolPack.suffixSymbols.2.symbol>jet</Skin_InkBlack.symbolPack.suffixSymbols.2.symbol>
+  <Skin_SlateGray.symbolPack.prefixSymbols.0.symbol>gray</Skin_SlateGray.symbolPack.prefixSymbols.0.symbol>
+  <Skin_SlateGray.symbolPack.prefixSymbols.1.symbol>slate</Skin_SlateGray.symbolPack.prefixSymbols.1.symbol>
+  <Skin_SlateGray.symbolPack.prefixSymbols.2.symbol>fog</Skin_SlateGray.symbolPack.prefixSymbols.2.symbol>
+  <Skin_SlateGray.symbolPack.prefixSymbols.3.symbol>gloom</Skin_SlateGray.symbolPack.prefixSymbols.3.symbol>
+  <Skin_SlateGray.symbolPack.prefixSymbols.4.symbol>smoke</Skin_SlateGray.symbolPack.prefixSymbols.4.symbol>
+  <Skin_SlateGray.symbolPack.prefixSymbols.5.symbol>grim</Skin_SlateGray.symbolPack.prefixSymbols.5.symbol>
+  <Skin_SlateGray.symbolPack.prefixSymbols.6.symbol>murk</Skin_SlateGray.symbolPack.prefixSymbols.6.symbol>
+  <Skin_SlateGray.symbolPack.prefixSymbols.7.symbol>mist</Skin_SlateGray.symbolPack.prefixSymbols.7.symbol>
+  <Skin_SlateGray.symbolPack.suffixSymbols.0.symbol>wisp</Skin_SlateGray.symbolPack.suffixSymbols.0.symbol>
+  <Skin_SlateGray.symbolPack.suffixSymbols.1.symbol>ghost</Skin_SlateGray.symbolPack.suffixSymbols.1.symbol>
+  <Skin_SlateGray.symbolPack.suffixSymbols.2.symbol>murk</Skin_SlateGray.symbolPack.suffixSymbols.2.symbol>
+  <Skin_LightGray.symbolPack.prefixSymbols.0.symbol>gray</Skin_LightGray.symbolPack.prefixSymbols.0.symbol>
+  <Skin_LightGray.symbolPack.prefixSymbols.1.symbol>pale</Skin_LightGray.symbolPack.prefixSymbols.1.symbol>
+  <Skin_SheerWhite.symbolPack.prefixSymbols.0.symbol>white</Skin_SheerWhite.symbolPack.prefixSymbols.0.symbol>
+  <Skin_SheerWhite.symbolPack.prefixSymbols.1.symbol>pale</Skin_SheerWhite.symbolPack.prefixSymbols.1.symbol>
+  <Skin_SheerWhite.symbolPack.prefixSymbols.2.symbol>snow</Skin_SheerWhite.symbolPack.prefixSymbols.2.symbol>
+  <Skin_SheerWhite.symbolPack.prefixSymbols.3.symbol>glow</Skin_SheerWhite.symbolPack.prefixSymbols.3.symbol>
+  <Skin_SheerWhite.symbolPack.prefixSymbols.4.symbol>shine</Skin_SheerWhite.symbolPack.prefixSymbols.4.symbol>
+  <Skin_SheerWhite.symbolPack.prefixSymbols.5.symbol>ala</Skin_SheerWhite.symbolPack.prefixSymbols.5.symbol>
+  <Skin_SheerWhite.symbolPack.prefixSymbols.6.symbol>bleach</Skin_SheerWhite.symbolPack.prefixSymbols.6.symbol>
+  <Skin_SheerWhite.symbolPack.prefixSymbols.7.symbol>pearl</Skin_SheerWhite.symbolPack.prefixSymbols.7.symbol>
+  <Skin_SheerWhite.symbolPack.prefixSymbols.8.symbol>frost</Skin_SheerWhite.symbolPack.prefixSymbols.8.symbol>
+  <Skin_SheerWhite.symbolPack.prefixSymbols.9.symbol>ice</Skin_SheerWhite.symbolPack.prefixSymbols.9.symbol>
+  <Skin_SheerWhite.symbolPack.prefixSymbols.10.symbol>milk</Skin_SheerWhite.symbolPack.prefixSymbols.10.symbol>
+  <Skin_SheerWhite.symbolPack.prefixSymbols.11.symbol>chalk</Skin_SheerWhite.symbolPack.prefixSymbols.11.symbol>
+  <Skin_SheerWhite.symbolPack.prefixSymbols.12.symbol>salt</Skin_SheerWhite.symbolPack.prefixSymbols.12.symbol>
+  <Skin_SheerWhite.symbolPack.suffixSymbols.0.symbol>ghost</Skin_SheerWhite.symbolPack.suffixSymbols.0.symbol>
+  <Skin_Blue.symbolPack.prefixSymbols.0.symbol>blue</Skin_Blue.symbolPack.prefixSymbols.0.symbol>
+  <Skin_Blue.symbolPack.prefixSymbols.1.symbol>ice</Skin_Blue.symbolPack.prefixSymbols.1.symbol>
+  <Skin_Blue.symbolPack.prefixSymbols.2.symbol>sky</Skin_Blue.symbolPack.prefixSymbols.2.symbol>
+  <Skin_Purple.symbolPack.prefixSymbols.0.symbol>purp</Skin_Purple.symbolPack.prefixSymbols.0.symbol>
+  <Skin_Purple.symbolPack.prefixSymbols.1.symbol>grape</Skin_Purple.symbolPack.prefixSymbols.1.symbol>
+  <Skin_PaleRed.symbolPack.prefixSymbols.0.symbol>pink</Skin_PaleRed.symbolPack.prefixSymbols.0.symbol>
+  <Skin_PaleRed.symbolPack.prefixSymbols.1.symbol>red</Skin_PaleRed.symbolPack.prefixSymbols.1.symbol>
+  <Skin_PaleRed.symbolPack.prefixSymbols.2.symbol>rose</Skin_PaleRed.symbolPack.prefixSymbols.2.symbol>
+  <Skin_DeepRed.symbolPack.prefixSymbols.0.symbol>red</Skin_DeepRed.symbolPack.prefixSymbols.0.symbol>
+  <Skin_DeepRed.symbolPack.prefixSymbols.1.symbol>crim</Skin_DeepRed.symbolPack.prefixSymbols.1.symbol>
+  <Skin_DeepRed.symbolPack.prefixSymbols.2.symbol>fire</Skin_DeepRed.symbolPack.prefixSymbols.2.symbol>
+  <Skin_DeepRed.symbolPack.prefixSymbols.3.symbol>rose</Skin_DeepRed.symbolPack.prefixSymbols.3.symbol>
+  <Skin_DeepRed.symbolPack.prefixSymbols.4.symbol>wine</Skin_DeepRed.symbolPack.prefixSymbols.4.symbol>
+  <Skin_PaleYellow.symbolPack.prefixSymbols.0.symbol>yellow</Skin_PaleYellow.symbolPack.prefixSymbols.0.symbol>
+  <Skin_PaleYellow.symbolPack.prefixSymbols.1.symbol>banana</Skin_PaleYellow.symbolPack.prefixSymbols.1.symbol>
+  <Skin_PaleYellow.symbolPack.prefixSymbols.2.symbol>cream</Skin_PaleYellow.symbolPack.prefixSymbols.2.symbol>
+  <Skin_PaleYellow.symbolPack.suffixSymbols.0.symbol>banana</Skin_PaleYellow.symbolPack.suffixSymbols.0.symbol>
+  <Skin_DeepYellow.symbolPack.prefixSymbols.0.symbol>yellow</Skin_DeepYellow.symbolPack.prefixSymbols.0.symbol>
+  <Skin_DeepYellow.symbolPack.prefixSymbols.1.symbol>lemon</Skin_DeepYellow.symbolPack.prefixSymbols.1.symbol>
+  <Skin_DeepYellow.symbolPack.prefixSymbols.2.symbol>gold</Skin_DeepYellow.symbolPack.prefixSymbols.2.symbol>
+  <Skin_Orange.symbolPack.prefixSymbols.0.symbol>orange</Skin_Orange.symbolPack.prefixSymbols.0.symbol>
+  <Skin_Green.symbolPack.prefixSymbols.0.symbol>green</Skin_Green.symbolPack.prefixSymbols.0.symbol>
+  <Skin_Green.symbolPack.prefixSymbols.1.symbol>lime</Skin_Green.symbolPack.prefixSymbols.1.symbol>
+  <Skin_Green.symbolPack.prefixSymbols.2.symbol>jade</Skin_Green.symbolPack.prefixSymbols.2.symbol>
+  <Skin_Green.symbolPack.prefixSymbols.3.symbol>leaf</Skin_Green.symbolPack.prefixSymbols.3.symbol>
+  <Skin_Green.symbolPack.wholeNameSymbols.0.symbol>greenskin</Skin_Green.symbolPack.wholeNameSymbols.0.symbol>
+</LanguageData>

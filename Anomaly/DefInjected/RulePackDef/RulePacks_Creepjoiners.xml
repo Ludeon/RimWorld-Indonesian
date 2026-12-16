@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>creepjoinerNickname-&gt;Names/Creepjoiner_Nick</li>
+    <li>creepjoinerLastname-&gt;Names/Creepjoiner_Last</li>
+  -->
+  <NamerPersonCreepjoiner.rulePack.rulesFiles>
+    <li>creepjoinerNickname-&gt;Names/Creepjoiner_Nick</li>
+    <li>creepjoinerLastname-&gt;Names/Creepjoiner_Last</li>
+  </NamerPersonCreepjoiner.rulePack.rulesFiles>
+  <!-- EN:
+    <li>r_name-&gt;[creepjoinerFirstname] [creepjoinerLastname]</li>
+    <li>r_name-&gt;[creepjoinerFirstname] '[creepjoinerNickname]' [creepjoinerLastname]</li>
+  -->
+  <NamerPersonCreepjoiner.rulePack.rulesStrings>
+    <li>r_name-&gt;[creepjoinerFirstname] [creepjoinerLastname]</li>
+    <li>r_name-&gt;[creepjoinerFirstname] '[creepjoinerNickname]' [creepjoinerLastname]</li>
+  </NamerPersonCreepjoiner.rulePack.rulesStrings>
+</LanguageData>

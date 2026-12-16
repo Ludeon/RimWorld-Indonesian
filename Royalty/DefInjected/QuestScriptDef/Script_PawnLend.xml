@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>questDescription(asker_factionLeader==True)->[asker_faction_leaderTitle] [asker_nameFull] of [asker_faction_name] needs extra hands to help [dutyDescription].\n\n[asker_pronoun] is asking you to lend [asker_objective] [colonistCountToLend] for [lendForDays] days.\n\n[willSendShuttle]</li>
+    <li>disease->flu</li>
+    <li>disease->plague</li>
+    <li>disease->malaria</li>
+    <li>disease->infection</li>
+    <li>questDescription(asker_royalInCurrentFaction==True)->[asker_royalTitleInCurrentFaction] [asker_nameFull] of [asker_faction_name] needs people to help [dutyRoyalDescription].\n\n[asker_pronoun] is asking you to lend [colonistCountToLend] to serve [asker_objective] for [lendForDays] days.\n\n[willSendShuttle]</li>
+    <li>colonistCountToLend(colonistsToLendCount==1)->1 colonist[minAgeOrOlder]</li>
+    <li>colonistCountToLend(colonistsToLendCount>1)->[colonistsToLendCount] colonists[minAgeOrOlder]</li>
+    <li>willSendShuttle->[asker_pronoun] will send a shuttle to pick up the [colonists].</li>
+    <li>colonists(colonistsToLendCount==1)->colonist</li>
+    <li>colonists(colonistsToLendCount>1)->colonists</li>
+    <li>minAgeOrOlder(minAge==0)-></li>
+    <li>minAgeOrOlder(minAge>0)-> [minAge] years old or older</li>
+    <li>pawnListHaveConjugation(colonistsToLendCount==1)->has</li>
+    <li>pawnListHaveConjugation(colonistsToLendCount>1)->have</li>
+  -->
+  <PawnLend.questDescriptionRules.rulesStrings>
+    <li>questDescription(asker_factionLeader==True)-&gt;[asker_faction_leaderTitle] [asker_nameFull] dari [asker_faction_name] membutuhkan bantuan ekstra [dutyDescription].\n\n[asker_pronoun] meminta Anda untuk meminjamkan [asker_objective] [colonistCountToLend] untuk [lendForDays] hari.\n\n[willSendShuttle]</li>
+    <li>disease-&gt;flu</li>
+    <li>disease-&gt;wabah</li>
+    <li>disease-&gt;malaria</li>
+    <li>disease-&gt;infeksi</li>
+    <li>questDescription(asker_royalInCurrentFaction==True)-&gt;[asker_royalTitleInCurrentFaction] [asker_nameFull] dari [asker_faction_name] membutuhkan orang untuk membantu [dutyRoyalDescription].\n\n[asker_pronoun] meminta Anda untuk meminjamkan [colonistCountToLend] untuk melayani [asker_objective] untuk [lendForDays] hari.\n\n[willSendShuttle]</li>
+    <li>colonistCountToLend(colonistsToLendCount==1)-&gt;1 kolonis[minAgeOrOlder]</li>
+    <li>colonistCountToLend(colonistsToLendCount&gt;1)-&gt;[colonistsToLendCount] kolonis[minAgeOrOlder]</li>
+    <li>willSendShuttle-&gt;[asker_pronoun] akan mengirimkan pesawat ulang-alik untuk mengambil [colonists].</li>
+    <li>colonists(colonistsToLendCount==1)-&gt;kolonis</li>
+    <li>colonists(colonistsToLendCount&gt;1)-&gt;kolonis</li>
+    <li>minAgeOrOlder(minAge==0)-&gt;</li>
+    <li>minAgeOrOlder(minAge&gt;0)-&gt;[minAge] tahun atau lebih</li>
+    <li>pawnListHaveConjugation(colonistsToLendCount==1)-&gt;memiliki</li>
+    <li>pawnListHaveConjugation(colonistsToLendCount&gt;1)-&gt;memiliki</li>
+  </PawnLend.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->[worker] Outsourcing</li>
+    <li>questName->Contract [worker]s</li>
+    <li>questName->Temporary Workers</li>
+    <li>questName->[worker] Lending</li>
+    <li>questName->[worker]s for [asker_faction_name]</li>
+    <li>questName->Provisional [worker]s</li>
+    <li>questName->Requesting [worker]s</li>
+    <li>worker->Colonist</li>
+    <li>worker->Worker</li>
+    <li>worker->Laborer</li>
+    <li>worker->Helper</li>
+  -->
+  <PawnLend.questNameRules.rulesStrings>
+    <li>questName-&gt;Pengalihdayaan [worker]</li>
+    <li>questName-&gt;Kontrak [worker]</li>
+    <li>questName-&gt;Pekerja Sementara</li>
+    <li>questName-&gt;Pinjaman [worker]</li>
+    <li>questName-&gt;[worker] untuk [asker_faction_name]</li>
+    <li>questName-&gt;[worker] Sementara</li>
+    <li>questName-&gt;Meminta [worker]</li>
+    <li>worker-&gt;Kolonis</li>
+    <li>worker-&gt;Pekerja</li>
+    <li>worker-&gt;Buruh</li>
+    <li>worker-&gt;Pembantu</li>
+  </PawnLend.questNameRules.rulesStrings>
+  <!-- EN: <rulesStrings><li>dutyDescription->gather the harvest</li><li>dutyDescription->fortify a settlement</li><li>dutyDescription->set up a settlement</li><li>dutyDescription->watch for raiders</li><li>dutyDescription->set up a hospital</li><li>dutyDescription->contain an outbreak of [disease]</li></rulesStrings> -->
+  <PawnLend.DutyRulesAny.slateRef>&lt;rulesStrings&gt;&lt;li&gt;dutyDescription-&gt;mengumpulkan hasil panen&lt;/li&gt;&lt;li&gt;dutyDescription-&gt;membentengi permukiman&lt;/li&gt;&lt;li&gt;dutyDescription-&gt;mendirikan permukiman&lt;/li&gt;&lt;li&gt;dutyDescription-&gt;mengawasi perampok&lt;/li&gt;&lt;li&gt;dutyDescription-&gt;mendirikan rumah sakit&lt;/li&gt;&lt;li&gt;dutyDescription-&gt;menahan wabah [disease]&lt;/li&gt;&lt;/rulesStrings&gt;</PawnLend.DutyRulesAny.slateRef>
+  <!-- EN: {PAWNS} [pawnListHaveConjugation] returned after helping [asker_nameFull] of [asker_faction_name] to [dutyDescription]. -->
+  <PawnLend.LetterTextReturnAfterHelping.slateRef>{PAWNS} [pawnListHaveConjugation] kembali setelah membantu [asker_nameFull] dari [asker_faction_name] ke [dutyDescription].</PawnLend.LetterTextReturnAfterHelping.slateRef>
+  <!-- EN: <rulesStrings><li>dutyRoyalDescription->prepare a ceremony</li><li>dutyRoyalDescription->negotiate with a tribe</li><li>dutyRoyalDescription->explore a swamp</li><li>dutyRoyalDescription->translate a book</li><li>dutyRoyalDescription->set up a training ground</li><li>dutyRoyalDescription->harvest crops</li></rulesStrings> -->
+  <PawnLend.DutyRulesRoyal.slateRef>&lt;rulesStrings&gt;&lt;li&gt;dutyRoyalDescription-&gt;menyiapkan upacara&lt;/li&gt;&lt;li&gt;dutyRoyalDescription-&gt;bernegosiasi dengan suku&lt;/li&gt;&lt;li&gt;dutyRoyalDescription-&gt;menjelajahi rawa&lt;/li&gt;&lt;li&gt;dutyRoyalDescription-&gt;menerjemahkan buku&lt;/li&gt;&lt;li&gt;dutyRoyalDescription-&gt;menyiapkan tempat pelatihan&lt;/li&gt;&lt;li&gt;dutyRoyalDescription-&gt;panen tanaman&lt;/li&gt;&lt;/rulesStrings&gt;</PawnLend.DutyRulesRoyal.slateRef>
+  <!-- EN: {PAWNS} [pawnListHaveConjugation] returned after helping [asker_royalTitleInCurrentFaction] [asker_nameFull] of [asker_faction_name] to [dutyRoyalDescription]. -->
+  <PawnLend.LetterTextReturnAfterRoyalCourt.slateRef>{PAWNS} [pawnListHaveConjugation] kembali setelah membantu [asker_royalTitleInCurrentFaction] [asker_nameFull] dari [asker_faction_name] ke [dutyRoyalDescription].</PawnLend.LetterTextReturnAfterRoyalCourt.slateRef>
+  <!-- EN: Shuttle arrived -->
+  <PawnLend.LetterLabelShuttleArrived.slateRef>Pesawat ulang-alik tiba</PawnLend.LetterLabelShuttleArrived.slateRef>
+  <!-- EN: The shuttle has arrived to collect [colonistsToLendCount] of your colonists. -->
+  <PawnLend.LetterTextShuttleArrived.slateRef>Pesawat ulang-alik telah tiba untuk mengumpulkan [colonistsToLendCount] kolonis Anda.</PawnLend.LetterTextShuttleArrived.slateRef>
+  <!-- EN: Shuttle destroyed -->
+  <PawnLend.LetterLabelShuttleDestroyed.slateRef>Pesawat ulang-alik hancur</PawnLend.LetterLabelShuttleDestroyed.slateRef>
+  <!-- EN: The shuttle sent to collect colonists has been destroyed. -->
+  <PawnLend.LetterTextShuttleDestroyed.slateRef>Pesawat ulang-alik yang dikirim untuk mengumpulkan kolonis telah dihancurkan.</PawnLend.LetterTextShuttleDestroyed.slateRef>
+  <!-- EN: Shuttle abandoned -->
+  <PawnLend.root.nodes.pickupShipThingLeftBehind.node.nodes.Letter.label.slateRef>Pesawat ulang-alik ditinggalkan</PawnLend.root.nodes.pickupShipThingLeftBehind.node.nodes.Letter.label.slateRef>
+  <!-- EN: The shuttle sent to collect colonists has been left behind. -->
+  <PawnLend.root.nodes.pickupShipThingLeftBehind.node.nodes.Letter.text.slateRef>Pesawat ulang-alik yang dikirim untuk mengumpulkan kolonis telah tertinggal.</PawnLend.root.nodes.pickupShipThingLeftBehind.node.nodes.Letter.text.slateRef>
+  <!-- EN: Colonists returned -->
+  <PawnLend.LetterLabelColonistsReturned.slateRef>Penjajah kembali</PawnLend.LetterLabelColonistsReturned.slateRef>
+</LanguageData>

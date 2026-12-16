@@ -1,0 +1,170 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: archipelago -->
+  <Archipelago.label>kepulauan</Archipelago.label>
+  <!-- EN: A network of several small islands dotting the coast. -->
+  <Archipelago.description>Jaringan beberapa pulau kecil menghiasi pesisir pantai.</Archipelago.description>
+  <!-- EN: basin -->
+  <Basin.label>baskom</Basin.label>
+  <!-- EN: A natural depression in a mountain range, in which groundwater feeds a small lake. -->
+  <Basin.description>Depresi alami di pegunungan, tempat air tanah mengalir ke danau kecil.</Basin.description>
+  <!-- EN: bay -->
+  <Bay.label>teluk</Bay.label>
+  <!-- EN: A large indentation in the coastline that provides shelter from strong coastal winds. -->
+  <Bay.description>Lekukan besar di garis pantai yang memberikan perlindungan dari angin pantai yang kencang.</Bay.description>
+  <!-- EN: cave pools -->
+  <CaveLakes.label>kolam gua</CaveLakes.label>
+  <!-- EN: Small bodies of water can be found within caves in this area. -->
+  <CaveLakes.description>Perairan kecil dapat ditemukan di dalam gua-gua di daerah ini.</CaveLakes.description>
+  <!-- EN: cavern -->
+  <Cavern.label>gua besar</Cavern.label>
+  <!-- EN: A network of caves formed by various geological processes. -->
+  <Cavern.description>Jaringan gua yang terbentuk oleh berbagai proses geologi.</Cavern.description>
+  <!-- EN: chasm -->
+  <Chasm.label>jurang</Chasm.label>
+  <!-- EN: Geological movement has caused deep fissures in this mountain. -->
+  <Chasm.description>Pergerakan geologi telah menyebabkan retakan yang dalam pada gunung ini.</Chasm.description>
+  <!-- EN: cliffs -->
+  <Cliffs.label>tebing</Cliffs.label>
+  <!-- EN: Steep cliffs surround three sides of this area. -->
+  <Cliffs.description>Tebing terjal mengelilingi tiga sisi kawasan ini.</Cliffs.description>
+  <!-- EN: coastal atoll -->
+  <CoastalAtoll.label>atol pesisir</CoastalAtoll.label>
+  <!-- EN: An island surrounding a large lagoon. There's very little land to build on here. -->
+  <CoastalAtoll.description>Sebuah pulau yang mengelilingi laguna besar. Hanya ada sedikit lahan untuk dibangun di sini.</CoastalAtoll.description>
+  <!-- EN: coastal island -->
+  <CoastalIsland.label>pulau pesisir</CoastalIsland.label>
+  <!-- EN: A large island near the shore. -->
+  <CoastalIsland.description>Sebuah pulau besar di dekat pantai.</CoastalIsland.description>
+  <Cove.label>teluk</Cove.label>
+  <Cove.description>Lekukan besar di garis pantai yang memberikan perlindungan dari angin pantai yang kencang.</Cove.description>
+  <!-- EN: crevasse -->
+  <Crevasse.label>jurang</Crevasse.label>
+  <!-- EN: A massive rift created by glacial movement. -->
+  <Crevasse.description>Keretakan besar yang disebabkan oleh pergerakan glasial.</Crevasse.description>
+  <!-- EN: dry lake -->
+  <DryLake.label>danau kering</DryLake.label>
+  <!-- EN: The remains of a former lake. -->
+  <DryLake.description>Sisa-sisa bekas danau.</DryLake.description>
+  <!-- EN: dunes -->
+  <Dunes.label>bukit pasir</Dunes.label>
+  <!-- EN: A barren expanse of sand. This area is extremely inhospitable. -->
+  <Dunes.description>Hamparan pasir yang tandus. Daerah ini sangat tidak ramah.</Dunes.description>
+  <!-- EN: fertile -->
+  <Fertile.label>subur</Fertile.label>
+  <!-- EN: This area contains more fertile soil than normal. -->
+  <Fertile.description>Daerah ini memiliki tanah yang lebih subur dari biasanya.</Fertile.description>
+  <!-- EN: fjord -->
+  <Fjord.label>fyord</Fjord.label>
+  <!-- EN: A long, narrow sea inlet surrounded by steep terrain. -->
+  <Fjord.description>Sebuah teluk laut yang panjang dan sempit yang dikelilingi oleh medan yang curam.</Fjord.description>
+  <!-- EN: headwater -->
+  <Headwater.label>hulu</Headwater.label>
+  <!-- EN: A river's origin point. -->
+  <Headwater.description>Titik asal sungai.</Headwater.description>
+  <!-- EN: hollow -->
+  <Hollow.label>kosong</Hollow.label>
+  <!-- EN: A small open area surrounded by cliffs. -->
+  <Hollow.description>Sebuah area terbuka kecil yang dikelilingi oleh tebing.</Hollow.description>
+  <!-- EN: hot springs -->
+  <HotSprings.label>sumber air panas</HotSprings.label>
+  <!-- EN: A hot water spring, heated by geothermal activity. -->
+  <HotSprings.description>Mata air panas yang dipanaskan oleh aktivitas panas bumi.</HotSprings.description>
+  <!-- EN: iceberg -->
+  <Iceberg.label>gunung es</Iceberg.label>
+  <!-- EN: A floating mass of ice, detached from the larger ice sheet. -->
+  <Iceberg.description>Massa es yang mengambang, terlepas dari lapisan es yang lebih besar.</Iceberg.description>
+  <!-- EN: ice caves -->
+  <IceCaves.label>gua es</IceCaves.label>
+  <!-- EN: Small cave networks can be found within the ice. -->
+  <IceCaves.description>Jaringan gua kecil dapat ditemukan di dalam es.</IceCaves.description>
+  <!-- EN: ice dunes -->
+  <IceDunes.label>bukit pasir es</IceDunes.label>
+  <!-- EN: Massive rolling hills made from compacted windswept snow. -->
+  <IceDunes.description>Perbukitan besar yang terbuat dari salju padat yang disapu angin.</IceDunes.description>
+  <!-- EN: lake -->
+  <Lake.label>danau</Lake.label>
+  <!-- EN: A large body of fresh water. -->
+  <Lake.description>Perairan tawar yang besar.</Lake.description>
+  <!-- EN: lakeshore -->
+  <Lakeshore.label>tepi danau</Lakeshore.label>
+  <!-- EN: This tile borders a lake. -->
+  <Lakeshore.description>Ubin ini berbatasan dengan danau.</Lakeshore.description>
+  <!-- EN: lake with island -->
+  <LakeWithIsland.label>danau dengan pulau</LakeWithIsland.label>
+  <!-- EN: A large body of fresh water encircles one or more islands. -->
+  <LakeWithIsland.description>Perairan tawar yang luas mengelilingi satu atau lebih pulau.</LakeWithIsland.description>
+  <LakeWithIslands.label>danau dengan pulau</LakeWithIslands.label>
+  <LakeWithIslands.description>Perairan tawar yang luas mengelilingi satu atau lebih pulau.</LakeWithIslands.description>
+  <!-- EN: lava caves -->
+  <LavaCaves.label>gua lava</LavaCaves.label>
+  <!-- EN: Small lava-filled cave networks can be found here. -->
+  <LavaCaves.description>Jaringan gua kecil berisi lava dapat ditemukan di sini.</LavaCaves.description>
+  <LavaCrater.label>danau lava</LavaCrater.label>
+  <LavaCrater.description>Sebuah danau dengan medan lava dalam yang dikelilingi oleh batuan vulkanik.</LavaCrater.description>
+  <!-- EN: lava flow -->
+  <LavaFlow.label>aliran lahar</LavaFlow.label>
+  <!-- EN: The surrounding landscape routinely funnels large amounts of lava into this area, making it extremely inhospitable. -->
+  <LavaFlow.description>Lanskap di sekitarnya secara rutin menyalurkan sejumlah besar lava ke kawasan ini, menjadikannya sangat tidak ramah.</LavaFlow.description>
+  <LavaLake.label>danau lava</LavaLake.label>
+  <LavaLake.description>Sebuah danau dengan medan lava dalam yang dikelilingi oleh batuan vulkanik.</LavaLake.description>
+  <!-- EN: marshy -->
+  <Marshy.label>paya</Marshy.label>
+  <!-- EN: Patches of marsh break up this area. -->
+  <Marshy.description>Petak-petak rawa memecah daerah ini.</Marshy.description>
+  <!-- EN: mixed biome -->
+  <MixedBiome.label>bioma campuran</MixedBiome.label>
+  <!-- EN: This area is at the boundary of two distinct biomes and has elements of both. -->
+  <MixedBiome.description>Kawasan ini berada pada batas dua bioma berbeda dan memiliki unsur keduanya.</MixedBiome.description>
+  <!-- EN: muddy -->
+  <Muddy.label>berlumpur</Muddy.label>
+  <!-- EN: This area is muddier than normal. -->
+  <Muddy.description>Daerah ini lebih berlumpur dari biasanya.</Muddy.description>
+  <!-- EN: oasis -->
+  <Oasis.label>oase</Oasis.label>
+  <!-- EN: A lush spring featuring abundant plant life and water. -->
+  <Oasis.description>Mata air subur yang menampilkan kehidupan tanaman dan air yang melimpah.</Oasis.description>
+  <!-- EN: peninsula -->
+  <Peninsula.label>semenanjung</Peninsula.label>
+  <!-- EN: An outcropping of land surrounded by ocean. -->
+  <Peninsula.description>Singkapan daratan yang dikelilingi lautan.</Peninsula.description>
+  <!-- EN: plateau -->
+  <Plateau.label>dataran tinggi</Plateau.label>
+  <!-- EN: A small rise with sharp cliffs and a flat top. -->
+  <Plateau.description>Tanjakan kecil dengan tebing tajam dan puncak datar.</Plateau.description>
+  <!-- EN: pond -->
+  <Pond.label>kolam</Pond.label>
+  <!-- EN: A small body of fresh water. -->
+  <Pond.description>Perairan kecil yang berisi air tawar.</Pond.description>
+  <!-- EN: river confluence -->
+  <RiverConfluence.label>pertemuan sungai</RiverConfluence.label>
+  <!-- EN: A merging of two rivers. -->
+  <RiverConfluence.description>Penggabungan dua sungai.</RiverConfluence.description>
+  <!-- EN: A river splitting into many branches as it enters the ocean. -->
+  <RiverDelta.description>Sebuah sungai terbelah menjadi banyak cabang saat memasuki lautan.</RiverDelta.description>
+  <!-- EN: river island -->
+  <RiverIsland.label>pulau sungai</RiverIsland.label>
+  <!-- EN: A river splitting into two and then merging again. -->
+  <RiverIsland.description>Sebuah sungai terbelah menjadi dua dan kemudian menyatu kembali.</RiverIsland.description>
+  <!-- EN: sandy -->
+  <Sandy.label>berpasir</Sandy.label>
+  <!-- EN: Large patches of sand are scattered throughout this area. -->
+  <Sandy.description>Petak-petak pasir besar tersebar di seluruh area ini.</Sandy.description>
+  <!-- EN: terraforming scar -->
+  <TerraformingScar.label>bekas luka terraforming</TerraformingScar.label>
+  <!-- EN: A misaligned blast from an ancient terraforming device has warped the earth into serpentine spirals. The area has since recovered, though the twisted and deformed hills remain. -->
+  <TerraformingScar.description>Ledakan yang tidak selaras dari perangkat terraforming kuno telah membengkokkan bumi menjadi spiral yang berkelok-kelok. Daerah tersebut telah pulih, meskipun bukit-bukit yang bengkok dan berubah bentuk masih tetap ada.</TerraformingScar.description>
+  <!-- EN: toxic lake -->
+  <ToxicLake.label>danau beracun</ToxicLake.label>
+  <!-- EN: A body of water that has been poisoned by chemicals leaching out of the ground. The water will cause toxic buildup. -->
+  <ToxicLake.description>Perairan yang telah diracuni oleh bahan kimia yang keluar dari tanah. Air akan menyebabkan penumpukan racun.</ToxicLake.description>
+  <!-- EN: valley -->
+  <Valley.label>lembah</Valley.label>
+  <!-- EN: A steep valley carved through a mountain. -->
+  <Valley.description>Sebuah lembah curam yang diukir melalui gunung.</Valley.description>
+  <!-- EN: wetland -->
+  <Wetland.label>lahan basah</Wetland.label>
+  <!-- EN: Large interconnected waterways dominate the area. -->
+  <Wetland.description>Saluran air besar yang saling terhubung mendominasi wilayah tersebut.</Wetland.description>
+  <RiverDelta.label>delta</RiverDelta.label>
+</LanguageData>

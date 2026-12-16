@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>pilgrimsArrivedLetterLabel-&gt;[factionAdj] [pilgrimSingularOrPlural] arrived</li>
+    <li>pilgrimsArrivedLetterText-&gt;[questDescription]</li>
+    <li>delayedRewardLetterText-&gt;[pawns0_nameDef] thanks you for letting [pawns0_objective] [andFollowers] venerate [relic_name] on the [venerateDate]. As a reward, [pawns0_nameDef] is sending you the following via drop pod (total value [rewardsMarketValue_money]):\n\n[rewards].</li>
+    <li>pilgrimsLeavingMessage-&gt;[pilgrimsLabelSingularOrPlural] [hasHave] finished venerating [relic_name] and [areIs] now leaving.</li>
+    <li>pilgrimsLeftMessage-&gt;[pilgrimsLabelSingularOrPlural] [hasHave] left the map.</li>
+    <li>areIs(pilgrimCount==1)-&gt;is</li>
+    <li>areIs(pilgrimCount&gt;=2)-&gt;are</li>
+    <li>andFollowers(pilgrimCount==1)-&gt;</li>
+    <li>andFollowers(pilgrimCount==2)-&gt;and the other [faction_pawnSingular]</li>
+    <li>andFollowers(pilgrimCount&gt;=3)-&gt;and the other [faction_pawnsPlural]</li>
+    <li>pilgrimSingularOrPlural(pilgrimCount==1)-&gt;pilgrim</li>
+    <li>pilgrimSingularOrPlural(pilgrimCount&gt;=2)-&gt;pilgrims</li>
+    <li>factionAdj(pilgrimFaction==true)-&gt;</li>
+    <li>factionAdj(pilgrimFaction==false)-&gt;[faction_pawnSingular]</li>
+  -->
+  <ReliquaryPilgrims.questContentRules.rulesStrings>
+    <li>pilgrimsArrivedLetterLabel-&gt;[factionAdj] [pilgrimSingularOrPlural] tiba</li>
+    <li>pilgrimsArrivedLetterText-&gt;[questDescription]</li>
+    <li>delayedRewardLetterText-&gt;[pawns0_nameDef] berterima kasih kepada Anda telah membiarkan [pawns0_objective] [andFollowers] memuliakan [relic_name] pada [venerateDate]. Sebagai hadiah, [pawns0_nameDef] mengirimkan kepada Anda hal berikut via pod drop (nilai total [rewardsMarketValue_money]):\n\n[rewards].</li>
+    <li>pilgrimsLeavingMessage-&gt;[pilgrimsLabelSingularOrPlural] [hasHave] selesai memuliakan [relic_name] dan [areIs] kini pergi.</li>
+    <li>pilgrimsLeftMessage-&gt;[pilgrimsLabelSingularOrPlural] [hasHave] meninggalkan peta.</li>
+    <li>areIs(pilgrimCount==1)-&gt;adalah</li>
+    <li>areIs(pilgrimCount&gt;=2)-&gt;adalah</li>
+    <li>andFollowers(pilgrimCount==1)-&gt;</li>
+    <li>andFollowers(pilgrimCount==2)-&gt;dan [faction_pawnSingular] lainnya</li>
+    <li>andFollowers(pilgrimCount&gt;=3)-&gt;dan [faction_pawnsPlural] lainnya</li>
+    <li>pilgrimSingularOrPlural(pilgrimCount==1)-&gt;peziarah</li>
+    <li>pilgrimSingularOrPlural(pilgrimCount&gt;=2)-&gt;para peziarah</li>
+    <li>factionAdj(pilgrimFaction==true)-&gt;</li>
+    <li>factionAdj(pilgrimFaction==false)-&gt;[faction_pawnSingular]</li>
+  </ReliquaryPilgrims.questContentRules.rulesStrings>
+  <!-- EN:
+    <li>pilgrimsLabel-&gt;[pawns0_nameDef]</li>
+    <li>pilgrimsLabelPlural-&gt;[faction_pawnsPlural]</li>
+    <li>pilgrimsLabelSingularOrPlural(pilgrimCount==1)-&gt;[pilgrimsLabel]</li>
+    <li>pilgrimsLabelSingularOrPlural(pilgrimCount&gt;=2)-&gt;[pilgrimsLabelPlural]</li>
+    <li>hasHave(pilgrimCount==1)-&gt;has</li>
+    <li>hasHave(pilgrimCount&gt;=2)-&gt;have</li>
+  -->
+  <ReliquaryPilgrims.questDescriptionAndNameRules.rulesStrings>
+    <li>pilgrimsLabel-&gt;[pawns0_nameDef]</li>
+    <li>pilgrimsLabelPlural-&gt;[faction_pawnsPlural]</li>
+    <li>pilgrimsLabelSingularOrPlural(pilgrimCount==1)-&gt;[pilgrimsLabel]</li>
+    <li>pilgrimsLabelSingularOrPlural(pilgrimCount&gt;=2)-&gt;[pilgrimsLabelPlural]</li>
+    <li>hasHave(pilgrimCount==1)-&gt;telah</li>
+    <li>hasHave(pilgrimCount&gt;=2)-&gt;telah</li>
+  </ReliquaryPilgrims.questDescriptionAndNameRules.rulesStrings>
+  <!-- EN:
+    <li>questDescription-&gt;[pilgrimsLabelSingularOrPlural] [hasHave] arrived to venerate the [relic_name].\n\nIf you ensure [pronounSingularOrPlural] [isAre] safe and respected while [pronounSingularOrPlural] [visitSingularOrPlural] the ancient relic, [pronounSingularOrPlural] may offer you a reward.</li>
+    <li>questDescription(pilgrimCount==1,childCount==1,priority=1)-&gt;[pilgrimsLabelSingularOrPlural], a child, [hasHave] arrived to venerate the [relic_name].\n\nIf you ensure [pronounSingularOrPlural] [isAre] safe and respected while [pronounSingularOrPlural] [visitSingularOrPlural] the ancient relic, [pronounSingularOrPlural] may offer you a reward.</li>
+    <li>questDescription(pilgrimCount&gt;=2,childCount==1,priority=1)-&gt;A group of [pilgrimsLabelSingularOrPlural] including a child has arrived to venerate the [relic_name].\n\nIf you ensure [pronounSingularOrPlural] [isAre] safe and respected while [pronounSingularOrPlural] [visitSingularOrPlural] the ancient relic, [pronounSingularOrPlural] may offer you a reward.</li>
+    <li>questDescription(pilgrimCount&gt;=2,childCount&gt;=2,allChildren==false,priority=1)-&gt;A group of [pilgrimsLabelSingularOrPlural] including some children has arrived to venerate the [relic_name].\n\nIf you ensure [pronounSingularOrPlural] [isAre] safe and respected while [pronounSingularOrPlural] [visitSingularOrPlural] the ancient relic, [pronounSingularOrPlural] may offer you a reward.</li>
+    <li>questDescription(pilgrimCount&gt;=2,allChildren==true,priority=1)-&gt;A group of child [pilgrimsLabelSingularOrPlural] has arrived to venerate the [relic_name].\n\nIf you ensure [pronounSingularOrPlural] [isAre] safe and respected while [pronounSingularOrPlural] [visitSingularOrPlural] the ancient relic, [pronounSingularOrPlural] may offer you a reward.</li>
+    <li>isAre(pilgrimCount==1)-&gt;is</li>
+    <li>isAre(pilgrimCount&gt;=2)-&gt;are</li>
+    <li>pronounSingularOrPlural(pilgrimCount==1)-&gt;[pawns0_pronoun]</li>
+    <li>pronounSingularOrPlural(pilgrimCount&gt;=2)-&gt;they</li>
+    <li>visitSingularOrPlural(pilgrimCount==1)-&gt;visits</li>
+    <li>visitSingularOrPlural(pilgrimCount&gt;=2)-&gt;visit</li>
+  -->
+  <ReliquaryPilgrims.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[pilgrimsLabelSingularOrPlural] [hasHave] tiba untuk memuliakan [relic_name].\n\nBila Anda memastikan [pronounSingularOrPlural] [isAre] aman dan dihormati selagi [pronounSingularOrPlural] [visitSingularOrPlural] relik kuno, [pronounSingularOrPlural] mungkin menawari Anda hadiah.</li>
+    <li>questDescription(pilgrimCount==1,childCount==1,priority=1)-&gt;[pilgrimsLabelSingularOrPlural], seorang anak, [hasHave] tiba untuk memuliakan [relic_name].\n\nBila Anda memastikan [pronounSingularOrPlural] [isAre] aman dan dihormati selagi [pronounSingularOrPlural] [visitSingularOrPlural] relik kuno, [pronounSingularOrPlural] mungkin menawari Anda hadiah.</li>
+    <li>questDescription(pilgrimCount&gt;=2,childCount==1,priority=1)-&gt;Sekelompok [pilgrimsLabelSingularOrPlural] termasuk seorang anak telah tiba untuk memuliakan [relic_name].\n\nBila Anda memastikan [pronounSingularOrPlural] [isAre] aman dan dihormati selagi [pronounSingularOrPlural] [visitSingularOrPlural] relik kuno, [pronounSingularOrPlural] mungkin menawari Anda hadiah.</li>
+    <li>questDescription(pilgrimCount&gt;=2,childCount&gt;=2,allChildren==false,priority=1)-&gt;Sekelompok [pilgrimsLabelSingularOrPlural] termasuk beberapa anak telah tiba untuk memuliakan [relic_name].\n\nBila Anda memastikan [pronounSingularOrPlural] [isAre] aman dan dihormati selagi [pronounSingularOrPlural] [visitSingularOrPlural] relik kuno, [pronounSingularOrPlural] mungkin menawari Anda hadiah.</li>
+    <li>questDescription(pilgrimCount&gt;=2,allChildren==true,priority=1)-&gt;Sekelompok [pilgrimsLabelSingularOrPlural] anak telah tiba untuk memuliakan [relic_name].\n\nBila Anda memastikan [pronounSingularOrPlural] [isAre] aman dan dihormati selagi [pronounSingularOrPlural] [visitSingularOrPlural] relik kuno, [pronounSingularOrPlural] mungkin menawari Anda hadiah.</li>
+    <li>isAre(pilgrimCount==1)-&gt;adalah</li>
+    <li>isAre(pilgrimCount&gt;=2)-&gt;adalah</li>
+    <li>pronounSingularOrPlural(pilgrimCount==1)-&gt;[pawns0_pronoun]</li>
+    <li>pronounSingularOrPlural(pilgrimCount&gt;=2)-&gt;mereka</li>
+    <li>visitSingularOrPlural(pilgrimCount==1)-&gt;mengunjungi</li>
+    <li>visitSingularOrPlural(pilgrimCount&gt;=2)-&gt;mengunjungi</li>
+  </ReliquaryPilgrims.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName(pilgrimCount==1)-&gt;[pilgrimsLabelSingularOrPlural]'s [visitAdj] [visit]</li>
+    <li>questName(pilgrimCount&gt;=2)-&gt;[pilgrimsLabelSingularOrPlural] [visitAdj] [visit]</li>
+    <li>visitAdj(p=6)-&gt;</li>
+    <li>visitAdj-&gt;holy</li>
+    <li>visitAdj-&gt;sacred</li>
+    <li>visitAdj-&gt;spiritual</li>
+    <li>visitAdj-&gt;divine</li>
+    <li>visitAdj-&gt;hallowed</li>
+    <li>visitAdj-&gt;solemn</li>
+    <li>visitAdj-&gt;sacramental</li>
+    <li>visitAdj-&gt;sanctified</li>
+    <li>visit-&gt;visit</li>
+    <li>visit-&gt;pilgrimage</li>
+    <li>visit-&gt;mission</li>
+    <li>visit-&gt;expedition</li>
+    <li>visit-&gt;excursion</li>
+    <li>visit-&gt;tour</li>
+    <li>visit-&gt;veneration</li>
+  -->
+  <ReliquaryPilgrims.questNameRules.rulesStrings>
+    <li>questName(pilgrimCount==1)-&gt;[visitAdj] [visit] oleh [pilgrimsLabelSingularOrPlural]</li>
+    <li>questName(pilgrimCount&gt;=2)-&gt;[visitAdj] [visit] oleh [pilgrimsLabelSingularOrPlural]</li>
+    <li>visitAdj(p=6)-&gt;</li>
+    <li>visitAdj-&gt;suci</li>
+    <li>visitAdj-&gt;suci</li>
+    <li>visitAdj-&gt;spiritual</li>
+    <li>visitAdj-&gt;ilahi</li>
+    <li>visitAdj-&gt;kudus</li>
+    <li>visitAdj-&gt;khidmat</li>
+    <li>visitAdj-&gt;sakramen</li>
+    <li>visitAdj-&gt;disucikan</li>
+    <li>visit-&gt;kunjungan</li>
+    <li>visit-&gt;ziarah</li>
+    <li>visit-&gt;misi</li>
+    <li>visit-&gt;ekspedisi</li>
+    <li>visit-&gt;wisata</li>
+    <li>visit-&gt;tur</li>
+    <li>visit-&gt;pemuliaan</li>
+  </ReliquaryPilgrims.questNameRules.rulesStrings>
+</LanguageData>

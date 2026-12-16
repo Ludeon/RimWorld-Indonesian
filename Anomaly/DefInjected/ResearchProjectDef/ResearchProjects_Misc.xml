@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: security door -->
+  <SecurityDoor.label>pintu keamanan</SecurityDoor.label>
+  <!-- EN: Build a heavily reinforced door. It is slow to open and requires power, but is very strong. It's a good choice if you want to keep something dangerous out - or in. -->
+  <SecurityDoor.description>Bangun pintu diperkuat berat. Ia lambat dibuka dan memerlukan daya, tetapi sangat kuat. Ini pilihan baik bila Anda ingin menjaga sesuatu berbahaya keluar — atau masuk.</SecurityDoor.description>
+  <!-- EN:
+    <li>subject-&gt;security door</li>
+    <li>subject_story-&gt;worked as a security drone in a sealed research facility</li>
+    <li>subject_story-&gt;engineered security devices for a stellar trader</li>
+    <li>subject_story-&gt;researched materials science for a mercenary firm</li>
+    <li>subject_story-&gt;worked in a Glitterworld zoo</li>
+    <li>subject_gerund-&gt;constructing security doors</li>
+  -->
+  <SecurityDoor.generalRules.rulesStrings>
+    <li>subject-&gt;pintu keamanan</li>
+    <li>subject_story-&gt;bekerja sebagai drone keamanan di fasilitas riset tersegel</li>
+    <li>subject_story-&gt;mereksayasa perangkat keamanan untuk pedagang bintang</li>
+    <li>subject_story-&gt;meneliti ilmu material untuk firma tentara bayaran</li>
+    <li>subject_story-&gt;bekerja di kebun binatang Glitterworld</li>
+    <li>subject_gerund-&gt;membangun pintu keamanan</li>
+  </SecurityDoor.generalRules.rulesStrings>
+  <!-- EN: turret pack -->
+  <TurretPack.label>paket turret</TurretPack.label>
+  <!-- EN: Build a wearable pack that allows the user to deploy a battery-powered turret. -->
+  <TurretPack.description>Bangun paket dapat dipakai yang memungkinkan pengguna mengerahkan turret bertenaga baterai.</TurretPack.description>
+  <!-- EN:
+    <li>subject-&gt;deployable turrets</li>
+    <li>subject_story-&gt;defended a feralworld castle from assault</li>
+    <li>subject_story-&gt;manned a tailgun on an Imperial dropship</li>
+    <li>subject_story-&gt;researched deployable military technology</li>
+    <li>subject_story-&gt;fought in the trench battles of the [worldname] War</li>
+    <li>subject_gerund-&gt;crafting deployable gun turrets</li>
+  -->
+  <TurretPack.generalRules.rulesStrings>
+    <li>subject-&gt;turret dapat dikerahkan</li>
+    <li>subject_story-&gt;mempertahankan kastil feralworld dari serangan</li>
+    <li>subject_story-&gt;mengawaki tailgun di dropship Imperial</li>
+    <li>subject_story-&gt;meneliti teknologi militer dapat dikerahkan</li>
+    <li>subject_story-&gt;bertarung dalam pertempuran parit Perang [worldname]</li>
+    <li>subject_gerund-&gt;membuat turret senjata dapat dikerahkan</li>
+  </TurretPack.generalRules.rulesStrings>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Change heir of {HOLDER_labelShort}'s {TITLE} title from {HEIR_labelShort} -->
+  <RequestChangeRoyalHeir>Ubah ahli waris gelar {TITLE} milik {HOLDER_labelShort} dari {HEIR_labelShort}</RequestChangeRoyalHeir>
+  <!-- EN: Designate heir of {HOLDER_labelShort}'s {TITLE} title -->
+  <RequestSetRoyalHeir>Tetapkan ahli waris untuk gelar {TITLE} milik {HOLDER_labelShort}</RequestSetRoyalHeir>
+  <!-- EN: already in progress for {PAWN_labelShort} -->
+  <RequestChangeRoyalHeirAlreadyInProgress>sudah berjalan untuk {PAWN_labelShort}</RequestChangeRoyalHeirAlreadyInProgress>
+</LanguageData>

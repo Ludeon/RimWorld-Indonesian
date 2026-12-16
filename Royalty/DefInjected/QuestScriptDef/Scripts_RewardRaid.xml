@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <ThreatReward_Raid_MiscReward.questDescriptionRules.rulesStrings>
+    <li>questDescription(asker_factionLeader==True)-&gt;[asker_nameFull], [asker_faction_leaderTitle] dari [asker_faction_name], ingin Anda membantu menyelamatkan salah satu karavan [asker_possessive]. Karavan sedang diburu di dekat [map_definite] oleh (*Threat)[numGroupsOf] [enemyFaction_pawnsPlural](/Threat) dari [enemyFaction_name]. [asker_nameDef] ingin Anda memberi sinyal kepada [enemyFaction_pawnsPlural] untuk menarik mereka menjauh dari karavan - dan ke arah Anda.[endingCommon]</li>
+    <li>questDescription(asker_royalInCurrentFaction==True)-&gt;[asker_nameFull], [asker_royalTitleInCurrentFaction] dari [asker_faction_name], mengajukan permintaan kepada Anda. \n\n(*Threat)[groupsOf](/Threat) dari [enemyFaction_name] telah mengganggu karavan [asker_possessive] di area tersebut. [asker_nameDef] meminta Anda mengirimi mereka pesan tantangan, menarik mereka untuk menyerang dan menghilangkan ancaman itu sendiri.[endingCommon]</li>
+    <li>groupsOf(raidCount==1,priority=1)-&gt;[enemyFaction_pawnsPlural]</li>
+    <li>groupsOf-&gt;[numGroupsOf] [enemyFaction_pawnsPlural]</li>
+    <li>endingCommon(helpersCount==0)-&gt;\n\n[pawnKindsParagraph]\n\nJika Anda menerimanya, [enemyFaction_pawnsPlural] akan tiba di [firstRaidDelayTicks_duration].</li>
+    <li>endingCommon(helpersCount&gt;=1)-&gt;\n\n[pawnKindsParagraph][helpersParagraph] Jika Anda menerimanya, [enemyFaction_pawnsPlural] akan tiba di [firstRaidDelayTicks_duration].</li>
+  </ThreatReward_Raid_MiscReward.questDescriptionRules.rulesStrings>
+  <ThreatReward_Raid_MiscReward.questNameRules.rulesStrings>
+    <li>questName-&gt;[enemyFaction_pawnsPlural] Keberuntungan</li>
+    <li>questName-&gt;[violence] Keberuntungan</li>
+    <li>questName-&gt;[violence] untuk Dipekerjakan</li>
+    <li>questName-&gt;[violence] untuk Untung</li>
+    <li>questName-&gt;Hadiah [violence]</li>
+    <li>questName-&gt;[violence] berbayar</li>
+    <li>questName-&gt;[violence] terkompensasi</li>
+    <li>questName(reward==royalFavor)-&gt;[enemyFaction_pawnsPlural] untuk Bantuan</li>
+    <li>questName(reward==royalFavor)-&gt;[violence] untuk Bantuan</li>
+    <li>violence-&gt;Kekerasan</li>
+    <li>violence-&gt;Pertempuran</li>
+    <li>violence-&gt;Tempur</li>
+    <li>violence-&gt;Perang</li>
+    <li>violence-&gt;Berkelahi</li>
+    <li>violence-&gt;Pertumpahan darah</li>
+    <li>violence-&gt;Menyerang</li>
+    <li>violence-&gt;Pertahanan</li>
+    <li>violence-&gt;Konflik</li>
+    <li>violence-&gt;Permusuhan</li>
+    <li>violence-&gt;Perang</li>
+  </ThreatReward_Raid_MiscReward.questNameRules.rulesStrings>
+</LanguageData>

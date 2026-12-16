@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: archean seed -->
+  <ArcheanSeed.label>benih kuno</ArcheanSeed.label>
+  <!-- EN: The seed of an archean tree. It can be planted to grow an archean tree, which converts nearby terrain into rich soil.\n\nArchean trees were bioengineered to terraform deadworlds and early-stage rimworlds. They are hardy enough to survive in the vacuum of space and produce a small amount of oxygen. The tree's delicate roots prevent it from being replanted. -->
+  <ArcheanSeed.description>Benih pohon archean. Pohon ini dapat ditanam untuk menumbuhkan pohon archean, yang mengubah medan di dekatnya menjadi tanah yang subur. \n\nPohon Archean direkayasa secara biologis untuk mengubah bentuk dunia mati dan dunia rim tahap awal. Mereka cukup kuat untuk bertahan hidup di ruang hampa dan menghasilkan sedikit oksigen. Akar pohon yang halus menghalangi penanaman kembali.</ArcheanSeed.description>
+  <!-- EN: chopped Archean stump -->
+  <ChoppedStump_Archean.label>tunggul Archean cincang</ChoppedStump_Archean.label>
+  <!-- EN: A stump left behind after an archean tree has been felled. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+  <ChoppedStump_Archean.description>Tunggul tertinggal setelah pohon archean ditebang. Tunggulnya dapat diekstraksi tetapi hanya menghasilkan sedikit kayu yang dapat digunakan. Jika dibiarkan di luar ruangan, tunggulnya akan rusak seiring berjalannya waktu.</ChoppedStump_Archean.description>
+  <!-- EN: archean tree -->
+  <Plant_TreeArchean.label>pohon kuno</Plant_TreeArchean.label>
+  <!-- EN: A tree bioengineered to terraform deadworlds and early-stage rimworlds. The tree hosts a special microbial community in its roots which enriches nearby terrain into rich soil. The trees are hardy enough to survive in the vacuum of space and produce a small amount of oxygen.\n\nArchean trees are sterile, preventing them from becoming an invasive species after terraforming has been completed. They can only be grown from seeds produced on glitterworld planets. The tree's delicate root system prevents it from being replanted. -->
+  <Plant_TreeArchean.description>Sebuah pohon yang direkayasa secara biologis untuk mengubah bentuk dunia mati dan dunia rim tahap awal. Pohon itu menampung komunitas mikroba khusus di akarnya yang memperkaya daerah di sekitarnya menjadi tanah yang subur. Pohon-pohon tersebut cukup kuat untuk bertahan hidup di ruang hampa udara dan menghasilkan sedikit oksigen. \n\nPohon Archean steril, mencegahnya menjadi spesies invasif setelah terraforming selesai. Mereka hanya dapat ditanam dari benih yang dihasilkan di planet dunia berkilauan. Sistem akar pohon yang rapuh mencegah penanaman kembali.</Plant_TreeArchean.description>
+  <!-- EN: smashed Archean stump -->
+  <SmashedStump_Archean.label>menghancurkan tunggul Archean</SmashedStump_Archean.label>
+  <!-- EN: The remnants of an archean tree destroyed by damage. It's ugly. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+  <SmashedStump_Archean.description>Sisa-sisa pohon archean hancur karena kerusakan. Itu jelek. Tunggulnya dapat diekstraksi tetapi hanya menghasilkan sedikit kayu yang dapat digunakan. Jika dibiarkan di luar ruangan, tunggulnya akan rusak seiring berjalannya waktu.</SmashedStump_Archean.description>
+</LanguageData>

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: deathrest accelerator -->
+  <DeathrestAccelerator.label>pemercepat deathrest</DeathrestAccelerator.label>
+  <!-- EN: This device connects with a deathresting person and makes deathrest complete quicker. It enhances the effect of the deathrest casket using finer blood analysis and more powerful chemicals. It must be connected to a deathrest casket to function. -->
+  <DeathrestAccelerator.description>Perangkat ini terhubung ke orang yang menjalani deathrest dan mempercepat penyelesaiannya. Perangkat ini meningkatkan efek peti deathrest dengan analisis darah yang lebih teliti dan bahan kimia yang lebih kuat. Agar berfungsi, perangkat harus terhubung ke peti deathrest.</DeathrestAccelerator.description>
+  <!-- EN: deathrest casket -->
+  <DeathrestCasket.label>peti deathrest</DeathrestCasket.label>
+  <!-- EN: An enclosed med-casket that accelerates the process of deathrest. It can connect to other devices which confer additional bonuses on the deathrester. The number of devices that can connect depends on the person's deathrest capacity, which can be seen by selecting them.\n\nOnly those with the deathrest gene can use the deathrest casket. -->
+  <DeathrestCasket.description>Peti medis tertutup yang mempercepat proses deathrest. Peti ini dapat terhubung ke perangkat lain yang memberi bonus tambahan kepada orang yang menjalani deathrest. Jumlah perangkat yang dapat dihubungkan bergantung pada kapasitas deathrest orang tersebut, yang dapat dilihat dengan memilihnya.\n\nHanya mereka yang memiliki gen deathrest yang dapat menggunakan peti deathrest.</DeathrestCasket.description>
+  <!-- EN: glucosoid pump -->
+  <GlucosoidPump.label>pompa glukosoid</GlucosoidPump.label>
+  <!-- EN: This device allows a deathrester to move faster after deathrest is complete. It pumps the body with extra muscle-signaling factors while cleaning waste products from muscle tissue. The effect lasts until the individual deathrests again. It must be connected to a deathrest casket to function.\n\nThis building must consume hemogen to function. -->
+  <GlucosoidPump.description>Perangkat ini membuat orang yang menjalani deathrest bergerak lebih cepat setelah deathrest selesai. Pompa ini mengalirkan faktor pensinyalan otot tambahan ke tubuh sambil membersihkan sisa metabolisme dari jaringan otot. Efeknya bertahan hingga orang tersebut menjalani deathrest lagi. Agar berfungsi, perangkat harus terhubung ke peti deathrest.\n\nGedung ini membutuhkan hemogen untuk berfungsi.</GlucosoidPump.description>
+  <GlucosoidPump.comps.CompRefuelable.fuelLabel>hemogen</GlucosoidPump.comps.CompRefuelable.fuelLabel>
+  <!-- EN: hemogen amplifier -->
+  <HemogenAmplifier.label>penguat hemogen</HemogenAmplifier.label>
+  <!-- EN: This device leaves a deathrester in a hemogen-amplified state so they gain more hemogen from any hemogen source. Using a gland probe and blood analyzer, it links with a deathresting person, stimulating hemogen glands into a more active state. It must be connected to a deathrest casket to function.\n\nThis building needs to consume hemogen to function. -->
+  <HemogenAmplifier.description>Perangkat ini membuat orang yang menjalani deathrest berada dalam kondisi hemogen meningkat, sehingga memperoleh lebih banyak hemogen dari sumber apa pun. Dengan menggunakan probe kelenjar dan penganalisis darah, perangkat ini terhubung dengan orang yang menjalani deathrest dan merangsang kelenjar hemogen agar lebih aktif. Agar berfungsi, perangkat harus terhubung ke peti deathrest.\n\nGedung ini membutuhkan hemogen untuk berfungsi.</HemogenAmplifier.description>
+  <HemogenAmplifier.comps.CompRefuelable.fuelLabel>hemogen</HemogenAmplifier.comps.CompRefuelable.fuelLabel>
+  <!-- EN: This blood-refining pump increases the amount of hemogen a deathresting person can store in their body. It must be connected to a deathrest casket to function.\n\nThis building needs to consume hemogen to function. -->
+  <Hemopump.description>Pompa pemurni darah ini meningkatkan jumlah hemogen yang dapat disimpan dalam tubuh orang yang menjalani deathrest. Agar berfungsi, perangkat harus terhubung ke peti deathrest.\n\nGedung ini membutuhkan hemogen untuk berfungsi.</Hemopump.description>
+  <Hemopump.comps.CompRefuelable.fuelLabel>hemogen</Hemopump.comps.CompRefuelable.fuelLabel>
+  <!-- EN: psychofluid pump -->
+  <PsychofluidPump.label>pompa psikofluida</PsychofluidPump.label>
+  <!-- EN: This device enhances the psychic sensitivity of a deathresting person by rhythmically stimulating neural tissues. It must be connected to a deathrest casket to function.\n\nThis building needs to consume hemogen to function. -->
+  <PsychofluidPump.description>Perangkat ini meningkatkan kepekaan psikis orang yang menjalani deathrest dengan merangsang jaringan saraf secara berirama. Agar berfungsi, perangkat harus terhubung ke peti deathrest.\n\nGedung ini membutuhkan hemogen untuk berfungsi.</PsychofluidPump.description>
+  <PsychofluidPump.comps.CompRefuelable.fuelLabel>hemogen</PsychofluidPump.comps.CompRefuelable.fuelLabel>
+  <Hemopump.label>pompa hemo</Hemopump.label>
+</LanguageData>

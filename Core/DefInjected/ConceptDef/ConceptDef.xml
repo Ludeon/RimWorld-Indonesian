@@ -1,0 +1,140 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <CameraDolly.helpText>Gerakkan kamera dengan cara klik dan drag TOMBOL tikus 3 (tombol tengah) atau dengan tombol {Key:MapDolly_Up}-{Key:MapDolly_Left}-{Key:MapDolly_Down}-{Key:MapDolly_Right}.</CameraDolly.helpText>
+  <CameraDolly.helpTextController>Gerakkan kamera dengan menggunakan D-pad.</CameraDolly.helpTextController>
+  <CameraDolly.label>Doli kamera</CameraDolly.label>
+  <ReformCaravan.helpText>Anda bisa mengarahkan karavan anda dengan menambahkan titik-titik tujuan melalui fitur ini di tab dunia. </ReformCaravan.helpText>
+  <ReformCaravan.label>Arahkan Karavan</ReformCaravan.label>
+  <Rescuing.helpTextController>Untuk menyelamatkan orang yang terluka, pilih kolonis yang sehat lalu tekan tombol pemicu kiri pada kolonis yang terluka.\n\nJika Anda menyelamatkan non-kolonis, mereka belum tentu bergabung dengan koloni Anda. Mereka mungkin pergi begitu saja setelah penyembuhan. Jika Anda ingin menjamin mereka bergabung, tangkap dan rekrut mereka.</Rescuing.helpTextController>
+  <WorldCameraMovement.helpText>Zoom dengan RODA MOUSE atau tombol {Key:MapZoom_In} dan {Key:MapZoom_Out}.\n\nGeser dengan tombol {Key:MapDolly_Up}-{Key:MapDolly_Left}-{Key:MapDolly_Down}-{Key:MapDolly_Right}, atau dengan menahan dan menyeret tombol RODA MOUSE.</WorldCameraMovement.helpText>
+  <WorldCameraMovement.helpTextController>Perbesar/perkecil dengan {Key:MapZoom_In} dan {Key:MapZoom_Out}.\n\nGeser peta dengan tombol arah atau menggunakan layar sentuh.</WorldCameraMovement.helpTextController>
+  <WorldCameraMovement.label>Pergerakan kamera dunia</WorldCameraMovement.label>
+  <ArrestingCreatesEnemies.helpText>Peringatan: Orang yang Anda coba tangkap mungkin tidak akan pergi dengan diam.\n\nJika Anda menangkap bukan kolonis atau kolonis dari faksi lain, seluruh faksi mereka mungkin menjadi musuh Anda.\n\nPenangkapan ini memiliki peluang {0} untuk berhasil, berdasarkan keterampilan sosial penangkap.</ArrestingCreatesEnemies.helpText>
+  <ArrestingCreatesEnemies.label>Penangkapan memperburuk hubungan faksi</ArrestingCreatesEnemies.label>
+  <MaxNumberOfPlayerSettlements.helpText>Peringatan: RimWorld dirancang untuk dimainkan dengan satu koloni pemain dalam satu waktu. Meskipun mungkin untuk memiliki lebih banyak koloni, hal ini mungkin akan menyebabkan penurunan kinerja dan ketidakseimbangan gameplay. Kami menyarankan, setidaknya pada awalnya, Anda memainkan game dengan maksimal satu koloni.</MaxNumberOfPlayerSettlements.helpText>
+  <MaxNumberOfPlayerSettlements.label>Jumlah maksimum koloni pemain</MaxNumberOfPlayerSettlements.label>
+  <SteamDeckControlsGame.helpText>Tekan X untuk membuka menu arsitek dan {Key:TogglePause} untuk jeda dan melanjutkan game. Gunakan trigger untuk klik primer dan sekunder. Perbesar dan perkecil serta gulir melalui daftar dengan {Key:MapZoom_In} dan {Key:MapZoom_Out}. Tekan dan tahan tombol back L5 untuk menggerakkan kamera dengan layar sentuh dan mensimulasikan klik sekunder.</SteamDeckControlsGame.helpText>
+  <SteamDeckControlsGame.label>Kontrol Steam Deck</SteamDeckControlsGame.label>
+  <SteamDeckControlsMainMenu.helpText>Gunakan trackpad untuk memindahkan kursor dan tombol trigger kanan untuk klik. Tekan {Key:Accept} untuk menerima dan {Key:Cancel} untuk kembali.</SteamDeckControlsMainMenu.helpText>
+  <SteamDeckControlsMainMenu.label>Kontrol Steam Deck</SteamDeckControlsMainMenu.label>
+  <SwitchFlickingDesignation.helpText>Catatan: Ini hanya berarti bahwa penjajah harus menekan tombolnya.\n\nTidak ada yang akan terjadi sampai penjajah datang dan menekan tombol dengan tangan.</SwitchFlickingDesignation.helpText>
+  <SwitchFlickingDesignation.label>Menekan Tombol Hanya Menyuruh</SwitchFlickingDesignation.label>
+  <TradeGoodsMustBeNearBeacon.helpText>Untuk mengirimkan barang atau perak ke pedagang orbital, Anda harus membangun sebuah SUAR PERDAGANGAN ORBITAL dan meletakkan barang-barang Anda didekatnya.</TradeGoodsMustBeNearBeacon.helpText>
+  <TradeGoodsMustBeNearBeacon.label>Perdagangkan Barang dan Suar Perdagangan</TradeGoodsMustBeNearBeacon.label>
+  <TradingRequiresPermit.helpText>Perdagangan di sini memerlukan gelar {0}.\n\nPastikan setiap karavan perdagangan yang Anda kirim memiliki seseorang dengan gelar {0} atau lebih tinggi.</TradingRequiresPermit.helpText>
+  <TradingRequiresPermit.label>Persyaratan izin perdagangan</TradingRequiresPermit.label>
+  <Alerts.helpText>Peringatan di tepi kanan layar memberi tahu Anda tentang masalah yang harus diperhatikan.\n\nSelalu perhatikan peringatan tersebut.</Alerts.helpText>
+  <Alerts.label>Peringatan</Alerts.label>
+  <AllowedAreas.helpText>Para kolonis dan hewan koloni bisa ditugaskan ke AREA YANG DIIZINKAN. Ini melarang mereka untuk pergi ke tujuan di luar area yang diizinkan.\n\nIni bisa digunakan, misalnya, untuk melarang kolonis pergi ke luar.\n\nAnda bisa membuat beberapa area yang diizinkan dan menugaskannya ke kolonis dan hewan yang berbeda.\n\nBuat, hapus, dan tugaskan area yang diizinkan di tab BATAS.\n\nGambar area yang diizinkan di peta menggunakan penanda PERLUAS AREA YANG DIIZINKAN dan HAPUS AREA YANG DIIZINKAN di tab Arsitek.</AllowedAreas.helpText>
+  <AllowedAreas.label>Area yang diizinkan</AllowedAreas.label>
+  <AnimalTaming.helpText>Anda bisa menugaskan kolonis untuk menjinakkan hewan liar dengan penanda JINAKKAN.\n\nKolonis akan menawarkan makanan kepada hewan dan mencoba menjinakkannya.\n\nHati-hati: Beberapa hewan bisa merespons dengan kekerasan jika upaya penjinakan gagal.</AnimalTaming.helpText>
+  <AnimalTaming.label>Jinakkan Hewan</AnimalTaming.label>
+  <AnimalTraining.helpText>Anda bisa menugaskan hewan jinak untuk dilatih dalam keterampilan tertentu di tab LATIHAN-nya.\n\nHewan tidak bisa dilatih secara terus-menerus; mereka membutuhkan waktu jeda antara sesi pelatihan.</AnimalTraining.helpText>
+  <AnimalTraining.label>Melatih Peliharaan</AnimalTraining.label>
+  <CameraZoom.helpText>Perbesar dan perkecil dengan RODA MOUSE atau tombol {Key:MapZoom_In} dan {Key:MapZoom_Out}.</CameraZoom.helpText>
+  <CameraZoom.helpTextController>Perbesar dan perkecil dengan {Key:MapZoom_In} dan {Key:MapZoom_Out}.</CameraZoom.helpTextController>
+  <CameraZoom.label>Perbesar/perkecil Kamera</CameraZoom.label>
+  <ClickingMessages.helpText>Anda bisa klik notifikasi di kiri atas layar untuk langsung memusatkan kamera pada subjek yang berhubungan dengan notifikasinya.</ClickingMessages.helpText>
+  <ClickingMessages.label>Klik Notifikasi</ClickingMessages.label>
+  <CoverAndShooting.helpText>Hal terpenting yang harus dilakukan dalam pertarungan jarak jauh adalah menggunakan perlindungan.\n\nPerlindungan hanya berfungsi jika koloni menyentuhnya, dan perlindungan tersebut berada di antara koloni Anda dan musuh.\n\nAnda bisa menempatkan kolonis di belakang sudut dinding. Mereka akan menyandar keluar untuk menembak.\n\nKebanyakan benda dapat digunakan sebagai perlindungan, tetapi beberapa benda lebih baik daripada yang lain. Bersembunyi di belakang pohon lebih baik daripada tidak ada perlindungan sama sekali, tetapi bersembunyi di belakang karung pasir lebih baik daripada menggunakan pohon.</CoverAndShooting.helpText>
+  <CoverAndShooting.label>Perlindungan dan Penembakan</CoverAndShooting.label>
+  <Deterioration.helpText>Barang-barang yang dibiarkan di luar ruangan akan perlahan-lahan rusak.\n\nJika Anda ingin menyimpan barang-barang dalam jangka panjang, simpanlah di ruangan yang beratap.</Deterioration.helpText>
+  <Deterioration.label>Item Perlahan-lahan Rusak</Deterioration.label>
+  <EquippingWeapons.helpText>Koloni Anda tiba dengan membawa beberapa persenjataan. Lengkapi mereka dengan persenjataan tersebut!\n\nPilih koloni kemudian klik kanan pada senjata yang ingin dipakai.</EquippingWeapons.helpText>
+  <EquippingWeapons.helpTextController>Kolonis Anda tiba dengan beberapa senjata. Pakailah!\n\nPilih setiap kolonis dan tekan tombol trigger kiri pada senjata yang ingin mereka pakai.</EquippingWeapons.helpTextController>
+  <EquippingWeapons.label>Dilengkapi Dengan Senjata</EquippingWeapons.label>
+  <FirePreparation.helpText>Kebakaran bisa dengan mudah membakar habis sebuah koloni. Untuk mengatasinya, Anda harus mempersiapkan diri sebelum kebakaran terjadi.\n\nElemen desain ini dapat membantu mengurangi kerusakan akibat kebakaran:\n\n1. Alih-alih membangun satu bangunan besar, bangun beberapa bangunan terpisah dengan ruang di antaranya.\n\n2. Gunakan bahan yang kurang mudah terbakar. Kayu memang murah dan cepat - tetapi sangat mudah terbakar.\n\n3. Bangun pemutus api untuk menghentikan kebakaran liar mendekati basis Anda. Sebuah strip lantai beton selebar 3 atau 4 sel umumnya akan menghentikan api yang mendekat.</FirePreparation.helpText>
+  <FirePreparation.label>Persiapan Pemadaman</FirePreparation.label>
+  <Forbidding.helpText>Koloni tidak akan berinteraksi dengan item yang ditandai TERLARANG.\n\nItem TERLARANG mempunyai tanda X. Pilih sebuah benda yang dilarang dan gunakan kontrol di bawah untuk memPERBOLEHKANnya.</Forbidding.helpText>
+  <Forbidding.label>Larang dan Perbolehkan</Forbidding.label>
+  <ForbiddingDoors.helpText>Anda bisa LARANG pintu agar penjajah dan hewan jinak tidak dapat melewatinya.\n\nPerhatikan bahwa ini bukan kunci pintu. Pintu selalu terkunci, sehingga musuh tidak bisa lewat dengan mudah. Melarang hanya akan membuat koloni tidak bisa menggunakan pintu itu. Koloni yang "sakit mental" akan tetap menggunakan pintu itu meski dilarang.</ForbiddingDoors.helpText>
+  <ForbiddingDoors.label>Larang Pintu</ForbiddingDoors.label>
+  <FormCaravan.helpText>Anda dapat membentuk kafilah (karavan) untuk mengirim kelompok orang bepergian melintasi planet ini!\n\nDi tab DUNIA pilih basis rumah Anda dan klik tombol "bentuk kafilah".</FormCaravan.helpText>
+  <FormCaravan.label>Bentuk Kafilah</FormCaravan.label>
+  <FriendlyFireSafety.helpText>Friendly fire (tembakan kepada sesama koloni) tidak akan pernah terjadi jika penembak dekat dengan sekutu mereka.\n\nMisalnya, Anda bisa dengan menempatkan koloni yang menggunakan pedang tepat di depan penjajah yang menggunakan pistol. Penembak akan menembak di atas bahu temannya.\n\nIni adalah cara yang baik untuk menggabungkan petarung jarak jauh dan jarak dekat.</FriendlyFireSafety.helpText>
+  <FriendlyFireSafety.label>Tidak Ada "Friendly Fire"</FriendlyFireSafety.label>
+  <GettingMoreTraders.helpText>Lebih banyak karavan pedagang akan datang mengunjungi Anda jika Anda bersekutu dengan lebih banyak faksi.\n\nJika Anda tidak memiliki sekutu, tidak ada karavan yang akan mengunjungi.\n\nAnda juga bisa membayar sekutu untuk mengirim karavan dagang dengan menghubungi mereka melalui konsol komunikasi.</GettingMoreTraders.helpText>
+  <GettingMoreTraders.label>Dapatkan Lebih Banyak Pedagang</GettingMoreTraders.label>
+  <GrowingFood.helpText>Untuk menanam tanaman pangan, tempatkan ZONA PENANAMAN di menu ARSITEK.\n\nZONA PENANAMAN hanya dapat ditempatkan di tanah subur.</GrowingFood.helpText>
+  <GrowingFood.label>Zona Penanaman</GrowingFood.label>
+  <HistoryTab.helpText>Anda bisa melihat catatan kekayaan koloni Anda dari waktu ke waktu di tab SEJARAH di bagian bawah layar</HistoryTab.helpText>
+  <HistoryTab.label>Tab Sejarah</HistoryTab.label>
+  <HomeArea.helpText>AREA RUMAH memberi tahu kolonis area mana yang harus dibersihkan dan di mana memadamkan kebakaran.\n\nTentukan AREA RUMAH dengan kategori Zona di bawah menu Arsitek.</HomeArea.helpText>
+  <HomeArea.label>Area Rumah</HomeArea.label>
+  <HostilityResponse.helpText>Anda bisa mengatur bagaimana para kolonis secara otomatis merespons ancaman seperti hewan pemangsa.\n\nPilih dari mode LARI, SERANG, dan ABAIKAN di menu TUGAS.</HostilityResponse.helpText>
+  <HostilityResponse.label>Respon Terhadap Ancaman</HostilityResponse.label>
+  <InfoCard.helpText>Kartu info menunjukkan statistik terperinci tentang setiap item, orang, atau konstruksi.\n\nPilih orang atau item dan buka kartu info mereka dengan tombol 'i' di panel inspeksi.</InfoCard.helpText>
+  <InfoCard.label>Kartu Info</InfoCard.label>
+  <ManualWorkPriorities.helpText>Salah satu bagian terpenting dari RimWorld adalah memilih pengaturan kerja yang baik untuk kolonis Anda.\n\nPengaturan kerja yang buruk dapat membuat pekerjaan penting tidak selesai dalam waktu yang lama sementara kolonis menghabiskan waktu untuk tugas yang tidak penting.\n\nUntuk memberikan lebih banyak kontrol atas pekerjaan yang dilakukan kolonis, Anda bisa menggunakan mode Prioritas Manual di tab KERJA.\n\nDalam mode ini, setiap kolonis memiliki nomor prioritas untuk setiap jenis pekerjaan. Kolonis akan melakukan pekerjaan prioritas 1 dari kiri ke kanan, kemudian pekerjaan prioritas 2 dari kiri ke kanan, dan seterusnya.\n\nPenggunaan cerdas dari pengaturan ini sangat penting untuk koloni yang besar dan terotomatisasi dengan baik.</ManualWorkPriorities.helpText>
+  <ManualWorkPriorities.label>Pekerjaan Prioritas Manual</ManualWorkPriorities.label>
+  <MedicalOperations.helpText>Untuk menugaskan operasi medis, seperti pengambilan organ atau pemasangan prostetik, buka tab KESEHATAN kolonis, lalu beralih ke sub-tab OPERASI.</MedicalOperations.helpText>
+  <MedicalOperations.label>Operasi Medis</MedicalOperations.label>
+  <Mining.helpText>Anda bisa menentukan tempat untuk menambang dengan membuka menu ARSITEK dan memilih tab PERINTAHKAN.\n\nBeberapa blok yang dapat ditambang menghasilkan BAJA, EMAS, PLASTEEL, dan bahan berguna lainnya.</Mining.helpText>
+  <Mining.label>Menambang</Mining.label>
+  <Outfits.helpText>Kolonis akan secara otomatis mencoba mengenakan pakaian terbaru dan berkualitas tertinggi yang mereka bisa.\n\nAnda tidak perlu secara manual menugaskan setiap potong pakaian kepada kolonis (meskipun Anda bisa, jika Anda mau).\n\nUntuk menugaskan batasan berpakaian kepada kolonis, buka tab TUGAS, gunakan kotak dialog "Kelola pakaian" untuk merancang pakaian baru, lalu tugaskan pakaian tersebut kepada kolonis.</Outfits.helpText>
+  <Outfits.label>Pakaian</Outfits.label>
+  <Pause.helpText>Tekan {Key:TogglePause} untuk menghentikan sementara game serta melanjutkannya kembali.\n\nAnda tetap bisa memberi perintah saat game dijeda.\n\nIngatlah! - jika keadaan menjadi tak terkendali, tekan saja {Key:TogglePause}!</Pause.helpText>
+  <Pause.label>Hentikan Sementara</Pause.label>
+  <ShotAccuracyTooltip.helpText>Anda dapat melihat penghitungan pasti di balik keakuratan tembakan apa pun.\n\nUntuk melakukannya, pilih penembak, lalu arahkan mouse ke target. Tooltip akan menunjukkan peluang untuk melakukan pukulan, dan rincian kontribusi berbagai pengganda peluang untuk melakukan pukulan.</ShotAccuracyTooltip.helpText>
+  <ShotAccuracyTooltip.label>Keterangan alat akurasi tembakan</ShotAccuracyTooltip.label>
+  <SpoilageAndFreezers.helpText>Sebagian makanan akan basi dalam waktu yang relatif singkat.\n\nUntuk mencegah hal ini, Anda bisa membuat Walk-in Freezer.\n\nUntuk membuatnya, buatlah ruangan yang tertutup, kemudian letakkan satu atau dua pendingin di dinding. Setel pendingin ke suhu target negatif.\n\nMakanan beku tidak akan rusak.</SpoilageAndFreezers.helpText>
+  <SpoilageAndFreezers.label>Pembusukan dan Freezer</SpoilageAndFreezers.label>
+  <Stockpiles.helpText>Koloni Anda membutuhkan tempat untuk menyimpan item. Tentukan sebuah tempat untuk mereka menyimpan item.\n\n Anda bisa membuat ZONA PENYIMPANAN di menu ARSITEK di kiri bawah.</Stockpiles.helpText>
+  <Stockpiles.label>Tempat Penyimpanan</Stockpiles.label>
+  <StorageTab.helpText>Anda bisa mengatur stok dan bangunan penyimpanan dengan memilihnya dan membuka TAB PENYIMPANAN di atas panel inspektur kiri bawah.\n\nDi tab penyimpanan stok, Anda bisa memperluas kategori untuk mengizinkan atau melarang item tertentu. Klik segitiga di sebelah kiri nama kategori.\n\nAnda bisa mengubah PRIORITAS penyimpanan. Kolonis akan mengisi penyimpanan dengan prioritas lebih tinggi terlebih dahulu, dan memindahkan item dari prioritas lebih rendah ke prioritas lebih tinggi.</StorageTab.helpText>
+  <StorageTab.label>Tab Penyimpanan</StorageTab.label>
+  <TileInspector.helpText>Anda dapat memeriksa detail sebuah petak dengan menahan {Key:ShowCellInspector}. Ini menampilkan isi petak, informasi ruangan, informasi keindahan, dan lainnya.</TileInspector.helpText>
+  <TileInspector.label>Pemeriksa petak</TileInspector.label>
+  <TimeAssignments.helpText>Anda bisa mengatur waktu kegiatan yang dilakukan kolonis menggunakan tab BATAS.</TimeAssignments.helpText>
+  <TimeAssignments.label>Waktu Kegiatan</TimeAssignments.label>
+  <TimeControls.helpText>Anda bisa mempercepat waktu.\n\nCobalah mengontrol waktu Anda dengan key {Key:TimeSpeed_Normal}, {Key:TimeSpeed_Fast}, dan {Key:TimeSpeed_Superfast}, atau dengan kontrol waktu di kanan bawah.</TimeControls.helpText>
+  <TimeControls.helpTextController>Anda dapat mempercepat waktu.\n\nCoba kendalikan waktu dengan {Key:TimeSpeed_Faster} dan {Key:TimeSpeed_Slower}, atau dengan kontrol waktu di kanan bawah.</TimeControls.helpTextController>
+  <TimeControls.label>Kontrol Waktu</TimeControls.label>
+  <WorkTab.helpText>Anda bisa mengatur perkerjaan masing-masing koloni di tab PEKERJAAN di kiri bawah layar.\n\nMereka akan selalu melakukan pekerjaan dengan prioritas tertinggi yang dapat mereka temukan.\n\nJika mereka tidak ditetapkan dengan jenis pekerjaan tertentu, atau jika mereka sibuk dengan tugas-tugas dengan prioritas lebih tinggi, maka pekerjaan itu tidak akan pernah selesai.</WorkTab.helpText>
+  <WorkTab.label>Mengatur Pekerjaan</WorkTab.label>
+  <AnimalsDontAttackDoors.helpText>Hewan pemburu umumnya tidak akan menyerang pintu atau jungur yang tidak aktif.\n\nAnda dapat menghindari mereka dengan masuk ke dalam ruangan dan bersembunyi di balik tembok.\n\nMeskipun demikian, mereka tetap akan menunggu Anda.</AnimalsDontAttackDoors.helpText>
+  <AnimalsDontAttackDoors.label>Hewan Tidak Akan Menerobos Pintu</AnimalsDontAttackDoors.label>
+  <BillsTab.helpText>Untuk membuat koloni bekerja di meja produsen, pilih meja produsen dan buka TAB TAGIHAN. Di sini, Anda dapat menentukan makanan apa yang harus dimasak, benda apa yang harus dibuat, dan makhluk apa yang harus disembelih.</BillsTab.helpText>
+  <BillsTab.label>Tab Tagihan</BillsTab.label>
+  <Books.helpText>Kolonis membaca buku untuk rekreasi, memperoleh keterampilan, membuka penelitian, dan banyak lagi. Anda dapat melihat efek buku tertentu dengan memilihnya dan membuka tab 'Detail'.\n\nUntuk memilih apa yang akan dibaca kolonis, buka tab TUGASKAN dan atur KEBIJAKAN MEMBACA.\n\nSimpan buku di rak buku untuk secara pasif meningkatkan pekerjaan intelektual dan membaca yang dilakukan di sekitarnya, serta meningkatkan keindahan rak buku. Rak buku secara pasif meningkatkan kecepatan penelitian, XP yang diperoleh dari membaca, dan rekreasi yang diperoleh dari membaca di ruangan yang sama.</Books.helpText>
+  <Books.label>buku</Books.label>
+  <BuildOrbitalTradeBeacon.helpText>Untuk mengirimkan barang/item atau perak ke pedagang orbital, Anda harus membangun sebuah SUAR PERDAGANGAN ORBITAL dan menempatkan stok barang di dekatnya.</BuildOrbitalTradeBeacon.helpText>
+  <BuildOrbitalTradeBeacon.label>Bangun Suar Perdagangan Orbital</BuildOrbitalTradeBeacon.label>
+  <Capturing.helpText>Saat musuh sudah jatuh namun belum mati, Anda bisa TANGKAP mereka.\n\n Untuk menangkap musuh, pilih satu koloni, kemudian klik kanan pada musuh yang sudah jatuh dan tak berdaya, dan pilih TANGKAP.\n\n Anda akan butuh kasur yang sudah bertandakan 'untuk tahanan'.</Capturing.helpText>
+  <Capturing.helpTextController>Saat musuh tumbang di tanah tetapi belum mati, Anda dapat MENANGKAP mereka.\n\nUntuk menangkap, pilih kolonis, tekan tombol trigger kiri pada musuh yang tidak berdaya, lalu pilih Tangkap.\n\nAnda memerlukan tempat tidur tambahan yang ditandai untuk tahanan.</Capturing.helpTextController>
+  <Capturing.label>Tangkap</Capturing.label>
+  <DoorOpenSpeed.helpText>Pintu terbuka dengan kecepatan berbeda-beda, bergantung pada bahan pembuatnya.\n\nPeringatan: Pintu batu terbuka sangat lambat. Siapapun yang melewatinya akan diperlambat secara signifikan.</DoorOpenSpeed.helpText>
+  <DoorOpenSpeed.label>Kecepatan Membuka Pintu</DoorOpenSpeed.label>
+  <Drafting.helpText>Untuk mengontrol koloni secara langsung dalam perperangan, buat draf mereka dengan memilihnya dan tekan tombol Draf.\n\nKoloni yang direkrut hanya akan melakukan apa saja yang Anda perintahkan dan hanya dapat melakukan tindakan tempur.\n\nMereka yang dilengkapi senjata akan menggunakannya jika memungkinkan.\n\nJangan biarkan koloni direkrut selamanya - mereka akan kelaparan dan menjadi tidak bahagia.</Drafting.helpText>
+  <Drafting.label>Draf Untuk Pertempuran</Drafting.label>
+  <DrugAddiction.helpText>Anda bisa memeriksa keinginan koloni Anda untuk menggunakan narkoba di tab KEBUTUHAN NARKOBA.\n\nSelama tingkat kebutuhan mereka berubah menjadi keadaan 'penarikan' yang dapat menimbulkan berbagai efek samping negatif.\n\nNamun, setelah cukup lama jauh dari narkoba, candu mereka akan narkoba akan berakhir dan kebutuhan narkoba akan hilang.</DrugAddiction.helpText>
+  <DrugAddiction.label>Kebutuhan Narkoba</DrugAddiction.label>
+  <DrugBurning.helpText>Obat-obatan bisa bermanfaat, namun juga bisa menyebabkan kecanduan yang berbahaya.\n\nJika Anda ingin menghindari narkoba di koloni Anda, Anda punya pilihan untuk memusnahkannya di api unggun.</DrugBurning.helpText>
+  <DrugBurning.label>Pemusnahan Narkoba</DrugBurning.label>
+  <DrugPolicies.helpText>Anda dapat menugaskan koloni untuk meminum obat tertentu pada jadwal tertentu. Misalnya, Anda dapat meminta mereka untuk meminum obat pencegah infeksi secara teratur, atau minum bir setiap hari agar tetap bahagia.\n\nBuka tab TETAPKAN dan tekan tombol "Kelola Kebijakan Obat-obatan". Buat kebijakan obat baru. Kemudian, Anda dapat menetapkan kebijakan ini kepada koloni.\n\nPenjajah masih dapat menggunakan narkoba yang tidak termasuk dalam kebijakan mereka. Anda bisa memberi tahu mereka apa yang harus dilakukan, tapi mereka punya hawa nafsu sendiri!</DrugPolicies.helpText>
+  <DrugPolicies.label>Kebijakan Narkoba</DrugPolicies.label>
+  <GroupGotoHereDragging.helpText>Klik kanan dan seret agar pejuang siaga Anda membentuk barisan.\n\nSebar posisi - target yang mengelompok mudah dikenai tembakan!</GroupGotoHereDragging.helpText>
+  <GroupGotoHereDragging.helpTextController>Tahan tombol trigger kiri dan seret agar pejuang siaga Anda membentuk barisan.\n\nSebar posisi - target yang mengelompok mudah dikenai tembakan!</GroupGotoHereDragging.helpTextController>
+  <GroupGotoHereDragging.label>Memposisikan pejuang</GroupGotoHereDragging.label>
+  <InteractingWithTraders.helpText>Anda bisa berbicara dengan orang yang mempunyai simbol tanda tanya ('?') di atas kepalanya.\n\n Pilih satu koloni dan klik kanan pada karakter yang mempunyai tanda tanya ('?') di atas kepalanya</InteractingWithTraders.helpText>
+  <InteractingWithTraders.helpTextController>Anda dapat berbicara dengan orang yang memiliki tanda tanya (?) di atas kepala mereka.\n\nPilih kolonis dan tekan tombol trigger kiri pada karakter dengan tanda tanya (?) di atas kepala mereka.</InteractingWithTraders.helpTextController>
+  <InteractingWithTraders.label>Interaksi Dengan Para Pedagang</InteractingWithTraders.label>
+  <OpeningComms.helpText>Untuk berkomunikasi dengan konsol komunikasi, pilih satu koloni dan klik kanan pada konsol komunikasi.</OpeningComms.helpText>
+  <OpeningComms.helpTextController>Untuk berkomunikasi, pilih kolonis dan tekan tombol trigger kiri pada konsol komunikasi.</OpeningComms.helpTextController>
+  <OpeningComms.label>Menggunakan Konsol Komunikasi</OpeningComms.label>
+  <PrisonerTab.helpText>Lihat tab 'Tahanan' tahanan untuk mengatur bagaimana cara mereka diperlakukan.\n\nAnda bisa mengatur apakah mereka akan direkrut/diperbudak, diabaikan, atau dieksekusi, apakah mereka akan makan, dan jenis perawatan medis apa yang mereka dapatkan.\n\nKoloni yang bekerja sebagai sipir akan berinteraksi dengan para tahanan.</PrisonerTab.helpText>
+  <PrisonerTab.label>Tab Tahanan</PrisonerTab.label>
+  <QueueOrders.helpText>Saat memberikan perintah kepada pion, Anda dapat mengantri beberapa perintah dengan menahan "shift". Hal ini juga berlaku ketika memberikan pekerjaan kepada pion yang belum direkrut.</QueueOrders.helpText>
+  <QueueOrders.helpTextController>Saat memberi perintah kepada pawn, Anda dapat mengantrekan beberapa perintah dengan menahan {Key:QueueOrder}. Ini juga berlaku saat memberi pekerjaan kepada pawn yang tidak siaga.</QueueOrders.helpTextController>
+  <QueueOrders.label>Urutan Perintah</QueueOrders.label>
+  <Rescuing.helpText>Untuk menyelamatkan orang yang jatuh dan terluka, pilih koloni yang sehat dan klik kanan pada orang yang terluka tersebut.\n\nJika Anda menyelamatkan orang asing (yang bukan koloni Anda) belum tentu mereka mau bergabung bersama Anda. Mungkin mereka pergi begitu saja setelah sembuh. jika Anda ingin menjamin mereka bergabung, tangkap dan perbudak mereka.</Rescuing.helpText>
+  <Rescuing.label>Selamatkan</Rescuing.label>
+  <SetGrowingZonePlant.helpText>Anda bisa mengatur tanaman yang ingin ditanam di suatu zona penanaman. Anda juga bisa menanam pohon! Cukup pilih zona penanaman, buka tab penanaman, dan pilih tombol "tanaman".</SetGrowingZonePlant.helpText>
+  <SetGrowingZonePlant.label>Atur Tanaman Yang Ingin Ditanam</SetGrowingZonePlant.label>
+  <Shelves.helpText>Rak menyimpan tiga kali lebih banyak daripada tanah kosong. Barang di rak juga tidak akan pernah rusak dan tidak memengaruhi keindahan sekitarnya.\n\nAnda dapat menautkan rak menjadi beberapa kelompok dan mengonfigurasinya sebagai satu kesatuan. Pertama, pilih dua rak atau lebih, lalu klik 'Tautkan pengaturan penyimpanan'.</Shelves.helpText>
+  <Shelves.label>Rak</Shelves.label>
+  <ShieldBelts.helpText>Sabuk perisai menghentikan serangan jarak jauh masuk atau keluar. Mereka tidak berpengaruh pada serangan jarak dekat.\n\nUntuk melawan sabuk perisai, konsentrasikan banyak tembakan pada target, atau bertarung satu lawan satu.</ShieldBelts.helpText>
+  <ShieldBelts.label>Sabuk Perisai</ShieldBelts.label>
+  <TVForSickPeople.helpText>Orang sakit bisa menonton TV sambil berbaring di atas kasur mereka.</TVForSickPeople.helpText>
+  <TVForSickPeople.label>TV Untuk Orang Sakit</TVForSickPeople.label>
+</LanguageData>

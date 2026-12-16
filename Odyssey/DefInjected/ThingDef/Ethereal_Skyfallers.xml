@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: ancient drop pod (incoming) -->
+  <DropPodIncomingAncient.label>drop pod kuno (masuk)</DropPodIncomingAncient.label>
+  <!-- EN: mechanoid drop pod (incoming) -->
+  <DropPodIncomingMechanoidSoft.label>drop pod mekanoid (masuk)</DropPodIncomingMechanoidSoft.label>
+  <!-- EN: ancient drop pod (leaving) -->
+  <DropPodLeavingAncient.label>drop pod kuno (pergi)</DropPodLeavingAncient.label>
+  <!-- EN: mechanoid drop pod (leaving) -->
+  <DropPodLeavingMechanoid.label>drop pod mekanoid (pergi)</DropPodLeavingMechanoid.label>
+  <!-- EN: lava rock (incoming) -->
+  <LavaRockIncoming.label>batu lava (masuk)</LavaRockIncoming.label>
+  <!-- EN: passenger shuttle (incoming) -->
+  <PassengerShuttleIncoming.label>antar-jemput penumpang (masuk)</PassengerShuttleIncoming.label>
+  <!-- EN: passenger shuttle (leaving) -->
+  <PassengerShuttleLeaving.label>antar-jemput penumpang (berangkat)</PassengerShuttleLeaving.label>
+</LanguageData>

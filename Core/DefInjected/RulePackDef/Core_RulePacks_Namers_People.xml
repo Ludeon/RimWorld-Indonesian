@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NamerPersonCorunan.rulePack.rulesStrings>
+    <li>r_name(p=2)-&gt;[WordTribal] [WordTribal]</li>
+    <li>r_name-&gt;[WordTribal] '[AnimalBadass]' [WordTribal]</li>
+    <li>r_name-&gt;[Color] [WordTribal]</li>
+    <li>r_name-&gt;[WordTribal] [Animal]</li>
+    <li>r_name-&gt;[Animal] [WordTribal]</li>
+    <li>r_name-&gt;[Color] [Animal]</li>
+  </NamerPersonCorunan.rulePack.rulesStrings>
+  <EmpireNameUtility.rulePack.rulesStrings>
+    <li>WordImperial(p=4)-&gt;[SylB][SylB]</li>
+    <li>WordImperial(p=2)-&gt;[SylB][SylB][SylB]</li>
+    <li>WordImperial(p=0.2)-&gt;[SylB][SylB][SylB][SylB]</li>
+  </EmpireNameUtility.rulePack.rulesStrings>
+</LanguageData>

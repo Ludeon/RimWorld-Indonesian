@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: mech birther -->
+  <MechAssembler.label>pembuat mek</MechAssembler.label>
+  <!-- EN: An automated fast-acting mechanoid gestator. It periodically births and deploys fresh mechanoids. -->
+  <MechAssembler.description>Gestator mekanoid otomatis yang bekerja cepat. Secara berkala melahirkan dan mengerahkan mekanoid baru.</MechAssembler.description>
+  <!-- EN: mech capsule -->
+  <MechCapsule.label>kapsul mek</MechCapsule.label>
+  <!-- EN: A mechanoid storage and deployment capsule. It can contain a number of mechanoids, ready to emerge and fight upon being awakened. -->
+  <MechCapsule.description>Kapsul penyimpanan dan penempatan mekanoid. Kapsul ini dapat memuat sejumlah mekanoid, siap muncul dan bertarung setelah dibangunkan.</MechCapsule.description>
+  <!-- EN: mech drop beacon -->
+  <MechDropBeacon.label>beacon turun mek</MechDropBeacon.label>
+  <!-- EN: A mechanoid reinforcement drop beacon. When activated, it calls in a group of mechs to land in drop pods nearby. -->
+  <MechDropBeacon.description>Beacon penurunan bala bantuan mekanoid. Saat diaktifkan, beacon ini memanggil sekelompok mek untuk mendarat dalam kapsul penurunan di dekatnya.</MechDropBeacon.description>
+</LanguageData>

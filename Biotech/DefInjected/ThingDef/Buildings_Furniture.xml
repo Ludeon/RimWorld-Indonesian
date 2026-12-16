@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: baby decoration -->
+  <BabyDecoration.label>hiasan bayi</BabyDecoration.label>
+  <!-- EN: A decoration for babies. Baby decorations increase the rate at which babies fill their play need when an adult plays with them. Place these around your child play areas. -->
+  <BabyDecoration.description>Hiasan untuk bayi. Hiasan bayi mempercepat pemenuhan kebutuhan bermain saat orang dewasa bermain dengan bayi. Letakkan hiasan ini di sekitar area bermain anak.</BabyDecoration.description>
+  <!-- EN: baby sleeping spot -->
+  <BabySleepingSpot.label>tempat bayi tidur</BabySleepingSpot.label>
+  <!-- EN: Designates a spot on the ground where people should leave a baby. Not comfortable. -->
+  <BabySleepingSpot.description>Menandai tempat di lantai untuk meletakkan bayi. Tidak nyaman.</BabySleepingSpot.description>
+  <!-- EN: blackboard -->
+  <Blackboard.label>papan tulis</Blackboard.label>
+  <!-- EN: A flat stone-like surface for writing on with chalk. Placed near a lesson desk, blackboards increase childrens' learning rate during lessons. Up to three blackboards can be used at a time. -->
+  <Blackboard.description>Permukaan datar seperti batu untuk menulis dengan kapur. Jika diletakkan dekat meja pelajaran, papan tulis mempercepat proses belajar anak. Maksimal tiga papan tulis dapat digunakan sekaligus.</Blackboard.description>
+  <Blackboard.comps.CompInspectStringBlackboard.inspectString>Kecepatan belajar</Blackboard.comps.CompInspectStringBlackboard.inspectString>
+  <!-- EN: crib -->
+  <Crib.label>ranjang bayi</Crib.label>
+  <!-- EN: A cozy bed with safe latticed sides, perfect for a sleepy baby. A high quality crib will make a baby happy. Multiple cribs can be placed in a bedroom without turning it into a barracks. -->
+  <Crib.description>Ranjang nyaman dengan pagar kisi yang aman, sempurna untuk bayi yang mengantuk. Ranjang bayi berkualitas tinggi akan membuat bayi bahagia. Beberapa ranjang bayi dapat ditempatkan di kamar tidur tanpa menjadikannya barak.</Crib.description>
+  <!-- EN: school desk -->
+  <SchoolDesk.label>meja sekolah</SchoolDesk.label>
+  <!-- EN: A desk where adults can teach lessons to children. -->
+  <SchoolDesk.description>Meja tempat orang dewasa mengajari anak-anak.</SchoolDesk.description>
+  <SchoolDesk.comps.CompStatEntrySchoolDesk.reportText>Pengali kecepatan belajar anak saat mengikuti pelajaran dengan bantuan meja ini.</SchoolDesk.comps.CompStatEntrySchoolDesk.reportText>
+  <SchoolDesk.comps.CompStatEntrySchoolDesk.statLabel>bonus kecepatan belajar</SchoolDesk.comps.CompStatEntrySchoolDesk.statLabel>
+  <SchoolDesk.comps.CompInspectStringSchooldesk.inspectString>bonus kecepatan belajar</SchoolDesk.comps.CompInspectStringSchooldesk.inspectString>
+  <!-- EN: toy box -->
+  <ToyBox.label>kotak mainan</ToyBox.label>
+  <!-- EN: A toy box containing many small toys. Toy boxes can be used to play with babies, satisfying their need for play. -->
+  <ToyBox.description>Kotak berisi banyak mainan kecil. Bayi dapat bermain dengan mainan di dalamnya untuk memenuhi kebutuhan bermain.</ToyBox.description>
+</LanguageData>

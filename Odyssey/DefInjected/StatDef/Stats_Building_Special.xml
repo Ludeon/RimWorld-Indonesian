@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: gravship range -->
+  <GravshipRange.label>rentang gravitasi</GravshipRange.label>
+  <!-- EN: The maximum distance this gravship can travel with its connected substructure. -->
+  <GravshipRange.description>Jarak maksimum yang dapat ditempuh oleh gravitasi ini dengan substrukturnya yang terhubung.</GravshipRange.description>
+  <!-- EN: substructure support -->
+  <SubstructureSupport.label>dukungan substruktur</SubstructureSupport.label>
+  <!-- EN: The maximum amount of substructure supported by this gravship. -->
+  <SubstructureSupport.description>Jumlah maksimum substruktur yang didukung oleh gravitasi ini.</SubstructureSupport.description>
+</LanguageData>

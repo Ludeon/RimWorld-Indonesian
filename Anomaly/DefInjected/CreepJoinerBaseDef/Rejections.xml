@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: aggressive -->
+  <AggressiveRejection.label>agresif</AggressiveRejection.label>
+  <!-- EN: Upon being rejected, {PAWN_nameDef} flew into a murderous rage and began to attack! -->
+  <AggressiveRejection.letterDesc>Ketika ditolak, {PAWN_nameDef} mengamuk membunuh dan mulai menyerang!</AggressiveRejection.letterDesc>
+  <!-- EN: {PAWN_nameDef} hostile -->
+  <AggressiveRejection.letterLabel>{PAWN_nameDef} bermusuhan</AggressiveRejection.letterLabel>
+  <!-- EN: departure -->
+  <Departure.label>kepergian</Departure.label>
+  <!-- EN: {PAWN_nameDef} is disappointed by the way that you have treated {PAWN_objective}. {PAWN_pronoun} has decided to leave. -->
+  <Departure.letterDesc>{PAWN_nameDef} kecewa dengan cara Anda memperlakukan {PAWN_objective}. {PAWN_pronoun} telah memutuskan untuk pergi.</Departure.letterDesc>
+  <!-- EN: {PAWN_nameDef} departure -->
+  <Departure.letterLabel>kepergian {PAWN_nameDef}</Departure.letterLabel>
+</LanguageData>

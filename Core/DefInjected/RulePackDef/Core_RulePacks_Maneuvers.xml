@@ -1,0 +1,222 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Maneuver_Slash.rulePack.rulesStrings>
+    <li>damaged_inf(p=4)-&gt;memotong</li>
+    <li>damaged_inf-&gt;memotong</li>
+    <li>damaged_inf-&gt;mencacah</li>
+    <li>damaged_inf-&gt;meretas</li>
+    <li>damaged_inf-&gt;mengiris</li>
+    <li>damaged_inf(deflected!=True)-&gt;luka</li>
+    <li>damaged_past(p=4)-&gt;disayat</li>
+    <li>damaged_past-&gt;memotong</li>
+    <li>damaged_past-&gt;cincang</li>
+    <li>damaged_past-&gt;diretas</li>
+    <li>damaged_past-&gt;irisan</li>
+    <li>damaged_past(deflected!=True)-&gt;terluka</li>
+    <li>damaged_present-&gt;nekat</li>
+    <li>damaged_present-&gt;pemotongan</li>
+    <li>damaged_present-&gt;mengiris</li>
+    <li>damaged_present(deflected!=True)-&gt;luka parah</li>
+    <li>damaged_present(deflected!=True)-&gt;robek</li>
+    <li>damaged_present(deflected!=True)-&gt;mengoyak</li>
+    <li>woundname-&gt;luka</li>
+    <li>woundname(p=0.3)-&gt;pembukaan</li>
+    <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;memperlihatkan daging di bawahnya</li>
+    <li>flavortext_consequence(RECIPIENT_flesh==Mechanoid)-&gt;memperlihatkan mesin di bawahnya</li>
+    <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;meninggalkan [woundname] yang berdarah</li>
+    <li>destroyed_past-&gt;terbelah dua</li>
+    <li>destroyed_past-&gt;terbagi</li>
+    <li>destroyed_past-&gt;dibelah dua</li>
+    <li>destroyed_past-&gt;terpisah</li>
+    <li>destroyed_past-&gt;membelah</li>
+    <li>destroyed_present-&gt;membagi dua</li>
+    <li>destroyed_present-&gt;pemisah</li>
+    <li>destroyed_present-&gt;membagi dua</li>
+    <li>destroyed_present-&gt;memisahkan</li>
+    <li>destroyed_present-&gt;pemisahan</li>
+    <li>destroyed_suffix-&gt;menjadi potongan-potongan yang rapi</li>
+    <li>destroyed_suffix-&gt;rapi</li>
+    <li>destroyed_suffix(target_part_destroyed_count==1)-&gt;memperlihatkan cara kerja bagian dalamnya</li>
+    <li>destroyed_suffix(target_part_destroyed_count==1)-&gt;mengirisnya menjadi dua</li>
+  </Maneuver_Slash.rulePack.rulesStrings>
+  <Maneuver_Stab.rulePack.rulesStrings>
+    <li>damaged_inf(p=4)-&gt;menusuk</li>
+    <li>damaged_inf-&gt;tusukan</li>
+    <li>damaged_inf(deflected!=True)-&gt;menembus</li>
+    <li>damaged_inf(deflected!=True)-&gt;tusukan</li>
+    <li>damaged_inf(deflected!=True)-&gt;tusuk sate</li>
+    <li>damaged_past(p=4)-&gt;ditusuk</li>
+    <li>damaged_past-&gt;ditusuk</li>
+    <li>damaged_past(deflected!=True)-&gt;tertusuk</li>
+    <li>damaged_past(deflected!=True)-&gt;tertusuk</li>
+    <li>damaged_past(deflected!=True)-&gt;tertusuk</li>
+    <li>damaged_present(deflected!=True)-&gt;tajam</li>
+    <li>damaged_present(deflected!=True)-&gt;menusuk</li>
+    <li>damaged_present(deflected!=True)-&gt;tembus</li>
+    <li>damaged_present(deflected!=True)-&gt;menusuk</li>
+    <li>woundname-&gt;lubang</li>
+    <li>woundname-&gt;luka</li>
+    <li>woundname-&gt;celah</li>
+    <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;meninggalkan [woundname] yang berdarah</li>
+    <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;meninggalkan [woundname] yang robek</li>
+    <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;meninggalkan [woundname] yang berdarah</li>
+    <li>destroyed_past-&gt;tertusuk</li>
+    <li>destroyed_past-&gt;berlubang</li>
+    <li>destroyed_past-&gt;tertusuk</li>
+    <li>destroyed_present-&gt;menusuk</li>
+    <li>destroyed_present-&gt;berlubang</li>
+    <li>destroyed_present-&gt;menusuk</li>
+    <li>destroyed_suffix-&gt;langsung melalui</li>
+    <li>destroyed_suffix-&gt;meninggalkan lubang yang bersih</li>
+    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid,target_part_destroyed_count==1)-&gt;meninggalkannya bocor cairan berdarah</li>
+    <li>destroyed_suffix(target_part_destroyed_count==1)-&gt;membiarkannya bocor cairan yang tidak dapat dikenali</li>
+  </Maneuver_Stab.rulePack.rulesStrings>
+  <Maneuver_Smash_Damage.rulePack.rulesStrings>
+    <li>damaged_inf-&gt;clobber</li>
+    <li>damaged_inf-&gt;menghancurkan</li>
+    <li>damaged_inf-&gt;pesta</li>
+    <li>damaged_inf-&gt;membanting</li>
+    <li>damaged_inf-&gt;memukul</li>
+    <li>damaged_inf-&gt;mengalahkan</li>
+    <li>damaged_past-&gt;clobbered</li>
+    <li>damaged_past-&gt;hancur</li>
+    <li>damaged_past-&gt;dihancurkan</li>
+    <li>damaged_past-&gt;terbanting</li>
+    <li>damaged_past-&gt;dihantam</li>
+    <li>damaged_past-&gt;mengalahkan</li>
+    <li>damaged_present-&gt;clobbering</li>
+    <li>damaged_present-&gt;memukul</li>
+    <li>damaged_present(deflected!=True)-&gt;lacerating</li>
+    <li>destroyed_past-&gt;obliterated</li>
+    <li>destroyed_past-&gt;annihilated</li>
+    <li>destroyed_past-&gt;bangkrut</li>
+    <li>destroyed_present-&gt;obliterating</li>
+    <li>destroyed_present-&gt;annihilating</li>
+    <li>destroyed_present-&gt;pemecahan</li>
+  </Maneuver_Smash_Damage.rulePack.rulesStrings>
+  <Maneuver_Smash.rulePack.rulesStrings>
+    <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;meninggalkan memar yang sangat besar</li>
+    <li>flavortext_consequence-&gt;meninggalkan area tersebut tampak berubah bentuk</li>
+    <li>flavortext_consequence-&gt;membuat [RECIPIENT_objective] kehilangan keseimbangan</li>
+    <li>flavortext_consequence-&gt;mengetuk [RECIPIENT_objective] ke samping</li>
+    <li>destroyed_suffix-&gt;potongan [to]</li>
+    <li>destroyed_suffix-&gt;[to] bit</li>
+    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)-&gt;[to] kabut halus</li>
+    <li>destroyed_suffix-&gt;Fragmen [to]</li>
+  </Maneuver_Smash.rulePack.rulesStrings>
+  <Maneuver_Scratch_Damage.rulePack.rulesStrings>
+    <li>damaged_inf(p=4)-&gt;menggores</li>
+    <li>damaged_inf(deflected!=True)-&gt;mencabik</li>
+    <li>damaged_inf(deflected!=True)-&gt;merobek</li>
+    <li>damaged_inf-&gt;memotong</li>
+    <li>damaged_past(p=4)-&gt;tergores</li>
+    <li>damaged_past(deflected!=True)-&gt;robek</li>
+    <li>damaged_past(deflected!=True)-&gt;merobek</li>
+    <li>damaged_past-&gt;memotong</li>
+    <li>damaged_present-&gt;goresan</li>
+    <li>damaged_present(deflected!=True)-&gt;mengoyak</li>
+    <li>damaged_present(deflected!=True)-&gt;robek</li>
+    <li>damaged_present-&gt;pemotongan</li>
+    <li>destroyed_past-&gt;tore off</li>
+    <li>destroyed_past-&gt;robek</li>
+    <li>destroyed_past-&gt;merobek</li>
+    <li>destroyed_past-&gt;diparut</li>
+    <li>destroyed_past-&gt;robek</li>
+    <li>destroyed_present-&gt;tearing off</li>
+    <li>destroyed_present-&gt;mengoyak</li>
+    <li>destroyed_present-&gt;robek</li>
+    <li>destroyed_present-&gt;merobek-robek</li>
+    <li>destroyed_present-&gt;cemerlang</li>
+  </Maneuver_Scratch_Damage.rulePack.rulesStrings>
+  <Maneuver_Scratch.rulePack.rulesStrings>
+    <li>woundname-&gt;luka</li>
+    <li>woundname(p=0.3)-&gt;pembukaan</li>
+    <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;dan memperlihatkan daging di bawahnya</li>
+    <li>flavortext_consequence(RECIPIENT_flesh==Mechanoid)-&gt;dan memperlihatkan mesin di bawahnya</li>
+    <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;dan meninggalkan [woundname] yang berdarah</li>
+    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)-&gt;[to] strip berantakan</li>
+    <li>destroyed_suffix-&gt;Strip [to]</li>
+    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)-&gt;[to] potongan berantakan</li>
+    <li>destroyed_suffix-&gt;potongan [to]</li>
+    <li>destroyed_suffix-&gt;Fragmen [to]</li>
+    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)-&gt;[to] setumpuk darah kental</li>
+  </Maneuver_Scratch.rulePack.rulesStrings>
+  <Maneuver_Poke.rulePack.rulesStrings>
+    <li>damaged_inf(p=2)-&gt;mencolek</li>
+    <li>damaged_inf(p=2)-&gt;tusukan</li>
+    <li>damaged_inf-&gt;melecut</li>
+    <li>damaged_inf-&gt;mendorong</li>
+    <li>damaged_inf-&gt;menusuk</li>
+    <li>damaged_past(p=2)-&gt;menyodok</li>
+    <li>damaged_past(p=2)-&gt;ditusuk</li>
+    <li>damaged_past-&gt;mendorong</li>
+    <li>damaged_past-&gt;didorong</li>
+    <li>damaged_past-&gt;ditusuk</li>
+    <li>damaged_present(p=2)-&gt;menusuk</li>
+    <li>damaged_present(p=2)-&gt;menusuk</li>
+    <li>damaged_present-&gt;dorongan</li>
+    <li>damaged_present-&gt;mendorong</li>
+    <li>damaged_present-&gt;menusuk</li>
+    <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;meninggalkan memar yang sangat besar</li>
+    <li>flavortext_consequence-&gt;meninggalkan area tersebut tampak berubah bentuk</li>
+    <li>flavortext_consequence-&gt;membuat [RECIPIENT_objective] kehilangan keseimbangan</li>
+    <li>flavortext_consequence-&gt;mengetuk [RECIPIENT_objective] ke samping</li>
+    <li>destroyed_past-&gt;hancur</li>
+    <li>destroyed_past-&gt;hancur</li>
+    <li>destroyed_past-&gt;dilenyapkan</li>
+    <li>destroyed_past-&gt;musnah</li>
+    <li>destroyed_past-&gt;bangkrut</li>
+    <li>destroyed_present-&gt;nyaring</li>
+    <li>destroyed_present-&gt;penumpasan</li>
+    <li>destroyed_present-&gt;melenyapkan</li>
+    <li>destroyed_present-&gt;memusnahkan</li>
+    <li>destroyed_present-&gt;pemecahan</li>
+    <li>destroyed_suffix-&gt;potongan [to]</li>
+    <li>destroyed_suffix-&gt;[to] bit</li>
+    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)-&gt;[to] kabut halus</li>
+    <li>destroyed_suffix-&gt;Fragmen [to]</li>
+  </Maneuver_Poke.rulePack.rulesStrings>
+  <Maneuver_Bite.rulePack.rulesStrings>
+    <li>damaged_inf-&gt;menggigit</li>
+    <li>damaged_inf-&gt;mengunyah</li>
+    <li>damaged_inf(p=0.5)-&gt;gigit</li>
+    <li>damaged_past-&gt;sedikit</li>
+    <li>damaged_past-&gt;dikunyah</li>
+    <li>damaged_past-&gt;digigit</li>
+    <li>damaged_past-&gt;digerogoti</li>
+    <li>damaged_past(deflected!=True)-&gt;merobek</li>
+    <li>damaged_present-&gt;bersanding</li>
+    <li>damaged_present-&gt;mengunyah</li>
+    <li>damaged_present-&gt;digigit</li>
+    <li>damaged_present-&gt;perih sekali</li>
+    <li>damaged_present(deflected!=True)-&gt;robek</li>
+    <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;memperlihatkan daging di bawahnya</li>
+    <li>flavortext_consequence(RECIPIENT_flesh==Mechanoid)-&gt;memperlihatkan mesin di bawahnya</li>
+    <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;meninggalkan air mata mengerikan di kulit</li>
+    <li>flavortext_consequence(RECIPIENT_flesh==Mechanoid)-&gt;meninggalkan air mata mengerikan di logam</li>
+    <li>destroyed_past-&gt;devoured</li>
+    <li>destroyed_past-&gt;separated</li>
+    <li>destroyed_past-&gt;ripped</li>
+    <li>destroyed_present-&gt;devouring</li>
+    <li>destroyed_present-&gt;separating</li>
+    <li>destroyed_present-&gt;ripping</li>
+    <li>destroyed_suffix-&gt;[to] shreds</li>
+    <li>destroyed_suffix-&gt;[to] strips</li>
+    <li>destroyed_suffix-&gt;Potongan [to]</li>
+    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)-&gt;[to] tercabik-cabik</li>
+    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)-&gt;Strip [to]</li>
+    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)-&gt;[to] strip berantakan</li>
+    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)-&gt;[to] kekacauan yang tidak bisa dikenali</li>
+  </Maneuver_Bite.rulePack.rulesStrings>
+  <Maneuver_KickMaterialInEyes_MeleeHit.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_definite] menendang [TOOL_label] di mata [RECIPIENT_definite].</li>
+    <li>r_logentry(p=0.2)-&gt;[INITIATOR_definite] menendang semprotan [TOOL_label] ke mata [RECIPIENT_definite].</li>
+  </Maneuver_KickMaterialInEyes_MeleeHit.rulePack.rulesStrings>
+  <Maneuver_KickMaterialInEyes_MeleeMiss.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_definite] mencoba menendang [TOOL_label] di mata [RECIPIENT_definite], namun meleset.</li>
+  </Maneuver_KickMaterialInEyes_MeleeMiss.rulePack.rulesStrings>
+  <Maneuver_KickMaterialInEyes_MeleeDodge.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_definite] mencoba menendang [TOOL_label] di mata [RECIPIENT_definite], namun [RECIPIENT_definite] menghindar.</li>
+    <li>r_logentry-&gt;[INITIATOR_definite] mencoba menendang [TOOL_label] di mata [RECIPIENT_definite], namun [RECIPIENT_definite] memblokirnya.</li>
+  </Maneuver_KickMaterialInEyes_MeleeDodge.rulePack.rulesStrings>
+</LanguageData>

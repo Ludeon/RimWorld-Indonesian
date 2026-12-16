@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <PollutionRaid.questContentRules.rulesStrings>
+    <li>retaliationLetterLabel-&gt;pembalasan atas polusi</li>
+    <li>retaliationLetterText-&gt;Sekelompok [enemyFaction_pawnsPlural] dari [enemyFaction_name] tiba di dekat sini.\n\nMereka menyerang sebagai balasan karena Anda membuang limbah beracun di luar koloni sendiri, yang menurut mereka merugikan faksi mereka.</li>
+  </PollutionRaid.questContentRules.rulesStrings>
+  <!-- EN:
+    <li>questDescription->serangan polusi</li>
+  -->
+  <PollutionRaid.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;serangan polusi</li>
+  </PollutionRaid.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questDescription->serangan polusi</li>
+  -->
+  <PollutionRaid.questNameRules.rulesStrings>
+    <li>questDescription-&gt;serangan polusi</li>
+  </PollutionRaid.questNameRules.rulesStrings>
+</LanguageData>

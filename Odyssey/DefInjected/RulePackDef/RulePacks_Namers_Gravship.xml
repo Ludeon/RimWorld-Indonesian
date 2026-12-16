@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NamerGravship.rulePack.rulesStrings>
+    <li>r_name(p=2)-&gt;[narrative_name]</li>
+    <li>r_name(p=1)-&gt;[narrative_name] [ship_word]</li>
+    <li>r_name(p=0.5)-&gt;[ship_prefix] [Color] [ship_word]</li>
+    <li>r_name(p=0.5)-&gt;[ship_prefix] [AdjectiveBadass] [ship_word]</li>
+    <li>r_name(p=0.5)-&gt;[ship_prefix] [AdjectiveBadass] [bird]</li>
+    <li>r_name(p=0.5)-&gt;[ship_prefix] [AdjectiveFriendly] [ship_word]</li>
+    <li>r_name(p=0.5)-&gt;[ship_prefix] [flying_adjective] [AnimalBadass]</li>
+    <li>r_name(p=0.5)-&gt;[storyname]</li>
+    <li>r_name(p=0.2)-&gt;[Color] [greekmyth_noun]</li>
+    <li>r_name(p=0.2)-&gt;[ship_prefix] [greekmyth_noun]</li>
+    <li>ship_prefix(p=2)-&gt;itu</li>
+    <li>ship_prefix(p=2)-&gt;</li>
+    <li>narrative_name-&gt;[AdjectiveNatural] [thing_badass]</li>
+    <li>narrative_name-&gt;[AdjectiveLarge] [thing_badass]</li>
+    <li>narrative_name-&gt;[Direction] [thing_badass]</li>
+    <li>narrative_name-&gt;[thing_badass]</li>
+    <li>thing_badass-&gt;[AnimalBadass]</li>
+    <li>thing_badass-&gt;[AnimalBadass]-pemburu</li>
+    <li>thing_badass-&gt;kemenangan</li>
+    <li>thing_badass-&gt;kemenangan</li>
+    <li>thing_badass-&gt;pembalasan dendam</li>
+    <li>thing_badass-&gt;rasa sakit</li>
+    <li>thing_badass-&gt;menyiksa</li>
+    <li>thing_badass-&gt;pembalasan dendam</li>
+    <li>thing_badass-&gt;derita</li>
+    <li>thing_badass-&gt;penderitaan</li>
+    <li>thing_badass-&gt;kezaliman</li>
+    <li>thing_badass-&gt;teror</li>
+    <li>thing_badass-&gt;kekacauan</li>
+    <li>thing_badass-&gt;anarki</li>
+    <li>storyname(p=50)-&gt;[story_result] [subject]</li>
+    <li>storyname(p=2)-&gt;[BodyPart] [subject]</li>
+    <li>storyname-&gt;[Gore] [subject]</li>
+    <li>subject(p=5)-&gt;[NamePerson]</li>
+    <li>subject-&gt;[Animal]</li>
+    <li>subject-&gt;[WordTribal]</li>
+    <li>subject-&gt;[PlaceOutlander]</li>
+    <li>story_result-&gt;sukacita</li>
+    <li>story_result-&gt;sukacita</li>
+    <li>story_result-&gt;rasa takjub</li>
+    <li>story_result-&gt;kebanggaan</li>
+    <li>story_result-&gt;permata</li>
+    <li>story_result-&gt;hadiah</li>
+    <li>story_result-&gt;karunia</li>
+    <li>story_result-&gt;menghormati</li>
+    <li>story_result-&gt;jackpot</li>
+    <li>story_result-&gt;piala</li>
+    <li>story_result-&gt;pengrusakan</li>
+    <li>story_result-&gt;bencana alam</li>
+    <li>story_result-&gt;menghancurkan</li>
+    <li>story_result-&gt;tipu muslihat</li>
+    <li>story_result-&gt;fasad</li>
+    <li>story_result-&gt;tipuan</li>
+    <li>greekmyth_noun-&gt;pengembaraan</li>
+    <li>greekmyth_noun-&gt;pengembaraan</li>
+    <li>greekmyth_noun-&gt;penelope</li>
+    <li>greekmyth_noun-&gt;telemakus</li>
+    <li>greekmyth_noun-&gt;Athena</li>
+    <li>greekmyth_noun-&gt;poseidon</li>
+    <li>greekmyth_noun-&gt;scylla</li>
+    <li>greekmyth_noun-&gt;Hermes</li>
+    <li>greekmyth_noun-&gt;argonaut</li>
+    <li>greekmyth_noun-&gt;Hermes</li>
+    <li>greekmyth_noun-&gt;helios</li>
+    <li>greekmyth_noun-&gt;Achilles</li>
+    <li>greekmyth_noun-&gt;sirene</li>
+    <li>greekmyth_noun-&gt;cyclops</li>
+    <li>greekmyth_noun-&gt;medusa</li>
+    <li>greekmyth_noun-&gt;gorgon</li>
+    <li>bird-&gt;elang</li>
+    <li>bird-&gt;burung rajawali</li>
+    <li>bird-&gt;elang</li>
+    <li>bird-&gt;alap-alap</li>
+    <li>bird-&gt;burung bangkai</li>
+    <li>flying_adjective(p=2)-&gt;penerbangan</li>
+    <li>flying_adjective-&gt;mengudara</li>
+    <li>flying_adjective-&gt;melayang</li>
+    <li>flying_adjective-&gt;bersayap</li>
+    <li>ship_word(p=5)-&gt;mengirimkan</li>
+    <li>ship_word(p=5)-&gt;gravitasi</li>
+    <li>ship_word(p=2)-&gt;[AdjectiveNatural] kapal</li>
+    <li>ship_word-&gt;kapal perang</li>
+    <li>ship_word-&gt;fregat</li>
+    <li>ship_word-&gt;kapal</li>
+    <li>ship_word-&gt;antar-jemput</li>
+    <li>ship_word-&gt;kapal penjelajah</li>
+    <li>ship_word-&gt;mengangkut</li>
+    <li>ship_word-&gt;gali</li>
+    <li>ship_word-&gt;galeon</li>
+    <li>ship_word-&gt;kapal panjang</li>
+    <li>ship_word-&gt;kapal barang</li>
+    <li>ship_word-&gt;pecandu</li>
+    <li>ship_word-&gt;trireme</li>
+    <li>ship_word-&gt;angin barat</li>
+  </NamerGravship.rulePack.rulesStrings>
+</LanguageData>

@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Animal calm -->
+  <AnimalCalm.label>penenang hewan</AnimalCalm.label>
+  <!-- EN: Use unique methods of connecting with animals to calm a maddened beast. -->
+  <AnimalCalm.description>Gunakan cara unik terhubung dengan hewan untuk menenangkan binatang yang mengamuk.</AnimalCalm.description>
+  <!-- EN: {INITIATOR_labelShort} successfully calmed {RECIPIENT_labelShort}. -->
+  <AnimalCalm.comps.CompAbilityEffect_StopManhunter.successMessage>{INITIATOR_labelShort} berhasil menenangkan {RECIPIENT_labelShort}.</AnimalCalm.comps.CompAbilityEffect_StopManhunter.successMessage>
+  <!-- EN: berserk trance -->
+  <BerserkTrance.label>trans mengamuk</BerserkTrance.label>
+  <!-- EN: The caster fills themself with anger over ideological grievances. This strengthens the body past normal limits, but also means losing control and attacking every enemy nearby in an unstoppable rage. The berserk state will last for 3 hours. -->
+  <BerserkTrance.description>Pengguna mengisi dirinya dengan amarah atas keluhan ideologis. Ini memperkuat tubuh melampaui batas normal, tetapi juga berarti kehilangan kendali dan menyerang setiap musuh di dekatnya dalam amarah tak terhentikan. Keadaan mengamuk akan bertahan 3 jam.</BerserkTrance.description>
+  <!-- EN: combat command -->
+  <CombatCommand.label>perintah tempur</CombatCommand.label>
+  <!-- EN: Create an aura that boosts the combat skills of everyone nearby. The effect lasts 24 hours and remains attached to the leader for the duration. -->
+  <CombatCommand.description>Ciptakan aura yang meningkatkan keterampilan tempur semua orang di dekatnya. Efeknya bertahan 24 jam dan tetap menempel pada pemimpin selama durasinya.</CombatCommand.description>
+  <!-- EN: conversion ritual -->
+  <ConversionRitual.label>ritual konversi</ConversionRitual.label>
+  <!-- EN: Try to persuade someone to adopt your beliefs. If it goes well, they will lose some certainty in their ideoligion and may convert. If it backfires, they will gain certainty in their old beliefs.\n\nTo start this ritual at a specific place, select a ritual spot or matching altar/ideogram. -->
+  <ConversionRitual.description>Cobalah membujuk seseorang mengadopsi keyakinan Anda. Bila berjalan baik, mereka akan kehilangan sebagian keyakinan terhadap ideologinya dan mungkin berkonversi. Bila gagal, mereka akan bertambah yakin pada keyakinan lama mereka.\n\nUntuk memulai ritual ini di tempat tertentu, pilih tempat ritual atau altar/ideogram yang cocok.</ConversionRitual.description>
+  <!-- EN: convert -->
+  <Convert.label>konversi</Convert.label>
+  <!-- EN: Attempt to convert someone to the speaker's ideoligion. This will reduce the target's certainty in their own beliefs. The certainty reduction depends on the speaker's negotiation ability. -->
+  <Convert.description>Coba konversi seseorang ke ideologi penutur. Ini akan mengurangi keyakinan target terhadap keyakinannya sendiri. Pengurangan keyakinan tergantung kemampuan negosiasi penutur.</Convert.description>
+  <!-- EN: {INITIATOR_labelShort} failed to convert {RECIPIENT_labelShort}. {RECIPIENT_labelShort} was upset by the attempt, but {RECIPIENT_possessive} certainty fell from {CERTAINTYBEFORE} to {CERTAINTYAFTER}. -->
+  <Convert.comps.CompAbilityEffect_Convert.failMessage>{INITIATOR_labelShort} gagal mengonversi {RECIPIENT_labelShort}. {RECIPIENT_labelShort} kesal oleh upaya itu, tetapi keyakinan {RECIPIENT_possessive} turun dari {CERTAINTYBEFORE} menjadi {CERTAINTYAFTER}.</Convert.comps.CompAbilityEffect_Convert.failMessage>
+  <!-- EN: {INITIATOR_labelShort} has converted {RECIPIENT_labelShort} to {IDEO}. -->
+  <Convert.comps.CompAbilityEffect_Convert.successMessage>{INITIATOR_labelShort} telah mengonversi {RECIPIENT_labelShort} ke {IDEO}.</Convert.comps.CompAbilityEffect_Convert.successMessage>
+  <!-- EN: counsel -->
+  <Counsel.label>konseling</Counsel.label>
+  <!-- EN: Offer counsel to a person to cancel the effect of a sad memory. The chance of success depends on the speaker's social skills and their relationship with the listener. -->
+  <Counsel.description>Tawarkan konseling kepada seseorang untuk membatalkan efek memori menyedihkan. Peluang berhasil tergantung keterampilan sosial penutur dan hubungan mereka dengan pendengar.</Counsel.description>
+  <!-- EN: {INITIATOR_labelShort} botched the attempt to counsel {RECIPIENT_labelShort}. {RECIPIENT_labelShort} has become upset. -->
+  <Counsel.comps.CompAbilityEffect_Counsel.failMessage>{INITIATOR_labelShort} mengacaukan upaya menasihati {RECIPIENT_labelShort}. {RECIPIENT_labelShort} menjadi kesal.</Counsel.comps.CompAbilityEffect_Counsel.failMessage>
+  <!-- EN: {INITIATOR_labelShort} successfully counselled {RECIPIENT_labelShort}, canceling the mood impact of {2}. -->
+  <Counsel.comps.CompAbilityEffect_Counsel.successMessage>{INITIATOR_labelShort} berhasil menasihati {RECIPIENT_labelShort}, membatalkan dampak suasana hati dari {2}.</Counsel.comps.CompAbilityEffect_Counsel.successMessage>
+  <!-- EN: {INITIATOR_labelShort} successfully counselled {RECIPIENT_labelShort}, increasing {RECIPIENT_possessive} mood by {MOODBONUS}. -->
+  <Counsel.comps.CompAbilityEffect_Counsel.successMessageNoNegativeThought>{INITIATOR_labelShort} berhasil menasihati {RECIPIENT_labelShort}, meningkatkan suasana hati {RECIPIENT_possessive} sebesar {MOODBONUS}.</Counsel.comps.CompAbilityEffect_Counsel.successMessageNoNegativeThought>
+  <!-- EN: farming command -->
+  <FarmingCommand.label>perintah pertanian</FarmingCommand.label>
+  <!-- EN: Offer guidance on farming techniques, boosting the farming abilities for everyone nearby. The effect remains attached to the caster for 24 hours. -->
+  <FarmingCommand.description>Tawarkan panduan teknik pertanian, meningkatkan kemampuan bertani semua orang di dekatnya. Efek tetap menempel pada pengguna selama 24 jam.</FarmingCommand.description>
+  <!-- EN: Immunity drive -->
+  <ImmunityDrive.label>dorongan kekebalan</ImmunityDrive.label>
+  <!-- EN: Offer moral support that energizes the body, boosting someone's immunity gain for one day. -->
+  <ImmunityDrive.description>Tawarkan dukungan moral yang mengenergikan tubuh, meningkatkan perolehan kekebalan seseorang selama satu hari.</ImmunityDrive.description>
+  <!-- EN: leader speech -->
+  <LeaderSpeech.label>pidato pemimpin</LeaderSpeech.label>
+  <!-- EN: Initiate a leader speech. If it goes well, listeners will gain improved mood, respect for the speaker, and possibly new inspirations. If it goes poorly, social damage will occur. -->
+  <LeaderSpeech.description>Mulai pidato pemimpin. Bila berjalan baik, pendengar akan memperoleh suasana hati lebih baik, hormat kepada penutur, dan mungkin inspirasi baru. Bila berjalan buruk, kerusakan sosial akan terjadi.</LeaderSpeech.description>
+  <!-- EN: marksman command -->
+  <MarksmanCommand.label>perintah penembak jitu</MarksmanCommand.label>
+  <!-- EN: Call out shots and boost the shooting skills of everyone nearby. The effect remains attached to the caster for 24 hours. -->
+  <MarksmanCommand.description>Serukan tembakan dan tingkatkan keterampilan menembak semua orang di dekatnya. Efek tetap menempel pada pengguna selama 24 jam.</MarksmanCommand.description>
+  <!-- EN: mining command -->
+  <MiningCommand.label>perintah tambang</MiningCommand.label>
+  <!-- EN: Offer guidance on mining techniques, boosting the mining speed for everyone nearby. The effect remains attached to the caster for 24 hours. -->
+  <MiningCommand.description>Tawarkan panduan teknik menambang, meningkatkan kecepatan menambang semua orang di dekatnya. Efek tetap menempel pada pengguna selama 24 jam.</MiningCommand.description>
+  <!-- EN: preach health -->
+  <PreachHealth.label>khotbah kesehatan</PreachHealth.label>
+  <!-- EN: Preach moral strength to a sick or wounded person through the concepts of your ideology. This will improve their rate of wound healing and immunity gain. -->
+  <PreachHealth.description>Berhotbahlah kekuatan moral kepada orang sakit atau terluka melalui konsep ideologi Anda. Ini akan memperbaiki tingkat penyembuhan luka dan perolehan kekebalan mereka.</PreachHealth.description>
+  <!-- EN: production command -->
+  <ProductionCommand.label>perintah produksi</ProductionCommand.label>
+  <!-- EN: Offer guidance on construction techniques, boosting construction and crafting abilities for everyone nearby. The effect remains attached to the caster for 24 hours. -->
+  <ProductionCommand.description>Tawarkan panduan teknik konstruksi, meningkatkan kemampuan konstruksi dan crafting semua orang di dekatnya. Efek tetap menempel pada pengguna selama 24 jam.</ProductionCommand.description>
+  <!-- EN: reassure -->
+  <Reassure.label>peneguhan</Reassure.label>
+  <!-- EN: Increase someone's certainty in their own beliefs. The regained certainty is based on the speaker's negotiation ability. -->
+  <Reassure.description>Tingkatkan keyakinan seseorang terhadap keyakinannya sendiri. Keyakinan yang diperoleh kembali didasarkan pada kemampuan negosiasi penutur.</Reassure.description>
+  <!-- EN: {INITIATOR_labelShort} has reassured {RECIPIENT_labelShort}, increasing {RECIPIENT_possessive} certainty in {IDEO} from {BEFORECERTAINTY} to {AFTERCERTAINTY}. -->
+  <Reassure.comps.CompAbilityEffect_Reassure.successMessage>{INITIATOR_labelShort} telah meneguhkan {RECIPIENT_labelShort}, meningkatkan keyakinan {RECIPIENT_possessive} kepada {IDEO} dari {BEFORECERTAINTY} menjadi {AFTERCERTAINTY}.</Reassure.comps.CompAbilityEffect_Reassure.successMessage>
+  <!-- EN: research command -->
+  <ResearchCommand.label>perintah riset</ResearchCommand.label>
+  <!-- EN: Provide suggestions and mental support, boosting the research speed of everyone nearby. The effect remains attached to the caster for 24 hours. -->
+  <ResearchCommand.description>Berikan saran dan dukungan mental, meningkatkan kecepatan riset semua orang di dekatnya. Efek tetap menempel pada pengguna selama 24 jam.</ResearchCommand.description>
+  <!-- EN: trial -->
+  <Trial.label>sidang</Trial.label>
+  <!-- EN: Charge someone with a terrible wrongdoing and initiate a trial where they will be either convicted or exonerated. If the target is convicted, they can be freely imprisoned, executed or banished without penalty. The chance of conviction depends on the social abilities of the accuser and accused. -->
+  <Trial.description>Tuduh seseorang atas kesalahan mengerikan dan mulai sidang di mana mereka akan divonis bersalah atau dibebaskan. Bila target divonis bersalah, mereka dapat bebas dipenjara, dieksekusi, atau diasingkan tanpa penalti. Peluang vonis tergantung kemampuan sosial penuduh dan tertuduh.</Trial.description>
+  <!-- EN: work drive -->
+  <WorkDrive.label>dorongan kerja</WorkDrive.label>
+  <!-- EN: Call on a person to work harder for some time. -->
+  <WorkDrive.description>Serukan kepada seseorang bekerja lebih keras untuk sementara.</WorkDrive.description>
+</LanguageData>

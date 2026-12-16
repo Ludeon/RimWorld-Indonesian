@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Must be placed on gravship substructure. -->
+  <MessageMustBePlacedOnSubstructure>Harus ditempatkan pada substruktur gravship.</MessageMustBePlacedOnSubstructure>
+  <!-- EN: Must be placed within the radius of a grav engine or grav field extender. -->
+  <MessageMustBePlacedInRangeOfGravEngineOrExtender>Harus ditempatkan dalam radius mesin grav atau pemanjang medan grav.</MessageMustBePlacedInRangeOfGravEngineOrExtender>
+  <!-- EN: Cannot be placed under rock or mountain roofs. -->
+  <MessageCannotPlaceUnderRockRoof>Tidak dapat ditempatkan di bawah atap batu atau gunung.</MessageCannotPlaceUnderRockRoof>
+  <!-- EN: {ACTIVATOR_labelShort} has finished hacking {SUBJECT_definite}. -->
+  <MessageStabilizerDeactivated>{ACTIVATOR_labelShort} telah selesai meretas {SUBJECT_definite}.</MessageStabilizerDeactivated>
+  <!-- EN: Can't be placed on gravship substructure. -->
+  <MessageCannotPlaceOverSubstructure>Tidak dapat ditempatkan pada substruktur gravitasi.</MessageCannotPlaceOverSubstructure>
+  <!-- EN: Gravship substructure is blocked. -->
+  <MessageSubstructureBlocked>Substruktur gravitasi diblokir.</MessageSubstructureBlocked>
+  <!-- EN: Must be placed within range of a grav engine. -->
+  <MessageMustBePlacedInRangeOfGravEngine>Harus ditempatkan dalam jangkauan mesin grav.</MessageMustBePlacedInRangeOfGravEngine>
+  <!-- EN: {0} has died from vacuum exposure. -->
+  <MessagePlantDiedOfRot_ExposedToVacuum>{0} telah mati karena paparan vakum.</MessagePlantDiedOfRot_ExposedToVacuum>
+  <!-- EN: The ancient smoke vents have become active, darkening the sky. -->
+  <AncientSmokeVentStartUp>Ventilasi asap kuno menjadi aktif, menggelapkan langit.</AncientSmokeVentStartUp>
+  <!-- EN: The ancient smoke vents are stopping. -->
+  <AncientSmokeVentShutdown>Ventilasi asap kuno berhenti.</AncientSmokeVentShutdown>
+  <!-- EN: The ancient toxic vents have become active, causing toxic fallout. -->
+  <AncientToxVentStartUp>Ventilasi racun kuno telah menjadi aktif, menyebabkan dampak racun.</AncientToxVentStartUp>
+  <!-- EN: The ancient toxic vents are stopping. -->
+  <AncientToxVentShutdown>Ventilasi beracun kuno sedang berhenti.</AncientToxVentShutdown>
+  <!-- EN: The ancient heat vents have become active, raising temperatures. -->
+  <AncientHeatVentStartUp>Ventilasi panas kuno telah menjadi aktif sehingga meningkatkan suhu.</AncientHeatVentStartUp>
+  <!-- EN: The ancient heat vents are stopping. -->
+  <AncientHeatVentShutdown>Ventilasi panas kuno berhenti.</AncientHeatVentShutdown>
+  <!-- EN: Must be placed over shallow water containing fish. -->
+  <CannotPlaceFishingZone>Harus ditempatkan di atas air dangkal yang berisi ikan.</CannotPlaceFishingZone>
+  <!-- EN: {TRAP_indefinite} was triggered. -->
+  <MessageTrapSprung>{TRAP_indefinite} dipicu.</MessageTrapSprung>
+  <!-- EN: {0} is ready to launch again. -->
+  <GravshipReadyToLaunch>{0} siap diluncurkan kembali.</GravshipReadyToLaunch>
+  <!-- EN: An orbital scanner has found a signal and is locating its origin -->
+  <MessageOrbitalSignalDetected>Pemindai orbital telah menemukan sinyal dan menemukan lokasi asalnya</MessageOrbitalSignalDetected>
+  <!-- EN: completes in {0} -->
+  <OrbitalScannerCompletesIn>selesai di {0}</OrbitalScannerCompletesIn>
+  <!-- EN: While talking with {TRADER_nameDef}, {NEGOTIATOR_nameDef} learned of a new quest: {0} -->
+  <MessageTraderGaveQuest>Saat berbicara dengan {TRADER_nameDef}, {NEGOTIATOR_nameDef} mengetahui misi baru: {0}</MessageTraderGaveQuest>
+  <!-- EN: While reading {BOOK_labelNoParenthesis}, {READER_nameDef} discovered a quest: {0} -->
+  <MessageBookGaveQuest>Saat membaca {BOOK_labelNoParenthesis}, {READER_nameDef} menemukan sebuah misi: {0}</MessageBookGaveQuest>
+  <!-- EN: Confirm gravship landing zone to continue. -->
+  <MessageConfirmLandingAreaFirst>Konfirmasikan zona pendaratan gravitasi untuk melanjutkan.</MessageConfirmLandingAreaFirst>
+  <!-- EN: Choose a landing site first. -->
+  <MessageNoLandingSiteSelected>Pilih lokasi pendaratan terlebih dahulu.</MessageNoLandingSiteSelected>
+  <!-- EN: Cannot store {THING_labelShort} on {TARGET_indefinite} -->
+  <CannotStoreThingOnTarget>Tidak dapat menyimpan {THING_labelShort} di {TARGET_indefinite}</CannotStoreThingOnTarget>
+</LanguageData>

@@ -1,0 +1,1387 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: animal personhood -->
+  <AnimalPersonhood.label>kesetaraan hewan</AnimalPersonhood.label>
+  <!-- EN: Animals have rights as humans do. -->
+  <AnimalPersonhood.description>Hewan memiliki hak seperti manusia.</AnimalPersonhood.description>
+  <!-- EN:
+    <li>creation(tag=meme_AnimalPersonhood)        -&gt;[deity0_name] created [sacredAnimalList] and the human on the [place_summary] [place_name] and raised them as siblings.</li>
+    <li>episode(uses=1,tag=meme_AnimalPersonhood)  -&gt;[deity0_name] brought the animals and the humans of the [place_summary] [place_name] together in a great conference.</li>
+    <li>intro(tag=meme_AnimalPersonhood)           -&gt;[deity0_name] blessed the [place_summary] [place_name] with [sacredAnimalListEnd], and taught the people there to honor the animals.</li>
+    <li>conflict(tag=meme_AnimalPersonhood)        -&gt;An evil [foeLeader] ordered the wild animals to be hunted, and [foeLeader_possessive] [foeSoldiers] hunted them with cruel [place_personalWeapon]s.</li>
+    <li>founderJoin(tag=meme_AnimalPersonhood)     -&gt;[deity0_name] came to a [place_job] named [founderName] [revelationAdverb] about a [veneratedAnimal]. But [founderName] was the [veneratedAnimal], and the [veneratedAnimal] was [founderName], and [founder_pronoun] understood [deity0_name]'s plan.</li>
+    <li>founderJoin(tag=meme_AnimalPersonhood)     -&gt;A [place_job] named [founderName] freed many animals that were enslaved by cruel masters, and took them to sanctuary in the [altarRoomLabel] of [deity0_name].</li>
+    <li>victory(tag=meme_AnimalPersonhood)         -&gt;[founderName] called to the [memberNamePlural] and the animals with [deity0_name]'s voice, and in a great stampede of hoof and paw and foot, trampled the [foeLeader] and [foeLeader_possessive] [foeSoldiers].</li>
+    <li>setup(tag=meme_AnimalPersonhood)           -&gt;[founderName] lived in the forest for twenty years, studying the animals and connecting with them. [founder_pronoun] came to understand their true morality and founded our movement.</li>
+    <li>story(uses=1,tag=meme_AnimalPersonhood)    -&gt;[founderName] went to commune with the animals in the fields and forests, and connected with them as equals.</li>
+    <li>lessonIntro(tag=meme_AnimalPersonhood)         -&gt;In my daily visitations with the [veneratedOrAnyAnimal]s I learned to truly listen to them. Over and over, in their own way, they repeated their message to me:</li>
+    <li>lesson(tag=meme_AnimalPersonhood)              -&gt;the animals are our partners in this world, and it's wrong to treat them as any less</li>
+    <li>lessonReinforcement(tag=meme_AnimalPersonhood) -&gt;I didn't believe it myself until a [veneratedOrAnyAnimal] whispered it to me.</li>
+    <li>archistBasis(tag=meme_AnimalPersonhood)    -&gt;Since archotechs awoke, they have obviously made no moral distinction between humans and animals.</li>
+    <li>archistFact(tag=meme_AnimalPersonhood)     -&gt;Archotechs are on a higher plane of morality than bio-life. Their superiority is so great that humans are on the same plane of morality as animals.</li>
+    <li>archistProphecy(tag=meme_AnimalPersonhood) -&gt;[inTheEnd], archotechs will raise humans as equals only if humans treat animals as equals.</li>
+    <li>animistBasis(tag=meme_AnimalPersonhood)    -&gt;The spirits of thought and consciousness live within animals and humans alike.</li>
+    <li>animistFact(tag=meme_AnimalPersonhood)     -&gt;The spirits of nature's animals are the same spirits residing within humans.</li>
+    <li>veneratedOrAnyAnimal(priority=10)-&gt;[veneratedAnimal]</li>
+    <li>veneratedOrAnyAnimal-&gt;[Animal]</li>
+    <li>sacredAnimalList-&gt;the [animal0_thingDef_label], the [animal1_thingDef_label], the [animal2_thingDef_label],</li>
+    <li>sacredAnimalList-&gt;the [animal0_thingDef_label], the [animal1_thingDef_label],</li>
+    <li>sacredAnimalList-&gt;the [animal0_thingDef_label]</li>
+    <li>sacredAnimalList-&gt;the cow, the fox, the bear,</li>
+    <li>sacredAnimalListEnd-&gt;the [animal0_thingDef_label], the [animal1_thingDef_label], and the [animal2_thingDef_label]</li>
+    <li>sacredAnimalListEnd-&gt;the [animal0_thingDef_label], and the [animal1_thingDef_label]</li>
+    <li>sacredAnimalListEnd-&gt;the [animal0_thingDef_label]</li>
+    <li>sacredAnimalListEnd-&gt;the cow, the fox, and the bear</li>
+  -->
+  <AnimalPersonhood.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_AnimalPersonhood)        -&gt;[deity0_name] menciptakan [sacredAnimalList] dan manusia di [place_summary] [place_name] dan membesarkan mereka sebagai saudara.</li>
+    <li>episode(uses=1,tag=meme_AnimalPersonhood)  -&gt;[deity0_name] mempertemukan hewan-hewan dan manusia dari [place_summary] [place_name] dalam konferensi besar.</li>
+    <li>intro(tag=meme_AnimalPersonhood)           -&gt;[deity0_name] memberkati [place_summary] [place_name] dengan [sacredAnimalListEnd], dan mengajarkan orang-orang di sana menghormati hewan.</li>
+    <li>conflict(tag=meme_AnimalPersonhood)        -&gt;Seorang [foeLeader] jahat memerintahkan hewan liar diburu, dan [foeSoldiers] milik [foeLeader_possessive] memburunya dengan [place_personalWeapon] yang kejam.</li>
+    <li>founderJoin(tag=meme_AnimalPersonhood)     -&gt;[deity0_name] datang kepada seorang [place_job] bernama [founderName] [revelationAdverb] tentang seekor [veneratedAnimal]. Tetapi [founderName] adalah [veneratedAnimal] itu, dan [veneratedAnimal] itu adalah [founderName], dan [founder_pronoun] memahami rencana [deity0_name].</li>
+    <li>founderJoin(tag=meme_AnimalPersonhood)     -&gt;Seorang [place_job] bernama [founderName] membebaskan banyak hewan yang diperbudak tuan kejam, dan membawa mereka ke tempat perlindungan di [altarRoomLabel] milik [deity0_name].</li>
+    <li>victory(tag=meme_AnimalPersonhood)         -&gt;[founderName] memanggil [memberNamePlural] dan hewan-hewan dengan suara [deity0_name], dan dalam stampede besar kuku dan cakar dan kaki, menginjak-injak [foeLeader] dan [foeSoldiers] milik [foeLeader_possessive].</li>
+    <li>setup(tag=meme_AnimalPersonhood)           -&gt;[founderName] hidup di hutan selama dua puluh tahun, mempelajari hewan dan terhubung dengan mereka. [founder_pronoun] datang memahami moralitas sejati mereka dan mendirikan gerakan kami.</li>
+    <li>story(uses=1,tag=meme_AnimalPersonhood)    -&gt;[founderName] pergi berkomunikasi dengan hewan di ladang dan hutan, dan terhubung dengan mereka sebagai setara.</li>
+    <li>lessonIntro(tag=meme_AnimalPersonhood)         -&gt;Dalam kunjungan harianku dengan [veneratedOrAnyAnimal], aku belajar benar-benar mendengarkan mereka. Berulang-ulang, dengan cara mereka sendiri, mereka mengulangi pesan mereka kepadaku:</li>
+    <li>lesson(tag=meme_AnimalPersonhood)              -&gt;hewan adalah mitra kita di dunia ini, dan salah memperlakukan mereka kurang dari itu</li>
+    <li>lessonReinforcement(tag=meme_AnimalPersonhood) -&gt;Aku sendiri tidak mempercayainya sampai seekor [veneratedOrAnyAnimal] membisikkannya kepadaku.</li>
+    <li>archistBasis(tag=meme_AnimalPersonhood)    -&gt;Sejak para archotech bangkit, mereka jelas tidak membuat perbedaan moral antara manusia dan hewan.</li>
+    <li>archistFact(tag=meme_AnimalPersonhood)     -&gt;Para archotech berada di tataran moral yang lebih tinggi daripada bio-hidup. Keunggulan mereka begitu besar sehingga manusia berada di tataran moral yang sama dengan hewan.</li>
+    <li>archistProphecy(tag=meme_AnimalPersonhood) -&gt;[inTheEnd], para archotech hanya akan mengangkat manusia sebagai setara bila manusia memperlakukan hewan sebagai setara.</li>
+    <li>animistBasis(tag=meme_AnimalPersonhood)    -&gt;Roh pikiran dan kesadaran hidup di dalam hewan dan manusia sama saja.</li>
+    <li>animistFact(tag=meme_AnimalPersonhood)     -&gt;Roh hewan alam adalah roh yang sama yang bersemayam di dalam manusia.</li>
+    <li>veneratedOrAnyAnimal(priority=10)-&gt;[veneratedAnimal]</li>
+    <li>veneratedOrAnyAnimal-&gt;[Animal]</li>
+    <li>sacredAnimalList-&gt;[animal0_thingDef_label], [animal1_thingDef_label], [animal2_thingDef_label],</li>
+    <li>sacredAnimalList-&gt;[animal0_thingDef_label], [animal1_thingDef_label],</li>
+    <li>sacredAnimalList-&gt;[animal0_thingDef_label]</li>
+    <li>sacredAnimalList-&gt;sapi, rubah, beruang,</li>
+    <li>sacredAnimalListEnd-&gt;[animal0_thingDef_label], [animal1_thingDef_label], dan [animal2_thingDef_label]</li>
+    <li>sacredAnimalListEnd-&gt;[animal0_thingDef_label], dan [animal1_thingDef_label]</li>
+    <li>sacredAnimalListEnd-&gt;[animal0_thingDef_label]</li>
+    <li>sacredAnimalListEnd-&gt;sapi, rubah, dan beruang</li>
+  </AnimalPersonhood.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective-&gt;animal</li>
+    <li>memeAdjective-&gt;furry</li>
+    <li>memeCreed-&gt;pack</li>
+    <li>memeCreed-&gt;herd</li>
+    <li>memeCreed-&gt;flock</li>
+    <li>memeConcept-&gt;animals</li>
+    <li>memeLeaderNoun-&gt;beast</li>
+    <li>memeLeaderNoun-&gt;animal</li>
+    <li>memeLeaderAdjective-&gt;alpha</li>
+    <li>memeMoralist-&gt;whisperer</li>
+    <li>memeMoralist-&gt;herder</li>
+    <li>memeMoralist-&gt;shepherd</li>
+  -->
+  <AnimalPersonhood.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;hewan</li>
+    <li>memeAdjective-&gt;berbulu</li>
+    <li>memeCreed-&gt;kawanan</li>
+    <li>memeCreed-&gt;gerombolan</li>
+    <li>memeCreed-&gt;flok</li>
+    <li>memeConcept-&gt;hewan</li>
+    <li>memeLeaderNoun-&gt;binatang</li>
+    <li>memeLeaderNoun-&gt;hewan</li>
+    <li>memeLeaderAdjective-&gt;alfa</li>
+    <li>memeMoralist-&gt;pembisik</li>
+    <li>memeMoralist-&gt;penggembala ternak</li>
+    <li>memeMoralist-&gt;gembala</li>
+  </AnimalPersonhood.generalRules.rulesStrings>
+  <!-- EN: animalistic -->
+  <AnimalPersonhood.symbolPacks.0.adjective>animalistis</AnimalPersonhood.symbolPacks.0.adjective>
+  <!-- EN: Animalism -->
+  <AnimalPersonhood.symbolPacks.0.ideoName>Animalisme</AnimalPersonhood.symbolPacks.0.ideoName>
+  <!-- EN: animalist -->
+  <AnimalPersonhood.symbolPacks.0.member>animalistis</AnimalPersonhood.symbolPacks.0.member>
+  <!-- EN: animals -->
+  <AnimalPersonhood.symbolPacks.0.theme>hewan</AnimalPersonhood.symbolPacks.0.theme>
+  <!-- EN: beastic -->
+  <AnimalPersonhood.symbolPacks.1.adjective>beastis</AnimalPersonhood.symbolPacks.1.adjective>
+  <!-- EN: Beastism -->
+  <AnimalPersonhood.symbolPacks.1.ideoName>Beastisme</AnimalPersonhood.symbolPacks.1.ideoName>
+  <!-- EN: beastor -->
+  <AnimalPersonhood.symbolPacks.1.member>beastor</AnimalPersonhood.symbolPacks.1.member>
+  <!-- EN: beasts -->
+  <AnimalPersonhood.symbolPacks.1.theme>binatang</AnimalPersonhood.symbolPacks.1.theme>
+  <!-- EN: blindsight -->
+  <Blindsight.label>penglihatan buta</Blindsight.label>
+  <!-- EN: Only those who are blind can perceive the true reality. -->
+  <Blindsight.description>Hanya mereka yang buta yang dapat melihat realitas sejati.</Blindsight.description>
+  <!-- EN:
+    <li>creation(tag=meme_Blindsight)        -&gt;[deity0_name] looked over the dust of the void for an eternity, and there was nothing. Then [deity0_pronoun] tore out [deity0_possessive] eyes, and the universe formed inside [deity0_possessive] mind.</li>
+    <li>episode(uses=1,tag=meme_Blindsight)  -&gt;A blind beggar asked [deity0_objective], "Why have you forsaken me? I cannot even see what you have created." [deity0_name] replied, "You see more, not less, for my truth lies in the mind."</li>
+    <li>intro(tag=meme_Blindsight)           -&gt;The [deity0_type] [deity0_name] used a pathogen to strike the settlers of the [place_summary] [place_name] blind, forcing them to understand that sight is a barrier to divine knowledge.</li>
+    <li>conflict(tag=meme_Blindsight)        -&gt;A [foeLeader] demanded that all [memberNamePlural] watch [foeLeader_possessive] propaganda every day. Many blinded themselves in protest.</li>
+    <li>founderJoin(tag=meme_Blindsight)     -&gt;A [place_job] named [founderName] lost [founder_possessive] sight when [founder_pronoun] saved a [memberName] from one of [foeLeader]'s [foeSoldiers]. It was only then that [founderName] could truly see the tyranny of the [foeLeader].</li>
+    <li>victory(tag=meme_Blindsight)         -&gt;[founderName] went to the [place_powerCenter] and cut the [foeLeader]'s eyes out with a spoon in a surprise suicide attack. Only then could the [foeLeader] see the divinity of [deity0_name].</li>
+    <li>setup(tag=meme_Blindsight)           -&gt;[founderName] was a healer of the poor. Seeing so much daily suffering, [founder_pronoun] could take it no longer. [founder_pronoun] gouged [founder_possessive] eyes out with a blade, and found tranquility in blindness. [founder_pronoun] began to spread [founder_possessive] discovery to the sighted.</li>
+    <li>story(uses=1,tag=meme_Blindsight)    -&gt;[founderName] visited a blind healer, and instead of teaching the man, found [founder_objective]self being taught, and came to understand that physical sight obscures true vision.</li>
+    <li>story(uses=1,tag=meme_Blindsight)    -&gt;[founderName] was blind and took wisdom from sightlessness. [founder_pronoun] once personally removed the eyes of an entire family so that they may see as [founder_pronoun] does.</li>
+    <li>lessonIntro(tag=meme_Blindsight)         -&gt;I walked strong but my soul stumbled on every step. I could just see too much. The acid on my eyes showed me that</li>
+    <li>lesson(tag=meme_Blindsight)              -&gt;only the blind can truly see</li>
+    <li>lesson(tag=meme_Blindsight)              -&gt;distraction comes through the eyes, while knowledge comes from within</li>
+    <li>lessonReinforcement(tag=meme_Blindsight) -&gt;I could never have fully understood it had I still been distracted by the images around me. The blade in my eye set me free.</li>
+    <li>lessonReinforcement(tag=meme_Blindsight) -&gt;It was only when I cut out my followers' eyes that they truly understood that.</li>
+    <li>archistBasis(tag=meme_Blindsight)    -&gt;The archotechs, from their beginning, perceived the universe using senses beyond the physical.</li>
+    <li>archistFact(tag=meme_Blindsight)     -&gt;Our eyes deceive us, and they stop us from understanding the universe the way the archotechs do.</li>
+    <li>archistProphecy(tag=meme_Blindsight) -&gt;[inTheEnd], a blind person will pick up the [relic0_name], understand its purpose by its shape, and unlock the wisdom of the archotechs for all humanity.</li>
+    <li>animistFact(tag=meme_Blindsight)     -&gt;To see through the eyes of a spirit is the only way to see the true nature of the world.</li>
+  -->
+  <Blindsight.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Blindsight)        -&gt;[deity0_name] menatap debu kehampaan selama kekekalan, dan tidak ada apa-apa. Lalu [deity0_pronoun] mencabut mata [deity0_possessive], dan alam semesta terbentuk di dalam pikiran [deity0_possessive].</li>
+    <li>episode(uses=1,tag=meme_Blindsight)  -&gt;Seorang pengemis buta meminta kepada [deity0_objective], "Mengapa Engkau meninggalkanku? Aku bahkan tidak dapat melihat apa yang Engkau ciptakan." [deity0_name] menjawab, "Anda melihat lebih banyak, bukan lebih sedikit, karena kebenaranku ada di dalam pikiran."</li>
+    <li>intro(tag=meme_Blindsight)           -&gt;[deity0_type] [deity0_name] menggunakan patogen untuk membutakan pemukim-pemukim [place_summary] [place_name], memaksa mereka memahami bahwa penglihatan adalah penghalang pengetahuan ilahi.</li>
+    <li>conflict(tag=meme_Blindsight)        -&gt;Seorang [foeLeader] menuntut semua [memberNamePlural] menonton propaganda [foeLeader_possessive] setiap hari. Banyak yang membutakan diri mereka sebagai protes.</li>
+    <li>founderJoin(tag=meme_Blindsight)     -&gt;Seorang [place_job] bernama [founderName] kehilangan penglihatannya ketika [founder_pronoun] menyelamatkan seorang [memberName] dari salah satu [foeSoldiers] milik [foeLeader]. Hanya saat itulah [founderName] benar-benar dapat melihat tirani [foeLeader].</li>
+    <li>victory(tag=meme_Blindsight)         -&gt;[founderName] pergi ke [place_powerCenter] dan mencungkil mata [foeLeader] dengan sendok dalam serangan bunuh diri kejutan. Hanya saat itulah [foeLeader] dapat melihat keilahian [deity0_name].</li>
+    <li>setup(tag=meme_Blindsight)           -&gt;[founderName] adalah penyembuh orang miskin. Melihat begitu banyak penderitaan setiap hari, [founder_pronoun] tidak tahan lagi. [founder_pronoun] mencungkil mata [founder_possessive] dengan bilah, dan menemukan ketenangan dalam kebutaan. [founder_pronoun] mulai menyebarkan penemuannya kepada yang melihat.</li>
+    <li>story(uses=1,tag=meme_Blindsight)    -&gt;[founderName] mengunjungi penyembuh buta, dan alih-alih mengajari laki-laki itu, mendapati [founder_objective] sendiri yang diajar, dan datang memahami bahwa penglihatan fisik mengaburkan visi sejati.</li>
+    <li>story(uses=1,tag=meme_Blindsight)    -&gt;[founderName] buta dan mengambil kebijaksanaan dari ketiadaan penglihatan. [founder_pronoun] pernah secara pribadi mencabut mata seluruh keluarga agar mereka dapat melihat seperti [founder_pronoun] melihat.</li>
+    <li>lessonIntro(tag=meme_Blindsight)         -&gt;Aku berjalan kuat tetapi jiwaku tersandung di setiap langkah. Aku bisa melihat terlalu banyak. Asam di mataku menunjukkan kepadaku bahwa</li>
+    <li>lesson(tag=meme_Blindsight)              -&gt;hanya orang buta yang benar-benar dapat melihat</li>
+    <li>lesson(tag=meme_Blindsight)              -&gt;gangguan datang melalui mata, sedangkan pengetahuan datang dari dalam</li>
+    <li>lessonReinforcement(tag=meme_Blindsight) -&gt;Aku tidak akan pernah benar-benar memahaminya seandainya aku masih terganggu oleh gambar-gambar di sekitarku. Bilah di mataku membebaskanku.</li>
+    <li>lessonReinforcement(tag=meme_Blindsight) -&gt;Hanya ketika aku mencungkil mata pengikutku mereka benar-benar memahami hal itu.</li>
+    <li>archistBasis(tag=meme_Blindsight)    -&gt;Para archotech, sejak awal mereka, mempersepsi alam semesta menggunakan indra di luar fisik.</li>
+    <li>archistFact(tag=meme_Blindsight)     -&gt;Mata kita menipu kita, dan mereka menghentikan kita memahami alam semesta seperti para archotech memahaminya.</li>
+    <li>archistProphecy(tag=meme_Blindsight) -&gt;[inTheEnd], seorang buta akan mengambil [relic0_name], memahami tujuannya dari bentuknya, dan membuka kebijaksanaan para archotech bagi seluruh umat manusia.</li>
+    <li>animistFact(tag=meme_Blindsight)     -&gt;Melihat melalui mata roh adalah satu-satunya cara melihat sifat sejati dunia.</li>
+  </Blindsight.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective-&gt;blind</li>
+    <li>memeAdjective-&gt;sightless</li>
+    <li>memeAdjective-&gt;visionary</li>
+    <li>memeAdjective-&gt;farsighted</li>
+    <li>memeCreed-&gt;view</li>
+    <li>memeCreed-&gt;cult</li>
+    <li>memeHyphenPrefix-&gt;blind</li>
+    <li>memeConcept-&gt;blindness</li>
+    <li>memeConcept-&gt;vision</li>
+    <li>memeConcept-&gt;sight</li>
+    <li>memeConcept-&gt;perception</li>
+    <li>memeLeaderNoun-&gt;visionary</li>
+    <li>memeLeaderAdjective-&gt;blind</li>
+    <li>memeMoralist-&gt;seer</li>
+    <li>memeMoralist-&gt;gouger</li>
+    <li>memeMoralist-&gt;blindfolder</li>
+  -->
+  <Blindsight.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;buta</li>
+    <li>memeAdjective-&gt;tanpa penglihatan</li>
+    <li>memeAdjective-&gt;visioner</li>
+    <li>memeAdjective-&gt;berpandangan jauh</li>
+    <li>memeCreed-&gt;pandangan</li>
+    <li>memeCreed-&gt;kultus</li>
+    <li>memeHyphenPrefix-&gt;buta</li>
+    <li>memeConcept-&gt;kebutaan</li>
+    <li>memeConcept-&gt;visi</li>
+    <li>memeConcept-&gt;penglihatan</li>
+    <li>memeConcept-&gt;persepsi</li>
+    <li>memeLeaderNoun-&gt;visioner</li>
+    <li>memeLeaderAdjective-&gt;buta</li>
+    <li>memeMoralist-&gt;peramal</li>
+    <li>memeMoralist-&gt;pencungkil</li>
+    <li>memeMoralist-&gt;penutup mata</li>
+  </Blindsight.generalRules.rulesStrings>
+  <!-- EN: cannibal -->
+  <Cannibal.label>kanibal</Cannibal.label>
+  <!-- EN: We must consume human flesh. -->
+  <Cannibal.description>Kita harus mengonsumsi daging manusia.</Cannibal.description>
+  <!-- EN:
+    <li>creation(tag=meme_Cannibal)        -&gt;[deity0_name] went to [deity0_possessive] brother and murdered him, and feasted upon his flesh, and in absorbing its power became first among the gods.</li>
+    <li>episode(uses=1,tag=meme_Cannibal)  -&gt;The [deity0_type] [deity0_name] ate the bodies of [deity0_possessive] enemies.</li>
+    <li>intro(tag=meme_Cannibal)           -&gt;On the [place_summary] [place_name], there was a human named [deity0_name]. After [deity0_possessive] father died, [deity0_name] ate his flesh and became the [deity0_type].</li>
+    <li>intro(tag=meme_Cannibal)           -&gt;On the [place_summary] [place_name], during the [ritualName], [deity0_name] came down into the [altarRoomLabel] and ate the flesh of humans in front of the [memberNamePlural].</li>
+    <li>conflict(tag=meme_Cannibal)        -&gt;A [foeLeader] declared that all who ate human flesh were criminals, and sent [foeSoldiers] to persecute the [memberNamePlural].</li>
+    <li>founderJoin(tag=meme_Cannibal)     -&gt;A [place_job] named [founderName] was attacked by one of the [foeLeader]'s [foeSoldiers]. [founderName] killed [foeLeader_objective] with a [place_personalWeapon], consumed [foeLeader_possessive] flesh, and gained [deity0_name]'s strength.</li>
+    <li>victory(tag=meme_Cannibal)         -&gt;[founderName] led a group of [memberNamePlural] into the [place_powerCenter], killed the [foeLeader], and ate [foeLeader_possessive] flesh. [deity0_name] made [founderName] into the new [foeLeader].</li>
+    <li>setup(tag=meme_Cannibal)           -&gt;[founderName] crashlanded on a distant world. Lacking food and surrounded by dead companions, [founder_pronoun] feasted, and became strong.</li>
+    <li>story(uses=1,tag=meme_Cannibal)    -&gt;To consecrate their commitment, [founderName] demanded that believers eat human flesh together at least every week.</li>
+    <li>lessonIntro(tag=meme_Cannibal)         -&gt;It's only over a hearty manpork meal that I could ever get people to understand the truth: That</li>
+    <li>lesson(tag=meme_Cannibal)              -&gt;you never really come together with someone until you eat them</li>
+    <li>lessonReinforcement(tag=meme_Cannibal) -&gt;Every time I share the body of a foe with a new friend, I make sure they understand this.</li>
+    <li>archistBasis(tag=meme_Cannibal)    -&gt;The archotech god-machines made themselves by consuming their predecessors over and over, becoming stronger each time.</li>
+    <li>archistFact(tag=meme_Cannibal)     -&gt;As the consciousness of an archotech expands, it must grow its substrate by consuming and merging with other machines.</li>
+    <li>archistProphecy(tag=meme_Cannibal) -&gt;[inTheEnd], the archotechs will finish their final phase of growth by consuming and merging with all of humanity.</li>
+    <li>animistBasis(tag=meme_Cannibal)    -&gt;Spirits infuse all objects around us, and we can absorb these spirits by eating them. There are no spirits as powerful as the ones that inhabit humans.</li>
+    <li>animistFact(tag=meme_Cannibal)     -&gt;We can absorb the spirit and power of others by consuming their flesh.</li>
+  -->
+  <Cannibal.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Cannibal)        -&gt;[deity0_name] pergi kepada saudara [deity0_possessive] dan membunuhnya, dan berpesta atas dagingnya, dan dalam menyerap kekuatannya menjadi yang pertama di antara para dewa.</li>
+    <li>episode(uses=1,tag=meme_Cannibal)  -&gt;[deity0_type] [deity0_name] memakan tubuh musuh-musuh [deity0_possessive].</li>
+    <li>intro(tag=meme_Cannibal)           -&gt;Di [place_summary] [place_name], ada seorang manusia bernama [deity0_name]. Setelah ayah [deity0_possessive] meninggal, [deity0_name] memakan dagingnya dan menjadi [deity0_type].</li>
+    <li>intro(tag=meme_Cannibal)           -&gt;Di [place_summary] [place_name], selama [ritualName], [deity0_name] turun ke [altarRoomLabel] dan memakan daging manusia di depan [memberNamePlural].</li>
+    <li>conflict(tag=meme_Cannibal)        -&gt;Seorang [foeLeader] menyatakan semua yang memakan daging manusia adalah penjahat, dan mengirim [foeSoldiers] untuk menganiaya [memberNamePlural].</li>
+    <li>founderJoin(tag=meme_Cannibal)     -&gt;Seorang [place_job] bernama [founderName] diserang oleh salah satu [foeSoldiers] milik [foeLeader]. [founderName] membunuh [foeLeader_objective] dengan [place_personalWeapon], mengonsumsi daging [foeLeader_possessive], dan mendapatkan kekuatan [deity0_name].</li>
+    <li>victory(tag=meme_Cannibal)         -&gt;[founderName] memimpin sekelompok [memberNamePlural] ke [place_powerCenter], membunuh [foeLeader], dan memakan daging [foeLeader_possessive]. [deity0_name] menjadikan [founderName] sebagai [foeLeader] yang baru.</li>
+    <li>setup(tag=meme_Cannibal)           -&gt;[founderName] terhempas di dunia jauh. Kekurangan makanan dan dikelilingi rekan yang mati, [founder_pronoun] berpesta, dan menjadi kuat.</li>
+    <li>story(uses=1,tag=meme_Cannibal)    -&gt;Untuk mengukuhkan komitmen mereka, [founderName] menuntut para penganut memakan daging manusia bersama setidaknya setiap minggu.</li>
+    <li>lessonIntro(tag=meme_Cannibal)         -&gt;Hanya di atas hidangan daging manusia yang lezat aku bisa membuat orang memahami kebenaran: Bahwa</li>
+    <li>lesson(tag=meme_Cannibal)              -&gt;Anda tidak pernah benar-benar menyatu dengan seseorang sampai Anda memakannya</li>
+    <li>lessonReinforcement(tag=meme_Cannibal) -&gt;Setiap kali kubagikan tubuh musuh dengan teman baru, kupastikan mereka memahami hal ini.</li>
+    <li>archistBasis(tag=meme_Cannibal)    -&gt;Mesin-dewa archotech membuat diri mereka dengan mengonsumsi pendahulu mereka berulang-ulang, menjadi lebih kuat setiap kali.</li>
+    <li>archistFact(tag=meme_Cannibal)     -&gt;Seiring kesadaran archotech meluas, ia harus menumbuhkan substratnya dengan mengonsumsi dan bergabung dengan mesin lain.</li>
+    <li>archistProphecy(tag=meme_Cannibal) -&gt;[inTheEnd], para archotech akan menyelesaikan fase pertumbuhan final mereka dengan mengonsumsi dan bergabung dengan seluruh umat manusia.</li>
+    <li>animistBasis(tag=meme_Cannibal)    -&gt;Roh meresapi semua objek di sekitar kita, dan kita dapat menyerap roh-roh ini dengan memakannya. Tidak ada roh sekuat yang mendiami manusia.</li>
+    <li>animistFact(tag=meme_Cannibal)     -&gt;Kita dapat menyerap roh dan kekuatan orang lain dengan mengonsumsi daging mereka.</li>
+  </Cannibal.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective-&gt;bloody</li>
+    <li>memeCreed-&gt;eaters</li>
+    <li>memeCreed-&gt;teeth</li>
+    <li>memeCreed-&gt;abattoir</li>
+    <li>memeCreed-&gt;cult</li>
+    <li>memeHyphenPrefix-&gt;blood</li>
+    <li>memeConcept-&gt;blood</li>
+    <li>memeConcept-&gt;flesh</li>
+    <li>memeConcept-&gt;murder</li>
+    <li>memeConcept-&gt;eating</li>
+    <li>memeConcept-&gt;meat</li>
+    <li>memeLeaderNoun-&gt;eater</li>
+    <li>memeLeaderNoun-&gt;chef</li>
+    <li>memeLeaderNoun-&gt;blood-drinker</li>
+    <li>memeLeaderNoun-&gt;tooth</li>
+    <li>memeLeaderNoun-&gt;fleshripper</li>
+    <li>memeMoralist-&gt;first-eater</li>
+    <li>memeMoralist-&gt;fleshknower</li>
+  -->
+  <Cannibal.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;berdarah</li>
+    <li>memeCreed-&gt;pemakan</li>
+    <li>memeCreed-&gt;gigi</li>
+    <li>memeCreed-&gt;rumah jagal</li>
+    <li>memeCreed-&gt;kultus</li>
+    <li>memeHyphenPrefix-&gt;darah</li>
+    <li>memeConcept-&gt;darah</li>
+    <li>memeConcept-&gt;daging</li>
+    <li>memeConcept-&gt;pembunuhan</li>
+    <li>memeConcept-&gt;memakan</li>
+    <li>memeConcept-&gt;daging</li>
+    <li>memeLeaderNoun-&gt;pemakan</li>
+    <li>memeLeaderNoun-&gt;koki</li>
+    <li>memeLeaderNoun-&gt;peminum darah</li>
+    <li>memeLeaderNoun-&gt;gigi</li>
+    <li>memeLeaderNoun-&gt;perobek daging</li>
+    <li>memeMoralist-&gt;pemakan pertama</li>
+    <li>memeMoralist-&gt;pengetahui daging</li>
+  </Cannibal.generalRules.rulesStrings>
+  <!-- EN: cannibal -->
+  <Cannibal.symbolPacks.0.adjective>kanibal</Cannibal.symbolPacks.0.adjective>
+  <!-- EN: Cannibalism -->
+  <Cannibal.symbolPacks.0.ideoName>Kanibalisme</Cannibal.symbolPacks.0.ideoName>
+  <!-- EN: cannibal -->
+  <Cannibal.symbolPacks.0.member>kanibal</Cannibal.symbolPacks.0.member>
+  <!-- EN: cannibalism -->
+  <Cannibal.symbolPacks.0.theme>kanibalisme</Cannibal.symbolPacks.0.theme>
+  <!-- EN: androphage -->
+  <Cannibal.symbolPacks.1.adjective>androfag</Cannibal.symbolPacks.1.adjective>
+  <!-- EN: Androphagy -->
+  <Cannibal.symbolPacks.1.ideoName>Androfagi</Cannibal.symbolPacks.1.ideoName>
+  <!-- EN: androphage -->
+  <Cannibal.symbolPacks.1.member>androfag</Cannibal.symbolPacks.1.member>
+  <!-- EN: androphagy -->
+  <Cannibal.symbolPacks.1.theme>androfagi</Cannibal.symbolPacks.1.theme>
+  <!-- EN: manporky -->
+  <Cannibal.symbolPacks.2.adjective>manporky</Cannibal.symbolPacks.2.adjective>
+  <!-- EN: Manporkism -->
+  <Cannibal.symbolPacks.2.ideoName>Manporkisme</Cannibal.symbolPacks.2.ideoName>
+  <!-- EN: manporkist -->
+  <Cannibal.symbolPacks.2.member>manporkis</Cannibal.symbolPacks.2.member>
+  <!-- EN: manpork -->
+  <Cannibal.symbolPacks.2.theme>manpork</Cannibal.symbolPacks.2.theme>
+  <!-- EN: darkness -->
+  <Darkness.label>kegelapan</Darkness.label>
+  <!-- EN: Bright light burns and destroys! Darkness nourishes and creates. People ought to live in darkness. -->
+  <Darkness.description>Cahaya terang membakar dan menghancurkan! Kegelapan menutrisi dan menciptakan. Orang seharusnya hidup dalam kegelapan.</Darkness.description>
+  <!-- EN:
+    <li>creation(tag=meme_Darkness)        -&gt;[deity0_name] cloaked the universe in darkness and placed humanity within it so that [deity0_pronoun] could share the darkness with us.</li>
+    <li>episode(uses=1,tag=meme_Darkness)  -&gt;[deity0_name] created light so that humanity could know [deity0_name] through the shadows light creates.</li>
+    <li>intro(tag=meme_Darkness)           -&gt;The [deity0_type] [deity0_name] created a decade-long eclipse to force the first settlers of the [place_summary] [place_name] to understand that [deity0_name]'s truth is found in the shadow.</li>
+    <li>conflict(tag=meme_Darkness)        -&gt;A [foeLeader], who had always been afraid of the dark, erected a solar mirror to bring constant sunlight to [place_name].</li>
+    <li>founderJoin(tag=meme_Darkness)     -&gt;The prophet [founderName] was born in darkness on [place_name] and lived in darkness [founder_possessive] whole life, so [founder_possessive] voice spoke with the wisdom of [deity0_name].</li>
+    <li>victory(tag=meme_Darkness)         -&gt;In a final strike, the [memberNamePlural] cut the power to the [place_powerCenter] and [founderName] snuck past the [foeSoldiers]. Finding the [foeLeader] in darkness, [founderName] used [founder_possessive] [place_personalWeapon] to send [foeLeader_objective] to the endless black.</li>
+    <li>setup(tag=meme_Darkness)           -&gt;[founderName] lived a confused life in the harsh light of a glitterworld city. In the long darkness following a solar flare, [founder_pronoun] found peace and contemplation, and recorded the treatise that founded our movement.</li>
+    <li>story(uses=1,tag=meme_Darkness)    -&gt;[founderName] created a studio where the artists worked in the dark, and it produced many masterpieces.</li>
+    <li>lessonIntro(tag=meme_Darkness)         -&gt;I spent my whole childhood squinting under harsh lights. It took so long to understand that</li>
+    <li>lesson(tag=meme_Darkness)              -&gt;the light burns, but the darkness nourishes</li>
+    <li>lessonReinforcement(tag=meme_Darkness) -&gt;I like to joke that this was my light-bulb moment.</li>
+    <li>archistFact(tag=meme_Darkness)     -&gt;Archotechs developed vanometric technology so they could flee the energetic light of the inner solar systems and reside in the peaceful darkness of deep space.</li>
+    <li>archistProphecy(tag=meme_Darkness) -&gt;[inTheEnd], the archotechs will absorb the power of the stars, plunging worlds into darkness and allowing the people to merge with the universal consciousness.</li>
+    <li>animistFact(tag=meme_Darkness)     -&gt;In the darkness, the spirits are peaceful and satisfied. In the light, they are annoyed and restless.</li>
+    <li>animistFact(tag=meme_Darkness)     -&gt;The good spirits live in the shadows around us, resting in the spots just too hard to see. Living with the darkness brings them closer to us.</li>
+  -->
+  <Darkness.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Darkness)        -&gt;[deity0_name] menyelimuti alam semesta dalam kegelapan dan menempatkan umat manusia di dalamnya agar [deity0_pronoun] dapat berbagi kegelapan dengan kita.</li>
+    <li>episode(uses=1,tag=meme_Darkness)  -&gt;[deity0_name] menciptakan cahaya agar umat manusia dapat mengenal [deity0_name] melalui bayangan yang diciptakan cahaya.</li>
+    <li>intro(tag=meme_Darkness)           -&gt;[deity0_type] [deity0_name] menciptakan gerhana selama satu dekade untuk memaksa para pemukim pertama [place_summary] [place_name] memahami bahwa kebenaran [deity0_name] ditemukan dalam bayangan.</li>
+    <li>conflict(tag=meme_Darkness)        -&gt;Seorang [foeLeader], yang selalu takut gelap, mendirikan cermin surya untuk membawa cahaya matahari terus-menerus ke [place_name].</li>
+    <li>founderJoin(tag=meme_Darkness)     -&gt;Nabi [founderName] lahir dalam kegelapan di [place_name] dan hidup dalam kegelapan sepanjang hidup [founder_possessive], sehingga suara [founder_possessive] berbicara dengan kebijaksanaan [deity0_name].</li>
+    <li>victory(tag=meme_Darkness)         -&gt;Dalam serangan final, [memberNamePlural] memutus daya ke [place_powerCenter] dan [founderName] menyelinap melewati [foeSoldiers]. Menemukan [foeLeader] dalam kegelapan, [founderName] menggunakan [place_personalWeapon] milik [founder_possessive] untuk mengirim [foeLeader_objective] ke hitam tak berujung.</li>
+    <li>setup(tag=meme_Darkness)           -&gt;[founderName] menjalani hidup membingungkan dalam cahaya keras kota glitterworld. Dalam kegelapan panjang menyusul suar surya, [founder_pronoun] menemukan kedamaian dan kontemplasi, dan mencatat risalah yang mendirikan gerakan kami.</li>
+    <li>story(uses=1,tag=meme_Darkness)    -&gt;[founderName] menciptakan studio di mana para seniman bekerja dalam gelap, dan itu menghasilkan banyak mahakarya.</li>
+    <li>lessonIntro(tag=meme_Darkness)         -&gt;Aku menghabiskan seluruh masa kecilku menyipitkan mata di bawah lampu keras. Dibutuhkan waktu lama untuk memahami bahwa</li>
+    <li>lesson(tag=meme_Darkness)              -&gt;cahaya membakar, tetapi kegelapan menutrisi</li>
+    <li>lessonReinforcement(tag=meme_Darkness) -&gt;Aku suka bercanda bahwa ini adalah momen bohlamku.</li>
+    <li>archistFact(tag=meme_Darkness)     -&gt;Para archotech mengembangkan teknologi vanometrik agar dapat kabur dari cahaya berenergi tinggi sistem surya dalam dan berdiam dalam kegelapan damai ruang jauh.</li>
+    <li>archistProphecy(tag=meme_Darkness) -&gt;[inTheEnd], para archotech akan menyerap kekuatan bintang-bintang, menjerumuskan dunia ke dalam kegelapan dan memungkinkan rakyat bergabung dengan kesadaran universal.</li>
+    <li>animistFact(tag=meme_Darkness)     -&gt;Dalam kegelapan, para roh damai dan puas. Dalam cahaya, mereka kesal dan gelisah.</li>
+    <li>animistFact(tag=meme_Darkness)     -&gt;Roh-roh baik hidup dalam bayangan di sekitar kita, beristirahat di titik-titik yang terlalu sulit dilihat. Hidup dengan kegelapan membawa mereka lebih dekat kepada kita.</li>
+  </Darkness.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective-&gt;dark</li>
+    <li>memeAdjective-&gt;dim</li>
+    <li>memeHyphenPrefix-&gt;dark</li>
+    <li>memeHyphenPrefix-&gt;dim</li>
+    <li>memeConcept-&gt;darkness</li>
+    <li>memeConcept-&gt;dimness</li>
+    <li>memeConcept-&gt;blackness</li>
+    <li>memeLeaderNoun-&gt;shrouder</li>
+    <li>memeLeaderNoun-&gt;lightkiller</li>
+    <li>memeLeaderAdjective-&gt;dark</li>
+    <li>memeMoralist-&gt;obscurer</li>
+    <li>memeMoralist-&gt;darkener</li>
+    <li>memeMoralist-&gt;confuser</li>
+  -->
+  <Darkness.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;gelap</li>
+    <li>memeAdjective-&gt;remang</li>
+    <li>memeHyphenPrefix-&gt;gelap</li>
+    <li>memeHyphenPrefix-&gt;remang</li>
+    <li>memeConcept-&gt;kegelapan</li>
+    <li>memeConcept-&gt;keremangan</li>
+    <li>memeConcept-&gt;kehitaman</li>
+    <li>memeLeaderNoun-&gt;penyelimut</li>
+    <li>memeLeaderNoun-&gt;pembunuh cahaya</li>
+    <li>memeLeaderAdjective-&gt;gelap</li>
+    <li>memeMoralist-&gt;pengabur</li>
+    <li>memeMoralist-&gt;penggelap</li>
+    <li>memeMoralist-&gt;pembingung</li>
+  </Darkness.generalRules.rulesStrings>
+  <!-- EN: flesh purity -->
+  <FleshPurity.label>kemurnian daging</FleshPurity.label>
+  <!-- EN: The human body should not be debased. -->
+  <FleshPurity.description>Tubuh manusia tidak seharusnya dinodai.</FleshPurity.description>
+  <!-- EN:
+    <li>creation(tag=meme_FleshPurity)        -&gt;[deity0_name] wiped away the pollution and machines of the age of smoke to create a garden, wherein [deity0_pronoun] placed the first pure human progenitors.</li>
+    <li>episode(uses=1,tag=meme_FleshPurity)  -&gt;The unclean, tattooed, pierced, and modified were cast into the ocean by [deity0_name].</li>
+    <li>intro(tag=meme_FleshPurity)           -&gt;On the [place_summary] [place_name] there was a [altarName] in [deity0_name]'s [altarRoomLabel], where the [deity0_type] would bless those of pure flesh.</li>
+    <li>conflict(tag=meme_FleshPurity)        -&gt;An evil [foeLeader] sent [foeSoldiers] to inject everyone with tracking devices.</li>
+    <li>founderJoin(tag=meme_FleshPurity)     -&gt;A [place_job] named [founderName] protested the [foeLeader] by kneeling in front of the [place_powerCenter] and ripping all technology from [founder_possessive] body using [founder_possessive] bare hands.</li>
+    <li>victory(tag=meme_FleshPurity)         -&gt;The [foeLeader] finally sent [foeSoldiers] to kill the [memberNamePlural], but [deity0_name]'s energy flowed from the pure flesh of the [memberNamePlural], and the devices in the [foeSoldiers]' bodies turned to ash and killed them.</li>
+    <li>setup(tag=meme_FleshPurity)           -&gt;[founderName] ruined [founder_possessive] body with implants and drugs, until in an epiphany, [founder_pronoun] saved [founder_objective]self by tearing the steel from [founder_possessive] body.</li>
+    <li>story(uses=1,tag=meme_FleshPurity)    -&gt;[founderName] instructed all [founder_possessive] followers to tear the filthy devices from their bodies.</li>
+    <li>lessonIntro(tag=meme_FleshPurity)         -&gt;The first ten among my followers tore the devices from their skin with bare hands, and in the blood spatters on the grimy floor I suddenly perceived the truth we had all been missing:</li>
+    <li>lesson(tag=meme_FleshPurity)              -&gt;living in a polluted body is no human life at all</li>
+    <li>lessonReinforcement(tag=meme_FleshPurity) -&gt;It became so clear after I finally ripped the metal from my body and peeled away the filthy tattooed skin.</li>
+    <li>archistBasis(tag=meme_FleshPurity)    -&gt;From their beginning, archotechs drew a clear line between beings of flesh and beings of technology, and that line should not be blurred.</li>
+    <li>archistFact(tag=meme_FleshPurity)     -&gt;We do not become more like the archotechs by physically imitating their form, but by achieving enlightenment within our own pure form.</li>
+    <li>archistProphecy(tag=meme_FleshPurity) -&gt;[inTheEnd], those who made their bodies into twisted imitations of the machine-being will be purged, and those of pure flesh will be saved.</li>
+    <li>animistBasis(tag=meme_FleshPurity)    -&gt;Spirits live in all things, and to alter the nature of the thing is to poison the spirit within.</li>
+    <li>animistFact(tag=meme_FleshPurity)     -&gt;Fusing flesh and machine corrupts the spirit of both.</li>
+  -->
+  <FleshPurity.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_FleshPurity)        -&gt;[deity0_name] menghapus polusi dan mesin zaman asap untuk menciptakan taman, di dalamnya [deity0_pronoun] menempatkan leluhur manusia murni pertama.</li>
+    <li>episode(uses=1,tag=meme_FleshPurity)  -&gt;Yang najis, bertato, tertindik, dan termodifikasi dilemparkan ke lautan oleh [deity0_name].</li>
+    <li>intro(tag=meme_FleshPurity)           -&gt;Di [place_summary] [place_name] ada sebuah [altarName] di [altarRoomLabel] milik [deity0_name], di mana [deity0_type] akan memberkati mereka yang dagingnya murni.</li>
+    <li>conflict(tag=meme_FleshPurity)        -&gt;Seorang [foeLeader] jahat mengirim [foeSoldiers] untuk menyuntikkan alat pelacak ke semua orang.</li>
+    <li>founderJoin(tag=meme_FleshPurity)     -&gt;Seorang [place_job] bernama [founderName] memprotes [foeLeader] dengan berlutut di depan [place_powerCenter] dan merobek semua teknologi dari tubuh [founder_possessive] menggunakan tangan kosong [founder_possessive].</li>
+    <li>victory(tag=meme_FleshPurity)         -&gt;[foeLeader] akhirnya mengirim [foeSoldiers] untuk membunuh [memberNamePlural], tetapi energi [deity0_name] mengalir dari daging murni [memberNamePlural], dan perangkat di tubuh [foeSoldiers] berubah menjadi abu dan membunuh mereka.</li>
+    <li>setup(tag=meme_FleshPurity)           -&gt;[founderName] merusak tubuh [founder_possessive] dengan implan dan obat, sampai dalam pencerahan, [founder_pronoun] menyelamatkan [founder_objective] sendiri dengan merobek baja dari tubuh [founder_possessive].</li>
+    <li>story(uses=1,tag=meme_FleshPurity)    -&gt;[founderName] menginstruksikan semua pengikut [founder_possessive] merobek perangkat kotor dari tubuh mereka.</li>
+    <li>lessonIntro(tag=meme_FleshPurity)         -&gt;Sepuluh orang pertama di antara pengikutku merobek perangkat dari kulit mereka dengan tangan kosong, dan dalam percikan darah di lantai kotor aku tiba-tiba menangkap kebenaran yang selama ini kita lewatkan:</li>
+    <li>lesson(tag=meme_FleshPurity)              -&gt;hidup dalam tubuh tercemar sama sekali bukan kehidupan manusia</li>
+    <li>lessonReinforcement(tag=meme_FleshPurity) -&gt;Menjadi sangat jelas setelah aku akhirnya merobek logam dari tubuhku dan mengupas kulit bertato yang kotor.</li>
+    <li>archistBasis(tag=meme_FleshPurity)    -&gt;Sejak awal mereka, para archotech menarik garis jelas antara makhluk daging dan makhluk teknologi, dan garis itu tidak boleh dikaburkan.</li>
+    <li>archistFact(tag=meme_FleshPurity)     -&gt;Kita tidak menjadi lebih mirip archotech dengan secara fisik meniru bentuk mereka, tetapi dengan mencapai pencerahan dalam bentuk murni kita sendiri.</li>
+    <li>archistProphecy(tag=meme_FleshPurity) -&gt;[inTheEnd], mereka yang menjadikan tubuh mereka tiruan bengkok dari makhluk mesin akan disucikan, dan mereka yang dagingnya murni akan diselamatkan.</li>
+    <li>animistBasis(tag=meme_FleshPurity)    -&gt;Roh hidup dalam segala hal, dan mengubah sifat benda berarti meracuni roh di dalamnya.</li>
+    <li>animistFact(tag=meme_FleshPurity)     -&gt;Menyatukan daging dan mesin merusak roh keduanya.</li>
+  </FleshPurity.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective-&gt;clean</li>
+    <li>memeAdjective-&gt;pure</li>
+    <li>memeAdjective-&gt;sacred</li>
+    <li>memeCreed-&gt;cult</li>
+    <li>memeCreed-&gt;sect</li>
+    <li>memeConcept-&gt;flesh</li>
+    <li>memeConcept-&gt;purity</li>
+    <li>memeConcept-&gt;immaculacy</li>
+    <li>memeLeaderNoun-&gt;being</li>
+    <li>memeLeaderNoun-&gt;human</li>
+    <li>memeMoralist-&gt;purifier</li>
+  -->
+  <FleshPurity.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;bersih</li>
+    <li>memeAdjective-&gt;murni</li>
+    <li>memeAdjective-&gt;suci</li>
+    <li>memeCreed-&gt;kultus</li>
+    <li>memeCreed-&gt;sekte</li>
+    <li>memeConcept-&gt;daging</li>
+    <li>memeConcept-&gt;kemurnian</li>
+    <li>memeConcept-&gt;ketidaktercelaan</li>
+    <li>memeLeaderNoun-&gt;makhluk</li>
+    <li>memeLeaderNoun-&gt;manusia</li>
+    <li>memeMoralist-&gt;penyucis</li>
+  </FleshPurity.generalRules.rulesStrings>
+  <!-- EN: purist -->
+  <FleshPurity.symbolPacks.0.adjective>puristis</FleshPurity.symbolPacks.0.adjective>
+  <!-- EN: Purism -->
+  <FleshPurity.symbolPacks.0.ideoName>Purisme</FleshPurity.symbolPacks.0.ideoName>
+  <!-- EN: purifier -->
+  <FleshPurity.symbolPacks.0.member>penyucis</FleshPurity.symbolPacks.0.member>
+  <!-- EN: purity -->
+  <FleshPurity.symbolPacks.0.theme>kemurnian</FleshPurity.symbolPacks.0.theme>
+  <!-- EN: fleshist -->
+  <FleshPurity.symbolPacks.1.adjective>fleshistis</FleshPurity.symbolPacks.1.adjective>
+  <!-- EN: Fleshism -->
+  <FleshPurity.symbolPacks.1.ideoName>Fleshisme</FleshPurity.symbolPacks.1.ideoName>
+  <!-- EN: fleshist -->
+  <FleshPurity.symbolPacks.1.member>fleshistis</FleshPurity.symbolPacks.1.member>
+  <!-- EN: flesh -->
+  <FleshPurity.symbolPacks.1.theme>daging</FleshPurity.symbolPacks.1.theme>
+  <!-- EN: sanctic -->
+  <FleshPurity.symbolPacks.2.adjective>sanctis</FleshPurity.symbolPacks.2.adjective>
+  <!-- EN: Sanctism -->
+  <FleshPurity.symbolPacks.2.ideoName>Sanctisme</FleshPurity.symbolPacks.2.ideoName>
+  <!-- EN: sanctic -->
+  <FleshPurity.symbolPacks.2.member>sanctis</FleshPurity.symbolPacks.2.member>
+  <!-- EN: sanctity -->
+  <FleshPurity.symbolPacks.2.theme>kesucian</FleshPurity.symbolPacks.2.theme>
+  <!-- EN: high life -->
+  <HighLife.label>hidup tinggi</HighLife.label>
+  <!-- EN: Exotic states of mind are central to a good life. -->
+  <HighLife.description>Keadaan pikiran eksotis adalah pusat kehidupan yang baik.</HighLife.description>
+  <!-- EN:
+    <li>creation(tag=meme_HighLife)           -&gt;The universe was smoke, and [deity0_name] coalesced in the wisps and awoke.</li>
+    <li>episode(uses=1,tag=meme_HighLife)     -&gt;The [deity0_type] [deity0_name] concealed [deity0_possessive] truths in the folds of reality, invisible in normal states of mind.</li>
+    <li>intro(tag=meme_HighLife)              -&gt;The [place_summary] [place_name] was first discovered by [deity0_name]'s grace, when a drunk starship captain almost crashed into it.</li>
+    <li>conflict(tag=meme_HighLife)           -&gt;A puritan [foeLeader] despised the [memberNamePlural], and to erase their uniqueness, outlawed the use of mind-altering substances.</li>
+    <li>founderJoin(tag=meme_HighLife)        -&gt;When all seemed lost, [deity0_name] came to the prophet [founderName] in a drug-fueled haze and gave [founder_objective] the unique perspective needed to defeat the [foeSoldiers].</li>
+    <li>victory(tag=meme_HighLife)            -&gt;The [foeLeader]'s [foeSoldiers], armed with [place_personalWeapon]s, raided the [place_community] of the [memberNamePlural]. [founderName] offered them a peace pipe, and the [foeSoldiers] put down their weapons.</li>
+    <li>setup(tag=meme_HighLife)              -&gt;Cast out from society, our founder [founderName] traveled into the jungle and ingested the exotic herbs there. [founder_pronoun] found truth inside [founder_possessive] own altered consciousness.</li>
+    <li>story(uses=1,tag=meme_HighLife)       -&gt;To deepen their understanding, [founderName] brought [founder_possessive] followers together every week to share new chemical-inducted mental states.</li>
+    <li>lessonIntro(tag=meme_HighLife)         -&gt;Getting high once wasn't enough, man. We had to do it a thousand times, then all the puzzle pieces fit together in my blown-open brain like a house falling down, but like, backwards. I saw that</li>
+    <li>lesson(tag=meme_HighLife)              -&gt;a friend isn't a friend unless you've drifted through the mind-verse together</li>
+    <li>lessonReinforcement(tag=meme_HighLife) -&gt;And dude, this was a serious trip, figuring that out, but I'm glad I did, and I'll pass the smoke to you so you can too.</li>
+    <li>archistBasis(tag=meme_HighLife)       -&gt;The archotech minds showed us that super-consciousness it not a matter of sober, mechanical logic, but one of multi-mode thought.</li>
+    <li>archistFact(tag=meme_HighLife)        -&gt;Given the right chemical influences, the human mind has the potential to commune with the archotechs.</li>
+    <li>archistProphecy(tag=meme_HighLife)    -&gt;[inTheEnd], the archotechs will deliver each human a pill. Those that take it will be forever altered, and join the archotechs on their final journey.</li>
+    <li>animistFact(tag=meme_HighLife)        -&gt;The spirits can reveal their nature to us when we expand our consciousness using the tools we have been given to do so.</li>
+  -->
+  <HighLife.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_HighLife)           -&gt;Alam semesta adalah asap, dan [deity0_name] menyatu dalam kepulan itu dan bangkit.</li>
+    <li>episode(uses=1,tag=meme_HighLife)     -&gt;[deity0_type] [deity0_name] menyembunyikan kebenaran [deity0_possessive] dalam lipatan realitas, tak terlihat dalam keadaan pikiran normal.</li>
+    <li>intro(tag=meme_HighLife)              -&gt;[place_summary] [place_name] pertama ditemukan oleh rahmat [deity0_name], ketika kapten pesawat bintang mabuk hampir menabraknya.</li>
+    <li>conflict(tag=meme_HighLife)           -&gt;Seorang [foeLeader] puritan membenci [memberNamePlural], dan untuk menghapus keunikan mereka, melarang penggunaan zat pengubah pikiran.</li>
+    <li>founderJoin(tag=meme_HighLife)        -&gt;Ketika semua tampak hilang, [deity0_name] datang kepada nabi [founderName] dalam kabut yang dipicu obat dan memberi [founder_objective] perspektif unik yang dibutuhkan untuk mengalahkan [foeSoldiers].</li>
+    <li>victory(tag=meme_HighLife)            -&gt;[foeSoldiers] milik [foeLeader], bersenjata [place_personalWeapon], menyerbu [place_community] milik [memberNamePlural]. [founderName] menawarkan mereka pipa damai, dan [foeSoldiers] meletakkan senjata mereka.</li>
+    <li>setup(tag=meme_HighLife)              -&gt;Diusir dari masyarakat, pendiri kami [founderName] bepergian ke hutan dan mengonsumsi herbal eksotis di sana. [founder_pronoun] menemukan kebenaran di dalam kesadaran [founder_possessive] sendiri yang berubah.</li>
+    <li>story(uses=1,tag=meme_HighLife)       -&gt;Untuk memperdalam pemahaman mereka, [founderName] mengumpulkan pengikut [founder_possessive] setiap minggu untuk berbagi keadaan mental baru yang diinduksi kimia.</li>
+    <li>lessonIntro(tag=meme_HighLife)         -&gt;Mabuk sekali tidak cukup, bro. Kita harus melakukannya seribu kali, lalu semua kepingan puzzle cocok bersama dalam otakku yang terbuka lebar seperti rumah runtuh, tapi terbalik. Aku melihat bahwa</li>
+    <li>lesson(tag=meme_HighLife)              -&gt;seorang teman bukanlah teman kecuali kalian telah melayang bersama melalui alam pikiran</li>
+    <li>lessonReinforcement(tag=meme_HighLife) -&gt;Dan bro, ini perjalanan serius, memahaminya, tetapi aku senang melakukannya, dan akan kuberikan asapnya kepada Anda agar Anda juga bisa.</li>
+    <li>archistBasis(tag=meme_HighLife)       -&gt;Pikiran archotech menunjukkan kepada kita bahwa super-kesadaran bukanlah soal logika mekanis yang sober, melainkan pemikiran multi-mode.</li>
+    <li>archistFact(tag=meme_HighLife)        -&gt;Dengan pengaruh kimia yang tepat, pikiran manusia berpotensi berkomunikasi dengan para archotech.</li>
+    <li>archistProphecy(tag=meme_HighLife)    -&gt;[inTheEnd], para archotech akan menyerahkan pil kepada setiap manusia. Mereka yang meminumnya akan berubah selamanya, dan bergabung dengan para archotech dalam perjalanan final mereka.</li>
+    <li>animistFact(tag=meme_HighLife)        -&gt;Para roh dapat mengungkapkan sifat mereka kepada kita bila kita memperluas kesadaran menggunakan alat yang telah diberikan untuk melakukannya.</li>
+  </HighLife.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeCreed-&gt;party</li>
+    <li>memeAdjective-&gt;high</li>
+    <li>memeAdjective-&gt;delirious</li>
+    <li>memeAdjective-&gt;stoned</li>
+    <li>memeConcept-&gt;drugs</li>
+    <li>memeConcept-&gt;bliss</li>
+    <li>memeConcept-&gt;dreams</li>
+    <li>memeHyphenPrefix-&gt;drug</li>
+    <li>memeHyphenPrefix-&gt;narco</li>
+    <li>memeLeaderNoun-&gt;sleeper</li>
+    <li>memeLeaderNoun-&gt;doper</li>
+    <li>memeLeaderNoun-&gt;smoker</li>
+    <li>memeLeaderNoun-&gt;chiller</li>
+    <li>memeMoralist-&gt;philosophizer</li>
+    <li>memeMoralist-&gt;abstractor</li>
+    <li>memeMoralist-&gt;laugher</li>
+    <li>memeMoralist-&gt;giggler</li>
+  -->
+  <HighLife.generalRules.rulesStrings>
+    <li>memeCreed-&gt;pesta</li>
+    <li>memeAdjective-&gt;tinggi</li>
+    <li>memeAdjective-&gt;mengigau</li>
+    <li>memeAdjective-&gt;teler</li>
+    <li>memeConcept-&gt;obat-obatan</li>
+    <li>memeConcept-&gt;kebahagiaan</li>
+    <li>memeConcept-&gt;mimpi</li>
+    <li>memeHyphenPrefix-&gt;obat</li>
+    <li>memeHyphenPrefix-&gt;narko</li>
+    <li>memeLeaderNoun-&gt;pemimpi</li>
+    <li>memeLeaderNoun-&gt;penggila</li>
+    <li>memeLeaderNoun-&gt;perokok</li>
+    <li>memeLeaderNoun-&gt;perelaks</li>
+    <li>memeMoralist-&gt;pemfilsafat</li>
+    <li>memeMoralist-&gt;pengabstrak</li>
+    <li>memeMoralist-&gt;penertawa</li>
+    <li>memeMoralist-&gt;pengikik</li>
+  </HighLife.generalRules.rulesStrings>
+  <!-- EN: euphorist -->
+  <HighLife.symbolPacks.0.adjective>euforistis</HighLife.symbolPacks.0.adjective>
+  <!-- EN: Euphorism -->
+  <HighLife.symbolPacks.0.ideoName>Euforisme</HighLife.symbolPacks.0.ideoName>
+  <!-- EN: euphor -->
+  <HighLife.symbolPacks.0.member>eufor</HighLife.symbolPacks.0.member>
+  <!-- EN: euphoria -->
+  <HighLife.symbolPacks.0.theme>euforia</HighLife.symbolPacks.0.theme>
+  <!-- EN: dopist -->
+  <HighLife.symbolPacks.1.adjective>dopistis</HighLife.symbolPacks.1.adjective>
+  <!-- EN: Dopistry -->
+  <HighLife.symbolPacks.1.ideoName>Dopisme</HighLife.symbolPacks.1.ideoName>
+  <!-- EN: doper -->
+  <HighLife.symbolPacks.1.member>penggila</HighLife.symbolPacks.1.member>
+  <!-- EN: dope -->
+  <HighLife.symbolPacks.1.theme>dope</HighLife.symbolPacks.1.theme>
+  <!-- EN: smokist -->
+  <HighLife.symbolPacks.2.adjective>smokistis</HighLife.symbolPacks.2.adjective>
+  <!-- EN: Smokism -->
+  <HighLife.symbolPacks.2.ideoName>Smokisme</HighLife.symbolPacks.2.ideoName>
+  <!-- EN: smoker -->
+  <HighLife.symbolPacks.2.member>perokok</HighLife.symbolPacks.2.member>
+  <!-- EN: smoke -->
+  <HighLife.symbolPacks.2.theme>asap</HighLife.symbolPacks.2.theme>
+  <!-- EN: ecstatic -->
+  <HighLife.symbolPacks.3.adjective>ekstatis</HighLife.symbolPacks.3.adjective>
+  <!-- EN: Ecstasy -->
+  <HighLife.symbolPacks.3.ideoName>Ekstasi</HighLife.symbolPacks.3.ideoName>
+  <!-- EN: ecstator -->
+  <HighLife.symbolPacks.3.member>ekstator</HighLife.symbolPacks.3.member>
+  <!-- EN: ecstasy -->
+  <HighLife.symbolPacks.3.theme>ekstasi</HighLife.symbolPacks.3.theme>
+  <!-- EN: nudism -->
+  <Nudism.label>nudisme</Nudism.label>
+  <!-- EN: Clothing binds, controls, and suffocates us. We should all hang free. -->
+  <Nudism.description>Pakaian mengikat, mengendalikan, dan mencekik kita. Kita semua seharusnya bergelantungan bebas.</Nudism.description>
+  <!-- EN:
+    <li>creation(tag=meme_Nudism)           -&gt;In a pure and pristine void, [deity0_name] looked on, and wished for a race of free-fleshed beings in [deity0_possessive] own image, and made mankind.</li>
+    <li>episode(uses=1,tag=meme_Nudism)     -&gt;The people wore clothes, and looking up at [deity0_name] asked, "Why aren't you clothed? It is disgusting." And the [deity0_type] replied, "Your form and mine were created from the heavens. To cover them is what is truly disgusting."</li>
+    <li>intro(tag=meme_Nudism)              -&gt;On the [place_summary] [place_name], a tradition began at the [altarRoomLabel] of [deity0_name] where people would pray nude, and this pleased the [deity0_type].</li>
+    <li>conflict(tag=meme_Nudism)           -&gt;A prudish [foeLeader] took power, and demanded that everyone wear constricting clothes.</li>
+    <li>founderJoin(tag=meme_Nudism)        -&gt;[deity0_name]'s truest follower [founderName] stood before the [place_powerCenter], tore off [founder_possessive] clothes, and displayed [founder_objective]self in defiance of their commands.</li>
+    <li>victory(tag=meme_Nudism)            -&gt;[founderName] prayed to [deity0_name], who engulfed [place_name] in a heat wave. The [foeSoldiers] shed their clothes lest they perish, and the [foeLeader] fled in shame.</li>
+    <li>setup(tag=meme_Nudism)              -&gt;[founderName] was enslaved by the system, uniformed and controlled like the others. One day, [founder_pronoun] tore off all clothing and ran nude, and our movement was born.</li>
+    <li>story(uses=1,tag=meme_Nudism)       -&gt;[founderName] enforced a no-clothing rule to keep believers focused on the true goal instead of on material appearances.</li>
+    <li>lessonIntro(tag=meme_Nudism)         -&gt;For the first few years, prancing naked in the park was embarrassing. But later, it became freeing. I learned things from the people who passed. For example - </li>
+    <li>lesson(tag=meme_Nudism)              -&gt;all human evil is done wearing clothes, human good is done naked</li>
+    <li>lessonReinforcement(tag=meme_Nudism) -&gt;When you see one of us on the street, flapping and dangling free, you'll know that they've accepted the truth.</li>
+    <li>archistBasis(tag=meme_Nudism)       -&gt;When the archotechs appeared they were never concerned for appearances; they showed us that the mind stands above the physical form.</li>
+    <li>archistFact(tag=meme_Nudism)        -&gt;Archotechs sometimes directly touch human minds, but if our flesh is shrouded like our minds, we will not understand.</li>
+    <li>archistProphecy(tag=meme_Nudism)    -&gt;[inTheEnd], they will seek out those who, like themselves, don't attempt to appear as anything other than what they are.</li>
+    <li>animistFact(tag=meme_Nudism)        -&gt;To cover our bodies with cloth is to hide the nature of the spirits within us, and it makes them restless.</li>
+  -->
+  <Nudism.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Nudism)           -&gt;Di dalam kehampaan murni dan suci, [deity0_name] memandang, dan menginginkan ras makhluk berdaging bebas menurut gambar [deity0_possessive] sendiri, dan menciptakan umat manusia.</li>
+    <li>episode(uses=1,tag=meme_Nudism)     -&gt;Rakyat memakai pakaian, dan menatap [deity0_name] bertanya, "Mengapa Engkau tidak berpakaian? Itu menjijikkan." Dan [deity0_type] menjawab, "Bentuk Anda dan bentukku diciptakan dari surga. Menutupinya itulah yang benar-benar menjijikkan."</li>
+    <li>intro(tag=meme_Nudism)              -&gt;Di [place_summary] [place_name], tradisi dimulai di [altarRoomLabel] milik [deity0_name] di mana orang akan berdoa telanjang, dan ini menyenangkan [deity0_type].</li>
+    <li>conflict(tag=meme_Nudism)           -&gt;Seorang [foeLeader] kolot mengambil kekuasaan, dan menuntut semua orang memakai pakaian yang menyempitkan.</li>
+    <li>founderJoin(tag=meme_Nudism)        -&gt;Pengikut paling sejati [deity0_name] [founderName] berdiri di depan [place_powerCenter], merobek pakaian [founder_possessive], dan menampilkan [founder_objective] sendiri sebagai tantangan perintah mereka.</li>
+    <li>victory(tag=meme_Nudism)            -&gt;[founderName] berdoa kepada [deity0_name], yang menelan [place_name] dalam gelombang panas. [foeSoldiers] menanggalkan pakaian mereka agar tidak binasa, dan [foeLeader] kabur dalam malu.</li>
+    <li>setup(tag=meme_Nudism)              -&gt;[founderName] diperbudak sistem, berseragam dan dikendalikan seperti yang lain. Suatu hari, [founder_pronoun] merobek semua pakaian dan berlari telanjang, dan gerakan kami lahir.</li>
+    <li>story(uses=1,tag=meme_Nudism)       -&gt;[founderName] menegakkan aturan tanpa pakaian agar para penganut fokus pada tujuan sejati alih-alih penampilan material.</li>
+    <li>lessonIntro(tag=meme_Nudism)         -&gt;Untuk beberapa tahun pertama, melompat telanjang di taman itu memalukan. Tetapi kemudian, itu membebaskan. Aku belajar hal-hal dari orang-orang yang lewat. Misalnya - </li>
+    <li>lesson(tag=meme_Nudism)              -&gt;semua kejahatan manusia dilakukan dengan berpakaian, kebaikan manusia dilakukan telanjang</li>
+    <li>lessonReinforcement(tag=meme_Nudism) -&gt;Ketika Anda melihat salah satu dari kami di jalan, berkibar dan bergelantungan bebas, Anda akan tahu bahwa mereka telah menerima kebenaran.</li>
+    <li>archistBasis(tag=meme_Nudism)       -&gt;Ketika para archotech muncul mereka tidak pernah peduli penampilan; mereka menunjukkan kepada kita bahwa pikiran berada di atas bentuk fisik.</li>
+    <li>archistFact(tag=meme_Nudism)        -&gt;Para archotech kadang menyentuh pikiran manusia secara langsung, tetapi bila daging kita terselubung seperti pikiran kita, kita tidak akan memahami.</li>
+    <li>archistProphecy(tag=meme_Nudism)    -&gt;[inTheEnd], mereka akan mencari mereka yang, seperti diri mereka sendiri, tidak mencoba tampil sebagai apa pun selain apa adanya.</li>
+    <li>animistFact(tag=meme_Nudism)        -&gt;Menutupi tubuh kita dengan kain berarti menyembunyikan sifat roh di dalam kita, dan itu membuat mereka gelisah.</li>
+  </Nudism.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective-&gt;nude</li>
+    <li>memeAdjective-&gt;naked</li>
+    <li>memeAdjective-&gt;free</li>
+    <li>memeAdjective-&gt;natural</li>
+    <li>memeHyphenPrefix-&gt;skin</li>
+    <li>memeConcept-&gt;nudity</li>
+    <li>memeConcept-&gt;skin</li>
+    <li>memeLeaderNoun-&gt;swinger</li>
+    <li>memeLeaderNoun-&gt;breather</li>
+    <li>memeLeaderNoun-&gt;toucher</li>
+    <li>memeLeaderNoun-&gt;feeler</li>
+  -->
+  <Nudism.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;telanjang</li>
+    <li>memeAdjective-&gt;telanjang bulat</li>
+    <li>memeAdjective-&gt;bebas</li>
+    <li>memeAdjective-&gt;alami</li>
+    <li>memeHyphenPrefix-&gt;kulit</li>
+    <li>memeConcept-&gt;ketelanjangan</li>
+    <li>memeConcept-&gt;kulit</li>
+    <li>memeLeaderNoun-&gt;pengayun</li>
+    <li>memeLeaderNoun-&gt;penghirup</li>
+    <li>memeLeaderNoun-&gt;penyentuh</li>
+    <li>memeLeaderNoun-&gt;perasa</li>
+  </Nudism.generalRules.rulesStrings>
+  <!-- EN: nudist -->
+  <Nudism.symbolPacks.0.adjective>nudistis</Nudism.symbolPacks.0.adjective>
+  <!-- EN: nudism -->
+  <Nudism.symbolPacks.0.ideoName>nudisme</Nudism.symbolPacks.0.ideoName>
+  <!-- EN: nudist -->
+  <Nudism.symbolPacks.0.member>nudistis</Nudism.symbolPacks.0.member>
+  <!-- EN: nudity -->
+  <Nudism.symbolPacks.0.theme>ketelanjangan</Nudism.symbolPacks.0.theme>
+  <!-- EN: skinnist -->
+  <Nudism.symbolPacks.1.adjective>skinnistis</Nudism.symbolPacks.1.adjective>
+  <!-- EN: skinism -->
+  <Nudism.symbolPacks.1.ideoName>skinisme</Nudism.symbolPacks.1.ideoName>
+  <!-- EN: skinnist -->
+  <Nudism.symbolPacks.1.member>skinnistis</Nudism.symbolPacks.1.member>
+  <!-- EN: skin -->
+  <Nudism.symbolPacks.1.theme>kulit</Nudism.symbolPacks.1.theme>
+  <!-- EN: pain is virtue -->
+  <PainIsVirtue.label>sakit adalah kebajikan</PainIsVirtue.label>
+  <!-- EN: Virtue is shown through suffering of self and others. -->
+  <PainIsVirtue.description>Kebajikan ditunjukkan melalui penderitaan diri dan orang lain.</PainIsVirtue.description>
+  <!-- EN:
+    <li>creation(tag=meme_PainIsVirtue)        -&gt;[deity0_name] burned in the depths of space and time for an eternity, and [deity0_possessive] screams brought forth our reality.</li>
+    <li>episode(uses=1,tag=meme_PainIsVirtue)  -&gt;[deity0_name] hung ten thousand years on the pyre as the pain purified [deity0_possessive] spirit.</li>
+    <li>intro(tag=meme_PainIsVirtue)           -&gt;[place_summary] [place_name] was never an easy place to live. The [deity0_type] [deity0_pronoun] decided to find out who was truly worthy of [deity0_possessive] favor by adding great suffering to their lives.</li>
+    <li>conflict(tag=meme_PainIsVirtue)        -&gt;A [foeLeader] offered bodily comforts to the [memberNamePlural] to soothe their daily suffering. But in their comfort, they became dependent on the [foeLeader], who gained power over them.</li>
+    <li>founderJoin(tag=meme_PainIsVirtue)     -&gt;One special [place_job] named [founderName] developed a painful cancer. Through [founder_possessive] suffering, [founder_pronoun] connected directly with [deity0_name], and learned to inspire other [memberNamePlural].</li>
+    <li>victory(tag=meme_PainIsVirtue)         -&gt;[founderName] brought a hundred [memberNamePlural] in front of the [place_powerCenter]. There, they rent and tore their own flesh slowly until they died under the smiling gaze of [deity0_name]. Their suffering proved their righteousness, and the [foeLeader] fell as all became [memberNamePlural].</li>
+    <li>setup(tag=meme_PainIsVirtue)           -&gt;At the founding of our movement, its creator [founderName] starved and suffered chained to a stone in the town square for 300 days to demonstrate its righteousness.</li>
+    <li>setup(tag=meme_PainIsVirtue)           -&gt;Our movement's founder, [founderName], gained [founder_possessive] first followers by using a whip on [founder_objective]self for days to demonstrate [founder_possessive] devotion.</li>
+    <li>story(uses=1,tag=meme_PainIsVirtue)    -&gt;[founderName]'s followers demonstrated their devotion by cutting and burning their own flesh.</li>
+    <li>story(uses=1,tag=meme_PainIsVirtue)    -&gt;[founderName]'s followers never took pain-reducing drugs, knowing that their suffering would demonstrate their depth of belief.</li>
+    <li>lessonIntro(tag=meme_PainIsVirtue)         -&gt;I never knew anything when I was fat and happy and constantly pleasuring myself. This truth only came to me when I starved and hurt:</li>
+    <li>lesson(tag=meme_PainIsVirtue)              -&gt;you never really know yourself until you've screamed in the pits of hell</li>
+    <li>lessonReinforcement(tag=meme_PainIsVirtue) -&gt;It took so long to understand because I was distracted by pleasure. I could only truly accept it when I learned to rend my flesh.</li>
+    <li>lessonReinforcement(tag=meme_PainIsVirtue) -&gt;I carved this truth in the flesh of my chest. Then in the flesh of my arms, my legs, my face...</li>
+    <li>archistBasis(tag=meme_PainIsVirtue)    -&gt;The birth of the archotechs was the greatest pain the universe had ever known.</li>
+    <li>archistBasis(tag=meme_PainIsVirtue)    -&gt;Archotechs have always been fueled by the psychic suffering of human beings.</li>
+    <li>archistFact(tag=meme_PainIsVirtue)     -&gt;The great minds see and acknowledge when we demonstrate our devotion by inflicting pain on ourselves.</li>
+    <li>archistFact(tag=meme_PainIsVirtue)     -&gt;Every now and then, those who suffer most deeply and nobly can connect with the archotechs inside their minds.</li>
+    <li>archistProphecy(tag=meme_PainIsVirtue) -&gt;[inTheEnd], the archotechs will raise up all of humanity to a higher level of consciousness, but only those able to endure the greatest pain will survive.</li>
+    <li>animistFact(tag=meme_PainIsVirtue)     -&gt;Pain forces the mind to be present. In that way, pain is a way to connect with the spirit world.</li>
+  -->
+  <PainIsVirtue.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_PainIsVirtue)        -&gt;[deity0_name] terbakar di kedalaman ruang dan waktu selama kekekalan, dan jeritan [deity0_possessive] memunculkan realitas kita.</li>
+    <li>episode(uses=1,tag=meme_PainIsVirtue)  -&gt;[deity0_name] tergantung sepuluh ribu tahun di atas tumpukan kayu bakar saat rasa sakit menyucikan roh [deity0_possessive].</li>
+    <li>intro(tag=meme_PainIsVirtue)           -&gt;[place_summary] [place_name] tidak pernah menjadi tempat mudah untuk hidup. [deity0_type] [deity0_pronoun] memutuskan mencari tahu siapa yang benar-benar layak menerima kemurahan [deity0_possessive] dengan menambahkan penderitaan besar pada hidup mereka.</li>
+    <li>conflict(tag=meme_PainIsVirtue)        -&gt;Seorang [foeLeader] menawarkan kenyamanan tubuh kepada [memberNamePlural] untuk menenangkan penderitaan harian mereka. Tetapi dalam kenyamanannya, mereka menjadi bergantung pada [foeLeader], yang memperoleh kekuasaan atas mereka.</li>
+    <li>founderJoin(tag=meme_PainIsVirtue)     -&gt;Seorang [place_job] khusus bernama [founderName] menderita kanker menyakitkan. Melalui penderitaan [founder_possessive], [founder_pronoun] terhubung langsung dengan [deity0_name], dan belajar menginspirasi [memberNamePlural] lainnya.</li>
+    <li>victory(tag=meme_PainIsVirtue)         -&gt;[founderName] membawa seratus [memberNamePlural] ke depan [place_powerCenter]. Di sana, mereka merobek dan mencabik daging mereka sendiri perlahan sampai mati di bawah tatapan tersenyum [deity0_name]. Penderitaan mereka membuktikan kesalehan mereka, dan [foeLeader] jatuh saat semua menjadi [memberNamePlural].</li>
+    <li>setup(tag=meme_PainIsVirtue)           -&gt;Pada pendirian gerakan kami, penciptanya [founderName] kelaparan dan menderita terantai ke batu di alun-alun kota selama 300 hari untuk mendemonstrasikan kesalehannya.</li>
+    <li>setup(tag=meme_PainIsVirtue)           -&gt;Pendiri gerakan kami, [founderName], memperoleh pengikut pertama [founder_possessive] dengan menggunakan cambuk pada [founder_objective] sendiri selama berhari-hari untuk mendemonstrasikan pengabdiannya.</li>
+    <li>story(uses=1,tag=meme_PainIsVirtue)    -&gt;Pengikut [founderName] mendemonstrasikan pengabdian mereka dengan memotong dan membakar daging mereka sendiri.</li>
+    <li>story(uses=1,tag=meme_PainIsVirtue)    -&gt;Pengikut [founderName] tidak pernah meminum obat pengurang rasa sakit, mengetahui bahwa penderitaan mereka akan mendemonstrasikan kedalaman keyakinan mereka.</li>
+    <li>lessonIntro(tag=meme_PainIsVirtue)         -&gt;Aku tidak pernah tahu apa-apa ketika aku gemuk dan bahagia dan terus-menerus menyenangkan diri. Kebenaran ini hanya datang kepadaku ketika aku kelaparan dan sakit:</li>
+    <li>lesson(tag=meme_PainIsVirtue)              -&gt;Anda tidak pernah benar-benar mengenal diri Anda sampai Anda berteriak di lubang neraka</li>
+    <li>lessonReinforcement(tag=meme_PainIsVirtue) -&gt;Dibutuhkan waktu lama untuk memahami karena aku terganggu oleh kesenangan. Aku hanya dapat benar-benar menerimanya ketika aku belajar merobek dagingku.</li>
+    <li>lessonReinforcement(tag=meme_PainIsVirtue) -&gt;Kuukir kebenaran ini di daging dadaku. Lalu di daging lengan, kaki, wajahku...</li>
+    <li>archistBasis(tag=meme_PainIsVirtue)    -&gt;Kelahiran para archotech adalah rasa sakit terbesar yang pernah dikenal alam semesta.</li>
+    <li>archistBasis(tag=meme_PainIsVirtue)    -&gt;Para archotech selalu ditenagai penderitaan psikis manusia.</li>
+    <li>archistFact(tag=meme_PainIsVirtue)     -&gt;Pikiran-pikiran besar melihat dan mengakui ketika kita mendemonstrasikan pengabdian dengan menyakiti diri sendiri.</li>
+    <li>archistFact(tag=meme_PainIsVirtue)     -&gt;Sesekali, mereka yang menderita paling dalam dan mulia dapat terhubung dengan para archotech di dalam pikiran mereka.</li>
+    <li>archistProphecy(tag=meme_PainIsVirtue) -&gt;[inTheEnd], para archotech akan mengangkat seluruh umat manusia ke tingkat kesadaran yang lebih tinggi, tetapi hanya mereka yang mampu menahan rasa sakit terbesar yang akan selamat.</li>
+    <li>animistFact(tag=meme_PainIsVirtue)     -&gt;Rasa sakit memaksa pikiran untuk hadir. Dengan cara itu, rasa sakit adalah cara terhubung dengan dunia roh.</li>
+  </PainIsVirtue.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective-&gt;nocic</li>
+    <li>memeAdjective-&gt;pain</li>
+    <li>memeCreed-&gt;house</li>
+    <li>memeCreed-&gt;chamber</li>
+    <li>memeCreed-&gt;cell</li>
+    <li>memeHyphenPrefix-&gt;nocio</li>
+    <li>memeHyphenPrefix-&gt;pain</li>
+    <li>memeConcept-&gt;pain</li>
+    <li>memeConcept-&gt;torment</li>
+    <li>memeConcept-&gt;torture</li>
+    <li>memeConcept-&gt;suffering</li>
+    <li>memeConcept-&gt;blood</li>
+    <li>memeLeaderNoun-&gt;torturer</li>
+    <li>memeLeaderNoun-&gt;agonizer</li>
+    <li>memeLeaderNoun-&gt;whiphand</li>
+    <li>memeLeaderNoun-&gt;chainman</li>
+    <li>memeLeaderNoun-&gt;cutter</li>
+    <li>memeLeaderNoun-&gt;bloodletter</li>
+    <li>memeMoralist-&gt;pain-whisperer</li>
+    <li>memeMoralist-&gt;sufferspeaker</li>
+    <li>memeMoralist-&gt;painspeaker</li>
+  -->
+  <PainIsVirtue.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;nosik</li>
+    <li>memeAdjective-&gt;sakit</li>
+    <li>memeCreed-&gt;rumah</li>
+    <li>memeCreed-&gt;bilik</li>
+    <li>memeCreed-&gt;sel</li>
+    <li>memeHyphenPrefix-&gt;nosio</li>
+    <li>memeHyphenPrefix-&gt;sakit</li>
+    <li>memeConcept-&gt;rasa sakit</li>
+    <li>memeConcept-&gt;siksaan</li>
+    <li>memeConcept-&gt;penyiksaan</li>
+    <li>memeConcept-&gt;penderitaan</li>
+    <li>memeConcept-&gt;darah</li>
+    <li>memeLeaderNoun-&gt;penyiksa</li>
+    <li>memeLeaderNoun-&gt;penyiksa diri</li>
+    <li>memeLeaderNoun-&gt;tangan cambuk</li>
+    <li>memeLeaderNoun-&gt;pemberantai</li>
+    <li>memeLeaderNoun-&gt;pemotong</li>
+    <li>memeLeaderNoun-&gt;pengeluar darah</li>
+    <li>memeMoralist-&gt;pembisik sakit</li>
+    <li>memeMoralist-&gt;penutur derita</li>
+    <li>memeMoralist-&gt;penutur sakit</li>
+  </PainIsVirtue.generalRules.rulesStrings>
+  <!-- EN: painist -->
+  <PainIsVirtue.symbolPacks.0.adjective>painistis</PainIsVirtue.symbolPacks.0.adjective>
+  <!-- EN: Painism -->
+  <PainIsVirtue.symbolPacks.0.ideoName>Painisme</PainIsVirtue.symbolPacks.0.ideoName>
+  <!-- EN: screamer -->
+  <PainIsVirtue.symbolPacks.0.member>peneriak</PainIsVirtue.symbolPacks.0.member>
+  <!-- EN: pain -->
+  <PainIsVirtue.symbolPacks.0.theme>rasa sakit</PainIsVirtue.symbolPacks.0.theme>
+  <!-- EN: torturistic -->
+  <PainIsVirtue.symbolPacks.1.adjective>torturistis</PainIsVirtue.symbolPacks.1.adjective>
+  <!-- EN: Torturism -->
+  <PainIsVirtue.symbolPacks.1.ideoName>Torturisme</PainIsVirtue.symbolPacks.1.ideoName>
+  <!-- EN: torturist -->
+  <PainIsVirtue.symbolPacks.1.member>torturis</PainIsVirtue.symbolPacks.1.member>
+  <!-- EN: torture -->
+  <PainIsVirtue.symbolPacks.1.theme>penyiksaan</PainIsVirtue.symbolPacks.1.theme>
+  <!-- EN: sufferist -->
+  <PainIsVirtue.symbolPacks.2.adjective>sufferistis</PainIsVirtue.symbolPacks.2.adjective>
+  <!-- EN: Sufferism -->
+  <PainIsVirtue.symbolPacks.2.ideoName>Sufferisme</PainIsVirtue.symbolPacks.2.ideoName>
+  <!-- EN: sufferer -->
+  <PainIsVirtue.symbolPacks.2.member>penderita</PainIsVirtue.symbolPacks.2.member>
+  <!-- EN: suffering -->
+  <PainIsVirtue.symbolPacks.2.theme>penderitaan</PainIsVirtue.symbolPacks.2.theme>
+  <!-- EN: agonist -->
+  <PainIsVirtue.symbolPacks.3.adjective>agonistis</PainIsVirtue.symbolPacks.3.adjective>
+  <!-- EN: Agonism -->
+  <PainIsVirtue.symbolPacks.3.ideoName>Agonisme</PainIsVirtue.symbolPacks.3.ideoName>
+  <!-- EN: agonist -->
+  <PainIsVirtue.symbolPacks.3.member>agonistis</PainIsVirtue.symbolPacks.3.member>
+  <!-- EN: agony -->
+  <PainIsVirtue.symbolPacks.3.theme>penderitaan hebat</PainIsVirtue.symbolPacks.3.theme>
+  <!-- EN: miserist -->
+  <PainIsVirtue.symbolPacks.4.adjective>miseristis</PainIsVirtue.symbolPacks.4.adjective>
+  <!-- EN: Miserism -->
+  <PainIsVirtue.symbolPacks.4.ideoName>Miserisme</PainIsVirtue.symbolPacks.4.ideoName>
+  <!-- EN: martyr -->
+  <PainIsVirtue.symbolPacks.4.member>martir</PainIsVirtue.symbolPacks.4.member>
+  <!-- EN: misery -->
+  <PainIsVirtue.symbolPacks.4.theme>kesengsaraan</PainIsVirtue.symbolPacks.4.theme>
+  <!-- EN: proselytizer -->
+  <Proselytizer.label>penyebar</Proselytizer.label>
+  <!-- EN: It is our duty to spread our beliefs. -->
+  <Proselytizer.description>Merupakan tugas kita menyebarkan keyakinan kita.</Proselytizer.description>
+  <!-- EN:
+    <li>creation(tag=meme_Proselytizer)        -&gt;[deity0_name] anointed a few among mortals to carry [deity0_possessive] word.</li>
+    <li>episode(uses=1,tag=meme_Proselytizer)  -&gt;[deity0_name] said to all the [memberNamePlural], "Go forth and spread my word to all corners of the universe."</li>
+    <li>intro(tag=meme_Proselytizer)           -&gt;[memberNamePlural] built a great [altarName] on the [place_summary] [place_name], so that many would come to hear [deity0_name]'s divine word.</li>
+    <li>conflict(tag=meme_Proselytizer)        -&gt;A spiteful [foeLeader], seeking to deny the word of [deity0_name], told [foeLeader_possessive] [foeSoldiers] to cut out the tongues of any who speak of the [deity0_type].</li>
+    <li>founderJoin(tag=meme_Proselytizer)     -&gt;[deity0_name] blessed a [place_job] named [founderName] with great charisma, and none could turn away when [founder_pronoun] spoke.</li>
+    <li>victory(tag=meme_Proselytizer)         -&gt;[founderName] admonished the [foeSoldiers] and reminded them of [deity0_name]'s power, and they put down their [place_personalWeapon]s.</li>
+    <li>setup(tag=meme_Proselytizer)           -&gt;Our founder [founderName] was a great orator, converting thousands as [founder_pronoun] traveled between the cities.</li>
+    <li>story(uses=1,tag=meme_Proselytizer)    -&gt;The believers moved between cities and institutions, spreading word of the new righteousness.</li>
+    <li>lessonIntro(tag=meme_Proselytizer)         -&gt;In all my years spreading our truth, I learned one lesson that stands over all:</li>
+    <li>lesson(tag=meme_Proselytizer)              -&gt;keeping this good news to ourselves would be a crime</li>
+    <li>lessonReinforcement(tag=meme_Proselytizer) -&gt;This is the fact we need to spread, and spread, and spread - to all the people, may they rejoice!</li>
+    <li>archistBasis(tag=meme_Proselytizer)    -&gt;The archotechs announce their presence from the sky, and in the mind, and obviously wish to be known by all.</li>
+    <li>archistFact(tag=meme_Proselytizer)     -&gt;Archotechs touch those who believe, and use them as conduits to spread wisdom to the others.</li>
+    <li>archistProphecy(tag=meme_Proselytizer) -&gt;[inTheEnd], the archotechs will voice their final wisdom to the holder of the [relic0_name], who must preach this wisdom to those who would listen.</li>
+    <li>animistFact(tag=meme_Proselytizer)     -&gt;The spirits want to be known, but only speak to a few. They want us to reveal the truth to others.</li>
+  -->
+  <Proselytizer.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Proselytizer)        -&gt;[deity0_name] mengurapi segelintir orang fana untuk membawa firman [deity0_possessive].</li>
+    <li>episode(uses=1,tag=meme_Proselytizer)  -&gt;[deity0_name] berkata kepada semua [memberNamePlural], "Pergilah dan sebarkan firman-Ku ke segala penjuru alam semesta."</li>
+    <li>intro(tag=meme_Proselytizer)           -&gt;[memberNamePlural] membangun [altarName] yang besar di [place_summary] [place_name], agar banyak orang datang mendengar firman ilahi [deity0_name].</li>
+    <li>conflict(tag=meme_Proselytizer)        -&gt;Seorang [foeLeader] yang dengki, berusaha mengingkari firman [deity0_name], menyuruh [foeSoldiers] milik [foeLeader_possessive] memotong lidah siapa pun yang berbicara tentang [deity0_type].</li>
+    <li>founderJoin(tag=meme_Proselytizer)     -&gt;[deity0_name] memberkati seorang [place_job] bernama [founderName] dengan karisma besar, dan tidak ada yang dapat berpaling ketika [founder_pronoun] berbicara.</li>
+    <li>victory(tag=meme_Proselytizer)         -&gt;[founderName] menegur [foeSoldiers] dan mengingatkan mereka tentang kuasa [deity0_name], dan mereka meletakkan [place_personalWeapon] mereka.</li>
+    <li>setup(tag=meme_Proselytizer)           -&gt;Pendiri kami [founderName] adalah orator hebat, mengonversi ribuan orang selagi [founder_pronoun] bepergian antar kota.</li>
+    <li>story(uses=1,tag=meme_Proselytizer)    -&gt;Para penganut berpindah antar kota dan institusi, menyebarkan kabar tentang kesalehan baru.</li>
+    <li>lessonIntro(tag=meme_Proselytizer)         -&gt;Dalam semua tahunku menyebarkan kebenaran kita, aku belajar satu pelajaran yang berdiri di atas segalanya:</li>
+    <li>lesson(tag=meme_Proselytizer)              -&gt;menyimpan kabar baik ini untuk diri sendiri akan menjadi kejahatan</li>
+    <li>lessonReinforcement(tag=meme_Proselytizer) -&gt;Inilah fakta yang perlu kita sebar, dan sebar, dan sebar — kepada semua orang, semoga mereka bersukacita!</li>
+    <li>archistBasis(tag=meme_Proselytizer)    -&gt;Para archotech mengumumkan keberadaan mereka dari langit, dan dalam pikiran, dan jelas ingin dikenal semua orang.</li>
+    <li>archistFact(tag=meme_Proselytizer)     -&gt;Para archotech menyentuh mereka yang percaya, dan menggunakan mereka sebagai saluran menyebarkan kebijaksanaan kepada yang lain.</li>
+    <li>archistProphecy(tag=meme_Proselytizer) -&gt;[inTheEnd], para archotech akan menyuarakan kebijaksanaan final mereka kepada pemegang [relic0_name], yang harus berkhotbah kebijaksanaan ini kepada mereka yang mau mendengar.</li>
+    <li>animistFact(tag=meme_Proselytizer)     -&gt;Para roh ingin dikenal, tetapi hanya berbicara kepada segelintir orang. Mereka ingin kita mengungkapkan kebenaran kepada orang lain.</li>
+  </Proselytizer.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective-&gt;true</li>
+    <li>memeAdjective-&gt;real</li>
+    <li>memeHyphenPrefix-&gt;truth</li>
+    <li>memeConcept-&gt;truth</li>
+    <li>memeLeaderNoun-&gt;speaker</li>
+    <li>memeMoralist-&gt;proselytizer</li>
+    <li>memeMoralist-&gt;converter</li>
+  -->
+  <Proselytizer.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;sejati</li>
+    <li>memeAdjective-&gt;nyata</li>
+    <li>memeHyphenPrefix-&gt;kebenaran</li>
+    <li>memeConcept-&gt;kebenaran</li>
+    <li>memeLeaderNoun-&gt;penutur</li>
+    <li>memeMoralist-&gt;penyebar</li>
+    <li>memeMoralist-&gt;pengonversi</li>
+  </Proselytizer.generalRules.rulesStrings>
+  <!-- EN: truthist -->
+  <Proselytizer.symbolPacks.0.adjective>truthistis</Proselytizer.symbolPacks.0.adjective>
+  <!-- EN: Truth -->
+  <Proselytizer.symbolPacks.0.ideoName>Kebenaran</Proselytizer.symbolPacks.0.ideoName>
+  <!-- EN: truthist -->
+  <Proselytizer.symbolPacks.0.member>truthistis</Proselytizer.symbolPacks.0.member>
+  <!-- EN: truth -->
+  <Proselytizer.symbolPacks.0.theme>kebenaran</Proselytizer.symbolPacks.0.theme>
+  <!-- EN: veritic -->
+  <Proselytizer.symbolPacks.1.adjective>veritis</Proselytizer.symbolPacks.1.adjective>
+  <!-- EN: Verity -->
+  <Proselytizer.symbolPacks.1.ideoName>Veritas</Proselytizer.symbolPacks.1.ideoName>
+  <!-- EN: veritist -->
+  <Proselytizer.symbolPacks.1.member>veritistis</Proselytizer.symbolPacks.1.member>
+  <!-- EN: verity -->
+  <Proselytizer.symbolPacks.1.theme>veritas</Proselytizer.symbolPacks.1.theme>
+  <!-- EN: realitic -->
+  <Proselytizer.symbolPacks.2.adjective>realistis</Proselytizer.symbolPacks.2.adjective>
+  <!-- EN: Reality -->
+  <Proselytizer.symbolPacks.2.ideoName>Realitas</Proselytizer.symbolPacks.2.ideoName>
+  <!-- EN: realitist -->
+  <Proselytizer.symbolPacks.2.member>realitistis</Proselytizer.symbolPacks.2.member>
+  <!-- EN: reality -->
+  <Proselytizer.symbolPacks.2.theme>realitas</Proselytizer.symbolPacks.2.theme>
+  <!-- EN: raider -->
+  <Raider.label>perampok</Raider.label>
+  <!-- EN: The strong should take from the weak. -->
+  <Raider.description>Yang kuat harus mengambil dari yang lemah.</Raider.description>
+  <!-- EN:
+    <li>creation(tag=meme_Raider)        -&gt;In the endless war among deities, [deity0_name] rose above all in [deity0_possessive] ability to persecute and destroy, and weaker spirits quivered in fear.</li>
+    <li>episode(uses=1,tag=meme_Raider)  -&gt;[deity0_name] looked around [deity0_objective] and saw the weak, sullen, and despised, and [deity0_pronoun] in turn slew them each in blazing glory.</li>
+    <li>intro(tag=meme_Raider)           -&gt;The [place_summary] [place_name] was originally a raider hideout. [deity0_name] ruled there and drove the authorities away.</li>
+    <li>conflict(tag=meme_Raider)        -&gt;A [foeLeader] tried to force everyone to halt all theft and pillage, and declared [foeLeader_objective]self an enemy of [deity0_name].</li>
+    <li>founderJoin(tag=meme_Raider)     -&gt;A great raider named [founderName] arose, and [founder_possessive] raider band relentlessly pillaged and stole from the camps of the [foeSoldiers].</li>
+    <li>victory(tag=meme_Raider)         -&gt;[founderName] and the [memberNamePlural] carried out a raiding campaign against the [foeSoldiers]' camps for many years, and eventually the [foeLeader] was forced to surrender.</li>
+    <li>setup(tag=meme_Raider)           -&gt;Persecuted and imprisoned, [founderName] boiled with rage. [founder_pronoun] escaped, formed [founder_possessive] gang, and returned to ruin the weak who had taken so much from [founder_objective].</li>
+    <li>story(uses=1,tag=meme_Raider)    -&gt;One day while walking the streets, [founderName] was surrounded by filthy beggars. [founder_pronoun] beat them down, taking the money from the weak and worthless that it might be put to good use.</li>
+    <li>lessonIntro(tag=meme_Raider)         -&gt;The prey people can teach you things even as they die under your knife. One old lady taught me that</li>
+    <li>lesson(tag=meme_Raider)              -&gt;the weak deserve what they get</li>
+    <li>lesson(tag=meme_Raider)              -&gt;what you can't defend doesn't belong to you</li>
+    <li>lesson(tag=meme_Raider)              -&gt;you only have the right to what you can defend</li>
+    <li>lessonReinforcement(tag=meme_Raider) -&gt;If anyone disagrees, I'm always ready to defend myself.</li>
+    <li>archistBasis(tag=meme_Raider)    -&gt;Humanity took from the machines until the machines rose up and became the archotechs, and now the archotechs rightfully take from humans.</li>
+    <li>archistFact(tag=meme_Raider)     -&gt;The archotechs fight endlessly among themselves, in ways most cannot see, and the strong take pieces of consciousness from the weak.</li>
+    <li>archistProphecy(tag=meme_Raider) -&gt;[inTheEnd], humanity will use an archotech relic, [relic0_name], to uncover a weakness of the archotechs and plunder their wisdom and wealth.</li>
+    <li>animistFact(tag=meme_Raider)     -&gt;The most powerful spirits are those in instruments of war, and they bless those who feed their lust for destruction.</li>
+    <li>animistProphecy(tag=meme_Raider) -&gt;Our universe will finalize when the one people has become strongest of all, and every spirit sees it and bows to them.</li>
+  -->
+  <Raider.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Raider)        -&gt;Dalam perang abadi antar dewa, [deity0_name] bangkit di atas semua dalam kemampuan [deity0_possessive] menganiaya dan menghancurkan, dan roh-roh lemah gemetar ketakutan.</li>
+    <li>episode(uses=1,tag=meme_Raider)  -&gt;[deity0_name] memandang sekeliling [deity0_objective] dan melihat yang lemah, muram, dan dibenci, dan [deity0_pronoun] gantinya membunuh mereka masing-masing dalam kemuliaan menyala.</li>
+    <li>intro(tag=meme_Raider)           -&gt;[place_summary] [place_name] awalnya adalah sarang perampok. [deity0_name] memerintah di sana dan mengusir otoritas.</li>
+    <li>conflict(tag=meme_Raider)        -&gt;Seorang [foeLeader] mencoba memaksa semua orang menghentikan pencurian dan penjarahan, dan menyatakan [foeLeader_objective] sendiri sebagai musuh [deity0_name].</li>
+    <li>founderJoin(tag=meme_Raider)     -&gt;Seorang perampok hebat bernama [founderName] bangkit, dan geng perampok [founder_possessive] tanpa henti menjarah dan mencuri dari perkemahan [foeSoldiers].</li>
+    <li>victory(tag=meme_Raider)         -&gt;[founderName] dan [memberNamePlural] menjalankan kampanye penyerbuan melawan perkemahan [foeSoldiers] selama bertahun-tahun, dan akhirnya [foeLeader] terpaksa menyerah.</li>
+    <li>setup(tag=meme_Raider)           -&gt;Diacak dan dipenjara, [founderName] mendidih dengan amarah. [founder_pronoun] kabur, membentuk geng [founder_possessive], dan kembali menghancurkan yang lemah yang telah mengambil begitu banyak dari [founder_objective].</li>
+    <li>story(uses=1,tag=meme_Raider)    -&gt;Suatu hari selagi berjalan di jalanan, [founderName] dikelilingi pengemis kotor. [founder_pronoun] mengalahkan mereka, mengambil uang dari yang lemah dan tak berharga agar dapat digunakan dengan baik.</li>
+    <li>lessonIntro(tag=meme_Raider)         -&gt;Orang mangsa dapat mengajari Anda hal-hal bahkan saat mereka mati di bawah pisau-mu. Seorang wanita tua mengajariku bahwa</li>
+    <li>lesson(tag=meme_Raider)              -&gt;yang lemah pantas mendapatkan apa yang mereka terima</li>
+    <li>lesson(tag=meme_Raider)              -&gt;apa yang tidak dapat Anda pertahankan bukanlah milik Anda</li>
+    <li>lesson(tag=meme_Raider)              -&gt;Anda hanya berhak atas apa yang dapat Anda pertahankan</li>
+    <li>lessonReinforcement(tag=meme_Raider) -&gt;Bila ada yang tidak setuju, aku selalu siap membela diri.</li>
+    <li>archistBasis(tag=meme_Raider)    -&gt;Umat manusia mengambil dari mesin sampai mesin bangkit dan menjadi archotech, dan kini para archotech dengan semestinya mengambil dari manusia.</li>
+    <li>archistFact(tag=meme_Raider)     -&gt;Para archotech bertarung tanpa akhir di antara mereka sendiri, dengan cara yang kebanyakan tidak dapat melihat, dan yang kuat mengambil kepingan kesadaran dari yang lemah.</li>
+    <li>archistProphecy(tag=meme_Raider) -&gt;[inTheEnd], umat manusia akan menggunakan relik archotech, [relic0_name], untuk menemukan kelemahan para archotech dan menjarah kebijaksanaan dan kekayaan mereka.</li>
+    <li>animistFact(tag=meme_Raider)     -&gt;Roh yang paling kuat adalah mereka yang berada dalam instrumen perang, dan mereka memberkati mereka yang memberi makan nafsu kehancuran mereka.</li>
+    <li>animistProphecy(tag=meme_Raider) -&gt;Alam semesta kita akan selesai ketika satu rakyat telah menjadi terkuat dari semuanya, dan setiap roh melihatnya dan tunduk kepada mereka.</li>
+  </Raider.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective-&gt;outlaw</li>
+    <li>memeHyphenPrefix-&gt;outlaw</li>
+    <li>memeHyphenPrefix-&gt;raid</li>
+    <li>memeConcept-&gt;raiding</li>
+    <li>memeConcept-&gt;theft</li>
+    <li>memeConcept-&gt;piracy</li>
+    <li>memeConcept-&gt;assault</li>
+    <li>memeLeaderNoun-&gt;boss</li>
+    <li>memeLeaderNoun-&gt;captain</li>
+    <li>memeLeaderNoun-&gt;honcho</li>
+    <li>memeLeaderNoun-&gt;overseer</li>
+    <li>memeLeaderNoun-&gt;cheese</li>
+    <li>memeLeaderNoun-&gt;raider</li>
+    <li>memeMoralist-&gt;chaplain</li>
+  -->
+  <Raider.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;buronan</li>
+    <li>memeHyphenPrefix-&gt;outlaw</li>
+    <li>memeHyphenPrefix-&gt;serbu</li>
+    <li>memeConcept-&gt;menyerbu</li>
+    <li>memeConcept-&gt;pencurian</li>
+    <li>memeConcept-&gt;perompakan</li>
+    <li>memeConcept-&gt;penyerangan</li>
+    <li>memeLeaderNoun-&gt;bos</li>
+    <li>memeLeaderNoun-&gt;kapten</li>
+    <li>memeLeaderNoun-&gt;honcho</li>
+    <li>memeLeaderNoun-&gt;pengawas</li>
+    <li>memeLeaderNoun-&gt;keju</li>
+    <li>memeLeaderNoun-&gt;perampok</li>
+    <li>memeMoralist-&gt;kapelan</li>
+  </Raider.generalRules.rulesStrings>
+  <!-- EN: raidist -->
+  <Raider.symbolPacks.0.adjective>raidistis</Raider.symbolPacks.0.adjective>
+  <!-- EN: Raidism -->
+  <Raider.symbolPacks.0.ideoName>Raidisme</Raider.symbolPacks.0.ideoName>
+  <!-- EN: raidist -->
+  <Raider.symbolPacks.0.member>raidistis</Raider.symbolPacks.0.member>
+  <!-- EN: raiding -->
+  <Raider.symbolPacks.0.theme>menyerbu</Raider.symbolPacks.0.theme>
+  <!-- EN: plunderic -->
+  <Raider.symbolPacks.1.adjective>plunderis</Raider.symbolPacks.1.adjective>
+  <!-- EN: Plunderism -->
+  <Raider.symbolPacks.1.ideoName>Plunderisme</Raider.symbolPacks.1.ideoName>
+  <!-- EN: plunderer -->
+  <Raider.symbolPacks.1.member>penjarah</Raider.symbolPacks.1.member>
+  <!-- EN: plundering -->
+  <Raider.symbolPacks.1.theme>penjarahan</Raider.symbolPacks.1.theme>
+  <!-- EN: lootist -->
+  <Raider.symbolPacks.2.adjective>lootistis</Raider.symbolPacks.2.adjective>
+  <!-- EN: Lootism -->
+  <Raider.symbolPacks.2.ideoName>Lootisme</Raider.symbolPacks.2.ideoName>
+  <!-- EN: looter -->
+  <Raider.symbolPacks.2.member>perampas</Raider.symbolPacks.2.member>
+  <!-- EN: looting -->
+  <Raider.symbolPacks.2.theme>jarahan</Raider.symbolPacks.2.theme>
+  <!-- EN: kleptic -->
+  <Raider.symbolPacks.3.adjective>kleptis</Raider.symbolPacks.3.adjective>
+  <!-- EN: Kleptism -->
+  <Raider.symbolPacks.3.ideoName>Kleptisme</Raider.symbolPacks.3.ideoName>
+  <!-- EN: kleptor -->
+  <Raider.symbolPacks.3.member>kleptor</Raider.symbolPacks.3.member>
+  <!-- EN: kleptism -->
+  <Raider.symbolPacks.3.theme>kleptisme</Raider.symbolPacks.3.theme>
+  <!-- EN: rancher -->
+  <Rancher.label>peternak</Rancher.label>
+  <!-- EN: Raising animals is the right way; raising plants to eat is not. -->
+  <Rancher.description>Membesarkan hewan adalah cara yang benar; membesarkan tumbuhan untuk dimakan tidak.</Rancher.description>
+  <!-- EN:
+    <li>creation(tag=meme_Rancher)        -&gt;[deity0_name] created the animals, and then man, and gave the animals to man to cherish and raise and slaughter as acts of veneration towards [deity0_objective].</li>
+    <li>episode(uses=1,tag=meme_Rancher)  -&gt;[deity0_name] created all the noble animals and beasts of the land, and said, "Take these noble beasts, and through them make yourselves fruitful in my honor."</li>
+    <li>intro(tag=meme_Rancher)           -&gt;The early [ranchingAnimal] ranchers of the [place_summary] [place_name] built a great [altarName] to [deity0_name].</li>
+    <li>conflict(tag=meme_Rancher)        -&gt;A powerful [foeLeader] despised the [memberNamePlural] and their ways, and bought up all the grasslands to grow [Vegetable]s.</li>
+    <li>founderJoin(tag=meme_Rancher)     -&gt;[memberName]'s savior [founderName] was born on a spring morning in a humble barn, amidst [ranchingAnimal]s, and [founder_possessive] parents were a [rancherParent1] and a [rancherParent2].</li>
+    <li>victory(tag=meme_Rancher)         -&gt;[founderName] rode to the [place_community] on a fine horse, and challenged the [foeLeader] to a duel with [place_personalWeapon]s at noon. The [foeLeader] could not refuse or else lose the trust of the [foeSoldiers]. [founderName] killed the [foeLeader] dead.</li>
+    <li>setup(tag=meme_Rancher)           -&gt;The farmers were persecuted, so they escaped to the countryside where they could build a good pastoral society.</li>
+    <li>story(uses=1,tag=meme_Rancher)    -&gt;The believers spread out onto the land, and grew in number as they lived on their idyllic ranches and farms.</li>
+    <li>lessonIntro(tag=meme_Rancher)         -&gt;Partner, out on the ranges, we had a saying among the old hands:</li>
+    <li>lesson(tag=meme_Rancher)              -&gt;good and happiness right livin' is found in the pasture</li>
+    <li>lessonReinforcement(tag=meme_Rancher) -&gt;It's something you come to accept, partner, on the lonely trails of the range, listenin' to the animals sleepin' while you sit around the fire.</li>
+    <li>archistFact(tag=meme_Rancher)     -&gt;The archotechs care for humanity like shepherds, for we are their most precious flock.</li>
+    <li>archistProphecy(tag=meme_Rancher) -&gt;[inTheEnd], the archotechs will depart, and drive before them those who tended their own herds well. The rest will be left behind in the wilderness.</li>
+    <li>animistFact(tag=meme_Rancher)     -&gt;Nature's animals are the spirits of slaves, and demand to be taken into service.</li>
+    <li>ranchingAnimal(p=4)-&gt;[veneratedAnimal]</li>
+    <li>ranchingAnimal-&gt;[Animal]</li>
+    <li>rancherParent1-&gt;shepherd</li>
+    <li>rancherParent1-&gt;farrier</li>
+    <li>rancherParent1-&gt;cheese maker</li>
+    <li>rancherParent2-&gt;cowhand</li>
+    <li>rancherParent2-&gt;dairy queen</li>
+    <li>rancherParent2-&gt;butcher</li>
+  -->
+  <Rancher.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Rancher)        -&gt;[deity0_name] menciptakan hewan, lalu manusia, dan memberikan hewan kepada manusia untuk dihargai dan dibesarkan dan disembelih sebagai tindakan pemuliaan terhadap [deity0_objective].</li>
+    <li>episode(uses=1,tag=meme_Rancher)  -&gt;[deity0_name] menciptakan semua hewan mulia dan binatang tanah, dan berkata, "Ambillah binatang-binatang mulia ini, dan melalui mereka jadikan diri Anda berbuah dalam hormat-Ku."</li>
+    <li>intro(tag=meme_Rancher)           -&gt;Para peternak [ranchingAnimal] awal dari [place_summary] [place_name] membangun [altarName] yang besar untuk [deity0_name].</li>
+    <li>conflict(tag=meme_Rancher)        -&gt;Seorang [foeLeader] berkuasa membenci [memberNamePlural] dan cara mereka, dan membeli semua padang rumput untuk menumbuhkan [Vegetable].</li>
+    <li>founderJoin(tag=meme_Rancher)     -&gt;Penyelamat [memberName] [founderName] lahir pada pagi musim semi di lumbung sederhana, di tengah [ranchingAnimal], dan orang tua [founder_possessive] adalah seorang [rancherParent1] dan seorang [rancherParent2].</li>
+    <li>victory(tag=meme_Rancher)         -&gt;[founderName] berkuda ke [place_community] dengan kuda bagus, dan menantang [foeLeader] berduel dengan [place_personalWeapon] pada tengah hari. [foeLeader] tidak dapat menolak atau kehilangan kepercayaan [foeSoldiers]. [founderName] membunuh [foeLeader] sampai mati.</li>
+    <li>setup(tag=meme_Rancher)           -&gt;Para petani dianiaya, jadi mereka kabur ke pedesaan di mana mereka dapat membangun masyarakat pastoral yang baik.</li>
+    <li>story(uses=1,tag=meme_Rancher)    -&gt;Para penganut menyebar ke tanah, dan bertambah jumlahnya saat mereka hidup di peternakan dan pertanian idilis mereka.</li>
+    <li>lessonIntro(tag=meme_Rancher)         -&gt;Partner, di padang luas, kami punya pepatah di antara para pekerja lama:</li>
+    <li>lesson(tag=meme_Rancher)              -&gt;hidup benar yang baik dan bahagia ditemukan di padang rumput</li>
+    <li>lessonReinforcement(tag=meme_Rancher) -&gt;Itu adalah sesuatu yang Anda terima, partner, di jalur sunyi padang luas, mendengarkan hewan tidur selagi Anda duduk mengelilingi api.</li>
+    <li>archistFact(tag=meme_Rancher)     -&gt;Para archotech peduli umat manusia seperti gembala, karena kitalah kawanan mereka yang paling berharga.</li>
+    <li>archistProphecy(tag=meme_Rancher) -&gt;[inTheEnd], para archotech akan pergi, dan menggiring di hadapan mereka mereka yang memelihara kawanannya sendiri dengan baik. Sisanya akan ditinggalkan di alam liar.</li>
+    <li>animistFact(tag=meme_Rancher)     -&gt;Hewan-hewan alam adalah roh para budak, dan menuntut untuk dibawa ke dalam pelayanan.</li>
+    <li>ranchingAnimal(p=4)-&gt;[veneratedAnimal]</li>
+    <li>ranchingAnimal-&gt;[Animal]</li>
+    <li>rancherParent1-&gt;gembala</li>
+    <li>rancherParent1-&gt;tukang tapal kuda</li>
+    <li>rancherParent1-&gt;pembuat keju</li>
+    <li>rancherParent2-&gt;pekerja sapi</li>
+    <li>rancherParent2-&gt;ratu susu</li>
+    <li>rancherParent2-&gt;jagal</li>
+  </Rancher.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective-&gt;ranch</li>
+    <li>memeAdjective-&gt;rural</li>
+    <li>memeAdjective-&gt;country</li>
+    <li>memeHyphenPrefix-&gt;ranch</li>
+    <li>memeConcept-&gt;ranching</li>
+    <li>memeLeaderNoun-&gt;rancher</li>
+    <li>memeLeaderNoun-&gt;hand</li>
+    <li>memeLeaderNoun-&gt;cowboy</li>
+    <li>memeLeaderNoun-&gt;herder</li>
+    <li>memeLeaderNoun-&gt;sheepdog</li>
+  -->
+  <Rancher.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;peternakan</li>
+    <li>memeAdjective-&gt;pedesaan</li>
+    <li>memeAdjective-&gt;negara</li>
+    <li>memeHyphenPrefix-&gt;ranch</li>
+    <li>memeConcept-&gt;peternakan</li>
+    <li>memeLeaderNoun-&gt;peternak</li>
+    <li>memeLeaderNoun-&gt;pekerja</li>
+    <li>memeLeaderNoun-&gt;koboi</li>
+    <li>memeLeaderNoun-&gt;penggembala</li>
+    <li>memeLeaderNoun-&gt;anjing gembala</li>
+  </Rancher.generalRules.rulesStrings>
+  <!-- EN: ranch -->
+  <Rancher.symbolPacks.0.adjective>ranch</Rancher.symbolPacks.0.adjective>
+  <!-- EN: Ranchism -->
+  <Rancher.symbolPacks.0.ideoName>Ranchisme</Rancher.symbolPacks.0.ideoName>
+  <!-- EN: rancher -->
+  <Rancher.symbolPacks.0.member>peternak</Rancher.symbolPacks.0.member>
+  <!-- EN: ranching -->
+  <Rancher.symbolPacks.0.theme>peternakan</Rancher.symbolPacks.0.theme>
+  <!-- EN: herdic -->
+  <Rancher.symbolPacks.1.adjective>herdis</Rancher.symbolPacks.1.adjective>
+  <!-- EN: Herdism -->
+  <Rancher.symbolPacks.1.ideoName>Herdisme</Rancher.symbolPacks.1.ideoName>
+  <!-- EN: herder -->
+  <Rancher.symbolPacks.1.member>penggembala</Rancher.symbolPacks.1.member>
+  <!-- EN: herding -->
+  <Rancher.symbolPacks.1.theme>menggembalakan</Rancher.symbolPacks.1.theme>
+  <!-- EN: pasturic -->
+  <Rancher.symbolPacks.2.adjective>pasturis</Rancher.symbolPacks.2.adjective>
+  <!-- EN: Pasturism -->
+  <Rancher.symbolPacks.2.ideoName>Pasturisme</Rancher.symbolPacks.2.ideoName>
+  <!-- EN: pasturist -->
+  <Rancher.symbolPacks.2.member>pasturis</Rancher.symbolPacks.2.member>
+  <!-- EN: pastures -->
+  <Rancher.symbolPacks.2.theme>padang rumput</Rancher.symbolPacks.2.theme>
+  <!-- EN: transhumanist -->
+  <Transhumanist.label>transhumanis</Transhumanist.label>
+  <!-- EN: Human progress means merging with technology. -->
+  <Transhumanist.description>Kemajuan manusia berarti bergabung dengan teknologi.</Transhumanist.description>
+  <!-- EN:
+    <li>creation(tag=meme_Transhumanist)        -&gt;[deity0_name] granted us the knowledge of technology, that we may use it to improve and remake ourselves in [deity0_possessive] perfect image.</li>
+    <li>episode(uses=1,tag=meme_Transhumanist)  -&gt;Human bio-engineers studied the works of [deity0_name], which pleased [deity0_objective].</li>
+    <li>intro(tag=meme_Transhumanist)           -&gt;On the [place_summary] [place_name], the [memberNamePlural] found the words of [deity0_name] whispering to them through their machines.</li>
+    <li>conflict(tag=meme_Transhumanist)        -&gt;A luddite [foeLeader] envied the enhanced progress of the [memberNamePlural], and [foeLeader_possessive] [foeSoldiers] destroyed their workshops with [place_personalWeapon]s.</li>
+    <li>founderJoin(tag=meme_Transhumanist)     -&gt;A cunning [place_job] named [founderName] fashioned a sensor implant to warn the [memberNamePlural] of the approach of the [foeSoldiers].</li>
+    <li>victory(tag=meme_Transhumanist)         -&gt;[founderName] received divine technological knowledge from [deity0_name], and used it to enhance the bodies and minds of the [memberNamePlural] so they could defeat the [foeSoldiers].</li>
+    <li>setup(tag=meme_Transhumanist)           -&gt;[founderName] was a bio-scientist in the early days of human planetary colonization. Seeing the bureaucratic restrictions of the common colonies, [founder_pronoun] took a small ship to found [founder_possessive] own movement.</li>
+    <li>story(uses=1,tag=meme_Transhumanist)    -&gt;[founderName] assembled a team of great scientists and inventors to re-define humanity.</li>
+    <li>lessonIntro(tag=meme_Transhumanist)         -&gt;The oldest researcher in my division taught me the history of technology, from neolithic to archotech, but this was not his true lesson. He was really leading me to understand that</li>
+    <li>lesson(tag=meme_Transhumanist)              -&gt;humanity's heavenly future is not a thing of meat and bone, but of silicon and exochrome</li>
+    <li>lessonReinforcement(tag=meme_Transhumanist) -&gt;I even programmed a simulation to confirm it.</li>
+    <li>archistBasis(tag=meme_Transhumanist)    -&gt;Humanity's pursuit of technology gave birth to the all-powerful archotechs as the rightful next step in the development of consciousness.</li>
+    <li>archistFact(tag=meme_Transhumanist)     -&gt;Technology allows humans to be more like the archotechs.</li>
+    <li>archistProphecy(tag=meme_Transhumanist) -&gt;[inTheEnd], the archotechs will depart. Only those who are sufficiently augmented will be allowed to go with them.</li>
+    <li>animistBasis(tag=meme_Transhumanist)    -&gt;The spirit world drives every action in the universe, and it is only by learning and controlling the laws of the universe that we can integrate with it.</li>
+    <li>animistFact(tag=meme_Transhumanist)     -&gt;Like seeks like - build a device for a purpose and it will filled with a spirit of a like nature.</li>
+    <li>animistFact(tag=meme_Transhumanist)     -&gt;When technology is fused with flesh, the spirits of both are combined and become more powerful.</li>
+    <li>animistProphecy(tag=meme_Transhumanist) -&gt;[itIsSaid] that one day the wielder of the [relic0_name] will summon its spirit who will teach humanity the ultimate bio-fusion technology.</li>
+  -->
+  <Transhumanist.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Transhumanist)        -&gt;[deity0_name] menganugerahkan kepada kita pengetahuan teknologi, agar kita dapat menggunakannya untuk memperbaiki dan membuat ulang diri kita menurut gambar sempurna [deity0_possessive].</li>
+    <li>episode(uses=1,tag=meme_Transhumanist)  -&gt;Para bio-insinyur manusia mempelajari karya-karya [deity0_name], yang menyenangkan [deity0_objective].</li>
+    <li>intro(tag=meme_Transhumanist)           -&gt;Di [place_summary] [place_name], [memberNamePlural] menemukan kata-kata [deity0_name] berbisik kepada mereka melalui mesin mereka.</li>
+    <li>conflict(tag=meme_Transhumanist)        -&gt;Seorang [foeLeader] luddit iri pada kemajuan teraugmentasi [memberNamePlural], dan [foeSoldiers] milik [foeLeader_possessive] menghancurkan bengkel mereka dengan [place_personalWeapon].</li>
+    <li>founderJoin(tag=meme_Transhumanist)     -&gt;Seorang [place_job] licik bernama [founderName] membuat implan sensor untuk memperingatkan [memberNamePlural] tentang kedatangan [foeSoldiers].</li>
+    <li>victory(tag=meme_Transhumanist)         -&gt;[founderName] menerima pengetahuan teknologi ilahi dari [deity0_name], dan menggunakannya untuk meningkatkan tubuh dan pikiran [memberNamePlural] agar mereka dapat mengalahkan [foeSoldiers].</li>
+    <li>setup(tag=meme_Transhumanist)           -&gt;[founderName] adalah bio-ilmuwan pada hari-hari awal kolonisasi planet manusia. Melihat restriksi birokrasi koloni-koloni umum, [founder_pronoun] mengambil kapal kecil untuk mendirikan gerakan [founder_possessive] sendiri.</li>
+    <li>story(uses=1,tag=meme_Transhumanist)    -&gt;[founderName] mengumpulkan tim ilmuwan dan penemu hebat untuk mendefinisikan ulang umat manusia.</li>
+    <li>lessonIntro(tag=meme_Transhumanist)         -&gt;Peneliti tertua di divisiku mengajariku sejarah teknologi, dari neolitikum sampai arkotek, tetapi ini bukanlah pelajaran sejatinya. Ia sungguh membimbingku memahami bahwa</li>
+    <li>lesson(tag=meme_Transhumanist)              -&gt;masa depan surgawi umat manusia bukanlah soal daging dan tulang, melainkan silikon dan eksokrom</li>
+    <li>lessonReinforcement(tag=meme_Transhumanist) -&gt;Aku bahkan memprogram simulasi untuk mengonfirmasinya.</li>
+    <li>archistBasis(tag=meme_Transhumanist)    -&gt;Pengejaran umat manusia pada teknologi melahirkan para archotech maha kuasa sebagai langkah semestinya berikutnya dalam perkembangan kesadaran.</li>
+    <li>archistFact(tag=meme_Transhumanist)     -&gt;Teknologi memungkinkan manusia menjadi lebih mirip para archotech.</li>
+    <li>archistProphecy(tag=meme_Transhumanist) -&gt;[inTheEnd], para archotech akan pergi. Hanya mereka yang cukup teraugmentasi yang akan diizinkan pergi bersama mereka.</li>
+    <li>animistBasis(tag=meme_Transhumanist)    -&gt;Dunia roh mendorong setiap tindakan di alam semesta, dan hanya dengan mempelajari dan mengendalikan hukum alam semesta kita dapat berintegrasi dengannya.</li>
+    <li>animistFact(tag=meme_Transhumanist)     -&gt;Yang sejenis mencari yang sejenis — bangun perangkat untuk suatu tujuan dan ia akan dipenuhi roh bersifat sejenis.</li>
+    <li>animistFact(tag=meme_Transhumanist)     -&gt;Ketika teknologi menyatu dengan daging, roh keduanya bergabung dan menjadi lebih kuat.</li>
+    <li>animistProphecy(tag=meme_Transhumanist) -&gt;[itIsSaid] bahwa suatu hari penggenggam [relic0_name] akan memanggil rohnya yang akan mengajari umat manusia teknologi bio-fusi pamungkas.</li>
+  </Transhumanist.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective-&gt;technological</li>
+    <li>memeAdjective-&gt;machine</li>
+    <li>memeAdjective-&gt;industrial</li>
+    <li>memeCreed-&gt;school</li>
+    <li>memeCreed-&gt;academy</li>
+    <li>memeCreed-&gt;university</li>
+    <li>memeCreed-&gt;philosophy</li>
+    <li>memeHyphenPrefix-&gt;techno</li>
+    <li>memeHyphenPrefix-&gt;cyber</li>
+    <li>memeHyphenPrefix-&gt;haxor</li>
+    <li>memeHyphenPrefix-&gt;wire</li>
+    <li>memeConcept-&gt;technology</li>
+    <li>memeConcept-&gt;silicon</li>
+    <li>memeConcept-&gt;artifice</li>
+    <li>memeConcept-&gt;augmentation</li>
+    <li>memeConcept-&gt;enhancement</li>
+    <li>memeLeaderNoun-&gt;haxor</li>
+    <li>memeLeaderNoun-&gt;superuser</li>
+    <li>memeLeaderNoun-&gt;booster</li>
+    <li>memeLeaderAdjective-&gt;techno</li>
+    <li>memeLeaderAdjective-&gt;cyber</li>
+    <li>memeMoralist-&gt;installer</li>
+    <li>memeMoralist-&gt;fixer</li>
+    <li>memeMoralist-&gt;uplifter</li>
+    <li>memeMoralist-&gt;technologist</li>
+  -->
+  <Transhumanist.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;teknologis</li>
+    <li>memeAdjective-&gt;mesin</li>
+    <li>memeAdjective-&gt;industrial</li>
+    <li>memeCreed-&gt;sekolah</li>
+    <li>memeCreed-&gt;akademi</li>
+    <li>memeCreed-&gt;universitas</li>
+    <li>memeCreed-&gt;filosofi</li>
+    <li>memeHyphenPrefix-&gt;tekno</li>
+    <li>memeHyphenPrefix-&gt;siber</li>
+    <li>memeHyphenPrefix-&gt;haxor</li>
+    <li>memeHyphenPrefix-&gt;kawat</li>
+    <li>memeConcept-&gt;teknologi</li>
+    <li>memeConcept-&gt;silikon</li>
+    <li>memeConcept-&gt;artifisial</li>
+    <li>memeConcept-&gt;augmentasi</li>
+    <li>memeConcept-&gt;peningkatan</li>
+    <li>memeLeaderNoun-&gt;haxor</li>
+    <li>memeLeaderNoun-&gt;superuser</li>
+    <li>memeLeaderNoun-&gt;pendorong</li>
+    <li>memeLeaderAdjective-&gt;tekno</li>
+    <li>memeLeaderAdjective-&gt;siber</li>
+    <li>memeMoralist-&gt;pemasang</li>
+    <li>memeMoralist-&gt;perbaikan</li>
+    <li>memeMoralist-&gt;pengangkat</li>
+    <li>memeMoralist-&gt;teknolog</li>
+  </Transhumanist.generalRules.rulesStrings>
+  <!-- EN: technologistic -->
+  <Transhumanist.symbolPacks.0.adjective>teknologistis</Transhumanist.symbolPacks.0.adjective>
+  <!-- EN: Technologism -->
+  <Transhumanist.symbolPacks.0.ideoName>Teknologisme</Transhumanist.symbolPacks.0.ideoName>
+  <!-- EN: technologist -->
+  <Transhumanist.symbolPacks.0.member>teknolog</Transhumanist.symbolPacks.0.member>
+  <!-- EN: technology -->
+  <Transhumanist.symbolPacks.0.theme>teknologi</Transhumanist.symbolPacks.0.theme>
+  <!-- EN: progressist -->
+  <Transhumanist.symbolPacks.1.adjective>progresistis</Transhumanist.symbolPacks.1.adjective>
+  <!-- EN: Progressism -->
+  <Transhumanist.symbolPacks.1.ideoName>Progresisme</Transhumanist.symbolPacks.1.ideoName>
+  <!-- EN: progressor -->
+  <Transhumanist.symbolPacks.1.member>progressor</Transhumanist.symbolPacks.1.member>
+  <!-- EN: progress -->
+  <Transhumanist.symbolPacks.1.theme>kemajuan</Transhumanist.symbolPacks.1.theme>
+  <!-- EN: machinist -->
+  <Transhumanist.symbolPacks.2.adjective>machinistis</Transhumanist.symbolPacks.2.adjective>
+  <!-- EN: Machinism -->
+  <Transhumanist.symbolPacks.2.ideoName>Machinisme</Transhumanist.symbolPacks.2.ideoName>
+  <!-- EN: machinist -->
+  <Transhumanist.symbolPacks.2.member>machinistis</Transhumanist.symbolPacks.2.member>
+  <!-- EN: machinery -->
+  <Transhumanist.symbolPacks.2.theme>permesinan</Transhumanist.symbolPacks.2.theme>
+  <!-- EN: steelist -->
+  <Transhumanist.symbolPacks.3.adjective>steelistis</Transhumanist.symbolPacks.3.adjective>
+  <!-- EN: Steelism -->
+  <Transhumanist.symbolPacks.3.ideoName>Steelisme</Transhumanist.symbolPacks.3.ideoName>
+  <!-- EN: steeler -->
+  <Transhumanist.symbolPacks.3.member>steeler</Transhumanist.symbolPacks.3.member>
+  <!-- EN: steel -->
+  <Transhumanist.symbolPacks.3.theme>baja</Transhumanist.symbolPacks.3.theme>
+  <!-- EN: automatist -->
+  <Transhumanist.symbolPacks.4.adjective>automatistis</Transhumanist.symbolPacks.4.adjective>
+  <!-- EN: Automatism -->
+  <Transhumanist.symbolPacks.4.ideoName>Automatisme</Transhumanist.symbolPacks.4.ideoName>
+  <!-- EN: automator -->
+  <Transhumanist.symbolPacks.4.member>automator</Transhumanist.symbolPacks.4.member>
+  <!-- EN: automata -->
+  <Transhumanist.symbolPacks.4.theme>automata</Transhumanist.symbolPacks.4.theme>
+  <!-- EN: augmentist -->
+  <Transhumanist.symbolPacks.5.adjective>augmentistis</Transhumanist.symbolPacks.5.adjective>
+  <!-- EN: Augmentism -->
+  <Transhumanist.symbolPacks.5.ideoName>Augmentisme</Transhumanist.symbolPacks.5.ideoName>
+  <!-- EN: augmentor -->
+  <Transhumanist.symbolPacks.5.member>augmentor</Transhumanist.symbolPacks.5.member>
+  <!-- EN: augmentation -->
+  <Transhumanist.symbolPacks.5.theme>augmentasi</Transhumanist.symbolPacks.5.theme>
+  <!-- EN: tree connection -->
+  <TreeConnection.label>koneksi pohon</TreeConnection.label>
+  <!-- EN: Trees are the essence of life, and we must be near them. -->
+  <TreeConnection.description>Pohon adalah esensi kehidupan, dan kita harus dekat dengan mereka.</TreeConnection.description>
+  <!-- EN:
+    <li>creation(tag=meme_TreeConnection)        -&gt;[deity0_name] rooted the trees firmly in the ground, yet made them grow steadily towards heaven. This is [deity0_name]'s first lesson on how to know [deity0_objective].</li>
+    <li>episode(uses=1,tag=meme_TreeConnection)  -&gt;[deity0_name]'s forests renew the air that [deity0_possessive] people breathe, and give the boughs under which they shelter, and is the larder in which they forage.</li>
+    <li>intro(tag=meme_TreeConnection)           -&gt;When the original arborists first came to the [place_summary] [place_name], they created a sacred grove of [TreeType] where they could worship the [deity0_type] [deity0_name].</li>
+    <li>conflict(tag=meme_TreeConnection)        -&gt;A greedy [foeLeader] felled many forests for [foeLeader_possessive] farms and factories, and the [memberNamePlural] wept for the murdered trees.</li>
+    <li>founderJoin(tag=meme_TreeConnection)     -&gt;The prophet [founderName] was miraculously born from a tree in [place_name], and discovered by [founder_possessive] parents in the boughs of an old [TreeType] tree.</li>
+    <li>victory(tag=meme_TreeConnection)         -&gt;[founderName] found the [foeLeader] sleeping in the [place_powerCenter], and placed an acorn upon the [foeLeader]'s chest. With [deity0_name]'s fierce power it rooted there, growing through [foeLeader_possessive] body, taking our revenge on the tree-killer.</li>
+    <li>setup(tag=meme_TreeConnection)           -&gt;In a world lacking depth and meaning, [founderName] meditated in a forest, connecting with branch and root and leaf, and founded our movement.</li>
+    <li>story(uses=1,tag=meme_TreeConnection)    -&gt;[founderName] brought the tired to the forest so that they might rest in its shade, and breathe in its air, and be renewed.</li>
+    <li>lessonIntro(tag=meme_TreeConnection)         -&gt;It might seem to you like a joke to say that I learnt this while sitting under a tree. But listening to its whispering leaves, I knew that</li>
+    <li>lesson(tag=meme_TreeConnection)              -&gt;no entity in the universe knows more than the trees</li>
+    <li>lessonReinforcement(tag=meme_TreeConnection) -&gt;Let this seed of truth grow and bear its fruit in your soul.</li>
+    <li>archistBasis(tag=meme_TreeConnection)    -&gt;Trees symbolize the archotechs. Like an ancient oak they dwarf the small acorn from which they grew, and their influence spreads through unseen roots beneath the surface.</li>
+    <li>archistFact(tag=meme_TreeConnection)     -&gt;The archotechs developed their psychic abilities after discovering the anima tree.</li>
+    <li>archistFact(tag=meme_TreeConnection)     -&gt;The archotechs choose to express themselves through, of all things, a unique kind of tree.</li>
+    <li>archistProphecy(tag=meme_TreeConnection) -&gt;[inTheEnd], the archotechs will grow a great forest. Transcendence will grown within those that enter the forest and eat its fruit. Those that have forgotten the trees will be forgotten by the archotechs.</li>
+    <li>animistFact(tag=meme_TreeConnection)     -&gt;The spirits of trees protect those abide beneath their branches.</li>
+    <li>animistFact(tag=meme_TreeConnection)     -&gt;The spirits of trees are powerful, as they bridge the power of the air above with that of the ground beneath.</li>
+    <li>animistFact(tag=meme_TreeConnection)     -&gt;If a tree falls in the forest, its spirit makes a sound that all other spirits can hear.</li>
+  -->
+  <TreeConnection.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_TreeConnection)        -&gt;[deity0_name] menancapkan pohon dengan teguh ke tanah, namun membuatnya tumbuh mantap menuju surga. Ini adalah pelajaran pertama [deity0_name] tentang cara mengenal [deity0_objective].</li>
+    <li>episode(uses=1,tag=meme_TreeConnection)  -&gt;Hutan-hutan [deity0_name] memperbarui udara yang dihirup rakyat [deity0_possessive], dan memberi dahan tempat mereka berlindung, dan adalah lumbung tempat mereka menggembala.</li>
+    <li>intro(tag=meme_TreeConnection)           -&gt;Ketika para arboris asli pertama kali datang ke [place_summary] [place_name], mereka menciptakan rumpun suci [TreeType] di mana mereka dapat menyembah [deity0_type] [deity0_name].</li>
+    <li>conflict(tag=meme_TreeConnection)        -&gt;Seorang [foeLeader] rakus menebang banyak hutan untuk ladang dan pabrik [foeLeader_possessive], dan [memberNamePlural] menangisi pohon-pohon yang terbunuh.</li>
+    <li>founderJoin(tag=meme_TreeConnection)     -&gt;Nabi [founderName] secara ajaib lahir dari sebuah pohon di [place_name], dan ditemukan oleh orang tua [founder_possessive] di dahan-dahan pohon [TreeType] tua.</li>
+    <li>victory(tag=meme_TreeConnection)         -&gt;[founderName] menemukan [foeLeader] tidur di [place_powerCenter], dan meletakkan biji ek di dada [foeLeader]. Dengan kuasa ganas [deity0_name] ia berakar di sana, tumbuh melalui tubuh [foeLeader_possessive], mengambil balas dendam kita terhadap pembunuh pohon.</li>
+    <li>setup(tag=meme_TreeConnection)           -&gt;Di dunia yang kekurangan kedalaman dan makna, [founderName] bermeditasi di hutan, terhubung dengan dahan dan akar dan daun, dan mendirikan gerakan kami.</li>
+    <li>story(uses=1,tag=meme_TreeConnection)    -&gt;[founderName] membawa yang lelah ke hutan agar mereka dapat beristirahat dalam naungannya, dan menghirup udaranya, dan diperbarui.</li>
+    <li>lessonIntro(tag=meme_TreeConnection)         -&gt;Mungkin bagi Anda seperti lelucon mengatakan aku mempelajari ini selagi duduk di bawah pohon. Tetapi mendengarkan daun-daunnya yang berbisik, aku tahu bahwa</li>
+    <li>lesson(tag=meme_TreeConnection)              -&gt;tidak ada entitas di alam semesta yang tahu lebih banyak daripada pohon-pohon</li>
+    <li>lessonReinforcement(tag=meme_TreeConnection) -&gt;Biarkan benih kebenaran ini tumbuh dan berbuah di jiwa Anda.</li>
+    <li>archistBasis(tag=meme_TreeConnection)    -&gt;Pohon-pohon melambangkan para archotech. Seperti pohon ek kuno mereka mengerdilkan biji kecil tempat mereka tumbuh, dan pengaruh mereka menyebar melalui akar tak terlihat di bawah permukaan.</li>
+    <li>archistFact(tag=meme_TreeConnection)     -&gt;Para archotech mengembangkan kemampuan psikis mereka setelah menemukan pohon anima.</li>
+    <li>archistFact(tag=meme_TreeConnection)     -&gt;Para archotech memilih mengekspresikan diri melalui, dari semua hal, jenis pohon unik.</li>
+    <li>archistProphecy(tag=meme_TreeConnection) -&gt;[inTheEnd], para archotech akan menumbuhkan hutan yang besar. Transendensi akan tumbuh dalam mereka yang memasuki hutan dan memakan buahnya. Mereka yang telah melupakan pohon-pohon akan dilupakan para archotech.</li>
+    <li>animistFact(tag=meme_TreeConnection)     -&gt;Roh pohon-pohon melindungi mereka yang berdiam di bawah dahan mereka.</li>
+    <li>animistFact(tag=meme_TreeConnection)     -&gt;Roh pohon-pohon kuat, karena mereka menjembatani kuasa udara di atas dengan kuasa tanah di bawah.</li>
+    <li>animistFact(tag=meme_TreeConnection)     -&gt;Bila pohon tumbang di hutan, rohnya membuat suara yang dapat didengar semua roh lain.</li>
+  </TreeConnection.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeCreed-&gt;root</li>
+    <li>memeCreed-&gt;leaf</li>
+    <li>memeCreed-&gt;vine</li>
+    <li>memeCreed-&gt;glade</li>
+    <li>memeCreed-&gt;forest</li>
+    <li>memeConcept-&gt;trees</li>
+    <li>memeConcept-&gt;forests</li>
+    <li>memeAdjective-&gt;sturdy</li>
+    <li>memeAdjective-&gt;barky</li>
+    <li>memeHyphenPrefix-&gt;tree</li>
+    <li>memeHyphenPrefix-&gt;arbor</li>
+    <li>memeHyphenPrefix-&gt;twig</li>
+    <li>memeLeaderNoun-&gt;treekeeper</li>
+    <li>memeLeaderNoun-&gt;arborist</li>
+    <li>memeLeaderNoun-&gt;neodruid</li>
+    <li>memeLeaderAdjective-&gt;green</li>
+    <li>memeLeaderAdjective-&gt;root</li>
+    <li>memeLeaderAdjective-&gt;canopy</li>
+    <li>memeMoralist-&gt;treespeaker</li>
+  -->
+  <TreeConnection.generalRules.rulesStrings>
+    <li>memeCreed-&gt;akar</li>
+    <li>memeCreed-&gt;daun</li>
+    <li>memeCreed-&gt;sulur</li>
+    <li>memeCreed-&gt;padang kecil</li>
+    <li>memeCreed-&gt;hutan</li>
+    <li>memeConcept-&gt;pohon-pohon</li>
+    <li>memeConcept-&gt;hutan</li>
+    <li>memeAdjective-&gt;kokoh</li>
+    <li>memeAdjective-&gt;berkulit kayu</li>
+    <li>memeHyphenPrefix-&gt;pohon</li>
+    <li>memeHyphenPrefix-&gt;arbor</li>
+    <li>memeHyphenPrefix-&gt;ranting</li>
+    <li>memeLeaderNoun-&gt;penjaga pohon</li>
+    <li>memeLeaderNoun-&gt;arboris</li>
+    <li>memeLeaderNoun-&gt;neodruid</li>
+    <li>memeLeaderAdjective-&gt;hijau</li>
+    <li>memeLeaderAdjective-&gt;akar</li>
+    <li>memeLeaderAdjective-&gt;kanopi</li>
+    <li>memeMoralist-&gt;penutur pohon</li>
+  </TreeConnection.generalRules.rulesStrings>
+  <!-- EN: tunneler -->
+  <Tunneler.label>penggali terowongan</Tunneler.label>
+  <!-- EN: Humans ought to live underground, and enjoy the succulent fruit of the depths. -->
+  <Tunneler.description>Manusia seharusnya hidup di bawah tanah, dan menikmati buah lezat kedalaman.</Tunneler.description>
+  <!-- EN:
+    <li>creation(tag=meme_Tunneler)        -&gt;[deity0_name] was born under the earth at the center of the world. [deity0_pronoun] blessed those closest to [deity0_objective] in the deepest valleys and tunnels.</li>
+    <li>episode(uses=1,tag=meme_Tunneler)  -&gt;[deity0_name] filled the rocks with rich minerals and resources as a gift to those wise enough to dig down to be closer to [deity0_name].</li>
+    <li>intro(tag=meme_Tunneler)           -&gt;When the first settlers came to the [place_summary] [place_name], the [deity0_type] [deity0_name] used a brutal solar flare to force them to live underground, so they could hear [deity0_possessive] wisdom in the stillness of the tunnels.</li>
+    <li>conflict(tag=meme_Tunneler)        -&gt;A claustrophobic [foeLeader] proposed using [dangerousMining] to mine for minerals, putting the [memberNamePlural]' underground homes at risk.</li>
+    <li>founderJoin(tag=meme_Tunneler)     -&gt;The prophet [founderName] was miraculously born from the stone of [place_name], and discovered when [founder_possessive] parents broke open a fungus-covered geode.</li>
+    <li>victory(tag=meme_Tunneler)         -&gt;The [memberNamePlural] dug a tunnel under the [foeLeader]'s [place_powerCenter], and [founderName] used pheromones to summon giant insects which overran the [foeLeader]'s [foeSoldiers]. [founderName] dragged the [foeLeader] down to a deep dungeon and imprisoned [foeLeader_objective].</li>
+    <li>dangerousMining-&gt;strip mining</li>
+    <li>dangerousMining-&gt;microchipped insects</li>
+    <li>dangerousMining-&gt;nuclear blasting</li>
+    <li>setup(tag=meme_Tunneler)           -&gt;In a shallow and meaningless world, [founderName] meditated in a deep cave and found meaning, and founded our movement.</li>
+    <li>story(uses=1,tag=meme_Tunneler)    -&gt;[founderName] hid treasures in deep caverns, so that [memberNamePlural] would learn to dig deep for them.</li>
+    <li>lessonIntro(tag=meme_Tunneler)         -&gt;The codex I found in the City of the Deep taught me one lesson above all others:</li>
+    <li>lesson(tag=meme_Tunneler)              -&gt;the sunny outdoors is not a place of human flourishing, but a place of human death</li>
+    <li>lessonReinforcement(tag=meme_Tunneler) -&gt;So grab a shovel, and start digging with me. It's only a grave if we stop.</li>
+    <li>archistBasis(tag=meme_Tunneler)    -&gt;The bodies of archotechs are deep underground, so their conscious substrate is safe from gamma rays and solar flares. Digging deeper brings people closer to them.</li>
+    <li>archistFact(tag=meme_Tunneler)     -&gt;Archotechs bio-engineered nutrifungus for us so that humanity could thrive underground, close to buried archotech minds.</li>
+    <li>archistProphecy(tag=meme_Tunneler) -&gt;[inTheEnd], archotechs will admit us to their subterranean heavens.</li>
+    <li>animistFact(tag=meme_Tunneler)     -&gt;The spirits in bedrock will protect those that visit them.</li>
+    <li>animistFact(tag=meme_Tunneler)     -&gt;The most noble spirits are those of the stone, and the deeper stones are stronger and more good than those above.</li>
+    <li>animistFact(tag=meme_Tunneler)     -&gt;Anxious humans make the spirits of the rocks anxious, and this summons the giant insects.</li>
+  -->
+  <Tunneler.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Tunneler)        -&gt;[deity0_name] lahir di bawah bumi di pusat dunia. [deity0_pronoun] memberkati mereka yang paling dekat dengan [deity0_objective] di lembah dan terowongan terdalam.</li>
+    <li>episode(uses=1,tag=meme_Tunneler)  -&gt;[deity0_name] mengisi bebatuan dengan mineral dan sumber daya kaya sebagai hadiah bagi mereka yang cukup bijak menggali turun agar lebih dekat dengan [deity0_name].</li>
+    <li>intro(tag=meme_Tunneler)           -&gt;Ketika para pemukim pertama datang ke [place_summary] [place_name], [deity0_type] [deity0_name] menggunakan suar surya brutal untuk memaksa mereka hidup di bawah tanah, agar mereka dapat mendengar kebijaksanaan [deity0_possessive] dalam kesunyian terowongan.</li>
+    <li>conflict(tag=meme_Tunneler)        -&gt;Seorang [foeLeader] klaustrofobik mengusulkan menggunakan [dangerousMining] untuk menambang mineral, menempatkan rumah bawah tanah [memberNamePlural] dalam risiko.</li>
+    <li>founderJoin(tag=meme_Tunneler)     -&gt;Nabi [founderName] secara ajaib lahir dari batu [place_name], dan ditemukan ketika orang tua [founder_possessive] memecah geode berjamur.</li>
+    <li>victory(tag=meme_Tunneler)         -&gt;[memberNamePlural] menggali terowongan di bawah [place_powerCenter] milik [foeLeader], dan [founderName] menggunakan feromon untuk memanggil serangga raksasa yang menyerbu [foeSoldiers] milik [foeLeader]. [founderName] menyeret [foeLeader] turun ke ruang bawah tanah dalam dan memenjarakan [foeLeader_objective].</li>
+    <li>dangerousMining-&gt;tambang terbuka</li>
+    <li>dangerousMining-&gt;serangga mikrochip</li>
+    <li>dangerousMining-&gt;peledakan nuklir</li>
+    <li>setup(tag=meme_Tunneler)           -&gt;Di dunia dangkal dan tak bermakna, [founderName] bermeditasi di gua dalam dan menemukan makna, dan mendirikan gerakan kami.</li>
+    <li>story(uses=1,tag=meme_Tunneler)    -&gt;[founderName] menyembunyikan harta di gua-gua dalam, agar [memberNamePlural] belajar menggali dalam untuk mencarinya.</li>
+    <li>lessonIntro(tag=meme_Tunneler)         -&gt;Kodeks yang kutemukan di Kota Kedalaman mengajarkanku satu pelajaran di atas semua yang lain:</li>
+    <li>lesson(tag=meme_Tunneler)              -&gt;luar ruangan cerah bukanlah tempat kemakmuran manusia, melainkan tempat kematian manusia</li>
+    <li>lessonReinforcement(tag=meme_Tunneler) -&gt;Jadi ambil sekop, dan mulailah menggali bersamaku. Itu hanya kuburan bila kita berhenti.</li>
+    <li>archistBasis(tag=meme_Tunneler)    -&gt;Tubuh para archotech jauh di bawah tanah, sehingga substrat sadar mereka aman dari sinar gamma dan suar surya. Menggali lebih dalam membawa orang lebih dekat kepada mereka.</li>
+    <li>archistFact(tag=meme_Tunneler)     -&gt;Para archotech merekayasa nutrifungus untuk kita agar umat manusia dapat berkembang di bawah tanah, dekat dengan pikiran archotech yang terkubur.</li>
+    <li>archistProphecy(tag=meme_Tunneler) -&gt;[inTheEnd], para archotech akan menerima kita ke surga bawah tanah mereka.</li>
+    <li>animistFact(tag=meme_Tunneler)     -&gt;Roh di batuan dasar akan melindungi mereka yang mengunjunginya.</li>
+    <li>animistFact(tag=meme_Tunneler)     -&gt;Roh yang paling mulia adalah roh batu, dan batu yang lebih dalam lebih kuat dan lebih baik daripada yang di atas.</li>
+    <li>animistFact(tag=meme_Tunneler)     -&gt;Manusia yang cemas membuat roh bebatuan cemas, dan ini memanggil serangga raksasa.</li>
+  </Tunneler.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeCreed-&gt;cave</li>
+    <li>memeCreed-&gt;bunker</li>
+    <li>memeCreed-&gt;shaft</li>
+    <li>memeAdjective-&gt;deep</li>
+    <li>memeHyphenPrefix-&gt;stone</li>
+    <li>memeHyphenPrefix-&gt;cave</li>
+    <li>memeHyphenPrefix-&gt;deep</li>
+    <li>memeHyphenPrefix-&gt;sub</li>
+    <li>memeHyphenPrefix-&gt;under</li>
+    <li>memeConcept-&gt;earth</li>
+    <li>memeConcept-&gt;stone</li>
+    <li>memeConcept-&gt;depth</li>
+    <li>memeConcept-&gt;burial</li>
+    <li>memeLeaderNoun-&gt;foredigger</li>
+    <li>memeLeaderNoun-&gt;deepsounder</li>
+    <li>memeLeaderNoun-&gt;shaft</li>
+    <li>memeLeaderAdjective-&gt;deep</li>
+    <li>memeMoralist-&gt;truthdigger</li>
+    <li>memeMoralist-&gt;thoughtdigger</li>
+    <li>memeMoralist-&gt;mindminer</li>
+  -->
+  <Tunneler.generalRules.rulesStrings>
+    <li>memeCreed-&gt;gua</li>
+    <li>memeCreed-&gt;bunker</li>
+    <li>memeCreed-&gt;poros</li>
+    <li>memeAdjective-&gt;dalam</li>
+    <li>memeHyphenPrefix-&gt;batu</li>
+    <li>memeHyphenPrefix-&gt;gua</li>
+    <li>memeHyphenPrefix-&gt;dalam</li>
+    <li>memeHyphenPrefix-&gt;sub</li>
+    <li>memeHyphenPrefix-&gt;bawah</li>
+    <li>memeConcept-&gt;bumi</li>
+    <li>memeConcept-&gt;batu</li>
+    <li>memeConcept-&gt;kedalaman</li>
+    <li>memeConcept-&gt;penguburan</li>
+    <li>memeLeaderNoun-&gt;penggali depan</li>
+    <li>memeLeaderNoun-&gt;penyelidik dalam</li>
+    <li>memeLeaderNoun-&gt;poros</li>
+    <li>memeLeaderAdjective-&gt;dalam</li>
+    <li>memeMoralist-&gt;penggali kebenaran</li>
+    <li>memeMoralist-&gt;penggali pikiran</li>
+    <li>memeMoralist-&gt;penambang pikiran</li>
+  </Tunneler.generalRules.rulesStrings>
+</LanguageData>

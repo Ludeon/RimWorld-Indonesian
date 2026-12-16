@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: vacstone blocks -->
+  <BlocksVacstone.label>blok batu vakum</BlocksVacstone.label>
+  <!-- EN: Blocks of compacted vacstone rock harvested from asteroids. -->
+  <BlocksVacstone.description>Blok batuan vacstone yang dipadatkan yang diambil dari asteroid.</BlocksVacstone.description>
+  <BlocksVacstone.stuffProps.stuffAdjective>batu vakum</BlocksVacstone.stuffProps.stuffAdjective>
+  <!-- EN: vacstone chunk -->
+  <ChunkVacstone.label>potongan batu vakum</ChunkVacstone.label>
+  <ChunkVacstone.description>Sebongkah batu. Dapat dipotong menjadi balok batu yang bisa digunakan.</ChunkVacstone.description>
+  <!-- EN: smoothed solid ice -->
+  <SmoothedSolidIce.label>es padat yang dihaluskan</SmoothedSolidIce.label>
+  <!-- EN: Solid glacial ice. It can be mined through with relative ease. The polished surface glistens a soft light blue. -->
+  <SmoothedSolidIce.description>Es glasial padat. Itu dapat ditambang dengan relatif mudah. Permukaan yang dipoles berkilau dengan warna biru muda yang lembut.</SmoothedSolidIce.description>
+  <!-- EN: smoothed vacstone -->
+  <SmoothedVacstone.label>batu vakum yang dihaluskan</SmoothedVacstone.label>
+  <!-- EN: Smoothed, compacted rock and dust harvested from asteroids. -->
+  <SmoothedVacstone.description>Batuan dan debu yang dihaluskan dan dipadatkan yang diambil dari asteroid.</SmoothedVacstone.description>
+  <!-- EN: solid ice -->
+  <SolidIce.label>es padat</SolidIce.label>
+  <!-- EN: Solid glacial ice. It can be mined through with relative ease. -->
+  <SolidIce.description>Es glasial padat. Itu dapat ditambang dengan relatif mudah.</SolidIce.description>
+  <!-- EN: vacstone -->
+  <Vacstone.label>batu vakum</Vacstone.label>
+  <!-- EN: Compacted rock and dust harvested from asteroids. -->
+  <Vacstone.description>Batuan dan debu yang dipadatkan yang diambil dari asteroid.</Vacstone.description>
+</LanguageData>

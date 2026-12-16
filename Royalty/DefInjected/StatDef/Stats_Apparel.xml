@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Jump range -->
+  <JumpRange.label>Jarak lompatan</JumpRange.label>
+  <!-- EN: The maximum jump distance. -->
+  <JumpRange.description>Jarak lompatan maksimum.</JumpRange.description>
+  <!-- EN: {0} c -->
+  <JumpRange.formatString>{0} sel</JumpRange.formatString>
+</LanguageData>

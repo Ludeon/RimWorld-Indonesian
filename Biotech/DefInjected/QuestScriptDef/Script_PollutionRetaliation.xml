@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <PollutionRetaliation.questContentRules.rulesStrings>
+    <li>retaliationLetterLabel-&gt;pembalasan paket limbah</li>
+    <li>retaliationLetterLabel(senderIsNull==False)-&gt;pembalasan paket limbah dari [sender_faction_pawnSingular]</li>
+    <li>retaliationLetterLabel(senderIsNull==False,sender_royalInCurrentFaction==False)-&gt;pembalasan paket limbah dari [sender_nameDef]</li>
+    <li>retaliationLetterText(senderIsNull==True)-&gt;Pembuangan limbah beracun Anda di luar peta tidak luput dari perhatian. Tetangga yang marah membalas dengan membombardir permukiman Anda menggunakan kapsul angkut berisi paket limbah beracun.\n\nJika tidak disimpan dalam keadaan beku, paket limbah beracun akan terurai seiring waktu dan mencemari medan di sekitarnya.</li>
+    <li>retaliationLetterText(sender_factionLeader==True)-&gt;[sender_faction_leaderTitle] [sender_nameFull] dari [sender_faction_name] menyatakan bahwa pembuangan limbah beracun Anda secara ceroboh di luar peta telah merugikan [sender_possessive] faksi. Sebagai balasan, [sender_pronoun] menggunakan kapsul angkut untuk membombardir Anda dengan paket limbah beracun.\n\nJika tidak disimpan dalam keadaan beku, paket limbah beracun akan terurai seiring waktu dan mencemari medan di sekitarnya.</li>
+    <li>retaliationLetterText(sender_royalInCurrentFaction==True)-&gt;[sender_faction_leaderTitle] [sender_nameFull] dari [sender_faction_name] menyatakan pembuangan limbah beracun Anda secara ceroboh di luar peta telah merugikan [sender_possessive] faksi, dan [sender_pronoun] merasa [sender_pronoun] terikat kehormatan untuk membalas. [sender_pronoun] menggunakan kapsul angkut untuk membombardir Anda dengan paket limbah beracun.\n\nJika tidak disimpan dalam keadaan beku, paket limbah beracun akan terurai seiring waktu dan mencemari medan di sekitarnya.</li>
+  </PollutionRetaliation.questContentRules.rulesStrings>
+  <!-- EN:
+    <li>questDescription->pembalasan polusi</li>
+  -->
+  <PollutionRetaliation.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;pembalasan polusi</li>
+  </PollutionRetaliation.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questDescription->pembalasan polusi</li>
+  -->
+  <PollutionRetaliation.questNameRules.rulesStrings>
+    <li>questDescription-&gt;pembalasan polusi</li>
+  </PollutionRetaliation.questNameRules.rulesStrings>
+</LanguageData>

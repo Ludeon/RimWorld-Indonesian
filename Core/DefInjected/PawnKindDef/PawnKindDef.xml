@@ -1,0 +1,203 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Alphabeaver.label>berang-berang alfa</Alphabeaver.label>
+  <AncientSoldier.label>prajurit kuno</AncientSoldier.label>
+  <Bear_Grizzly.label>grizzly beruang</Bear_Grizzly.label>
+  <Bear_Polar.label>beruang kutub</Bear_Polar.label>
+  <Bison.label>bison</Bison.label>
+  <Bison.labelPlural>bison</Bison.labelPlural>
+  <Bison.lifeStages.0.label>anak bison</Bison.lifeStages.0.label>
+  <Bison.lifeStages.0.labelPlural>anak bison</Bison.lifeStages.0.labelPlural>
+  <Boomalope.label>boomalope</Boomalope.label>
+  <Boomalope.lifeStages.0.label>anak boomalope</Boomalope.lifeStages.0.label>
+  <Boomalope.lifeStages.0.labelPlural>anak boomalope</Boomalope.lifeStages.0.labelPlural>
+  <Caribou.label>karibu</Caribou.label>
+  <Caribou.labelPlural>karibu</Caribou.labelPlural>
+  <Caribou.lifeStages.0.label>anak karibu</Caribou.lifeStages.0.label>
+  <Caribou.lifeStages.0.labelPlural>anak karibu</Caribou.lifeStages.0.labelPlural>
+  <Cassowary.label>kasuari</Cassowary.label>
+  <Cassowary.labelPlural>kasuari</Cassowary.labelPlural>
+  <Cat.label>kucing</Cat.label>
+  <Cat.lifeStages.0.label>anak kucing</Cat.lifeStages.0.label>
+  <Chicken.label>ayam</Chicken.label>
+  <Chicken.labelFemale>hen</Chicken.labelFemale>
+  <Chicken.labelMale>rooster</Chicken.labelMale>
+  <Chicken.lifeStages.0.label>chick</Chicken.lifeStages.0.label>
+  <Chicken.lifeStages.1.labelMale>cockerel</Chicken.lifeStages.1.labelMale>
+  <Cobra.label>kobra</Cobra.label>
+  <Colonist.label>kolonis</Colonist.label>
+  <Cougar.label>puma</Cougar.label>
+  <Cow.label>sapi</Cow.label>
+  <Cow.labelMale>sapi jantan</Cow.labelMale>
+  <Cow.lifeStages.0.label>anak sapi</Cow.lifeStages.0.label>
+  <Cow.lifeStages.0.labelPlural>anak sapi</Cow.lifeStages.0.labelPlural>
+  <Donkey.label>keledai</Donkey.label>
+  <Donkey.lifeStages.0.label>anak keledai</Donkey.lifeStages.0.label>
+  <Drifter.label>pengembara</Drifter.label>
+  <Dromedary.label>unta dromedari</Dromedary.label>
+  <Dromedary.labelPlural>unta dromedari</Dromedary.labelPlural>
+  <Dromedary.lifeStages.0.label>anak unta dromedari</Dromedary.lifeStages.0.label>
+  <Dromedary.lifeStages.0.labelPlural>anak unta dromedari</Dromedary.lifeStages.0.labelPlural>
+  <Elephant.label>gajah</Elephant.label>
+  <Elephant.lifeStages.0.label>anak gajah</Elephant.lifeStages.0.label>
+  <Elk.label>rusa elk</Elk.label>
+  <Elk.labelPlural>rusa elk</Elk.labelPlural>
+  <Elk.lifeStages.0.label>anak rusa elk</Elk.lifeStages.0.label>
+  <Elk.lifeStages.0.labelPlural>anak rusa elk</Elk.lifeStages.0.labelPlural>
+  <Emu.label>emu</Emu.label>
+  <Goat.label>kambing</Goat.label>
+  <Goat.labelFemale>kambing betina</Goat.labelFemale>
+  <Goat.lifeStages.0.label>anak kambing</Goat.lifeStages.0.label>
+  <Goose.labelPlural>angsa</Goose.labelPlural>
+  <Grenadier_Destructive.label>grenadir</Grenadier_Destructive.label>
+  <Grenadier_EMP.label>pelempar granat EMP</Grenadier_EMP.label>
+  <Grenadier_Smoke.label>pelempar granat asap</Grenadier_Smoke.label>
+  <GuineaPig.label>marmot guinea</GuineaPig.label>
+  <Hare.label>kelinci</Hare.label>
+  <Horse.label>kuda</Horse.label>
+  <Horse.labelFemale>kuda betina</Horse.labelFemale>
+  <Horse.labelMale>kuda jantan</Horse.labelMale>
+  <Horse.lifeStages.0.label>anak kuda</Horse.lifeStages.0.label>
+  <Husky.label>husky</Husky.label>
+  <Husky.labelPlural>husky</Husky.labelPlural>
+  <Husky.lifeStages.0.label>anak anjing husky</Husky.lifeStages.0.label>
+  <Husky.lifeStages.0.labelPlural>anak-anak anjing husky</Husky.lifeStages.0.labelPlural>
+  <Ibex.labelMale>ibex jantan</Ibex.labelMale>
+  <Ibex.labelPlural>ibex</Ibex.labelPlural>
+  <LabradorRetriever.label>labrador retriever</LabradorRetriever.label>
+  <LabradorRetriever.lifeStages.0.label>anak anjing labrador</LabradorRetriever.lifeStages.0.label>
+  <LabradorRetriever.lifeStages.0.labelPlural>anak-anak anjing labrador</LabradorRetriever.lifeStages.0.labelPlural>
+  <Lynx.label>lynx</Lynx.label>
+  <Lynx.labelPlural>lynx</Lynx.labelPlural>
+  <Lynx.lifeStages.0.label>lynx kitten</Lynx.lifeStages.0.label>
+  <Mech_CentipedeBlaster.label>kelabang blaster</Mech_CentipedeBlaster.label>
+  <Mech_Pikeman.labelPlural>pikeman</Mech_Pikeman.labelPlural>
+  <Mech_Termite_Breach.label>rayap</Mech_Termite_Breach.label>
+  <Megascarab.label>megascarab</Megascarab.label>
+  <Megaspider.label>megaspider</Megaspider.label>
+  <Mercenary_Elite.label>elite mercenary</Mercenary_Elite.label>
+  <Mercenary_Elite.labelPlural>elite mercenaries</Mercenary_Elite.labelPlural>
+  <Mercenary_Elite_Acidifier.label>tentara bayaran elite</Mercenary_Elite_Acidifier.label>
+  <Mercenary_Elite_Acidifier.labelPlural>para tentara bayaran elite</Mercenary_Elite_Acidifier.labelPlural>
+  <Mercenary_Gunner.label>mercenary gunner</Mercenary_Gunner.label>
+  <Mercenary_Gunner_Acidifier.label>penembak tentara bayaran</Mercenary_Gunner_Acidifier.label>
+  <Mercenary_Heavy.label>tentara bayaran berat</Mercenary_Heavy.label>
+  <Mercenary_Heavy.labelPlural>tentara bayaran berat</Mercenary_Heavy.labelPlural>
+  <Mercenary_Slasher.label>petarung jarak dekat tentara bayaran</Mercenary_Slasher.label>
+  <Mercenary_Slasher_Acidifier.label>petarung jarak dekat tentara bayaran</Mercenary_Slasher_Acidifier.label>
+  <Mercenary_Sniper.label>mercenary sniper</Mercenary_Sniper.label>
+  <Mercenary_Sniper_Acidifier.label>penembak runduk tentara bayaran</Mercenary_Sniper_Acidifier.label>
+  <Monkey.label>monyet</Monkey.label>
+  <Muffalo.label>muffalo</Muffalo.label>
+  <Muffalo.labelPlural>muffalos</Muffalo.labelPlural>
+  <Muffalo.lifeStages.0.label>anak muffalo</Muffalo.lifeStages.0.label>
+  <Muffalo.lifeStages.0.labelPlural>anak muffalo</Muffalo.lifeStages.0.labelPlural>
+  <Ostrich.label>burung unta</Ostrich.label>
+  <Ostrich.labelPlural>burung unta</Ostrich.labelPlural>
+  <Panther.label>macan kumbang</Panther.label>
+  <Pig.label>babi</Pig.label>
+  <Pig.labelFemale>sow</Pig.labelFemale>
+  <Pig.lifeStages.0.label>piglet</Pig.lifeStages.0.label>
+  <Pirate.label>penembak bajak laut</Pirate.label>
+  <PirateBoss.label>bos</PirateBoss.label>
+  <PirateBoss.labelPlural>para bos</PirateBoss.labelPlural>
+  <Rhinoceros.label>badak</Rhinoceros.label>
+  <Rhinoceros.labelPlural>badak</Rhinoceros.labelPlural>
+  <Scavenger.label>penembak pemulung</Scavenger.label>
+  <Sheep.label>domba</Sheep.label>
+  <Sheep.labelFemale>ewe</Sheep.labelFemale>
+  <Sheep.labelMale>ram</Sheep.labelMale>
+  <Sheep.labelPlural>domba</Sheep.labelPlural>
+  <Sheep.lifeStages.0.label>lamb</Sheep.lifeStages.0.label>
+  <Sheep.lifeStages.0.labelPlural>lambs</Sheep.lifeStages.0.labelPlural>
+  <Slave.label>budak</Slave.label>
+  <Snowhare.label>kelinci salju</Snowhare.label>
+  <SpaceRefugee.label>pengungsi antariksa</SpaceRefugee.label>
+  <SpaceRefugee_Clothed.label>pengungsi antariksa</SpaceRefugee_Clothed.label>
+  <Spelopede.label>spelopede</Spelopede.label>
+  <Squirrel.label>tupai</Squirrel.label>
+  <StrangerInBlack.label>orang asing berpakaian hitam</StrangerInBlack.label>
+  <StrangerInBlack.labelFemale>perempuan berpakaian hitam</StrangerInBlack.labelFemale>
+  <StrangerInBlack.labelMale>laki-laki berpakaian hitam</StrangerInBlack.labelMale>
+  <StrangerInBlack.labelPlural>orang-orang berpakaian hitam</StrangerInBlack.labelPlural>
+  <Thrasher.label>pemukul pemulung</Thrasher.label>
+  <Thrumbo.label>thrumbo</Thrumbo.label>
+  <Thrumbo.lifeStages.0.label>thrumbo calf</Thrumbo.lifeStages.0.label>
+  <Thrumbo.lifeStages.0.labelPlural>thrumbo calves</Thrumbo.lifeStages.0.labelPlural>
+  <Tortoise.label>kura-kura darat</Tortoise.label>
+  <Town_Councilman.label>anggota dewan kota</Town_Councilman.label>
+  <Town_Councilman.labelPlural>anggota dewan kota</Town_Councilman.labelPlural>
+  <Town_Guard.label>penjaga kota</Town_Guard.label>
+  <Town_Trader.label>pedagang kota</Town_Trader.label>
+  <Tribal_Archer.label>pemanah suku</Tribal_Archer.label>
+  <Tribal_Berserker.label>pengamuk suku</Tribal_Berserker.label>
+  <Tribal_Breacher.label>pendobrak suku</Tribal_Breacher.label>
+  <Tribal_ChiefMelee.label>kepala suku pengamuk</Tribal_ChiefMelee.label>
+  <Tribal_ChiefRanged.label>kepala suku pemanah</Tribal_ChiefRanged.label>
+  <Tribal_HeavyArcher.label>pemanah berat suku</Tribal_HeavyArcher.label>
+  <Tribal_Hunter.label>pemburu suku</Tribal_Hunter.label>
+  <Tribal_Penitent.label>petobat suku</Tribal_Penitent.label>
+  <Tribal_Trader.label>pedagang suku</Tribal_Trader.label>
+  <Tribal_Warrior.label>prajurit suku</Tribal_Warrior.label>
+  <Tribesperson.label>anggota suku</Tribesperson.label>
+  <Villager.label>warga desa</Villager.label>
+  <Warg.label>warg</Warg.label>
+  <Warg.lifeStages.0.label>anak warg</Warg.lifeStages.0.label>
+  <Warg.lifeStages.0.labelPlural>anak-anak warg</Warg.lifeStages.0.labelPlural>
+  <WildMan.label>pria liar</WildMan.label>
+  <WildMan.labelFemale>wanita liar</WildMan.labelFemale>
+  <WildMan.labelFemalePlural>para wanita liar</WildMan.labelFemalePlural>
+  <WildMan.labelPlural>para pria liar</WildMan.labelPlural>
+  <Wolf_Timber.label>timber serigala</Wolf_Timber.label>
+  <Wolf_Timber.labelPlural>serigala kayu</Wolf_Timber.labelPlural>
+  <Wolf_Timber.lifeStages.0.label>anak serigala kayu</Wolf_Timber.lifeStages.0.label>
+  <Wolf_Timber.lifeStages.0.labelPlural>anak-anak serigala kayu</Wolf_Timber.lifeStages.0.labelPlural>
+  <Yak.label>yak</Yak.label>
+  <Yak.labelMale>yak jantan</Yak.labelMale>
+  <Yak.lifeStages.0.label>anak yak</Yak.lifeStages.0.label>
+  <Yak.lifeStages.0.labelPlural>anak yak</Yak.lifeStages.0.labelPlural>
+  <YorkshireTerrier.label>yorkshire terrier</YorkshireTerrier.label>
+  <YorkshireTerrier.lifeStages.0.label>anak anjing yorkshire terrier</YorkshireTerrier.lifeStages.0.label>
+  <YorkshireTerrier.lifeStages.0.labelPlural>anak-anak anjing yorkshire terrier</YorkshireTerrier.lifeStages.0.labelPlural>
+  <Duck.label>bebek</Duck.label>
+  <Duck.lifeStages.0.label>anak bebek</Duck.lifeStages.0.label>
+  <Goose.label>angsa</Goose.label>
+  <Turkey.label>peru</Turkey.label>
+  <Alpaca.label>alpaka</Alpaca.label>
+  <Megasloth.label>megasloth</Megasloth.label>
+  <Capybara.label>kapibara</Capybara.label>
+  <Fox_Arctic.label>rubah arktik</Fox_Arctic.label>
+  <Fox_Arctic.labelPlural>rubah arktik</Fox_Arctic.labelPlural>
+  <Fox_Arctic.lifeStages.0.label>anak rubah arktik</Fox_Arctic.lifeStages.0.label>
+  <Fox_Arctic.lifeStages.0.labelPlural>anak rubah arktik</Fox_Arctic.lifeStages.0.labelPlural>
+  <Fox_Fennec.label>rubah fennec</Fox_Fennec.label>
+  <Fox_Fennec.labelPlural>rubah fennec</Fox_Fennec.labelPlural>
+  <Fox_Fennec.lifeStages.0.label>anak rubah fennec</Fox_Fennec.lifeStages.0.label>
+  <Fox_Fennec.lifeStages.0.labelPlural>anak rubah fennec</Fox_Fennec.lifeStages.0.labelPlural>
+  <Fox_Red.label>rubah merah</Fox_Red.label>
+  <Fox_Red.labelPlural>rubah merah</Fox_Red.labelPlural>
+  <Fox_Red.lifeStages.0.label>anak rubah merah</Fox_Red.lifeStages.0.label>
+  <Fox_Red.lifeStages.0.labelPlural>anak rubah merah</Fox_Red.lifeStages.0.labelPlural>
+  <Wolf_Arctic.label>serigala arktik</Wolf_Arctic.label>
+  <Wolf_Arctic.labelPlural>serigala arktik</Wolf_Arctic.labelPlural>
+  <Wolf_Arctic.lifeStages.0.label>anak serigala arktik</Wolf_Arctic.lifeStages.0.label>
+  <Wolf_Arctic.lifeStages.0.labelPlural>anak serigala arktik</Wolf_Arctic.lifeStages.0.labelPlural>
+  <Chinchilla.label>chinchilla</Chinchilla.label>
+  <Deer.label>rusa</Deer.label>
+  <Deer.labelFemale>rusa betina</Deer.labelFemale>
+  <Deer.labelMale>rusa jantan</Deer.labelMale>
+  <Deer.labelPlural>rusa</Deer.labelPlural>
+  <Gazelle.label>gazel</Gazelle.label>
+  <Ibex.label>ibex</Ibex.label>
+  <Ibex.labelFemale>ibex betina</Ibex.labelFemale>
+  <WildBoar.label>babi hutan</WildBoar.label>
+  <Boomrat.label>boomrat</Boomrat.label>
+  <Iguana.label>iguana</Iguana.label>
+  <Raccoon.label>rakun</Raccoon.label>
+  <Rat.label>tikus</Rat.label>
+  <Mech_CentipedeBurner.label>centipede pembakar</Mech_CentipedeBurner.label>
+  <Mech_CentipedeGunner.label>centipede penembak</Mech_CentipedeGunner.label>
+  <Mech_Lancer.label>lancer</Mech_Lancer.label>
+  <Mech_Pikeman.label>pikeman</Mech_Pikeman.label>
+  <Mech_Scyther.label>scyther</Mech_Scyther.label>
+</LanguageData>

@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Auto-repair -->
+  <CommandAutoRepair>Perbaikan otomatis</CommandAutoRepair>
+  <!-- EN: If active, a mechanitor will automatically repair this mechanoid. Repairing a mechanoid drains its energy. -->
+  <CommandAutoRepairDesc>Jika aktif, seorang mekanitor akan otomatis memperbaiki mekanoid ini. Memperbaiki mekanoid menguras energinya.</CommandAutoRepairDesc>
+  <!-- EN: {0_labelShort} is deathresting. -->
+  <CommandDisabledDeathresting>{0_labelShort} sedang deathrest.</CommandDisabledDeathresting>
+  <!-- EN: Cancel vatgrowth -->
+  <CommandCancelGrowth>Batalkan pertumbuhan di tabung</CommandCancelGrowth>
+  <!-- EN: Cancel vatgrowth for the current occupant. The occupant will be ejected. -->
+  <CommandCancelGrowthDesc>Batalkan pertumbuhan di tabung untuk penghuni saat ini. Penghuni akan dikeluarkan.</CommandCancelGrowthDesc>
+  <!-- EN: Select overseer -->
+  <CommandSelectOverseer>Pilih pengawas</CommandSelectOverseer>
+  <!-- EN: Select the mechanitor who is the overseer of this mech. -->
+  <CommandSelectOverseerDesc>Pilih mekanitor yang menjadi pengawas mek ini.</CommandSelectOverseerDesc>
+  <!-- EN: No overseer. -->
+  <CommandSelectOverseerDisabledDesc>Tidak ada pengawas.</CommandSelectOverseerDisabledDesc>
+  <!-- EN: Cancel extraction -->
+  <CommandCancelExtraction>Batalkan ekstraksi</CommandCancelExtraction>
+  <!-- EN: Cancel the extraction process. The contained person will be ejected. -->
+  <CommandCancelExtractionDesc>Batalkan proses ekstraksi. Orang di dalamnya akan dikeluarkan.</CommandCancelExtractionDesc>
+  <!-- EN: Summon mech threat... -->
+  <CommandCallBossgroup>Panggil ancaman mek...</CommandCallBossgroup>
+  <!-- EN: Summon an enemy leader mechanoid along with escorts.\n\nIf you defeat the leader mechanoid, it will drop a special chip which you can use to advance your own mechanoid technology.\n\nThere are three leader mechanoid types, each summoned a different way, each dropping a different type of chip. -->
+  <CommandCallBossgroupDesc>Panggil mekanoid pemimpin musuh beserta pengawalnya.\n\nJika Anda mengalahkan mekanoid pemimpin, ia akan menjatuhkan chip khusus yang dapat Anda gunakan untuk memajukan teknologi mekanoid Anda.\n\nAda tiga jenis mekanoid pemimpin, masing-masing dipanggil dengan cara berbeda dan menjatuhkan jenis chip yang berbeda.</CommandCallBossgroupDesc>
+  <!-- EN: Toggle auto load {0} -->
+  <CommandAutoLoad>Alihkan muat otomatis {0}</CommandAutoLoad>
+  <!-- EN: If active, colonists will automatically load this with {0}. -->
+  <CommandAutoLoadDesc>Jika aktif, kolonis akan otomatis memuat ini dengan {0}.</CommandAutoLoadDesc>
+  <!-- EN: Eject contents -->
+  <CommandEjectContents>Keluarkan isi</CommandEjectContents>
+  <!-- EN: Eject all contained {0} onto the ground. -->
+  <CommandEjectContentsDesc>Keluarkan semua {0} yang ada di dalam ke tanah.</CommandEjectContentsDesc>
+  <!-- EN: Select all mechs -->
+  <CommandSelectAllMechs>Pilih semua mek</CommandSelectAllMechs>
+  <!-- EN: Select all mechanoids controlled by this mechanitor. -->
+  <CommandSelectAllMechsDesc>Pilih semua mekanoid yang dikendalikan mekanitor ini.</CommandSelectAllMechsDesc>
+  <!-- EN: Turret enabled -->
+  <CommandToggleTurret>Turret aktif</CommandToggleTurret>
+  <!-- EN: Toggle turret being able to fire at will.\n\nWhen disabled, the turret will not automatically fire. This is useful while sneaking up on enemies. -->
+  <CommandToggleTurretDesc>Alihkan kemampuan turret untuk menembak bebas.\n\nSaat dinonaktifkan, turret tidak akan menembak otomatis. Ini berguna saat menyelinap mendekati musuh.</CommandToggleTurretDesc>
+  <!-- EN: Cancel scan -->
+  <CommandCancelSubcoreScan>Batalkan pemindaian</CommandCancelSubcoreScan>
+  <!-- EN: Cancel the scan process. The contained person will be ejected. -->
+  <CommandCancelSubcoreScanDesc>Batalkan proses pemindaian. Orang di dalamnya akan dikeluarkan.</CommandCancelSubcoreScanDesc>
+  <!-- EN: Force xenogerm implantation -->
+  <ForceXenogermImplantation>Paksa penanaman xenogerm</ForceXenogermImplantation>
+  <!-- EN: Force this person to implant their xenogenes into another individual using a special injector organ. If this person's genes are currently regrowing, they will die in the process.\n\nWhen implanted, a xenogerm will overwrite the target's xenogenes. Germline genes will be unaffected. -->
+  <ForceXenogermImplantationDesc>Paksa orang ini untuk menanamkan xenogen mereka ke individu lain menggunakan organ injektor khusus. Jika gen orang ini sedang tumbuh kembali, mereka akan mati dalam prosesnya.\n\nSaat ditanamkan, xenogerm akan menimpa xenogen target. Gen garis keturunan tidak akan terpengaruh.</ForceXenogermImplantationDesc>
+</LanguageData>

@@ -1,0 +1,242 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <ArtDescription_Statue.rulePack.rulesStrings>
+    <li>r_statue_description-&gt;Patung ini [statueDepicts] [SUBJECT_nameFull] [statueSubjectDesc]. [statueFaceDesc] [style_group_statue]</li>
+    <li>r_statue_description-&gt;Patung [statueAdj] yang menggambarkan [SUBJECT_nameFull] [statueSubjectDesc]. [statueFaceDesc] [style_group_statue]</li>
+    <li>r_statue_description-&gt;Patung [carvedAdverb] [carvedVerb] dari [SUBJECT_nameFull]. Itu [statueDepicts] [SUBJECT_indefinite] [statueSubjectDesc]. [statueFaceDesc] [style_group_statue]</li>
+    <li>r_statue_description-&gt;Patung yang menampilkan [SUBJECT_nameFull] [statueSubjectDesc]. [statueFaceDesc] [style_group_statue]</li>
+    <li>r_statue_description-&gt;Patung [statueAdj] dari [SUBJECT_nameFull]. [statueFaceDesc] [style_group_statue]</li>
+    <li>statueSubjectDesc-&gt;berdiri tegak memegang [prop] dengan kedua tangan</li>
+    <li>statueSubjectDesc-&gt;berdiri tegak dan menatap dengan anggun ke kejauhan</li>
+    <li>statueSubjectDesc-&gt;mengacungkan tinju ke arah langit</li>
+    <li>statueSubjectDesc-&gt;meraih ke atas, menggenggam sesuatu yang tak terlihat</li>
+    <li>statueSubjectDesc-&gt;condong ke samping seolah hendak tumbang[maybeInsult]</li>
+    <li>statueSubjectDesc-&gt;berdiri dengan satu kaki[maybeInsult]</li>
+    <li>statueSubjectDesc-&gt;membungkuk dalam-dalam</li>
+    <li>statueSubjectDesc-&gt;menguatkan diri melawan angin</li>
+    <li>statueSubjectDesc-&gt;berlutut dalam doa</li>
+    <li>statueSubjectDesc-&gt;dengan tangan terangkat seperti sedang berdoa</li>
+    <li>statueSubjectDesc-&gt;dengan tangan terkatup rapat sebagai tanda terima kasih</li>
+    <li>statueSubjectDesc-&gt;berlari dengan kecepatan tinggi</li>
+    <li>statueSubjectDesc-&gt;dengan tangan terbuka, memandang ke arah langit</li>
+    <li>statueSubjectDesc-&gt;dengan tangan bertumpu pada pinggul</li>
+    <li>statueSubjectDesc-&gt;dengan tangan terangkat penuh kemenangan</li>
+    <li>statueSubjectDesc-&gt;memegang [prop] di satu tangan[maybeOtherHand]</li>
+    <li>statueSubjectDesc-&gt;memberi hormat dengan satu tangan[maybeOtherHand]</li>
+    <li>statueSubjectDesc-&gt;menunjuk ke arah cakrawala[maybeOtherHand]</li>
+    <li>statueSubjectDesc-&gt;mengulurkan tangan menyambut[maybeOtherHand]</li>
+    <li>statueSubjectDesc-&gt;menunjuk ke cakrawala dengan satu tangan[maybeOtherHand]</li>
+    <li>statueSubjectDesc-&gt;menari dengan menggoda</li>
+    <li>statueSubjectDesc-&gt;bersantai dengan cara yang memikat</li>
+    <li>statueSubjectDesc-&gt;bersiap-siap untuk bertarung</li>
+    <li>statueSubjectDesc-&gt;melompat ke udara, membeku di tengah lompatan</li>
+    <li>statueSubjectDesc-&gt;menebarkan jaring ikan ke perairan yang tidak terlihat</li>
+    <li>statueSubjectDesc-&gt;makan makanan mewah</li>
+    <li>statueSubjectDesc-&gt;di tengah perjuangan, melepaskan diri dari rantai</li>
+    <li>statueSubjectDesc-&gt;membisikkan rahasia diam</li>
+    <li>statueSubjectDesc-&gt;menatap bintang-bintang, matanya dipenuhi keheranan</li>
+    <li>statueSubjectDesc-&gt;melemparkan tombak yang tak terlihat</li>
+    <li>statueSubjectDesc-&gt;merobek selembar kertas sebagai tindakan pembangkangan</li>
+    <li>statueSubjectDesc-&gt;mengarungi perairan yang dalam</li>
+    <li>statueSubjectDesc-&gt;memegang [prop] besar di kedua tangannya</li>
+    <li>statueSubjectDesc-&gt;tanpa gigi[maybeInsult]</li>
+    <li>statueSubjectDesc-&gt;menyipitkan mata ke matahari[maybeInsult]</li>
+    <li>statueSubjectDesc-&gt;mencium buket bunga[maybeNoNose]</li>
+    <li>maybeOtherHand-&gt;. [otherHand]</li>
+    <li>maybeOtherHand-&gt;</li>
+    <li>otherHand-&gt;Tangan patung yang lain memegang [prop]</li>
+    <li>otherHand-&gt;Tangan patung yang lain bertumpu pada pinggulnya</li>
+    <li>otherHand-&gt;Tangan patung yang lain membuat gerakan tidak senonoh</li>
+    <li>otherHand-&gt;Sisi lain patung itu hilang[maybeInsult]</li>
+    <li>maybeNoNose-&gt;. Patung itu tidak memiliki hidung[maybeInsult]</li>
+    <li>maybeNoNose-&gt;</li>
+    <li>maybeInsult-&gt;. Ini jelas merupakan penghinaan</li>
+    <li>maybeInsult-&gt;. Tidak jelas apakah ini kesalahan kecil yang dilakukan artis atau kesalahan sederhana</li>
+    <li>maybeInsult-&gt;. Hal ini menunjukkan bahwa artis tersebut menghina subjek tersebut</li>
+    <li>maybeInsult(p=3)-&gt;</li>
+    <li>statueFaceDesc(p=2)-&gt;Wajah patung itu tampak seperti [facialLook].</li>
+    <li>statueFaceDesc(p=2)-&gt;[facialLook] dapat dilihat pada wajah [SUBJECT_indefinite].</li>
+    <li>statueFaceDesc-&gt;[SUBJECT_indefinite] memiliki tampilan [facialLook].</li>
+    <li>statueFaceDesc-&gt;Wajah [SUBJECT_indefinite] [depicts] [facialLook].</li>
+    <li>statueFaceDesc-&gt;[SUBJECT_indefinite] memiliki raut wajah yang bijaksana dan penuh perhatian.</li>
+    <li>statueFaceDesc-&gt;[SUBJECT_indefinite] menangis, mulut ternganga dalam jeritan tanpa suara.</li>
+    <li>statueFaceDesc-&gt;[SUBJECT_indefinite] melihat ke kejauhan dengan sedih.</li>
+    <li>statueFaceDesc-&gt;Patung [depicts] [SUBJECT_indefinite] dengan tampilan tekad yang khas.</li>
+    <li>statueFaceDesc-&gt;Patung [depicts] [SUBJECT_indefinite] tertawa terbahak-bahak.</li>
+    <li>statueFaceDesc-&gt;[SUBJECT_indefinite] memiliki [facialFeature].</li>
+    <li>statueFaceDesc-&gt;Patung itu memiliki [facialFeature].</li>
+    <li>statueFaceDesc-&gt;Khususnya, patung tersebut memiliki [facialFeature].</li>
+    <li>facialLook-&gt;kebahagiaan sejati</li>
+    <li>facialLook-&gt;teror murni</li>
+    <li>facialLook-&gt;ekstasi murni</li>
+    <li>facialLook-&gt;kebahagiaan murni</li>
+    <li>facialLook-&gt;kaget dan malu</li>
+    <li>facialLook-&gt;hiburan</li>
+    <li>facialLook-&gt;kesedihan yang tak terkatakan</li>
+    <li>facialLook-&gt;kontemplasi mendalam</li>
+    <li>facialLook-&gt;kebingungan</li>
+    <li>facialLook-&gt;kebanggaan dan kepuasan</li>
+    <li>facialLook-&gt;hiburan</li>
+    <li>facialLook-&gt;menjijikkan</li>
+    <li>facialLook-&gt;tantangan</li>
+    <li>facialFeature-&gt;seringai lucu</li>
+    <li>facialFeature-&gt;alis berkerut</li>
+    <li>facialFeature-&gt;alisnya terangkat, seolah mempertanyakan artisnya</li>
+    <li>facialFeature-&gt;lidah panjang menjulur</li>
+    <li>facialFeature-&gt;wajah yang berubah menjadi sedih</li>
+    <li>facialFeature-&gt;mata yang tampak berbinar</li>
+    <li>facialFeature-&gt;kedua mata terpejam, seolah damai</li>
+    <li>facialFeature-&gt;pipinya menggembung seolah meniupkan udara</li>
+    <li>facialFeature-&gt;mata manik-manik dan bibir menggeram</li>
+    <li>style_group_statue-&gt;[artextra_clause_statue]. [style_clause].</li>
+    <li>style_group_statue-&gt;[style_clause]. [artextra_clause_statue].</li>
+    <li>style_group_statue-&gt;[style_clause].</li>
+    <li>style_group_statue-&gt;[artextra_clause_statue].</li>
+    <li>style_group_statue-&gt;</li>
+    <li>artextra_clause_statue-&gt;alas patung dibatasi oleh [subimageplural]</li>
+    <li>artextra_clause_statue-&gt;terukir pada kulit subjek adalah [subimageplural]</li>
+    <li>artextra_clause_statue-&gt;beberapa ukiran kecil mengelilingi patung. Masing-masing menyerupai [subimagesingle]</li>
+    <li>artextra_clause_statue-&gt;kaki patung dikaburkan oleh [subimageplural]</li>
+    <li>artextra_clause_statue-&gt;[carvedVerb] di wajah patung adalah gambar [subimageany]</li>
+    <li>artextra_clause_statue-&gt;[SUBJECT_indefinite] berdiri di tengah-tengah [Community]</li>
+    <li>artextra_clause_statue-&gt;dasar patung itu tampaknya adalah [TerrainFeature]</li>
+    <li>artextra_clause_statue-&gt;[SUBJECT_indefinite] tampaknya muncul dari [TerrainFeature]</li>
+    <li>artextra_clause_statue-&gt;[Character] kecil muncul [side_position_statue]</li>
+    <li>artextra_clause_statue-&gt;muncul [pawn_adj] [Character] [side_position_statue]</li>
+    <li>artextra_clause_statue-&gt;[Quantity_adjphrase] [Character] muncul [side_position_statue]</li>
+    <li>artextra_clause_statue-&gt;[Quantity_adjphrase] [pawn_adj] [Character] muncul [side_position_statue]</li>
+    <li>artextra_clause_statue-&gt;[Animal] diukir [side_position_statue]</li>
+    <li>artextra_clause_statue-&gt;dari kejauhan, komposisi patung [composition] memperlihatkan garis besar [subimageany]</li>
+    <li>artextra_clause_statue-&gt;patung itu memegang [Animal] di bawah satu tangan</li>
+    <li>artextra_clause_statue-&gt;patung itu memegang [Quantity_adjphrase] [pawn_adj] [Character]</li>
+    <li>artextra_clause_statue-&gt;[statueBodyPart] [SUBJECT_indefinite] terbelah. Di dalamnya Anda dapat melihat [subimageplural]</li>
+    <li>carvedAdverb-&gt;dengan hati-hati</li>
+    <li>carvedAdverb-&gt;dengan cepat</li>
+    <li>carvedAdverb-&gt;dengan kasar</li>
+    <li>carvedAdverb-&gt;dengan cermat</li>
+    <li>carvedAdverb-&gt;dengan cermat</li>
+    <li>carvedVerb-&gt;berukir</li>
+    <li>carvedVerb-&gt;terpahat</li>
+    <li>carvedVerb-&gt;dipahat</li>
+    <li>statueAdj-&gt;lebih besar dari kehidupan</li>
+    <li>statueAdj-&gt;tinggi</li>
+    <li>statueAdj-&gt;agung</li>
+    <li>statueAdj-&gt;besar</li>
+    <li>statueAdj-&gt;seperti kehidupan</li>
+    <li>statueAdj-&gt;serius</li>
+    <li>statueAdj-&gt;bermartabat</li>
+    <li>statueAdj-&gt;serius</li>
+    <li>statueAdj-&gt;bangsawan</li>
+    <li>statueAdj-&gt;tenang</li>
+    <li>statueAdj-&gt;runtuh</li>
+    <li>statueAdj-&gt;sederhana</li>
+    <li>statueAdj-&gt;mengungkapkan</li>
+    <li>statueAdj-&gt;mentah</li>
+    <li>statueAdj-&gt;menggairahkan</li>
+    <li>statueAdj-&gt;provokatif</li>
+    <li>statueAdj-&gt;bernada</li>
+    <li>statueAdj-&gt;fantastis</li>
+    <li>statueAdj-&gt;mengerikan</li>
+    <li>statueAdj-&gt;megah</li>
+    <li>statueDepicts-&gt;menggambarkan</li>
+    <li>statueDepicts-&gt;menunjukkan</li>
+    <li>statueDepicts-&gt;menggambarkan</li>
+    <li>side_position_statue-&gt;di pangkalan</li>
+    <li>side_position_statue-&gt;di alas di samping [SUBJECT_indefinite]</li>
+    <li>side_position_statue-&gt;di bawah tumit [SUBJECT_indefinite]</li>
+    <li>side_position_statue-&gt;dalam pelukan [SUBJECT_indefinite]</li>
+    <li>side_position_statue-&gt;di atas kepala [SUBJECT_indefinite]</li>
+    <li>side_position_statue-&gt;di bahu [SUBJECT_indefinite]</li>
+    <li>side_position_statue-&gt;di belakang patung pusat</li>
+    <li>side_position_statue-&gt;dalam lubang yang diukir pada gambar [statueBodyPart]</li>
+    <li>side_position_statue-&gt;di telapak tangan [SUBJECT_indefinite]</li>
+    <li>side_position_statue-&gt;meledak dari [statueBodyPart] [SUBJECT_indefinite]</li>
+    <li>side_position_statue-&gt;muncul dari mulut [SUBJECT_indefinite]</li>
+    <li>side_position_statue-&gt;di punggung [SUBJECT_indefinite]</li>
+    <li>statueBodyPart-&gt;dada</li>
+    <li>statueBodyPart-&gt;perut</li>
+    <li>statueBodyPart-&gt;kembali</li>
+    <li>statueBodyPart-&gt;kepala</li>
+    <li>statueBodyPart-&gt;mata</li>
+    <li>prop-&gt;buku</li>
+    <li>prop-&gt;pedang</li>
+    <li>prop-&gt;tombak</li>
+    <li>prop-&gt;pistol</li>
+    <li>prop-&gt;peninggalan psikis</li>
+    <li>prop-&gt;hati manusia</li>
+  </ArtDescription_Statue.rulePack.rulesStrings>
+  <NamerStatue.rulePack.rulesStrings>
+    <li>r_statue_name(p=4)-&gt;[SUBJECT_nameFull]</li>
+    <li>r_statue_name-&gt;Patung [SUBJECT_indefinite]</li>
+    <li>r_statue_name-&gt;Studi tentang [SUBJECT_indefinite]</li>
+    <li>r_statue_name-&gt;Sebuah Studi di [statueIdea]</li>
+    <li>r_statue_name-&gt;[statueAdj] [SUBJECT_indefinite]</li>
+    <li>r_statue_name-&gt;[SUBJECT_indefinite], [statueAdj]</li>
+    <li>r_statue_name-&gt;[statueAdj] [subjectNoun]</li>
+    <li>r_statue_name-&gt;[statueAdj] [subjectNoun]</li>
+    <li>r_statue_name-&gt;Gambar [statueIdea]</li>
+    <li>r_statue_name-&gt;[statueIdea] dan [subjectNoun]</li>
+    <li>r_statue_name-&gt;[subjectNoun] [SUBJECT_indefinite]</li>
+    <li>r_statue_name-&gt;[SUBJECT_indefinite], [subjectNoun]</li>
+    <li>r_statue_name-&gt;[subjectNoun]</li>
+    <li>r_statue_name-&gt;[subjectNoun] dari [statueIdea]</li>
+    <li>r_statue_name-&gt;[SUBJECT_indefinite] dan [talktopicheavyfile]</li>
+    <li>statueAdj(p=5)-&gt;[AdjectiveAny]</li>
+    <li>statueAdj-&gt;terpahat</li>
+    <li>statueAdj-&gt;Diam</li>
+    <li>statueAdj-&gt;Abadi</li>
+    <li>statueAdj-&gt;Sempurna</li>
+    <li>statueAdj-&gt;dipahat</li>
+    <li>statueAdj-&gt;Abadi</li>
+    <li>statueAdj-&gt;Tak terputus</li>
+    <li>statueAdj-&gt;Bergema</li>
+    <li>statueAdj-&gt;Ideal</li>
+    <li>statueAdj-&gt;Manusia</li>
+    <li>statueAdj-&gt;Cacat</li>
+    <li>statueAdj-&gt;Waspada</li>
+    <li>statueAdj-&gt;Bergema</li>
+    <li>statueAdj-&gt;Sedih</li>
+    <li>statueAdj-&gt;Beku</li>
+    <li>statueAdj-&gt;Runtuh</li>
+    <li>subjectNoun(p=2)-&gt;[PersonJob]</li>
+    <li>subjectNoun(p=2)-&gt;[PersonFamily]</li>
+    <li>subjectNoun(p=2)-&gt;[PersonAlly]</li>
+    <li>subjectNoun(p=2)-&gt;[PersonBadass]</li>
+    <li>subjectNoun-&gt;Pengintai</li>
+    <li>subjectNoun-&gt;Pahlawan</li>
+    <li>subjectNoun-&gt;Legenda</li>
+    <li>subjectNoun-&gt;Pembela</li>
+    <li>subjectNoun-&gt;Penjaga</li>
+    <li>subjectNoun-&gt;Adonis</li>
+    <li>subjectNoun-&gt;Roh</li>
+    <li>subjectNoun-&gt;Angka</li>
+    <li>subjectNoun-&gt;Gambar</li>
+    <li>subjectNoun-&gt;Jiwa</li>
+    <li>subjectNoun-&gt;Tubuh</li>
+    <li>subjectNoun-&gt;Wajah</li>
+    <li>subjectNoun-&gt;Kontemplasi</li>
+    <li>subjectNoun-&gt;Membentuk</li>
+    <li>subjectNoun-&gt;Malaikat</li>
+    <li>subjectNoun-&gt;Patung</li>
+    <li>subjectNoun-&gt;fatamorgana</li>
+    <li>statueIdea(p=3)-&gt;[ConceptPositive]</li>
+    <li>statueIdea(p=3)-&gt;[ConceptBadass]</li>
+    <li>statueIdea(p=3)-&gt;[ConceptAngsty]</li>
+    <li>statueIdea(p=3)-&gt;[ConceptAngsty]</li>
+    <li>statueIdea-&gt;Kekuatan</li>
+    <li>statueIdea-&gt;Kebijaksanaan</li>
+    <li>statueIdea-&gt;Licik</li>
+    <li>statueIdea-&gt;Kepahlawanan</li>
+    <li>statueIdea-&gt;Kekuatan</li>
+    <li>statueIdea-&gt;Ingatan</li>
+    <li>statueIdea-&gt;Roh</li>
+    <li>statueIdea-&gt;Lampu</li>
+    <li>statueIdea-&gt;Patriotisme</li>
+    <li>statueIdea-&gt;Cahaya Pagi</li>
+    <li>statueIdea-&gt;Langit Malam</li>
+    <li>statueIdea-&gt;Matahari terbit</li>
+    <li>statueIdea-&gt;Pasir Melayang</li>
+    <li>statueIdea-&gt;Cinta Abadi</li>
+    <li>statueIdea-&gt;Gairah</li>
+  </NamerStatue.rulePack.rulesStrings>
+</LanguageData>

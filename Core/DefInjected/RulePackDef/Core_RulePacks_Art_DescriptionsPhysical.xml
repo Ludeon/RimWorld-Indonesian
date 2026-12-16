@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <ArtDescription_Sculpture.rulePack.rulesStrings>
+    <li>physical_description_root-&gt;[sculpture] [depicts] [image] ini. [desc_sentence_group]</li>
+    <li>physical_description_root-&gt;[sculpture] ini memiliki [depiction] dari [image]. [desc_sentence_group]</li>
+    <li>physical_description_root-&gt;Pada [sculpture] ini adalah [depiction] dari [image]. [desc_sentence_group]</li>
+    <li>sculpture-&gt;patung</li>
+    <li>sculpture-&gt;bekerja</li>
+    <li>sculpture-&gt;bagian</li>
+    <li>sculpture-&gt;ukiran</li>
+  </ArtDescription_Sculpture.rulePack.rulesStrings>
+  <ArtDescription_WeaponMelee.rulePack.rulesStrings>
+    <li>physical_description_root-&gt;Senjata ini diukir dengan [depiction] dari [image]. [desc_sentence_group]</li>
+    <li>physical_description_root-&gt;Senjata ini menyandang [depiction] dari [image]. [desc_sentence_group]</li>
+    <li>physical_description_root-&gt;Ukiran pada senjata ini [depicts] [image]. [desc_sentence_group]</li>
+  </ArtDescription_WeaponMelee.rulePack.rulesStrings>
+  <ArtDescription_WeaponGun.rulePack.rulesStrings>
+    <li>physical_description_root-&gt;Senjata ini diukir dengan [depiction] dari [image]. [desc_sentence_group]</li>
+    <li>physical_description_root-&gt;Senjata ini menyandang [depiction] dari [image]. [desc_sentence_group]</li>
+    <li>physical_description_root-&gt;Ukiran pada senjata ini [depicts] [image]. [desc_sentence_group]</li>
+  </ArtDescription_WeaponGun.rulePack.rulesStrings>
+  <ArtDescription_Furniture.rulePack.rulesStrings>
+    <li>physical_description_root-&gt;Furnitur ini diukir dengan [depiction] dari [image]. [desc_sentence_group]</li>
+    <li>physical_description_root-&gt;Furnitur ini memiliki [depiction] dari [image]. [desc_sentence_group]</li>
+    <li>physical_description_root-&gt;Ukiran pada furnitur ini [depicts] [image]. [desc_sentence_group]</li>
+  </ArtDescription_Furniture.rulePack.rulesStrings>
+  <ArtDescription_SarcophagusPlate.rulePack.rulesStrings>
+    <li>physical_description_root-&gt;Sarkofagus diukir dengan [depiction] dari [image]. [desc_sentence_group]</li>
+    <li>physical_description_root-&gt;Sarkofagus tersebut memuat [depiction] dari [image]. [desc_sentence_group]</li>
+    <li>physical_description_root-&gt;Sarkofagus diukir dengan [depiction] dari [image]. [desc_sentence_group]</li>
+    <li>physical_description_root-&gt;Ukiran pada sarkofagus ini [depicts] [image]. [desc_sentence_group]</li>
+  </ArtDescription_SarcophagusPlate.rulePack.rulesStrings>
+</LanguageData>

@@ -1,0 +1,293 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>r_art_description-&gt;This [cubeWork] [cubeDepicts] [aCube]. [cube_style_group]</li>
+    <li>cube_style_group(p=2)-&gt;[cubeDescSentence]. [cubeExtraSentence].</li>
+    <li>cube_style_group(p=3)-&gt;[cubeDescSentence].</li>
+    <li>cube_style_group-&gt;</li>
+    <li>cubeDescSentence(p=3)-&gt;[cubeLocation], [aPawn] [worshipsTheCube]</li>
+    <li>cubeDescSentence(p=3)-&gt;[cubeLocation], [pawnsPlural] are [worshippingTheCube]</li>
+    <li>cubeDescSentence-&gt;The [cubeWork] invites the viewer to begin [worshippingTheCube]</li>
+    <li>cubeDescSentence-&gt;Figures [worshippingTheCube] from the center of this [cubeWork]</li>
+    <li>cubeWork-&gt;work</li>
+    <li>cubeWork-&gt;sculpture</li>
+    <li>cubeWork-&gt;artwork</li>
+    <li>cubeWork-&gt;piece</li>
+    <li>aCube-&gt;an abstract cube</li>
+    <li>aCube-&gt;a perfect cube</li>
+    <li>aCube-&gt;a wonky cube</li>
+    <li>aCube-&gt;a stylised cube</li>
+    <li>aCube-&gt;a multiplying cube</li>
+    <li>aCube-&gt;a crude cube</li>
+    <li>aCube-&gt;a distorted cube</li>
+    <li>aCube-&gt;a terrifying cube</li>
+    <li>aCube-&gt;a dark cube</li>
+    <li>cubeLocation-&gt;near the center</li>
+    <li>cubeLocation-&gt;on each cube face</li>
+    <li>cubeLocation-&gt;at the face centers</li>
+    <li>cubeLocation-&gt;on top of the main figure</li>
+    <li>cubeLocation-&gt;under the main figure</li>
+    <li>cubeLocation-&gt;behind the main figure</li>
+    <li>cubeLocation-&gt;near the edges</li>
+    <li>cubeLocation-&gt;along the edges</li>
+    <li>cubeLocation-&gt;along the edges</li>
+    <li>cubeDepicts-&gt;depicts</li>
+    <li>cubeDepicts-&gt;shows</li>
+    <li>cubeDepicts-&gt;displays</li>
+    <li>cubeDepicts-&gt;portrays</li>
+    <li>aPawn-&gt;a self-portrait of the artist</li>
+    <li>aPawn-&gt;a thrumbo</li>
+    <li>aPawn-&gt;an emaciated human figure with too many eyes</li>
+    <li>aPawn-&gt;one of your colonists</li>
+    <li>aPawn-&gt;a neanderthal</li>
+    <li>aPawn-&gt;a glitterworld leader</li>
+    <li>aPawn-&gt;an indistinct figure</li>
+    <li>aPawn-&gt;a tribal shaman</li>
+    <li>aPawn-&gt;a hooded sanguophage</li>
+    <li>aPawn-&gt;a medieval princess</li>
+    <li>aPawn-&gt;the leader of a distant [Community]</li>
+    <li>aPawn-&gt;a [Weapon]-wielding woman</li>
+    <li>aPawn-&gt;a robed procession</li>
+    <li>pawnsPlural-&gt;your colonists</li>
+    <li>pawnsPlural-&gt;a group of raiders</li>
+    <li>pawnsPlural-&gt;a tribal congregation</li>
+    <li>pawnsPlural-&gt;a mechanoid swarm</li>
+    <li>pawnsPlural-&gt;a pirate gang</li>
+    <li>pawnsPlural-&gt;rustic farmers</li>
+    <li>pawnsPlural-&gt;a [AnimalGroup] of [Animal]s</li>
+    <li>pawnsPlural-&gt;a group from a nearby [Community]</li>
+    <li>pawnsPlural-&gt;[Quantity_adjphrase] people</li>
+    <li>worshippingTheCube-&gt;worshipping the cube</li>
+    <li>worshippingTheCube-&gt;bowing to cube</li>
+    <li>worshippingTheCube-&gt;kneeling before cube</li>
+    <li>worshippingTheCube-&gt;circling the cube</li>
+    <li>worshippingTheCube-&gt;praising the cube</li>
+    <li>worshippingTheCube-&gt;trembling in awe of the cube</li>
+    <li>worshippingTheCube-&gt;pleading with the cube</li>
+    <li>worshippingTheCube-&gt;crying before the cube</li>
+    <li>worshippingTheCube-&gt;playing with the cube</li>
+    <li>worshippingTheCube-&gt;befriending the cube</li>
+    <li>worshippingTheCube-&gt;observing the cube</li>
+    <li>worshippingTheCube-&gt;obsessing over the cube</li>
+    <li>worshippingTheCube-&gt;sacrificing to the cube</li>
+    <li>worshippingTheCube-&gt;making offerings to the cube</li>
+    <li>worshippingTheCube-&gt;railing against the cube</li>
+    <li>worshippingTheCube-&gt;respecting the cube</li>
+    <li>worshippingTheCube-&gt;burying the cube</li>
+    <li>worshippingTheCube-&gt;placing the cube on a pedestal</li>
+    <li>worshippingTheCube-&gt;copying the cube</li>
+    <li>worshippingTheCube-&gt;taking the cube to another world</li>
+    <li>worshipsTheCube-&gt;worships the cube</li>
+    <li>worshipsTheCube-&gt;bows to the cube</li>
+    <li>worshipsTheCube-&gt;kneels before the cube</li>
+    <li>worshipsTheCube-&gt;circles the cube</li>
+    <li>worshipsTheCube-&gt;praises the cube</li>
+    <li>worshipsTheCube-&gt;trembles in awe of the cube</li>
+    <li>worshipsTheCube-&gt;pleads with the cube</li>
+    <li>worshipsTheCube-&gt;cries before the cube</li>
+    <li>worshipsTheCube-&gt;plays with the cube</li>
+    <li>worshipsTheCube-&gt;befriends the cube</li>
+    <li>worshipsTheCube-&gt;observes the cube</li>
+    <li>worshipsTheCube-&gt;obsesses over the cube</li>
+    <li>worshipsTheCube-&gt;sacrifices to the cube</li>
+    <li>worshipsTheCube-&gt;makes offerings to the cube</li>
+    <li>worshipsTheCube-&gt;rails against the cube</li>
+    <li>worshipsTheCube-&gt;attacks the cube</li>
+    <li>worshipsTheCube-&gt;buries the cube</li>
+    <li>worshipsTheCube-&gt;places the cube on a pedestal</li>
+    <li>worshipsTheCube-&gt;copies the cube</li>
+    <li>worshipsTheCube-&gt;takes the cube to another world</li>
+    <li>cubeExtraSentence-&gt;The cube seems [cubeEmotion] by this</li>
+    <li>cubeExtraSentence-&gt;[pawnsPlural] are approaching to do the same</li>
+    <li>cubeExtraSentence-&gt;[aPawn] approaches to do the same</li>
+    <li>cubeExtraSentence-&gt;[aPawn] gazes mournfully at the scene</li>
+    <li>cubeExtraSentence-&gt;[pawnsPlural] are trying to steal the cube</li>
+    <li>cubeExtraSentence-&gt;The cube seems to shimmer softly</li>
+    <li>cubeEmotion-&gt;unfazed</li>
+    <li>cubeEmotion-&gt;pleased</li>
+    <li>cubeEmotion-&gt;upset</li>
+    <li>cubeEmotion-&gt;unmoved</li>
+    <li>cubeEmotion-&gt;enraged</li>
+    <li>cubeEmotion-&gt;charmed</li>
+    <li>cubeEmotion-&gt;aggravated</li>
+  -->
+  <ArtDescription_CubeSculpture.rulePack.rulesStrings>
+    <li>r_art_description-&gt;[cubeWork] ini [cubeDepicts] [aCube]. [cube_style_group]</li>
+    <li>cube_style_group(p=2)-&gt;[cubeDescSentence]. [cubeExtraSentence].</li>
+    <li>cube_style_group(p=3)-&gt;[cubeDescSentence].</li>
+    <li>cube_style_group-&gt;</li>
+    <li>cubeDescSentence(p=3)-&gt;[cubeLocation], [aPawn] [worshipsTheCube]</li>
+    <li>cubeDescSentence(p=3)-&gt;[cubeLocation], [pawnsPlural] sedang [worshippingTheCube]</li>
+    <li>cubeDescSentence-&gt;[cubeWork] ini mengundang penonton untuk mulai [worshippingTheCube]</li>
+    <li>cubeDescSentence-&gt;Sosok-sosok [worshippingTheCube] dari pusat [cubeWork] ini</li>
+    <li>cubeWork-&gt;karya</li>
+    <li>cubeWork-&gt;patung</li>
+    <li>cubeWork-&gt;karya seni</li>
+    <li>cubeWork-&gt;potongan</li>
+    <li>aCube-&gt;kubus abstrak</li>
+    <li>aCube-&gt;kubus sempurna</li>
+    <li>aCube-&gt;kubus tidak simetris</li>
+    <li>aCube-&gt;kubus bergaya</li>
+    <li>aCube-&gt;kubus yang berlipat ganda</li>
+    <li>aCube-&gt;kubus kasar</li>
+    <li>aCube-&gt;kubus terdistorsi</li>
+    <li>aCube-&gt;kubus mengerikan</li>
+    <li>aCube-&gt;kubus gelap</li>
+    <li>cubeLocation-&gt;di dekat pusat</li>
+    <li>cubeLocation-&gt;di setiap sisi kubus</li>
+    <li>cubeLocation-&gt;di pusat-pusat sisi</li>
+    <li>cubeLocation-&gt;di atas sosok utama</li>
+    <li>cubeLocation-&gt;di bawah sosok utama</li>
+    <li>cubeLocation-&gt;di belakang sosok utama</li>
+    <li>cubeLocation-&gt;di dekat tepi</li>
+    <li>cubeLocation-&gt;di sepanjang tepi</li>
+    <li>cubeLocation-&gt;di sepanjang tepi</li>
+    <li>cubeDepicts-&gt;menggambarkan</li>
+    <li>cubeDepicts-&gt;menunjukkan</li>
+    <li>cubeDepicts-&gt;menampilkan</li>
+    <li>cubeDepicts-&gt;mengportretkan</li>
+    <li>aPawn-&gt;potret diri seniman</li>
+    <li>aPawn-&gt;thrumbo</li>
+    <li>aPawn-&gt;sosok manusia kurus dengan terlalu banyak mata</li>
+    <li>aPawn-&gt;salah satu pemukim Anda</li>
+    <li>aPawn-&gt;neanderthal</li>
+    <li>aPawn-&gt;pemimpin glitterworld</li>
+    <li>aPawn-&gt;sosok tak jelas</li>
+    <li>aPawn-&gt;dukun suku</li>
+    <li>aPawn-&gt;sanguophage berjubah</li>
+    <li>aPawn-&gt;putri abad pertengahan</li>
+    <li>aPawn-&gt;pemimpin [Community] yang jauh</li>
+    <li>aPawn-&gt;wanita memegang [Weapon]</li>
+    <li>aPawn-&gt;prosesi berjubah</li>
+    <li>pawnsPlural-&gt;pemukim Anda</li>
+    <li>pawnsPlural-&gt;kelompok perampok</li>
+    <li>pawnsPlural-&gt;jemaat suku</li>
+    <li>pawnsPlural-&gt;kawanan mechanoid</li>
+    <li>pawnsPlural-&gt;geng bajak laut</li>
+    <li>pawnsPlural-&gt;petani pedesaan</li>
+    <li>pawnsPlural-&gt;satu [AnimalGroup] berisi [Animal]</li>
+    <li>pawnsPlural-&gt;kelompok dari [Community] terdekat</li>
+    <li>pawnsPlural-&gt;orang-orang [Quantity_adjphrase]</li>
+    <li>worshippingTheCube-&gt;menyembah kubus</li>
+    <li>worshippingTheCube-&gt;membungkuk pada kubus</li>
+    <li>worshippingTheCube-&gt;berlutut di hadapan kubus</li>
+    <li>worshippingTheCube-&gt;mengitari kubus</li>
+    <li>worshippingTheCube-&gt;memuji kubus</li>
+    <li>worshippingTheCube-&gt;gemetar takjub pada kubus</li>
+    <li>worshippingTheCube-&gt;memohon pada kubus</li>
+    <li>worshippingTheCube-&gt;menangis di hadapan kubus</li>
+    <li>worshippingTheCube-&gt;bermain dengan kubus</li>
+    <li>worshippingTheCube-&gt;berteman dengan kubus</li>
+    <li>worshippingTheCube-&gt;mengamati kubus</li>
+    <li>worshippingTheCube-&gt;terobsesi pada kubus</li>
+    <li>worshippingTheCube-&gt;berkorban untuk kubus</li>
+    <li>worshippingTheCube-&gt;memberi persembahan pada kubus</li>
+    <li>worshippingTheCube-&gt;mengecam kubus</li>
+    <li>worshippingTheCube-&gt;menghormati kubus</li>
+    <li>worshippingTheCube-&gt;mengubur kubus</li>
+    <li>worshippingTheCube-&gt;menempatkan kubus di atas alas</li>
+    <li>worshippingTheCube-&gt;meniru kubus</li>
+    <li>worshippingTheCube-&gt;membawa kubus ke dunia lain</li>
+    <li>worshipsTheCube-&gt;menyembah kubus</li>
+    <li>worshipsTheCube-&gt;membungkuk pada kubus</li>
+    <li>worshipsTheCube-&gt;berlutut di hadapan kubus</li>
+    <li>worshipsTheCube-&gt;mengitari kubus</li>
+    <li>worshipsTheCube-&gt;memuji kubus</li>
+    <li>worshipsTheCube-&gt;gemetar takjub pada kubus</li>
+    <li>worshipsTheCube-&gt;memohon pada kubus</li>
+    <li>worshipsTheCube-&gt;menangis di hadapan kubus</li>
+    <li>worshipsTheCube-&gt;bermain dengan kubus</li>
+    <li>worshipsTheCube-&gt;berteman dengan kubus</li>
+    <li>worshipsTheCube-&gt;mengamati kubus</li>
+    <li>worshipsTheCube-&gt;terobsesi pada kubus</li>
+    <li>worshipsTheCube-&gt;berkorban untuk kubus</li>
+    <li>worshipsTheCube-&gt;memberi persembahan pada kubus</li>
+    <li>worshipsTheCube-&gt;mengecam kubus</li>
+    <li>worshipsTheCube-&gt;menyerang kubus</li>
+    <li>worshipsTheCube-&gt;mengubur kubus</li>
+    <li>worshipsTheCube-&gt;menempatkan kubus di atas alas</li>
+    <li>worshipsTheCube-&gt;meniru kubus</li>
+    <li>worshipsTheCube-&gt;membawa kubus ke dunia lain</li>
+    <li>cubeExtraSentence-&gt;Kubus tampaknya [cubeEmotion] oleh ini</li>
+    <li>cubeExtraSentence-&gt;[pawnsPlural] mendekat untuk melakukan hal yang sama</li>
+    <li>cubeExtraSentence-&gt;[aPawn] mendekat untuk melakukan hal yang sama</li>
+    <li>cubeExtraSentence-&gt;[aPawn] menatap sendu pada adegan itu</li>
+    <li>cubeExtraSentence-&gt;[pawnsPlural] mencoba mencuri kubus</li>
+    <li>cubeExtraSentence-&gt;Kubus tampaknya berkilau lembut</li>
+    <li>cubeEmotion-&gt;tak terganggu</li>
+    <li>cubeEmotion-&gt;senang</li>
+    <li>cubeEmotion-&gt;kesal</li>
+    <li>cubeEmotion-&gt;tidak tergerak</li>
+    <li>cubeEmotion-&gt;marah besar</li>
+    <li>cubeEmotion-&gt;terpesona</li>
+    <li>cubeEmotion-&gt;terganggu</li>
+  </ArtDescription_CubeSculpture.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_art_description-&gt;This [voidStrange] sculpture [voidVerbphrase]. [voidDesc]</li>
+    <li>voidStrange-&gt;strange</li>
+    <li>voidStrange-&gt;disturbing</li>
+    <li>voidStrange-&gt;unsettling</li>
+    <li>voidStrange-&gt;frightening</li>
+    <li>voidStrange-&gt;twisted</li>
+    <li>voidStrange-&gt;misshapen</li>
+    <li>voidStrange-&gt;inhuman</li>
+    <li>voidStrange-&gt;weird</li>
+    <li>voidVerbphrase-&gt;curls in a disturbing shape</li>
+    <li>voidVerbphrase-&gt;twists as though trying to harm the viewer</li>
+    <li>voidVerbphrase-&gt;seems to shift under the viewer's gaze</li>
+    <li>voidVerbphrase-&gt;emanates a sense of rage</li>
+    <li>voidVerbphrase-&gt;emanates a sense of depression and sadness</li>
+    <li>voidVerbphrase-&gt;provokes feelings of dread and self-doubt</li>
+    <li>voidVerbphrase-&gt;expands randomly in different directions in fits and starts</li>
+    <li>voidVerbphrase-&gt;seems to quiver until you look straight at it</li>
+    <li>voidVerbphrase-&gt;almost looks like it is breathing</li>
+    <li>voidVerbphrase-&gt;doesn't resemble any living creature</li>
+    <li>voidVerbphrase-&gt;appears to be a metaphor for suffering</li>
+    <li>voidDesc-&gt;Dozens of finger-like appendages painfully grip a central figure.</li>
+    <li>voidDesc-&gt;Globes of material crush and squeeze each other into stretched-out shapes.</li>
+    <li>voidDesc-&gt;Bladelike segments are bent together to resemble a face screaming in terror.</li>
+    <li>voidDesc-&gt;Arm-like protrusions squeeze each other, as though trying to destroy themselves.</li>
+    <li>voidDesc-&gt;Needles protruding from the surface look ready to shoot out and skewer anyone who moves nearby.</li>
+    <li>voidDesc-&gt;The surface whorls and roils, shifting from organic-like texture to machinelike edges and blades.</li>
+    <li>voidDesc-&gt;It looks as though it has sheared itself into pieces with great force, yet somehow still hangs together.</li>
+    <li>voidDesc-&gt;A hand-like appendage waits as though ready to reach out and attack.</li>
+    <li>voidDesc-&gt;A pair of figures each seem to penetrate and torture the other with curled, jagged fingers.</li>
+    <li>voidDesc-&gt;A complex shape emerges from the mouth of a screaming face.</li>
+    <li>voidDesc-&gt;An abstracted shape resembling an animal appears to rip off one of its own limbs.</li>
+    <li>voidDesc-&gt;Hundreds of tiny abstract figure-like objects swarm over a large distorted globe.</li>
+  -->
+  <ArtDescription_VoidSculpture.rulePack.rulesStrings>
+    <li>r_art_description-&gt;Patung [voidStrange] ini [voidVerbphrase]. [voidDesc]</li>
+    <li>voidStrange-&gt;aneh</li>
+    <li>voidStrange-&gt;mengganggu</li>
+    <li>voidStrange-&gt;mengganggu</li>
+    <li>voidStrange-&gt;menakutkan</li>
+    <li>voidStrange-&gt;bengkok</li>
+    <li>voidStrange-&gt;cacat bentuk</li>
+    <li>voidStrange-&gt;inhuman</li>
+    <li>voidStrange-&gt;aneh</li>
+    <li>voidVerbphrase-&gt;melingkar dalam bentuk mengganggu</li>
+    <li>voidVerbphrase-&gt;berputar seolah mencoba menyakiti penonton</li>
+    <li>voidVerbphrase-&gt;tampaknya bergeser di bawah tatapan penonton</li>
+    <li>voidVerbphrase-&gt;memancarkan rasa amarah</li>
+    <li>voidVerbphrase-&gt;memancarkan rasa depresi dan kesedihan</li>
+    <li>voidVerbphrase-&gt;membangkitkan rasa ngeri dan keraguan diri</li>
+    <li>voidVerbphrase-&gt;meluas acak ke berbagai arah tersendat-sendat</li>
+    <li>voidVerbphrase-&gt;tampaknya gemetar sampai Anda menatap langsung padanya</li>
+    <li>voidVerbphrase-&gt;hampir tampak seperti bernapas</li>
+    <li>voidVerbphrase-&gt;tidak menyerupai makhluk hidup apa pun</li>
+    <li>voidVerbphrase-&gt;tampaknya metafora penderitaan</li>
+    <li>voidDesc-&gt;Puluhan pelengkap mirip jari mencengkeram sosok sentral dengan menyakitkan.</li>
+    <li>voidDesc-&gt;Bola-bola material menghancurkan dan memeras satu sama lain menjadi bentuk memanjang.</li>
+    <li>voidDesc-&gt;Segmen mirip bilah ditekuk bersama menyerupai wajah menjerit ketakutan.</li>
+    <li>voidDesc-&gt;Tonjolan mirip lengan saling memeras, seolah mencoba menghancurkan diri sendiri.</li>
+    <li>voidDesc-&gt;Jarum menonjol dari permukaan tampak siap melesat keluar dan menusuk siapa pun yang bergerak di dekatnya.</li>
+    <li>voidDesc-&gt;Permukaan berputar dan bergolak, bergeser dari tekstur mirip organik ke tepi dan bilah mirip mesin.</li>
+    <li>voidDesc-&gt;Tampaknya ia telah mencabik dirinya berkeping-keping dengan paksa, namun entah bagaimana masih menyatu.</li>
+    <li>voidDesc-&gt;Pelengkap mirip tangan menunggu seolah siap menjangkau dan menyerang.</li>
+    <li>voidDesc-&gt;Sepasang sosok masing-masing tampak menembus dan menyiksa yang lain dengan jari melengkung bergerigi.</li>
+    <li>voidDesc-&gt;Bentuk rumit muncul dari mulut wajah yang menjerit.</li>
+    <li>voidDesc-&gt;Bentuk abstrak menyerupai hewan tampak merobek salah satu anggota tubuhnya sendiri.</li>
+    <li>voidDesc-&gt;Ratusan objek abstrak kecil mirip sosok berkerumun di atas bola besar terdistorsi.</li>
+  </ArtDescription_VoidSculpture.rulePack.rulesStrings>
+</LanguageData>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: legionary -->
+  <Mech_Legionary.label>legioner</Mech_Legionary.label>
+  <!-- EN: A combat support mechanoid with a wide-range bullet shield and mid-range needle gun. Designed to support other mechanoids, the legionary is vulnerable to anyone who can get inside its shield. -->
+  <Mech_Legionary.description>Mekanoid pendukung tempur dengan perisai peluru berjangkauan luas dan senapan jarum jarak menengah. Legioner dirancang untuk mendukung mekanoid lain, tetapi rentan terhadap musuh yang berhasil menembus perisainya.</Mech_Legionary.description>
+  <Mech_Legionary.tools.left_fist.label>kepalan kiri</Mech_Legionary.tools.left_fist.label>
+  <Mech_Legionary.tools.left_fist.labelNoLocation>kepalan</Mech_Legionary.tools.left_fist.labelNoLocation>
+  <Mech_Legionary.tools.right_fist.label>kepalan kanan</Mech_Legionary.tools.right_fist.label>
+  <Mech_Legionary.tools.right_fist.labelNoLocation>kepalan</Mech_Legionary.tools.right_fist.labelNoLocation>
+  <Mech_Legionary.tools.head.label>kepala</Mech_Legionary.tools.head.label>
+  <!-- EN: scorcher -->
+  <Mech_Scorcher.label>pembakar</Mech_Scorcher.label>
+  <!-- EN: A close-approach war mechanoid that specializes in incendiary attacks. Its flame burst attack has little reach, but once it closes on a group of defenders it can ignite and disrupt them with blasts of searing flame. -->
+  <Mech_Scorcher.description>Mekanoid perang penyerbu yang mengkhususkan diri pada serangan pembakar. Semburan apinya berjangkauan pendek, tetapi setelah mendekati sekelompok lawan, ia dapat membakar dan mengacaukan mereka dengan semburan api yang menyengat.</Mech_Scorcher.description>
+  <Mech_Scorcher.tools.front_left_leg.label>kaki depan kiri</Mech_Scorcher.tools.front_left_leg.label>
+  <Mech_Scorcher.tools.front_left_leg.labelNoLocation>kaki</Mech_Scorcher.tools.front_left_leg.labelNoLocation>
+  <Mech_Scorcher.tools.front_right_leg.label>kaki depan kanan</Mech_Scorcher.tools.front_right_leg.label>
+  <Mech_Scorcher.tools.front_right_leg.labelNoLocation>kaki</Mech_Scorcher.tools.front_right_leg.labelNoLocation>
+  <Mech_Scorcher.tools.head.label>kepala</Mech_Scorcher.tools.head.label>
+  <!-- EN: A medium-range combat mechanoid. While it is fairly vulnerable to attacks, the tesseron's sweeping beam graser can pierce thick armor and even ignite shielded targets. -->
+  <Mech_Tesseron.description>Mekanoid tempur jarak menengah. Meski cukup rentan terhadap serangan, senjata berkas sapu Tesseron dapat menembus zirah tebal dan bahkan membakar sasaran yang terlindung perisai.</Mech_Tesseron.description>
+  <Mech_Tesseron.tools.left_fist.label>kepalan kiri</Mech_Tesseron.tools.left_fist.label>
+  <Mech_Tesseron.tools.left_fist.labelNoLocation>kepalan</Mech_Tesseron.tools.left_fist.labelNoLocation>
+  <Mech_Tesseron.tools.right_fist.label>kepalan kanan</Mech_Tesseron.tools.right_fist.label>
+  <Mech_Tesseron.tools.right_fist.labelNoLocation>kepalan</Mech_Tesseron.tools.right_fist.labelNoLocation>
+  <Mech_Tesseron.tools.head.label>kepala</Mech_Tesseron.tools.head.label>
+  <Mech_Tesseron.label>tesseron</Mech_Tesseron.label>
+</LanguageData>

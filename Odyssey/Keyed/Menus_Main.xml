@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Landmarks -->
+  <PlanetLandmarkDensity>Tengara</PlanetLandmarkDensity>
+  <!-- EN: Sparse -->
+  <PlanetLandmarkDensity_Low>Jarang</PlanetLandmarkDensity_Low>
+  <!-- EN: Crowded -->
+  <PlanetLandmarkDensity_High>Penuh sesak</PlanetLandmarkDensity_High>
+  <!-- EN: Preparing for takeoff -->
+  <GeneratingGravship>Mempersiapkan lepas landas</GeneratingGravship>
+  <!-- EN: Preparing for landing -->
+  <PreparingForLanding>Mempersiapkan pendaratan</PreparingForLanding>
+  <!-- EN: Subject -->
+  <Subject>Subjek</Subject>
+  <!-- EN: Fishing yield -->
+  <Difficulty_FishingYieldFactor_Label>Hasil penangkapan ikan</Difficulty_FishingYieldFactor_Label>
+  <!-- EN: Adjust how many fish are caught when fishing. -->
+  <Difficulty_FishingYieldFactor_Info>Sesuaikan berapa banyak ikan yang ditangkap saat memancing.</Difficulty_FishingYieldFactor_Info>
+  <!-- EN: Disabling {0} will make it impossible to complete major Odyssey quests. -->
+  <OdysseyFactionDisabledContentWarning>Menonaktifkan {0} akan membuat misi Odyssey besar tidak dapat diselesaikan.</OdysseyFactionDisabledContentWarning>
+  <PlanetLandmarkDensity_Normal>Normal</PlanetLandmarkDensity_Normal>
+</LanguageData>

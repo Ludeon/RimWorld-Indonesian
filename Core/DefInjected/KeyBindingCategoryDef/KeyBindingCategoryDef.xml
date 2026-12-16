@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Architect.description>Kontrol umum untuk menu mode arsitek.</Architect.description>
+  <Architect.label>arsitek</Architect.label>
+  <DebugMenu.description>Kontrol untuk menu debug. Hanya aktif dalam mode pengembangan.</DebugMenu.description>
+  <DebugMenu.label>menu debug</DebugMenu.label>
+  <Development.description>Kontrol untuk pengembang dan modder. Aktif hanya dalam mode pengembangan.</Development.description>
+  <Development.label>alat pengembang</Development.label>
+  <Game.description>Kontrol mode koloni yang berlaku dalam sebagian besar situasi.</Game.description>
+  <Game.label>global dalam game</Game.label>
+  <GameMapCamera.description>Kontrol untuk kamera.</GameMapCamera.description>
+  <GameMapCamera.label>kamera</GameMapCamera.label>
+  <MainTabs.description>Kontrol untuk tab utama.</MainTabs.description>
+  <MainTabs.label>tab utama</MainTabs.label>
+  <Modifiers.description>Kontrol yang digunakan untuk memodifikasi tindakan lain.</Modifiers.description>
+  <Modifiers.label>pengubah</Modifiers.label>
+  <SelectionMisc.description>Kontrol generik yang digunakan kembali oleh banyak item dan objek di seluruh game.</SelectionMisc.description>
+  <SelectionMisc.label>lain-lain</SelectionMisc.label>
+  <SelectionSpecial.description>Kontrol khusus yang dicadangkan untuk fungsi spesifik pada objek tertentu.</SelectionSpecial.description>
+  <SelectionSpecial.label>khusus</SelectionSpecial.label>
+</LanguageData>

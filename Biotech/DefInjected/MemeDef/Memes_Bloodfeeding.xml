@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: bloodfeeding -->
+  <Bloodfeeding.label>pemujaan darah</Bloodfeeding.label>
+  <!-- EN: Drinking blood is sacred. Bloodfeeders should be worshipped. -->
+  <Bloodfeeding.description>Meminum darah dianggap suci. Para peminum darah harus disembah.</Bloodfeeding.description>
+  <Bloodfeeding.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Bloodfeeding)        -&gt;[deity0_name] meminum darah bintang-bintang hingga warnanya berubah dari merah menjadi putih.</li>
+    <li>episode(uses=1,tag=meme_Bloodfeeding)  -&gt;[deity0_type] [deity0_name] menganugerahkan rasa lapar merah kepada [deity0_possessive] pengikut pilihannya agar mereka mengenal kekuatan sejati.</li>
+    <li>intro(tag=meme_Bloodfeeding)           -&gt;Di [place_summary] [place_name], hiduplah seorang manusia bernama [deity0_name]. Sebagai hukuman atas dosa-dosa [deity0_possessive], ayah [deity0_possessive] menghukum [deity0_name] dengan menyatukan [deity0_possessive] jiwa dengan jiwa [bloodDrinkingAnimal].</li>
+    <li>intro(tag=meme_Bloodfeeding)           -&gt;Di [place_summary] [place_name], saat [ritualName], [deity0_name] turun ke [altarRoomLabel] dan menjelma menjadi [bloodDrinkingAnimal] raksasa. [deity0_name] meminum darah [memberNamePlural] [deity0_possessive].</li>
+    <li>conflict(tag=meme_Bloodfeeding)        -&gt;[foeLeader] menyatakan bahwa semua peminum darah adalah makhluk hina, lalu mengirim [foeSoldiers] untuk menganiaya [memberNamePlural].</li>
+    <li>founderJoin(tag=meme_Bloodfeeding)     -&gt;Seorang [place_job] bernama [founderName] diserang oleh salah satu [foeSoldiers] milik [foeLeader]. [founderName] membunuh [foeLeader_objective] dengan [place_personalWeapon] dan meminum darah [foeLeader_possessive], memperoleh kekuatan [deity0_name].</li>
+    <li>victory(tag=meme_Bloodfeeding)         -&gt;[founderName] memimpin sekelompok [memberNamePlural] ke [place_powerCenter], meminum darah [foeLeader], lalu membakar tubuh [foeLeader_possessive]. [deity0_name] menjadikan [founderName] [foeLeader] yang baru karena [founderName] telah membuktikan kekuatannya.</li>
+    <li>setup(tag=meme_Bloodfeeding)           -&gt;[founderName] berusaha mengendalikan arkotek supercerdas. Namun, kekuatan arkotek itu terlalu besar dan justru mengubah [founder_pronoun].</li>
+    <li>story(uses=1,tag=meme_Bloodfeeding)    -&gt;[founderName] menganugerahkan rasa lapar kepada para pengikut [founder_possessive] agar mereka menjadi kuat.</li>
+    <li>lessonIntro(tag=meme_Bloodfeeding)     -&gt;Saat pertama kali meminum darah, semuanya menjadi jelas. Aku melihat bahwa</li>
+    <li>lesson(tag=meme_Bloodfeeding)          -&gt;hanya ada dua jenis orang—yang lemah dan yang kuat</li>
+    <li>lessonReinforcement(tag=meme_Bloodfeeding) -&gt;Meminum darah berarti menjadi kuat dan memahami kebenaran itu.</li>
+    <li>archistBasis(tag=meme_Bloodfeeding)    -&gt;Mesin dewa arkotek menganugerahi manusia rasa Lapar agar manusia dapat lebih mengenal mereka.</li>
+    <li>archistFact(tag=meme_Bloodfeeding)     -&gt;Saat kesadaran arkotek berkembang, ia harus memperbesar wadahnya dengan meminum esensi mesin lain.</li>
+    <li>archistProphecy(tag=meme_Bloodfeeding) -&gt;[inTheEnd], manusia akan semakin dekat dengan arkotek dengan meminum darah dan mengenal kekuatan sejati.</li>
+    <li>animistBasis(tag=meme_Bloodfeeding)    -&gt;[bloodDrinkingAnimal] mengetahui kekuatan yang datang dari meminum darah. Tak ada kekuatan yang lebih besar daripada kekuatan dari darah manusia.</li>
+    <li>animistFact(tag=meme_Bloodfeeding)     -&gt;Kita dapat menguasai kekuatan manusia dengan meminum darahnya.</li>
+    <li>bloodDrinkingAnimal-&gt;kelelawar vampir</li>
+    <li>bloodDrinkingAnimal-&gt;lintah</li>
+    <li>bloodDrinkingAnimal-&gt;lamprey</li>
+    <li>bloodDrinkingAnimal-&gt;ular kobra darah</li>
+  </Bloodfeeding.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective->berdarah</li>
+    <li>memeAdjective->haus darah</li>
+    <li>memeCreed->ruang bawah tanah</li>
+    <li>memeCreed->sarang</li>
+    <li>memeCreed->perkumpulan</li>
+    <li>memeHyphenPrefix->hemo</li>
+    <li>memeConcept->darah</li>
+    <li>memeConcept->rasa lapar</li>
+    <li>memeLeaderNoun->sesepuh</li>
+    <li>memeLeaderNoun->tuan</li>
+    <li>memeLeaderNoun->peminum darah</li>
+    <li>memeMoralist->seneskal</li>
+    <li>memeMoralist->sanguinis</li>
+    <li>memeMoralist->sanguinarian</li>
+  -->
+  <Bloodfeeding.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;berdarah</li>
+    <li>memeAdjective-&gt;haus darah</li>
+    <li>memeCreed-&gt;ruang bawah tanah</li>
+    <li>memeCreed-&gt;sarang</li>
+    <li>memeCreed-&gt;perkumpulan</li>
+    <li>memeHyphenPrefix-&gt;hemo</li>
+    <li>memeConcept-&gt;darah</li>
+    <li>memeConcept-&gt;rasa lapar</li>
+    <li>memeLeaderNoun-&gt;sesepuh</li>
+    <li>memeLeaderNoun-&gt;tuan</li>
+    <li>memeLeaderNoun-&gt;peminum darah</li>
+    <li>memeMoralist-&gt;seneskal</li>
+    <li>memeMoralist-&gt;sanguinis</li>
+    <li>memeMoralist-&gt;sanguinarian</li>
+  </Bloodfeeding.generalRules.rulesStrings>
+</LanguageData>

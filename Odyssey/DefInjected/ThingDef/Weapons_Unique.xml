@@ -1,0 +1,155 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: unique greatbow -->
+  <Bow_Great_Unique.label>busur besar yang unik</Bow_Great_Unique.label>
+  <!-- EN: A greatbow with customized parts. -->
+  <Bow_Great_Unique.description>Sebuah busur besar dengan bagian-bagian yang disesuaikan.</Bow_Great_Unique.description>
+  <Bow_Great_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>mengenakan biaya</Bow_Great_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Bow_Great_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>pada waktu cooldown</Bow_Great_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <Bow_Great_Unique.comps.CompUniqueWeapon.namerLabels.0>busur besar</Bow_Great_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <Bow_Great_Unique.comps.CompUniqueWeapon.namerLabels.1>busur</Bow_Great_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <Bow_Great_Unique.tools.limb.label>dahan</Bow_Great_Unique.tools.limb.label>
+  <Bow_Great_Unique.verbs.Verb_Shoot.label>busur besar yang unik</Bow_Great_Unique.verbs.Verb_Shoot.label>
+  <!-- EN: unique assault rifle -->
+  <Gun_AssaultRifle_Unique.label>senapan serbu yang unik</Gun_AssaultRifle_Unique.label>
+  <!-- EN: An assault rifle with customized parts. -->
+  <Gun_AssaultRifle_Unique.description>Senapan serbu dengan bagian yang disesuaikan.</Gun_AssaultRifle_Unique.description>
+  <Gun_AssaultRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>mengenakan biaya</Gun_AssaultRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Gun_AssaultRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>pada waktu cooldown</Gun_AssaultRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>senapan serbu</Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>karabin</Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>senapan tempur</Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>senapan perang</Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+  <Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>senjata perang</Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>
+  <Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>alat tembak</Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>
+  <Gun_AssaultRifle_Unique.tools.stock.label>saham</Gun_AssaultRifle_Unique.tools.stock.label>
+  <Gun_AssaultRifle_Unique.tools.barrel.label>barel</Gun_AssaultRifle_Unique.tools.barrel.label>
+  <Gun_AssaultRifle_Unique.verbs.Verb_Shoot.label>senapan serbu yang unik</Gun_AssaultRifle_Unique.verbs.Verb_Shoot.label>
+  <!-- EN: unique beam repeater -->
+  <Gun_BeamRepeater_Unique.label>pengulang sinar yang unik</Gun_BeamRepeater_Unique.label>
+  <!-- EN: A beam repeater with customized parts. -->
+  <Gun_BeamRepeater_Unique.description>Pengulang sinar dengan bagian yang disesuaikan.</Gun_BeamRepeater_Unique.description>
+  <Gun_BeamRepeater_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>mengenakan biaya</Gun_BeamRepeater_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Gun_BeamRepeater_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>pada waktu cooldown</Gun_BeamRepeater_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <Gun_BeamRepeater_Unique.comps.CompUniqueWeapon.namerLabels.0>pengulang</Gun_BeamRepeater_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <Gun_BeamRepeater_Unique.comps.CompUniqueWeapon.namerLabels.1>pengulang sinar</Gun_BeamRepeater_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <!-- EN: beamgun -->
+  <Gun_BeamRepeater_Unique.comps.CompUniqueWeapon.namerLabels.2>senapan berkas</Gun_BeamRepeater_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <Gun_BeamRepeater_Unique.tools.barrels.label>barel</Gun_BeamRepeater_Unique.tools.barrels.label>
+  <Gun_BeamRepeater_Unique.verbs.Verb_Shoot.label>pengulang sinar yang unik</Gun_BeamRepeater_Unique.verbs.Verb_Shoot.label>
+  <!-- EN: unique bolt-action rifle -->
+  <Gun_BoltActionRifle_Unique.label>senapan aksi baut yang unik</Gun_BoltActionRifle_Unique.label>
+  <!-- EN: A bolt-action rifle with customized parts. -->
+  <Gun_BoltActionRifle_Unique.description>Senapan baut dengan bagian yang disesuaikan.</Gun_BoltActionRifle_Unique.description>
+  <Gun_BoltActionRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>mengenakan biaya</Gun_BoltActionRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Gun_BoltActionRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>pada waktu cooldown</Gun_BoltActionRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>senapan aksi baut</Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>gebukan</Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>pistol baut</Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>senapan</Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+  <Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>jangka panjang</Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>
+  <Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>penembak jarak jauh</Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>
+  <Gun_BoltActionRifle_Unique.tools.stock.label>saham</Gun_BoltActionRifle_Unique.tools.stock.label>
+  <Gun_BoltActionRifle_Unique.tools.barrel.label>barel</Gun_BoltActionRifle_Unique.tools.barrel.label>
+  <Gun_BoltActionRifle_Unique.verbs.Verb_Shoot.label>senapan aksi baut yang unik</Gun_BoltActionRifle_Unique.verbs.Verb_Shoot.label>
+  <!-- EN: unique chain shotgun -->
+  <Gun_ChainShotgun_Unique.label>senapan rantai yang unik</Gun_ChainShotgun_Unique.label>
+  <!-- EN: A chain shotgun with customized parts. -->
+  <Gun_ChainShotgun_Unique.description>Senapan rantai dengan bagian yang disesuaikan.</Gun_ChainShotgun_Unique.description>
+  <Gun_ChainShotgun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>mengenakan biaya</Gun_ChainShotgun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Gun_ChainShotgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>pada waktu cooldown</Gun_ChainShotgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.0>senapan rantai</Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.1>senapan</Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.2>tembakan rantai</Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.3>peledakan</Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.3>
+  <Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.4>tongkat ledakan</Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.4>
+  <Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.5>penyapu</Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.5>
+  <Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.6>minuman keras</Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.6>
+  <Gun_ChainShotgun_Unique.tools.stock.label>saham</Gun_ChainShotgun_Unique.tools.stock.label>
+  <Gun_ChainShotgun_Unique.tools.barrel.label>barel</Gun_ChainShotgun_Unique.tools.barrel.label>
+  <Gun_ChainShotgun_Unique.verbs.Verb_Shoot.label>senapan rantai yang unik</Gun_ChainShotgun_Unique.verbs.Verb_Shoot.label>
+  <!-- EN: unique charge lance -->
+  <Gun_ChargeLance_Unique.label>tombak muatan unik</Gun_ChargeLance_Unique.label>
+  <!-- EN: A charge lance with customized parts. -->
+  <Gun_ChargeLance_Unique.description>Tombak muatan dengan suku cadang yang disesuaikan.</Gun_ChargeLance_Unique.description>
+  <Gun_ChargeLance_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>mengenakan biaya</Gun_ChargeLance_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Gun_ChargeLance_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>pada waktu cooldown</Gun_ChargeLance_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <Gun_ChargeLance_Unique.comps.CompUniqueWeapon.namerLabels.0>tombak muatan</Gun_ChargeLance_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <Gun_ChargeLance_Unique.tools.barrel.label>barel</Gun_ChargeLance_Unique.tools.barrel.label>
+  <Gun_ChargeLance_Unique.verbs.Verb_Shoot.label>tombak muatan unik</Gun_ChargeLance_Unique.verbs.Verb_Shoot.label>
+  <!-- EN: unique charge rifle -->
+  <Gun_ChargeRifle_Unique.label>senapan muatan unik</Gun_ChargeRifle_Unique.label>
+  <!-- EN: A charge rifle with customized parts. -->
+  <Gun_ChargeRifle_Unique.description>Senapan pengisi daya dengan suku cadang khusus.</Gun_ChargeRifle_Unique.description>
+  <Gun_ChargeRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>mengenakan biaya</Gun_ChargeRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Gun_ChargeRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>pada waktu cooldown</Gun_ChargeRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <Gun_ChargeRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>mengisi senapan</Gun_ChargeRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <Gun_ChargeRifle_Unique.tools.stock.label>saham</Gun_ChargeRifle_Unique.tools.stock.label>
+  <Gun_ChargeRifle_Unique.tools.barrel.label>barel</Gun_ChargeRifle_Unique.tools.barrel.label>
+  <Gun_ChargeRifle_Unique.verbs.Verb_Shoot.label>senapan muatan unik</Gun_ChargeRifle_Unique.verbs.Verb_Shoot.label>
+  <!-- EN: unique heavy SMG -->
+  <Gun_HeavySMG_Unique.label>sMG berat yang unik</Gun_HeavySMG_Unique.label>
+  <!-- EN: A heavy SMG with customized parts. -->
+  <Gun_HeavySMG_Unique.description>SMG berat dengan suku cadang khusus.</Gun_HeavySMG_Unique.description>
+  <Gun_HeavySMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>mengenakan biaya</Gun_HeavySMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Gun_HeavySMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>pada waktu cooldown</Gun_HeavySMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <Gun_HeavySMG_Unique.comps.CompUniqueWeapon.namerLabels.0>SMG berat</Gun_HeavySMG_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <Gun_HeavySMG_Unique.tools.grip.label>pegangan</Gun_HeavySMG_Unique.tools.grip.label>
+  <Gun_HeavySMG_Unique.tools.barrel.label>barel</Gun_HeavySMG_Unique.tools.barrel.label>
+  <Gun_HeavySMG_Unique.verbs.Verb_Shoot.label>sMG berat yang unik</Gun_HeavySMG_Unique.verbs.Verb_Shoot.label>
+  <!-- EN: unique LMG -->
+  <Gun_LMG_Unique.label>lMG yang unik</Gun_LMG_Unique.label>
+  <!-- EN: An LMG with customized parts. -->
+  <Gun_LMG_Unique.description>LMG dengan suku cadang yang disesuaikan.</Gun_LMG_Unique.description>
+  <Gun_LMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>mengenakan biaya</Gun_LMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Gun_LMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>pada waktu cooldown</Gun_LMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <Gun_LMG_Unique.comps.CompUniqueWeapon.namerLabels.1>senapan mesin</Gun_LMG_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <Gun_LMG_Unique.comps.CompUniqueWeapon.namerLabels.2>senapan mesin ringan</Gun_LMG_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <Gun_LMG_Unique.tools.stock.label>saham</Gun_LMG_Unique.tools.stock.label>
+  <Gun_LMG_Unique.tools.barrel.label>barel</Gun_LMG_Unique.tools.barrel.label>
+  <Gun_LMG_Unique.verbs.Verb_Shoot.label>lMG yang unik</Gun_LMG_Unique.verbs.Verb_Shoot.label>
+  <!-- EN: unique minigun -->
+  <Gun_Minigun_Unique.label>pistol mini yang unik</Gun_Minigun_Unique.label>
+  <!-- EN: A minigun with customized parts. -->
+  <Gun_Minigun_Unique.description>Minigun dengan bagian yang disesuaikan.</Gun_Minigun_Unique.description>
+  <Gun_Minigun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>mengenakan biaya</Gun_Minigun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Gun_Minigun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>pada waktu cooldown</Gun_Minigun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <Gun_Minigun_Unique.comps.CompUniqueWeapon.namerLabels.0>senapan mini</Gun_Minigun_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <Gun_Minigun_Unique.comps.CompUniqueWeapon.namerLabels.1>pistol gatling</Gun_Minigun_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <Gun_Minigun_Unique.comps.CompUniqueWeapon.namerLabels.2>enam barel</Gun_Minigun_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <Gun_Minigun_Unique.tools.barrels.label>barel</Gun_Minigun_Unique.tools.barrels.label>
+  <Gun_Minigun_Unique.verbs.Verb_Shoot.label>pistol mini yang unik</Gun_Minigun_Unique.verbs.Verb_Shoot.label>
+  <!-- EN: unique revolver -->
+  <Gun_Revolver_Unique.label>pistol unik</Gun_Revolver_Unique.label>
+  <!-- EN: A revolver with customized parts. -->
+  <Gun_Revolver_Unique.description>Sebuah pistol dengan bagian-bagian yang disesuaikan.</Gun_Revolver_Unique.description>
+  <Gun_Revolver_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>mengenakan biaya</Gun_Revolver_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Gun_Revolver_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>pada waktu cooldown</Gun_Revolver_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <Gun_Revolver_Unique.comps.CompUniqueWeapon.namerLabels.0>pistol</Gun_Revolver_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <Gun_Revolver_Unique.comps.CompUniqueWeapon.namerLabels.1>enam penembak</Gun_Revolver_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <Gun_Revolver_Unique.comps.CompUniqueWeapon.namerLabels.2>besi</Gun_Revolver_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <Gun_Revolver_Unique.comps.CompUniqueWeapon.namerLabels.3>palu</Gun_Revolver_Unique.comps.CompUniqueWeapon.namerLabels.3>
+  <Gun_Revolver_Unique.tools.grip.label>pegangan</Gun_Revolver_Unique.tools.grip.label>
+  <Gun_Revolver_Unique.tools.barrel.label>barel</Gun_Revolver_Unique.tools.barrel.label>
+  <Gun_Revolver_Unique.verbs.Verb_Shoot.label>pistol unik</Gun_Revolver_Unique.verbs.Verb_Shoot.label>
+  <!-- EN: unique sniper rifle -->
+  <Gun_SniperRifle_Unique.label>senapan sniper unik</Gun_SniperRifle_Unique.label>
+  <!-- EN: A sniper rifle with customized parts. -->
+  <Gun_SniperRifle_Unique.description>Senapan sniper dengan bagian yang disesuaikan.</Gun_SniperRifle_Unique.description>
+  <Gun_SniperRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>mengenakan biaya</Gun_SniperRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Gun_SniperRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>pada waktu cooldown</Gun_SniperRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>senapan penembak jitu</Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>senapan presisi</Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>senapan penembak jitu</Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>penembak jitu</Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+  <Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>penembak kepala</Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>
+  <Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>penembak jitu</Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>
+  <Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.6>penguntit</Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.6>
+  <Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.7>pembunuh</Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.7>
+  <Gun_SniperRifle_Unique.tools.stock.label>saham</Gun_SniperRifle_Unique.tools.stock.label>
+  <Gun_SniperRifle_Unique.tools.barrel.label>barel</Gun_SniperRifle_Unique.tools.barrel.label>
+  <Gun_SniperRifle_Unique.verbs.Verb_Shoot.label>senapan sniper unik</Gun_SniperRifle_Unique.verbs.Verb_Shoot.label>
+  <Gun_HeavySMG_Unique.comps.CompUniqueWeapon.namerLabels.1>SMG</Gun_HeavySMG_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <Gun_HeavySMG_Unique.comps.CompUniqueWeapon.namerLabels.2>chugger</Gun_HeavySMG_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <Gun_LMG_Unique.comps.CompUniqueWeapon.namerLabels.0>LMG</Gun_LMG_Unique.comps.CompUniqueWeapon.namerLabels.0>
+</LanguageData>

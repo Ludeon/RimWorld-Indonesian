@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: efficient -->
+  <VoidStudy_Efficient.label>efisien</VoidStudy_Efficient.label>
+  <!-- EN: The void is a true mystery that deserves to be studied. -->
+  <VoidStudy_Efficient.description>Kehampaan adalah misteri sejati yang pantas dipelajari.</VoidStudy_Efficient.description>
+  <!-- EN: inefficient -->
+  <VoidStudy_Inefficient.label>tidak efisien</VoidStudy_Inefficient.label>
+  <!-- EN: Trying to understand the unknowable is pointless. We should focus on more meaningful activities. -->
+  <VoidStudy_Inefficient.description>Mencoba memahami yang tak terketahui adalah sia-sia. Kita harus fokus pada aktivitas lebih bermakna.</VoidStudy_Inefficient.description>
+  <!-- EN: very efficient -->
+  <VoidStudy_VeryEfficient.label>sangat efisien</VoidStudy_VeryEfficient.label>
+  <!-- EN: The void is the ultimate truth. -->
+  <VoidStudy_VeryEfficient.description>Kehampaan adalah kebenaran tertinggi.</VoidStudy_VeryEfficient.description>
+  <!-- EN: very inefficient -->
+  <VoidStudy_VeryInefficient.label>sangat tidak efisien</VoidStudy_VeryInefficient.label>
+  <!-- EN: All this void nonsense is superstition. Let's focus on reality. -->
+  <VoidStudy_VeryInefficient.description>Semua omong kosong kehampaan ini adalah takhayul. Mari fokus pada realitas.</VoidStudy_VeryInefficient.description>
+</LanguageData>

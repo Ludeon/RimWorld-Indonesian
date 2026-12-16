@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SanguophageShip.questContentRules.rulesStrings>
+    <li>sanguofagShuttleCrashedLetterLabel-&gt;pesawat ulang-alik jatuh</li>
+    <li>sanguofagShuttleCrashedLetterText-&gt;Pesawat ulang-alik yang membawa tuan sanguofag dan [thrallCount] budak darah jatuh di dekat sini. Mereka akan keluar dari wahana yang jatuh dan bersiap bertempur.</li>
+    <li>reinforcementsArrivedLetterLabel-&gt;bala bantuan budak darah</li>
+    <li>reinforcementsArrivedLetterText-&gt;Budak darah tiba dengan kapsul jatuh untuk memperkuat sanguofag yang kapalnya jatuh.</li>
+    <li>assaultBeginLetterLabel-&gt;serangan dimulai</li>
+    <li>assaultBeginLetterText-&gt;Tuan sanguofag yang bermusuhan dan para budak darah [sanguofag_possessive] mulai menyerang koloni!</li>
+  </SanguophageShip.questContentRules.rulesStrings>
+  <SanguophageShip.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Anda mencegat sinyal darurat! Pesawat ulang-alik bermusuhan yang membawa tuan sanguofag dan [thrallCount] budak darah mengalami masalah mesin. Anda dapat menggunakan sinyal untuk membuatnya jatuh di dekat [map_definite].\n\nSetelah kapal jatuh, Anda dapat melawan sanguofag dan para pengikut [sanguofag_possessive]. Jika berhasil menangkap tuannya, Anda dapat memaksa [sanguofag_objective] mengubah salah satu kolonis menjadi sanguofag.\n\n[sanguofagInfo]</li>
+    <li>sanguofagInfo-&gt;(*Gray)Tentang sanguofag: Sanguofag adalah manusia super yang awet muda dan tak bisa mati, ditenagai arkite buatan arkotek di dalam aliran darahnya. Mereka rupawan dan sangat cerdas. Mereka dapat menyembuhkan luka apa pun dan tidak pernah menderita penyakit atau keracunan. Dalam pertarungan, mereka dapat meluncurkan duri mematikan dan menyembuhkan kawan yang terluka. Namun, sanguofag harus mengonsumsi hemogen dari darah manusia untuk bertahan hidup dan menjalani deathrest dalam waktu lama secara berkala. Api mudah membunuh mereka, sedangkan sinar UV memperlambat gerakan mereka.(/Gray)</li>
+  </SanguophageShip.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->[shipAdjective] [shipNoun]</li>
+    <li>shipAdjective->sanguofag</li>
+    <li>shipAdjective->haus darah</li>
+    <li>shipAdjective->berdarah</li>
+    <li>shipAdjective->bayangan</li>
+    <li>shipAdjective->gelap</li>
+    <li>shipAdjective->merah darah</li>
+    <li>shipAdjective->merah</li>
+    <li>shipAdjective->berkeropeng</li>
+    <li>shipAdjective->hemik</li>
+    <li>shipAdjective->sanguin</li>
+    <li>shipNoun->kapal</li>
+    <li>shipNoun->pesawat ulang-alik</li>
+    <li>shipNoun->wahana</li>
+    <li>shipNoun->bangkai kapal</li>
+    <li>shipNoun->kecelakaan</li>
+    <li>shipNoun->reruntuhan kapal</li>
+  -->
+  <SanguophageShip.questNameRules.rulesStrings>
+    <li>questName-&gt;[shipAdjective] [shipNoun]</li>
+    <li>shipAdjective-&gt;sanguofag</li>
+    <li>shipAdjective-&gt;haus darah</li>
+    <li>shipAdjective-&gt;berdarah</li>
+    <li>shipAdjective-&gt;bayangan</li>
+    <li>shipAdjective-&gt;gelap</li>
+    <li>shipAdjective-&gt;merah darah</li>
+    <li>shipAdjective-&gt;merah</li>
+    <li>shipAdjective-&gt;berkeropeng</li>
+    <li>shipAdjective-&gt;hemik</li>
+    <li>shipAdjective-&gt;sanguin</li>
+    <li>shipNoun-&gt;kapal</li>
+    <li>shipNoun-&gt;pesawat ulang-alik</li>
+    <li>shipNoun-&gt;wahana</li>
+    <li>shipNoun-&gt;bangkai kapal</li>
+    <li>shipNoun-&gt;kecelakaan</li>
+    <li>shipNoun-&gt;reruntuhan kapal</li>
+  </SanguophageShip.questNameRules.rulesStrings>
+</LanguageData>

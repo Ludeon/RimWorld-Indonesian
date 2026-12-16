@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: intense bigotry -->
+  <IdeoDiversity_Abhorrent.label>intoleransi intens</IdeoDiversity_Abhorrent.label>
+  <!-- EN: Other beliefs are evil deceptions ruining the world. It's totally unacceptable to let them exist in the community. -->
+  <IdeoDiversity_Abhorrent.description>Keyakinan lain adalah penipuan jahat yang merusak dunia. Sama sekali tidak dapat diterima membiarkan mereka ada di komunitas.</IdeoDiversity_Abhorrent.description>
+  <!-- EN: All colonists have same ideoligion -->
+  <IdeoDiversity_Abhorrent.comps.2.description>Semua kolonis memiliki ideologi yang sama</IdeoDiversity_Abhorrent.comps.2.description>
+  <!-- EN: Uniform surroundings -->
+  <IdeoDiversity_Abhorrent.comps.5.thoughtStageDescriptions.0>Sekitaran seragam</IdeoDiversity_Abhorrent.comps.5.thoughtStageDescriptions.0>
+  <!-- EN: Diverse surroundings -->
+  <IdeoDiversity_Abhorrent.comps.5.thoughtStageDescriptions.1>Sekitaran beragam</IdeoDiversity_Abhorrent.comps.5.thoughtStageDescriptions.1>
+  <!-- EN: appreciated -->
+  <IdeoDiversity_Approved.label>dihargai</IdeoDiversity_Approved.label>
+  <!-- EN: Other beliefs are worth understanding. It's good to live with others who think differently. -->
+  <IdeoDiversity_Approved.description>Keyakinan lain layak dipahami. Baik hidup bersama orang yang berpikir berbeda.</IdeoDiversity_Approved.description>
+  <!-- EN: Uniform surroundings -->
+  <IdeoDiversity_Approved.comps.1.thoughtStageDescriptions.0>Sekitaran seragam</IdeoDiversity_Approved.comps.1.thoughtStageDescriptions.0>
+  <!-- EN: Diverse surroundings -->
+  <IdeoDiversity_Approved.comps.1.thoughtStageDescriptions.1>Sekitaran beragam</IdeoDiversity_Approved.comps.1.thoughtStageDescriptions.1>
+  <!-- EN: mild bigotry -->
+  <IdeoDiversity_Disapproved.label>intoleransi ringan</IdeoDiversity_Disapproved.label>
+  <!-- EN: Other beliefs are clearly folly. It's not good to let them exist in the community. -->
+  <IdeoDiversity_Disapproved.description>Keyakinan lain jelas kebodohan. Tidak baik membiarkan mereka ada di komunitas.</IdeoDiversity_Disapproved.description>
+  <!-- EN: Uniform surroundings -->
+  <IdeoDiversity_Disapproved.comps.5.thoughtStageDescriptions.0>Sekitaran seragam</IdeoDiversity_Disapproved.comps.5.thoughtStageDescriptions.0>
+  <!-- EN: Diverse surroundings -->
+  <IdeoDiversity_Disapproved.comps.5.thoughtStageDescriptions.1>Sekitaran beragam</IdeoDiversity_Disapproved.comps.5.thoughtStageDescriptions.1>
+  <!-- EN: exalted -->
+  <IdeoDiversity_Exalted.label>dimuliakan</IdeoDiversity_Exalted.label>
+  <!-- EN: Working through disagreement is the height of morality. It's very moral to live with others who think differently. -->
+  <IdeoDiversity_Exalted.description>Bekerja melalui perbedaan pendapat adalah puncak moralitas. Sangat bermoral hidup bersama orang yang berpikir berbeda.</IdeoDiversity_Exalted.description>
+  <!-- EN: Uniform surroundings -->
+  <IdeoDiversity_Exalted.comps.1.thoughtStageDescriptions.0>Sekitaran seragam</IdeoDiversity_Exalted.comps.1.thoughtStageDescriptions.0>
+  <!-- EN: Diverse surroundings -->
+  <IdeoDiversity_Exalted.comps.1.thoughtStageDescriptions.1>Sekitaran beragam</IdeoDiversity_Exalted.comps.1.thoughtStageDescriptions.1>
+  <!-- EN: moderate bigotry -->
+  <IdeoDiversity_Horrible.label>intoleransi sedang</IdeoDiversity_Horrible.label>
+  <!-- EN: Other beliefs are immoral delusions which do real harm. It's bad to let them exist in the community. -->
+  <IdeoDiversity_Horrible.description>Keyakinan lain adalah delusi amoral yang menimbulkan bahaya nyata. Buruk membiarkan mereka ada di komunitas.</IdeoDiversity_Horrible.description>
+  <!-- EN: Uniform surroundings -->
+  <IdeoDiversity_Horrible.comps.5.thoughtStageDescriptions.0>Sekitaran seragam</IdeoDiversity_Horrible.comps.5.thoughtStageDescriptions.0>
+  <!-- EN: Diverse surroundings -->
+  <IdeoDiversity_Horrible.comps.5.thoughtStageDescriptions.1>Sekitaran beragam</IdeoDiversity_Horrible.comps.5.thoughtStageDescriptions.1>
+  <!-- EN: highly appreciated -->
+  <IdeoDiversity_Respected.label>sangat dihargai</IdeoDiversity_Respected.label>
+  <!-- EN: Other beliefs hold unique knowledge. It's great to live with others who think differently. -->
+  <IdeoDiversity_Respected.description>Keyakinan lain memegang pengetahuan unik. Hebat hidup bersama orang yang berpikir berbeda.</IdeoDiversity_Respected.description>
+  <!-- EN: Uniform surroundings -->
+  <IdeoDiversity_Respected.comps.1.thoughtStageDescriptions.0>Sekitaran seragam</IdeoDiversity_Respected.comps.1.thoughtStageDescriptions.0>
+  <!-- EN: Diverse surroundings -->
+  <IdeoDiversity_Respected.comps.1.thoughtStageDescriptions.1>Sekitaran beragam</IdeoDiversity_Respected.comps.1.thoughtStageDescriptions.1>
+  <!-- EN: neutral -->
+  <IdeoDiversity_Standard.label>netral</IdeoDiversity_Standard.label>
+  <!-- EN: Other beliefs are neither approved or disapproved. -->
+  <IdeoDiversity_Standard.description>Keyakinan lain tidak disetujui maupun tidak disetujui.</IdeoDiversity_Standard.description>
+  <!-- EN: Uniform surroundings -->
+  <IdeoDiversity_Standard.comps.1.thoughtStageDescriptions.0>Sekitaran seragam</IdeoDiversity_Standard.comps.1.thoughtStageDescriptions.0>
+  <!-- EN: Diverse surroundings -->
+  <IdeoDiversity_Standard.comps.1.thoughtStageDescriptions.1>Sekitaran beragam</IdeoDiversity_Standard.comps.1.thoughtStageDescriptions.1>
+</LanguageData>

@@ -1,0 +1,413 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: aggressive -->
+  <Aggression_Aggressive.label>pemarah</Aggression_Aggressive.label>
+  <!-- EN: Carriers of this gene are quick to anger. They are twice as likely to start social fights. When they have mental breaks, they are twice as likely to choose an aggressive kind of break. -->
+  <Aggression_Aggressive.description>Pembawa gen ini mudah marah. Peluang mereka memulai pertengkaran sosial dua kali lebih besar. Saat mengalami gangguan mental, peluang mereka memilih jenis gangguan agresif juga dua kali lebih besar.</Aggression_Aggressive.description>
+  <!-- EN: dead calm -->
+  <Aggression_DeadCalm.label>sangat tenang</Aggression_DeadCalm.label>
+  <!-- EN: Carriers of this gene feel calm in every situation and have a very placid demeanor. They will never start social fights or have aggressive mental breaks. -->
+  <Aggression_DeadCalm.description>Pembawa gen ini merasa tenang dalam segala situasi dan bersikap sangat kalem. Mereka tidak akan pernah memulai pertengkaran sosial atau mengalami gangguan mental yang agresif.</Aggression_DeadCalm.description>
+  <!-- EN: calm -->
+  <Aggression_DeadCalm.labelShortAdj>tenang</Aggression_DeadCalm.labelShortAdj>
+  <!-- EN: hyper-aggressive -->
+  <Aggression_HyperAggressive.label>sangat agresif</Aggression_HyperAggressive.label>
+  <!-- EN: Carriers of this gene are hormonally high-strung and very aggressive. They are three times as likely to start social fights. Any mental break they have will be of an aggressive type. -->
+  <Aggression_HyperAggressive.description>Hormon pembawa gen ini mudah terpancing dan membuat mereka sangat agresif. Peluang mereka memulai pertengkaran sosial tiga kali lebih besar. Setiap gangguan mental yang mereka alami akan bersifat agresif.</Aggression_HyperAggressive.description>
+  <!-- EN: very attractive -->
+  <Beauty_Beautiful.label>sangat menarik</Beauty_Beautiful.label>
+  <!-- EN: Carriers of this gene have remarkably precise and symmetrical faces. Their features are distinctive and strong without being exaggerated, and their skin is nearly perfect. They are generally seen as beautiful. -->
+  <Beauty_Beautiful.description>Wajah pembawa gen ini sangat simetris dan terbentuk dengan presisi. Raut wajah mereka tegas dan khas tanpa berlebihan, serta kulitnya nyaris sempurna. Mereka umumnya dianggap cantik atau tampan.</Beauty_Beautiful.description>
+  <!-- EN: attractive -->
+  <Beauty_Pretty.label>menarik</Beauty_Pretty.label>
+  <!-- EN: Carriers of this gene have unusually symmetrical, balanced facial features and extra-clear skin which gives them a pleasing appearance. -->
+  <Beauty_Pretty.description>Pembawa gen ini memiliki fitur wajah yang sangat simetris dan seimbang, serta kulit yang lebih bersih sehingga penampilannya sedap dipandang.</Beauty_Pretty.description>
+  <!-- EN: unattractive -->
+  <Beauty_Ugly.label>tidak menarik</Beauty_Ugly.label>
+  <!-- EN: Carriers of this gene have exaggerated facial features and poor skin that are generally considered ugly. -->
+  <Beauty_Ugly.description>Fitur wajah pembawa gen ini berlebihan dan kulitnya kurang terawat, sehingga mereka umumnya dianggap buruk rupa.</Beauty_Ugly.description>
+  <!-- EN: very unattractive -->
+  <Beauty_VeryUgly.label>sangat buruk rupa</Beauty_VeryUgly.label>
+  <!-- EN: Carriers of this gene have misshapen, asymmetrical facial structures and blotchy skin. They're hard to look at. -->
+  <Beauty_VeryUgly.description>Pembawa gen ini memiliki bentuk wajah yang cacat dan tidak simetris, serta kulit berbintik. Penampilan mereka sulit dipandang.</Beauty_VeryUgly.description>
+  <!-- EN: hideous -->
+  <Beauty_VeryUgly.labelShortAdj>buruk rupa</Beauty_VeryUgly.labelShortAdj>
+  <!-- EN: delicate -->
+  <Delicate.label>rapuh</Delicate.label>
+  <!-- EN: Carriers of this gene take greater injuries than others from the same damage. They have thin, brittle bones and less binding molecules in joints and flesh. -->
+  <Delicate.description>Pembawa gen ini mengalami luka lebih parah daripada orang lain dari kerusakan yang sama. Tulang mereka tipis dan rapuh, serta molekul pengikat pada sendi dan jaringan tubuh lebih sedikit.</Delicate.description>
+  <!-- EN: quick study -->
+  <Learning_Fast.label>cepat belajar</Learning_Fast.label>
+  <!-- EN: Carriers of this gene have excellent memories and grasp new ideas quickly. They learn faster than others. -->
+  <Learning_Fast.description>Pembawa gen ini memiliki ingatan yang sangat baik dan cepat memahami gagasan baru. Mereka belajar lebih cepat daripada orang lain.</Learning_Fast.description>
+  <!-- EN: slow study -->
+  <Learning_Slow.label>lambat belajar</Learning_Slow.label>
+  <!-- EN: Carriers of this gene have deficient long-term memories and don't understand new ideas quickly. They are slow at learning new skills and knowledge. -->
+  <Learning_Slow.description>Ingatan jangka panjang pembawa gen ini lemah dan mereka lambat memahami gagasan baru. Mereka lambat mempelajari keterampilan dan pengetahuan baru.</Learning_Slow.description>
+  <!-- EN: high libido -->
+  <Libido_High.label>libido tinggi</Libido_High.label>
+  <!-- EN: Carriers of this gene are more likely to engage in lovin' with their partner. -->
+  <Libido_High.description>Pembawa gen ini lebih mungkin bercinta dengan pasangannya.</Libido_High.description>
+  <Libido_High.customEffectDescriptions.0>Meningkatkan peluang bercinta.</Libido_High.customEffectDescriptions.0>
+  <!-- EN: low libido -->
+  <Libido_Low.label>libido rendah</Libido_Low.label>
+  <!-- EN: Carriers of this gene are less likely to engage in lovin' with their partner. -->
+  <Libido_Low.description>Pembawa gen ini lebih jarang bercinta dengan pasangannya.</Libido_Low.description>
+  <Libido_Low.customEffectDescriptions.0>Mengurangi peluang bercinta.</Libido_Low.customEffectDescriptions.0>
+  <!-- EN: low sleep -->
+  <LowSleep.label>sedikit tidur</LowSleep.label>
+  <!-- EN: Carriers of this gene get tired less quickly than others. -->
+  <LowSleep.description>Pembawa gen ini lebih lambat merasa lelah daripada orang lain.</LowSleep.description>
+  <!-- EN: heat super-tolerant -->
+  <MaxTemp_LargeIncrease.label>sangat tahan panas</MaxTemp_LargeIncrease.label>
+  <!-- EN: Carriers of this gene are more comfortable in warm temperatures. -->
+  <MaxTemp_LargeIncrease.description>Pembawa gen ini lebih nyaman berada di suhu panas.</MaxTemp_LargeIncrease.description>
+  <!-- EN: hot -->
+  <MaxTemp_LargeIncrease.labelShortAdj>tahan panas</MaxTemp_LargeIncrease.labelShortAdj>
+  <!-- EN: heat weakness -->
+  <MaxTemp_SmallDecrease.label>sensitif panas</MaxTemp_SmallDecrease.label>
+  <!-- EN: Carriers of this gene are slightly less comfortable in warm temperatures. -->
+  <MaxTemp_SmallDecrease.description>Pembawa gen ini sedikit kurang nyaman berada di suhu panas.</MaxTemp_SmallDecrease.description>
+  <!-- EN: cool -->
+  <MaxTemp_SmallDecrease.labelShortAdj>sejuk</MaxTemp_SmallDecrease.labelShortAdj>
+  <!-- EN: heat tolerant -->
+  <MaxTemp_SmallIncrease.label>tahan panas</MaxTemp_SmallIncrease.label>
+  <!-- EN: Carriers of this gene are slightly more comfortable in warm temperatures. -->
+  <MaxTemp_SmallIncrease.description>Pembawa gen ini sedikit lebih nyaman berada di suhu panas.</MaxTemp_SmallIncrease.description>
+  <!-- EN: warm -->
+  <MaxTemp_SmallIncrease.labelShortAdj>hangat</MaxTemp_SmallIncrease.labelShortAdj>
+  <!-- EN: strong melee damage -->
+  <MeleeDamage_Strong.label>daya serang jarak dekat kuat</MeleeDamage_Strong.label>
+  <!-- EN: Carriers of this gene do more damage in close-quarters combat. Extra-strong fast-twitch muscle fibers make their strikes accurate and powerful. -->
+  <MeleeDamage_Strong.description>Pembawa gen ini menghasilkan lebih banyak kerusakan dalam pertarungan jarak dekat. Serat otot kedut cepat yang sangat kuat membuat serangan mereka akurat dan bertenaga.</MeleeDamage_Strong.description>
+  <!-- EN: strong -->
+  <MeleeDamage_Strong.labelShortAdj>kuat</MeleeDamage_Strong.labelShortAdj>
+  <!-- EN: weak melee damage -->
+  <MeleeDamage_Weak.label>daya serang jarak dekat lemah</MeleeDamage_Weak.label>
+  <!-- EN: Carriers of this gene do less damage in close-quarters combat. Weak fast-twitch muscle fibers make their strikes shaky and weak. -->
+  <MeleeDamage_Weak.description>Pembawa gen ini menghasilkan lebih sedikit kerusakan dalam pertarungan jarak dekat. Serat otot kedut cepat yang lemah membuat serangan mereka goyah dan tidak bertenaga.</MeleeDamage_Weak.description>
+  <!-- EN: weak -->
+  <MeleeDamage_Weak.labelShortAdj>lemah</MeleeDamage_Weak.labelShortAdj>
+  <!-- EN: cold super-tolerant -->
+  <MinTemp_LargeDecrease.label>sangat tahan dingin</MinTemp_LargeDecrease.label>
+  <!-- EN: Carriers of this gene are much more comfortable in cold temperatures. -->
+  <MinTemp_LargeDecrease.description>Pembawa gen ini jauh lebih nyaman berada di suhu dingin.</MinTemp_LargeDecrease.description>
+  <!-- EN: cold -->
+  <MinTemp_LargeDecrease.labelShortAdj>tahan dingin</MinTemp_LargeDecrease.labelShortAdj>
+  <!-- EN: cold tolerant -->
+  <MinTemp_SmallDecrease.label>tahan dingin</MinTemp_SmallDecrease.label>
+  <!-- EN: Carriers of this gene are slightly more comfortable in cold temperatures. -->
+  <MinTemp_SmallDecrease.description>Pembawa gen ini sedikit lebih nyaman berada di suhu dingin.</MinTemp_SmallDecrease.description>
+  <!-- EN: cool -->
+  <MinTemp_SmallDecrease.labelShortAdj>sejuk</MinTemp_SmallDecrease.labelShortAdj>
+  <!-- EN: cold weakness -->
+  <MinTemp_SmallIncrease.label>sensitif dingin</MinTemp_SmallIncrease.label>
+  <!-- EN: Carriers of this gene are slightly less comfortable in cold temperatures. -->
+  <MinTemp_SmallIncrease.description>Pembawa gen ini sedikit kurang nyaman berada di suhu dingin.</MinTemp_SmallIncrease.description>
+  <!-- EN: warm -->
+  <MinTemp_SmallIncrease.labelShortAdj>hangat</MinTemp_SmallIncrease.labelShortAdj>
+  <!-- EN: very unhappy -->
+  <Mood_Depressive.label>sangat tidak bahagia</Mood_Depressive.label>
+  <!-- EN: Carriers of this gene are highly predisposed to negative emotion. They'll see the bad in every situation and have a much lower mood than others. -->
+  <Mood_Depressive.description>Pembawa gen ini sangat rentan terhadap emosi negatif. Mereka melihat sisi buruk dalam setiap keadaan dan suasana hatinya jauh lebih buruk daripada orang lain.</Mood_Depressive.description>
+  <!-- EN: happy -->
+  <Mood_Optimist.label>bahagia</Mood_Optimist.label>
+  <!-- EN: Carriers of this gene are predisposed to optimistic feelings. They'll have higher mood than others. -->
+  <Mood_Optimist.description>Pembawa gen ini cenderung merasa optimistis. Suasana hati mereka lebih baik daripada orang lain.</Mood_Optimist.description>
+  <!-- EN: unhappy -->
+  <Mood_Pessimist.label>tidak bahagia</Mood_Pessimist.label>
+  <!-- EN: Carriers of this gene are predisposed to pessimistic perceptions. They'll tend to interpret things negatively and have lower mood than others. -->
+  <Mood_Pessimist.description>Pembawa gen ini cenderung berpandangan pesimistis. Mereka sering menafsirkan keadaan secara negatif dan suasana hatinya lebih buruk daripada orang lain.</Mood_Pessimist.description>
+  <!-- EN: very happy -->
+  <Mood_Sanguine.label>sangat bahagia</Mood_Sanguine.label>
+  <!-- EN: Carriers of this gene are highly predisposed to optimism and not at all inclined to think negatively. They'll have much higher mood than others. -->
+  <Mood_Sanguine.description>Pembawa gen ini sangat optimistis dan sama sekali tidak cenderung berpikir negatif. Suasana hati mereka jauh lebih baik daripada orang lain.</Mood_Sanguine.description>
+  <!-- EN: fast runner -->
+  <MoveSpeed_Quick.label>pelari cepat</MoveSpeed_Quick.label>
+  <!-- EN: Carriers of this gene move more quickly than normal. -->
+  <MoveSpeed_Quick.description>Pembawa gen ini bergerak lebih cepat daripada biasanya.</MoveSpeed_Quick.description>
+  <!-- EN: quick -->
+  <MoveSpeed_Quick.labelShortAdj>cepat</MoveSpeed_Quick.labelShortAdj>
+  <!-- EN: slow runner -->
+  <MoveSpeed_Slow.label>pelari lambat</MoveSpeed_Slow.label>
+  <!-- EN: Carriers of this gene move more slowly than normal. -->
+  <MoveSpeed_Slow.description>Pembawa gen ini bergerak lebih lambat daripada biasanya.</MoveSpeed_Slow.description>
+  <!-- EN: slow -->
+  <MoveSpeed_Slow.labelShortAdj>lambat</MoveSpeed_Slow.labelShortAdj>
+  <!-- EN: very fast runner -->
+  <MoveSpeed_VeryQuick.label>pelari sangat cepat</MoveSpeed_VeryQuick.label>
+  <!-- EN: Carriers of this gene move much more quickly than normal. -->
+  <MoveSpeed_VeryQuick.description>Pembawa gen ini bergerak jauh lebih cepat daripada biasanya.</MoveSpeed_VeryQuick.description>
+  <!-- EN: fast -->
+  <MoveSpeed_VeryQuick.labelShortAdj>sangat cepat</MoveSpeed_VeryQuick.labelShortAdj>
+  <!-- EN: never sleep -->
+  <Neversleep.label>tak pernah tidur</Neversleep.label>
+  <!-- EN: Carriers of this gene have a unique metabolic process which allows clusters of neurons to sleep while the rest of the brain stays awake. They never need to sleep. -->
+  <Neversleep.description>Pembawa gen ini memiliki proses metabolisme unik yang memungkinkan sekelompok neuron tidur sementara bagian otak lainnya tetap terjaga. Mereka tidak pernah perlu tidur.</Neversleep.description>
+  <!-- EN: extra pain -->
+  <Pain_Extra.label>nyeri berlebih</Pain_Extra.label>
+  <!-- EN: Carriers of this gene feel more pain than others given the same injuries. Neuron activity in the brain's nociception center is amplified, so pain feels extra-intense and fiery. This can be protective, but overall it's considered a negative and makes it hard to push through difficult situations. -->
+  <Pain_Extra.description>Pembawa gen ini merasakan nyeri lebih kuat daripada orang lain dari luka yang sama. Aktivitas neuron di pusat nosisepsi otak diperkuat, sehingga nyeri terasa jauh lebih intens dan membakar. Hal ini kadang melindungi mereka, tetapi secara keseluruhan dianggap merugikan dan membuat situasi sulit lebih sukar dihadapi.</Pain_Extra.description>
+  <!-- EN: wimpy -->
+  <Pain_Extra.labelShortAdj>cengeng</Pain_Extra.labelShortAdj>
+  <!-- EN: reduced pain -->
+  <Pain_Reduced.label>nyeri berkurang</Pain_Reduced.label>
+  <!-- EN: Carriers of this gene feel half as much pain compared to a baseliner. Reduced neuron activity in the brain's nociception centers makes pain dull and faint. This can be advantageous sometimes, and dangerous other times. -->
+  <Pain_Reduced.description>Pembawa gen ini hanya merasakan separuh nyeri dibandingkan manusia biasa. Aktivitas neuron di pusat nosisepsi otak berkurang, sehingga nyeri terasa samar dan tumpul. Hal ini kadang menguntungkan, tetapi di lain waktu berbahaya.</Pain_Reduced.description>
+  <!-- EN: pain-dull -->
+  <Pain_Reduced.labelShortAdj>kebal nyeri</Pain_Reduced.labelShortAdj>
+  <!-- EN: psychically deaf -->
+  <PsychicAbility_Deaf.label>tuli psikis</PsychicAbility_Deaf.label>
+  <!-- EN: Carriers of this gene are deaf to all psychic energy and influence outside their own minds. They cannot be affected by psychic influence, nor can they ever wield psychic power. -->
+  <PsychicAbility_Deaf.description>Pembawa gen ini tidak dapat merasakan energi atau pengaruh psikis dari luar pikirannya sendiri. Mereka tidak dapat dipengaruhi kekuatan psikis dan tidak akan pernah bisa menggunakan kekuatan psikis.</PsychicAbility_Deaf.description>
+  <!-- EN: psy-deaf -->
+  <PsychicAbility_Deaf.labelShortAdj>tuli psikis</PsychicAbility_Deaf.labelShortAdj>
+  <!-- EN: psychically dull -->
+  <PsychicAbility_Dull.label>psikis tumpul</PsychicAbility_Dull.label>
+  <!-- EN: Carriers of this gene are less psychically-sensitive than others. -->
+  <PsychicAbility_Dull.description>Pembawa gen ini kurang peka terhadap kekuatan psikis dibandingkan orang lain.</PsychicAbility_Dull.description>
+  <!-- EN: psy-dull -->
+  <PsychicAbility_Dull.labelShortAdj>psikis tumpul</PsychicAbility_Dull.labelShortAdj>
+  <!-- EN: psy-sensitive -->
+  <PsychicAbility_Enhanced.label>peka psikis</PsychicAbility_Enhanced.label>
+  <!-- EN: Carriers of this gene are more psychically-sensitive than average. -->
+  <PsychicAbility_Enhanced.description>Pembawa gen ini lebih peka terhadap kekuatan psikis daripada kebanyakan orang.</PsychicAbility_Enhanced.description>
+  <!-- EN: psy-enhanced -->
+  <PsychicAbility_Enhanced.labelShortAdj>peka psikis</PsychicAbility_Enhanced.labelShortAdj>
+  <!-- EN: super psy-sensitive -->
+  <PsychicAbility_Extreme.label>sangat peka psikis</PsychicAbility_Extreme.label>
+  <!-- EN: Carriers of this gene are much more psychically-sensitive than most. -->
+  <PsychicAbility_Extreme.description>Pembawa gen ini jauh lebih peka terhadap kekuatan psikis daripada kebanyakan orang.</PsychicAbility_Extreme.description>
+  <!-- EN: psy-extreme -->
+  <PsychicAbility_Extreme.labelShortAdj>sangat peka psikis</PsychicAbility_Extreme.labelShortAdj>
+  <!-- EN: robust -->
+  <Robust.label>tangguh</Robust.label>
+  <!-- EN: Carriers of this gene take less injuries than others from the same damage. They have thickened, densified bones, nearly-solid ribcages, and strengthened binding factors in joints and flesh. -->
+  <Robust.description>Pembawa gen ini mengalami luka lebih ringan daripada orang lain dari kerusakan yang sama. Tulang mereka menebal dan memadat, tulang rusuk hampir padat sepenuhnya, serta faktor pengikat pada sendi dan jaringan tubuh menguat.</Robust.description>
+  <!-- EN: sleepy -->
+  <Sleepy.label>mudah mengantuk</Sleepy.label>
+  <!-- EN: Carriers of this gene get tired somewhat faster than others. -->
+  <Sleepy.description>Pembawa gen ini agak lebih cepat merasa lelah daripada orang lain.</Sleepy.description>
+  <!-- EN: tox resistance -->
+  <ToxResist_Partial.label>tahan toksin</ToxResist_Partial.label>
+  <!-- EN: Carriers of this gene are resistant to toxic buildup from any source. This includes pollution, toxic fallout, tox gas, and direct attacks with venom or injected poison. They'll gain half the amount of toxic buildup compared to others.\n\nCellular filters in the lung and skin reduce the dose of toxins entering the bloodstream. -->
+  <ToxResist_Partial.description>Pembawa gen ini tahan terhadap penumpukan toksin dari sumber apa pun, termasuk polusi, hujan toksik, gas toksik, serta serangan langsung dengan bisa atau racun suntik. Mereka hanya menumpuk setengah jumlah toksin dibandingkan orang lain.\n\nPenyaring seluler di paru-paru dan kulit mengurangi dosis toksin yang masuk ke aliran darah.</ToxResist_Partial.description>
+  <!-- EN: tox-resistant -->
+  <ToxResist_Partial.labelShortAdj>tahan toksin</ToxResist_Partial.labelShortAdj>
+  <!-- EN: tox immunity -->
+  <ToxResist_Total.label>kebal toksin</ToxResist_Total.label>
+  <!-- EN: Carriers of this gene are totally immune to toxic buildup from all sources including polluted terrain, toxic fallout, tox gas, and direct attacks with venom or injected poison. They are also not bothered by acidic smog.\n\nThe carrier's biochemical pathways are modified to route around interference from nearly all known toxins. Along with enhancements to the kidneys and liver, this keeps carriers comfortable in even the most toxic of environments. -->
+  <ToxResist_Total.description>Pembawa gen ini sepenuhnya kebal terhadap penumpukan toksin dari semua sumber, termasuk medan tercemar, hujan toksik, gas toksik, serta serangan langsung dengan bisa atau racun suntik. Mereka juga tidak terganggu oleh kabut asam.\n\nJalur biokimia pembawa gen ini telah dimodifikasi agar hampir semua toksin yang diketahui tidak dapat mengganggunya. Perubahan pada ginjal dan hati juga membuat mereka nyaman bahkan di lingkungan yang paling beracun.</ToxResist_Total.description>
+  <ToxResist_Total.customEffectDescriptions.0>Kebal terhadap gas toksik</ToxResist_Total.customEffectDescriptions.0>
+  <!-- EN: tox-immune -->
+  <ToxResist_Total.labelShortAdj>kebal toksin</ToxResist_Total.labelShortAdj>
+  <!-- EN: intense UV sensitivity -->
+  <UVSensitivity_Intense.label>sangat sensitif terhadap UV</UVSensitivity_Intense.label>
+  <!-- EN: Carriers of this gene have biological compounds in their skin that react dangerously to UV radiation. They are intensely sensitive to sunlight. -->
+  <UVSensitivity_Intense.description>Senyawa biologis dalam kulit pembawa gen ini bereaksi berbahaya terhadap radiasi UV. Mereka sangat sensitif terhadap sinar matahari.</UVSensitivity_Intense.description>
+  <!-- EN: UV-vulnerable -->
+  <UVSensitivity_Intense.labelShortAdj>rentan terhadap UV</UVSensitivity_Intense.labelShortAdj>
+  <!-- EN: mild UV sensitivity -->
+  <UVSensitivity_Mild.label>sedikit sensitif terhadap UV</UVSensitivity_Mild.label>
+  <!-- EN: Carriers of this gene have biological compounds in their skin that react painfully to UV radiation. They are unusually sensitive to sunlight. -->
+  <UVSensitivity_Mild.description>Senyawa biologis dalam kulit pembawa gen ini bereaksi menyakitkan terhadap radiasi UV. Mereka lebih sensitif terhadap sinar matahari daripada biasanya.</UVSensitivity_Mild.description>
+  <!-- EN: UV-sensitive -->
+  <UVSensitivity_Mild.labelShortAdj>sensitif terhadap UV</UVSensitivity_Mild.labelShortAdj>
+  <!-- EN: very sleepy -->
+  <VerySleepy.label>sangat mudah mengantuk</VerySleepy.label>
+  <!-- EN: Carriers of this gene get tired much faster than others. -->
+  <VerySleepy.description>Pembawa gen ini jauh lebih cepat merasa lelah daripada orang lain.</VerySleepy.description>
+  <MinTemp_SmallIncrease.symbolPack.prefixSymbols.0.symbol>warm</MinTemp_SmallIncrease.symbolPack.prefixSymbols.0.symbol>
+  <MinTemp_SmallDecrease.symbolPack.prefixSymbols.0.symbol>cold</MinTemp_SmallDecrease.symbolPack.prefixSymbols.0.symbol>
+  <MinTemp_SmallDecrease.symbolPack.prefixSymbols.1.symbol>cool</MinTemp_SmallDecrease.symbolPack.prefixSymbols.1.symbol>
+  <MinTemp_LargeDecrease.symbolPack.prefixSymbols.0.symbol>ice</MinTemp_LargeDecrease.symbolPack.prefixSymbols.0.symbol>
+  <MaxTemp_LargeIncrease.symbolPack.prefixSymbols.0.symbol>hot</MaxTemp_LargeIncrease.symbolPack.prefixSymbols.0.symbol>
+  <MaxTemp_LargeIncrease.symbolPack.prefixSymbols.1.symbol>heat</MaxTemp_LargeIncrease.symbolPack.prefixSymbols.1.symbol>
+  <MaxTemp_LargeIncrease.symbolPack.prefixSymbols.2.symbol>sun</MaxTemp_LargeIncrease.symbolPack.prefixSymbols.2.symbol>
+  <MaxTemp_LargeIncrease.symbolPack.prefixSymbols.3.symbol>sweat</MaxTemp_LargeIncrease.symbolPack.prefixSymbols.3.symbol>
+  <MaxTemp_LargeIncrease.symbolPack.prefixSymbols.4.symbol>bake</MaxTemp_LargeIncrease.symbolPack.prefixSymbols.4.symbol>
+  <MaxTemp_SmallIncrease.symbolPack.prefixSymbols.0.symbol>warm</MaxTemp_SmallIncrease.symbolPack.prefixSymbols.0.symbol>
+  <MaxTemp_SmallDecrease.symbolPack.prefixSymbols.0.symbol>cold</MaxTemp_SmallDecrease.symbolPack.prefixSymbols.0.symbol>
+  <MaxTemp_SmallDecrease.symbolPack.prefixSymbols.1.symbol>cool</MaxTemp_SmallDecrease.symbolPack.prefixSymbols.1.symbol>
+  <PsychicAbility_Deaf.symbolPack.prefixSymbols.0.symbol>deaf</PsychicAbility_Deaf.symbolPack.prefixSymbols.0.symbol>
+  <PsychicAbility_Deaf.symbolPack.prefixSymbols.1.symbol>blank</PsychicAbility_Deaf.symbolPack.prefixSymbols.1.symbol>
+  <PsychicAbility_Deaf.symbolPack.prefixSymbols.2.symbol>null</PsychicAbility_Deaf.symbolPack.prefixSymbols.2.symbol>
+  <PsychicAbility_Deaf.symbolPack.prefixSymbols.3.symbol>vac</PsychicAbility_Deaf.symbolPack.prefixSymbols.3.symbol>
+  <PsychicAbility_Deaf.symbolPack.prefixSymbols.4.symbol>void</PsychicAbility_Deaf.symbolPack.prefixSymbols.4.symbol>
+  <PsychicAbility_Deaf.symbolPack.prefixSymbols.5.symbol>nego</PsychicAbility_Deaf.symbolPack.prefixSymbols.5.symbol>
+  <PsychicAbility_Deaf.symbolPack.prefixSymbols.6.symbol>nullo</PsychicAbility_Deaf.symbolPack.prefixSymbols.6.symbol>
+  <PsychicAbility_Dull.symbolPack.prefixSymbols.0.symbol>dull</PsychicAbility_Dull.symbolPack.prefixSymbols.0.symbol>
+  <PsychicAbility_Dull.symbolPack.prefixSymbols.1.symbol>flat</PsychicAbility_Dull.symbolPack.prefixSymbols.1.symbol>
+  <PsychicAbility_Enhanced.symbolPack.prefixSymbols.0.symbol>psy</PsychicAbility_Enhanced.symbolPack.prefixSymbols.0.symbol>
+  <PsychicAbility_Enhanced.symbolPack.prefixSymbols.1.symbol>senso</PsychicAbility_Enhanced.symbolPack.prefixSymbols.1.symbol>
+  <PsychicAbility_Enhanced.symbolPack.prefixSymbols.2.symbol>sensi</PsychicAbility_Enhanced.symbolPack.prefixSymbols.2.symbol>
+  <PsychicAbility_Extreme.symbolPack.prefixSymbols.0.symbol>psy</PsychicAbility_Extreme.symbolPack.prefixSymbols.0.symbol>
+  <PsychicAbility_Extreme.symbolPack.prefixSymbols.1.symbol>senso</PsychicAbility_Extreme.symbolPack.prefixSymbols.1.symbol>
+  <PsychicAbility_Extreme.symbolPack.prefixSymbols.2.symbol>sensi</PsychicAbility_Extreme.symbolPack.prefixSymbols.2.symbol>
+  <MoveSpeed_Slow.symbolPack.prefixSymbols.0.symbol>slow</MoveSpeed_Slow.symbolPack.prefixSymbols.0.symbol>
+  <MoveSpeed_Slow.symbolPack.prefixSymbols.1.symbol>plod</MoveSpeed_Slow.symbolPack.prefixSymbols.1.symbol>
+  <MoveSpeed_Slow.symbolPack.prefixSymbols.2.symbol>grado</MoveSpeed_Slow.symbolPack.prefixSymbols.2.symbol>
+  <MoveSpeed_Slow.symbolPack.prefixSymbols.3.symbol>letho</MoveSpeed_Slow.symbolPack.prefixSymbols.3.symbol>
+  <MoveSpeed_Slow.symbolPack.prefixSymbols.4.symbol>slug</MoveSpeed_Slow.symbolPack.prefixSymbols.4.symbol>
+  <MoveSpeed_Slow.symbolPack.prefixSymbols.5.symbol>slack</MoveSpeed_Slow.symbolPack.prefixSymbols.5.symbol>
+  <MoveSpeed_Slow.symbolPack.suffixSymbols.0.symbol>slug</MoveSpeed_Slow.symbolPack.suffixSymbols.0.symbol>
+  <MoveSpeed_Slow.symbolPack.suffixSymbols.1.symbol>plodder</MoveSpeed_Slow.symbolPack.suffixSymbols.1.symbol>
+  <MoveSpeed_Quick.symbolPack.prefixSymbols.0.symbol>speed</MoveSpeed_Quick.symbolPack.prefixSymbols.0.symbol>
+  <MoveSpeed_Quick.symbolPack.prefixSymbols.1.symbol>fast</MoveSpeed_Quick.symbolPack.prefixSymbols.1.symbol>
+  <MoveSpeed_Quick.symbolPack.prefixSymbols.2.symbol>quick</MoveSpeed_Quick.symbolPack.prefixSymbols.2.symbol>
+  <MoveSpeed_Quick.symbolPack.prefixSymbols.3.symbol>agi</MoveSpeed_Quick.symbolPack.prefixSymbols.3.symbol>
+  <MoveSpeed_Quick.symbolPack.prefixSymbols.4.symbol>nimb</MoveSpeed_Quick.symbolPack.prefixSymbols.4.symbol>
+  <MoveSpeed_Quick.symbolPack.prefixSymbols.5.symbol>swift</MoveSpeed_Quick.symbolPack.prefixSymbols.5.symbol>
+  <MoveSpeed_Quick.symbolPack.prefixSymbols.6.symbol>flash</MoveSpeed_Quick.symbolPack.prefixSymbols.6.symbol>
+  <MoveSpeed_Quick.symbolPack.suffixSymbols.0.symbol>flash</MoveSpeed_Quick.symbolPack.suffixSymbols.0.symbol>
+  <MoveSpeed_Quick.symbolPack.suffixSymbols.1.symbol>runner</MoveSpeed_Quick.symbolPack.suffixSymbols.1.symbol>
+  <MoveSpeed_Quick.symbolPack.suffixSymbols.2.symbol>sprinter</MoveSpeed_Quick.symbolPack.suffixSymbols.2.symbol>
+  <MoveSpeed_Quick.symbolPack.wholeNameSymbols.0.symbol>speeder</MoveSpeed_Quick.symbolPack.wholeNameSymbols.0.symbol>
+  <MoveSpeed_VeryQuick.symbolPack.prefixSymbols.0.symbol>speed</MoveSpeed_VeryQuick.symbolPack.prefixSymbols.0.symbol>
+  <MoveSpeed_VeryQuick.symbolPack.prefixSymbols.1.symbol>fast</MoveSpeed_VeryQuick.symbolPack.prefixSymbols.1.symbol>
+  <MoveSpeed_VeryQuick.symbolPack.prefixSymbols.2.symbol>quick</MoveSpeed_VeryQuick.symbolPack.prefixSymbols.2.symbol>
+  <MoveSpeed_VeryQuick.symbolPack.prefixSymbols.3.symbol>agi</MoveSpeed_VeryQuick.symbolPack.prefixSymbols.3.symbol>
+  <MoveSpeed_VeryQuick.symbolPack.prefixSymbols.4.symbol>nimb</MoveSpeed_VeryQuick.symbolPack.prefixSymbols.4.symbol>
+  <MoveSpeed_VeryQuick.symbolPack.prefixSymbols.5.symbol>swift</MoveSpeed_VeryQuick.symbolPack.prefixSymbols.5.symbol>
+  <MoveSpeed_VeryQuick.symbolPack.prefixSymbols.6.symbol>flash</MoveSpeed_VeryQuick.symbolPack.prefixSymbols.6.symbol>
+  <MoveSpeed_VeryQuick.symbolPack.suffixSymbols.0.symbol>flash</MoveSpeed_VeryQuick.symbolPack.suffixSymbols.0.symbol>
+  <MoveSpeed_VeryQuick.symbolPack.suffixSymbols.1.symbol>runner</MoveSpeed_VeryQuick.symbolPack.suffixSymbols.1.symbol>
+  <MoveSpeed_VeryQuick.symbolPack.suffixSymbols.2.symbol>sprinter</MoveSpeed_VeryQuick.symbolPack.suffixSymbols.2.symbol>
+  <MoveSpeed_VeryQuick.symbolPack.wholeNameSymbols.0.symbol>speeder</MoveSpeed_VeryQuick.symbolPack.wholeNameSymbols.0.symbol>
+  <Beauty_VeryUgly.symbolPack.prefixSymbols.0.symbol>gris</Beauty_VeryUgly.symbolPack.prefixSymbols.0.symbol>
+  <Beauty_VeryUgly.symbolPack.prefixSymbols.1.symbol>hideo</Beauty_VeryUgly.symbolPack.prefixSymbols.1.symbol>
+  <Beauty_VeryUgly.symbolPack.prefixSymbols.2.symbol>grote</Beauty_VeryUgly.symbolPack.prefixSymbols.2.symbol>
+  <Beauty_VeryUgly.symbolPack.prefixSymbols.3.symbol>horri</Beauty_VeryUgly.symbolPack.prefixSymbols.3.symbol>
+  <Beauty_VeryUgly.symbolPack.prefixSymbols.4.symbol>freak</Beauty_VeryUgly.symbolPack.prefixSymbols.4.symbol>
+  <Beauty_VeryUgly.symbolPack.prefixSymbols.5.symbol>foul</Beauty_VeryUgly.symbolPack.prefixSymbols.5.symbol>
+  <Beauty_VeryUgly.symbolPack.prefixSymbols.6.symbol>gross</Beauty_VeryUgly.symbolPack.prefixSymbols.6.symbol>
+  <Beauty_Ugly.symbolPack.prefixSymbols.0.symbol>ug</Beauty_Ugly.symbolPack.prefixSymbols.0.symbol>
+  <Beauty_Pretty.symbolPack.prefixSymbols.0.symbol>charm</Beauty_Pretty.symbolPack.prefixSymbols.0.symbol>
+  <Beauty_Pretty.symbolPack.prefixSymbols.1.symbol>ele</Beauty_Pretty.symbolPack.prefixSymbols.1.symbol>
+  <Beauty_Pretty.symbolPack.prefixSymbols.2.symbol>grace</Beauty_Pretty.symbolPack.prefixSymbols.2.symbol>
+  <Beauty_Pretty.symbolPack.prefixSymbols.3.symbol>neat</Beauty_Pretty.symbolPack.prefixSymbols.3.symbol>
+  <Beauty_Pretty.symbolPack.prefixSymbols.4.symbol>cute</Beauty_Pretty.symbolPack.prefixSymbols.4.symbol>
+  <Beauty_Beautiful.symbolPack.prefixSymbols.0.symbol>charm</Beauty_Beautiful.symbolPack.prefixSymbols.0.symbol>
+  <Beauty_Beautiful.symbolPack.prefixSymbols.1.symbol>ele</Beauty_Beautiful.symbolPack.prefixSymbols.1.symbol>
+  <Beauty_Beautiful.symbolPack.prefixSymbols.2.symbol>grace</Beauty_Beautiful.symbolPack.prefixSymbols.2.symbol>
+  <Beauty_Beautiful.symbolPack.prefixSymbols.3.symbol>neat</Beauty_Beautiful.symbolPack.prefixSymbols.3.symbol>
+  <Beauty_Beautiful.symbolPack.prefixSymbols.4.symbol>cute</Beauty_Beautiful.symbolPack.prefixSymbols.4.symbol>
+  <Beauty_Beautiful.symbolPack.prefixSymbols.5.symbol>beauti</Beauty_Beautiful.symbolPack.prefixSymbols.5.symbol>
+  <Beauty_Beautiful.symbolPack.prefixSymbols.6.symbol>smooth</Beauty_Beautiful.symbolPack.prefixSymbols.6.symbol>
+  <Learning_Slow.symbolPack.prefixSymbols.0.symbol>thag</Learning_Slow.symbolPack.prefixSymbols.0.symbol>
+  <Learning_Slow.symbolPack.prefixSymbols.1.symbol>grunt</Learning_Slow.symbolPack.prefixSymbols.1.symbol>
+  <Learning_Slow.symbolPack.prefixSymbols.2.symbol>slow</Learning_Slow.symbolPack.prefixSymbols.2.symbol>
+  <Learning_Slow.symbolPack.prefixSymbols.3.symbol>dull</Learning_Slow.symbolPack.prefixSymbols.3.symbol>
+  <Learning_Slow.symbolPack.prefixSymbols.4.symbol>dumb</Learning_Slow.symbolPack.prefixSymbols.4.symbol>
+  <Learning_Slow.symbolPack.suffixSymbols.0.symbol>grunt</Learning_Slow.symbolPack.suffixSymbols.0.symbol>
+  <Learning_Fast.symbolPack.prefixSymbols.0.symbol>brain</Learning_Fast.symbolPack.prefixSymbols.0.symbol>
+  <Learning_Fast.symbolPack.prefixSymbols.1.symbol>nerd</Learning_Fast.symbolPack.prefixSymbols.1.symbol>
+  <Learning_Fast.symbolPack.prefixSymbols.2.symbol>smart</Learning_Fast.symbolPack.prefixSymbols.2.symbol>
+  <Learning_Fast.symbolPack.prefixSymbols.3.symbol>corti</Learning_Fast.symbolPack.prefixSymbols.3.symbol>
+  <Learning_Fast.symbolPack.prefixSymbols.4.symbol>neuro</Learning_Fast.symbolPack.prefixSymbols.4.symbol>
+  <Learning_Fast.symbolPack.prefixSymbols.5.symbol>mnemo</Learning_Fast.symbolPack.prefixSymbols.5.symbol>
+  <Learning_Fast.symbolPack.suffixSymbols.0.symbol>nerd</Learning_Fast.symbolPack.suffixSymbols.0.symbol>
+  <Learning_Fast.symbolPack.suffixSymbols.1.symbol>brain</Learning_Fast.symbolPack.suffixSymbols.1.symbol>
+  <Mood_Depressive.symbolPack.prefixSymbols.0.symbol>sad</Mood_Depressive.symbolPack.prefixSymbols.0.symbol>
+  <Mood_Depressive.symbolPack.prefixSymbols.1.symbol>gray</Mood_Depressive.symbolPack.prefixSymbols.1.symbol>
+  <Mood_Depressive.symbolPack.prefixSymbols.2.symbol>rain</Mood_Depressive.symbolPack.prefixSymbols.2.symbol>
+  <Mood_Depressive.symbolPack.prefixSymbols.3.symbol>lachry</Mood_Depressive.symbolPack.prefixSymbols.3.symbol>
+  <Mood_Pessimist.symbolPack.prefixSymbols.0.symbol>sad</Mood_Pessimist.symbolPack.prefixSymbols.0.symbol>
+  <Mood_Pessimist.symbolPack.prefixSymbols.1.symbol>gray</Mood_Pessimist.symbolPack.prefixSymbols.1.symbol>
+  <Mood_Pessimist.symbolPack.prefixSymbols.2.symbol>rain</Mood_Pessimist.symbolPack.prefixSymbols.2.symbol>
+  <Mood_Pessimist.symbolPack.prefixSymbols.3.symbol>lachry</Mood_Pessimist.symbolPack.prefixSymbols.3.symbol>
+  <Mood_Optimist.symbolPack.prefixSymbols.0.symbol>bright</Mood_Optimist.symbolPack.prefixSymbols.0.symbol>
+  <Mood_Optimist.symbolPack.prefixSymbols.1.symbol>sun</Mood_Optimist.symbolPack.prefixSymbols.1.symbol>
+  <Mood_Optimist.symbolPack.prefixSymbols.2.symbol>light</Mood_Optimist.symbolPack.prefixSymbols.2.symbol>
+  <Mood_Optimist.symbolPack.prefixSymbols.3.symbol>cheer</Mood_Optimist.symbolPack.prefixSymbols.3.symbol>
+  <Mood_Optimist.symbolPack.prefixSymbols.4.symbol>glad</Mood_Optimist.symbolPack.prefixSymbols.4.symbol>
+  <Mood_Optimist.symbolPack.prefixSymbols.5.symbol>up</Mood_Optimist.symbolPack.prefixSymbols.5.symbol>
+  <Mood_Optimist.symbolPack.suffixSymbols.0.symbol>bright</Mood_Optimist.symbolPack.suffixSymbols.0.symbol>
+  <Mood_Sanguine.symbolPack.prefixSymbols.0.symbol>bright</Mood_Sanguine.symbolPack.prefixSymbols.0.symbol>
+  <Mood_Sanguine.symbolPack.prefixSymbols.1.symbol>sun</Mood_Sanguine.symbolPack.prefixSymbols.1.symbol>
+  <Mood_Sanguine.symbolPack.prefixSymbols.2.symbol>light</Mood_Sanguine.symbolPack.prefixSymbols.2.symbol>
+  <Mood_Sanguine.symbolPack.prefixSymbols.3.symbol>cheer</Mood_Sanguine.symbolPack.prefixSymbols.3.symbol>
+  <Mood_Sanguine.symbolPack.prefixSymbols.4.symbol>glad</Mood_Sanguine.symbolPack.prefixSymbols.4.symbol>
+  <Mood_Sanguine.symbolPack.prefixSymbols.5.symbol>up</Mood_Sanguine.symbolPack.prefixSymbols.5.symbol>
+  <Mood_Sanguine.symbolPack.suffixSymbols.0.symbol>bright</Mood_Sanguine.symbolPack.suffixSymbols.0.symbol>
+  <ToxResist_Partial.symbolPack.prefixSymbols.0.symbol>tox</ToxResist_Partial.symbolPack.prefixSymbols.0.symbol>
+  <ToxResist_Total.symbolPack.prefixSymbols.0.symbol>tox</ToxResist_Total.symbolPack.prefixSymbols.0.symbol>
+  <Delicate.symbolPack.prefixSymbols.0.symbol>frail</Delicate.symbolPack.prefixSymbols.0.symbol>
+  <Delicate.symbolPack.prefixSymbols.1.symbol>thin</Delicate.symbolPack.prefixSymbols.1.symbol>
+  <Delicate.symbolPack.prefixSymbols.2.symbol>deli</Delicate.symbolPack.prefixSymbols.2.symbol>
+  <Delicate.symbolPack.prefixSymbols.3.symbol>snap</Delicate.symbolPack.prefixSymbols.3.symbol>
+  <Delicate.symbolPack.prefixSymbols.4.symbol>ail</Delicate.symbolPack.prefixSymbols.4.symbol>
+  <Delicate.symbolPack.prefixSymbols.5.symbol>feeb</Delicate.symbolPack.prefixSymbols.5.symbol>
+  <Delicate.symbolPack.prefixSymbols.6.symbol>fragi</Delicate.symbolPack.prefixSymbols.6.symbol>
+  <Robust.symbolPack.prefixSymbols.0.symbol>tough</Robust.symbolPack.prefixSymbols.0.symbol>
+  <Robust.symbolPack.prefixSymbols.1.symbol>stout</Robust.symbolPack.prefixSymbols.1.symbol>
+  <Robust.symbolPack.prefixSymbols.2.symbol>rough</Robust.symbolPack.prefixSymbols.2.symbol>
+  <Robust.symbolPack.prefixSymbols.3.symbol>lump</Robust.symbolPack.prefixSymbols.3.symbol>
+  <Robust.symbolPack.prefixSymbols.4.symbol>bruise</Robust.symbolPack.prefixSymbols.4.symbol>
+  <Robust.symbolPack.prefixSymbols.5.symbol>stiff</Robust.symbolPack.prefixSymbols.5.symbol>
+  <Robust.symbolPack.prefixSymbols.6.symbol>hard</Robust.symbolPack.prefixSymbols.6.symbol>
+  <Robust.symbolPack.prefixSymbols.7.symbol>vigo</Robust.symbolPack.prefixSymbols.7.symbol>
+  <Pain_Reduced.symbolPack.prefixSymbols.0.symbol>dull</Pain_Reduced.symbolPack.prefixSymbols.0.symbol>
+  <Pain_Reduced.symbolPack.prefixSymbols.1.symbol>daze</Pain_Reduced.symbolPack.prefixSymbols.1.symbol>
+  <Pain_Reduced.symbolPack.prefixSymbols.2.symbol>tough</Pain_Reduced.symbolPack.prefixSymbols.2.symbol>
+  <Pain_Extra.symbolPack.prefixSymbols.0.symbol>wimpo</Pain_Extra.symbolPack.prefixSymbols.0.symbol>
+  <Pain_Extra.symbolPack.prefixSymbols.1.symbol>whino</Pain_Extra.symbolPack.prefixSymbols.1.symbol>
+  <Pain_Extra.symbolPack.prefixSymbols.2.symbol>cowar</Pain_Extra.symbolPack.prefixSymbols.2.symbol>
+  <Pain_Extra.symbolPack.prefixSymbols.3.symbol>cry</Pain_Extra.symbolPack.prefixSymbols.3.symbol>
+  <Pain_Extra.symbolPack.suffixSymbols.0.symbol>whiner</Pain_Extra.symbolPack.suffixSymbols.0.symbol>
+  <Pain_Extra.symbolPack.suffixSymbols.1.symbol>wimp</Pain_Extra.symbolPack.suffixSymbols.1.symbol>
+  <Aggression_DeadCalm.symbolPack.prefixSymbols.0.symbol>still</Aggression_DeadCalm.symbolPack.prefixSymbols.0.symbol>
+  <Aggression_DeadCalm.symbolPack.prefixSymbols.1.symbol>seren</Aggression_DeadCalm.symbolPack.prefixSymbols.1.symbol>
+  <Aggression_DeadCalm.symbolPack.prefixSymbols.2.symbol>tranqu</Aggression_DeadCalm.symbolPack.prefixSymbols.2.symbol>
+  <Aggression_DeadCalm.symbolPack.prefixSymbols.3.symbol>hush</Aggression_DeadCalm.symbolPack.prefixSymbols.3.symbol>
+  <Aggression_Aggressive.symbolPack.prefixSymbols.0.symbol>aggro</Aggression_Aggressive.symbolPack.prefixSymbols.0.symbol>
+  <Aggression_Aggressive.symbolPack.prefixSymbols.1.symbol>hate</Aggression_Aggressive.symbolPack.prefixSymbols.1.symbol>
+  <Aggression_Aggressive.symbolPack.prefixSymbols.2.symbol>fight</Aggression_Aggressive.symbolPack.prefixSymbols.2.symbol>
+  <Aggression_Aggressive.symbolPack.prefixSymbols.3.symbol>destro</Aggression_Aggressive.symbolPack.prefixSymbols.3.symbol>
+  <Aggression_Aggressive.symbolPack.prefixSymbols.4.symbol>barb</Aggression_Aggressive.symbolPack.prefixSymbols.4.symbol>
+  <Aggression_Aggressive.symbolPack.suffixSymbols.0.symbol>fighter</Aggression_Aggressive.symbolPack.suffixSymbols.0.symbol>
+  <Aggression_HyperAggressive.symbolPack.prefixSymbols.0.symbol>aggro</Aggression_HyperAggressive.symbolPack.prefixSymbols.0.symbol>
+  <Aggression_HyperAggressive.symbolPack.prefixSymbols.1.symbol>hate</Aggression_HyperAggressive.symbolPack.prefixSymbols.1.symbol>
+  <Aggression_HyperAggressive.symbolPack.prefixSymbols.2.symbol>fight</Aggression_HyperAggressive.symbolPack.prefixSymbols.2.symbol>
+  <Aggression_HyperAggressive.symbolPack.prefixSymbols.3.symbol>destro</Aggression_HyperAggressive.symbolPack.prefixSymbols.3.symbol>
+  <Aggression_HyperAggressive.symbolPack.prefixSymbols.4.symbol>barb</Aggression_HyperAggressive.symbolPack.prefixSymbols.4.symbol>
+  <Aggression_HyperAggressive.symbolPack.suffixSymbols.0.symbol>fighter</Aggression_HyperAggressive.symbolPack.suffixSymbols.0.symbol>
+  <VerySleepy.symbolPack.prefixSymbols.0.symbol>sleep</VerySleepy.symbolPack.prefixSymbols.0.symbol>
+  <VerySleepy.symbolPack.prefixSymbols.1.symbol>bed</VerySleepy.symbolPack.prefixSymbols.1.symbol>
+  <VerySleepy.symbolPack.prefixSymbols.2.symbol>somno</VerySleepy.symbolPack.prefixSymbols.2.symbol>
+  <VerySleepy.symbolPack.suffixSymbols.0.symbol>loaf</VerySleepy.symbolPack.suffixSymbols.0.symbol>
+  <Sleepy.symbolPack.prefixSymbols.0.symbol>sleep</Sleepy.symbolPack.prefixSymbols.0.symbol>
+  <Sleepy.symbolPack.prefixSymbols.1.symbol>bed</Sleepy.symbolPack.prefixSymbols.1.symbol>
+  <Sleepy.symbolPack.prefixSymbols.2.symbol>somno</Sleepy.symbolPack.prefixSymbols.2.symbol>
+  <Sleepy.symbolPack.suffixSymbols.0.symbol>loaf</Sleepy.symbolPack.suffixSymbols.0.symbol>
+  <LowSleep.symbolPack.prefixSymbols.0.symbol>wake</LowSleep.symbolPack.prefixSymbols.0.symbol>
+  <LowSleep.symbolPack.prefixSymbols.1.symbol>night</LowSleep.symbolPack.prefixSymbols.1.symbol>
+  <Neversleep.symbolPack.prefixSymbols.0.symbol>wake</Neversleep.symbolPack.prefixSymbols.0.symbol>
+  <Neversleep.symbolPack.prefixSymbols.1.symbol>night</Neversleep.symbolPack.prefixSymbols.1.symbol>
+  <MeleeDamage_Weak.symbolPack.prefixSymbols.0.symbol>puno</MeleeDamage_Weak.symbolPack.prefixSymbols.0.symbol>
+  <MeleeDamage_Weak.symbolPack.prefixSymbols.1.symbol>weak</MeleeDamage_Weak.symbolPack.prefixSymbols.1.symbol>
+  <MeleeDamage_Weak.symbolPack.prefixSymbols.2.symbol>poke</MeleeDamage_Weak.symbolPack.prefixSymbols.2.symbol>
+  <MeleeDamage_Weak.symbolPack.prefixSymbols.3.symbol>flab</MeleeDamage_Weak.symbolPack.prefixSymbols.3.symbol>
+  <MeleeDamage_Weak.symbolPack.prefixSymbols.4.symbol>anemo</MeleeDamage_Weak.symbolPack.prefixSymbols.4.symbol>
+  <MeleeDamage_Strong.symbolPack.prefixSymbols.0.symbol>bash</MeleeDamage_Strong.symbolPack.prefixSymbols.0.symbol>
+  <MeleeDamage_Strong.symbolPack.prefixSymbols.1.symbol>strong</MeleeDamage_Strong.symbolPack.prefixSymbols.1.symbol>
+  <MeleeDamage_Strong.symbolPack.prefixSymbols.2.symbol>strike</MeleeDamage_Strong.symbolPack.prefixSymbols.2.symbol>
+  <MeleeDamage_Strong.symbolPack.prefixSymbols.3.symbol>hercu</MeleeDamage_Strong.symbolPack.prefixSymbols.3.symbol>
+  <MeleeDamage_Strong.symbolPack.prefixSymbols.4.symbol>achillo</MeleeDamage_Strong.symbolPack.prefixSymbols.4.symbol>
+  <MeleeDamage_Strong.symbolPack.wholeNameSymbols.0.symbol>basher</MeleeDamage_Strong.symbolPack.wholeNameSymbols.0.symbol>
+  <MeleeDamage_Strong.symbolPack.wholeNameSymbols.1.symbol>striker</MeleeDamage_Strong.symbolPack.wholeNameSymbols.1.symbol>
+  <UVSensitivity_Mild.symbolPack.prefixSymbols.0.symbol>dark</UVSensitivity_Mild.symbolPack.prefixSymbols.0.symbol>
+  <UVSensitivity_Mild.symbolPack.prefixSymbols.1.symbol>tunnel</UVSensitivity_Mild.symbolPack.prefixSymbols.1.symbol>
+  <UVSensitivity_Mild.symbolPack.prefixSymbols.2.symbol>under</UVSensitivity_Mild.symbolPack.prefixSymbols.2.symbol>
+  <UVSensitivity_Mild.symbolPack.prefixSymbols.3.symbol>cave</UVSensitivity_Mild.symbolPack.prefixSymbols.3.symbol>
+  <UVSensitivity_Mild.symbolPack.prefixSymbols.4.symbol>crypt</UVSensitivity_Mild.symbolPack.prefixSymbols.4.symbol>
+  <UVSensitivity_Mild.symbolPack.prefixSymbols.5.symbol>dim</UVSensitivity_Mild.symbolPack.prefixSymbols.5.symbol>
+  <UVSensitivity_Mild.symbolPack.prefixSymbols.6.symbol>night</UVSensitivity_Mild.symbolPack.prefixSymbols.6.symbol>
+  <UVSensitivity_Intense.symbolPack.prefixSymbols.0.symbol>dark</UVSensitivity_Intense.symbolPack.prefixSymbols.0.symbol>
+  <UVSensitivity_Intense.symbolPack.prefixSymbols.1.symbol>tunnel</UVSensitivity_Intense.symbolPack.prefixSymbols.1.symbol>
+  <UVSensitivity_Intense.symbolPack.prefixSymbols.2.symbol>under</UVSensitivity_Intense.symbolPack.prefixSymbols.2.symbol>
+  <UVSensitivity_Intense.symbolPack.prefixSymbols.3.symbol>cave</UVSensitivity_Intense.symbolPack.prefixSymbols.3.symbol>
+  <UVSensitivity_Intense.symbolPack.prefixSymbols.4.symbol>crypt</UVSensitivity_Intense.symbolPack.prefixSymbols.4.symbol>
+  <UVSensitivity_Intense.symbolPack.prefixSymbols.5.symbol>dim</UVSensitivity_Intense.symbolPack.prefixSymbols.5.symbol>
+  <UVSensitivity_Intense.symbolPack.prefixSymbols.6.symbol>night</UVSensitivity_Intense.symbolPack.prefixSymbols.6.symbol>
+</LanguageData>

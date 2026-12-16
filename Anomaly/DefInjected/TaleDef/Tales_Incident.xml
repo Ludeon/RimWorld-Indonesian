@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: death pall -->
+  <DeathPall.label>selubung kematian</DeathPall.label>
+  <!-- EN:
+    <li>tale_noun-&gt;[PAWN_nameDef] facing the encroaching death pall</li>
+    <li>image-&gt;[PAWN_nameFull] gazing in horror as the death pall blankets the land, resurrecting the dead [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] clutching [PAWN_possessive] weapon tightly, as the death pall descends, raising the dead [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] trembling with unease, witnessing the arrival of the death pall, its influence giving life to the lifeless [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] watching in horror as the death pall envelops [PAWN_possessive] peaceful home, turning it into a battleground against the dead [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;and drowning out [PAWN_possessive] desperate prayers for safety</li>
+    <li>circumstance_phrase-&gt;with the scent of decay and despair filling the air</li>
+    <li>circumstance_phrase-&gt;and trapping [PAWN_objective] in a horde of shamblers</li>
+    <li>desc_sentence-&gt;In the centre of the death pall, [PAWN_nameDef] prepares for battle.</li>
+    <li>desc_sentence-&gt;The encroachment of the death pall fills [PAWN_nameDef]'s friends with terror.</li>
+    <li>desc_sentence-&gt;Shivers run down [PAWN_nameDef]'s spine as the death pall's influence continues to spread.</li>
+    <li>desc_sentence-&gt;The weight of despair settles upon [PAWN_nameDef], testing [PAWN_possessive] resolve in the face of the macabre.</li>
+  -->
+  <DeathPall.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] menghadapi selubung kematian yang mendekat</li>
+    <li>image-&gt;[PAWN_nameFull] menatap ngeri saat selubung kematian menyelimuti tanah, membangkitkan orang mati [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] mencengkeram senjata [PAWN_possessive] erat, saat selubung kematian turun, membangkitkan orang mati [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] gemetar gelisah, menyaksikan kedatangan selubung kematian, pengaruhnya memberi kehidupan pada yang tak bernyawa [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menonton ngeri saat selubung kematian menyelimuti rumah damai [PAWN_possessive], mengubahnya menjadi medan pertempuran melawan orang mati [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;dan menenggelamkan doa putus asa [PAWN_possessive] untuk keselamatan</li>
+    <li>circumstance_phrase-&gt;dengan aroma pembusukan dan keputusasaan memenuhi udara</li>
+    <li>circumstance_phrase-&gt;dan menjebak [PAWN_objective] dalam gerombolan shambler</li>
+    <li>desc_sentence-&gt;Di pusat selubung kematian, [PAWN_nameDef] bersiap untuk bertempur.</li>
+    <li>desc_sentence-&gt;Pendekatan selubung kematian mengisi teman [PAWN_nameDef] dengan teror.</li>
+    <li>desc_sentence-&gt;Getaran mengalir di tulang belakang [PAWN_nameDef] saat pengaruh selubung kematian terus menyebar.</li>
+    <li>desc_sentence-&gt;Beratnya keputusasaan menimpa [PAWN_nameDef], menguji tekad [PAWN_possessive] menghadapi hal makabres.</li>
+  </DeathPall.rulePack.rulesStrings>
+  <!-- EN: unnatural darkness -->
+  <UnnaturalDarkness.label>kegelapan gaib</UnnaturalDarkness.label>
+  <!-- EN:
+    <li>tale_noun-&gt;[PAWN_nameDef] confronts the unnatural darkness</li>
+    <li>image-&gt;[PAWN_nameFull] standing in awe as the world is consumed by an impenetrable darkness [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] surrounded by black pillars falling from the sky which blanket the land in darkness [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] struggling to find [PAWN_possessive] way through the suffocating darkness, noctols hounding at [PAWN_possessive] heels, [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] watching the world get swallowed by an abyss of shadows [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;amidst by [PAWN_possessive] friends' desperate attempts to return to the safety of the light</li>
+    <li>circumstance_phrase-&gt;with piercing screams echoing all around</li>
+    <li>circumstance_phrase-&gt;the light seemingly barely able to hold it back</li>
+    <li>circumstance_phrase-&gt;as [PAWN_pronoun] offers pleas for salvation</li>
+    <li>desc_sentence-&gt;Not even the faintest flickering of lights in the distance is visible.</li>
+    <li>desc_sentence-&gt;The situation seems utterly hopeless.</li>
+    <li>desc_sentence-&gt;Groups of shadowy creatures are visible at the edge of the darkness.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] tries to find a glimmer of hope amidst the encroaching darkness.</li>
+  -->
+  <UnnaturalDarkness.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] menghadapi kegelapan gaib</li>
+    <li>image-&gt;[PAWN_nameFull] berdiri takjub saat dunia diliputi kegelapan tak tertembus [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] dikelilingi pilar hitam jatuh dari langit menyelimuti tanah dalam kegelapan [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berjuang menemukan jalan [PAWN_possessive] melalui kegelapan menyesakkan, noctol mengintai di tumit [PAWN_possessive], [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menonton dunia ditelan jurang bayangan [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;di tengah upaya putus asa teman [PAWN_possessive] untuk kembali ke keamanan cahaya</li>
+    <li>circumstance_phrase-&gt;dengan jeritan menusuk menggema di sekeliling</li>
+    <li>circumstance_phrase-&gt;cahaya tampaknya nyaris tidak mampu menahannya</li>
+    <li>circumstance_phrase-&gt;saat [PAWN_pronoun] memohon keselamatan</li>
+    <li>desc_sentence-&gt;Bahkan kedipan cahaya samar di kejauhan tidak terlihat.</li>
+    <li>desc_sentence-&gt;Situasinya tampak benar-benar tidak ada harapan.</li>
+    <li>desc_sentence-&gt;Kelompok makhluk bayangan terlihat di tepi kegelapan.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] mencoba menemukan secercah harapan di tengah kegelapan yang mendekat.</li>
+  </UnnaturalDarkness.rulePack.rulesStrings>
+</LanguageData>

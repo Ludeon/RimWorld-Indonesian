@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: bioluminescent spores -->
+  <BioluminescentSpores.label>spora bercahaya</BioluminescentSpores.label>
+  <!-- EN: Some variety of fungus is blossoming and releasing bioluminescent spores! The spores are strangely beautiful and pose no danger. -->
+  <BioluminescentSpores.description>Beberapa jenis jamur sedang berkembang dan melepaskan spora bercahaya! Sporanya sangat indah dan tidak menimbulkan bahaya.</BioluminescentSpores.description>
+  <!-- EN: The bioluminescent spores are subsiding. -->
+  <BioluminescentSpores.endMessage>Spora bercahaya mulai mereda.</BioluminescentSpores.endMessage>
+  <!-- EN: Some variety of fungus is blossoming and releasing bioluminescent spores! The spores pose no danger, and the shimmering visuals will brighten the mood of anyone who sees them. -->
+  <BioluminescentSpores.letterText>Beberapa jenis jamur sedang berkembang dan melepaskan spora bercahaya! Sporanya tidak menimbulkan bahaya, dan visualnya yang berkilauan akan mencerahkan suasana hati siapa pun yang melihatnya.</BioluminescentSpores.letterText>
+  <!-- EN: darkened skies -->
+  <DarkenedSkies.label>langit yang gelap</DarkenedSkies.label>
+  <!-- EN: Thick black clouds are blocking out the sky and sun. -->
+  <DarkenedSkies.description>Awan hitam tebal menghalangi langit dan matahari.</DarkenedSkies.description>
+  <!-- EN: deep freeze -->
+  <DeepFreeze.label>pembekuan yang dalam</DeepFreeze.label>
+  <!-- EN: An ancient, mysterious device is dramatically lowering temperatures in the area. -->
+  <DeepFreeze.description>Sebuah perangkat kuno dan misterius mampu menurunkan suhu secara drastis di area tersebut.</DeepFreeze.description>
+  <!-- EN: The deep freeze is lifting. -->
+  <DeepFreeze.endMessage>Pembekuan yang dalam mulai terangkat.</DeepFreeze.endMessage>
+  <!-- EN: drought -->
+  <Drought.label>kekeringan</Drought.label>
+  <!-- EN: A prolonged period of low rainfall. Plants will grow slower during a drought. -->
+  <Drought.description>Periode curah hujan rendah yang berkepanjangan. Tanaman akan tumbuh lebih lambat selama musim kemarau.</Drought.description>
+  <!-- EN: The drought is over. -->
+  <Drought.endMessage>Kekeringan sudah berakhir.</Drought.endMessage>
+  <!-- EN: Due to a recent lack of rain, a drought has begun. Outdoor plants will grow significantly slower. -->
+  <Drought.letterText>Karena kurangnya curah hujan baru-baru ini, kekeringan telah dimulai. Tanaman di luar ruangan akan tumbuh jauh lebih lambat.</Drought.letterText>
+  <!-- EN: initial drought conditions -->
+  <DroughtInitial.label>kondisi kekeringan awal</DroughtInitial.label>
+  <!-- EN: The initial signs of a drought. If it continues, a full drought will occur. -->
+  <DroughtInitial.description>Tanda-tanda awal kekeringan. Jika terus berlanjut maka akan terjadi kekeringan total.</DroughtInitial.description>
+  <!-- EN: gill rot -->
+  <GillRot.label>busuk insang</GillRot.label>
+  <!-- EN: Fish populations are slowly declining due to a parasitic fungus known as gill rot. The fungus is harmless to people. -->
+  <GillRot.description>Populasi ikan perlahan menurun karena jamur parasit yang disebut busuk insang. Jamur tidak berbahaya bagi manusia.</GillRot.description>
+  <!-- EN: Gill rot is ending. -->
+  <GillRot.endMessage>Busuk insang sudah berakhir.</GillRot.endMessage>
+  <!-- EN: A parasitic fungus called gill rot has appeared among the local fish populations. While harmless to humans, the fungus will cause fish populations to steadily decline for some time.\n\nLow fish populations will make fishing less productive. -->
+  <GillRot.letterText>Jamur parasit yang disebut busuk insang telah muncul di antara populasi ikan lokal. Meskipun tidak berbahaya bagi manusia, jamur ini akan menyebabkan populasi ikan terus menurun selama beberapa waktu. \n\nPopulasi ikan yang rendah akan membuat penangkapan ikan menjadi kurang produktif.</GillRot.letterText>
+  <!-- EN: heat vent emissions -->
+  <HeatVentHeat.label>emisi ventilasi panas</HeatVentHeat.label>
+  <!-- EN: Heat from a nearby underground vent is raising the temperature in the area. -->
+  <HeatVentHeat.description>Panas dari ventilasi bawah tanah di dekatnya meningkatkan suhu di area tersebut.</HeatVentHeat.description>
+  <!-- EN: lava flow -->
+  <LavaFlow.label>aliran lahar</LavaFlow.label>
+  <!-- EN: Lava has begun to pour into the area. It will flow over the low-lying volcanic rock, but spare the other terrain. Keep your colonists out of harm's way! -->
+  <LavaFlow.description>Lava mulai mengalir ke area tersebut. Aliran ini akan mengalir di atas batuan vulkanik dataran rendah, namun tidak mengalir ke daerah lainnya. Jauhkan kolonis Anda dari bahaya!</LavaFlow.description>
+  <!-- EN: volcanic ash -->
+  <VolcanicAsh.label>abu vulkanik</VolcanicAsh.label>
+  <!-- EN: Ash from a nearby volcanic eruption is filling the sky. The sun is blocked and the acrid air burns the lungs. The cloud will last several days. -->
+  <VolcanicAsh.description>Abu dari letusan gunung berapi di dekatnya memenuhi langit. Sinar matahari terhalang dan udara yang tajam membakar paru-paru. Awan akan bertahan beberapa hari.</VolcanicAsh.description>
+  <!-- EN: a nearby eruption will send a cloud of ash over [map_definite] for [gameConditionDuration_duration], darkening the sky and making it hard to breathe -->
+  <VolcanicAsh.descriptionFuture>letusan terdekat akan mengirimkan awan abu ke [map_definite] untuk [gameConditionDuration_duration], menggelapkan langit dan membuat sulit bernapas</VolcanicAsh.descriptionFuture>
+  <!-- EN: Most of the ash has settled. -->
+  <VolcanicAsh.endMessage>Sebagian besar abu telah mengendap.</VolcanicAsh.endMessage>
+  <!-- EN: Ash from a nearby volcanic eruption is filling the sky. The sun is blocked and the acrid air burns the lungs. The cloud will last several days. -->
+  <VolcanicAsh.letterText>Abu dari letusan gunung berapi di dekatnya memenuhi langit. Sinar matahari terhalang dan udara yang tajam membakar paru-paru. Awan akan bertahan beberapa hari.</VolcanicAsh.letterText>
+  <!-- EN: volcanic debris -->
+  <VolcanicDebris.label>puing-puing vulkanik</VolcanicDebris.label>
+  <!-- EN: A nearby volcanic eruption is showering the region with molten lava! -->
+  <VolcanicDebris.description>Letusan gunung berapi di dekatnya menghujani wilayah tersebut dengan lava cair!</VolcanicDebris.description>
+  <!-- EN: A nearby volcanic eruption is showering the region with molten lava! -->
+  <VolcanicDebris.letterText>Letusan gunung berapi di dekatnya menghujani wilayah tersebut dengan lava cair!</VolcanicDebris.letterText>
+  <!-- EN: windy -->
+  <WindyGameCondition.label>berangin</WindyGameCondition.label>
+  <!-- EN: Winds are much stronger in this area. -->
+  <WindyGameCondition.description>Angin jauh lebih kencang di daerah ini.</WindyGameCondition.description>
+</LanguageData>

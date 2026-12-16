@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Haul.description>Binatang ini akan secara acak mengangkut barang(Ia tidak dapat diperintahkan untuk mengangkut barang secara spesifik).</Haul.description>
+  <Haul.label>angkut</Haul.label>
+  <Obedience.description>Binatang ini bisa ditugaskan seorang tuan yang ia akan ikuti dan lindungi.</Obedience.description>
+  <Obedience.label>ketaatan</Obedience.label>
+  <Release.description>Binatang ini bisa dilepaskan untuk menyerang target yang jauh dari pada hanya melindungi tuannya.</Release.description>
+  <Release.label>lepaskan</Release.label>
+  <Rescue.description>Binatang ini akan menyelamatkan sekutu yang terluka dan bawa ke tempat yang aman.</Rescue.description>
+  <Rescue.label>selamatkan</Rescue.label>
+  <Tameness.description>Binatang ini dapat diajarkan untuk memikir bahwa ia adalah bagian dari koloni.</Tameness.description>
+  <Tameness.label>jinak</Tameness.label>
+</LanguageData>

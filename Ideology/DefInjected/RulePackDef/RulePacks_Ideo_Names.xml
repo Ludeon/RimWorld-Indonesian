@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>globalAdjective-&gt;Spacer</li>
+    <li>globalAdjective-&gt;Star</li>
+    <li>globalAdjective-&gt;Stellar</li>
+    <li>globalAdjective-&gt;Interstellar</li>
+    <li>globalHyphenPrefix-&gt;astro</li>
+    <li>globalHyphenPrefix-&gt;stello</li>
+  -->
+  <CultureSpacer.rulePack.rulesStrings>
+    <li>globalAdjective-&gt;Spacer</li>
+    <li>globalAdjective-&gt;Bintang</li>
+    <li>globalAdjective-&gt;Stellar</li>
+    <li>globalAdjective-&gt;Antarbintang</li>
+    <li>globalHyphenPrefix-&gt;astro</li>
+    <li>globalHyphenPrefix-&gt;stello</li>
+  </CultureSpacer.rulePack.rulesStrings>
+  <!-- EN:
+    <li>globalAdjective(p=15)-&gt;Tribal</li>
+  -->
+  <NamerIdeoCorunan.rulePack.rulesStrings>
+    <li>globalAdjective(p=15)-&gt;Tribal</li>
+  </NamerIdeoCorunan.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_ideoName-&gt;[keyDeity]ism</li>
+    <li>r_ideoName-&gt;[hyphenPrefix]-[keyDeity]ism</li>
+    <li>r_ideoName-&gt;[keyDeity]'s [creed]</li>
+    <li>r_ideoName-&gt;[creed] of [keyDeity]</li>
+    <li>r_ideoAdjective-&gt;[keyDeity]ic</li>
+    <li>r_memberName-&gt;[keyDeity]ist</li>
+    <li>r_memberName-&gt;[keyDeity]ite</li>
+    <li>r_ideoName(p=6)-&gt;[packIdeoName]</li>
+    <li>r_ideoName(p=2,forcePrefix==False)-&gt;[hyphenPrefix]-[packIdeoName]</li>
+    <li>r_ideoName(p=2,forcePrefix==False)-&gt;[hyphenPrefix]-[packIdeoNameStructure]</li>
+    <li>r_ideoName(p=2)-&gt;[memeAdjective] [creed]</li>
+    <li>r_ideoName(p=1)-&gt;[creed] of [packTheme]</li>
+    <li>r_ideoName(p=1)-&gt;[place_adjective] [creed]</li>
+    <li>r_ideoName(p=0.25)-&gt;The [memeCreed]</li>
+    <li>r_ideoAdjective(priority=1)-&gt;[packAdjective]</li>
+    <li>r_memberName-&gt;[packMember]</li>
+    <li>creed(priority=1)-&gt;[memeCreed]</li>
+    <li>creed-&gt;[genericCreed]</li>
+    <li>genericCreed-&gt;creed</li>
+    <li>genericCreed-&gt;doctrine</li>
+    <li>genericCreed-&gt;way</li>
+    <li>genericCreed-&gt;path</li>
+    <li>hyphenPrefix-&gt;[globalHyphenPrefix]</li>
+    <li>hyphenPrefix-&gt;[memeHyphenPrefix]</li>
+    <li>globalHyphenPrefix(p=4)-&gt;neo</li>
+    <li>globalHyphenPrefix(p=2)-&gt;post</li>
+    <li>globalHyphenPrefix-&gt;nova</li>
+    <li>globalHyphenPrefix-&gt;archaeo</li>
+    <li>globalHyphenPrefix-&gt;hyper</li>
+  -->
+  <NamerIdeoGlobal.rulePack.rulesStrings>
+    <li>r_ideoName-&gt;[keyDeity]isme</li>
+    <li>r_ideoName-&gt;[hyphenPrefix]-[keyDeity]isme</li>
+    <li>r_ideoName-&gt;[creed] dari [keyDeity]</li>
+    <li>r_ideoName-&gt;[keyDeity]'s [creed]</li>
+    <li>r_ideoAdjective-&gt;[keyDeity]is</li>
+    <li>r_memberName-&gt;[keyDeity]istis</li>
+    <li>r_memberName-&gt;[keyDeity]it</li>
+    <li>r_ideoName(p=6)-&gt;[packIdeoName]</li>
+    <li>r_ideoName(p=2,forcePrefix==False)-&gt;[hyphenPrefix]-[packIdeoName]</li>
+    <li>r_ideoName(p=2,forcePrefix==False)-&gt;[hyphenPrefix]-[packIdeoNameStructure]</li>
+    <li>r_ideoName(p=2)-&gt;[memeAdjective] [creed]</li>
+    <li>r_ideoName(p=1)-&gt;[creed] dari [packTheme]</li>
+    <li>r_ideoName(p=1)-&gt;[place_adjective] [creed]</li>
+    <li>r_ideoName(p=0.25)-&gt;[memeCreed]</li>
+    <li>r_ideoAdjective(priority=1)-&gt;[packAdjective]</li>
+    <li>r_memberName-&gt;[packMember]</li>
+    <li>creed(priority=1)-&gt;[memeCreed]</li>
+    <li>creed-&gt;[genericCreed]</li>
+    <li>genericCreed-&gt;credo</li>
+    <li>genericCreed-&gt;doktrin</li>
+    <li>genericCreed-&gt;jalan</li>
+    <li>genericCreed-&gt;cara</li>
+    <li>hyphenPrefix-&gt;[globalHyphenPrefix]</li>
+    <li>hyphenPrefix-&gt;[memeHyphenPrefix]</li>
+    <li>globalHyphenPrefix(p=4)-&gt;neo</li>
+    <li>globalHyphenPrefix(p=2)-&gt;pos</li>
+    <li>globalHyphenPrefix-&gt;nova</li>
+    <li>globalHyphenPrefix-&gt;arkaeo</li>
+    <li>globalHyphenPrefix-&gt;hiper</li>
+  </NamerIdeoGlobal.rulePack.rulesStrings>
+</LanguageData>

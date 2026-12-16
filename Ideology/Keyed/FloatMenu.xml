@@ -1,0 +1,157 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Ideoligion forbids -->
+  <IdeoligionForbids>Ideologi melarang</IdeoligionForbids>
+  <!-- EN: Only {0}s can build -->
+  <OnlyMembersCanBuild>Hanya {0} yang dapat membangun</OnlyMembersCanBuild>
+  <!-- EN: {0} is already in progress. -->
+  <CantStartRitualAlreadyInProgress>{0} sudah sedang berlangsung.</CantStartRitualAlreadyInProgress>
+  <!-- EN: {RITUAL} cannot be performed {GERUND} {LAYER}. -->
+  <CantStartRitualLayer>{RITUAL} tidak dapat dilakukan {GERUND} {LAYER}.</CantStartRitualLayer>
+  <!-- EN: One or more participants can't join due to extreme temperature. -->
+  <CantJoinRitualInExtremeWeather>Satu atau beberapa peserta tidak dapat bergabung karena cuaca ekstrem.</CantJoinRitualInExtremeWeather>
+  <!-- EN: {0} is already participating in a ritual. -->
+  <CantStartRitualTargetIsAlreadyInRitual>{0} sudah ikut serta dalam sebuah ritual.</CantStartRitualTargetIsAlreadyInRitual>
+  <!-- EN: You must assign the role of {0} in order to start this ritual. -->
+  <CantStartRitualRoleNotAssigned>Anda harus menetapkan peran {0} untuk memulai ritual ini.</CantStartRitualRoleNotAssigned>
+  <!-- EN: There is nobody to convert to {0}. You need a colonist, prisoner, or slave of a different ideoligion. -->
+  <CantStartRitualNoConvertee>Tidak ada orang yang dapat dikonversi ke {0}. Anda membutuhkan kolonis, tahanan, atau budak dengan ideologi berbeda.</CantStartRitualNoConvertee>
+  <!-- EN: {PAWN_nameDef} cannot be {ROLE}. -->
+  <CantStartRitualSelectedPawnCannotBeRole>{PAWN_nameDef} tidak dapat menjadi {ROLE}.</CantStartRitualSelectedPawnCannotBeRole>
+  <!-- EN: {PAWN_nameDef} must be a {IDEO_memberName}. -->
+  <CantStartRitualSelectedPawnMustBeMember>{PAWN_nameDef} harus menjadi {IDEO_memberName}.</CantStartRitualSelectedPawnMustBeMember>
+  <!-- EN: {PAWN_nameDef} is psychically deaf. -->
+  <CantStartRitualSelectedPawnPsychicallyDeaf>{PAWN_nameDef} tuli psikis.</CantStartRitualSelectedPawnPsychicallyDeaf>
+  <!-- EN: Not enough space for spectators. There must be a clear circle of radius {MINRADIUS}. At least {1} standable spots in that radius required. -->
+  <CantStartNotEnoughSpaceDuelSpectators>Ruang tidak cukup untuk penonton. Harus ada lingkaran kosong berjari-jari {MINRADIUS}. Setidaknya {1} tempat berdiri dalam radius itu diperlukan.</CantStartNotEnoughSpaceDuelSpectators>
+  <!-- EN: Not enough space for duelists. There must be a clear circle of radius {MINRADIUS}. At least {1} standable spots in that radius required. -->
+  <CantStartNotEnoughSpaceDuelDuelists>Ruang tidak cukup untuk petarung. Harus ada lingkaran kosong berjari-jari {MINRADIUS}. Setidaknya {1} tempat berdiri dalam radius itu diperlukan.</CantStartNotEnoughSpaceDuelDuelists>
+  <!-- EN: Not enough space for speaker. There must be a clear circle of radius {MINRADIUS}. -->
+  <CantStartNotEnoughSpaceDuelSpeaker>Ruang tidak cukup untuk pembicara. Harus ada lingkaran kosong berjari-jari {MINRADIUS}.</CantStartNotEnoughSpaceDuelSpeaker>
+  <!-- EN: {0_labelShort} is a slave. Slaves don't get funerals. -->
+  <CantStartFuneralForSlave>{0_labelShort} adalah budak. Budak tidak mendapat pemakaman.</CantStartFuneralForSlave>
+  <!-- EN: Need a slave bed that is reachable, not reserved, and in safe temperature. -->
+  <NoSlaveBed>Butuh tempat tidur budak yang dapat dijangkau, tidak dipesan orang, dan bersuhu aman.</NoSlaveBed>
+  <!-- EN: Return to slave bed -->
+  <ReturnToSlaveBed>Kembali ke tempat tidur budak</ReturnToSlaveBed>
+  <!-- EN: not allowed for faction -->
+  <NotAllowedForFaction>tidak diizinkan untuk faksi</NotAllowedForFaction>
+  <!-- EN: Remove precept -->
+  <RemovePrecept>Hapus precept</RemovePrecept>
+  <!-- EN: Regenerate -->
+  <Regenerate>Buat ulang</Regenerate>
+  <!-- EN: Cannot edit -->
+  <CannotEdit>Tidak dapat diedit</CannotEdit>
+  <!-- EN: No choices available -->
+  <NoChoicesAvailable>Tidak ada pilihan tersedia</NoChoicesAvailable>
+  <!-- EN: Required by meme {0} -->
+  <RequiredByMeme>Diperlukan oleh meme {0}</RequiredByMeme>
+  <!-- EN: Required -->
+  <Required>Diperlukan</Required>
+  <!-- EN: Style category -->
+  <StyleCategory>Kategori gaya</StyleCategory>
+  <!-- EN: Add style category -->
+  <AddStyleCategory>Tambah kategori gaya</AddStyleCategory>
+  <!-- EN: Can't add more than {0} rituals. -->
+  <MaxRitualCount>Tidak dapat menambah lebih dari {0} ritual.</MaxRitualCount>
+  <!-- EN: Can't add more than {0} relics. -->
+  <MaxRelicCount>Tidak dapat menambah lebih dari {0} relik.</MaxRelicCount>
+  <!-- EN: can't have more than {0} specialists. -->
+  <MaxMultiRolesCount>tidak dapat memiliki lebih dari {0} spesialis.</MaxMultiRolesCount>
+  <!-- EN: max {0} -->
+  <MaxPreceptCount>maks {0}</MaxPreceptCount>
+  <!-- EN: Set gender -->
+  <SetTargetGender>Atur gender target</SetTargetGender>
+  <!-- EN: must be {0} faction -->
+  <RoleApparelRequirementIncompatibleFaction>harus faksi {0}</RoleApparelRequirementIncompatibleFaction>
+  <!-- EN: tribal -->
+  <RoleApparelRequirementIncompatibleFaction_Allowed_Tribal>tribal</RoleApparelRequirementIncompatibleFaction_Allowed_Tribal>
+  <!-- EN: non-tribal -->
+  <RoleApparelRequirementIncompatibleFaction_Disallowed_Tribal>non-tribal</RoleApparelRequirementIncompatibleFaction_Disallowed_Tribal>
+  <!-- EN: requires any of these memes -->
+  <RoleApparelRequirementIncompatibleAnyMemeRequired>memerlukan salah satu meme berikut</RoleApparelRequirementIncompatibleAnyMemeRequired>
+  <!-- EN: cannot be worn with assigned apparel -->
+  <BodyPartAlreadyCovered>tidak dapat dipakai bersama pakaian yang ditetapkan</BodyPartAlreadyCovered>
+  <!-- EN: People are pleased when their apparel requirements are fulfilled, and unhappy when they are violated. -->
+  <NoteRoleApparelRequirementEffects>Orang senang bila persyaratan pakaiannya terpenuhi, dan tidak senang bila dilanggar.</NoteRoleApparelRequirementEffects>
+  <!-- EN: supercharge not ready -->
+  <NeuralSuperchargeNotReady>supercharge belum siap</NeuralSuperchargeNotReady>
+  <!-- EN: already getting -->
+  <NeuralSuperchargeAlreadyGetting>sudah menerima</NeuralSuperchargeAlreadyGetting>
+  <!-- EN: Set type -->
+  <SetApparelType>Atur tipe</SetApparelType>
+  <!-- EN: change style -->
+  <ChangeStyle>ubah gaya</ChangeStyle>
+  <!-- EN: {0} {DEITYNOUN} required -->
+  <DeitiesRequired>{0} {DEITYNOUN} diperlukan</DeitiesRequired>
+  <!-- EN: deity -->
+  <Deity>dewa</Deity>
+  <!-- EN: requires meme -->
+  <RequiresMeme>memerlukan meme</RequiresMeme>
+  <!-- EN: requires one of -->
+  <RequiresOneOfMemes>memerlukan salah satu dari</RequiresOneOfMemes>
+  <!-- EN: conflicts with meme -->
+  <ConflictsWithMeme>bertentangan dengan meme</ConflictsWithMeme>
+  <!-- EN: conflicts with memes -->
+  <ConflictsWithMemes>bertentangan dengan meme</ConflictsWithMemes>
+  <!-- EN: can only have one altar/ideogram -->
+  <IdeoAlreadyHasAltar>hanya dapat memiliki satu altar/ideogram</IdeoAlreadyHasAltar>
+  <!-- EN: recolor apparel -->
+  <RecolorApparel>warnai ulang pakaian</RecolorApparel>
+  <!-- EN: Install {0} -->
+  <InstallRelic>Pasang {0}</InstallRelic>
+  <!-- EN: Extract {0} -->
+  <ExtractRelic>Cabut {0}</ExtractRelic>
+  <!-- EN: Extract {0} to inventory ({1}) -->
+  <ExtractRelicToInventory>Cabut {0} ke inventaris ({1})</ExtractRelicToInventory>
+  <!-- EN: No relic to install -->
+  <NoRelicToInstall>Tidak ada relik untuk dipasang</NoRelicToInstall>
+  <!-- EN: Install in reliquary -->
+  <InstallInReliquary>Pasang di reliquary</InstallInReliquary>
+  <!-- EN: no empty accessible reliquary -->
+  <NoEmptyReliquary>tidak ada reliquary kosong yang dapat dijangkau</NoEmptyReliquary>
+  <!-- EN: No {MEMBERNAME} warden -->
+  <NoWardenOfIdeo>Tidak ada sipir {MEMBERNAME}</NoWardenOfIdeo>
+  <!-- EN: Remove current role -->
+  <RemoveCurrentRole>Hapus peran saat ini</RemoveCurrentRole>
+  <!-- EN: Enter biosculpter pod for {0} cycle ({1}) -->
+  <EnterBiosculpterPod>Masuk pod bioskulptor untuk siklus {0} ({1})</EnterBiosculpterPod>
+  <!-- EN: Biotuned to someone else. -->
+  <BiosculpterBiotunedToAnother>Terbiotune ke orang lain.</BiosculpterBiotunedToAnother>
+  <!-- EN: Must be {0} years old for age reversal. -->
+  <UnderMinBiosculpterAgeReversalAge>Harus berusia {0} tahun untuk pembalikan usia.</UnderMinBiosculpterAgeReversalAge>
+  <!-- EN: Carry {PAWN_labelShort} to biosculpter ({CYCLE} cycle) -->
+  <CarryToBiosculpterPod>Bawa {PAWN_labelShort} ke bioskulptor (siklus {CYCLE})</CarryToBiosculpterPod>
+  <!-- EN: Cannot carry to biosculpter pod -->
+  <CannotCarryToBiosculpterPod>Tidak dapat membawa ke pod bioskulptor</CannotCarryToBiosculpterPod>
+  <!-- EN: No available biosculpter pod. -->
+  <NoBiosculpterPod>Tidak ada pod bioskulptor yang tersedia.</NoBiosculpterPod>
+  <!-- EN: Nutrition not loaded -->
+  <BiosculpterNutritionNotLoaded>Nutrisi belum dimuat</BiosculpterNutritionNotLoaded>
+  <!-- EN: Occupied -->
+  <BiosculpterOccupied>Terpakai</BiosculpterOccupied>
+  <!-- EN: Cannot enter -->
+  <CannotEnter>Tidak dapat masuk</CannotEnter>
+  <!-- EN: Cannot start {0} cycle -->
+  <BiosculpterCannotStartCycle>Tidak dapat memulai siklus {0}</BiosculpterCannotStartCycle>
+  <!-- EN: Cannot find cycle ingredients ({INGREDIENTS}) -->
+  <BiosculpterMissingIngredients>Tidak dapat menemukan bahan siklus ({INGREDIENTS})</BiosculpterMissingIngredients>
+  <!-- EN: Nobody around can use this -->
+  <BiosculpterNoEligiblePawns>Tidak ada orang di sekitar yang dapat menggunakannya</BiosculpterNoEligiblePawns>
+  <!-- EN: Biotuned to {PAWN_labelShort} and {PAWN_pronoun} isn't around -->
+  <BiosculpterNoEligiblePawnsBiotuned>Terbiotune ke {PAWN_labelShort} dan {PAWN_pronoun} tidak ada di sekitar</BiosculpterNoEligiblePawnsBiotuned>
+  <!-- EN: Auto load nutrition -->
+  <BiosculpterAutoLoadNutritionLabel>Muat nutrisi otomatis</BiosculpterAutoLoadNutritionLabel>
+  <!-- EN: Automatically load the nutrition required to run a cycle -->
+  <BiosculpterAutoLoadNutritionDescription>Secara otomatis memuat nutrisi yang dibutuhkan untuk menjalankan siklus</BiosculpterAutoLoadNutritionDescription>
+  <!-- EN: Auto age reversal for {PAWN_labelShort} -->
+  <BiosculpterAutoAgeReversalLabel>Pembalikan usia otomatis untuk {PAWN_labelShort}</BiosculpterAutoAgeReversalLabel>
+  <!-- EN: Automatically satisfy {PAWN_labelShort}'s desire to run a yearly age reversal treatment in this pod, in accordance with {PAWN_possessive} beliefs. {NEXTTREATMENT} -->
+  <BiosculpterAutoAgeReversalDescription>Secara otomatis memenuhi keinginan {PAWN_labelShort} untuk menjalankan perawatan pembalikan usia tahunan di pod ini, sesuai keyakinan {PAWN_possessive}. {NEXTTREATMENT}</BiosculpterAutoAgeReversalDescription>
+  <!-- EN: If enabled, {PAWN_labelShort} will automatically take {PAWN_possessive} next treatment in {TIME} if the pod is ready. -->
+  <BiosculpterAutoAgeReversalDescriptionFuture>Bila diaktifkan, {PAWN_labelShort} akan otomatis mengambil perawatan {PAWN_possessive} berikutnya dalam {TIME} bila pod siap.</BiosculpterAutoAgeReversalDescriptionFuture>
+  <!-- EN: {PAWN_labelShort} already wants {PAWN_possessive} next treatment and will automatically begin one if this is enabled. -->
+  <BiosculpterAutoAgeReversalDescriptionNow>{PAWN_labelShort} sudah menginginkan perawatan {PAWN_possessive} berikutnya dan akan otomatis memulainya bila ini diaktifkan.</BiosculpterAutoAgeReversalDescriptionNow>
+  <!-- EN: Collecting ingredients for biosculpter cycle -->
+  <BiosculpterJobReportCollectIngredients>Mengumpulkan bahan untuk siklus bioskulptor</BiosculpterJobReportCollectIngredients>
+</LanguageData>

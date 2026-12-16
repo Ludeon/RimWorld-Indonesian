@@ -1,0 +1,752 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <BabyPlay.label>bermain</BabyPlay.label>
+  <!-- EN:
+    <li>r_logentry->[INITIATOR_nameDef] membuat [RECIPIENT_nameDef] [reaction].</li>
+    <li>r_logentry->[INITIATOR_nameDef] [interaction] [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] bermain [babyGame] dengan [RECIPIENT_nameDef].</li>
+    <li>reaction->terkikik</li>
+    <li>reaction->tersenyum</li>
+    <li>reaction->menggeliat gembira</li>
+    <li>reaction->tertawa</li>
+    <li>reaction->berliur dengan riang</li>
+    <li>reaction->bergumam</li>
+    <li>reaction->memekik</li>
+    <li>reaction->bersendawa</li>
+    <li>reaction->menatap takjub</li>
+    <li>interaction->menyenangkan</li>
+    <li>interaction->bermain dengan</li>
+    <li>interaction->menghibur</li>
+    <li>interaction->membuat terhibur</li>
+    <li>interaction->menggelitik</li>
+    <li>interaction->mengelus</li>
+    <li>interaction->mengendus</li>
+    <li>interaction->memeluk</li>
+    <li>interaction->mengayun</li>
+    <li>interaction->menyanyi untuk</li>
+    <li>interaction->bercerita kepada</li>
+    <li>interaction->memperagakan sulap kepada</li>
+    <li>babyGame->petak umpet</li>
+    <li>babyGame->cilukba</li>
+    <li>babyGame->mencari jari</li>
+    <li>babyGame->meniru gerakan</li>
+    <li>babyGame->tunjuk dan ceritakan</li>
+    <li>babyGame->boneka jari</li>
+  -->
+  <BabyPlay.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] membuat [RECIPIENT_nameDef] [reaction].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [interaction] [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] bermain [babyGame] dengan [RECIPIENT_nameDef].</li>
+    <li>reaction-&gt;terkikik</li>
+    <li>reaction-&gt;tersenyum</li>
+    <li>reaction-&gt;menggeliat gembira</li>
+    <li>reaction-&gt;tertawa</li>
+    <li>reaction-&gt;berliur dengan riang</li>
+    <li>reaction-&gt;bergumam</li>
+    <li>reaction-&gt;memekik</li>
+    <li>reaction-&gt;bersendawa</li>
+    <li>reaction-&gt;menatap takjub</li>
+    <li>interaction-&gt;menyenangkan</li>
+    <li>interaction-&gt;bermain dengan</li>
+    <li>interaction-&gt;menghibur</li>
+    <li>interaction-&gt;membuat terhibur</li>
+    <li>interaction-&gt;menggelitik</li>
+    <li>interaction-&gt;mengelus</li>
+    <li>interaction-&gt;mengendus</li>
+    <li>interaction-&gt;memeluk</li>
+    <li>interaction-&gt;mengayun</li>
+    <li>interaction-&gt;menyanyi untuk</li>
+    <li>interaction-&gt;bercerita kepada</li>
+    <li>interaction-&gt;memperagakan sulap kepada</li>
+    <li>babyGame-&gt;petak umpet</li>
+    <li>babyGame-&gt;cilukba</li>
+    <li>babyGame-&gt;mencari jari</li>
+    <li>babyGame-&gt;meniru gerakan</li>
+    <li>babyGame-&gt;tunjuk dan ceritakan</li>
+    <li>babyGame-&gt;boneka jari</li>
+  </BabyPlay.logRulesInitiator.rulesStrings>
+  <LessonAnimals.label>pelajaran tentang hewan</LessonAnimals.label>
+  <!-- EN:
+    <li>r_logentry(p=4)->[INITIATOR_nameDef] [teach_verb] cara [animal_verb] [article_animal] kepada [RECIPIENT_nameDef].</li>
+    <li>article_animal->kungkang raksasa</li>
+    <li>article_animal->laba-laba raksasa</li>
+    <li>article_animal->thrumbo</li>
+    <li>article_animal->tikus bom</li>
+    <li>article_animal->chinchilla</li>
+    <li>article_animal->marmot</li>
+    <li>article_animal->kobra</li>
+    <li>article_animal->emu</li>
+    <li>article_animal->iguana</li>
+    <li>article_animal->rakun</li>
+    <li>article_animal->warg</li>
+    <li>article_animal->yak</li>
+    <li>article_animal->tupai</li>
+    <li>article_animal->muffalo</li>
+    <li>animal_verb->menjinakkan</li>
+    <li>animal_verb->memberi makan</li>
+    <li>animal_verb->menenangkan</li>
+    <li>animal_verb->menakuti</li>
+    <li>animal_verb->mendapatkan kepercayaan</li>
+    <li>subject->psikologi hewan</li>
+    <li>subject->teknik menjinakkan</li>
+    <li>subject->satwa berbahaya</li>
+    <li>subject->reptil</li>
+    <li>subject->scaria</li>
+    <li>subject->kibble</li>
+  -->
+  <LessonAnimals.logRulesInitiator.rulesStrings>
+    <li>r_logentry(p=4)-&gt;[INITIATOR_nameDef] [teach_verb] cara [animal_verb] [article_animal] kepada [RECIPIENT_nameDef].</li>
+    <li>article_animal-&gt;kungkang raksasa</li>
+    <li>article_animal-&gt;laba-laba raksasa</li>
+    <li>article_animal-&gt;thrumbo</li>
+    <li>article_animal-&gt;tikus bom</li>
+    <li>article_animal-&gt;chinchilla</li>
+    <li>article_animal-&gt;marmot</li>
+    <li>article_animal-&gt;kobra</li>
+    <li>article_animal-&gt;emu</li>
+    <li>article_animal-&gt;iguana</li>
+    <li>article_animal-&gt;rakun</li>
+    <li>article_animal-&gt;warg</li>
+    <li>article_animal-&gt;yak</li>
+    <li>article_animal-&gt;tupai</li>
+    <li>article_animal-&gt;muffalo</li>
+    <li>animal_verb-&gt;menjinakkan</li>
+    <li>animal_verb-&gt;memberi makan</li>
+    <li>animal_verb-&gt;menenangkan</li>
+    <li>animal_verb-&gt;menakuti</li>
+    <li>animal_verb-&gt;mendapatkan kepercayaan</li>
+    <li>subject-&gt;psikologi hewan</li>
+    <li>subject-&gt;teknik menjinakkan</li>
+    <li>subject-&gt;satwa berbahaya</li>
+    <li>subject-&gt;reptil</li>
+    <li>subject-&gt;scaria</li>
+    <li>subject-&gt;kibble</li>
+  </LessonAnimals.logRulesInitiator.rulesStrings>
+  <LessonArtistic.label>pelajaran seni</LessonArtistic.label>
+  <!-- EN:
+    <li>article_tool->kuas cat</li>
+    <li>article_tool->pensil arang</li>
+    <li>article_tool->pahat</li>
+    <li>article_tool->kanvas</li>
+    <li>article_tool->segumpal tanah liat</li>
+    <li>action->membuat karya seni dengan</li>
+    <li>action->menggunakan</li>
+    <li>action->mengekspresikan diri dengan</li>
+    <li>action_gerund->membuat karya seni dengan</li>
+    <li>action_gerund->menggunakan</li>
+    <li>action_gerund->mengekspresikan diri dengan</li>
+    <li>subject->bahan pahat</li>
+    <li>subject->seniman terkenal</li>
+    <li>subject->lukisan terkenal</li>
+    <li>subject->galeri dunia gemerlap</li>
+    <li>subject->seni potret</li>
+    <li>subject->seni abstrak</li>
+    <li>subject->mencampur cat</li>
+  -->
+  <LessonArtistic.logRulesInitiator.rulesStrings>
+    <li>article_tool-&gt;kuas cat</li>
+    <li>article_tool-&gt;pensil arang</li>
+    <li>article_tool-&gt;pahat</li>
+    <li>article_tool-&gt;kanvas</li>
+    <li>article_tool-&gt;segumpal tanah liat</li>
+    <li>action-&gt;membuat karya seni dengan</li>
+    <li>action-&gt;menggunakan</li>
+    <li>action-&gt;mengekspresikan diri dengan</li>
+    <li>action_gerund-&gt;membuat karya seni dengan</li>
+    <li>action_gerund-&gt;menggunakan</li>
+    <li>action_gerund-&gt;mengekspresikan diri dengan</li>
+    <li>subject-&gt;bahan pahat</li>
+    <li>subject-&gt;seniman terkenal</li>
+    <li>subject-&gt;lukisan terkenal</li>
+    <li>subject-&gt;galeri dunia gemerlap</li>
+    <li>subject-&gt;seni potret</li>
+    <li>subject-&gt;seni abstrak</li>
+    <li>subject-&gt;mencampur cat</li>
+  </LessonArtistic.logRulesInitiator.rulesStrings>
+  <LessonConstruction.label>pelajaran konstruksi</LessonConstruction.label>
+  <!-- EN:
+    <li>article_tool->palu</li>
+    <li>article_tool->gergaji meja</li>
+    <li>article_tool->penggaris</li>
+    <li>article_tool->tangga</li>
+    <li>article_tool->waterpas</li>
+    <li>action->menggunakan</li>
+    <li>action->bekerja dengan</li>
+    <li>action->memeriksa</li>
+    <li>action_gerund->menggunakan</li>
+    <li>action_gerund->bekerja dengan</li>
+    <li>action_gerund->memeriksa</li>
+    <li>subject->arsitektur</li>
+    <li>subject->teknik konstruksi</li>
+    <li>subject->teknik pembongkaran</li>
+    <li>subject->bahan bangunan</li>
+    <li>subject->perangkat lunak pemodelan</li>
+    <li>subject->cetak biru</li>
+  -->
+  <LessonConstruction.logRulesInitiator.rulesStrings>
+    <li>article_tool-&gt;palu</li>
+    <li>article_tool-&gt;gergaji meja</li>
+    <li>article_tool-&gt;penggaris</li>
+    <li>article_tool-&gt;tangga</li>
+    <li>article_tool-&gt;waterpas</li>
+    <li>action-&gt;menggunakan</li>
+    <li>action-&gt;bekerja dengan</li>
+    <li>action-&gt;memeriksa</li>
+    <li>action_gerund-&gt;menggunakan</li>
+    <li>action_gerund-&gt;bekerja dengan</li>
+    <li>action_gerund-&gt;memeriksa</li>
+    <li>subject-&gt;arsitektur</li>
+    <li>subject-&gt;teknik konstruksi</li>
+    <li>subject-&gt;teknik pembongkaran</li>
+    <li>subject-&gt;bahan bangunan</li>
+    <li>subject-&gt;perangkat lunak pemodelan</li>
+    <li>subject-&gt;cetak biru</li>
+  </LessonConstruction.logRulesInitiator.rulesStrings>
+  <LessonCooking.label>pelajaran memasak</LessonCooking.label>
+  <!-- EN:
+    <li>article_tool->kompor</li>
+    <li>article_tool->spatula</li>
+    <li>article_tool->oven</li>
+    <li>article_tool->panci</li>
+    <li>article_tool->dispenser pasta nutrisi</li>
+    <li>article_tool->meja jagal</li>
+    <li>action->membersihkan</li>
+    <li>action->memasak dengan</li>
+    <li>action_gerund->membersihkan</li>
+    <li>action_gerund->memasak dengan</li>
+    <li>subject->rempah-rempah</li>
+    <li>subject->ransum siap santap</li>
+    <li>subject->jenis-jenis telur</li>
+    <li>subject->berbagai jenis daging</li>
+    <li>subject->cita rasa</li>
+    <li>subject->resep</li>
+    <li>situation->saat berkaravan</li>
+    <li>situation->dengan mata tertutup</li>
+    <li>situation->terburu-buru</li>
+    <li>situation->dengan aman</li>
+  -->
+  <LessonCooking.logRulesInitiator.rulesStrings>
+    <li>article_tool-&gt;kompor</li>
+    <li>article_tool-&gt;spatula</li>
+    <li>article_tool-&gt;oven</li>
+    <li>article_tool-&gt;panci</li>
+    <li>article_tool-&gt;dispenser pasta nutrisi</li>
+    <li>article_tool-&gt;meja jagal</li>
+    <li>action-&gt;membersihkan</li>
+    <li>action-&gt;memasak dengan</li>
+    <li>action_gerund-&gt;membersihkan</li>
+    <li>action_gerund-&gt;memasak dengan</li>
+    <li>subject-&gt;rempah-rempah</li>
+    <li>subject-&gt;ransum siap santap</li>
+    <li>subject-&gt;jenis-jenis telur</li>
+    <li>subject-&gt;berbagai jenis daging</li>
+    <li>subject-&gt;cita rasa</li>
+    <li>subject-&gt;resep</li>
+    <li>situation-&gt;saat berkaravan</li>
+    <li>situation-&gt;dengan mata tertutup</li>
+    <li>situation-&gt;terburu-buru</li>
+    <li>situation-&gt;dengan aman</li>
+  </LessonCooking.logRulesInitiator.rulesStrings>
+  <LessonCrafting.label>pelajaran membuat barang</LessonCrafting.label>
+  <!-- EN:
+    <li>article_tool->obeng</li>
+    <li>article_tool->tang</li>
+    <li>article_tool->papan sirkuit</li>
+    <li>article_tool->meja jahit</li>
+    <li>article_tool->meja pemesinan</li>
+    <li>article_tool->fabrikator</li>
+    <li>action->menggunakan</li>
+    <li>action->bekerja dengan</li>
+    <li>action->memeriksa</li>
+    <li>action_gerund->menggunakan</li>
+    <li>action_gerund->bekerja dengan</li>
+    <li>action_gerund->memeriksa</li>
+    <li>subject->menata perkakas</li>
+    <li>subject->pencapaian merakit barang</li>
+    <li>subject->gawai</li>
+    <li>subject->jenis-jenis kain</li>
+    <li>subject->teknik menenun</li>
+    <li>subject->zirah pelat</li>
+    <li>subject->sabuk perkakas</li>
+    <li>subject->bionik</li>
+    <li>situation->dengan aman</li>
+    <li>situation->tanpa petunjuk</li>
+    <li>situation->dengan cahaya lilin</li>
+    <li>situation(p=0.1)->saat mabuk</li>
+  -->
+  <LessonCrafting.logRulesInitiator.rulesStrings>
+    <li>article_tool-&gt;obeng</li>
+    <li>article_tool-&gt;tang</li>
+    <li>article_tool-&gt;papan sirkuit</li>
+    <li>article_tool-&gt;meja jahit</li>
+    <li>article_tool-&gt;meja pemesinan</li>
+    <li>article_tool-&gt;fabrikator</li>
+    <li>action-&gt;menggunakan</li>
+    <li>action-&gt;bekerja dengan</li>
+    <li>action-&gt;memeriksa</li>
+    <li>action_gerund-&gt;menggunakan</li>
+    <li>action_gerund-&gt;bekerja dengan</li>
+    <li>action_gerund-&gt;memeriksa</li>
+    <li>subject-&gt;menata perkakas</li>
+    <li>subject-&gt;pencapaian merakit barang</li>
+    <li>subject-&gt;gawai</li>
+    <li>subject-&gt;jenis-jenis kain</li>
+    <li>subject-&gt;teknik menenun</li>
+    <li>subject-&gt;zirah pelat</li>
+    <li>subject-&gt;sabuk perkakas</li>
+    <li>subject-&gt;bionik</li>
+    <li>situation-&gt;dengan aman</li>
+    <li>situation-&gt;tanpa petunjuk</li>
+    <li>situation-&gt;dengan cahaya lilin</li>
+    <li>situation(p=0.1)-&gt;saat mabuk</li>
+  </LessonCrafting.logRulesInitiator.rulesStrings>
+  <LessonGeneric.label>pelajaran</LessonGeneric.label>
+  <!-- EN:
+    <li>r_logentry->[INITIATOR_nameDef] mengajari [RECIPIENT_nameDef].</li>
+  -->
+  <LessonGeneric.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] mengajari [RECIPIENT_nameDef].</li>
+  </LessonGeneric.logRulesInitiator.rulesStrings>
+  <LessonIntellectual.label>pelajaran intelektual</LessonIntellectual.label>
+  <!-- EN:
+    <li>subject->genetika</li>
+    <li>subject->cetakan teknologi</li>
+    <li>subject->fungsi penganalisis multiguna</li>
+    <li>subject->filsafat</li>
+    <li>subject->matematika</li>
+    <li>subject->biologi</li>
+    <li>subject->kimia</li>
+    <li>subject->misteri arkotek</li>
+    <li>subject->reaktor kapal antariksa</li>
+    <li>subject->metode ilmiah</li>
+    <li>subject->makalah ilmiah penting</li>
+    <li>subject->propulsi Johnson-Tanaka</li>
+  -->
+  <LessonIntellectual.logRulesInitiator.rulesStrings>
+    <li>subject-&gt;genetika</li>
+    <li>subject-&gt;cetakan teknologi</li>
+    <li>subject-&gt;fungsi penganalisis multiguna</li>
+    <li>subject-&gt;filsafat</li>
+    <li>subject-&gt;matematika</li>
+    <li>subject-&gt;biologi</li>
+    <li>subject-&gt;kimia</li>
+    <li>subject-&gt;misteri arkotek</li>
+    <li>subject-&gt;reaktor kapal antariksa</li>
+    <li>subject-&gt;metode ilmiah</li>
+    <li>subject-&gt;makalah ilmiah penting</li>
+    <li>subject-&gt;propulsi Johnson-Tanaka</li>
+  </LessonIntellectual.logRulesInitiator.rulesStrings>
+  <LessonMedicine.label>pelajaran medis</LessonMedicine.label>
+  <!-- EN:
+    <li>r_logentry(p=5)->[INITIATOR_nameDef] [teach_verb] cara [medical_verb] [hediff] kepada [RECIPIENT_nameDef].</li>
+    <li>article_tool->paket obat</li>
+    <li>article_tool->perban</li>
+    <li>article_tool->alat suntik</li>
+    <li>article_tool->tanaman healroot</li>
+    <li>article_tool->monitor tanda vital</li>
+    <li>article_tool->pisau bedah</li>
+    <li>article_tool->dosis serum penyembuh mek</li>
+    <li>article_tool->penghenti nyeri</li>
+    <li>action->menggunakan</li>
+    <li>action->memeriksa</li>
+    <li>action_gerund->menggunakan</li>
+    <li>action_gerund->memeriksa</li>
+    <li>hediff->kehilangan darah</li>
+    <li>hediff->serangan jantung</li>
+    <li>hediff->sengatan panas</li>
+    <li>hediff->keracunan makanan</li>
+    <li>hediff->karsinoma</li>
+    <li>hediff->cacing usus</li>
+    <li>hediff->parasit otot</li>
+    <li>hediff->abasia paralitik</li>
+    <li>hediff->malaria</li>
+    <li>hediff->flu</li>
+    <li>hediff->sirosis</li>
+    <li>medical_verb->mendiagnosis</li>
+    <li>medical_verb->melakukan triase</li>
+    <li>medical_verb->mengobati</li>
+    <li>subject->dosis anestesi</li>
+    <li>subject->jenis-jenis kanker</li>
+    <li>subject->prosedur bedah</li>
+    <li>subject->sikap terhadap pasien</li>
+    <li>subject->metode sterilisasi</li>
+  -->
+  <LessonMedicine.logRulesInitiator.rulesStrings>
+    <li>r_logentry(p=5)-&gt;[INITIATOR_nameDef] [teach_verb] cara [medical_verb] [hediff] kepada [RECIPIENT_nameDef].</li>
+    <li>article_tool-&gt;paket obat</li>
+    <li>article_tool-&gt;perban</li>
+    <li>article_tool-&gt;alat suntik</li>
+    <li>article_tool-&gt;tanaman healroot</li>
+    <li>article_tool-&gt;monitor tanda vital</li>
+    <li>article_tool-&gt;pisau bedah</li>
+    <li>article_tool-&gt;dosis serum penyembuh mek</li>
+    <li>article_tool-&gt;penghenti nyeri</li>
+    <li>action-&gt;menggunakan</li>
+    <li>action-&gt;memeriksa</li>
+    <li>action_gerund-&gt;menggunakan</li>
+    <li>action_gerund-&gt;memeriksa</li>
+    <li>hediff-&gt;kehilangan darah</li>
+    <li>hediff-&gt;serangan jantung</li>
+    <li>hediff-&gt;sengatan panas</li>
+    <li>hediff-&gt;keracunan makanan</li>
+    <li>hediff-&gt;karsinoma</li>
+    <li>hediff-&gt;cacing usus</li>
+    <li>hediff-&gt;parasit otot</li>
+    <li>hediff-&gt;abasia paralitik</li>
+    <li>hediff-&gt;malaria</li>
+    <li>hediff-&gt;flu</li>
+    <li>hediff-&gt;sirosis</li>
+    <li>medical_verb-&gt;mendiagnosis</li>
+    <li>medical_verb-&gt;melakukan triase</li>
+    <li>medical_verb-&gt;mengobati</li>
+    <li>subject-&gt;dosis anestesi</li>
+    <li>subject-&gt;jenis-jenis kanker</li>
+    <li>subject-&gt;prosedur bedah</li>
+    <li>subject-&gt;sikap terhadap pasien</li>
+    <li>subject-&gt;metode sterilisasi</li>
+  </LessonMedicine.logRulesInitiator.rulesStrings>
+  <LessonMelee.label>pelajaran pertarungan jarak dekat</LessonMelee.label>
+  <!-- EN:
+    <li>article_tool->kapak</li>
+    <li>article_tool->pentungan</li>
+    <li>article_tool->pedang</li>
+    <li>article_tool->bilah siku</li>
+    <li>article_tool->cakar tangan</li>
+    <li>article_tool->pedang panjang</li>
+    <li>article_tool->pedang mono</li>
+    <li>article_tool->pedang plasma</li>
+    <li>article_tool->tombak</li>
+    <li>article_tool->gada</li>
+    <li>article_tool->godam perang</li>
+    <li>article_tool->kepalan tangan</li>
+    <li>action->menangkis</li>
+    <li>action->bertarung dengan</li>
+    <li>action->membalas serangan</li>
+    <li>action->merawat</li>
+    <li>action->menggunakan</li>
+    <li>action->mengayunkan</li>
+    <li>action_gerund->menangkis</li>
+    <li>action_gerund->bertarung dengan</li>
+    <li>action_gerund->membalas serangan</li>
+    <li>action_gerund->merawat</li>
+    <li>action_gerund->menggunakan</li>
+    <li>action_gerund->mengayunkan</li>
+  -->
+  <LessonMelee.logRulesInitiator.rulesStrings>
+    <li>article_tool-&gt;kapak</li>
+    <li>article_tool-&gt;pentungan</li>
+    <li>article_tool-&gt;pedang</li>
+    <li>article_tool-&gt;bilah siku</li>
+    <li>article_tool-&gt;cakar tangan</li>
+    <li>article_tool-&gt;pedang panjang</li>
+    <li>article_tool-&gt;pedang mono</li>
+    <li>article_tool-&gt;pedang plasma</li>
+    <li>article_tool-&gt;tombak</li>
+    <li>article_tool-&gt;gada</li>
+    <li>article_tool-&gt;godam perang</li>
+    <li>article_tool-&gt;kepalan tangan</li>
+    <li>action-&gt;menangkis</li>
+    <li>action-&gt;bertarung dengan</li>
+    <li>action-&gt;membalas serangan</li>
+    <li>action-&gt;merawat</li>
+    <li>action-&gt;menggunakan</li>
+    <li>action-&gt;mengayunkan</li>
+    <li>action_gerund-&gt;menangkis</li>
+    <li>action_gerund-&gt;bertarung dengan</li>
+    <li>action_gerund-&gt;membalas serangan</li>
+    <li>action_gerund-&gt;merawat</li>
+    <li>action_gerund-&gt;menggunakan</li>
+    <li>action_gerund-&gt;mengayunkan</li>
+  </LessonMelee.logRulesInitiator.rulesStrings>
+  <LessonMining.label>pelajaran menambang</LessonMining.label>
+  <!-- EN:
+    <li>article_tool->beliung</li>
+    <li>article_tool->bor dalam</li>
+    <li>article_tool->sekop</li>
+    <li>article_tool->pemindai mineral jarak jauh</li>
+    <li>article_tool->pemindai penembus tanah</li>
+    <li>action->menggunakan</li>
+    <li>action->menambang dengan</li>
+    <li>action->bekerja dengan</li>
+    <li>action->memeriksa</li>
+    <li>action_gerund->menggunakan</li>
+    <li>action_gerund->menambang dengan</li>
+    <li>action_gerund->bekerja dengan</li>
+    <li>action_gerund->memeriksa</li>
+    <li>subject->urat mineral</li>
+    <li>subject->batu permata berharga</li>
+    <li>subject->geologi</li>
+    <li>subject->penggalian terowongan</li>
+    <li>subject->analisis sedimen</li>
+    <li>subject->serangga penghuni gua</li>
+    <li>situation(p=2)->di bawah tanah</li>
+  -->
+  <LessonMining.logRulesInitiator.rulesStrings>
+    <li>article_tool-&gt;beliung</li>
+    <li>article_tool-&gt;bor dalam</li>
+    <li>article_tool-&gt;sekop</li>
+    <li>article_tool-&gt;pemindai mineral jarak jauh</li>
+    <li>article_tool-&gt;pemindai penembus tanah</li>
+    <li>action-&gt;menggunakan</li>
+    <li>action-&gt;menambang dengan</li>
+    <li>action-&gt;bekerja dengan</li>
+    <li>action-&gt;memeriksa</li>
+    <li>action_gerund-&gt;menggunakan</li>
+    <li>action_gerund-&gt;menambang dengan</li>
+    <li>action_gerund-&gt;bekerja dengan</li>
+    <li>action_gerund-&gt;memeriksa</li>
+    <li>subject-&gt;urat mineral</li>
+    <li>subject-&gt;batu permata berharga</li>
+    <li>subject-&gt;geologi</li>
+    <li>subject-&gt;penggalian terowongan</li>
+    <li>subject-&gt;analisis sedimen</li>
+    <li>subject-&gt;serangga penghuni gua</li>
+    <li>situation(p=2)-&gt;di bawah tanah</li>
+  </LessonMining.logRulesInitiator.rulesStrings>
+  <LessonPlants.label>pelajaran berkebun</LessonPlants.label>
+  <!-- EN:
+    <li>article_tool->lampu matahari</li>
+    <li>article_tool->bak hidroponik</li>
+    <li>article_tool->alat penyiram</li>
+    <li>article_tool->sekop</li>
+    <li>article_tool->gunting pangkas</li>
+    <li>action->berkebun dengan</li>
+    <li>action->menggunakan</li>
+    <li>action->memeriksa</li>
+    <li>action_gerund->menggunakan</li>
+    <li>action_gerund->berkebun dengan</li>
+    <li>action_gerund->memeriksa</li>
+    <li>subject->jenis-jenis tanah</li>
+    <li>subject->pestisida</li>
+    <li>subject->teknik irigasi</li>
+    <li>subject->jenis-jenis kaktus</li>
+    <li>subject->pohon anima</li>
+    <li>subject->pohon gauranlen</li>
+  -->
+  <LessonPlants.logRulesInitiator.rulesStrings>
+    <li>article_tool-&gt;lampu matahari</li>
+    <li>article_tool-&gt;bak hidroponik</li>
+    <li>article_tool-&gt;alat penyiram</li>
+    <li>article_tool-&gt;sekop</li>
+    <li>article_tool-&gt;gunting pangkas</li>
+    <li>action-&gt;berkebun dengan</li>
+    <li>action-&gt;menggunakan</li>
+    <li>action-&gt;memeriksa</li>
+    <li>action_gerund-&gt;menggunakan</li>
+    <li>action_gerund-&gt;berkebun dengan</li>
+    <li>action_gerund-&gt;memeriksa</li>
+    <li>subject-&gt;jenis-jenis tanah</li>
+    <li>subject-&gt;pestisida</li>
+    <li>subject-&gt;teknik irigasi</li>
+    <li>subject-&gt;jenis-jenis kaktus</li>
+    <li>subject-&gt;pohon anima</li>
+    <li>subject-&gt;pohon gauranlen</li>
+  </LessonPlants.logRulesInitiator.rulesStrings>
+  <LessonShooting.label>pelajaran menembak</LessonShooting.label>
+  <!-- EN:
+    <li>article_tool->senapan laras panjang</li>
+    <li>article_tool->pistol</li>
+    <li>article_tool->senapan gentel</li>
+    <li>article_tool->peluncur roket</li>
+    <li>article_tool->senapan mesin ringan</li>
+    <li>article_tool->senapan mesin berat</li>
+    <li>article_tool->busur pendek</li>
+    <li>article_tool->busur lengkung</li>
+    <li>article_tool->busur besar</li>
+    <li>action->membidik</li>
+    <li>action->menembak</li>
+    <li>action->merawat</li>
+    <li>action->mengisi ulang</li>
+    <li>action_gerund->membidik</li>
+    <li>action_gerund->menembak</li>
+    <li>action_gerund->merawat</li>
+    <li>action_gerund->mengisi ulang</li>
+  -->
+  <LessonShooting.logRulesInitiator.rulesStrings>
+    <li>article_tool-&gt;senapan laras panjang</li>
+    <li>article_tool-&gt;pistol</li>
+    <li>article_tool-&gt;senapan gentel</li>
+    <li>article_tool-&gt;peluncur roket</li>
+    <li>article_tool-&gt;senapan mesin ringan</li>
+    <li>article_tool-&gt;senapan mesin berat</li>
+    <li>article_tool-&gt;busur pendek</li>
+    <li>article_tool-&gt;busur lengkung</li>
+    <li>article_tool-&gt;busur besar</li>
+    <li>action-&gt;membidik</li>
+    <li>action-&gt;menembak</li>
+    <li>action-&gt;merawat</li>
+    <li>action-&gt;mengisi ulang</li>
+    <li>action_gerund-&gt;membidik</li>
+    <li>action_gerund-&gt;menembak</li>
+    <li>action_gerund-&gt;merawat</li>
+    <li>action_gerund-&gt;mengisi ulang</li>
+  </LessonShooting.logRulesInitiator.rulesStrings>
+  <LessonSocial.label>pelajaran sosial</LessonSocial.label>
+  <!-- EN:
+    <li>subject->berbicara di depan umum</li>
+    <li>subject->hubungan antar faksi</li>
+    <li>subject->merekrut tahanan</li>
+    <li>subject->teknik tawar-menawar</li>
+    <li>subject->menjaga hubungan</li>
+    <li>subject->tata krama konsol komunikasi</li>
+    <li>subject->meningkatkan semangat</li>
+    <li>subject->kata-kata nakal</li>
+    <li>subject->bahasa isyarat</li>
+  -->
+  <LessonSocial.logRulesInitiator.rulesStrings>
+    <li>subject-&gt;berbicara di depan umum</li>
+    <li>subject-&gt;hubungan antar faksi</li>
+    <li>subject-&gt;merekrut tahanan</li>
+    <li>subject-&gt;teknik tawar-menawar</li>
+    <li>subject-&gt;menjaga hubungan</li>
+    <li>subject-&gt;tata krama konsol komunikasi</li>
+    <li>subject-&gt;meningkatkan semangat</li>
+    <li>subject-&gt;kata-kata nakal</li>
+    <li>subject-&gt;bahasa isyarat</li>
+  </LessonSocial.logRulesInitiator.rulesStrings>
+  <SanguophageChat.label>obrolan sanguofag</SanguophageChat.label>
+  <!-- EN:
+    <li>r_logentry->[INITIATOR_nameDef] dan [RECIPIENT_nameDef] [talkedabout] [subject].</li>
+    <li>r_logentry->[INITIATOR_nameDef] [talkedabout] [subject] dengan [RECIPIENT_nameDef].</li>
+    <li>talkedabout->membicarakan</li>
+    <li>talkedabout->berbicara tentang</li>
+    <li>talkedabout->berbisik tentang</li>
+    <li>talkedabout(p=0.5)->membicarakan dengan [adverb]</li>
+    <li>talkedabout(p=0.5)->berbicara [adverb] tentang</li>
+    <li>talkedabout(p=0.5)->berbisik [adverb] tentang</li>
+    <li>talkedabout->bertukar kata tentang</li>
+    <li>talkedabout->bertukar pikiran tentang</li>
+    <li>talkedabout->bertukar gagasan tentang</li>
+    <li>talkedabout->mengungkapkan ketertarikan yang sama pada</li>
+    <li>talkedabout->berdebat tentang</li>
+    <li>talkedabout->bertengkar tentang</li>
+    <li>talkedabout->berbagi kisah tentang</li>
+    <li>adverb->dengan ramah</li>
+    <li>adverb->dengan tenang</li>
+    <li>adverb->dengan lembut</li>
+    <li>adverb->dengan jijik</li>
+    <li>adverb->dengan getir</li>
+    <li>adverb->dengan letih</li>
+    <li>adverb->dengan penuh renungan</li>
+    <li>adverb->dengan sungguh-sungguh</li>
+    <li>adverb->dengan muram</li>
+    <li>adverb->dengan khidmat</li>
+    <li>subject(p=20)->rencana [planType]</li>
+    <li>subject(p=0.1)->[TalkTopicHeavy]</li>
+    <li>subject->hemogen</li>
+    <li>subject->kualitas darah</li>
+    <li>subject->kanibalisme</li>
+    <li>subject->tak bisa mati</li>
+    <li>subject->entropi</li>
+    <li>subject->keabadian</li>
+    <li>subject->perjalanan waktu</li>
+    <li>subject->hidup dan mati</li>
+    <li>subject->deathrest</li>
+    <li>subject->mengakali kematian</li>
+    <li>subject->budak darah</li>
+    <li>subject->umat manusia</li>
+    <li>subject->api</li>
+    <li>subject->terbakar</li>
+    <li>subject->rasa sakit</li>
+    <li>subject->penderitaan</li>
+    <li>subject->pemenggalan</li>
+    <li>subject->menguliti musuh</li>
+    <li>subject->penyiksaan</li>
+    <li>subject->arkite</li>
+    <li>subject->genetika</li>
+    <li>subject->gen</li>
+    <li>subject->xenotipe</li>
+    <li>subject->sanguofag</li>
+    <li>subject->husar</li>
+    <li>subject->imp</li>
+    <li>subject->tikus tanah</li>
+    <li>subject->jin</li>
+    <li>subject->Neanderthal</li>
+    <li>subject->manusia babi</li>
+    <li>subject->manusia limbah</li>
+    <li>subject->sejarah lampau</li>
+    <li>subject->sejarah masa depan</li>
+    <li>planType->dominasi</li>
+    <li>planType->pelarian</li>
+    <li>planType->berbaur</li>
+    <li>planType->memanfaatkan pengaruh</li>
+    <li>planType->mengumpulkan hemogen</li>
+    <li>planType->menguasai teknologi</li>
+    <li>planType->menyebar ke dunia lain</li>
+    <li>planType->memengaruhi manusia</li>
+    <li>planType->menghancurkan pemburu sanguofag</li>
+    <li>planType->menikmati hidup abadi</li>
+  -->
+  <SanguophageChat.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] dan [RECIPIENT_nameDef] [talkedabout] [subject].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [talkedabout] [subject] dengan [RECIPIENT_nameDef].</li>
+    <li>talkedabout-&gt;membicarakan</li>
+    <li>talkedabout-&gt;berbicara tentang</li>
+    <li>talkedabout-&gt;berbisik tentang</li>
+    <li>talkedabout(p=0.5)-&gt;membicarakan dengan [adverb]</li>
+    <li>talkedabout(p=0.5)-&gt;berbicara [adverb] tentang</li>
+    <li>talkedabout(p=0.5)-&gt;berbisik [adverb] tentang</li>
+    <li>talkedabout-&gt;bertukar kata tentang</li>
+    <li>talkedabout-&gt;bertukar pikiran tentang</li>
+    <li>talkedabout-&gt;bertukar gagasan tentang</li>
+    <li>talkedabout-&gt;mengungkapkan ketertarikan yang sama pada</li>
+    <li>talkedabout-&gt;berdebat tentang</li>
+    <li>talkedabout-&gt;bertengkar tentang</li>
+    <li>talkedabout-&gt;berbagi kisah tentang</li>
+    <li>adverb-&gt;dengan ramah</li>
+    <li>adverb-&gt;dengan tenang</li>
+    <li>adverb-&gt;dengan lembut</li>
+    <li>adverb-&gt;dengan jijik</li>
+    <li>adverb-&gt;dengan getir</li>
+    <li>adverb-&gt;dengan letih</li>
+    <li>adverb-&gt;dengan penuh renungan</li>
+    <li>adverb-&gt;dengan sungguh-sungguh</li>
+    <li>adverb-&gt;dengan muram</li>
+    <li>adverb-&gt;dengan khidmat</li>
+    <li>subject(p=20)-&gt;rencana [planType]</li>
+    <li>subject(p=0.1)-&gt;[TalkTopicHeavy]</li>
+    <li>subject-&gt;hemogen</li>
+    <li>subject-&gt;kualitas darah</li>
+    <li>subject-&gt;kanibalisme</li>
+    <li>subject-&gt;tak bisa mati</li>
+    <li>subject-&gt;entropi</li>
+    <li>subject-&gt;keabadian</li>
+    <li>subject-&gt;perjalanan waktu</li>
+    <li>subject-&gt;hidup dan mati</li>
+    <li>subject-&gt;deathrest</li>
+    <li>subject-&gt;mengakali kematian</li>
+    <li>subject-&gt;budak darah</li>
+    <li>subject-&gt;umat manusia</li>
+    <li>subject-&gt;api</li>
+    <li>subject-&gt;terbakar</li>
+    <li>subject-&gt;rasa sakit</li>
+    <li>subject-&gt;penderitaan</li>
+    <li>subject-&gt;pemenggalan</li>
+    <li>subject-&gt;menguliti musuh</li>
+    <li>subject-&gt;penyiksaan</li>
+    <li>subject-&gt;arkite</li>
+    <li>subject-&gt;genetika</li>
+    <li>subject-&gt;gen</li>
+    <li>subject-&gt;xenotipe</li>
+    <li>subject-&gt;sanguofag</li>
+    <li>subject-&gt;husar</li>
+    <li>subject-&gt;imp</li>
+    <li>subject-&gt;tikus tanah</li>
+    <li>subject-&gt;jin</li>
+    <li>subject-&gt;Neanderthal</li>
+    <li>subject-&gt;manusia babi</li>
+    <li>subject-&gt;manusia limbah</li>
+    <li>subject-&gt;sejarah lampau</li>
+    <li>subject-&gt;sejarah masa depan</li>
+    <li>planType-&gt;dominasi</li>
+    <li>planType-&gt;pelarian</li>
+    <li>planType-&gt;berbaur</li>
+    <li>planType-&gt;memanfaatkan pengaruh</li>
+    <li>planType-&gt;mengumpulkan hemogen</li>
+    <li>planType-&gt;menguasai teknologi</li>
+    <li>planType-&gt;menyebar ke dunia lain</li>
+    <li>planType-&gt;memengaruhi manusia</li>
+    <li>planType-&gt;menghancurkan pemburu sanguofag</li>
+    <li>planType-&gt;menikmati hidup abadi</li>
+  </SanguophageChat.logRulesInitiator.rulesStrings>
+</LanguageData>

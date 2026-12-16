@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>r_art_name-&gt;[AdjectiveAny] Cube</li>
+    <li>r_art_name-&gt;[adjectiveCube] Cube</li>
+    <li>r_art_name-&gt;Cube of [ConceptAny]</li>
+    <li>adjectiveCube-&gt;saggy</li>
+    <li>adjectiveCube-&gt;misshapen</li>
+    <li>adjectiveCube-&gt;lumpy</li>
+    <li>adjectiveCube-&gt;ugly</li>
+    <li>adjectiveCube-&gt;lumpen</li>
+    <li>adjectiveCube-&gt;multi</li>
+    <li>adjectiveCube-&gt;lovely</li>
+    <li>adjectiveCube-&gt;perfect</li>
+    <li>adjectiveCube-&gt;edged</li>
+    <li>adjectiveCube-&gt;universal</li>
+    <li>adjectiveCube-&gt;sane</li>
+    <li>adjectiveCube-&gt;thoughtful</li>
+    <li>adjectiveCube-&gt;heavenly</li>
+    <li>adjectiveCube-&gt;twisted</li>
+    <li>adjectiveCube-&gt;wobbly</li>
+    <li>adjectiveCube-&gt;deflated</li>
+    <li>adjectiveCube-&gt;wonky</li>
+    <li>adjectiveCube-&gt;distorted</li>
+    <li>adjectiveCube-&gt;asymmetrical</li>
+    <li>adjectiveCube-&gt;unhinged</li>
+    <li>adjectiveCube-&gt;bizarre</li>
+    <li>adjectiveCube-&gt;melted</li>
+    <li>adjectiveCube-&gt;erratic</li>
+    <li>adjectiveCube-&gt;dreamlike</li>
+    <li>adjectiveCube-&gt;chaotic</li>
+    <li>adjectiveCube-&gt;non-cubic</li>
+    <li>adjectiveCube-&gt;phantasmagoric</li>
+    <li>adjectiveCube-&gt;warped</li>
+    <li>adjectiveCube-&gt;mystical</li>
+    <li>adjectiveCube-&gt;absurd</li>
+    <li>adjectiveCube-&gt;blurry</li>
+  -->
+  <NamerArtCubeSculpture.rulePack.rulesStrings>
+    <li>r_art_name-&gt;[AdjectiveAny] Kubus</li>
+    <li>r_art_name-&gt;[adjectiveCube] Kubus</li>
+    <li>r_art_name-&gt;Kubus [ConceptAny]</li>
+    <li>adjectiveCube-&gt;kendur</li>
+    <li>adjectiveCube-&gt;cacat bentuk</li>
+    <li>adjectiveCube-&gt;bergelombang</li>
+    <li>adjectiveCube-&gt;jelek</li>
+    <li>adjectiveCube-&gt;kasar</li>
+    <li>adjectiveCube-&gt;berlipat</li>
+    <li>adjectiveCube-&gt;menawan</li>
+    <li>adjectiveCube-&gt;sempurna</li>
+    <li>adjectiveCube-&gt;bersudut</li>
+    <li>adjectiveCube-&gt;universal</li>
+    <li>adjectiveCube-&gt;waras</li>
+    <li>adjectiveCube-&gt;penuh pikir</li>
+    <li>adjectiveCube-&gt;surgawi</li>
+    <li>adjectiveCube-&gt;bengkok</li>
+    <li>adjectiveCube-&gt;goyang</li>
+    <li>adjectiveCube-&gt;kempis</li>
+    <li>adjectiveCube-&gt;tidak simetris</li>
+    <li>adjectiveCube-&gt;terdistorsi</li>
+    <li>adjectiveCube-&gt;tidak simetris</li>
+    <li>adjectiveCube-&gt;lepas kendali</li>
+    <li>adjectiveCube-&gt;aneh</li>
+    <li>adjectiveCube-&gt;meleleh</li>
+    <li>adjectiveCube-&gt;tak menentu</li>
+    <li>adjectiveCube-&gt;seperti mimpi</li>
+    <li>adjectiveCube-&gt;kacau</li>
+    <li>adjectiveCube-&gt;non-kubus</li>
+    <li>adjectiveCube-&gt;fantasmagoris</li>
+    <li>adjectiveCube-&gt;terpelintir</li>
+    <li>adjectiveCube-&gt;mistis</li>
+    <li>adjectiveCube-&gt;absurd</li>
+    <li>adjectiveCube-&gt;kabur</li>
+  </NamerArtCubeSculpture.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_art_name-&gt;[AdjectiveAngsty] Sculpture</li>
+    <li>r_art_name-&gt;[adjectiveUnsettling] Sculpture</li>
+    <li>adjectiveUnsettling-&gt;unsettling</li>
+    <li>adjectiveUnsettling-&gt;disturbing</li>
+    <li>adjectiveUnsettling-&gt;eerie</li>
+    <li>adjectiveUnsettling-&gt;creepy</li>
+    <li>adjectiveUnsettling-&gt;haunting</li>
+    <li>adjectiveUnsettling-&gt;spine-chilling</li>
+    <li>adjectiveUnsettling-&gt;sinister</li>
+    <li>adjectiveUnsettling-&gt;macabre</li>
+    <li>adjectiveUnsettling-&gt;unnerving</li>
+    <li>adjectiveUnsettling-&gt;terrifying</li>
+    <li>adjectiveUnsettling-&gt;ghastly</li>
+    <li>adjectiveUnsettling-&gt;horrifying</li>
+    <li>adjectiveUnsettling-&gt;frightening</li>
+    <li>adjectiveUnsettling-&gt;shocking</li>
+    <li>adjectiveUnsettling-&gt;bizarre</li>
+    <li>adjectiveUnsettling-&gt;abnormal</li>
+    <li>adjectiveUnsettling-&gt;weird</li>
+    <li>adjectiveUnsettling-&gt;uncanny</li>
+    <li>adjectiveUnsettling-&gt;strange</li>
+    <li>adjectiveUnsettling-&gt;otherworldly</li>
+  -->
+  <NamerArtVoidSculpture.rulePack.rulesStrings>
+    <li>r_art_name-&gt;[AdjectiveAngsty] Patung</li>
+    <li>r_art_name-&gt;[adjectiveUnsettling] Patung</li>
+    <li>adjectiveUnsettling-&gt;mengganggu</li>
+    <li>adjectiveUnsettling-&gt;mengganggu</li>
+    <li>adjectiveUnsettling-&gt;menyeramkan</li>
+    <li>adjectiveUnsettling-&gt;menyeramkan</li>
+    <li>adjectiveUnsettling-&gt;menghantui</li>
+    <li>adjectiveUnsettling-&gt;menegangkan</li>
+    <li>adjectiveUnsettling-&gt;jahat</li>
+    <li>adjectiveUnsettling-&gt;makabres</li>
+    <li>adjectiveUnsettling-&gt;menggelisahkan</li>
+    <li>adjectiveUnsettling-&gt;mengerikan</li>
+    <li>adjectiveUnsettling-&gt;mengerikan</li>
+    <li>adjectiveUnsettling-&gt;mengerikan</li>
+    <li>adjectiveUnsettling-&gt;menakutkan</li>
+    <li>adjectiveUnsettling-&gt;mengejutkan</li>
+    <li>adjectiveUnsettling-&gt;aneh</li>
+    <li>adjectiveUnsettling-&gt;tidak normal</li>
+    <li>adjectiveUnsettling-&gt;aneh</li>
+    <li>adjectiveUnsettling-&gt;ganjil</li>
+    <li>adjectiveUnsettling-&gt;aneh</li>
+    <li>adjectiveUnsettling-&gt;dunia lain</li>
+  </NamerArtVoidSculpture.rulePack.rulesStrings>
+</LanguageData>

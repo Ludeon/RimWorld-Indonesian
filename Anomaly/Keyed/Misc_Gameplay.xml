@@ -1,0 +1,725 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Regenerating to rise again. -->
+  <ShamblerRegenerating>Beregenerasi untuk bangkit lagi.</ShamblerRegenerating>
+  <!-- EN: Rising. -->
+  <ShamblerRising>Bangkit.</ShamblerRising>
+  <!-- EN: Standing listlessly. -->
+  <ShamblerStanding>Berdiri lesu.</ShamblerStanding>
+  <!-- EN: Shuffling listlessly. -->
+  <ShamblerShuffling>Bergerak goyah lesu.</ShamblerShuffling>
+  <!-- EN: Be careful, the group contains a shambler gorehulk. -->
+  <LetterText_ShamblerGorehulk>Hati-hati, kelompok itu berisi gorehulk shambler.</LetterText_ShamblerGorehulk>
+  <!-- EN: Be careful, the group contains several shambler gorehulks. -->
+  <LetterText_ShamblerGorehulkPlural>Hati-hati, kelompok itu berisi beberapa gorehulk shambler.</LetterText_ShamblerGorehulkPlural>
+  <!-- EN: Be careful, the group contains a shambler chimera. -->
+  <LetterText_ShamblerChimera>Hati-hati, kelompok itu berisi chimera shambler.</LetterText_ShamblerChimera>
+  <!-- EN: Be careful, the group contains several shambler chimeras. -->
+  <LetterText_ShamblerChimeraPlural>Hati-hati, kelompok itu berisi beberapa chimera shambler.</LetterText_ShamblerChimeraPlural>
+  <!-- EN: Non-humans cannot participate in rituals. -->
+  <MessageRitualCannotBeMutant>Non-manusia tidak dapat berpartisipasi dalam ritual.</MessageRitualCannotBeMutant>
+  <!-- EN: Revenant attack -->
+  <LetterLabelRevenantRevealed>Serangan revenant</LetterLabelRevenantRevealed>
+  <!-- EN: A revenant has revealed itself! -->
+  <LetterRevenantRevealed>Revenant telah menunjukkan dirinya!</LetterRevenantRevealed>
+  <!-- EN: A revenant has revealed itself and is hunting one of your colonists! -->
+  <LetterRevenantRevealedFirst>Revenant telah menunjukkan dirinya dan memburu salah satu kolonista Anda!</LetterRevenantRevealedFirst>
+  <!-- EN: Revenant smear discovered -->
+  <LetterLabelRevenantSmearDiscovered>Noda revenant ditemukan</LetterLabelRevenantSmearDiscovered>
+  <!-- EN: {0} has noticed a black slick on the ground. It looks unnatural and gives off a foul, acrid smell. It is still fresh and wet. An eldritch entity passed by recently. -->
+  <LetterRevenantSmearDiscovered>{0} telah memperhatikan noda hitam licin di tanah. Ia tampak tak alami dan mengeluarkan bau busuk yang menyengat. Ia masih segar dan basah. Entitas eldritch baru saja lewat.</LetterRevenantSmearDiscovered>
+  <!-- EN: Revenant killed -->
+  <LetterLabelRevenantKilled>Revenant dibunuh</LetterLabelRevenantKilled>
+  <!-- EN: The revenant is dead! Those who were hypnotized will recover.\n\nIts body has dissipated, leaving behind its spine. You can gather and study the spine, or destroy it. -->
+  <LetterRevenantKilled>Revenant telah mati! Mereka yang terhipnosis akan pulih.\n\nTubuhnya telah menghilang, meninggalkan tulangnya. Anda dapat mengumpulkan dan mempelajari tulang itu, atau menghancurkannya.</LetterRevenantKilled>
+  <!-- EN: {PAWN_nameDef} hypnotized -->
+  <LetterLabelPawnHypnotized>{PAWN_nameDef} terhipnosis</LetterLabelPawnHypnotized>
+  <!-- EN: {PAWN_nameDef} has been hypnotized by a revenant and is now rambling incoherently about nightmarish images and ideas.\n\nKilling the revenant will end the hypnosis.\n\nThe revenant uses psychic powers to twist the perceptions of those around it, making itself invisible. However, it can still be hunted by following the black smears that it leaves. The revenant will be revealed if hit by explosive weapons, firefoam, EMPs, fire, or disruptor flares.\n\nIf not killed, the revenant will continue to hypnotize new victims. -->
+  <LetterPawnHypnotized>{PAWN_nameDef} telah dihipnosis revenant dan kini mengoceh tak koheren tentang citra dan ide mimpi buruk.\n\nMembunuh revenant akan mengakhiri hipnosis.\n\nRevenant menggunakan kekuatan psikis untuk memelintir persepsi orang-orang di sekitarnya, membuat dirinya tak terlihat. Namun, ia masih dapat diburu dengan mengikuti noda hitam yang ditinggalkannya. Revenant akan terungkap bila terkena senjata peledak, busa api, EMP, api, atau flare pengganggu.\n\nBila tidak dibunuh, revenant akan terus menghipnosis korban baru.</LetterPawnHypnotized>
+  <!-- EN: Revenant flesh chunk -->
+  <LetterRevenantFleshChunkLabel>Potongan daging revenant</LetterRevenantFleshChunkLabel>
+  <!-- EN: The wounded revenant left behind a piece of itself. You can analyze this flesh chunk to learn how to track the revenant. -->
+  <LetterRevenantFleshChunkText>Revenant yang terluka meninggalkan sepotong dirinya. Anda dapat menganalisis potongan daging ini untuk mempelajari cara melacak revenant.</LetterRevenantFleshChunkText>
+  <!-- EN: Revenant seen -->
+  <LetterRevenantSeenLabel>Revenant terlihat</LetterRevenantSeenLabel>
+  <!-- EN: {PAWN_nameDef} has seen a hiding revenant! -->
+  <LetterRevenantSeen>{PAWN_nameDef} telah melihat revenant yang bersembunyi!</LetterRevenantSeen>
+  <!-- EN: In trance. -->
+  <InTrance>Dalam trans.</InTrance>
+  <!-- EN: Revenant emergence -->
+  <LetterLabelRevenantEmergence>Kemunculan revenant</LetterLabelRevenantEmergence>
+  <!-- EN: The revenant has reemerged from the safety of its spine! Destroy it before it escapes.\n\nIn the process, the revenant has mutated and adopted a new biosignature. -->
+  <LetterRevenantEmergence>Revenant telah muncul kembali dari keamanan tulangnya! Hancurkan sebelum ia kabur.\n\nDalam prosesnya, revenant telah bermutasi dan mengadopsi biosignature baru.</LetterRevenantEmergence>
+  <!-- EN: Sightstealer revealed -->
+  <LetterLabelSightstealerRevealed>Sightstealer terungkap</LetterLabelSightstealerRevealed>
+  <!-- EN: A twisted creature has appeared out of thin air! -->
+  <LetterSightstealerRevealed>Makhluk bengkok telah muncul dari udara kosong!</LetterSightstealerRevealed>
+  <!-- EN: A sightstealer has appeared! -->
+  <MessageSightstealerRevealed>Sightstealer telah muncul!</MessageSightstealerRevealed>
+  <!-- EN: Sightstealer shrieks -->
+  <LetterLabelSightstealerHowl>Jeritan sightstealer</LetterLabelSightstealerHowl>
+  <!-- EN: Your colonists hear sightstealers shrieking in the distance.\n\nIt's hard to tell where they are or how many. They might arrive immediately or days from now. -->
+  <LetterSightstealerHowl>Kolonista Anda mendengar sightstealer menjerit di kejauhan.\n\nSulit mengatakan di mana mereka atau berapa jumlahnya. Mereka mungkin tiba segera atau beberapa hari lagi.</LetterSightstealerHowl>
+  <!-- EN: Sightstealer howling -->
+  <LetterLabelSightstealerHowlBig>Lolongan sightstealer</LetterLabelSightstealerHowlBig>
+  <!-- EN: Your colonists hear a huge number of distant sightstealers screaming in their twisted rage. They are coming.\n\nThey might arrive immediately, or days from now. -->
+  <LetterSightstealerHowlBig>Kolonista Anda mendengar sejumlah besar sightstealer jauh menjerit dalam amarah bengkok mereka. Mereka datang.\n\nMereka mungkin tiba segera, atau beberapa hari lagi.</LetterSightstealerHowlBig>
+  <!-- EN: Death pall clearing -->
+  <LetterLabelDeathPallEnded>Death pall menghilang</LetterLabelDeathPallEnded>
+  <!-- EN: The pall of death is lifting. The corpses reanimated by it will soon return to their natural state. -->
+  <LetterDeathPallEnded>Pall kematian terangkat. Mayat yang dihidupkan kembali olehnya akan segera kembali ke keadaan alaminya.</LetterDeathPallEnded>
+  <!-- EN: Pit gate closing -->
+  <LetterLabelGateClosing>Gerbang lubang menutup</LetterLabelGateClosing>
+  <!-- EN: The pit gate is closing! Its entrance is about to crumble.\n\nThe pit gate entrance was unstable from the start and is finally sealing itself. -->
+  <LetterGateClosing>Gerbang lubang menutup! Pintu masuknya akan segera runtuh.\n\nPintu masuk gerbang lubang tidak stabil sejak awal dan akhirnya menyegel dirinya sendiri.</LetterGateClosing>
+  <!-- EN: Must be placed adjacent to a pit gate. -->
+  <MustPlaceNextToPitGate>Harus ditempatkan bersebelahan dengan gerbang lubang.</MustPlaceNextToPitGate>
+  <!-- EN: Pit gate closed -->
+  <PitGateClosedHumanityNote>Gerbang lubang tertutup</PitGateClosedHumanityNote>
+  <!-- EN: Pit gate collapsing -->
+  <PitGateCollapsing>Gerbang lubang runtuh</PitGateCollapsing>
+  <!-- EN: Pit gate settling -->
+  <PitGateSettling>Gerbang lubang menetap</PitGateSettling>
+  <!-- EN: Pit rumbles -->
+  <EmergenceWarningLabel>Lubang berguncang</EmergenceWarningLabel>
+  <!-- EN: The ground shakes under your feet and the inhuman screams echoing from the pit seem to get closer. Something will emerge soon. -->
+  <EmergenceWarningText>Tanah bergetar di bawah kaki Anda dan jeritan tak manusiawi bergema dari lubang terasa semakin dekat. Sesuatu akan muncul sebentar lagi.</EmergenceWarningText>
+  <!-- EN: Squirming sounds -->
+  <LetterLabelDreadmeldWarning>Suara menggeliat</LetterLabelDreadmeldWarning>
+  <!-- EN: As {PAWN_nameDef} draws near the fleshmass here, {PAWN_pronoun} senses a heavy writhing and throbbing from under its warm surface. Some huge living entity is hidden behind the wall of flesh. -->
+  <LetterDreadmeldWarning>Saat {PAWN_nameDef} mendekat ke fleshmass di sini, {PAWN_pronoun} merasakan geliat dan denyut berat dari bawah permukaan hangatnya. Entitas hidup besar tersembunyi di balik dinding daging.</LetterDreadmeldWarning>
+  <!-- EN: Undercave unstable -->
+  <LetterLabelUndercaveCollapsing>Undercave tidak stabil</LetterLabelUndercaveCollapsing>
+  <!-- EN: The dreadmeld's death has shocked the fleshmass and caused the cave system to destabilize. The fleshmass that supported the cavern is already beginning to deteriorate. Within half a day, the entire cavern will collapse.\n\nGet out of the undercave before it's too late! -->
+  <LetterUndercaveCollapsing>Kematian dreadmeld telah mengejutkan fleshmass dan menyebabkan sistem gua menjadi tidak stabil. Fleshmass yang menopang gua sudah mulai memburuk. Dalam setengah hari, seluruh gua akan runtuh.\n\nKeluar dari undercave sebelum terlambat!</LetterUndercaveCollapsing>
+  <!-- EN: Holding -->
+  <HoldingThing>Menahan</HoldingThing>
+  <!-- EN: Remove {0_labelShort} -->
+  <RemoveFromPlatform>Hapus {0_labelShort}</RemoveFromPlatform>
+  <!-- EN: Remove the current entity held on the platform. -->
+  <RemoveFromPlatformDesc>Hapus entitas yang saat ini ditahan di platform.</RemoveFromPlatformDesc>
+  <!-- EN: {GERUND} {TARGETLABEL} from -->
+  <ReleasingEntity>{GERUND} {TARGETLABEL} dari</ReleasingEntity>
+  <!-- EN: {GERUND} {TARGETLABEL} -->
+  <TransferringEntity>{GERUND} {TARGETLABEL}</TransferringEntity>
+  <!-- EN: Select holding platform -->
+  <SelectHoldingPlatform>Pilih platform penahanan</SelectHoldingPlatform>
+  <!-- EN: Entity escape -->
+  <LetterLabelEscapingFromHoldingPlatform>Pelarian entitas</LetterLabelEscapingFromHoldingPlatform>
+  <!-- EN: The following entities have escaped their restraints:\n\n{0}\n\nBuild stronger containment rooms to stop entities escaping. Entities are less likely to escape from holding platforms with high containment strength, which comes from strong walls and doors, good lighting, and special containment devices. -->
+  <LetterEscapingFromHoldingPlatform>Entitas berikut telah kabur dari penahanannya:\n\n{0}\n\nBangun ruangan penahanan lebih kuat untuk menghentikan entitas kabur. Entitas lebih kecil kemungkinannya kabur dari platform penahanan dengan kekuatan penahanan tinggi, yang berasal dari dinding dan pintu kuat, pencahayaan baik, dan perangkat penahanan khusus.</LetterEscapingFromHoldingPlatform>
+  <!-- EN: requires {0} -->
+  <HoldingPlatformRequiresStrength>memerlukan {0}</HoldingPlatformRequiresStrength>
+  <!-- EN: No holding platforms available. -->
+  <NoHoldingPlatformsAvailable>Tidak ada platform penahanan tersedia.</NoHoldingPlatformsAvailable>
+  <!-- EN: Obelisk activation -->
+  <MutatorObeliskLetterLabel>Aktivasi obelisk</MutatorObeliskLetterLabel>
+  <!-- EN: The obelisk is activating! It swells with grisly energy as the air crackles around it. It is about to self-destruct in a great explosion, but before it does, it will use its hideous transformative power on any creature it can detect. -->
+  <MutatorObeliskLetter>Obelisk mengaktifkan! Ia membengkak dengan energi mengerikan saat udara berderak di sekitarnya. Ia akan menghancurkan diri dalam ledakan besar, tetapi sebelum itu, ia akan menggunakan kekuatan transformatif mengerikan pada makhluk mana pun yang dapat dideteksinya.</MutatorObeliskLetter>
+  <!-- EN: Obelisk mutation -->
+  <ObeliskTentacleLetterLabel>Mutasi obelisk</ObeliskTentacleLetterLabel>
+  <!-- EN: While interacting with the obelisk, {PAWN_nameDef} felt {PAWN_possessive} arm tingling. Moments later, {PAWN_possessive} skin split open as a fleshy growth erupted from {PAWN_possessive} body. {PAWN_possessive} arm has been replaced by a squirming tentacle!\n\n{PAWN_nameDef} lost some blood, but seems otherwise unharmed. -->
+  <ObeliskTentacleLetter>Selagi berinteraksi dengan obelisk, {PAWN_nameDef} merasakan lengan {PAWN_possessive} kesemutan. Beberapa saat kemudian, kulit {PAWN_possessive} terbelah terbuka saat pertumbuhan berdaging meletus dari tubuh {PAWN_possessive}. Lengan {PAWN_possessive} telah digantikan tentakel menggeliat!\n\n{PAWN_nameDef} kehilangan sedikit darah, tetapi selain itu tampaknya tidak terluka.</ObeliskTentacleLetter>
+  <!-- EN: Obelisk mutation -->
+  <ObeliskFleshWhipLetterLabel>Mutasi obelisk</ObeliskFleshWhipLetterLabel>
+  <!-- EN: While interacting with the obelisk, {PAWN_nameDef} felt {PAWN_possessive} arm tingling. Moments later, {PAWN_possessive} skin split open violently as a growth burst from {PAWN_possessive} body. {PAWN_possessive} arm has been replaced by a tentacle tipped with a bony blade!\n\n{PAWN_nameDef} lost some blood, but seems otherwise unharmed by this disturbing event. The tentacle is hideous, but it will make an excellent melee weapon. -->
+  <ObeliskFleshWhipLetter>Selagi berinteraksi dengan obelisk, {PAWN_nameDef} merasakan lengan {PAWN_possessive} kesemutan. Beberapa saat kemudian, kulit {PAWN_possessive} terbelah keras saat pertumbuhan meletus dari tubuh {PAWN_possessive}. Lengan {PAWN_possessive} telah digantikan tentakel berujung bilah tulang!\n\n{PAWN_nameDef} kehilangan sedikit darah, tetapi selain itu tampaknya tidak terluka oleh peristiwa mengganggu ini. Tentakel itu mengerikan, tetapi akan menjadi senjata melee yang sangat baik.</ObeliskFleshWhipLetter>
+  <!-- EN: Obelisk interaction -->
+  <MutatorObeliskFailedArmLetterLabel>Interaksi obelisk</MutatorObeliskFailedArmLetterLabel>
+  <!-- EN: While interacting with the obelisk, {PAWN_nameDef} felt {PAWN_possessive} arm tingling for a few moments. The feeling passed.\n\nThe obelisk tried to mutate {PAWN_nameDef} but failed. -->
+  <MutatorObeliskFailedArmLetter>Selagi berinteraksi dengan obelisk, {PAWN_nameDef} merasakan lengan {PAWN_possessive} kesemutan beberapa saat. Perasaan itu lewat.\n\nObelisk mencoba memutasi {PAWN_nameDef} tetapi gagal.</MutatorObeliskFailedArmLetter>
+  <!-- EN: Obelisk mutation -->
+  <ObeliskFleshmassStomachLetterLabel>Mutasi obelisk</ObeliskFleshmassStomachLetterLabel>
+  <!-- EN: While interacting with the obelisk, {PAWN_nameDef} felt a sudden sharp pain in {PAWN_possessive} stomach, as {PAWN_possessive} tissue began to roil and mutate. {PAWN_possessive} stomach has mutated into a mass of semi-sentient flesh. The harsh acids it produces are painful but prevent food poisoning. -->
+  <ObeliskFleshmassStomachLetter>Selagi berinteraksi dengan obelisk, {PAWN_nameDef} merasakan nyeri tajam tiba-tiba di perut {PAWN_possessive}, saat jaringan {PAWN_possessive} mulai bergolak dan bermutasi. Perut {PAWN_possessive} telah bermutasi menjadi massa daging semi-sadaran. Asam keras yang dihasilkannya menyakitkan tetapi mencegah keracunan makanan.</ObeliskFleshmassStomachLetter>
+  <!-- EN: Obelisk interaction -->
+  <MutatorObeliskFailedStomachLetterLabel>Interaksi obelisk</MutatorObeliskFailedStomachLetterLabel>
+  <!-- EN: While interacting with the obelisk, {PAWN_nameDef} felt {PAWN_possessive} stomach aching for a few moments. The feeling passed.\n\nThe obelisk tried to mutate {PAWN_nameDef} but failed. -->
+  <MutatorObeliskFailedStomachLetter>Selagi berinteraksi dengan obelisk, {PAWN_nameDef} merasakan perut {PAWN_possessive} ngilu beberapa saat. Perasaan itu lewat.\n\nObelisk mencoba memutasi {PAWN_nameDef} tetapi gagal.</MutatorObeliskFailedStomachLetter>
+  <!-- EN: Obelisk mutation -->
+  <ObeliskFleshmassLungLetterLabel>Mutasi obelisk</ObeliskFleshmassLungLetterLabel>
+  <!-- EN: While interacting with the obelisk, {PAWN_nameDef} felt a sudden sharp pain in {PAWN_possessive} chest, as {PAWN_possessive} lung began to twist and swell. {PAWN_possessive} lung has mutated into a painful mass of semi-sentient flesh. The tissue is constantly regrowing and replacing itself, making it immune to effects like lung rot and asthma. -->
+  <ObeliskFleshmassLungLetter>Selagi berinteraksi dengan obelisk, {PAWN_nameDef} merasakan nyeri tajam tiba-tiba di dada {PAWN_possessive}, saat paru-paru {PAWN_possessive} mulai memelintir dan membengkak. Paru-paru {PAWN_possessive} telah bermutasi menjadi massa daging semi-sadaran yang menyakitkan. Jaringan terus tumbuh kembali dan menggantikan dirinya, membuatnya kebal terhadap efek seperti busuk paru dan asma.</ObeliskFleshmassLungLetter>
+  <!-- EN: Obelisk interaction -->
+  <MutatorObeliskFailedLungLetterLabel>Interaksi obelisk</MutatorObeliskFailedLungLetterLabel>
+  <!-- EN: While interacting with the obelisk, {PAWN_nameDef} felt {PAWN_possessive} chest ache for a few moments. The feeling passed.\n\nThe obelisk tried to mutate {PAWN_nameDef} but failed. -->
+  <MutatorObeliskFailedLungLetter>Selagi berinteraksi dengan obelisk, {PAWN_nameDef} merasakan dada {PAWN_possessive} ngilu beberapa saat. Perasaan itu lewat.\n\nObelisk mencoba memutasi {PAWN_nameDef} tetapi gagal.</MutatorObeliskFailedLungLetter>
+  <!-- EN: Obelisk mutation -->
+  <ObeliskAnimalMutationLetterLabel>Mutasi obelisk</ObeliskAnimalMutationLetterLabel>
+  <!-- EN: While interacting with the obelisk, {PAWN_nameDef} observed a sudden spike in energy. The obelisk has violently warped the flesh of {ANIMAL}, turning it into a hideous fleshbeast. -->
+  <ObeliskAnimalMutationLetter>Selagi berinteraksi dengan obelisk, {PAWN_nameDef} mengamati lonjakan energi tiba-tiba. Obelisk telah secara keras memelintir daging {ANIMAL}, mengubahnya menjadi fleshbeast mengerikan.</ObeliskAnimalMutationLetter>
+  <!-- EN: Obelisk mutation -->
+  <ObeliskTreeMutationLetterLabel>Mutasi obelisk</ObeliskTreeMutationLetterLabel>
+  <!-- EN: While interacting with the obelisk, {PAWN_nameDef} observed a sudden pulse of energy. The obelisk has twisted a nearby tree into a harbinger tree. These monstrous trees are capable of feeding on nearby corpses and raw meat. -->
+  <ObeliskTreeMutationLetter>Selagi berinteraksi dengan obelisk, {PAWN_nameDef} mengamati pulsa energi tiba-tiba. Obelisk telah memelintir pohon terdekat menjadi pohon penjuru. Pohon-pohon monster ini mampu memakan mayat terdekat dan daging mentah.</ObeliskTreeMutationLetter>
+  <!-- EN: Obelisk duplicate -->
+  <ObeliskDuplicationLetterLabel>Duplikat obelisk</ObeliskDuplicationLetterLabel>
+  <!-- EN: While {PAWN_nameDef} interacted with the obelisk, it pulsed with energy and generated a flash of light. {PAWN_nameDef} found {PAWN_objective}self face to face with a copy of {PAWN_objective}self! The duplicate claims to be the real {PAWN_nameDef} and has joined your colony. -->
+  <ObeliskDuplicationLetter>Selagi {PAWN_nameDef} berinteraksi dengan obelisk, ia berdenyut dengan energi dan menghasilkan kilatan cahaya. {PAWN_nameDef} mendapati {PAWN_objective}self berhadapan langsung dengan salinan {PAWN_objective}self! Duplikat itu mengklaim sebagai {PAWN_nameDef} yang asli dan telah bergabung ke koloni Anda.</ObeliskDuplicationLetter>
+  <!-- EN: Obelisk failure -->
+  <ObeliskDuplicationFailedLetterLabel>Kegagalan obelisk</ObeliskDuplicationFailedLetterLabel>
+  <!-- EN: {PAWN_nameDef} attempted to trigger the obelisk but nothing occurred. Something about {PAWN_nameDef} is preventing the obelisk from duplicating {PAWN_objective}. -->
+  <ObeliskDuplicationFailedLetter>{PAWN_nameDef} mencoba memicu obelisk tetapi tidak terjadi apa-apa. Sesuatu tentang {PAWN_nameDef} mencegah obelisk menduplikasi {PAWN_objective}.</ObeliskDuplicationFailedLetter>
+  <!-- EN: {PAWN_nameDef} has successfully triggered obelisk duplication. -->
+  <ObeliskDuplicationSuccessMessage>{PAWN_nameDef} telah berhasil memicu duplikasi obelisk.</ObeliskDuplicationSuccessMessage>
+  <!-- EN: Hostile obelisk duplicate -->
+  <ObeliskHostileDuplicateLetterLabel>Duplikat obelisk bermusuhan</ObeliskHostileDuplicateLetterLabel>
+  <!-- EN: While {PAWN_nameDef} interacted with the obelisk, it pulsed with energy and generated a flash of light. {PAWN_nameDef} found {PAWN_objective}self face to face with a copy of {PAWN_objective}self. The duplicate is approaching {PAWN_nameDef} with murderous intent! -->
+  <ObeliskHostileDuplicateLetter>Selagi {PAWN_nameDef} berinteraksi dengan obelisk, ia berdenyut dengan energi dan menghasilkan kilatan cahaya. {PAWN_nameDef} mendapati {PAWN_objective}self berhadapan langsung dengan salinan {PAWN_objective}self. Duplikat itu mendekati {PAWN_nameDef} dengan niat membunuh!</ObeliskHostileDuplicateLetter>
+  <!-- EN: Obelisk activation -->
+  <DuplicatorObeliskLetterLabel>Aktivasi obelisk</DuplicatorObeliskLetterLabel>
+  <!-- EN: The obelisk is activating! The air around it crackles with energy. Duplicates of your colonists will soon appear with murderous intent.\n\nBe careful - unstable energy is coursing through the obelisk and it could explode at any moment. -->
+  <DuplicatorObeliskLetter>Obelisk mengaktifkan! Udara di sekitarnya berderak dengan energi. Duplikat kolonista Anda akan segera muncul dengan niat membunuh.\n\nHati-hati - energi tidak stabil mengalir melalui obelisk dan ia bisa meledak sewaktu-waktu.</DuplicatorObeliskLetter>
+  <!-- EN: Colonists disappearing -->
+  <ObeliskAbductorLetterLabel>Kolonis menghilang</ObeliskAbductorLetterLabel>
+  <!-- EN: The warped obelisk crackles with energy as it warps space around itself. All manner of creatures are beginning to disappear and will soon vanish entirely.\n\nBe careful - unstable energy is coursing through the obelisk and it could explode at any moment. -->
+  <ObeliskAbductorLetter>Obelisk yang terpelintir berderak dengan energi saat ia memelintir ruang di sekitar dirinya. Segala macam makhluk mulai menghilang dan akan segera lenyap sepenuhnya.\n\nHati-hati - energi tidak stabil mengalir melalui obelisk dan ia bisa meledak sewaktu-waktu.</ObeliskAbductorLetter>
+  <!-- EN: {PAWN_nameDef} is disappearing -->
+  <ObeliskAbductedDisappearingLetterLabel>{PAWN_nameDef} menghilang</ObeliskAbductedDisappearingLetterLabel>
+  <!-- EN: {PAWN_nameDef} noticed activity in the warped obelisk. Some mysterious internal mechanism has come to life, causing {PAWN_nameDef} to begin to disappear. {PAWN_pronoun} will soon vanish entirely. -->
+  <ObeliskAbductedDisappearingLetter>{PAWN_nameDef} memperhatikan aktivitas di obelisk yang terpelintir. Mekanisme internal misterius telah hidup, menyebabkan {PAWN_nameDef} mulai menghilang. {PAWN_pronoun} akan segera lenyap sepenuhnya.</ObeliskAbductedDisappearingLetter>
+  <!-- EN: {PAWN_nameDef} reappeared -->
+  <ObeliskAbductedLetterLabel>{PAWN_nameDef} muncul kembali</ObeliskAbductedLetterLabel>
+  <!-- EN: {PAWN_nameDef} has been teleported to a strange room. The walls are an unidentifiable gray material and the air is dead still. {PAWN_pronoun} doesn't know where {PAWN_pronoun} is - or how to get home.\n\nA nearby door is jammed but looks like it can be forced open with some effort. Right-click jammed doors to open them.\n\nBy studying the obelisk, other colonists may be able to understand what happened to {PAWN_nameDef} and find a way to help {PAWN_objective}. Alternatively, attacking the obelisk may provoke it to abduct more colonists. -->
+  <ObeliskAbductedLetter>{PAWN_nameDef} telah diteleportasi ke ruangan aneh. Dindingnya terbuat dari material abu-abu tak teridentifikasi dan udara mati diam. {PAWN_pronoun} tidak tahu di mana {PAWN_pronoun} berada - atau cara pulang.\n\nPintu terdekat tersangkut tetapi tampak dapat dipaksa terbuka dengan sedikit usaha. Klik kanan pintu tersangkut untuk membukanya.\n\nDengan mempelajari obelisk, kolonis lain mungkin dapat memahami apa yang terjadi pada {PAWN_nameDef} dan menemukan cara membantu {PAWN_objective}. Atau, menyerang obelisk mungkin memprovokasinya menculik lebih banyak kolonis.</ObeliskAbductedLetter>
+  <!-- EN: {PAWN_nameIndef} has mutated into a fleshbeast. -->
+  <MutatorObeliskMutated>{PAWN_nameIndef} telah bermutasi menjadi fleshbeast.</MutatorObeliskMutated>
+  <!-- EN: A fleshbeast has emerged from the ground. -->
+  <MutatorObeliskSpawned>Fleshbeast telah muncul dari tanah.</MutatorObeliskSpawned>
+  <!-- EN: Fully activate the warped obelisk. -->
+  <ObeliskActivateDesc>Aktifkan penuh obelisk yang terpelintir.</ObeliskActivateDesc>
+  <!-- EN: Warning: The warped obelisk is unstable. Fully activating it will provoke a dangerous response and will cause the obelisk to self-destruct. -->
+  <ObeliskActivateDescWarning>Peringatan: Obelisk yang terpelintir tidak stabil. Mengaktifkannya penuh akan memprovokasi respons berbahaya dan akan menyebabkan obelisk menghancurkan diri.</ObeliskActivateDescWarning>
+  <!-- EN: Requires {0} shards to disable -->
+  <ObeliskDeactivateMissingShards>Memerlukan {0} pecahan untuk menonaktifkan</ObeliskDeactivateMissingShards>
+  <!-- EN: Activity level -->
+  <ActivityLevel>Level aktivitas</ActivityLevel>
+  <!-- EN: Psychic suppression -->
+  <IsPsychicallySuppressed>Penekanan psikis</IsPsychicallySuppressed>
+  <!-- EN: Increase rate -->
+  <ActivityIncrease>Tingkat kenaikan</ActivityIncrease>
+  <!-- EN: Not in sealed room -->
+  <NotInSealedRoom>Tidak di ruangan tersegel</NotInSealedRoom>
+  <!-- EN: Energy harvesting -->
+  <EnergyHarvesting>Pemanenan energi</EnergyHarvesting>
+  <!-- EN: Unstable -->
+  <Unstable>Tidak stabil</Unstable>
+  <!-- EN: Base level -->
+  <BaseLevel>Level dasar</BaseLevel>
+  <!-- EN: Is active -->
+  <IsActive>Aktif</IsActive>
+  <!-- EN: resist -->
+  <Resisted>menolak</Resisted>
+  <!-- EN: Damaged -->
+  <HealthFactor>Rusak</HealthFactor>
+  <!-- EN: {PAWN_labelShort} was sent. -->
+  <CommandSent>{PAWN_labelShort} telah dikirim.</CommandSent>
+  <!-- EN: Cannot activate entity -->
+  <CannotActivateEntity>Tidak dapat mengaktifkan entitas</CannotActivateEntity>
+  <!-- EN: Entity must be on platform -->
+  <CannotActivateEntityPlatform>Entitas harus di platform</CannotActivateEntityPlatform>
+  <!-- EN: Activity -->
+  <ActivityGizmo>Aktivitas</ActivityGizmo>
+  <!-- EN: Automatic suppression -->
+  <ActivitySuppressionTooltipTitle>Penekanan otomatis</ActivitySuppressionTooltipTitle>
+  <!-- EN: Automatic suppression is currently disabled. Enable it to have wardens suppress the {0}. -->
+  <ActivitySuppressionTooltipDisabled>Penekanan otomatis saat ini dinonaktifkan. Aktifkan agar sipir menekan {0}.</ActivitySuppressionTooltipDisabled>
+  <!-- EN: The {0}'s activity level rises over time. Activity rises faster if the {0} is damaged or provoked.\n\nIf the activity level reaches 100%, the {0} will activate.\n\nWardens can suppress the {0} to keep its activity at a safe level. They will suppress it any time its activity is above the assigned level: {LEVEL}\n\nEntities that have higher activity levels will give more knowledge when studied. -->
+  <ActivitySuppressionTooltipDesc>Level aktivitas {0} naik seiring waktu. Aktivitas naik lebih cepat bila {0} rusak atau diprovokasi.\n\nBila level aktivitas mencapai 100%, {0} akan aktif.\n\nSipir dapat menekan {0} untuk menjaga aktivitasnya pada level aman. Mereka akan menekannya kapan pun aktivitasnya di atas level ditetapkan: {LEVEL}\n\nEntitas dengan level aktivitas lebih tinggi akan memberi lebih banyak pengetahuan ketika dipelajari.</ActivitySuppressionTooltipDesc>
+  <!-- EN: This determines whether the {0} will be automatically suppressed when its activity is above {LEVEL}.\n\nAutomatic suppression is currently {ONOFF}. -->
+  <ActivitySuppressionToggleTooltipDesc>Ini menentukan apakah {0} akan otomatis ditekan ketika aktivitasnya di atas {LEVEL}.\n\nPenekanan otomatis saat ini {ONOFF}.</ActivitySuppressionToggleTooltipDesc>
+  <!-- EN: activity level -->
+  <ActivityLevelDesc>level aktivitas</ActivityLevelDesc>
+  <!-- EN: psychic suppression -->
+  <PsychicallySuppressedDesc>penekanan psikis</PsychicallySuppressedDesc>
+  <!-- EN: Capture -->
+  <CaptureEntity>Tangkap</CaptureEntity>
+  <!-- EN: Capture {0_definite}. It must be restrained on a holding platform. Once restrained, it can be studied. -->
+  <CaptureEntityDesc>Tangkap {0_definite}. Ia harus ditahan di platform penahanan. Setelah ditahan, ia dapat dipelajari.</CaptureEntityDesc>
+  <!-- EN: Cancel capture -->
+  <CancelCapture>Batalkan tangkap</CancelCapture>
+  <!-- EN: Cancel capturing {0_definite}. -->
+  <CancelCaptureDesc>Batalkan menangkap {0_definite}.</CancelCaptureDesc>
+  <!-- EN: ready to study -->
+  <ReadyToStudy>siap dipelajari</ReadyToStudy>
+  <!-- EN: No active anomaly research project selected for {0} knowledge category. -->
+  <NoActiveResearchProject>Tidak ada proyek riset anomali aktif yang dipilih untuk kategori pengetahuan {0}.</NoActiveResearchProject>
+  <!-- EN: Capturable -->
+  <Capturable>Dapat ditangkap</Capturable>
+  <!-- EN: Must be captured in a holding platform. -->
+  <RequiresHoldingPlatform>Harus ditangkap di platform penahanan.</RequiresHoldingPlatform>
+  <!-- EN: Choose a location for the nociosphere to teleport to. -->
+  <ChooseNociosphereDest>Pilih lokasi tujuan teleportasi nociosphere</ChooseNociosphereDest>
+  <!-- EN: Transfer {0_definite} -->
+  <TransferEntity>Pindahkan {0_definite}</TransferEntity>
+  <!-- EN: Transfer the contained entity to another holding platform. -->
+  <TransferEntityDesc>Pindahkan entitas tertampung ke platform penahanan lain.</TransferEntityDesc>
+  <!-- EN: Cancel transfer -->
+  <CancelTransfer>Batalkan pindah</CancelTransfer>
+  <!-- EN: Cancel transferring this entity to another holding platform. -->
+  <CancelTransferDesc>Batalkan memindahkan entitas ini ke platform penahanan lain.</CancelTransferDesc>
+  <!-- EN: Emerged from -->
+  <EmergedFrom>Muncul dari</EmergedFrom>
+  <!-- EN: Metalhorror emerging -->
+  <Emerging>Metalhorror muncul</Emerging>
+  <!-- EN: Implanted before arrival at your colony -->
+  <ImplantSourceUnknown>Ditanam sebelum tiba di koloni Anda</ImplantSourceUnknown>
+  <!-- EN: Implanter insectoid -->
+  <InsectImplant>Serangga penanam</InsectImplant>
+  <!-- EN: Implanted during sleep by {SOURCE_nameDef} -->
+  <SleepImplant>Ditanam selama tidur oleh {SOURCE_nameDef}</SleepImplant>
+  <!-- EN: Implanted during surgery by {SOURCE_nameDef} -->
+  <SurgeryImplant>Ditanam selama operasi oleh {SOURCE_nameDef}</SurgeryImplant>
+  <!-- EN: Implanted through a meal cooked by {SOURCE_nameDef} -->
+  <FoodImplant>Ditanam melalui hidangan dimasak oleh {SOURCE_nameDef}</FoodImplant>
+  <!-- EN: Implanted during unnatural healing by {SOURCE_nameDef} -->
+  <UnnaturalHealingImplant>Ditanam selama penyembuhan tak alami oleh {SOURCE_nameDef}</UnnaturalHealingImplant>
+  <!-- EN: Implanted when fed a meal by {SOURCE_nameDef} -->
+  <FeedingImplant>Ditanam ketika diberi makan oleh {SOURCE_nameDef}</FeedingImplant>
+  <!-- EN: Metalhorror emerging -->
+  <MetalhorrorEmergingLabel>Metalhorror muncul</MetalhorrorEmergingLabel>
+  <!-- EN: A metalhorror is emerging! Slicing through flesh and skin, this nightmarish bladed creature is cutting its way out of its host. The metalhorror is emerging from: -->
+  <MetalhorrorEmergingDesc>Metalhorror sedang muncul! Mengiris melalui daging dan kulit, makhluk bermata pisau mimpi buruk ini memotong jalannya keluar dari inangnya. Metalhorror muncul dari:</MetalhorrorEmergingDesc>
+  <!-- EN: Metalhorrors are emerging! Slicing through flesh and skin, these nightmarish bladed creatures are cutting their way out of their hosts. Metalhorrors are emerging from: -->
+  <MetalhorrorEmergingPluralDesc>Metalhorror sedang muncul! Mengiris melalui daging dan kulit, makhluk-makhluk bermata pisau mimpi buruk ini memotong jalan keluar dari inang mereka. Metalhorror muncul dari:</MetalhorrorEmergingPluralDesc>
+  <!-- EN: These horrifying metallic parasites live inside the victim, taking control of higher reasoning via a network of hair-thin metallic filaments that they spread throughout the body and brain. They control the victim's mind and compel them to infect others with new metalhorrors. -->
+  <MetalhorrorEmergingDescAppended>Parasit logam mengerikan ini hidup di dalam korban, mengendalikan penalaran yang lebih tinggi melalui jaringan filamen logam setipis rambut yang mereka sebarkan ke seluruh tubuh dan otak. Mereka mengendalikan pikiran korban dan memaksa mereka menginfeksi orang lain dengan metalhorror baru.</MetalhorrorEmergingDescAppended>
+  <!-- EN: These doctors were infested and controlled by metalhorrors, so they lied about the results of a surgical inspection -->
+  <MetalhorrorSurgicalInspectionDetails>Dokter-dokter ini terinfesti dan dikendalikan metalhorror, jadi mereka berbohong tentang hasil pemeriksaan bedah</MetalhorrorSurgicalInspectionDetails>
+  <!-- EN: {INFECTED_nameDef}'s metalhorror emerged because it was discovered by {PAWN_nameDef} during a social interaction. -->
+  <MetalhorrorReasonInteraction>Metalhorror milik {INFECTED_nameDef} muncul karena ditemukan oleh {PAWN_nameDef} selama interaksi sosial.</MetalhorrorReasonInteraction>
+  <!-- EN: {INFECTED_nameDef}'s metalhorror emerged because it was discovered by {PAWN_nameDef} during an interrogation. -->
+  <MetalhorrorReasonInterrogation>Metalhorror milik {INFECTED_nameDef} muncul karena ditemukan oleh {PAWN_nameDef} selama interogasi.</MetalhorrorReasonInterrogation>
+  <!-- EN: {INFECTED_nameDef}'s metalhorror emerged because {INFECTED_nameDef} died. -->
+  <MetalhorrorReasonHostDied>Metalhorror milik {INFECTED_nameDef} muncul karena {INFECTED_nameDef} meninggal.</MetalhorrorReasonHostDied>
+  <!-- EN: {INFECTED_nameDef}'s metalhorror emerged because it was detected by {PAWN_nameDef} during a surgical inspection. -->
+  <MetalhorrorReasonSurgeryInspected>Metalhorror milik {INFECTED_nameDef} muncul karena terdeteksi oleh {PAWN_nameDef} selama pemeriksaan bedah.</MetalhorrorReasonSurgeryInspected>
+  <!-- EN: {INFECTED_nameDef}'s metalhorror emerged for unknown reasons. -->
+  <MetalhorrorReasonRandom>Metalhorror milik {INFECTED_nameDef} muncul karena alasan tak dikenal.</MetalhorrorReasonRandom>
+  <!-- EN: {INFECTED_nameDef}'s metalhorror emerged upon sensing it was being taken away from the colony. -->
+  <MetalhorrorReasonTriedToLeaveMap>Metalhorror milik {INFECTED_nameDef} muncul ketika merasakan ia sedang dibawa pergi dari koloni.</MetalhorrorReasonTriedToLeaveMap>
+  <!-- EN: Metalhorror detected -->
+  <MetalhorrorDetected>Metalhorror terdeteksi</MetalhorrorDetected>
+  <!-- EN: {PAWN_nameDef} noticed something wrong with {INFECTED_nameDef} while chatting. {INFECTED_nameDef} exhibited some combination of unnatural behavior, strange vocal sounds, or barely visible metallic worms in the eyes. {PAWN_nameDef} suspects that {INFECTED_nameDef} is infected with a metalhorror. -->
+  <InteractionDetectedDesc>{PAWN_nameDef} memperhatikan sesuatu yang salah dengan {INFECTED_nameDef} selagi mengobrol. {INFECTED_nameDef} menunjukkan kombinasi perilaku tak alami, suara vokal aneh, atau cacing logam nyaris tak terlihat di mata. {PAWN_nameDef} mencurigai {INFECTED_nameDef} terinfeksi metalhorror.</InteractionDetectedDesc>
+  <!-- EN: {PAWN_nameDef} has found something unusual while interrogating {INFECTED_nameDef}. {INFECTED_nameDef} exhibited some combination of unnatural behavior, strange vocal sounds, or barely visible metallic worms in the eyes. {PAWN_nameDef} suspects that {INFECTED_nameDef} is infected with a metalhorror. -->
+  <InterrogationDetectedDesc>{PAWN_nameDef} telah menemukan sesuatu yang tidak biasa selagi menginterogasi {INFECTED_nameDef}. {INFECTED_nameDef} menunjukkan kombinasi perilaku tak alami, suara vokal aneh, atau cacing logam nyaris tak terlihat di mata. {PAWN_nameDef} mencurigai {INFECTED_nameDef} terinfeksi metalhorror.</InterrogationDetectedDesc>
+  <!-- EN: Metalhorrors are parasites that control the host and use them to infect others.\n\nMetalhorrors grow stronger inside the host as time passes. A metalhorror will cut its way out of the host's body if it knows it's been detected. The process is horrifying, but the host generally survives.\n\nThe only way to confirm a person is infected with a metalhorror is to study the metalhorror's fleshy leavings to identify its biosignature, then use the surgical inspection operation with a trusted doctor.\n\nOnce discovered, you can use the surgical inspection operation to cause a metalhorror to emerge from its host. Be prepared for a fight. -->
+  <MetalhorrorNoticedDetailsAppended>Metalhorror adalah parasit yang mengendalikan inang dan menggunakannya untuk menginfeksi orang lain.\n\nMetalhorror tumbuh lebih kuat di dalam inang seiring berjalannya waktu. Metalhorror akan memotong jalannya keluar dari tubuh inang bila ia tahu telah terdeteksi. Prosesnya mengerikan, tetapi inang umumnya selamat.\n\nSatu-satunya cara mengonfirmasi seseorang terinfeksi metalhorror adalah mempelajari sisa daging metalhorror untuk mengidentifikasi biosignature-nya, lalu menggunakan operasi pemeriksaan bedah dengan dokter tepercaya.\n\nSetelah ditemukan, Anda dapat menggunakan operasi pemeriksaan bedah untuk menyebabkan metalhorror muncul dari inangnya. Bersiaplah bertarung.</MetalhorrorNoticedDetailsAppended>
+  <!-- EN: Gray flesh -->
+  <LetterGrayFleshDiscoveredLabel>Daging abu-abu</LetterGrayFleshDiscoveredLabel>
+  <!-- EN: {PAWN_nameDef} has discovered a strip of fleshy tissue. It resembles human skin stained gray by tiny metallic particles. It must have sloughed off someone during flesh liquification.\n\nSomeone here may not be what they seem.\n\nThere are several ways to detect imposters:\n\n{METHODS}\n\nWarning: Some parasites can control the mind and even be transmitted to others. -->
+  <LetterGrayFleshDiscovered>{PAWN_nameDef} telah menemukan strip jaringan berdaging. Ia menyerupai kulit manusia ternoda abu oleh partikel logam kecil. Ia pasti telah mengelupas dari seseorang selama pelikuidan daging.\n\nSeseorang di sini mungkin bukan seperti tampaknya.\n\nAda beberapa cara mendeteksi peniru:\n\n{METHODS}\n\nPeringatan: Beberapa parasit dapat mengendalikan pikiran dan bahkan ditularkan ke orang lain.</LetterGrayFleshDiscovered>
+  <!-- EN: The “interrogate” prisoner interaction mode is now unlocked. -->
+  <LetterInterrogationUnlocked>Mode interaksi tahanan “interogasi” kini terbuka.</LetterInterrogationUnlocked>
+  <!-- EN: Imprison someone and send a warden to interrogate them about their true identity. This can take many days. -->
+  <LetterGrayFleshMethodOne>Penjarakan seseorang dan kirim sipir untuk menginterogasi mereka tentang identitas sejati mereka. Ini dapat memakan banyak hari.</LetterGrayFleshMethodOne>
+  <!-- EN: Collect more gray flesh and analyze it to determine the biosignature of the threat. Then, use the surgical inspection operation to search for that biosignature. It could take a long time to collect enough samples, and the surgery is invasive. -->
+  <LetterGrayFleshMethodTwo>Kumpulkan lebih banyak daging abu-abu dan analisis untuk menentukan biosignature ancaman. Lalu, gunakan operasi pemeriksaan bedah untuk mencari biosignature itu. Dapat memakan waktu lama mengumpulkan cukup sampel, dan operasinya invasif.</LetterGrayFleshMethodTwo>
+  <!-- EN: Execute or banish whoever you suspect. -->
+  <LetterGrayFleshMethodThree>Eksekusi atau asingkan siapa pun yang Anda curigai.</LetterGrayFleshMethodThree>
+  <!-- EN: Metalhorrors awakening -->
+  <LetterMetalhorrorReawakeningLabel>Metalhorror bangkit</LetterMetalhorrorReawakeningLabel>
+  <!-- EN: The metalhorrors have been disturbed and are awakening again! -->
+  <LetterMetalhorrorReawakening>Metalhorror telah terganggu dan bangkit lagi!</LetterMetalhorrorReawakening>
+  <!-- EN: The metalhorrors are beginning to hibernate. They will awaken again if disturbed. -->
+  <MessageMetalHorrorDormant>Metalhorror mulai berhibernasi. Mereka akan bangkit lagi bila diganggu.</MessageMetalHorrorDormant>
+  <!-- EN: Hibernating. Will awaken if disturbed. -->
+  <MetalhorrorDormant>Berhibernasi. Akan bangkit bila diganggu.</MetalhorrorDormant>
+  <!-- EN: Surgical inspection results -->
+  <LetterSurgicallyInspectedLabel>Hasil pemeriksaan bedah</LetterSurgicallyInspectedLabel>
+  <!-- EN: {DOCTOR_nameDef} performed an extensive surgical inspection of {PATIENT_nameDef}. -->
+  <LetterSurgicallyInspectedHeader>{DOCTOR_nameDef} melakukan pemeriksaan bedah ekstensif terhadap {PATIENT_nameDef}.</LetterSurgicallyInspectedHeader>
+  <!-- EN: {DOCTOR_pronoun} says that {DOCTOR_pronoun} found no anomalies. However, a doctor may lie if it is in their own self-interest. -->
+  <LetterSurgicallyInspectedNothing>{DOCTOR_pronoun} mengatakan bahwa {DOCTOR_pronoun} tidak menemukan anomali. Namun, dokter mungkin berbohong bila itu demi kepentingan dirinya sendiri.</LetterSurgicallyInspectedNothing>
+  <!-- EN: use -->
+  <DeathRefusalUseSingular>gunakan</DeathRefusalUseSingular>
+  <!-- EN: uses -->
+  <DeathRefusalUsePlural>menggunakan</DeathRefusalUsePlural>
+  <!-- EN: Self-resurrecting -->
+  <SelfResurrecting>Bangkit sendiri</SelfResurrecting>
+  <!-- EN: near harbinger tree -->
+  <HarbingerTreeConsumption>di dekat pohon penjuru</HarbingerTreeConsumption>
+  <!-- EN: A new harbinger tree has sprouted. -->
+  <HarbingerTreeSprouted>Pohon penjuru baru telah tumbuh.</HarbingerTreeSprouted>
+  <!-- EN: Consuming flesh. -->
+  <HarbingerTreeConsuming>Mengonsumsi daging.</HarbingerTreeConsuming>
+  <!-- EN: Will consume corpses and meat placed nearby. -->
+  <HarbingerTreeNotConsuming>Akan mengonsumsi mayat dan daging ditempatkan di dekatnya.</HarbingerTreeNotConsuming>
+  <!-- EN: Being consumed by harbinger tree. -->
+  <ConsumedByHarbingerTree>Dikonsumsi pohon penjuru.</ConsumedByHarbingerTree>
+  <!-- EN: flesh consumption -->
+  <FleshConsumption>konsumsi daging</FleshConsumption>
+  <!-- EN: Create corpse stockpile -->
+  <CreateCorpseStockpile>Buat tumpukan mayat</CreateCorpseStockpile>
+  <!-- EN: Create a dumping stockpile zone around the harbinger tree for corpses.\n\nHarbinger trees will consume nearby corpses and raw meat. If well fed, the trees will grow faster and create new harbinger trees. -->
+  <CreateCorpseStockpileDesc>Buat zona tumpukan pembuangan di sekitar pohon penjuru untuk mayat.\n\nPohon penjuru akan mengonsumsi mayat terdekat dan daging mentah. Bila kenyang, pohon-pohon akan tumbuh lebih cepat dan menciptakan pohon penjuru baru.</CreateCorpseStockpileDesc>
+  <!-- EN: Void node has been disabled. -->
+  <VoidNodeDisabled>Node kehampaan telah dinonaktifkan.</VoidNodeDisabled>
+  <!-- EN: {PAWN_pronoun} wants to talk. You can send a colonist to hear what {PAWN_pronoun} has to say. -->
+  <LetterCreeperAppearedAppended>{PAWN_pronoun} ingin bicara. Anda dapat mengirim kolonis untuk mendengar apa yang ingin dikatakan {PAWN_pronoun}.</LetterCreeperAppearedAppended>
+  <!-- EN: {PAWN_nameDef} wants to join -->
+  <LetterCreeperInviteJoins>{PAWN_nameDef} ingin bergabung</LetterCreeperInviteJoins>
+  <!-- EN: {PAWN_pronoun} may be very useful, but you also sense there is something {PAWN_nameDef} is not telling you. -->
+  <LetterCreeperInviteAppend>{PAWN_pronoun} mungkin sangat berguna, tetapi Anda juga merasakan ada sesuatu yang {PAWN_nameDef} sembunyikan.</LetterCreeperInviteAppend>
+  <!-- EN: Allow {PAWN_nameDef} to join -->
+  <AcceptCreeper>Izinkan {PAWN_nameDef} bergabung</AcceptCreeper>
+  <!-- EN: Send {SPEAKER_nameDef} to capture {PAWN_nameDef} -->
+  <CaptureCreeper>Kirim {SPEAKER_nameDef} untuk menangkap {PAWN_nameDef}</CaptureCreeper>
+  <!-- EN: Send {PAWN_nameDef} away -->
+  <RejectCreeper>Usir {PAWN_nameDef}</RejectCreeper>
+  <!-- EN: Unnatural healing -->
+  <LetterUnnaturalHealingLabel>Penyembuhan tak alami</LetterUnnaturalHealingLabel>
+  <!-- EN: {CASTER_nameDef} has finished {CASTER_possessive} psychic healing on {PAWN_nameDef}. -->
+  <LetterUnnaturalHealing>{CASTER_nameDef} telah selesai penyembuhan psikis {CASTER_possessive} pada {PAWN_nameDef}.</LetterUnnaturalHealing>
+  <!-- EN: However, something went terribly wrong.\n\n{PAWN_nameDef}'s arm split open as a violent growth emerged from {PAWN_possessive} body. {PAWN_possessive} arm has been replaced by a fleshy tentacle! -->
+  <LetterUnnaturalHealingTentacle>Namun, terjadi salah yang sangat mengerikan.\n\nLengan {PAWN_nameDef} terbelah terbuka saat pertumbuhan keras muncul dari tubuh {PAWN_possessive}. Lengan {PAWN_possessive} telah digantikan tentakel berdaging!</LetterUnnaturalHealingTentacle>
+  <!-- EN: {PAWN_nameDef} has transmuted {ORIGINAL} into {TRANSMUTED}. -->
+  <MessageTransmutedItem>{PAWN_nameDef} telah mentransmutasi {ORIGINAL} menjadi {TRANSMUTED}.</MessageTransmutedItem>
+  <!-- EN: {PAWN_nameDef} has transmuted {1} into {TRANSMUTED_labelShortIndef}. -->
+  <MessageTransmutedStuff>{PAWN_nameDef} telah mentransmutasi {1} menjadi {TRANSMUTED_labelShortIndef}.</MessageTransmutedStuff>
+  <!-- EN: {PAWN_nameDef} has transmuted {1} into {TRANSMUTED_labelPluralIndef}. -->
+  <MessageTransmutedStuffPlural>{PAWN_nameDef} telah mentransmutasi {1} menjadi {TRANSMUTED_labelPluralIndef}.</MessageTransmutedStuffPlural>
+  <!-- EN: No restrained entity. -->
+  <ElectroharvesterNoEntity>Tidak ada entitas tertahan.</ElectroharvesterNoEntity>
+  <!-- EN: Not connected to a holding platform. -->
+  <ElectroharvesterNoPlatform>Tidak terhubung ke platform penahanan.</ElectroharvesterNoPlatform>
+  <!-- EN: Invulnerable. Analyze fleshmass neural lumps to destroy this. -->
+  <FleshmassHeartInvulnerable>Tak rentan. Analisis gumpalan neural fleshmass untuk menghancurkannya.</FleshmassHeartInvulnerable>
+  <!-- EN: Growing fleshmass. -->
+  <FleshmassHeartGrowing>Fleshmass tumbuh.</FleshmassHeartGrowing>
+  <!-- EN: Collecting biomass for next growth spurt... -->
+  <FleshmassHeartCollecting>Mengumpulkan biomassa untuk semburan pertumbuhan berikutnya...</FleshmassHeartCollecting>
+  <!-- EN: The fleshmass heart is convulsing! -->
+  <MessageHeartAttack>Jantung fleshmass kejang!</MessageHeartAttack>
+  <!-- EN: Fleshmass heart defeated -->
+  <LetterLabelFleshmassHeartDestroyed>Jantung fleshmass dikalahkan</LetterLabelFleshmassHeartDestroyed>
+  <!-- EN: The fleshmass heart has been destroyed, leaving behind a broken but still functional core - a twisted amalgam of flesh and archotechnology. The nucleus continues to grow and mutate flesh, even while the surrounding fleshmass decays.\n\nYou can capture the nucleus to study it further or destroy it to end this nightmare. If left alone, it may reform into a new fleshmass heart. -->
+  <LetterFleshmassHeartDestroyed>Jantung fleshmass telah hancur, meninggalkan inti rusak tetapi masih berfungsi — amalgam bengkok daging dan arkoteknologi. Nukleus terus tumbuh dan memutasi daging, bahkan selagi fleshmass di sekitarnya membusuk.\n\nAnda dapat menangkap nukleus untuk mempelajarinya lebih lanjut atau menghancurkannya untuk mengakhiri mimpi buruk ini. Bila dibiarkan, ia mungkin terbentuk ulang menjadi jantung fleshmass baru.</LetterFleshmassHeartDestroyed>
+  <!-- EN: The fleshmass heart has grown a new nerve bundle. -->
+  <NerveBundleGrewMessage>Jantung fleshmass telah menumbuhkan bundel saraf baru.</NerveBundleGrewMessage>
+  <!-- EN: The nerve bundle has dropped a neural lump. Analyze it to learn more about the fleshmass heart. -->
+  <NeuralLumpDroppedMessage>Bundel saraf telah menjatuhkan gumpalan neural. Analisis untuk mempelajari lebih lanjut tentang jantung fleshmass.</NeuralLumpDroppedMessage>
+  <!-- EN: Must collect and analyze fleshmass neural lumps. Lumps analyzed -->
+  <DestroyHeartDisabled>Harus mengumpulkan dan menganalisis gumpalan neural fleshmass. Gumpalan dianalisis</DestroyHeartDisabled>
+  <!-- EN: A fleshmass spitter is attacking! -->
+  <SpitterAttacking>Pemuntah fleshmass menyerang!</SpitterAttacking>
+  <!-- EN: Gathering acid. Ready in -->
+  <SpitterGatheringSpit>Mengumpulkan asam. Siap dalam</SpitterGatheringSpit>
+  <!-- EN: Ready to spit acid. -->
+  <SpitterReadyToSpit>Siap memuntahkan asam.</SpitterReadyToSpit>
+  <!-- EN: Active fleshmass. May birth fleshbeasts if destroyed. -->
+  <ActiveFleshmassInspect>Fleshmass aktif. Mungkin melahirkan fleshbeast bila dihancurkan.</ActiveFleshmassInspect>
+  <!-- EN: Flesh tentacle attack -->
+  <LetterLabelFleshTentacleAttack>Serangan tentakel daging</LetterLabelFleshTentacleAttack>
+  <!-- EN: {PAWN_nameDef}'s operation was successful. However, the twisting mass of flesh that was {PAWN_possessive} tentacle has begun to attack! -->
+  <LetterFleshTentacleAttack>Operasi {PAWN_nameDef} berhasil. Namun, massa daging memelintir yang tadinya tentakel {PAWN_possessive} telah mulai menyerang!</LetterFleshTentacleAttack>
+  <!-- EN: Biosignature -->
+  <Biosignature>Biosignature</Biosignature>
+  <!-- EN: Bliss lobotomy -->
+  <BlissLobotomy>Lobotomi bliss</BlissLobotomy>
+  <!-- EN: hp -->
+  <HP>hp</HP>
+  <!-- EN: analyzed -->
+  <Analyzed>dianalisis</Analyzed>
+  <!-- EN: Highest skill -->
+  <HighestSkill>Keterampilan tertinggi</HighestSkill>
+  <!-- EN: {0} dropped a shard of dark archotechnology. You can collect and make use of it. -->
+  <MessageShardDropped>{0} menjatuhkan pecahan arkoteknologi gelap. Anda dapat mengumpulkan dan menggunakannya.</MessageShardDropped>
+  <!-- EN: The blood rain has driven {0_nameIndef} into a berserk rage! -->
+  <Berserk_BloodRain>Hujan darah telah mendorong {0_nameIndef} ke amarah mengamuk!</Berserk_BloodRain>
+  <!-- EN: The blood rain has driven {0_nameIndef} into a manhunting rage! -->
+  <Manhunter_BloodRain>Hujan darah telah mendorong {0_nameIndef} ke amarah pemburu manusia!</Manhunter_BloodRain>
+  <!-- EN: This happened because of blood rage buildup. -->
+  <MentalBreakReason_BloodRage>Ini terjadi karena penumpukan amarah darah.</MentalBreakReason_BloodRage>
+  <!-- EN: Corpse disappearance -->
+  <LetterLabelCorpseDisappeared>Mayat menghilang</LetterLabelCorpseDisappeared>
+  <!-- EN: The unnatural corpse has vanished. -->
+  <LetterCorpseDisappeared>Mayat tak alami telah lenyap.</LetterCorpseDisappeared>
+  <!-- EN: {PAWN_nameDef} is starting to feel calmer. -->
+  <LetterCorpseDisappearedPawnAliveAppend>{PAWN_nameDef} mulai merasa lebih tenang.</LetterCorpseDisappearedPawnAliveAppend>
+  <!-- EN: Corpse appearance -->
+  <LetterLabelCorpseReappeared>Mayat muncul</LetterLabelCorpseReappeared>
+  <!-- EN: The corpse resembling {PAWN_nameDef} has appeared again, as if out of thin air. -->
+  <LetterCorpseReappeared>Mayat menyerupai {PAWN_nameDef} telah muncul kembali, seolah dari udara kosong.</LetterCorpseReappeared>
+  <!-- EN: The corpse resembling {PAWN_nameDef} has somehow gotten out of its {CONTAINER_labelShort}. -->
+  <MessageCorpseEscaped>Mayat menyerupai {PAWN_nameDef} entah bagaimana telah keluar dari {CONTAINER_labelShort}-nya.</MessageCorpseEscaped>
+  <!-- EN: Failed to resurrect {PAWN_nameDef}. It simply does not respond. -->
+  <MessageUnnaturalCorpseResurrect>Gagal menghidupkan kembali {PAWN_nameDef}. Ia sederhana tidak merespons.</MessageUnnaturalCorpseResurrect>
+  <!-- EN: The unnatural corpse has caused {PAWN_nameDef} to faint. -->
+  <MessagePawnFainted>Mayat tak alami telah membuat {PAWN_nameDef} pingsan.</MessagePawnFainted>
+  <!-- EN: The unnatural corpse has appeared near {PAWN_nameDef} and is approaching! -->
+  <MessageAwokenReappeared>Mayat tak alami telah muncul di dekat {PAWN_nameDef} dan mendekat!</MessageAwokenReappeared>
+  <!-- EN: The unnatural corpse has vanished. It will come for {PAWN_nameDef} later. -->
+  <MessageAwokenVanished>Mayat tak alami telah lenyap. Ia akan datang untuk {PAWN_nameDef} nanti.</MessageAwokenVanished>
+  <!-- EN: The awoken corpse is attacking {PAWN_nameDef}! -->
+  <MessageAwokenAttacking>Mayat terbangun menyerang {PAWN_nameDef}!</MessageAwokenAttacking>
+  <!-- EN: The awoken corpse has destroyed {PAWN_nameDef}'s brain. -->
+  <MessageAwokenKilledVictim>Mayat terbangun telah menghancurkan otak {PAWN_nameDef}.</MessageAwokenKilledVictim>
+  <!-- EN: The awoken corpse has disappeared. -->
+  <MessageAwokenDisappeared>Mayat terbangun telah menghilang.</MessageAwokenDisappeared>
+  <!-- EN: This happened because of the presence of an unnatural corpse. -->
+  <MentalBreakReason_MysteriousCorpse>Ini terjadi karena keberadaan mayat tak alami.</MentalBreakReason_MysteriousCorpse>
+  <!-- EN: Unnatural corpse study progress -->
+  <UnnaturalCorpseStudyLetter>Kemajuan studi mayat tak alami</UnnaturalCorpseStudyLetter>
+  <!-- EN: Your investigation of the unnatural corpse has revealed more about the body. An archotech shard at its core psychically links it with {VICTIM_nameDef}. It will rebuild itself if destroyed, and teleport any distance to be near {VICTIM_nameDef}. \n\n{RESEARCHER_nameDef} thinks that there may be a way to permanently destroy the corpse but will need to study it further.\n\nStudy the corpse more to learn how to destroy it. -->
+  <UnnaturalCorpseStudyLetterDesc>Penyelidikan Anda tentang mayat tak alami telah mengungkap lebih banyak tentang tubuh itu. Pecahan archotech di intinya secara psikis menghubungkannya dengan {VICTIM_nameDef}. Ia akan membangun dirinya kembali bila hancur, dan berteleportasi jarak berapa pun untuk berada di dekat {VICTIM_nameDef}. \n\n{RESEARCHER_nameDef} berpikir mungkin ada cara menghancurkan mayat permanen tetapi perlu mempelajarinya lebih lanjut.\n\nPelajari mayat lebih banyak untuk mempelajari cara menghancurkannya.</UnnaturalCorpseStudyLetterDesc>
+  <!-- EN: Unnatural corpse study complete -->
+  <UnnaturalCorpseStudyCompletedLetter>Studi mayat tak alami selesai</UnnaturalCorpseStudyCompletedLetter>
+  <!-- EN: Your investigation of the unnatural corpse has revealed how to safely remove the archotech shard. Doing so will stop it from psychically tormenting {VICTIM_nameDef}. However, it will also prevent further study of the corpse. -->
+  <UnnaturalCorpseStudyCompletedLetterDesc>Penyelidikan Anda tentang mayat tak alami telah mengungkap cara aman mencabut pecahan archotech. Melakukannya akan menghentikannya menyiksa {VICTIM_nameDef} secara psikis. Namun, itu juga akan mencegah studi lebih lanjut mayat.</UnnaturalCorpseStudyCompletedLetterDesc>
+  <!-- EN: Corpse shard -->
+  <UnnaturalCorpseDeactivatedLetter>Pecahan mayat</UnnaturalCorpseDeactivatedLetter>
+  <!-- EN: {PAWN_nameDef} extracted an archotech shard from the unnatural corpse, the corpse then began to violently bloat and exploded into gore. -->
+  <UnnaturalCorpseDeactivatedLetterDesc>{PAWN_nameDef} mencabut pecahan archotech dari mayat tak alami, mayat lalu mulai membengkak keras dan meledak menjadi gore.</UnnaturalCorpseDeactivatedLetterDesc>
+  <!-- EN: {PAWN_nameDef} is feeling better already. -->
+  <UnnaturalCorpseDeactivatedLetterDescAppended>{PAWN_nameDef} sudah merasa lebih baik.</UnnaturalCorpseDeactivatedLetterDescAppended>
+  <!-- EN: Destroy unnatural corpse -->
+  <UnnaturalCorpseDeactivate>Hancurkan mayat tak alami</UnnaturalCorpseDeactivate>
+  <!-- EN: Permanently destroy the unnatural corpse. -->
+  <UnnaturalCorpseDeactivateDesc>Hancurkan mayat tak alami permanen.</UnnaturalCorpseDeactivateDesc>
+  <!-- EN: Choose who should destroy this. -->
+  <UnnaturalCorpseGuiLabel>Pilih siapa yang harus menghancurkan ini.</UnnaturalCorpseGuiLabel>
+  <!-- EN: destroy -->
+  <UnnaturalCorpseJobString>hancurkan</UnnaturalCorpseJobString>
+  <!-- EN: destroying {0} -->
+  <UnnaturalCorpseActivatingEnroute>menghancurkan {0}</UnnaturalCorpseActivatingEnroute>
+  <!-- EN: destroying {0}: {1}s -->
+  <UnnaturalCorpseActivating>menghancurkan {0}: {1}d</UnnaturalCorpseActivating>
+  <!-- EN: Unnatural corpse -->
+  <UnnaturalCorpseAwakeningLetter>Mayat tak alami</UnnaturalCorpseAwakeningLetter>
+  <!-- EN: {PAWN_nameDef} feels the unnatural corpse growing rapidly stronger. Some horrible consciousness is flickering within it.\n\nSomething awful will happen in the next few days. -->
+  <UnnaturalCorpseAwakeningLetterDesc>{PAWN_nameDef} merasakan mayat tak alami tumbuh sangat kuat. Kesadaran mengerikan berkedip di dalamnya.\n\nSesuatu yang mengerikan akan terjadi dalam beberapa hari berikutnya.</UnnaturalCorpseAwakeningLetterDesc>
+  <!-- EN: Destroy the corpse before it's too late. -->
+  <UnnaturalCorpseAwakeningLetterExtra_StudyComplete>Hancurkan mayat sebelum terlambat.</UnnaturalCorpseAwakeningLetterExtra_StudyComplete>
+  <!-- EN: Study the corpse to learn how to destroy it. -->
+  <UnnaturalCorpseAwakeningLetterExtra_StudyIncomplete>Pelajari mayat untuk mempelajari cara menghancurkannya.</UnnaturalCorpseAwakeningLetterExtra_StudyIncomplete>
+  <!-- EN: Corpse awakened -->
+  <UnnaturalCorpseAwokenLetter>Mayat terbangun</UnnaturalCorpseAwokenLetter>
+  <!-- EN: The unnatural corpse is rising! It intends to attack {PAWN_nameDef}!\n\nThe corpse will follow {PAWN_nameDef} forever no matter how far {PAWN_pronoun} goes.\n\nYou must destroy it now. -->
+  <UnnaturalCorpseAwokenLetterDesc>Mayat tak alami bangkit! Ia bermaksud menyerang {PAWN_nameDef}!\n\nMayat akan mengikuti {PAWN_nameDef} selamanya tidak peduli seberapa jauh {PAWN_pronoun} pergi.\n\nAnda harus menghancurkannya sekarang.</UnnaturalCorpseAwokenLetterDesc>
+  <!-- EN: Unnatural corpse destroyed! -->
+  <UnnaturalCorpseAwokenDefeatedLetter>Mayat tak alami dihancurkan!</UnnaturalCorpseAwokenDefeatedLetter>
+  <!-- EN: The unnatural corpse charging towards {PAWN_nameDef} has been defeated!\n\nThe corpse will no longer torment {PAWN_nameDef}. -->
+  <UnnaturalCorpseAwokenDefeatedLetterDesc>Mayat tak alami yang menyerbu ke arah {PAWN_nameDef} telah dikalahkan!\n\nMayat tidak akan lagi menyiksa {PAWN_nameDef}.</UnnaturalCorpseAwokenDefeatedLetterDesc>
+  <!-- EN: {PAWN_labelShort}'s obsession with the golden cube has intensified. -->
+  <MessageGoldenCubeSeverityIncreased>Obsesi {PAWN_labelShort} dengan kubus emas telah mengintensif.</MessageGoldenCubeSeverityIncreased>
+  <!-- EN: {PAWN_labelShort} is experiencing cube withdrawal. -->
+  <MessageGoldenCubeWithdrawal>{PAWN_labelShort} mengalami sakau kubus.</MessageGoldenCubeWithdrawal>
+  <!-- EN: {PAWN_labelShort}'s cube withdrawal has worsened. -->
+  <MessageGoldenCubeWithdrawalIncreased>Sakau kubus {PAWN_labelShort} telah memburuk.</MessageGoldenCubeWithdrawalIncreased>
+  <!-- EN: {PAWN_labelShort} has become intrigued by the golden cube. -->
+  <MessageGoldenCubeInterest>{PAWN_labelShort} telah menjadi tertarik pada kubus emas.</MessageGoldenCubeInterest>
+  <!-- EN: {PAWN_labelShort} is enraged that {PAWN_possessive} cube sculpture was removed. {PAWN_pronoun} might become violent. -->
+  <MessageGoldenCubeSculptureDestroyed>{PAWN_labelShort} marah karena patung kubus {PAWN_possessive} telah dihapus. {PAWN_pronoun} mungkin menjadi kekerasan.</MessageGoldenCubeSculptureDestroyed>
+  <!-- EN: {PAWN_labelShort} refuses to deactivate the golden cube. -->
+  <CannotDisableCube>{PAWN_labelShort} menolak menonaktifkan kubus emas.</CannotDisableCube>
+  <!-- EN: Cube coma: {PAWN_labelShort} -->
+  <LetterLabelGoldenCubeComa>Koma kubus: {PAWN_labelShort}</LetterLabelGoldenCubeComa>
+  <!-- EN: {PAWN_labelShort}'s cube withdrawal has sent {PAWN_objective} into a coma. {PAWN_pronoun} will remain in a coma until the golden cube's psychic link has completely dissipated. -->
+  <LetterGoldenCubeComa>Sakau kubus {PAWN_labelShort} telah mengirim {PAWN_objective} ke dalam koma. {PAWN_pronoun} akan tetap dalam koma sampai tautan psikis kubus emas benar-benar menghilang.</LetterGoldenCubeComa>
+  <!-- EN: Deactivating the golden cube will cause any cube-interested people to enter a violent berserk rage. Any cube-interested people in caravans will be permanently lost. -->
+  <CubeDeactivationConfirmation>Menonaktifkan kubus emas akan menyebabkan orang tertarik kubus mana pun memasuki amarah mengamuk kekerasan. Orang tertarik kubus mana pun dalam karavan akan hilang permanen.</CubeDeactivationConfirmation>
+  <!-- EN: The following people will enter a berserk rage -->
+  <CubeDeactivationConfirmationPawnsBerserk>Orang-orang berikut akan memasuki amarah mengamuk</CubeDeactivationConfirmationPawnsBerserk>
+  <!-- EN: The following people will run away and be lost -->
+  <CubeDeactivationConfirmationPawnsLost>Orang-orang berikut akan kabur dan hilang</CubeDeactivationConfirmationPawnsLost>
+  <!-- EN: Are you sure you want to continue? -->
+  <CubeDeactivationConfirmationEnd>Apakah Anda yakin ingin melanjutkan?</CubeDeactivationConfirmationEnd>
+  <!-- EN: Cube deactivation -->
+  <CubeDeactivationBerserk>Penonaktifan kubus</CubeDeactivationBerserk>
+  <!-- EN: {PAWN_labelShort} has successfully destroyed the golden cube. The psychic whiplash has driven colonists into a berserk rage! -->
+  <CubeDeactivationBerserkDesc>{PAWN_labelShort} telah berhasil menghancurkan kubus emas. Cambuk psikis telah mendorong kolonis ke amarah mengamuk!</CubeDeactivationBerserkDesc>
+  <!-- EN: These people have entered a temporary berserk rage -->
+  <CubeDeactivationBerserkPawns>Orang-orang ini telah memasuki amarah mengamuk sementara</CubeDeactivationBerserkPawns>
+  <!-- EN: These people in caravans have run away in a rage -->
+  <CubeDeactivationLostPawns>Orang-orang ini dalam karavan telah kabur dalam amarah</CubeDeactivationLostPawns>
+  <!-- EN: This happened because of {PAWN_possessive} obsession with the cube. -->
+  <MentalBreakReason_CubeSculpting>Ini terjadi karena obsesi {PAWN_possessive} dengan kubus.</MentalBreakReason_CubeSculpting>
+  <!-- EN: dirt -->
+  <CubeMaterialDirt>kotoran</CubeMaterialDirt>
+  <!-- EN: stone -->
+  <CubeMaterialStone>batu</CubeMaterialStone>
+  <!-- EN: sand -->
+  <CubeMaterialSand>pasir</CubeMaterialSand>
+  <!-- EN: scrap -->
+  <CubeMaterialScrap>rongsok</CubeMaterialScrap>
+  <!-- EN: building a sculpture. -->
+  <ReportBuildingCubeEnroute>membangun patung.</ReportBuildingCubeEnroute>
+  <!-- EN: Cannot slaughter: {PAWN_labelShort} does not have flesh. -->
+  <MessageSlaughterNoFlesh>Tidak dapat menyembelih: {PAWN_labelShort} tidak memiliki daging.</MessageSlaughterNoFlesh>
+  <!-- EN: Cannot slaughter: {PAWN_labelShort} is too large. -->
+  <MessageSlaughterTooBig>Tidak dapat menyembelih: {PAWN_labelShort} terlalu besar.</MessageSlaughterTooBig>
+  <!-- EN: Entering the labyrinth -->
+  <GeneratingLabyrinth>Memasuki labirin</GeneratingLabyrinth>
+  <!-- EN: {PAWN_nameDef} has vanished. -->
+  <MessagePawnVanished>{PAWN_nameDef} telah menghilang.</MessagePawnVanished>
+  <!-- EN: {PAWN_nameDef} has reappeared. -->
+  <MessagePawnReappeared>{PAWN_nameDef} telah muncul kembali.</MessagePawnReappeared>
+  <!-- EN: Exit direction -->
+  <FloorEtchingsInspectorExit>Arah keluar</FloorEtchingsInspectorExit>
+  <!-- EN: Warped obelisk -->
+  <LetterLabelObeliskDiscovered>Obelisk terpelintir</LetterLabelObeliskDiscovered>
+  <!-- EN: {PAWN_nameDef} has discovered a large obelisk. It looks nearly identical to the one that originally brought {PAWN_objective} here. Perhaps it can be activated to return {PAWN_objective} home.\n\nSelect {PAWN_nameDef} and right-click the obelisk to activate it. -->
+  <LetterObeliskDiscovered>{PAWN_nameDef} telah menemukan obelisk besar. Ia tampak hampir identik dengan yang awalnya membawa {PAWN_objective} ke sini. Mungkin ia dapat diaktifkan untuk membawa {PAWN_objective} pulang.\n\nPilih {PAWN_nameDef} dan klik kanan obelisk untuk mengaktifkannya.</LetterObeliskDiscovered>
+  <!-- EN: Floor etchings -->
+  <LetterLabelFloorEtchings>Ukiran lantai</LetterLabelFloorEtchings>
+  <!-- EN: {PAWN_nameDef} has managed to decipher the floor etchings.\n\n{RAMBLINGS}\n\nThey seem to indicate that an exit is somewhere {DIRECTION} of here. -->
+  <LetterFloorEtchings>{PAWN_nameDef} telah berhasil mendekode ukiran lantai.\n\n{RAMBLINGS}\n\nTampaknya menunjukkan jalan keluar berada di suatu tempat {DIRECTION} dari sini.</LetterFloorEtchings>
+  <!-- EN: Floor etchings -->
+  <LetterLabelFloorEtchingRamblings>Ukiran lantai</LetterLabelFloorEtchingRamblings>
+  <!-- EN: {PAWN_nameDef} has managed to decipher the floor etchings. -->
+  <LetterFloorEtchingsRamblings>{PAWN_nameDef} telah berhasil mendekode ukiran lantai.</LetterFloorEtchingsRamblings>
+  <!-- EN: Colonists returned -->
+  <LetterLabelLabyrinthExit>Kolonis kembali</LetterLabelLabyrinthExit>
+  <!-- EN: The whirring obelisk has returned your abducted colonists. Shortly after doing so, it vanished into thin air.\n\nBe careful, the obelisk may have returned other creatures as well. -->
+  <LetterLabyrinthExit>Obelisk yang berdengung telah mengembalikan kolonista Anda yang diculik. Segera setelah itu, ia menghilang ke udara kosong.\n\nHati-hati, obelisk mungkin juga telah mengembalikan makhluk lain.</LetterLabyrinthExit>
+  <!-- EN: Jammed shut. Must be forced open. -->
+  <GrayDoorJammed>Tersangkut tertutup. Harus dipaksa terbuka.</GrayDoorJammed>
+  <!-- EN: Activated by proximity. -->
+  <ActivatedByProximity>Diaktifkan oleh kedekatan.</ActivatedByProximity>
+  <!-- EN: No available pawns. -->
+  <MonolithActivateDisabledPawns>Tidak ada pawn tersedia.</MonolithActivateDisabledPawns>
+  <!-- EN: The monolith's dark metallic surface is warm to the touch, and {PAWN_nameDef} thinks {PAWN_pronoun} can hear a faint hum emanating from inside. The lines on its dusty surface seem to squirm in unsettling patterns.\n\n{PAWN_nameDef} focuses on the shapes, trying to uncover their meaning.\n\nThe hum strengthens. The shapes begin to flow in {PAWN_nameDef}'s vision, but the surface isn't changing. Power begins to uncoil in the empty space all around. A black shape is forming in {PAWN_possessive} mind.\n\nThe Anomaly is stirring... -->
+  <VoidMonolithInvestigatedText>Permukaan logam gelap monolit hangat saat disentuh, dan {PAWN_nameDef} berpikir {PAWN_pronoun} dapat mendengar dengungan samar memancar dari dalam. Garis-garis di permukaan berdebunya tampak menggeliat dalam pola tak menyenangkan.\n\n{PAWN_nameDef} fokus pada bentuk-bentuk itu, mencoba mengungkap maknanya.\n\nDengungan menguat. Bentuk-bentuk mulai mengalir dalam visi {PAWN_nameDef}, tetapi permukaan tidak berubah. Kekuatan mulai terurai di ruang kosong di sekitar. Bentuk hitam terbentuk dalam pikiran {PAWN_possessive}.\n\nAnomali bergerak...</VoidMonolithInvestigatedText>
+  <!-- EN: Keep focusing on the Anomaly -->
+  <VoidMonolithInvestigate>Terus fokus pada Anomali</VoidMonolithInvestigate>
+  <!-- EN: Walk away -->
+  <VoidMonolithWalkAway>Pergi</VoidMonolithWalkAway>
+  <!-- EN: View quest -->
+  <VoidMonolithViewQuest>Lihat misi</VoidMonolithViewQuest>
+  <!-- EN: View Anomaly research -->
+  <VoidMonolithViewResearch>Lihat riset Anomaly</VoidMonolithViewResearch>
+  <!-- EN: Current monolith level -->
+  <CurrentMonolithLevel>Level monolit saat ini</CurrentMonolithLevel>
+  <!-- EN: Send a colonist to investigate this. -->
+  <VoidMonolithUndiscovered>Kirim kolonis untuk menyelidiki ini.</VoidMonolithUndiscovered>
+  <!-- EN: In order to advance the monolith to the next step, you need to discover {0} {1} tier entities. -->
+  <VoidMonolithRequiredEntityCategory>Untuk memajukan monolit ke langkah berikutnya, Anda perlu menemukan {0} entitas tingkat {1}.</VoidMonolithRequiredEntityCategory>
+  <!-- EN: Discovered: {0} -->
+  <DiscoveredCount>Ditemukan: {0}</DiscoveredCount>
+  <!-- EN: Required entities discovered. -->
+  <VoidMonolithAllEntitiesDiscovered>Entitas diperlukan ditemukan.</VoidMonolithAllEntitiesDiscovered>
+  <!-- EN: Required to increase level -->
+  <VoidMonolithRequiresDiscovery>Diperlukan untuk naik level</VoidMonolithRequiresDiscovery>
+  <!-- EN: Undiscovered entities -->
+  <VoidMonolithRequiresDiscoveryShort>Entitas belum ditemukan</VoidMonolithRequiresDiscoveryShort>
+  <!-- EN: Must discover {0} more {1} monolith entities. -->
+  <VoidMonolithRequiresCategory>Harus menemukan {0} entitas monolit {1} lagi.</VoidMonolithRequiresCategory>
+  <!-- EN: Disturbing vision -->
+  <VoidMonolithVisionLabel>Visi mengganggu</VoidMonolithVisionLabel>
+  <!-- EN: {PAWN_nameDef} has had a strange dream. In it, {PAWN_pronoun} saw a black shape, unfurling in space and time, growing and consuming. The shape originated from a nearby crumbled monolith.\n\nUpon waking from the vision, {PAWN_nameDef} feels strangely drawn to the monolith. It calls to {PAWN_objective}. -->
+  <VoidMonolithVisionText>{PAWN_nameDef} telah mengalami mimpi aneh. Di dalamnya, {PAWN_pronoun} melihat bentuk hitam, terurai dalam ruang dan waktu, tumbuh dan mengonsumsi. Bentuk itu berasal dari monolit runtuh terdekat.\n\nSetelah terbangun dari visi, {PAWN_nameDef} merasa tertarik aneh pada monolit. Ia memanggil {PAWN_objective}.</VoidMonolithVisionText>
+  <!-- EN: Choose who should do this -->
+  <VoidMonolithChooseActivator>Pilih siapa yang harus melakukan ini</VoidMonolithChooseActivator>
+  <!-- EN: Target is downed -->
+  <VoidMonolithActivatorDowned>Target tumbang</VoidMonolithActivatorDowned>
+  <!-- EN: Target in mental state -->
+  <VoidMonolithActivatorMentalState>Target dalam keadaan mental</VoidMonolithActivatorMentalState>
+  <!-- EN: Target is busy -->
+  <VoidMonolithActivatorBusy>Target sibuk</VoidMonolithActivatorBusy>
+  <!-- EN: Target is incapable -->
+  <VoidMonolithActivatorIncapable>Target tidak mampu</VoidMonolithActivatorIncapable>
+  <!-- EN: Monolith arrival -->
+  <MonolithArrivalLabel>Kedatangan monolit</MonolithArrivalLabel>
+  <!-- EN: Interacting with the psychic signal has caused a strange structure to appear. -->
+  <MonolithArrivalText>Berinteraksi dengan sinyal psikis telah menyebabkan struktur aneh muncul.</MonolithArrivalText>
+  <!-- EN: It is very similar, if not identical, to the monolith you previously encountered. -->
+  <MonolithArrivalTextExt>Ia sangat serupa, jika bukan identik, dengan monolit yang sebelumnya Anda temui.</MonolithArrivalTextExt>
+  <!-- EN: Can't {0} monolith -->
+  <CantActivateMonolith>Tidak dapat {0} monolit</CantActivateMonolith>
+  <!-- EN: Monolith twisting -->
+  <MonolithTwistingAlert>Monolit memelintir</MonolithTwistingAlert>
+  <!-- EN: Your presence has caused the monolith to twist and morph. Soon the process will be complete. Be prepared for whatever comes next. -->
+  <MonolithTwistingExplanation>Kehadiran Anda telah menyebabkan monolit memelintir dan bermetamorfosis. Segera proses akan selesai. Bersiaplah untuk apa pun berikutnya.</MonolithTwistingExplanation>
+  <!-- EN: Fallen monolith -->
+  <MonolithAutoActivatingLabel>Monolit jatuh</MonolithAutoActivatingLabel>
+  <!-- EN: A wave of dread passes over your colonists. The fallen monolith has begun to stir. Slowly, it begins to twist and rearrange itself, morphing into something new.\n\nWithin a matter of days, the process will be complete. Be prepared for whatever comes next. -->
+  <MonolithAutoActivatingText>Gelombang kengerian melewati kolonista Anda. Monolit jatuh telah mulai bergerak. Perlahan, ia mulai memelintir dan menyusun ulang dirinya, bermetamorfosis menjadi sesuatu yang baru.\n\nDalam hitungan hari, proses akan selesai. Bersiaplah untuk apa pun berikutnya.</MonolithAutoActivatingText>
+  <!-- EN: Void monolith -->
+  <MonolithAutoActivatedLabel>Monolit kehampaan</MonolithAutoActivatedLabel>
+  <!-- EN: The monolith's transformation is almost complete... -->
+  <MonolithAutoActivatedText>Transformasi monolit nyaris selesai...</MonolithAutoActivatedText>
+  <!-- EN: Gray pall -->
+  <LetterLabelGrayPallDescending>Pall abu-abu</LetterLabelGrayPallDescending>
+  <!-- EN: A blanket of gritty fog has descended on this area. The fog smells ancient, somehow, and it stings the skin. The unnatural grayness of it invokes a sense of dread. -->
+  <LetterGrayPallDescending>Selimut kabut berpasir telah turun di area ini. Kabut itu berbau kuno, entah bagaimana, dan menyengat kulit. Keabu-abuan tak alaminya menimbulkan rasa ngeri.</LetterGrayPallDescending>
+  <!-- EN: Awakening the void monolith will engulf your colony in darkness for days and attract powerful entities. Make sure you are well prepared:\n\n- Stockpile food, building material, and weapons.\n- Make sure your colony is well lit, and has ample power. Avoid relying on solar generators.\n- Ensure your colony is well defended, and your colonists are ready to fight.\n\nOnce you awaken the void monolith, there is no going back.\n\nAre you sure you want to continue? -->
+  <VoidAwakeningConfirmationText>Membangkitkan monolit kehampaan akan menelan koloni Anda dalam kegelapan selama berhari-hari dan menarik entitas kuat. Pastikan Anda siap baik:\n\n- Stok makanan, material bangunan, dan senjata.\n- Pastikan koloni Anda terang cukup, dan punya daya memadai. Hindari bergantung generator surya.\n- Pastikan koloni Anda terpertahankan baik, dan kolonista Anda siap bertarung.\n\nSetelah Anda membangkitkan monolit kehampaan, tidak ada jalan kembali.\n\nApakah Anda yakin ingin melanjutkan?</VoidAwakeningConfirmationText>
+  <!-- EN: A sphere of writhing psychic energy rises before {PAWN_nameDef}.\n\n{PAWN_nameDef} feels a presence inside {PAWN_possessive} mind, deeper than any normal human sense. {PAWN_pronoun} stands on the shoreline of an infinite black ocean of power. It beckons {PAWN_objective} in...\n\nNearby archotech devices support the sphere along fragile connections. {PAWN_nameDef} could disrupt them, closing this link between worlds.\n\nOr, {PAWN_pronoun} could step into the sphere and merge with the void. It's unknown what dark power could be gained from such an inhuman act. -->
+  <VoidNodeLetter>Bola energi psikis menggeliat naik di depan {PAWN_nameDef}.\n\n{PAWN_nameDef} merasakan kehadiran di dalam pikiran {PAWN_possessive}, lebih dalam dari indra manusia normal mana pun. {PAWN_pronoun} berdiri di tepi pantai lautan hitam tak terbatas kekuatan. Ia memanggil {PAWN_objective} masuk...\n\nPerangkat archotech terdekat menopang bola di sepanjang koneksi rapuh. {PAWN_nameDef} dapat mengganggunya, menutup tautan antar dunia ini.\n\nAtau, {PAWN_pronoun} dapat melangkah ke dalam bola dan bergabung dengan kehampaan. Tidak diketahui kekuatan gelap apa yang dapat diperoleh dari tindakan tak manusiawi semacam itu.</VoidNodeLetter>
+  <!-- EN: Disrupt the link -->
+  <VoidNodeDisrupt>Ganggu tautan</VoidNodeDisrupt>
+  <!-- EN: Embrace the void -->
+  <VoidNodeEmbrace>Peluk kehampaan</VoidNodeEmbrace>
+  <!-- EN: Postpone -->
+  <VoidNodePostpone>Tunda</VoidNodePostpone>
+  <!-- EN: The psychic flows destabilize and the twisted machinery screams. The swirling void flickers. {PAWN_nameDef} feels it shuddering and collapsing into itself.\n\nThe metallic cavern begins to twist, reshaping like the chamber of a massive heart. Before {PAWN_nameDef} has a chance to scream, {PAWN_pronoun} blinks out of existence.\n\n{PAWN_nameDef} has rejected the void.\n\n{PAWN_possessive} story continues... -->
+  <DisruptTheLinkCredits>Aliran psikis menjadi tak stabil dan mesin bengkok menjerit. Kehampaan berputar berkedip. {PAWN_nameDef} merasakannya bergetar dan runtuh ke dalam dirinya.\n\nGua logam mulai memelintir, membentuk ulang seperti bilik jantung masif. Sebelum {PAWN_nameDef} punya kesempatan berteriak, {PAWN_pronoun} berkedip keluar dari keberadaan.\n\n{PAWN_nameDef} telah menolak kehampaan.\n\nKisah {PAWN_possessive} berlanjut...</DisruptTheLinkCredits>
+  <!-- EN: {PAWN_nameDef} steps into the void and the black ocean floods into {PAWN_objective}, overwhelming every sense, suffusing every thought in {PAWN_possessive} mind.\n\nThe void node has been refocused away from the world, towards one single person. The void structures scream, then blink out of existence.\n\n{PAWN_nameDef} has embraced the void.\n\n{PAWN_possessive} story continues... -->
+  <EmbraceTheVoidCredits>{PAWN_nameDef} melangkah ke dalam kehampaan dan lautan hitam membanjiri {PAWN_objective}, melampaui setiap indra, meresapi setiap pikiran dalam pikiran {PAWN_possessive}.\n\nNode kehampaan telah difokuskan ulang menjauh dari dunia, menuju satu orang tunggal. Struktur-struktur kehampaan menjerit, lalu berkedip keluar dari keberadaan.\n\n{PAWN_nameDef} telah memeluk kehampaan.\n\nKisah {PAWN_possessive} berlanjut...</EmbraceTheVoidCredits>
+  <!-- EN: {PAWN_nameDef} has finished activating {STRUCTURE_definite} -->
+  <StructureActivatedMessage>{PAWN_nameDef} telah selesai mengaktifkan {STRUCTURE_definite}</StructureActivatedMessage>
+  <!-- EN: Structures activated -->
+  <StructuresActivatedAlertLabel>Struktur aktif</StructuresActivatedAlertLabel>
+  <!-- EN: Activate void structures to complete the monolith awakening. -->
+  <StructuresActivatedAlertDescription>Aktifkan struktur kehampaan untuk menyelesaikan kebangkitan monolit.</StructuresActivatedAlertDescription>
+  <!-- EN: {PAWN_nameDef}'s connection to the void monolith has been broken. It must be activated again. -->
+  <GleamingMonolithInterrupted>Koneksi {PAWN_nameDef} dengan monolit kehampaan telah terputus. Ia harus diaktifkan lagi.</GleamingMonolithInterrupted>
+  <!-- EN: Increases the chance of lovin` -->
+  <IncreasesChanceOfLovin>Meningkatkan peluang bercinta</IncreasesChanceOfLovin>
+  <!-- EN: Unnatural {0_label} corpse -->
+  <UnnaturalCorpse>Mayat {0_label} tak alami</UnnaturalCorpse>
+  <!-- EN: Knowledge from study reduced -->
+  <KnowledgeFactorOutdoors>Pengetahuan dari studi berkurang</KnowledgeFactorOutdoors>
+  <!-- EN: Emergence in {0} -->
+  <EmergenceIn>Kemunculan dalam {0}</EmergenceIn>
+  <!-- EN: Something will emerge from the ground in {0}. -->
+  <EmergenceInDesc>Sesuatu akan muncul dari tanah dalam {0}.</EmergenceInDesc>
+  <!-- EN: Bioferrite contained -->
+  <BioferriteHarvesterContained>Bioferrit tertampung</BioferriteHarvesterContained>
+  <!-- EN: per day -->
+  <BioferriteHarvesterPerDay>per hari</BioferriteHarvesterPerDay>
+  <!-- EN: Eject contents -->
+  <BioferriteHarvesterEjectContents>Keluarkan isi</BioferriteHarvesterEjectContents>
+  <!-- EN: Eject all contained {0} onto the ground. -->
+  <BioferriteHarvesterEjectContentsDesc>Keluarkan semua {0} tertampung ke tanah.</BioferriteHarvesterEjectContentsDesc>
+  <!-- EN: Toggle bioferrite unloading -->
+  <BioferriteHarvesterToggleUnloading>Beralih bongkar bioferrit</BioferriteHarvesterToggleUnloading>
+  <!-- EN: When active, colonists will automatically unload bioferrite from the harvester as it is filling up. -->
+  <BioferriteHarvesterToggleUnloadingDesc>Bila aktif, kolonis akan otomatis membongkar bioferrit dari pemanen selagi terisi.</BioferriteHarvesterToggleUnloadingDesc>
+  <!-- EN: Invisible creature detected. -->
+  <ProximityDetectorCreatureDetected>Makhluk tak terlihat terdeteksi.</ProximityDetectorCreatureDetected>
+  <!-- EN: Generating frenzy field. -->
+  <FrenzyInducerEffectDescription>Menghasilkan medan kegilaan.</FrenzyInducerEffectDescription>
+  <!-- EN: This happened due to the influence of a frenzy inducer. -->
+  <MentalBreakReason_FrenzyInducer>Ini terjadi karena pengaruh pemicu kegilaan.</MentalBreakReason_FrenzyInducer>
+  <!-- EN: sleepless psychic pulsation. -->
+  <SleepSuppressorEffectDescription>pulsasi psikis tanpa tidur.</SleepSuppressorEffectDescription>
+  <!-- EN: Being digested by {0_labelShort}. -->
+  <DigestedBy>Dicerna oleh {0_labelShort}.</DigestedBy>
+  <!-- EN: The chimera is {0} -->
+  <MessageChimeraModeChangeSingular>Chimera adalah {0}</MessageChimeraModeChangeSingular>
+  <!-- EN: The chimeras are {0} -->
+  <MessageChimeraModeChangePlural>Para chimera adalah {0}</MessageChimeraModeChangePlural>
+  <!-- EN: temporarily withdrawing. -->
+  <MessageChimeraWithdrawing>sementara mundur.</MessageChimeraWithdrawing>
+  <!-- EN: Chimeras attacking -->
+  <LetterChimerasAttackingLabel>Chimera menyerang</LetterChimerasAttackingLabel>
+  <!-- EN: The chimeras have begun their attack! -->
+  <LetterChimerasAttacking>Para chimera telah memulai serangan mereka!</LetterChimerasAttacking>
+  <!-- EN: No major threats -->
+  <AnomalyFrequency_None>Tidak ada ancaman besar</AnomalyFrequency_None>
+  <!-- EN: Very rare -->
+  <AnomalyFrequency_VeryRare>Sangat jarang</AnomalyFrequency_VeryRare>
+  <!-- EN: Rare -->
+  <AnomalyFrequency_Rare>Jarang</AnomalyFrequency_Rare>
+  <!-- EN: Balanced -->
+  <AnomalyFrequency_Balanced>Seimbang</AnomalyFrequency_Balanced>
+  <!-- EN: Intense -->
+  <AnomalyFrequency_Intense>Intens</AnomalyFrequency_Intense>
+  <!-- EN: Overwhelming -->
+  <AnomalyFrequency_Overwhelming>Sangat besar</AnomalyFrequency_Overwhelming>
+  <!-- EN: Security doors only -->
+  <SecurityDoorsOnly>Pintu keamanan saja</SecurityDoorsOnly>
+</LanguageData>

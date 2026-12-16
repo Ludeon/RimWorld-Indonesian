@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: cataphract armor -->
+  <CataphractArmor.label>zirah kataprak</CataphractArmor.label>
+  <!-- EN: Craft cataphract armor, heavy powered armor that slows the user but which can absorb extreme punishment. Note that these also require advanced components. -->
+  <CataphractArmor.description>Merakit zirah kataprak, zirah berat bertenaga yang memperlambat pengguna tetapi dapat menyerap hantaman ekstrem. Perhatikan bahwa ini juga memerlukan komponen canggih.</CataphractArmor.description>
+  <!-- EN:
+    <li>subject->cataphract armor</li>
+    <li>subject_story->first developed [ANYPAWN_possessive] cataphract-equivalent armor as a method of exploring active volcanoes</li>
+    <li>subject_story->was commissioned to produce custom sets of cataphract armor for Imperial boarding parties</li>
+    <li>subject_story->fought with the rebels and studied the armor of a captured cataphract</li>
+    <li>subject_gerund->crafting cataphract armor</li>
+  -->
+  <CataphractArmor.generalRules.rulesStrings>
+    <li>subject-&gt;pelindung katafrak</li>
+    <li>subject_story-&gt;pertama kali mengembangkan pelindung setara katafrak [ANYPAWN_possessive] sebagai metode untuk menjelajahi gunung berapi aktif</li>
+    <li>subject_story-&gt;ditugaskan untuk memproduksi set baju besi katafrak khusus untuk rombongan asrama Kekaisaran</li>
+    <li>subject_story-&gt;bertarung dengan para pemberontak dan mempelajari baju besi dari katafrak yang ditangkap</li>
+    <li>subject_gerund-&gt;membuat baju besi katafrak</li>
+  </CataphractArmor.generalRules.rulesStrings>
+  <!-- EN: gunlink -->
+  <Gunlink.label>tautan senjata</Gunlink.label>
+  <!-- EN: Build wearable gunlinks to enhance your soldiers' shooting accuracy. -->
+  <Gunlink.description>Membangun gunlink yang dapat dipakai untuk meningkatkan akurasi tembak tentara Anda.</Gunlink.description>
+  <!-- EN:
+    <li>subject->accuracy enhancement</li>
+    <li>subject_story->converted a glitterworld ocular implant into a more generic targeting computer</li>
+    <li>subject_story->was happy at the performance of the factory's gunlinks, though the increased death rate due to helmet loss was troubling</li>
+    <li>subject_story->bulk-purchased gunlinks for the snipers in the army, forbidding them to front-line soldiers</li>
+    <li>subject_gerund->enhancing accuracy with gunlinks</li>
+  -->
+  <Gunlink.generalRules.rulesStrings>
+    <li>subject-&gt;peningkatan akurasi</li>
+    <li>subject_story-&gt;mengubah implan mata glitterworld menjadi komputer penargetan yang lebih umum</li>
+    <li>subject_story-&gt;senang dengan kinerja pabrik pembuat senjata, meskipun peningkatan angka kematian akibat hilangnya helm cukup meresahkan</li>
+    <li>subject_story-&gt;tautan senjata yang dibeli dalam jumlah besar untuk penembak jitu di angkatan darat, melarang mereka untuk tentara garis depan</li>
+    <li>subject_gerund-&gt;meningkatkan akurasi dengan senjata api</li>
+  </Gunlink.generalRules.rulesStrings>
+  <!-- EN: jump packs -->
+  <JumpPack.label>paket lompatan</JumpPack.label>
+  <!-- EN: Build jump packs to perform aerial assaults during combat. -->
+  <JumpPack.description>Membangun paket lompatan untuk melakukan serangan udara selama pertempuran.</JumpPack.description>
+  <!-- EN:
+    <li>subject->jump packs</li>
+    <li>subject->short-distance flight</li>
+    <li>subject_story->operated an entertainment park focused on extreme experiences, including boomrat petting and jump pack courses</li>
+    <li>subject_story->ran mountaineering tours on low-grav planets, where jump packs and oxygen masks were mandatory</li>
+    <li>subject_story->bypassed the turret defenses of officer training with a jump pack assault</li>
+    <li>subject_gerund->performing aerial assaults</li>
+    <li>subject_gerund->crafting jump packs</li>
+  -->
+  <JumpPack.generalRules.rulesStrings>
+    <li>subject-&gt;paket lompat</li>
+    <li>subject-&gt;penerbangan jarak pendek</li>
+    <li>subject_story-&gt;mengoperasikan taman hiburan yang berfokus pada pengalaman ekstrem, termasuk kursus boomrat petting dan jump pack</li>
+    <li>subject_story-&gt;menjalankan tur pendakian gunung di planet-planet dengan gravitasi rendah, di mana paket lompat dan masker oksigen diwajibkan</li>
+    <li>subject_story-&gt;melewati pertahanan menara pelatihan petugas dengan serangan paket lompat</li>
+    <li>subject_gerund-&gt;melakukan serangan udara</li>
+    <li>subject_gerund-&gt;membuat paket lompat</li>
+  </JumpPack.generalRules.rulesStrings>
+  <!-- EN: noble apparel -->
+  <NobleApparel.label>pakaian bangsawan</NobleApparel.label>
+  <!-- EN: Tailor noble-specific apparel like formal shirts and top hats. -->
+  <NobleApparel.description>Menjahit pakaian khusus bangsawan seperti kemeja formal dan topi tinggi.</NobleApparel.description>
+  <!-- EN:
+    <li>subject->formal apparel</li>
+    <li>subject->noble apparel</li>
+    <li>subject_story->crafted formal corsetry for urbworld student graduations</li>
+    <li>subject_story->was employed by a noble house to shape its top hats</li>
+    <li>subject_story->invented a new style of beret that was all the rage for an entire season</li>
+    <li>subject_gerund->tailoring for the nobility</li>
+    <li>subject_gerund->crafting noble apparel</li>
+  -->
+  <NobleApparel.generalRules.rulesStrings>
+    <li>subject-&gt;pakaian formal</li>
+    <li>subject-&gt;pakaian yang mulia</li>
+    <li>subject_story-&gt;membuat korset formal untuk wisuda siswa dunia perkotaan</li>
+    <li>subject_story-&gt;dipekerjakan oleh keluarga bangsawan untuk membentuk topi atasnya</li>
+    <li>subject_story-&gt;menemukan gaya baret baru yang populer sepanjang musim</li>
+    <li>subject_gerund-&gt;menjahit untuk kaum bangsawan</li>
+    <li>subject_gerund-&gt;membuat pakaian mulia</li>
+  </NobleApparel.generalRules.rulesStrings>
+  <!-- EN: royal apparel -->
+  <RoyalApparel.label>pakaian kerajaan</RoyalApparel.label>
+  <!-- EN: Tailor royal apparel of the highest tier, like royal robes and crowns. -->
+  <RoyalApparel.description>Menjahit pakaian kerajaan tingkat tertinggi, seperti jubah kerajaan dan mahkota.</RoyalApparel.description>
+  <!-- EN:
+    <li>subject->royal apparel</li>
+    <li>subject_story->worked for an entire year to create royal robes for a coronation</li>
+    <li>subject_story->studied the heraldric requirements of different noble groups to ensure any outfits were appropriate</li>
+    <li>subject_story->was raised to the Imperial nobility and commissioned their own robes and coronet</li>
+    <li>subject_gerund->tailoring for monarchs</li>
+    <li>subject_gerund->crafting royal apparel</li>
+  -->
+  <RoyalApparel.generalRules.rulesStrings>
+    <li>subject-&gt;pakaian kerajaan</li>
+    <li>subject_story-&gt;bekerja selama setahun penuh untuk membuat jubah kerajaan untuk penobatan</li>
+    <li>subject_story-&gt;mempelajari persyaratan heraldik dari kelompok bangsawan yang berbeda untuk memastikan pakaian apa pun sesuai</li>
+    <li>subject_story-&gt;diangkat menjadi bangsawan Kekaisaran dan menugaskan jubah dan mahkota mereka sendiri</li>
+    <li>subject_gerund-&gt;menjahit untuk raja</li>
+    <li>subject_gerund-&gt;membuat pakaian kerajaan</li>
+  </RoyalApparel.generalRules.rulesStrings>
+</LanguageData>

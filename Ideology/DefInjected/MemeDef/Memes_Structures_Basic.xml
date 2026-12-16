@@ -1,0 +1,285 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: animist -->
+  <Structure_Animist.label>animistis</Structure_Animist.label>
+  <!-- EN: Spirits live in everything around us. In the plants and animals, rivers and trees, sky and stars. The moral structure of the universe springs from the necessity of respecting them. -->
+  <Structure_Animist.description>Roh hidup dalam segala sesuatu di sekitar kita. Dalam tumbuhan dan hewan, sungai dan pohon, langit dan bintang. Struktur moral alam semesta lahir dari keharusan menghormati mereka.</Structure_Animist.description>
+  <!-- EN:
+    <li>memeLeaderNoun-&gt;curate</li>
+    <li>memeLeaderNoun-&gt;speaker</li>
+    <li>memeLeaderAdjective-&gt;universe</li>
+    <li>memeLeaderAdjective-&gt;spirit</li>
+    <li>memeLeaderAdjective-&gt;anima</li>
+    <li>memeHyphenPrefix-&gt;ani</li>
+    <li>memeMoralist-&gt;shaman</li>
+    <li>memeMoralist-&gt;priest</li>
+    <li>memeMoralist-&gt;elder</li>
+  -->
+  <Structure_Animist.generalRules.rulesStrings>
+    <li>memeLeaderNoun-&gt;kurator</li>
+    <li>memeLeaderNoun-&gt;penutur</li>
+    <li>memeLeaderAdjective-&gt;alam semesta</li>
+    <li>memeLeaderAdjective-&gt;roh</li>
+    <li>memeLeaderAdjective-&gt;anima</li>
+    <li>memeHyphenPrefix-&gt;ani</li>
+    <li>memeMoralist-&gt;dukun</li>
+    <li>memeMoralist-&gt;pendeta</li>
+    <li>memeMoralist-&gt;tetua</li>
+  </Structure_Animist.generalRules.rulesStrings>
+  <!-- EN: animist -->
+  <Structure_Animist.symbolPacks.0.adjective>animistis</Structure_Animist.symbolPacks.0.adjective>
+  <!-- EN: animist -->
+  <Structure_Animist.symbolPacks.0.member>animistis</Structure_Animist.symbolPacks.0.member>
+  <!-- EN: animism -->
+  <Structure_Animist.symbolPacks.0.theme>animisme</Structure_Animist.symbolPacks.0.theme>
+  <!-- EN: spiritist -->
+  <Structure_Animist.symbolPacks.1.adjective>spiritistis</Structure_Animist.symbolPacks.1.adjective>
+  <!-- EN: spiritist -->
+  <Structure_Animist.symbolPacks.1.member>spiritistis</Structure_Animist.symbolPacks.1.member>
+  <!-- EN: spiritism -->
+  <Structure_Animist.symbolPacks.1.theme>spiritisme</Structure_Animist.symbolPacks.1.theme>
+  <!-- EN: temple -->
+  <Structure_Animist.worshipRoomLabel>kuil</Structure_Animist.worshipRoomLabel>
+  <!-- EN: archist -->
+  <Structure_Archist.label>archistis</Structure_Archist.label>
+  <!-- EN: Archotechs are the true gods. They know the moral structure of the universe, and serving them is how we will connect with it. -->
+  <Structure_Archist.description>Para archotech adalah dewa sejati. Mereka mengetahui struktur moral alam semesta, dan melayani mereka adalah cara kita terhubung dengannya.</Structure_Archist.description>
+  <!-- EN:
+    <li>memeAdjective-&gt;archic</li>
+    <li>memeAdjective-&gt;archotechnic</li>
+    <li>memeAdjective-&gt;archonic</li>
+    <li>memeHyphenPrefix-&gt;archo</li>
+    <li>memeHyphenPrefix-&gt;arch</li>
+    <li>memeLeaderNoun-&gt;archist</li>
+    <li>memeLeaderNoun-&gt;archotechnist</li>
+    <li>memeLeaderAdjective-&gt;archic</li>
+    <li>memeLeaderAdjective-&gt;exochrome</li>
+    <li>memeMoralist-&gt;priest</li>
+    <li>memeMoralist-&gt;cleric</li>
+    <li>memeMoralist-&gt;rector</li>
+    <li>memeMoralist-&gt;abbot</li>
+  -->
+  <Structure_Archist.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;arkik</li>
+    <li>memeAdjective-&gt;arkoteknis</li>
+    <li>memeAdjective-&gt;arkonis</li>
+    <li>memeHyphenPrefix-&gt;arko</li>
+    <li>memeHyphenPrefix-&gt;ark</li>
+    <li>memeLeaderNoun-&gt;archistis</li>
+    <li>memeLeaderNoun-&gt;arkoteknistis</li>
+    <li>memeLeaderAdjective-&gt;arkik</li>
+    <li>memeLeaderAdjective-&gt;eksokrom</li>
+    <li>memeMoralist-&gt;pendeta</li>
+    <li>memeMoralist-&gt;klergi</li>
+    <li>memeMoralist-&gt;rektor</li>
+    <li>memeMoralist-&gt;abbas</li>
+  </Structure_Archist.generalRules.rulesStrings>
+  <!-- EN: archotechnic -->
+  <Structure_Archist.symbolPacks.0.adjective>arkoteknis</Structure_Archist.symbolPacks.0.adjective>
+  <!-- EN: Archotechnics -->
+  <Structure_Archist.symbolPacks.0.ideoName>Arkoteknis</Structure_Archist.symbolPacks.0.ideoName>
+  <!-- EN: archotechnist -->
+  <Structure_Archist.symbolPacks.0.member>arkoteknistis</Structure_Archist.symbolPacks.0.member>
+  <!-- EN: archotechnology -->
+  <Structure_Archist.symbolPacks.0.theme>arkoteknologi</Structure_Archist.symbolPacks.0.theme>
+  <!-- EN: archist -->
+  <Structure_Archist.symbolPacks.1.adjective>archistis</Structure_Archist.symbolPacks.1.adjective>
+  <!-- EN: Archism -->
+  <Structure_Archist.symbolPacks.1.ideoName>Arkisme</Structure_Archist.symbolPacks.1.ideoName>
+  <!-- EN: archist -->
+  <Structure_Archist.symbolPacks.1.member>archistis</Structure_Archist.symbolPacks.1.member>
+  <!-- EN: archism -->
+  <Structure_Archist.symbolPacks.1.theme>arkisme</Structure_Archist.symbolPacks.1.theme>
+  <!-- EN: shrine -->
+  <Structure_Archist.worshipRoomLabel>kuil kecil</Structure_Archist.worshipRoomLabel>
+  <!-- EN: ideological -->
+  <Structure_Ideological.label>ideologis</Structure_Ideological.label>
+  <!-- EN: There are no gods. The moral structure of the universe is found in our grand narrative of social forces. -->
+  <Structure_Ideological.description>Tidak ada dewa. Struktur moral alam semesta ditemukan dalam naratif agung kita tentang kekuatan sosial.</Structure_Ideological.description>
+  <!-- EN:
+    <li>memeHyphenPrefix-&gt;ideo</li>
+    <li>memeLeaderNoun-&gt;mind</li>
+    <li>memeLeaderNoun-&gt;decider</li>
+    <li>memeLeaderNoun-&gt;leader</li>
+    <li>memeLeaderAdjective-&gt;ethical</li>
+    <li>memeLeaderAdjective-&gt;moral</li>
+    <li>memeLeaderAdjective-&gt;awoken</li>
+    <li>memeMoralist-&gt;counselor</li>
+    <li>memeMoralist-&gt;ethicist</li>
+    <li>memeMoralist-&gt;moralist</li>
+    <li>memeMoralist-&gt;philosopher</li>
+    <li>memeMoralist-&gt;thinker</li>
+    <li>memeMoralist-&gt;academic</li>
+    <li>memeMoralist-&gt;sophist</li>
+  -->
+  <Structure_Ideological.generalRules.rulesStrings>
+    <li>memeHyphenPrefix-&gt;ideo</li>
+    <li>memeLeaderNoun-&gt;pikiran</li>
+    <li>memeLeaderNoun-&gt;penentu</li>
+    <li>memeLeaderNoun-&gt;pemimpin</li>
+    <li>memeLeaderAdjective-&gt;etis</li>
+    <li>memeLeaderAdjective-&gt;moral</li>
+    <li>memeLeaderAdjective-&gt;terjaga</li>
+    <li>memeMoralist-&gt;penasihat</li>
+    <li>memeMoralist-&gt;etikus</li>
+    <li>memeMoralist-&gt;moralis</li>
+    <li>memeMoralist-&gt;filsuf</li>
+    <li>memeMoralist-&gt;pemikir</li>
+    <li>memeMoralist-&gt;akademisi</li>
+    <li>memeMoralist-&gt;sofis</li>
+  </Structure_Ideological.generalRules.rulesStrings>
+  <!-- EN: ethical -->
+  <Structure_Ideological.symbolPacks.0.adjective>etis</Structure_Ideological.symbolPacks.0.adjective>
+  <!-- EN: Ethics -->
+  <Structure_Ideological.symbolPacks.0.ideoName>Etika</Structure_Ideological.symbolPacks.0.ideoName>
+  <!-- EN: ethicist -->
+  <Structure_Ideological.symbolPacks.0.member>etikus</Structure_Ideological.symbolPacks.0.member>
+  <!-- EN: ethics -->
+  <Structure_Ideological.symbolPacks.0.theme>etika</Structure_Ideological.symbolPacks.0.theme>
+  <!-- EN: ideological -->
+  <Structure_Ideological.symbolPacks.1.adjective>ideologis</Structure_Ideological.symbolPacks.1.adjective>
+  <!-- EN: Ideology -->
+  <Structure_Ideological.symbolPacks.1.ideoName>Ideologi</Structure_Ideological.symbolPacks.1.ideoName>
+  <!-- EN: ideologist -->
+  <Structure_Ideological.symbolPacks.1.member>ideolog</Structure_Ideological.symbolPacks.1.member>
+  <!-- EN: ideology -->
+  <Structure_Ideological.symbolPacks.1.theme>ideologi</Structure_Ideological.symbolPacks.1.theme>
+  <!-- EN: just -->
+  <Structure_Ideological.symbolPacks.2.adjective>adil</Structure_Ideological.symbolPacks.2.adjective>
+  <!-- EN: Justice -->
+  <Structure_Ideological.symbolPacks.2.ideoName>Keadilan</Structure_Ideological.symbolPacks.2.ideoName>
+  <!-- EN: justicar -->
+  <Structure_Ideological.symbolPacks.2.member>justiciar</Structure_Ideological.symbolPacks.2.member>
+  <!-- EN: justice -->
+  <Structure_Ideological.symbolPacks.2.theme>keadilan</Structure_Ideological.symbolPacks.2.theme>
+  <!-- EN: sanctuary -->
+  <Structure_Ideological.worshipRoomLabel>tempat suci</Structure_Ideological.worshipRoomLabel>
+  <!-- EN: abstract theist -->
+  <Structure_TheistAbstract.label>teistis abstrak</Structure_TheistAbstract.label>
+  <!-- EN: The god(s) do not have physical form, but are everywhere at once. They know all, and can do anything. Their will defines the moral structure of the universe. -->
+  <Structure_TheistAbstract.description>Dewa tidak memiliki wujud fisik, tetapi ada di mana-mana sekaligus. Mereka mengetahui segalanya, dan dapat melakukan apa saja. Kehendak mereka mendefinisikan struktur moral alam semesta.</Structure_TheistAbstract.description>
+  <!-- EN:
+    <li>memeCreed-&gt;temple</li>
+    <li>memeCreed-&gt;sect</li>
+    <li>memeCreed-&gt;cult</li>
+    <li>memeCreed-&gt;faith</li>
+    <li>memeHyphenPrefix-&gt;theo</li>
+    <li>memeConcept-&gt;creation</li>
+    <li>memeConcept-&gt;life</li>
+    <li>memeLeaderNoun-&gt;bishop</li>
+    <li>memeLeaderNoun-&gt;cardinal</li>
+    <li>memeLeaderNoun-&gt;pope</li>
+    <li>memeLeaderNoun-&gt;divus</li>
+    <li>memeLeaderAdjective-&gt;holy</li>
+    <li>memeLeaderAdjective-&gt;divine</li>
+    <li>memeMoralist-&gt;priest</li>
+    <li>memeMoralist-&gt;pastor</li>
+    <li>memeMoralist-&gt;cleric</li>
+    <li>memeMoralist-&gt;preacher</li>
+    <li>memeMoralist-&gt;rector</li>
+    <li>memeMoralist-&gt;abbot</li>
+  -->
+  <Structure_TheistAbstract.generalRules.rulesStrings>
+    <li>memeCreed-&gt;kuil</li>
+    <li>memeCreed-&gt;sekte</li>
+    <li>memeCreed-&gt;kultus</li>
+    <li>memeCreed-&gt;iman</li>
+    <li>memeHyphenPrefix-&gt;teo</li>
+    <li>memeConcept-&gt;penciptaan</li>
+    <li>memeConcept-&gt;kehidupan</li>
+    <li>memeLeaderNoun-&gt;uskup</li>
+    <li>memeLeaderNoun-&gt;kardinal</li>
+    <li>memeLeaderNoun-&gt;paus</li>
+    <li>memeLeaderNoun-&gt;divus</li>
+    <li>memeLeaderAdjective-&gt;suci</li>
+    <li>memeLeaderAdjective-&gt;ilahi</li>
+    <li>memeMoralist-&gt;pendeta</li>
+    <li>memeMoralist-&gt;pastor</li>
+    <li>memeMoralist-&gt;klergi</li>
+    <li>memeMoralist-&gt;penyiar</li>
+    <li>memeMoralist-&gt;rektor</li>
+    <li>memeMoralist-&gt;abbas</li>
+  </Structure_TheistAbstract.generalRules.rulesStrings>
+  <!-- EN: spiritual -->
+  <Structure_TheistAbstract.symbolPacks.0.adjective>spiritual</Structure_TheistAbstract.symbolPacks.0.adjective>
+  <!-- EN: Spiritism -->
+  <Structure_TheistAbstract.symbolPacks.0.ideoName>Spiritisme</Structure_TheistAbstract.symbolPacks.0.ideoName>
+  <!-- EN: spiritist -->
+  <Structure_TheistAbstract.symbolPacks.0.member>spiritistis</Structure_TheistAbstract.symbolPacks.0.member>
+  <!-- EN: spiritualism -->
+  <Structure_TheistAbstract.symbolPacks.0.theme>spiritualisme</Structure_TheistAbstract.symbolPacks.0.theme>
+  <!-- EN: faithful -->
+  <Structure_TheistAbstract.symbolPacks.1.adjective>beriman</Structure_TheistAbstract.symbolPacks.1.adjective>
+  <!-- EN: Faith -->
+  <Structure_TheistAbstract.symbolPacks.1.ideoName>Iman</Structure_TheistAbstract.symbolPacks.1.ideoName>
+  <!-- EN: faithholder -->
+  <Structure_TheistAbstract.symbolPacks.1.member>pemegang iman</Structure_TheistAbstract.symbolPacks.1.member>
+  <!-- EN: faith -->
+  <Structure_TheistAbstract.symbolPacks.1.theme>iman</Structure_TheistAbstract.symbolPacks.1.theme>
+  <!-- EN: divinist -->
+  <Structure_TheistAbstract.symbolPacks.2.adjective>divinistis</Structure_TheistAbstract.symbolPacks.2.adjective>
+  <!-- EN: Divinism -->
+  <Structure_TheistAbstract.symbolPacks.2.ideoName>Divinisme</Structure_TheistAbstract.symbolPacks.2.ideoName>
+  <!-- EN: divinist -->
+  <Structure_TheistAbstract.symbolPacks.2.member>divinistis</Structure_TheistAbstract.symbolPacks.2.member>
+  <!-- EN: divinity -->
+  <Structure_TheistAbstract.symbolPacks.2.theme>keilahian</Structure_TheistAbstract.symbolPacks.2.theme>
+  <!-- EN: holyist -->
+  <Structure_TheistAbstract.symbolPacks.3.adjective>holyistis</Structure_TheistAbstract.symbolPacks.3.adjective>
+  <!-- EN: Holyism -->
+  <Structure_TheistAbstract.symbolPacks.3.ideoName>Holyisme</Structure_TheistAbstract.symbolPacks.3.ideoName>
+  <!-- EN: holyist -->
+  <Structure_TheistAbstract.symbolPacks.3.member>holyistis</Structure_TheistAbstract.symbolPacks.3.member>
+  <!-- EN: holiness -->
+  <Structure_TheistAbstract.symbolPacks.3.theme>kesucian</Structure_TheistAbstract.symbolPacks.3.theme>
+  <!-- EN: temple -->
+  <Structure_TheistAbstract.worshipRoomLabel>kuil</Structure_TheistAbstract.worshipRoomLabel>
+  <!-- EN: embodied theist -->
+  <Structure_TheistEmbodied.label>teistis berwujud</Structure_TheistEmbodied.label>
+  <!-- EN: The god(s) walk the planets like us, yet they are powerful and immortal as we are not. They decide the moral structure of the universe. -->
+  <Structure_TheistEmbodied.description>Dewa berjalan di planet seperti kita, namun mereka kuat dan abadi seperti kita tidak. Mereka memutuskan struktur moral alam semesta.</Structure_TheistEmbodied.description>
+  <!-- EN:
+    <li>memeCreed-&gt;sect</li>
+    <li>memeCreed-&gt;cult</li>
+    <li>memeCreed-&gt;temple</li>
+    <li>memeCreed-&gt;faith</li>
+    <li>memeHyphenPrefix-&gt;theo</li>
+    <li>memeConcept-&gt;creation</li>
+    <li>memeConcept-&gt;life</li>
+    <li>memeLeaderNoun-&gt;templar</li>
+    <li>memeLeaderAdjective-&gt;divine</li>
+    <li>memeMoralist-&gt;priest</li>
+    <li>memeMoralist-&gt;cleric</li>
+  -->
+  <Structure_TheistEmbodied.generalRules.rulesStrings>
+    <li>memeCreed-&gt;sekte</li>
+    <li>memeCreed-&gt;kultus</li>
+    <li>memeCreed-&gt;kuil</li>
+    <li>memeCreed-&gt;iman</li>
+    <li>memeHyphenPrefix-&gt;teo</li>
+    <li>memeConcept-&gt;penciptaan</li>
+    <li>memeConcept-&gt;kehidupan</li>
+    <li>memeLeaderNoun-&gt;templar</li>
+    <li>memeLeaderAdjective-&gt;ilahi</li>
+    <li>memeMoralist-&gt;pendeta</li>
+    <li>memeMoralist-&gt;klergi</li>
+  </Structure_TheistEmbodied.generalRules.rulesStrings>
+  <!-- EN: spiritual -->
+  <Structure_TheistEmbodied.symbolPacks.0.adjective>spiritual</Structure_TheistEmbodied.symbolPacks.0.adjective>
+  <!-- EN: Spiritism -->
+  <Structure_TheistEmbodied.symbolPacks.0.ideoName>Spiritisme</Structure_TheistEmbodied.symbolPacks.0.ideoName>
+  <!-- EN: spiritist -->
+  <Structure_TheistEmbodied.symbolPacks.0.member>spiritistis</Structure_TheistEmbodied.symbolPacks.0.member>
+  <!-- EN: spiritualism -->
+  <Structure_TheistEmbodied.symbolPacks.0.theme>spiritualisme</Structure_TheistEmbodied.symbolPacks.0.theme>
+  <!-- EN: faithful -->
+  <Structure_TheistEmbodied.symbolPacks.1.adjective>beriman</Structure_TheistEmbodied.symbolPacks.1.adjective>
+  <!-- EN: Faith -->
+  <Structure_TheistEmbodied.symbolPacks.1.ideoName>Iman</Structure_TheistEmbodied.symbolPacks.1.ideoName>
+  <!-- EN: faithholder -->
+  <Structure_TheistEmbodied.symbolPacks.1.member>pemegang iman</Structure_TheistEmbodied.symbolPacks.1.member>
+  <!-- EN: faith -->
+  <Structure_TheistEmbodied.symbolPacks.1.theme>iman</Structure_TheistEmbodied.symbolPacks.1.theme>
+  <!-- EN: pantheon -->
+  <Structure_TheistEmbodied.worshipRoomLabel>panteon</Structure_TheistEmbodied.worshipRoomLabel>
+</LanguageData>

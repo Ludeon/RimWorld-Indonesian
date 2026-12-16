@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: [PAWN_nameDef] managed [PAWN_possessive] family's investments in the arts.\n\n[PAWN_pronoun] chose artists to patronize and worked with them to produce the expressions that most glorify [PAWN_possessive] family, the Imperial church, and the Empire itself. -->
+  <ArtsPatron54.description>[PAWN_nameDef] mengelola investasi keluarga [PAWN_possessive] di bidang seni.\n\n[PAWN_pronoun] memilih seniman untuk dilindungi dan bekerja bersama mereka untuk menghasilkan ekspresi yang paling memuliakan keluarga [PAWN_possessive], gereja Kekaisaran, dan Kekaisaran itu sendiri.</ArtsPatron54.description>
+  <!-- EN: arts patron -->
+  <ArtsPatron54.title>pelindung seni</ArtsPatron54.title>
+  <!-- EN: patron -->
+  <ArtsPatron54.titleShort>pelindung</ArtsPatron54.titleShort>
+  <!-- EN: [PAWN_nameDef]'s family had more children than they had proper titles to inherit. Being of low rank in the birth order, [PAWN_nameDef] was given the honorary title of beastmaster.\n\n[PAWN_nameDef] managed the family's extensive menagerie. While [PAWN_pronoun] never worked hands-on with the beasts, [PAWN_pronoun] connected with them. Few others appreciated [PAWN_objective] the way they did. -->
+  <Beastmaster67.description>Keluarga [PAWN_nameDef] memiliki lebih banyak anak daripada hak waris yang berhak mereka terima. Menjadi peringkat rendah dalam urutan kelahiran, [PAWN_nameDef] diberi gelar kehormatan beastmaster. \n\n[PAWN_nameDef] mengelola kebun binatang keluarga yang luas. Meskipun [PAWN_pronoun] tidak pernah bekerja langsung dengan monster tersebut, [PAWN_pronoun] terhubung dengan mereka. Hanya sedikit orang lain yang mengapresiasi [PAWN_objective] seperti mereka.</Beastmaster67.description>
+  <Beastmaster67.title>pawang binatang</Beastmaster67.title>
+  <Beastmaster67.titleShort>pawang</Beastmaster67.titleShort>
+  <!-- EN: [PAWN_nameDef] held the position of landworker in [PAWN_possessive] royal house. [PAWN_pronoun] managed the family's lands and all the resources on them - both agricultural and mineral.\n\nThough [PAWN_pronoun] would never work the machines [PAWN_objective]self, managing these enterprises required learning the methods of farming and mining in detail. -->
+  <Landworker98.description>[PAWN_nameDef] memegang posisi sebagai pekerja tanah di rumah kerajaan [PAWN_possessive]. [PAWN_pronoun] mengelola tanah keluarga dan semua sumber daya yang ada di dalamnya - baik pertanian maupun mineral. \n\nMeskipun [PAWN_pronoun] tidak akan pernah mengoperasikan mesin [PAWN_objective] itu sendiri, mengelola perusahaan ini memerlukan pembelajaran metode bertani dan pertambangan secara mendetail.</Landworker98.description>
+  <!-- EN: landworker -->
+  <Landworker98.title>pekerja tanah</Landworker98.title>
+  <!-- EN: landworker -->
+  <Landworker98.titleShort>pekerja tanah</Landworker98.titleShort>
+  <!-- EN: When [PAWN_nameDef]'s family's ally was killed, and [PAWN_possessive] young son inherited his throne, [PAWN_nameDef] was appointed as regent to rule in the child's stead.\n\n[PAWN_pronoun] oversaw diverse matters of house and title, from finances to war to greedy relatives intent on usurping the throne. [PAWN_nameDef] never abused [PAWN_possessive] position. -->
+  <Regent9.description>Ketika sekutu keluarga [PAWN_nameDef] terbunuh, dan anak laki-laki [PAWN_possessive] mewarisi tahtanya, [PAWN_nameDef] ditunjuk sebagai bupati untuk memerintah menggantikan anak tersebut. \n\n[PAWN_pronoun] mengawasi beragam urusan rumah dan hak milik, mulai dari keuangan hingga perang hingga kerabat serakah yang berniat merebut takhta. [PAWN_nameDef] tidak pernah menyalahgunakan posisi [PAWN_possessive].</Regent9.description>
+  <!-- EN: regent -->
+  <Regent9.title>bupati</Regent9.title>
+  <!-- EN: regent -->
+  <Regent9.titleShort>bupati</Regent9.titleShort>
+  <!-- EN: As soon as [PAWN_pronoun] was old enough, [PAWN_nameDef] was given the post of spymaster for [PAWN_possessive] house. [PAWN_possessive] cold, calculating nature made [PAWN_objective] a natural at the arts of blade, poison, and betrayal. -->
+  <Spymaster41.description>Segera setelah [PAWN_pronoun] cukup umur, [PAWN_nameDef] diberi jabatan sebagai kepala intel untuk rumah [PAWN_possessive]. [PAWN_possessive] yang dingin dan penuh perhitungan menjadikan [PAWN_objective] ahli dalam seni pedang, racun, dan pengkhianatan.</Spymaster41.description>
+  <!-- EN: spymaster -->
+  <Spymaster41.title>kepala intel</Spymaster41.title>
+  <!-- EN: spymaster -->
+  <Spymaster41.titleShort>kepala intel</Spymaster41.titleShort>
+  <!-- EN: [PAWN_nameDef] was warmaster to a mid-level royal house. [PAWN_pronoun] oversaw military aspects of the family's strategy.\n\nOn the rare occasion a battle occurred, [PAWN_nameDef] directed the military commanders. -->
+  <Warmaster54.description>[PAWN_nameDef] adalah panglima perang rumah kerajaan tingkat menengah. [PAWN_pronoun] mengawasi aspek militer dari strategi keluarga. \n\nPada kesempatan langka terjadi pertempuran, [PAWN_nameDef] mengarahkan komandan militer.</Warmaster54.description>
+  <!-- EN: warmaster -->
+  <Warmaster54.title>panglima perang</Warmaster54.title>
+  <!-- EN: warmaster -->
+  <Warmaster54.titleShort>panglima perang</Warmaster54.titleShort>
+</LanguageData>

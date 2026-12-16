@@ -1,0 +1,153 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: feed babies -->
+  <BottleFeedBaby.label>beri makan bayi</BottleFeedBaby.label>
+  <!-- EN: feeding -->
+  <BottleFeedBaby.gerund>memberi makan</BottleFeedBaby.gerund>
+  <!-- EN: feed -->
+  <BottleFeedBaby.verb>beri makan</BottleFeedBaby.verb>
+  <!-- EN: breastfeed babies -->
+  <BreastfeedBaby.label>susui bayi</BreastfeedBaby.label>
+  <!-- EN: breastfeeding -->
+  <BreastfeedBaby.gerund>menyusui</BreastfeedBaby.gerund>
+  <!-- EN: breastfeed -->
+  <BreastfeedBaby.verb>susui</BreastfeedBaby.verb>
+  <!-- EN: bring babies to safe temperature -->
+  <BringBabyToSafety.label>bawa bayi ke tempat bersuhu aman</BringBabyToSafety.label>
+  <!-- EN: rescuing -->
+  <BringBabyToSafety.gerund>menyelamatkan</BringBabyToSafety.gerund>
+  <!-- EN: rescue -->
+  <BringBabyToSafety.verb>selamatkan</BringBabyToSafety.verb>
+  <!-- EN: carry to mother -->
+  <CarryToBreastfeed.label>bawa ke ibu</CarryToBreastfeed.label>
+  <!-- EN: getting mother to breastfeed -->
+  <CarryToBreastfeed.gerund>membawa ke ibu</CarryToBreastfeed.gerund>
+  <!-- EN: get mother to breastfeed -->
+  <CarryToBreastfeed.verb>bawa ke ibu</CarryToBreastfeed.verb>
+  <!-- EN: carry to gene extractor -->
+  <CarryToGeneExtractor.label>bawa ke ekstraktor gen</CarryToGeneExtractor.label>
+  <!-- EN: extracting genes from -->
+  <CarryToGeneExtractor.gerund>mengekstrak gen dari</CarryToGeneExtractor.gerund>
+  <!-- EN: extract genes -->
+  <CarryToGeneExtractor.verb>ekstrak gen dari</CarryToGeneExtractor.verb>
+  <!-- EN: carry to growth vat -->
+  <CarryToGrowthVat.label>bawa ke tabung pertumbuhan</CarryToGrowthVat.label>
+  <!-- EN: growing -->
+  <CarryToGrowthVat.gerund>menumbuhkan</CarryToGrowthVat.gerund>
+  <!-- EN: grow -->
+  <CarryToGrowthVat.verb>tumbuhkan</CarryToGrowthVat.verb>
+  <!-- EN: carry to subcore scanner -->
+  <CarryToSubcoreScanner.label>bawa ke pemindai subcore</CarryToSubcoreScanner.label>
+  <!-- EN: carrying -->
+  <CarryToSubcoreScanner.gerund>membawa</CarryToSubcoreScanner.gerund>
+  <!-- EN: carry -->
+  <CarryToSubcoreScanner.verb>bawa</CarryToSubcoreScanner.verb>
+  <!-- EN: teach child -->
+  <ChildcarerTeach.label>ajari anak</ChildcarerTeach.label>
+  <!-- EN: teaching -->
+  <ChildcarerTeach.gerund>mengajar</ChildcarerTeach.gerund>
+  <!-- EN: teach -->
+  <ChildcarerTeach.verb>ajari</ChildcarerTeach.verb>
+  <!-- EN: clean pollution -->
+  <CleanClearPollution.label>bersihkan polusi</CleanClearPollution.label>
+  <!-- EN: cleaning pollution -->
+  <CleanClearPollution.gerund>membersihkan polusi</CleanClearPollution.gerund>
+  <!-- EN: clean pollution -->
+  <CleanClearPollution.verb>bersihkan polusi</CleanClearPollution.verb>
+  <!-- EN: create xenogerm -->
+  <CreateXenogerm.label>buat xenogerm</CreateXenogerm.label>
+  <!-- EN: creating xenogerm at -->
+  <CreateXenogerm.gerund>membuat xenogerm di</CreateXenogerm.gerund>
+  <!-- EN: create xenogerm -->
+  <CreateXenogerm.verb>buat xenogerm</CreateXenogerm.verb>
+  <!-- EN: deliver hemogen to prisoners -->
+  <DeliverHemogenToPrisoner.label>berikan hemogen kepada tahanan</DeliverHemogenToPrisoner.label>
+  <!-- EN: delivering hemogen for -->
+  <DeliverHemogenToPrisoner.gerund>memberikan hemogen kepada</DeliverHemogenToPrisoner.gerund>
+  <!-- EN: deliver hemogen for -->
+  <DeliverHemogenToPrisoner.verb>berikan hemogen kepada</DeliverHemogenToPrisoner.verb>
+  <!-- EN: make things at mech gestator -->
+  <DoBillsMechGestator.label>buat barang di gestator mek</DoBillsMechGestator.label>
+  <!-- EN: working at -->
+  <DoBillsMechGestator.gerund>bekerja di</DoBillsMechGestator.gerund>
+  <!-- EN: work at -->
+  <DoBillsMechGestator.verb>bekerja di</DoBillsMechGestator.verb>
+  <!-- EN: make things at subcore encoder -->
+  <DoBillsSubcoreEncoder.label>buat barang di penyandi subcore</DoBillsSubcoreEncoder.label>
+  <!-- EN: working at -->
+  <DoBillsSubcoreEncoder.gerund>bekerja di</DoBillsSubcoreEncoder.gerund>
+  <!-- EN: work -->
+  <DoBillsSubcoreEncoder.verb>bekerja</DoBillsSubcoreEncoder.verb>
+  <!-- EN: empty waste container -->
+  <EmptyWasteContainer.label>kosongkan wadah limbah</EmptyWasteContainer.label>
+  <!-- EN: extracting from -->
+  <EmptyWasteContainer.gerund>mengeluarkan limbah dari</EmptyWasteContainer.gerund>
+  <!-- EN: extract from -->
+  <EmptyWasteContainer.verb>keluarkan dari</EmptyWasteContainer.verb>
+  <!-- EN: enter gene extractor -->
+  <EnterGeneExtractor.label>masuk ke ekstraktor gen</EnterGeneExtractor.label>
+  <!-- EN: entering -->
+  <EnterGeneExtractor.gerund>memasuki</EnterGeneExtractor.gerund>
+  <!-- EN: enter -->
+  <EnterGeneExtractor.verb>masuk ke</EnterGeneExtractor.verb>
+  <!-- EN: enter growth vat -->
+  <EnterGrowthVat.label>masuk ke tabung pertumbuhan</EnterGrowthVat.label>
+  <!-- EN: entering -->
+  <EnterGrowthVat.gerund>memasuki</EnterGrowthVat.gerund>
+  <!-- EN: enter -->
+  <EnterGrowthVat.verb>masuk ke</EnterGrowthVat.verb>
+  <!-- EN: enter subcore scanner -->
+  <EnterSubcoreScanner.label>masuk ke pemindai subcore</EnterSubcoreScanner.label>
+  <!-- EN: entering -->
+  <EnterSubcoreScanner.gerund>memasuki</EnterSubcoreScanner.gerund>
+  <!-- EN: enter -->
+  <EnterSubcoreScanner.verb>masuk ke</EnterSubcoreScanner.verb>
+  <!-- EN: administer hemogen -->
+  <FeedHemogen.label>beri hemogen</FeedHemogen.label>
+  <!-- EN: administering hemogen to -->
+  <FeedHemogen.gerund>memberikan hemogen kepada</FeedHemogen.gerund>
+  <!-- EN: administer hemogen to -->
+  <FeedHemogen.verb>berikan hemogen kepada</FeedHemogen.verb>
+  <!-- EN: haul mechs to charger -->
+  <HaulMechsToCharger.label>angkut mek ke pengisi ulang</HaulMechsToCharger.label>
+  <!-- EN: hauling -->
+  <HaulMechsToCharger.gerund>mengangkut</HaulMechsToCharger.gerund>
+  <!-- EN: haul -->
+  <HaulMechsToCharger.verb>angkut</HaulMechsToCharger.verb>
+  <!-- EN: haul resources to carrier -->
+  <HaulToCarrier.label>angkut sumber daya ke pengangkut</HaulToCarrier.label>
+  <HaulToCarrier.gerund>mengangkut ke</HaulToCarrier.gerund>
+  <HaulToCarrier.verb>angkut ke</HaulToCarrier.verb>
+  <!-- EN: bank genepack -->
+  <HaulToGeneBank.label>simpan paket gen di bank gen</HaulToGeneBank.label>
+  <!-- EN: banking -->
+  <HaulToGeneBank.gerund>menyimpan di</HaulToGeneBank.gerund>
+  <!-- EN: bank -->
+  <HaulToGeneBank.verb>simpan di</HaulToGeneBank.verb>
+  <!-- EN: carry to growth vat -->
+  <HaulToGrowthVat.label>isi tabung pertumbuhan</HaulToGrowthVat.label>
+  <!-- EN: filling -->
+  <HaulToGrowthVat.gerund>mengisi</HaulToGrowthVat.gerund>
+  <!-- EN: fill -->
+  <HaulToGrowthVat.verb>isi</HaulToGrowthVat.verb>
+  <!-- EN: haul resources to subcore scanner -->
+  <HaulToSubcoreScanner.label>angkut sumber daya ke pemindai subcore</HaulToSubcoreScanner.label>
+  <HaulToSubcoreScanner.gerund>mengangkut ke</HaulToSubcoreScanner.gerund>
+  <HaulToSubcoreScanner.verb>angkut ke</HaulToSubcoreScanner.verb>
+  <!-- EN: haul resources to wastepack atomizer -->
+  <HaulToWastepackAtomizer.label>angkut sumber daya ke atomizer paket limbah</HaulToWastepackAtomizer.label>
+  <HaulToWastepackAtomizer.gerund>mengangkut ke</HaulToWastepackAtomizer.gerund>
+  <HaulToWastepackAtomizer.verb>angkut ke</HaulToWastepackAtomizer.verb>
+  <!-- EN: play with babies -->
+  <PlayWithBaby.label>bermain dengan bayi</PlayWithBaby.label>
+  <!-- EN: playing with -->
+  <PlayWithBaby.gerund>bermain dengan</PlayWithBaby.gerund>
+  <!-- EN: play with -->
+  <PlayWithBaby.verb>bermain dengan</PlayWithBaby.verb>
+  <!-- EN: repair mech -->
+  <RepairMech.label>perbaiki mek</RepairMech.label>
+  <!-- EN: repairing -->
+  <RepairMech.gerund>memperbaiki</RepairMech.gerund>
+  <!-- EN: repair -->
+  <RepairMech.verb>perbaiki</RepairMech.verb>
+</LanguageData>

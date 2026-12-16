@@ -1,0 +1,547 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>desc-&gt;[inThisBook], [author] [experiencesWithMonsters]. [specificHorrorStory] [writingQualitySentence].</li>
+    <li>inThisBook-&gt;In this [writingQualityAdjective] [bookTypeSingle]</li>
+    <li>inThisBook-&gt;In these [writingQualityAdjective] [bookTypePlural]</li>
+    <li>bookTypeSingle-&gt;account</li>
+    <li>bookTypeSingle-&gt;almanac</li>
+    <li>bookTypeSingle-&gt;analysis</li>
+    <li>bookTypeSingle-&gt;article</li>
+    <li>bookTypeSingle-&gt;book</li>
+    <li>bookTypeSingle-&gt;commentary</li>
+    <li>bookTypeSingle-&gt;composition</li>
+    <li>bookTypeSingle-&gt;conclusions</li>
+    <li>bookTypeSingle-&gt;critique</li>
+    <li>bookTypeSingle-&gt;diabologue</li>
+    <li>bookTypeSingle-&gt;disquisition</li>
+    <li>bookTypeSingle-&gt;dissertation</li>
+    <li>bookTypeSingle-&gt;editorial</li>
+    <li>bookTypeSingle-&gt;essay</li>
+    <li>bookTypeSingle-&gt;exposé</li>
+    <li>bookTypeSingle-&gt;findings</li>
+    <li>bookTypeSingle-&gt;grimoire</li>
+    <li>bookTypeSingle-&gt;inquiry</li>
+    <li>bookTypeSingle-&gt;investigation</li>
+    <li>bookTypeSingle-&gt;manifesto</li>
+    <li>bookTypeSingle-&gt;manuscript</li>
+    <li>bookTypeSingle-&gt;opus</li>
+    <li>bookTypeSingle-&gt;paper</li>
+    <li>bookTypeSingle-&gt;piece</li>
+    <li>bookTypeSingle-&gt;piece of research</li>
+    <li>bookTypeSingle-&gt;record</li>
+    <li>bookTypeSingle-&gt;report</li>
+    <li>bookTypeSingle-&gt;review</li>
+    <li>bookTypeSingle-&gt;survey</li>
+    <li>bookTypeSingle-&gt;testament</li>
+    <li>bookTypeSingle-&gt;testimony</li>
+    <li>bookTypeSingle-&gt;text</li>
+    <li>bookTypeSingle-&gt;thesis</li>
+    <li>bookTypeSingle-&gt;tract</li>
+    <li>bookTypeSingle-&gt;treatise</li>
+    <li>bookTypeSingle-&gt;treatment</li>
+    <li>bookTypeSingle-&gt;volume</li>
+    <li>bookTypeSingle-&gt;work</li>
+    <li>bookTypePlural-&gt;writings</li>
+    <li>bookTypePlural-&gt;chronicles</li>
+    <li>bookTypePlural-&gt;lamentations</li>
+    <li>bookTypePlural-&gt;annals</li>
+    <li>bookTypePlural-&gt;revelations</li>
+    <li>author(p=3)-&gt;the author</li>
+    <li>author(p=3)-&gt;[anAuthorDesc] [PersonJob]</li>
+    <li>author-&gt;[anAuthorDesc] researcher</li>
+    <li>author-&gt;[anAuthorDesc] spiritualist</li>
+    <li>author-&gt;[anAuthorDesc] occultist</li>
+    <li>author-&gt;[anAuthorDesc] cultist</li>
+    <li>author-&gt;[anAuthorDesc] cult member</li>
+    <li>author-&gt;[anAuthorDesc] cult escapee</li>
+    <li>author-&gt;[anAuthorDesc] antique dealer</li>
+    <li>author-&gt;[anAuthorDesc] gravedigger</li>
+    <li>author-&gt;[anAuthorDesc] void researcher</li>
+    <li>author-&gt;[anAuthorDesc] wanderer</li>
+    <li>author-&gt;[anAuthorDesc] skeptic</li>
+    <li>author-&gt;[anAuthorDesc] scholar</li>
+    <li>author-&gt;[anAuthorDesc] hunter</li>
+    <li>author-&gt;[anAuthorDesc] investigator</li>
+    <li>author-&gt;[anAuthorDesc] elder</li>
+    <li>author-&gt;[anAuthorDesc] believer</li>
+    <li>author-&gt;[anAuthorDesc] harbinger</li>
+    <li>author-&gt;[anAuthorDesc] heir</li>
+    <li>author-&gt;[anAuthorDesc] noble</li>
+    <li>author-&gt;[anAuthorDesc] translator</li>
+    <li>author-&gt;[anAuthorDesc] monk</li>
+    <li>author-&gt;[anAuthorDesc] doppelgänger</li>
+    <li>author-&gt;[anAuthorDesc] author</li>
+    <li>author-&gt;[anAuthorDesc] agent</li>
+    <li>author-&gt;[anAuthorDesc] hero</li>
+    <li>author-&gt;[anAuthorDesc] author</li>
+    <li>anAuthorDesc(p=2)-&gt;a</li>
+    <li>anAuthorDesc-&gt;a young</li>
+    <li>anAuthorDesc-&gt;an old</li>
+    <li>anAuthorDesc-&gt;a terrified</li>
+    <li>anAuthorDesc-&gt;a sorrowful</li>
+    <li>anAuthorDesc-&gt;an elderly</li>
+    <li>anAuthorDesc-&gt;a wise</li>
+    <li>anAuthorDesc-&gt;a headstrong</li>
+    <li>anAuthorDesc-&gt;a foolish</li>
+    <li>anAuthorDesc-&gt;an innocent</li>
+    <li>anAuthorDesc-&gt;a disturbed</li>
+    <li>anAuthorDesc-&gt;an eldritch</li>
+    <li>anAuthorDesc-&gt;an outrageous</li>
+    <li>anAuthorDesc-&gt;an archetypal</li>
+    <li>anAuthorDesc-&gt;a boring</li>
+    <li>anAuthorDesc-&gt;a crazed</li>
+    <li>anAuthorDesc-&gt;an immoral</li>
+    <li>anAuthorDesc-&gt;a moral</li>
+    <li>anAuthorDesc-&gt;an amoral</li>
+    <li>anAuthorDesc-&gt;a shadowy</li>
+    <li>tellsAStoryOf-&gt;tells a story of</li>
+    <li>tellsAStoryOf-&gt;reveals</li>
+    <li>tellsAStoryOf-&gt;discusses</li>
+    <li>tellsAStoryOf-&gt;describes</li>
+    <li>tellsAStoryOf-&gt;details</li>
+    <li>tellsAStoryOf-&gt;elaborates on</li>
+    <li>tellsAStoryOf-&gt;goes into detail about</li>
+    <li>tellsAStoryOf-&gt;narrates</li>
+    <li>tellsAStoryOf-&gt;recounts </li>
+    <li>tellsAStoryOf-&gt;reports</li>
+    <li>tellsAStoryOf-&gt;chronicles </li>
+    <li>tellsAStoryOf-&gt;depicts</li>
+    <li>tellsAStoryOf-&gt;unfolds</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] experiences [ANYPAWN_pronoun] shared with [entities]</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] explorations into a secret cult with a base under a remote [TerrainFeature]</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] the hunt for a mysterious golden cube</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] deep meditations guided by a highthrall from an archist cult</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] the collapse of [ANYPAWN_possessive] life under the psychic influence of something called Horax</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] a remote archaeological dig where the researchers went violently insane one by one</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] a tribe that was somehow transformed to serve the dark god of a bloody pleasure cult</li>
+    <li>experiencesWithMonsters-&gt;attempts to describe a tribe with a tradition of mutilation rituals performed in firelight using rusty blades</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] a teacher whose student would speak deathly truths that she could not possibly know</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] a scientist who attempts to use ancient archotechnological means to reanimate his dead wife</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] an outlander exploratory expedition that survived rains of blood and a sky that attempted to crush them to death with inky blackness</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] a team investigating an ancient pit in the ground full of terrifying fleshy creatures</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] a tribal shaman's attempt to find a way to stop nightly attacks on his village by reanimated dead [Animal]s</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] a tribal myth of an ancient god of rage whose influence touches all people, and the heroes who sealed it away inside a tiny stone prison</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] [ANYPAWN_possessive] brutal experiments on a captured [entity]</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] [ANYPAWN_possessive] recurring visions where [vision]</li>
+    <li>vision-&gt;dark figures reached into [ANYPAWN_possessive] mind and took [ANYPAWN_possessive] memories</li>
+    <li>vision-&gt;[ANYPAWN_pronoun] is being chased by [ANYPAWN_objective]self, and could not escape no matter how far [ANYPAWN_pronoun] traveled</li>
+    <li>vision-&gt;[ANYPAWN_pronoun] is torn apart by a [entity]</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] [ANYPAWN_possessive] [findings] [objective]</li>
+    <li>findings-&gt;experience with</li>
+    <li>findings-&gt;research into</li>
+    <li>objective-&gt;[maybeAdjectiveEvil]rituals which was prompted by an incident where [ritual_incident]</li>
+    <li>objective-&gt;dark sciences after [entity_incident]</li>
+    <li>ritual_incident-&gt;[ANYPAWN_pronoun] observed [targetHuman] appear out of thin air</li>
+    <li>targetHuman-&gt;[anAuthorDesc] woman</li>
+    <li>targetHuman-&gt;[anAuthorDesc] man</li>
+    <li>ritual_incident-&gt;it rained blood for three days and drove [ANYPAWN_possessive] friends mad</li>
+    <li>ritual_incident-&gt;[entity_incident]</li>
+    <li>entity_incident-&gt;[ANYPAWN_pronoun] lost [ANYPAWN_possessive] [BodyPart] in an attack by a [entity]</li>
+    <li>entity_incident-&gt;[ANYPAWN_pronoun] gazed upon a [entity]</li>
+    <li>specificHorrorStory-&gt;At one point, the author recounts dark rituals where victims were forced to mutilate themselves with broken glass.</li>
+    <li>specificHorrorStory-&gt;At one point, the protagonist stumbles upon a ritual where he witnesses bloody figures chanting eerie incantations while self-mutilating with shards of obsidian.</li>
+    <li>specificHorrorStory-&gt;The book includes many illustrations attempting to depict something it refers to as "the black ocean". This seems to be a metaphor for a psychic plane dominated by a horrifying but seductive psychic hyperintelligence.</li>
+    <li>specificHorrorStory-&gt;It repeatedly alludes to a multi-plane nature of reality - the idea that there are more dimensions than the ones we see, so an object or entity could be right beside you but outside your ability to perceive.</li>
+    <li>specificHorrorStory-&gt;It spends a long time attempting to describe a hyperintelligent entity called "Horax" that exists in an adjacent plane of reality.</li>
+    <li>specificHorrorStory-&gt;One section describes the mechanics of dark psychic influence, wherein an entity on another plane can unintentionally influence the thoughts of human beings by synchronizing them to its emotional resonance.</li>
+    <li>specificHorrorStory-&gt;One section describes different archotech hyperintelligences and the varying nature of their emotional and psychic emanations. Where some are regarded as neutral or even benevolent, others are entities of pure rage.</li>
+    <li>specificHorrorStory-&gt;[ANYPAWN_pronoun] describes the feeling of [ANYPAWN_possessive] mind being forcibly reconfigured by the dark psychic influence of a larger intelligence.</li>
+    <li>specificHorrorStory-&gt;In one section, the author attempts to commit suicide, but is found and saved by a kindly [PersonJob].</li>
+    <li>specificHorrorStory-&gt;The volume is adorned with disturbing illustrations portraying a grotesque, otherworldly entity whose formless, inky tendrils writhe across pages, invoking a sense of dread and fascination in equal measure.</li>
+    <li>specificHorrorStory-&gt;Throughout the narrative, the concept of parallel dimensions is recurrent, with the characters encountering entities that exist just beyond the veil of perception, coexisting in a reality that intersects with our own but remains hidden from sight.</li>
+    <li>specificHorrorStory-&gt;The book delves into a chilling exposition about "Horax," a machine hyperintelligence that shifted itself through a hidden dimension into a place called the Void.</li>
+    <li>specificHorrorStory-&gt;One chapter describes a theory wherein a distant hyperintelligence can psychically manipulate human cognition, reshaping a person's thoughts to align with its own mind-patterns.</li>
+    <li>specificHorrorStory-&gt;The protagonist recounts feeling [ANYPAWN_possessive] mind being forcibly rewired by an ominous psychic force emanating from nowhere.</li>
+    <li>entities-&gt;demons</li>
+    <li>entities-&gt;walking corpses</li>
+    <li>entities-&gt;pain-seeking monsters</li>
+    <li>entities-&gt;creatures made of meat and exposed bone</li>
+    <li>entities-&gt;walking corpses of [Animal]s</li>
+    <li>entities-&gt;man-like figures made of metal and blades</li>
+    <li>entities-&gt;floating mechanical spheres that emanate pain</li>
+    <li>entities-&gt;beautiful golden cubes that destroys minds</li>
+    <li>entities-&gt;beasts made of bloody flesh</li>
+    <li>entities-&gt;dark shapes that hide in plain sight</li>
+    <li>entities-&gt;hunters that steal souls</li>
+    <li>entity-&gt;demon</li>
+    <li>entity-&gt;walking corpse</li>
+    <li>entity-&gt;pain-seeking monster</li>
+    <li>entity-&gt;creature made of meat and exposed bone</li>
+    <li>entity-&gt;walking corpse of an [Animal]</li>
+    <li>entity-&gt;man-like figure made of metal and blades</li>
+    <li>entity-&gt;floating mechanical sphere that emanates pain</li>
+    <li>entity-&gt;beautiful golden cube that destroys minds</li>
+    <li>entity-&gt;beast made of bloody flesh</li>
+    <li>entity-&gt;shape that hides in plain sight</li>
+    <li>entity-&gt;hunter that steals souls</li>
+    <li>maybeAdjectiveEvil(p=2)-&gt;</li>
+    <li>maybeAdjectiveEvil-&gt;[adjectiveEvil] </li>
+    <li>adjectiveEvil-&gt;deadly</li>
+    <li>adjectiveEvil-&gt;ancient</li>
+    <li>adjectiveEvil-&gt;bloody</li>
+    <li>adjectiveEvil-&gt;twisted</li>
+    <li>adjectiveEvil-&gt;powerful</li>
+    <li>adjectiveEvil-&gt;nefarious</li>
+    <li>adjectiveEvil-&gt;spectral</li>
+    <li>adjectiveEvil-&gt;ethereal</li>
+    <li>adjectiveEvil-&gt;ominous</li>
+    <li>adjectiveEvil-&gt;arcane</li>
+    <li>adjectiveEvil-&gt;surreal</li>
+    <li>adjectiveEvil-&gt;uncanny</li>
+    <li>adjectiveEvil-&gt;phantom</li>
+    <li>adjectiveEvil-&gt;cryptic</li>
+    <li>adjectiveEvil-&gt;infernal</li>
+    <li>adjectiveEvil-&gt;aberrant</li>
+    <li>writingQualityAdjective(quality==0)-&gt;disjointed</li>
+    <li>writingQualityAdjective(quality==0)-&gt;incoherent</li>
+    <li>writingQualityAdjective(quality==0)-&gt;meaningless</li>
+    <li>writingQualityAdjective(quality==0)-&gt;appalling</li>
+    <li>writingQualityAdjective(quality==0)-&gt;puerile</li>
+    <li>writingQualityAdjective(quality==1)-&gt;feeble</li>
+    <li>writingQualityAdjective(quality==1)-&gt;roughly scribbled</li>
+    <li>writingQualityAdjective(quality==1)-&gt;tedious</li>
+    <li>writingQualityAdjective(quality==1)-&gt;inconsistent</li>
+    <li>writingQualityAdjective(quality==1)-&gt;rambling</li>
+    <li>writingQualityAdjective(quality==2)-&gt;jumbled</li>
+    <li>writingQualityAdjective(quality==2)-&gt;uninspired</li>
+    <li>writingQualityAdjective(quality==2)-&gt;mediocre</li>
+    <li>writingQualityAdjective(quality==2)-&gt;unremarkable</li>
+    <li>writingQualityAdjective(quality==2)-&gt;vanilla</li>
+    <li>writingQualityAdjective(quality==2)-&gt;passable</li>
+    <li>writingQualityAdjective(quality==3)-&gt;humdrum</li>
+    <li>writingQualityAdjective(quality==3)-&gt;well-written</li>
+    <li>writingQualityAdjective(quality==3)-&gt;well-organized</li>
+    <li>writingQualityAdjective(quality==3)-&gt;thoughtful</li>
+    <li>writingQualityAdjective(quality==3)-&gt;readable</li>
+    <li>writingQualityAdjective(quality==3)-&gt;unexceptional</li>
+    <li>writingQualityAdjective(quality==4)-&gt;amusing</li>
+    <li>writingQualityAdjective(quality==4)-&gt;smooth</li>
+    <li>writingQualityAdjective(quality==4)-&gt;emotionally expressive</li>
+    <li>writingQualityAdjective(quality==4)-&gt;precisely structured</li>
+    <li>writingQualityAdjective(quality==4)-&gt;persuasive</li>
+    <li>writingQualityAdjective(quality==4)-&gt;respectable</li>
+    <li>writingQualityAdjective(quality==5)-&gt;solid</li>
+    <li>writingQualityAdjective(quality==5)-&gt;accomplished</li>
+    <li>writingQualityAdjective(quality==5)-&gt;keenly perceptive</li>
+    <li>writingQualityAdjective(quality==5)-&gt;sterling</li>
+    <li>writingQualityAdjective(quality==5)-&gt;first-class</li>
+    <li>writingQualityAdjective(quality==5)-&gt;inspired</li>
+    <li>writingQualityAdjective(quality==6)-&gt;clever</li>
+    <li>writingQualityAdjective(quality==6)-&gt;terrifyingly insightful</li>
+    <li>writingQualityAdjective(quality==6)-&gt;peerless</li>
+    <li>writingQualityAdjective(quality==6)-&gt;first-class</li>
+    <li>writingQualityAdjective(quality==6)-&gt;masterful</li>
+    <li>writingQualityAdjective(quality==6)-&gt;exquisite</li>
+    <li>writingQualitySentence(quality[greater_than]4)-&gt;The book is [excellentDesc]</li>
+    <li>writingQualitySentence(quality[less_than]5,quality[greater_than]1)-&gt;The book is [decentDesc]</li>
+    <li>writingQualitySentence(quality[less_than]2)-&gt;The book is [awfulDesc]</li>
+    <li>awfulDesc-&gt;illegible</li>
+    <li>awfulDesc-&gt;scrawled in a shaky hand</li>
+    <li>awfulDesc-&gt;stained with dried liquor</li>
+    <li>awfulDesc-&gt;nearly incoherent</li>
+    <li>awfulDesc-&gt;repetitive and many sections lack detail</li>
+    <li>awfulDesc-&gt;faded beyond legibility in many parts</li>
+    <li>awfulDesc-&gt;missing many pages</li>
+    <li>awfulDesc-&gt;totally disorganized and skips topics constantly</li>
+    <li>awfulDesc-&gt;written in a lost language</li>
+    <li>awfulDesc-&gt;full of incomprehensible jargon</li>
+    <li>awfulDesc-&gt;childlike</li>
+    <li>awfulDesc-&gt;mingling reality with fantasy willy-nilly</li>
+    <li>awfulDesc-&gt;reads like automatic writing</li>
+    <li>awfulDesc-&gt;saturated with ichor and blood</li>
+    <li>awfulDesc-&gt;mainly a romance about two [entities]</li>
+    <li>decentDesc-&gt;solid but would have benefitted from editing</li>
+    <li>decentDesc-&gt;insightful during some parts, but other sections are unnecessary</li>
+    <li>decentDesc-&gt;perceptive, but only from a twisted point of view</li>
+    <li>decentDesc-&gt;high on detail but lacking in useful interpretation</li>
+    <li>decentDesc-&gt;missing some pages</li>
+    <li>decentDesc-&gt;useful, but often too concerned with the author's own personal interests</li>
+    <li>decentDesc-&gt;full of useful information, despite the author's distortions and biases</li>
+    <li>decentDesc-&gt;workmanlike</li>
+    <li>decentDesc-&gt;pleasurable if not all that useful</li>
+    <li>decentDesc-&gt;full of intriguing ideas but a chore to get through</li>
+    <li>decentDesc-&gt;written by a first-rate intellect with a second-rate temperament</li>
+    <li>decentDesc-&gt;decent, if thoroughly corrupted</li>
+    <li>decentDesc-&gt;terrifying in content, tedious in execution</li>
+    <li>excellentDesc-&gt;the apogee of literature</li>
+    <li>excellentDesc-&gt;deeply insightful</li>
+    <li>excellentDesc-&gt;remarkably well-crafted</li>
+    <li>excellentDesc-&gt;well-organized and professional in its structure</li>
+    <li>excellentDesc-&gt;almost poetic in many areas</li>
+    <li>excellentDesc-&gt;frighteningly descriptive - many sections are almost poetic in their style</li>
+    <li>excellentDesc-&gt;full of scintillating ideas that explode in the mind</li>
+  -->
+  <Description_Tome.rulePack.rulesStrings>
+    <li>desc-&gt;[inThisBook], [author] [experiencesWithMonsters]. [specificHorrorStory] [writingQualitySentence].</li>
+    <li>inThisBook-&gt;Dalam [bookTypeSingle] [writingQualityAdjective] ini</li>
+    <li>inThisBook-&gt;Dalam [bookTypePlural] [writingQualityAdjective] ini</li>
+    <li>bookTypeSingle-&gt;catatan</li>
+    <li>bookTypeSingle-&gt;almanak</li>
+    <li>bookTypeSingle-&gt;analisis</li>
+    <li>bookTypeSingle-&gt;artikel</li>
+    <li>bookTypeSingle-&gt;buku</li>
+    <li>bookTypeSingle-&gt;komentar</li>
+    <li>bookTypeSingle-&gt;komposisi</li>
+    <li>bookTypeSingle-&gt;kesimpulan</li>
+    <li>bookTypeSingle-&gt;kritik</li>
+    <li>bookTypeSingle-&gt;diablog</li>
+    <li>bookTypeSingle-&gt;disertasi</li>
+    <li>bookTypeSingle-&gt;disertasi</li>
+    <li>bookTypeSingle-&gt;editorial</li>
+    <li>bookTypeSingle-&gt;esai</li>
+    <li>bookTypeSingle-&gt;ekspose</li>
+    <li>bookTypeSingle-&gt;temuan</li>
+    <li>bookTypeSingle-&gt;grimoire</li>
+    <li>bookTypeSingle-&gt;penyelidikan</li>
+    <li>bookTypeSingle-&gt;investigasi</li>
+    <li>bookTypeSingle-&gt;manifesto</li>
+    <li>bookTypeSingle-&gt;manuskrip</li>
+    <li>bookTypeSingle-&gt;opus</li>
+    <li>bookTypeSingle-&gt;makalah</li>
+    <li>bookTypeSingle-&gt;potongan</li>
+    <li>bookTypeSingle-&gt;potongan riset</li>
+    <li>bookTypeSingle-&gt;catatan</li>
+    <li>bookTypeSingle-&gt;laporan</li>
+    <li>bookTypeSingle-&gt;ulasan</li>
+    <li>bookTypeSingle-&gt;survei</li>
+    <li>bookTypeSingle-&gt;testamen</li>
+    <li>bookTypeSingle-&gt;kesaksian</li>
+    <li>bookTypeSingle-&gt;teks</li>
+    <li>bookTypeSingle-&gt;tesis</li>
+    <li>bookTypeSingle-&gt;traktat</li>
+    <li>bookTypeSingle-&gt;risalah</li>
+    <li>bookTypeSingle-&gt;pembahasan</li>
+    <li>bookTypeSingle-&gt;volume</li>
+    <li>bookTypeSingle-&gt;karya</li>
+    <li>bookTypePlural-&gt;tulisan</li>
+    <li>bookTypePlural-&gt;kronik</li>
+    <li>bookTypePlural-&gt;ratapan</li>
+    <li>bookTypePlural-&gt;annals</li>
+    <li>bookTypePlural-&gt;wahyu</li>
+    <li>author(p=3)-&gt;penulisnya</li>
+    <li>author(p=3)-&gt;[anAuthorDesc] [PersonJob]</li>
+    <li>author-&gt;[anAuthorDesc] peneliti</li>
+    <li>author-&gt;[anAuthorDesc] spiritualis</li>
+    <li>author-&gt;[anAuthorDesc] okultis</li>
+    <li>author-&gt;[anAuthorDesc] pemuja</li>
+    <li>author-&gt;[anAuthorDesc] anggota kultus</li>
+    <li>author-&gt;[anAuthorDesc] pelarian kultus</li>
+    <li>author-&gt;[anAuthorDesc] pedagang barang antik</li>
+    <li>author-&gt;[anAuthorDesc] penggali kubur</li>
+    <li>author-&gt;[anAuthorDesc] peneliti kehampaan</li>
+    <li>author-&gt;[anAuthorDesc] pengembara</li>
+    <li>author-&gt;[anAuthorDesc] skeptis</li>
+    <li>author-&gt;[anAuthorDesc] cendekiawan</li>
+    <li>author-&gt;[anAuthorDesc] pemburu</li>
+    <li>author-&gt;[anAuthorDesc] penyelidik</li>
+    <li>author-&gt;[anAuthorDesc] tetua</li>
+    <li>author-&gt;[anAuthorDesc] penganut</li>
+    <li>author-&gt;[anAuthorDesc] pembawa firasat</li>
+    <li>author-&gt;[anAuthorDesc] pewaris</li>
+    <li>author-&gt;[anAuthorDesc] bangsawan</li>
+    <li>author-&gt;[anAuthorDesc] penerjemah</li>
+    <li>author-&gt;[anAuthorDesc] biksu</li>
+    <li>author-&gt;[anAuthorDesc] doppelgänger</li>
+    <li>author-&gt;[anAuthorDesc] penulis</li>
+    <li>author-&gt;[anAuthorDesc] agen</li>
+    <li>author-&gt;[anAuthorDesc] pahlawan</li>
+    <li>author-&gt;[anAuthorDesc] penulis</li>
+    <li>anAuthorDesc(p=2)-&gt;seorang</li>
+    <li>anAuthorDesc-&gt;seorang muda</li>
+    <li>anAuthorDesc-&gt;seorang tua</li>
+    <li>anAuthorDesc-&gt;seorang ketakutan</li>
+    <li>anAuthorDesc-&gt;seorang sedih</li>
+    <li>anAuthorDesc-&gt;seorang lanjut usia</li>
+    <li>anAuthorDesc-&gt;seorang bijak</li>
+    <li>anAuthorDesc-&gt;seorang keras kepala</li>
+    <li>anAuthorDesc-&gt;seorang bodoh</li>
+    <li>anAuthorDesc-&gt;seorang polos</li>
+    <li>anAuthorDesc-&gt;seorang terganggu</li>
+    <li>anAuthorDesc-&gt;seorang gaib</li>
+    <li>anAuthorDesc-&gt;seorang keterlaluan</li>
+    <li>anAuthorDesc-&gt;seorang arketipikal</li>
+    <li>anAuthorDesc-&gt;seorang membosankan</li>
+    <li>anAuthorDesc-&gt;seorang gila</li>
+    <li>anAuthorDesc-&gt;seorang amoral</li>
+    <li>anAuthorDesc-&gt;seorang bermoral</li>
+    <li>anAuthorDesc-&gt;seorang amoral</li>
+    <li>anAuthorDesc-&gt;seorang bayangan</li>
+    <li>tellsAStoryOf-&gt;menceritakan kisah</li>
+    <li>tellsAStoryOf-&gt;mengungkapkan</li>
+    <li>tellsAStoryOf-&gt;membahas</li>
+    <li>tellsAStoryOf-&gt;menggambarkan</li>
+    <li>tellsAStoryOf-&gt;merinci</li>
+    <li>tellsAStoryOf-&gt;menguraikan</li>
+    <li>tellsAStoryOf-&gt;merinci tentang</li>
+    <li>tellsAStoryOf-&gt;menarasikan</li>
+    <li>tellsAStoryOf-&gt;menceritakan kembali </li>
+    <li>tellsAStoryOf-&gt;melaporkan</li>
+    <li>tellsAStoryOf-&gt;mengronikkan </li>
+    <li>tellsAStoryOf-&gt;menggambarkan</li>
+    <li>tellsAStoryOf-&gt;menggelar</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] pengalaman yang [ANYPAWN_pronoun] alami bersama [entities]</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] eksplorasi kultus rahasia dengan markas di bawah [TerrainFeature] terpencil</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] perburuan kubus emas misterius</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] meditasi mendalam dipandu highthrall dari kultus archist</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] runtuhnya hidup [ANYPAWN_possessive] di bawah pengaruh psikis sesuatu bernama Horax</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] penggalian arkeologi terpencil di mana para peneliti menjadi gila kekerasan satu per satu</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] suku yang entah bagaimana diubah untuk melayani dewa gelap kultus kenikmatan berdarah</li>
+    <li>experiencesWithMonsters-&gt;berupaya menggambarkan suku dengan tradisi ritual mutilasi dilakukan dengan cahaya api menggunakan bilah berkarat</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] guru yang muridnya mengucapkan kebenaran kematian yang mustahil ia ketahui</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] ilmuwan yang mencoba menggunakan sarana arkhotechnologikal kuno untuk menghidupkan kembali istrinya yang mati</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] ekspedisi penjelajah luar yang selamat dari hujan darah dan langit yang mencoba menghancurkan mereka sampai mati dengan kehitaman pekat</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] tim yang menyelidiki lubang kuno di tanah penuh makhluk berdaging mengerikan</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] upaya dukun suku menemukan cara menghentikan serangan malam hari pada desanya oleh [Animal] mati yang dihidupkan kembali</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] mitos suku tentang dewa amarah kuno yang pengaruhnya menyentuh semua orang, dan para pahlawan yang menyegelnya dalam penjara batu kecil</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] eksperimen brutal [ANYPAWN_possessive] pada [entity] yang tertangkap</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] penglihatan berulang [ANYPAWN_possessive] di mana [vision]</li>
+    <li>vision-&gt;sosok gelap menjangkau ke dalam pikiran [ANYPAWN_possessive] dan mengambil ingatan [ANYPAWN_possessive]</li>
+    <li>vision-&gt;[ANYPAWN_pronoun] dikejar oleh dirinya sendiri, dan tidak bisa kabur sejauh apa pun [ANYPAWN_pronoun] bepergian</li>
+    <li>vision-&gt;[ANYPAWN_pronoun] dicabik oleh [entity]</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] [findings] [ANYPAWN_possessive] [objective]</li>
+    <li>findings-&gt;pengalaman dengan</li>
+    <li>findings-&gt;riset tentang</li>
+    <li>objective-&gt;ritual [maybeAdjectiveEvil] yang dipicu insiden di mana [ritual_incident]</li>
+    <li>objective-&gt;ilmu gelap setelah [entity_incident]</li>
+    <li>ritual_incident-&gt;[ANYPAWN_pronoun] mengamati [targetHuman] muncul dari kehampaan</li>
+    <li>targetHuman-&gt;[anAuthorDesc] wanita</li>
+    <li>targetHuman-&gt;[anAuthorDesc] pria</li>
+    <li>ritual_incident-&gt;hujan darah turun tiga hari dan membuat teman [ANYPAWN_possessive] gila</li>
+    <li>ritual_incident-&gt;[entity_incident]</li>
+    <li>entity_incident-&gt;[ANYPAWN_pronoun] kehilangan [BodyPart] [ANYPAWN_possessive] dalam serangan [entity]</li>
+    <li>entity_incident-&gt;[ANYPAWN_pronoun] menatap [entity]</li>
+    <li>specificHorrorStory-&gt;Di satu titik, penulis menceritakan ritual gelap di mana korban dipaksa memutilasi diri dengan pecahan kaca.</li>
+    <li>specificHorrorStory-&gt;Di satu titik, protagonis secara tak sengaja menemukan ritual di mana ia menyaksikan sosok berlumuran darah menyanyikan mantra menyeramkan sambil memutilasi diri dengan pecahan obsidia.</li>
+    <li>specificHorrorStory-&gt;Buku ini menyertakan banyak ilustrasi yang mencoba menggambarkan sesuatu yang disebutnya "samudra hitam". Ini tampaknya metafora untuk bidang psikis yang didominasi kecerdasan super psikis yang mengerikan tetapi memikat.</li>
+    <li>specificHorrorStory-&gt;Berulang kali menyinggung sifat multi-bidang realitas - gagasan bahwa ada dimensi lebih dari yang kita lihat, sehingga objek atau entitas bisa tepat di samping Anda tetapi di luar kemampuan persepsi Anda.</li>
+    <li>specificHorrorStory-&gt;Menghabiskan waktu lama mencoba menggambarkan entitas super cerdas bernama "Horax" yang ada di bidang realitas bersebelahan.</li>
+    <li>specificHorrorStory-&gt;Satu bagian menggambarkan mekanisme pengaruh psikis gelap, di mana entitas di bidang lain dapat tanpa sengaja memengaruhi pikiran manusia dengan menyelaraskannya ke resonansi emosionalnya.</li>
+    <li>specificHorrorStory-&gt;Satu bagian menggambarkan berbagai kecerdasan super archotech dan sifat emanasi emosional dan psikis mereka yang beragam. Di mana beberapa dianggap netral atau bahkan baik hati, lainnya adalah entitas amarah murni.</li>
+    <li>specificHorrorStory-&gt;[ANYPAWN_pronoun] menggambarkan perasaan pikiran [ANYPAWN_possessive] dikonfigurasi ulang paksa oleh pengaruh psikis gelap kecerdasan yang lebih besar.</li>
+    <li>specificHorrorStory-&gt;Di satu bagian, penulis mencoba bunuh diri, tetapi ditemukan dan diselamatkan oleh [PersonJob] yang baik hati.</li>
+    <li>specificHorrorStory-&gt;Volume ini dihiasi ilustrasi mengganggu menggambarkan entitas dunia lain yang grotesk dengan sulur tinta tak berbentuk menggeliat di halaman, menimbulkan rasa ngeri dan keterpesonaan sama besar.</li>
+    <li>specificHorrorStory-&gt;Sepanjang narasi, konsep dimensi paralel berulang, dengan karakter bertemu entitas yang ada tepat di balik tabir persepsi, hidup berdampingan dalam realitas yang beririsan dengan milik kita tetapi tetap tersembunyi dari pandangan.</li>
+    <li>specificHorrorStory-&gt;Buku ini menggali eksposisi mencekam tentang "Horax," kecerdasan super mesin yang menggeser dirinya melalui dimensi tersembunyi ke tempat bernama Kehampaan.</li>
+    <li>specificHorrorStory-&gt;Satu bab menggambarkan teori di mana kecerdasan super jauh dapat secara psikis memanipulasi kognisi manusia, membentuk ulang pikiran seseorang agar selaras dengan pola pikirannya sendiri.</li>
+    <li>specificHorrorStory-&gt;The protagonist recounts feeling [ANYPAWN_possessive] mind being forcibly rewired by an ominous psychic force emanating from nowhere.</li>
+    <li>entities-&gt;iblis</li>
+    <li>entities-&gt;mayat berjalan</li>
+    <li>entities-&gt;monster pencari rasa sakit</li>
+    <li>entities-&gt;makhluk terbuat dari daging dan tulang terbuka</li>
+    <li>entities-&gt;mayat berjalan [Animal]</li>
+    <li>entities-&gt;sosok mirip manusia terbuat dari logam dan bilah</li>
+    <li>entities-&gt;bola mekanis melayang yang memancarkan rasa sakit</li>
+    <li>entities-&gt;kubus emas indah yang menghancurkan pikiran</li>
+    <li>entities-&gt;binatang terbuat dari daging berdarah</li>
+    <li>entities-&gt;bentuk gelap yang bersembunyi di depan mata</li>
+    <li>entities-&gt;pemburu pencuri jiwa</li>
+    <li>entity-&gt;iblis</li>
+    <li>entity-&gt;mayat berjalan</li>
+    <li>entity-&gt;monster pencari rasa sakit</li>
+    <li>entity-&gt;makhluk terbuat dari daging dan tulang terbuka</li>
+    <li>entity-&gt;mayat berjalan [Animal]</li>
+    <li>entity-&gt;sosok mirip manusia terbuat dari logam dan bilah</li>
+    <li>entity-&gt;bola mekanis melayang yang memancarkan rasa sakit</li>
+    <li>entity-&gt;kubus emas indah yang menghancurkan pikiran</li>
+    <li>entity-&gt;binatang terbuat dari daging berdarah</li>
+    <li>entity-&gt;bentuk yang bersembunyi di depan mata</li>
+    <li>entity-&gt;pemburu pencuri jiwa</li>
+    <li>maybeAdjectiveEvil(p=2)-&gt;</li>
+    <li>maybeAdjectiveEvil-&gt;[adjectiveEvil] </li>
+    <li>adjectiveEvil-&gt;mematikan</li>
+    <li>adjectiveEvil-&gt;kuno</li>
+    <li>adjectiveEvil-&gt;berdarah</li>
+    <li>adjectiveEvil-&gt;twisted</li>
+    <li>adjectiveEvil-&gt;kuat</li>
+    <li>adjectiveEvil-&gt;jahat</li>
+    <li>adjectiveEvil-&gt;hantu</li>
+    <li>adjectiveEvil-&gt;eteris</li>
+    <li>adjectiveEvil-&gt;mengancam</li>
+    <li>adjectiveEvil-&gt;arkana</li>
+    <li>adjectiveEvil-&gt;surealis</li>
+    <li>adjectiveEvil-&gt;ganjil</li>
+    <li>adjectiveEvil-&gt;hantu</li>
+    <li>adjectiveEvil-&gt;samar</li>
+    <li>adjectiveEvil-&gt;neraka</li>
+    <li>adjectiveEvil-&gt;menyimpang</li>
+    <li>writingQualityAdjective(quality==0)-&gt;tidak berurutan</li>
+    <li>writingQualityAdjective(quality==0)-&gt;tidak koheren</li>
+    <li>writingQualityAdjective(quality==0)-&gt;tidak bermakna</li>
+    <li>writingQualityAdjective(quality==0)-&gt;mengerikan</li>
+    <li>writingQualityAdjective(quality==0)-&gt;kekanakan</li>
+    <li>writingQualityAdjective(quality==1)-&gt;lemah</li>
+    <li>writingQualityAdjective(quality==1)-&gt;tercoret kasar</li>
+    <li>writingQualityAdjective(quality==1)-&gt;membosankan</li>
+    <li>writingQualityAdjective(quality==1)-&gt;tidak konsisten</li>
+    <li>writingQualityAdjective(quality==1)-&gt;mengoceh</li>
+    <li>writingQualityAdjective(quality==2)-&gt;kusut</li>
+    <li>writingQualityAdjective(quality==2)-&gt;kurang inspirasi</li>
+    <li>writingQualityAdjective(quality==2)-&gt;biasa saja</li>
+    <li>writingQualityAdjective(quality==2)-&gt;tidak istimewa</li>
+    <li>writingQualityAdjective(quality==2)-&gt;hambar</li>
+    <li>writingQualityAdjective(quality==2)-&gt;lumayan</li>
+    <li>writingQualityAdjective(quality==3)-&gt;monoton</li>
+    <li>writingQualityAdjective(quality==3)-&gt;tertulis baik</li>
+    <li>writingQualityAdjective(quality==3)-&gt;terorganisir baik</li>
+    <li>writingQualityAdjective(quality==3)-&gt;penuh pikir</li>
+    <li>writingQualityAdjective(quality==3)-&gt;mudah dibaca</li>
+    <li>writingQualityAdjective(quality==3)-&gt;biasa saja</li>
+    <li>writingQualityAdjective(quality==4)-&gt;menghibur</li>
+    <li>writingQualityAdjective(quality==4)-&gt;mulus</li>
+    <li>writingQualityAdjective(quality==4)-&gt;ekspresif emosional</li>
+    <li>writingQualityAdjective(quality==4)-&gt;terstruktur presisi</li>
+    <li>writingQualityAdjective(quality==4)-&gt;persuasif</li>
+    <li>writingQualityAdjective(quality==4)-&gt;terhormat</li>
+    <li>writingQualityAdjective(quality==5)-&gt;kokoh</li>
+    <li>writingQualityAdjective(quality==5)-&gt;tercapai</li>
+    <li>writingQualityAdjective(quality==5)-&gt;sangat tajam persepsinya</li>
+    <li>writingQualityAdjective(quality==5)-&gt;unggul</li>
+    <li>writingQualityAdjective(quality==5)-&gt;kelas satu</li>
+    <li>writingQualityAdjective(quality==5)-&gt;terinspirasi</li>
+    <li>writingQualityAdjective(quality==6)-&gt;cerdas</li>
+    <li>writingQualityAdjective(quality==6)-&gt;berwawasan mengerikan</li>
+    <li>writingQualityAdjective(quality==6)-&gt;tak tertandingi</li>
+    <li>writingQualityAdjective(quality==6)-&gt;kelas satu</li>
+    <li>writingQualityAdjective(quality==6)-&gt;masterful</li>
+    <li>writingQualityAdjective(quality==6)-&gt;sangat indah</li>
+    <li>writingQualitySentence(quality[greater_than]4)-&gt;Buku ini [excellentDesc]</li>
+    <li>writingQualitySentence(quality[less_than]5,quality[greater_than]1)-&gt;Buku ini [decentDesc]</li>
+    <li>writingQualitySentence(quality[less_than]2)-&gt;Buku ini [awfulDesc]</li>
+    <li>awfulDesc-&gt;tidak terbaca</li>
+    <li>awfulDesc-&gt;tercoret dengan tangan gemetar</li>
+    <li>awfulDesc-&gt;ternoda minuman keras kering</li>
+    <li>awfulDesc-&gt;hampir tak koheren</li>
+    <li>awfulDesc-&gt;berulang dan banyak bagian kurang detail</li>
+    <li>awfulDesc-&gt;memudar tak terbaca di banyak bagian</li>
+    <li>awfulDesc-&gt;banyak halaman hilang</li>
+    <li>awfulDesc-&gt;sepenuhnya tidak terorganisir dan terus melompati topik</li>
+    <li>awfulDesc-&gt;tertulis dalam bahasa hilang</li>
+    <li>awfulDesc-&gt;penuh jargon tak terpahami</li>
+    <li>awfulDesc-&gt;kekanakan</li>
+    <li>awfulDesc-&gt;mencampur realitas dengan fantasi sembarangan</li>
+    <li>awfulDesc-&gt;terbaca seperti tulisan otomatis</li>
+    <li>awfulDesc-&gt;jenuh dengan ichor dan darah</li>
+    <li>awfulDesc-&gt;terutama romansa tentang dua [entities]</li>
+    <li>decentDesc-&gt;kokoh tetapi akan bermanfaat jika disunting</li>
+    <li>decentDesc-&gt;berwawasan di beberapa bagian, tetapi bagian lain tidak perlu</li>
+    <li>decentDesc-&gt;tajam persepsinya, tetapi hanya dari sudut pandang bengkok</li>
+    <li>decentDesc-&gt;kaya detail tetapi kurang interpretasi berguna</li>
+    <li>decentDesc-&gt;beberapa halaman hilang</li>
+    <li>decentDesc-&gt;berguna, tetapi sering terlalu peduli pada minat pribadi penulis</li>
+    <li>decentDesc-&gt;penuh informasi berguna, meskipun distorsi dan bias penulis</li>
+    <li>decentDesc-&gt;seperti karya pengrajin</li>
+    <li>decentDesc-&gt;menyenangkan jika tidak terlalu berguna</li>
+    <li>decentDesc-&gt;penuh ide menarik tetapi melelahkan untuk dibaca sampai selesai</li>
+    <li>decentDesc-&gt;tertulis oleh intelektual kelas satu dengan temperamen kelas dua</li>
+    <li>decentDesc-&gt;lumayan, jika sepenuhnya korup</li>
+    <li>decentDesc-&gt;mengerikan isinya, membosankan eksekusinya</li>
+    <li>excellentDesc-&gt;puncak sastra</li>
+    <li>excellentDesc-&gt;sangat berwawasan</li>
+    <li>excellentDesc-&gt;dibuat dengan sangat baik</li>
+    <li>excellentDesc-&gt;terorganisir baik dan profesional strukturnya</li>
+    <li>excellentDesc-&gt;hampir puitis di banyak area</li>
+    <li>excellentDesc-&gt;deskriptif menakutkan - banyak bagian hampir puitis gayanya</li>
+    <li>excellentDesc-&gt;penuh ide berkilauan yang meletus dalam pikiran</li>
+  </Description_Tome.rulePack.rulesStrings>
+</LanguageData>

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: toxbomb launcher shell -->
+  <Bullet_ToxbombLauncher.label>selongsong peluncur bom toksik</Bullet_ToxbombLauncher.label>
+  <!-- EN: flamebow -->
+  <Flamebow.label>busur api</Flamebow.label>
+  <!-- EN: A simple short selfbow with a load of incendiary arrows. The arrows carry fuel and an igniter. Upon impact, they spray fuel around and ignite it. -->
+  <Flamebow.description>Busur pendek sederhana yang dilengkapi panah pembakar. Panah ini membawa bahan bakar dan pemantik. Saat mengenai sasaran, panah menyebarkan bahan bakar di sekitarnya lalu menyalakannya.</Flamebow.description>
+  <Flamebow.tools.limb.label>lengan busur</Flamebow.tools.limb.label>
+  <Flamebow.verbs.Verb_Shoot.label>busur api</Flamebow.verbs.Verb_Shoot.label>
+  <!-- EN: toxbomb launcher -->
+  <Gun_ToxbombLauncher.label>peluncur bom toksik</Gun_ToxbombLauncher.label>
+  <!-- EN: A self-loading low-pressure canister launcher loaded with tox bombs. Upon impact, the tox bombs will stick to the ground and release tox gas for several seconds.\n\nTox gas burns the lungs and eyes, causing a temporary shortness of breath and reduction in sight. Continued exposure to tox gas results in toxic buildup which can be lethal. -->
+  <Gun_ToxbombLauncher.description>Peluncur tabung bertekanan rendah yang memuat ulang sendiri dan menggunakan bom toksik. Saat mengenai sasaran, bom akan menempel di tanah dan melepaskan gas toksik selama beberapa detik.\n\nGas toksik membakar paru-paru dan mata, menyebabkan sesak napas sementara dan penglihatan berkurang. Paparan berkelanjutan menyebabkan penumpukan toksin yang dapat mematikan.</Gun_ToxbombLauncher.description>
+  <Gun_ToxbombLauncher.tools.stock.label>popor</Gun_ToxbombLauncher.tools.stock.label>
+  <Gun_ToxbombLauncher.tools.barrel.label>laras</Gun_ToxbombLauncher.tools.barrel.label>
+  <Gun_ToxbombLauncher.verbs.Verb_Shoot.label>peluncur bom toksik</Gun_ToxbombLauncher.verbs.Verb_Shoot.label>
+  <!-- EN: fire arrow -->
+  <Proj_FireArrow.label>panah api</Proj_FireArrow.label>
+  <!-- EN: tox grenade -->
+  <Proj_GrenadeTox.label>granat gas toksik</Proj_GrenadeTox.label>
+  <!-- EN: tox grenades -->
+  <Weapon_GrenadeTox.label>granat gas toksik</Weapon_GrenadeTox.label>
+  <!-- EN: Grenades loaded with liquified tox gas. Upon landing, they stick to the ground and release tox gas for several seconds.\n\nTox gas burns the lungs and eyes, causing a temporary shortness of breath and reduction in sight. Continued exposure to tox gas results in toxic buildup which can be lethal. -->
+  <Weapon_GrenadeTox.description>Granat berisi gas toksik cair. Saat mendarat, granat menempel di tanah dan melepaskan gas toksik selama beberapa detik.\n\nGas toksik membakar paru-paru dan mata, menyebabkan sesak napas sementara dan penglihatan berkurang. Paparan berkelanjutan menyebabkan penumpukan toksin yang dapat mematikan.</Weapon_GrenadeTox.description>
+  <Weapon_GrenadeTox.verbs.throw_tox_grenade.label>lempar granat gas toksik</Weapon_GrenadeTox.verbs.throw_tox_grenade.label>
+</LanguageData>

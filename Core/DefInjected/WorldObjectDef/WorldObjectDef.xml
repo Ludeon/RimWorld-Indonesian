@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <AbandonedCamp.description>Perkemahan yang telah ditinggalkan.</AbandonedCamp.description>
+  <AbandonedCamp.label>perkemahan terbengkalai</AbandonedCamp.label>
+  <AbandonedSettlement.description>Permukiman yang telah ditinggalkan.</AbandonedSettlement.description>
+  <AbandonedSettlement.label>permukiman terbengkalai</AbandonedSettlement.label>
+  <Ambush.description>penyergapan yang sedang berjalan.</Ambush.description>
+  <Ambush.label>penyergapan</Ambush.label>
+  <AttackedNonPlayerCaravan.description>Karavan yang sedang diserang.</AttackedNonPlayerCaravan.description>
+  <AttackedNonPlayerCaravan.label>karavan yang diserang</AttackedNonPlayerCaravan.label>
+  <Camp.description>Karavan mendirikan perkemahan sementara di sini.</Camp.description>
+  <Camp.label>perkemahan</Camp.label>
+  <Caravan.description>Sekelompok orang yang sedang bepergian.</Caravan.description>
+  <Caravan.label>karavan</Caravan.label>
+  <Debug_Arena.label>arena debug</Debug_Arena.label>
+  <DestroyedSettlement.description>Permukiman yang telah hancur.</DestroyedSettlement.description>
+  <DestroyedSettlement.label>permukiman hancur</DestroyedSettlement.label>
+  <EscapeShip.description>Lokasi kapal tersembunyi yang dapat membantu Anda melarikan diri dari planet ini.</EscapeShip.description>
+  <EscapeShip.label>kapal yang mendarat</EscapeShip.label>
+  <PeaceTalks.description>Lokasi yang ditetapkan untuk perundingan damai.</PeaceTalks.description>
+  <PeaceTalks.label>perundingan damai</PeaceTalks.label>
+  <PocketMap.label>peta saku</PocketMap.label>
+  <RoutePlannerWaypoint.description>Titik rute sementara.</RoutePlannerWaypoint.description>
+  <RoutePlannerWaypoint.label>titik rute</RoutePlannerWaypoint.label>
+  <Settlement.description>Markas salah satu faksi.</Settlement.description>
+  <Settlement.label>permukiman</Settlement.label>
+  <Site.label>lokasi</Site.label>
+  <TravellingTransporters.description>Kapsul angkut yang sedang terbang.</TravellingTransporters.description>
+  <TravellingTransporters.label>kapsul angkut</TravellingTransporters.label>
+</LanguageData>

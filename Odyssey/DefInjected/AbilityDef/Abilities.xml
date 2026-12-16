@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: call drop pods -->
+  <CallDropPods.label>panggilan drop pod</CallDropPods.label>
+  <!-- EN: Summon drop pods that you can use to travel to another location. -->
+  <CallDropPods.description>Panggil drop pod yang dapat Anda gunakan untuk bepergian ke lokasi lain.</CallDropPods.description>
+  <!-- EN: call mechanoids -->
+  <CallMechanoids.label>sebut mekanoid</CallMechanoids.label>
+  <!-- EN: Summon hostile mechanoids to a location using drop pods. They will attack all nearby humans - friend or foe. -->
+  <CallMechanoids.description>Panggil mekanoid musuh ke suatu lokasi menggunakan drop pod. Mereka akan menyerang semua manusia di dekatnya - teman atau musuh.</CallMechanoids.description>
+  <!-- EN: deactivate mechanoid -->
+  <DeactivateMechanoid.label>menonaktifkan mekanoid</DeactivateMechanoid.label>
+  <!-- EN: Permanently disable a hostile mechanoid. -->
+  <DeactivateMechanoid.description>Nonaktifkan mekanoid musuh secara permanen.</DeactivateMechanoid.description>
+  <!-- EN: egg spew -->
+  <EggSpew.label>muntahan telur</EggSpew.label>
+  <!-- EN: Launch an egg sac and a spray of acidic sludge at the target area. The sludge will stick to targets and burn them. -->
+  <EggSpew.description>Luncurkan kantung telur dan semprotkan lumpur asam ke area target. Lumpur tersebut akan menempel pada sasaran dan membakarnya.</EggSpew.description>
+  <!-- EN: sludge spew -->
+  <SludgeSpew.label>semburan lumpur</SludgeSpew.label>
+  <!-- EN: Spray an acidic sludge all over the target area. The sludge will stick to targets and burn them. -->
+  <SludgeSpew.description>Semprotkan lumpur asam ke seluruh area target. Lumpur tersebut akan menempel pada sasaran dan membakarnya.</SludgeSpew.description>
+  <!-- EN: terror roar -->
+  <TerrorRoar.label>raungan teror</TerrorRoar.label>
+  <!-- EN: Release a terrifying roar which has a chance to send nearby hostile humans and animals fleeing in terror. -->
+  <TerrorRoar.description>Melepaskan raungan mengerikan yang berpeluang membuat manusia dan hewan di dekatnya lari ketakutan.</TerrorRoar.description>
+  <!-- EN: thrumbo roar -->
+  <ThrumboRoar.label>suara gemuruh</ThrumboRoar.label>
+  <!-- EN: Command the thrumbo to release a deafening roar. This has a chance to cause hostile humans and animals to tremble in fear, reducing their movement speed and manipulation. -->
+  <ThrumboRoar.description>Melepaskan raungan kuat yang berpeluang menyebabkan manusia dan hewan musuh gemetar ketakutan, mengurangi kecepatan gerakan dan manipulasi mereka.</ThrumboRoar.description>
+  <!-- EN: war trumpet -->
+  <WarTrumpet.label>terompet perang</WarTrumpet.label>
+  <!-- EN: Command the animal to release a powerful roar. This has a chance to cause hostile humans and animals to tremble in fear, reducing their movement speed and manipulation. -->
+  <WarTrumpet.description>Melepaskan raungan kuat yang berpeluang menyebabkan manusia dan hewan musuh gemetar ketakutan, mengurangi kecepatan gerakan dan manipulasi mereka.</WarTrumpet.description>
+</LanguageData>

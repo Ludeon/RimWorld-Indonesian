@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: brazier -->
+  <Brazier.label>perapian terbuka</Brazier.label>
+  <!-- EN: A bowl-shaped furnishing used to hold a fire. Will light the surroundings and create heat. -->
+  <Brazier.description>Perabot berbentuk mangkuk untuk menahan api. Akan menyalakan sekitarnya dan menciptakan panas.</Brazier.description>
+  <!-- EN: drape -->
+  <Drape.label>hiasan gantung</Drape.label>
+  <!-- EN: A decorative sheet hanging from a vertical wooden frame. Appropriate for royal rooms. -->
+  <Drape.description>Lembaran dekoratif yang menggantung dari bingkai kayu vertikal. Pantas untuk ruangan kerajaan.</Drape.description>
+  <!-- EN: grand meditation throne -->
+  <GrandThrone.label>takhta meditasi agung</GrandThrone.label>
+  <!-- EN: A massive, ornate chair, designed for a dignity-focused psycaster to sit and meditate. Reigning on a throne is a form of meditation that builds up psyfocus. For dignity psycasters, more impressive meditation thrones and thronerooms increase the rate of psyfocus gain. -->
+  <GrandThrone.description>Kursi besar dan mewah, dirancang agar psikaster yang berfokus pada dignitas dapat duduk dan bermeditasi. Memerintah di takhta adalah bentuk meditasi yang membangun fokus psi. Bagi psikaster dignitas, takhta meditasi dan ruang takhta yang lebih mengesankan meningkatkan laju perolehan fokus psi.</GrandThrone.description>
+  <!-- EN: Throne ownership requires a person with a royal title. -->
+  <GrandThrone.comps.CompAssignableToPawn_Throne.noAssignablePawnsDesc>Kepemilikan takhta memerlukan seseorang dengan gelar kerajaan.</GrandThrone.comps.CompAssignableToPawn_Throne.noAssignablePawnsDesc>
+  <!-- EN: meditation throne -->
+  <Throne.label>takhta meditasi</Throne.label>
+  <!-- EN: A large, ornate chair designed for a dignity-focused psycaster to sit and meditate. Reigning on a throne is a form of meditation that builds up psyfocus. For dignity psycasters, more impressive meditation thrones and thronerooms increase the rate of psyfocus gain. -->
+  <Throne.description>Kursi besar dan mewah yang dirancang agar psikaster yang berfokus pada dignitas dapat duduk dan bermeditasi. Memerintah di takhta adalah bentuk meditasi yang membangun fokus psi. Bagi psikaster dignitas, takhta meditasi dan ruang takhta yang lebih mengesankan meningkatkan laju perolehan fokus psi.</Throne.description>
+  <!-- EN: Throne ownership requires a person with a royal title. -->
+  <Throne.comps.CompAssignableToPawn_Throne.noAssignablePawnsDesc>Kepemilikan takhta memerlukan seseorang dengan gelar kerajaan.</Throne.comps.CompAssignableToPawn_Throne.noAssignablePawnsDesc>
+</LanguageData>

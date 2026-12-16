@@ -1,0 +1,291 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>r_roleName-&gt;creaturizer</li>
+    <li>r_roleName-&gt;animalor</li>
+    <li>firstPart-&gt;fur</li>
+    <li>firstPart-&gt;paw</li>
+    <li>firstPart-&gt;hoof</li>
+    <li>firstPart-&gt;tail</li>
+    <li>firstPart-&gt;whisker</li>
+    <li>firstPart-&gt;fang</li>
+    <li>firstPart-&gt;feral</li>
+    <li>firstPart-&gt;snout</li>
+    <li>secondPart(p=4)-&gt;kin</li>
+    <li>secondPart(p=4)-&gt;touch</li>
+  -->
+  <NamerRoleAnimalsSpecialist.rulePack.rulesStrings>
+    <li>r_roleName-&gt;pencipta makhluk</li>
+    <li>r_roleName-&gt;animalor</li>
+    <li>firstPart-&gt;bulu</li>
+    <li>firstPart-&gt;cakar</li>
+    <li>firstPart-&gt;kuku</li>
+    <li>firstPart-&gt;ekor</li>
+    <li>firstPart-&gt;kumis</li>
+    <li>firstPart-&gt;taring</li>
+    <li>firstPart-&gt;liar</li>
+    <li>firstPart-&gt;moncong</li>
+    <li>secondPart(p=4)-&gt;kerabat</li>
+    <li>secondPart(p=4)-&gt;sentuh</li>
+  </NamerRoleAnimalsSpecialist.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_roleName-&gt;berserker</li>
+    <li>firstPart-&gt;slash</li>
+    <li>firstPart-&gt;fist</li>
+    <li>firstPart-&gt;bruise</li>
+    <li>firstPart-&gt;blade</li>
+    <li>firstPart-&gt;brawl</li>
+    <li>firstPart-&gt;knuckle</li>
+    <li>firstPart-&gt;spear</li>
+    <li>firstPart-&gt;sword</li>
+    <li>firstPart-&gt;club</li>
+    <li>firstPart-&gt;edge</li>
+    <li>firstPart-&gt;cut</li>
+    <li>firstPart-&gt;smash</li>
+    <li>firstPart-&gt;crush</li>
+  -->
+  <NamerRoleBrawler.rulePack.rulesStrings>
+    <li>r_roleName-&gt;berserker</li>
+    <li>firstPart-&gt;sayat</li>
+    <li>firstPart-&gt;tinju</li>
+    <li>firstPart-&gt;memar</li>
+    <li>firstPart-&gt;bilah</li>
+    <li>firstPart-&gt;berkelahi</li>
+    <li>firstPart-&gt;buku jari</li>
+    <li>firstPart-&gt;tombak</li>
+    <li>firstPart-&gt;pedang</li>
+    <li>firstPart-&gt;tepi</li>
+    <li>firstPart-&gt;tepi</li>
+    <li>firstPart-&gt;potong</li>
+    <li>firstPart-&gt;hancur</li>
+    <li>firstPart-&gt;remuk</li>
+  </NamerRoleBrawler.rulePack.rulesStrings>
+  <!-- EN:
+    <li>firstPart-&gt;health</li>
+    <li>firstPart-&gt;heal</li>
+    <li>firstPart-&gt;heart</li>
+    <li>firstPart-&gt;medi</li>
+    <li>firstPart-&gt;scalpel</li>
+    <li>firstPart-&gt;sanito</li>
+    <li>firstPart-&gt;surgo</li>
+    <li>firstPart-&gt;clinic</li>
+  -->
+  <NamerRoleMedicalSpecialist.rulePack.rulesStrings>
+    <li>firstPart-&gt;sehat</li>
+    <li>firstPart-&gt;sembuh</li>
+    <li>firstPart-&gt;hati</li>
+    <li>firstPart-&gt;medi</li>
+    <li>firstPart-&gt;pisau bedah</li>
+    <li>firstPart-&gt;sanito</li>
+    <li>firstPart-&gt;surgo</li>
+    <li>firstPart-&gt;klinik</li>
+  </NamerRoleMedicalSpecialist.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_roleName-&gt;spelunker</li>
+    <li>firstPart-&gt;mine</li>
+    <li>firstPart-&gt;deep</li>
+    <li>firstPart-&gt;depth</li>
+    <li>firstPart-&gt;rock</li>
+    <li>firstPart-&gt;cave</li>
+    <li>firstPart-&gt;pick</li>
+    <li>firstPart-&gt;drill</li>
+    <li>firstPart-&gt;under</li>
+    <li>firstPart-&gt;stone</li>
+    <li>firstPart-&gt;hill</li>
+    <li>firstPart-&gt;hole</li>
+    <li>firstPart-&gt;tunnel</li>
+    <li>firstPart-&gt;crack</li>
+  -->
+  <NamerRoleMiner.rulePack.rulesStrings>
+    <li>r_roleName-&gt;penyelidik gua</li>
+    <li>firstPart-&gt;tambang</li>
+    <li>firstPart-&gt;dalam</li>
+    <li>firstPart-&gt;kedalaman</li>
+    <li>firstPart-&gt;batu</li>
+    <li>firstPart-&gt;gua</li>
+    <li>firstPart-&gt;palu</li>
+    <li>firstPart-&gt;bor</li>
+    <li>firstPart-&gt;bawah</li>
+    <li>firstPart-&gt;batu</li>
+    <li>firstPart-&gt;bukit</li>
+    <li>firstPart-&gt;lubang</li>
+    <li>firstPart-&gt;terowongan</li>
+    <li>firstPart-&gt;celah</li>
+  </NamerRoleMiner.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_roleName(p=4)-&gt;[memeMoralist]</li>
+    <li>r_roleName(p=2)-&gt;[memeAdjective] [memeMoralist]</li>
+    <li>r_roleName-&gt;[memeMoralist] of [chosenTheme]</li>
+    <li>r_roleName-&gt;[memeMoralist] of [keyDeity]</li>
+    <li>r_roleName-&gt;[memeMoralist] of [memeConcept]</li>
+    <li>r_roleName-&gt;[memeMoralist] of [chosenIdeoName]</li>
+    <li>r_roleName-&gt;[chosenAdjective] [memeMoralist]</li>
+    <li>r_roleName-&gt;[keyDeity]'s [memeMoralist]</li>
+  -->
+  <NamerRoleMoralist.rulePack.rulesStrings>
+    <li>r_roleName(p=4)-&gt;[memeMoralist]</li>
+    <li>r_roleName(p=2)-&gt;[memeAdjective] [memeMoralist]</li>
+    <li>r_roleName-&gt;[memeMoralist] dari [chosenTheme]</li>
+    <li>r_roleName-&gt;[memeMoralist] dari [keyDeity]</li>
+    <li>r_roleName-&gt;[memeMoralist] dari [memeConcept]</li>
+    <li>r_roleName-&gt;[memeMoralist] dari [chosenIdeoName]</li>
+    <li>r_roleName-&gt;[chosenAdjective] [memeMoralist]</li>
+    <li>r_roleName-&gt;[memeMoralist] milik [keyDeity]</li>
+  </NamerRoleMoralist.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_roleName-&gt;manufactor</li>
+    <li>r_roleName-&gt;handyman</li>
+    <li>r_roleName-&gt;maker</li>
+    <li>firstPart-&gt;make</li>
+    <li>firstPart-&gt;craft</li>
+    <li>firstPart-&gt;build</li>
+    <li>firstPart-&gt;manu</li>
+    <li>firstPart-&gt;make</li>
+  -->
+  <NamerRoleProductionSpecialist.rulePack.rulesStrings>
+    <li>r_roleName-&gt;manufaktur</li>
+    <li>r_roleName-&gt;tukang serba bisa</li>
+    <li>r_roleName-&gt;pembuat</li>
+    <li>firstPart-&gt;buat</li>
+    <li>firstPart-&gt;kerajinan</li>
+    <li>firstPart-&gt;bangun</li>
+    <li>firstPart-&gt;manu</li>
+    <li>firstPart-&gt;buat</li>
+  </NamerRoleProductionSpecialist.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_roleName-&gt;highmind</li>
+    <li>r_roleName-&gt;cogitor</li>
+    <li>r_roleName-&gt;thinker</li>
+    <li>r_roleName-&gt;learner</li>
+    <li>firstPart-&gt;mind</li>
+    <li>firstPart-&gt;thought</li>
+    <li>firstPart-&gt;focus</li>
+    <li>firstPart-&gt;neuro</li>
+    <li>firstPart-&gt;cogito</li>
+    <li>firstPart-&gt;idea</li>
+  -->
+  <NamerRoleResearcher.rulePack.rulesStrings>
+    <li>r_roleName-&gt;pikiran tinggi</li>
+    <li>r_roleName-&gt;kogitor</li>
+    <li>r_roleName-&gt;pemikir</li>
+    <li>r_roleName-&gt;pembelajar</li>
+    <li>firstPart-&gt;pikiran</li>
+    <li>firstPart-&gt;pikir</li>
+    <li>firstPart-&gt;fokus</li>
+    <li>firstPart-&gt;neuro</li>
+    <li>firstPart-&gt;kogito</li>
+    <li>firstPart-&gt;ide</li>
+  </NamerRoleResearcher.rulePack.rulesStrings>
+  <!-- EN:
+    <li>firstPart-&gt;gun</li>
+    <li>firstPart-&gt;shot</li>
+    <li>firstPart-&gt;trigger</li>
+    <li>firstPart-&gt;bullet</li>
+    <li>firstPart-&gt;shell</li>
+    <li>firstPart-&gt;aim</li>
+    <li>firstPart-&gt;snipe</li>
+    <li>firstPart-&gt;point</li>
+    <li>firstPart-&gt;shoot</li>
+    <li>secondPart(p=4)-&gt;slinger</li>
+  -->
+  <NamerRoleShooter.rulePack.rulesStrings>
+    <li>firstPart-&gt;senjata api</li>
+    <li>firstPart-&gt;tembakan</li>
+    <li>firstPart-&gt;pemicu</li>
+    <li>firstPart-&gt;peluru</li>
+    <li>firstPart-&gt;selongsong</li>
+    <li>firstPart-&gt;bidikan</li>
+    <li>firstPart-&gt;snipe</li>
+    <li>firstPart-&gt;arah</li>
+    <li>firstPart-&gt;shoot</li>
+    <li>secondPart(p=4)-&gt;pelempar</li>
+  </NamerRoleShooter.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_roleName-&gt;fertilizer</li>
+    <li>firstPart-&gt;leaf</li>
+    <li>firstPart-&gt;plant</li>
+    <li>firstPart-&gt;green</li>
+    <li>firstPart-&gt;sprout</li>
+    <li>firstPart-&gt;garden</li>
+    <li>firstPart-&gt;flora</li>
+    <li>firstPart-&gt;herb</li>
+    <li>firstPart-&gt;crop</li>
+    <li>firstPart-&gt;farm</li>
+    <li>firstPart-&gt;land</li>
+    <li>firstPart-&gt;dirt</li>
+    <li>firstPart-&gt;seed</li>
+    <li>firstPart-&gt;soil</li>
+    <li>firstPart-&gt;root</li>
+  -->
+  <NamerRoleSower.rulePack.rulesStrings>
+    <li>r_roleName-&gt;pemupuk</li>
+    <li>firstPart-&gt;daun</li>
+    <li>firstPart-&gt;tanaman</li>
+    <li>firstPart-&gt;hijau</li>
+    <li>firstPart-&gt;tunas</li>
+    <li>firstPart-&gt;kecambah</li>
+    <li>firstPart-&gt;flora</li>
+    <li>firstPart-&gt;herba</li>
+    <li>firstPart-&gt;panen</li>
+    <li>firstPart-&gt;ladang</li>
+    <li>firstPart-&gt;tanah</li>
+    <li>firstPart-&gt;kotoran</li>
+    <li>firstPart-&gt;biji</li>
+    <li>firstPart-&gt;tanah</li>
+    <li>firstPart-&gt;akar</li>
+  </NamerRoleSower.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_roleName(p=7)-&gt;[firstPart][secondPart]</li>
+    <li>secondPart-&gt;master</li>
+    <li>secondPart-&gt;crat</li>
+    <li>secondPart-&gt;flame</li>
+    <li>secondPart-&gt;mind</li>
+    <li>secondPart-&gt;head</li>
+    <li>secondPart-&gt;eye</li>
+    <li>secondPart-&gt;hand</li>
+    <li>secondPart-&gt;func</li>
+    <li>secondPart-&gt;brain</li>
+    <li>secondPart-&gt;holder</li>
+    <li>secondPart-&gt;bringer</li>
+    <li>secondPart-&gt;talker</li>
+    <li>secondPart-&gt;speaker</li>
+    <li>secondPart-&gt;knower</li>
+    <li>secondPart-&gt;lover</li>
+    <li>secondPart-&gt;user</li>
+    <li>secondPart-&gt;one</li>
+    <li>secondPart-&gt;pert</li>
+    <li>secondPart-&gt;itor</li>
+    <li>secondPart-&gt;inor</li>
+    <li>secondPart-&gt;alor</li>
+    <li>secondPart-&gt;or</li>
+    <li>secondPart-&gt;izer</li>
+    <li>secondPart-&gt;iner</li>
+  -->
+  <NamerRoleSpecialistUtility.rulePack.rulesStrings>
+    <li>r_roleName(p=7)-&gt;[firstPart][secondPart]</li>
+    <li>secondPart-&gt;master</li>
+    <li>secondPart-&gt;crat</li>
+    <li>secondPart-&gt;api</li>
+    <li>secondPart-&gt;pikiran</li>
+    <li>secondPart-&gt;kepala</li>
+    <li>secondPart-&gt;mata</li>
+    <li>secondPart-&gt;mancung</li>
+    <li>secondPart-&gt;fungsi</li>
+    <li>secondPart-&gt;otak</li>
+    <li>secondPart-&gt;pemegang</li>
+    <li>secondPart-&gt;pembawa</li>
+    <li>secondPart-&gt;penutur</li>
+    <li>secondPart-&gt;pembicara</li>
+    <li>secondPart-&gt;pengetahui</li>
+    <li>secondPart-&gt;pecinta</li>
+    <li>secondPart-&gt;pengguna</li>
+    <li>secondPart-&gt;satu</li>
+    <li>secondPart-&gt;pert</li>
+    <li>secondPart-&gt;itor</li>
+    <li>secondPart-&gt;inor</li>
+    <li>secondPart-&gt;alor</li>
+    <li>secondPart-&gt;or</li>
+    <li>secondPart-&gt;izer</li>
+    <li>secondPart-&gt;iner</li>
+  </NamerRoleSpecialistUtility.rulePack.rulesStrings>
+</LanguageData>

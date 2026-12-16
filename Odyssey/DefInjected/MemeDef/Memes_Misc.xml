@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: shipborn -->
+  <Shipborn.label>lahir di kapal</Shipborn.label>
+  <!-- EN: Humans were destined to live among the stars. -->
+  <Shipborn.description>Manusia ditakdirkan untuk hidup di antara bintang-bintang.</Shipborn.description>
+  <Shipborn.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Shipborn)        -&gt;[deity0_name] membentuk umat manusia dari debu [celestialComponents], memberikan kehidupan kepada umat manusia dengan angin bintang [deity0_possessive].</li>
+    <li>episode(uses=1,tag=meme_Shipborn)  -&gt;[deity0_name] membubarkan orang-orang hebat [place_name], mengirim mereka ke dalam kehampaan sehingga mereka dapat menyaksikan menyatunya bintang dan jiwa.</li>
+    <li>intro(tag=meme_Shipborn)           -&gt;Di hari-hari kegelapan, [deity0_name] melihat bahwa umat manusia membutuhkan bimbingan, dan memerintahkan [deity0_possessive] [memberNamePlural] untuk membangun kapal-kapal besar.</li>
+    <li>conflict(tag=meme_Shipborn)        -&gt;Ketika [memberNamePlural] mulai memenuhi visi [deity0_name], [foeLeader] pengkhianat bergerak untuk mencegahnya. [foeLeader_possessive] [foeSoldiers] menggunakan [place_personalWeapon] yang kejam terhadap mereka yang mencoba menaiki kapal suci.</li>
+    <li>founderJoin(tag=meme_Shipborn)     -&gt;[place_job] bernama [founderName] mengumpulkan orang-orang beriman sejati, membawa mereka ke [altarRoomLabel] yang tersembunyi. Di sana [founder_pronoun] menjadi [veneratedRole] mereka.</li>
+    <li>victory(tag=meme_Shipborn)         -&gt;Kemudian [founderName] berbicara dengan suara [deity0_name]. Dalam konvergensi cahaya dan energi yang cemerlang, [founderName] mengalahkan musuh [founder_possessive] dan memimpin orang-orang [founder_possessive] ke kapal suci.</li>
+    <li>setup(tag=meme_Shipborn)           -&gt;Di kapal ilahi [founder_possessive], [founderName] mengarungi lautan bintang selama seribu tahun, berkomunikasi dengan roh surgawi dan mengungkap rahasia kosmos.</li>
+    <li>story(uses=1,tag=meme_Shipborn)    -&gt;[founderName] melihat bahwa takdir umat manusia hanya dapat terpenuhi di antara bintang-bintang.</li>
+    <li>lessonIntro(tag=meme_Shipborn)         -&gt;Dalam pengamatan saya terhadap [celestialComponents], saya menemukan satu kebenaran di atas segalanya:</li>
+    <li>lesson(tag=meme_Shipborn)              -&gt;bintang-bintang adalah [veneratedRole] sejati kita, dan tugas kita adalah mencari kebijaksanaan mereka dan melakukan perjalanan di antara mereka</li>
+    <li>lesson(tag=meme_Shipborn)              -&gt;umat manusia tidak pernah dimaksudkan untuk menjadi tawanan batu. Kita harus hidup di antara surga</li>
+    <li>lesson(tag=meme_Shipborn)              -&gt;kapal kami adalah ibu suci dan ayah suci kami. Kita harus merawat mereka sebagaimana mereka merawat kita</li>
+    <li>lessonReinforcement(tag=meme_Shipborn) -&gt;Semoga kaki Anda tidak pernah menyentuh tanah.</li>
+    <li>archistBasis(tag=meme_Shipborn)    -&gt;Sejak kemunculannya, para archotech telah memperluas kesadaran mereka di antara bintang-bintang.</li>
+    <li>archistFact(tag=meme_Shipborn)     -&gt;Archotech melampaui keterbatasan kehidupan di planet ini.</li>
+    <li>archistProphecy(tag=meme_Shipborn) -&gt;[inTheEnd], para archotech akan mengajari kita untuk bergerak dengan mudah di antara bintang-bintang jika kita mengamati kebijaksanaan kosmiknya.</li>
+    <li>animistBasis(tag=meme_Shipborn)    -&gt;Nenek moyang kita telah melakukan perjalanan [celestialComponents] dan mengajari kita untuk menganggap umat manusia dan entitas surgawi sebagai pasangan yang setara.</li>
+    <li>animistFact(tag=meme_Shipborn)     -&gt;Roh-roh yang sama yang menghuni benda-benda angkasa memandu nasib umat manusia.</li>
+    <li>celestialComponents-&gt;bintang, bulan, dan komet</li>
+    <li>celestialComponents-&gt;kosmos</li>
+    <li>celestialComponents-&gt;seribu matahari</li>
+    <li>veneratedRole-&gt;navigator</li>
+    <li>veneratedRole-&gt;kapten</li>
+  </Shipborn.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeCreed->awak kapal</li>
+    <li>memeCreed->mengirimkan</li>
+    <li>memeCreed->kapal luar angkasa</li>
+    <li>memeAdjective->bintang</li>
+    <li>memeAdjective->kosong</li>
+    <li>memeAdjective->kosmik</li>
+    <li>memeAdjective->surgawi</li>
+    <li>memeAdjective->astral</li>
+    <li>memeHyphenPrefix->astro</li>
+    <li>memeHyphenPrefix->gelap</li>
+    <li>memeConcept->ruang angkasa</li>
+    <li>memeConcept->bintang</li>
+    <li>memeConcept->kapal luar angkasa</li>
+    <li>memeLeaderNoun->kapten</li>
+    <li>memeLeaderNoun->lahir berbintang</li>
+    <li>memeLeaderNoun->pilot</li>
+    <li>memeLeaderAdjective->bersinar</li>
+    <li>memeMoralist->pencari jalan</li>
+    <li>memeMoralist->navigator</li>
+    <li>memeMoralist->penasihat</li>
+  -->
+  <Shipborn.generalRules.rulesStrings>
+    <li>memeCreed-&gt;awak kapal</li>
+    <li>memeCreed-&gt;mengirimkan</li>
+    <li>memeCreed-&gt;kapal luar angkasa</li>
+    <li>memeAdjective-&gt;bintang</li>
+    <li>memeAdjective-&gt;kosong</li>
+    <li>memeAdjective-&gt;kosmik</li>
+    <li>memeAdjective-&gt;surgawi</li>
+    <li>memeAdjective-&gt;astral</li>
+    <li>memeHyphenPrefix-&gt;astro</li>
+    <li>memeHyphenPrefix-&gt;gelap</li>
+    <li>memeConcept-&gt;ruang angkasa</li>
+    <li>memeConcept-&gt;bintang</li>
+    <li>memeConcept-&gt;kapal luar angkasa</li>
+    <li>memeLeaderNoun-&gt;kapten</li>
+    <li>memeLeaderNoun-&gt;lahir berbintang</li>
+    <li>memeLeaderNoun-&gt;pilot</li>
+    <li>memeLeaderAdjective-&gt;bersinar</li>
+    <li>memeMoralist-&gt;pencari jalan</li>
+    <li>memeMoralist-&gt;navigator</li>
+    <li>memeMoralist-&gt;penasihat</li>
+  </Shipborn.generalRules.rulesStrings>
+</LanguageData>

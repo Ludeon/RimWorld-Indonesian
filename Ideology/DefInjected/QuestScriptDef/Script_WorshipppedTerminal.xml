@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>terminalHackedMessage-&gt;Terminal hacked. You've collected the information and can now leave.</li>
+  -->
+  <Hack_WorshippedTerminal.questContentRules.rulesStrings>
+    <li>terminalHackedMessage-&gt;Terminal diretas. Anda telah mengumpulkan informasi dan kini dapat pergi.</li>
+  </Hack_WorshippedTerminal.questContentRules.rulesStrings>
+  <!-- EN:
+    <li>questDescription-&gt;You've learned of an ancient terminal that contains information about the [relic_name]. However, the terminal is surrounded by a tribal village, and the locals venerate it. They aren't part of any major faction.\n\n[visitInfo]</li>
+    <li>visitInfo(allowViolentQuests==true)-&gt;They are willing to let you visit on the pretense of worshiping it, but they will attack when you touch it.\n\nYou can attack the village from the outside, or enter peacefully and try to quickly escape with the data from the terminal.\n\nBeware - If you spend over [timer_duration] in the village or build anything near it, the locals will attack, and call reinforcements.</li>
+    <li>visitInfo(allowViolentQuests==false)-&gt;They are willing to let you visit.</li>
+  -->
+  <Hack_WorshippedTerminal.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Anda telah mengetahui terminal kuno yang berisi informasi tentang [relic_name]. Namun, terminal dikelilingi desa tribal, dan penduduk setempat memuliakannya. Mereka bukan bagian faksi besar mana pun.\n\n[visitInfo]</li>
+    <li>visitInfo(allowViolentQuests==true)-&gt;Mereka bersedia membiarkan Anda berkunjung dengan dalih menyembahnya, tetapi mereka akan menyerang ketika Anda menyentuhnya.\n\nAnda dapat menyerang desa dari luar, atau masuk dengan damai dan mencoba kabur cepat dengan data dari terminal.\n\nWaspadalah - Bila Anda menghabiskan lebih dari [timer_duration] di desa atau membangun apa pun di dekatnya, penduduk setempat akan menyerang, dan memanggil bala bantuan.</li>
+    <li>visitInfo(allowViolentQuests==false)-&gt;Mereka bersedia membiarkan Anda berkunjung.</li>
+  </Hack_WorshippedTerminal.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName-&gt;The [adj] [terminalName]</li>
+    <li>adj-&gt;worshipped</li>
+    <li>adj-&gt;venerated</li>
+    <li>adj-&gt;ancient</li>
+    <li>adj-&gt;villager's</li>
+    <li>adj-&gt;village</li>
+    <li>adj-&gt;tribal</li>
+    <li>adj-&gt;secret</li>
+    <li>terminalName(p=4)-&gt;terminal</li>
+    <li>terminalName-&gt;machine</li>
+    <li>terminalName-&gt;device</li>
+    <li>terminalName-&gt;screen</li>
+    <li>terminalName-&gt;computer</li>
+    <li>terminalName-&gt;databank</li>
+    <li>terminalName-&gt;database</li>
+    <li>terminalName-&gt;silicon</li>
+  -->
+  <Hack_WorshippedTerminal.questNameRules.rulesStrings>
+    <li>questName-&gt;[terminalName] [adj]</li>
+    <li>adj-&gt;disembah</li>
+    <li>adj-&gt;dimuliakan</li>
+    <li>adj-&gt;kuno</li>
+    <li>adj-&gt;penduduk desa</li>
+    <li>adj-&gt;desa</li>
+    <li>adj-&gt;tribal</li>
+    <li>adj-&gt;rahasia</li>
+    <li>terminalName(p=4)-&gt;terminal</li>
+    <li>terminalName-&gt;mesin</li>
+    <li>terminalName-&gt;perangkat</li>
+    <li>terminalName-&gt;layar</li>
+    <li>terminalName-&gt;komputer</li>
+    <li>terminalName-&gt;bank data</li>
+    <li>terminalName-&gt;basis data</li>
+    <li>terminalName-&gt;silikon</li>
+  </Hack_WorshippedTerminal.questNameRules.rulesStrings>
+</LanguageData>

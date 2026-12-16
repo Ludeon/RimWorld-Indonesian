@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: hermit crab -->
+  <HermitCrab.label>kelomang</HermitCrab.label>
+  <HermitCrab.labelPlural>kelomang</HermitCrab.labelPlural>
+  <!-- EN: otter -->
+  <Otter.label>berang-berang</Otter.label>
+  <Otter.labelPlural>berang-berang</Otter.labelPlural>
+  <!-- EN: seal -->
+  <Seal.label>segel</Seal.label>
+  <Seal.labelPlural>segel</Seal.labelPlural>
+  <Seal.lifeStages.seal_pup.label>anak anjing laut</Seal.lifeStages.seal_pup.label>
+  <Seal.lifeStages.seal_pup.labelPlural>anak anjing laut</Seal.lifeStages.seal_pup.labelPlural>
+  <!-- EN: sea lion -->
+  <SeaLion.label>singa laut</SeaLion.label>
+  <SeaLion.labelPlural>singa laut</SeaLion.labelPlural>
+  <SeaLion.lifeStages.sea_lion_pup.label>anak anjing singa laut</SeaLion.lifeStages.sea_lion_pup.label>
+  <SeaLion.lifeStages.sea_lion_pup.labelPlural>anak singa laut</SeaLion.lifeStages.sea_lion_pup.labelPlural>
+  <!-- EN: sea turtle -->
+  <SeaTurtle.label>penyu</SeaTurtle.label>
+  <SeaTurtle.labelPlural>penyu</SeaTurtle.labelPlural>
+  <!-- EN: stone crab -->
+  <StoneCrab.label>kepiting batu</StoneCrab.label>
+  <StoneCrab.labelPlural>kepiting batu</StoneCrab.labelPlural>
+  <!-- EN: walrus -->
+  <Walrus.label>anjing laut</Walrus.label>
+  <Walrus.labelPlural>anjing laut</Walrus.labelPlural>
+  <Walrus.lifeStages.walrus_calf.label>anak sapi walrus</Walrus.lifeStages.walrus_calf.label>
+  <Walrus.lifeStages.walrus_calf.labelPlural>anak sapi walrus</Walrus.lifeStages.walrus_calf.labelPlural>
+</LanguageData>

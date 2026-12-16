@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Quality factors determine the engine's cooldown duration and the chance for a mishap when landing. -->
+  <GravshipLaunch.description>Faktor kualitas menentukan durasi cooldown mesin dan kemungkinan terjadinya kecelakaan saat mendarat.</GravshipLaunch.description>
+  <GravshipLaunch.comps.0.label>kemampuan uji coba {PAWN_labelShort}</GravshipLaunch.comps.0.label>
+  <GravshipLaunch.comps.0.labelAbstract>kemampuan piloting</GravshipLaunch.comps.0.labelAbstract>
+  <GravshipLaunch.comps.1.label>kemampuan uji coba {PAWN_labelShort}</GravshipLaunch.comps.1.label>
+  <GravshipLaunch.comps.1.labelAbstract>kemampuan piloting kopilot</GravshipLaunch.comps.1.labelAbstract>
+  <GravshipLaunch.comps.2.label>jumlah kru</GravshipLaunch.comps.2.label>
+  <GravshipLaunch.comps.3.label>pendorong kecil</GravshipLaunch.comps.3.label>
+  <GravshipLaunch.comps.4.label>pendorong besar</GravshipLaunch.comps.4.label>
+  <GravshipLaunch.comps.5.label>inti subpersona percontohan</GravshipLaunch.comps.5.label>
+  <GravshipLaunch.extraOutcomeDescriptions.0.description>Pada kualitas saat ini, gravship tidak akan dapat diluncurkan lagi untuk {0_time} setelah mendarat.</GravshipLaunch.extraOutcomeDescriptions.0.description>
+  <GravshipLaunch.extraOutcomeDescriptions.1.description>Selain itu, ada kemungkinan {0_percentage} mengalami insiden kecil saat mendaratkan gravship.</GravshipLaunch.extraOutcomeDescriptions.1.description>
+</LanguageData>

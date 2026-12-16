@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Gauranlen connection -->
+  <GauranlenConnectionDesired.stages.Gauranlen_connection.label>koneksi Gauranlen</GauranlenConnectionDesired.stages.Gauranlen_connection.label>
+  <!-- EN: I am happily connected to a Gauranlen tree. -->
+  <GauranlenConnectionDesired.stages.Gauranlen_connection.description>Aku dengan senang hati terhubung dengan pohon Gauranlen.</GauranlenConnectionDesired.stages.Gauranlen_connection.description>
+  <!-- EN: healthy trees -->
+  <TreeDensityReduced.stages.healthy_trees.label>pohon sehat</TreeDensityReduced.stages.healthy_trees.label>
+  <!-- EN: In the past quadrum, we didn't destroy many trees at all. Harmony with the trees is the basic foundation for a good life. -->
+  <TreeDensityReduced.stages.healthy_trees.description>Pada kuadrum lalu, kami sama sekali tidak menghancurkan banyak pohon. Harmoni dengan pohon-pohon adalah fondasi dasar kehidupan yang baik.</TreeDensityReduced.stages.healthy_trees.description>
+  <!-- EN: trees disturbed -->
+  <TreeDensityReduced.stages.trees_disturbed.label>pohon terganggu</TreeDensityReduced.stages.trees_disturbed.label>
+  <!-- EN: In the past quadrum, we have destroyed trees we shouldn't have. It might have been necessary, but it is still an occasion for sadness. -->
+  <TreeDensityReduced.stages.trees_disturbed.description>Pada kuadrum lalu, kami telah menghancurkan pohon-pohon yang seharusnya tidak. Mungkin itu perlu, tetapi tetap merupakan kesempatan bersedih.</TreeDensityReduced.stages.trees_disturbed.description>
+  <!-- EN: trees defaced -->
+  <TreeDensityReduced.stages.trees_defaced.label>pohon dirusak mukanya</TreeDensityReduced.stages.trees_defaced.label>
+  <!-- EN: In the past quadrum, we have destroyed a lot of trees we shouldn't have. I don't think this was necessary. -->
+  <TreeDensityReduced.stages.trees_defaced.description>Pada kuadrum lalu, kami telah menghancurkan banyak pohon yang seharusnya tidak. Kupikir ini tidak perlu.</TreeDensityReduced.stages.trees_defaced.description>
+  <!-- EN: trees damaged -->
+  <TreeDensityReduced.stages.trees_damaged.label>pohon rusak</TreeDensityReduced.stages.trees_damaged.label>
+  <!-- EN: In the past quadrum, we have destroyed many trees we shouldn't have. This crime was not necessary, but we did it anyways. -->
+  <TreeDensityReduced.stages.trees_damaged.description>Pada kuadrum lalu, kami telah menghancurkan banyak pohon yang seharusnya tidak. Kejahatan ini tidak perlu, tetapi kami melakukannya juga.</TreeDensityReduced.stages.trees_damaged.description>
+  <!-- EN: trees harmed -->
+  <TreeDensityReduced.stages.trees_harmed.label>pohon disakiti</TreeDensityReduced.stages.trees_harmed.label>
+  <!-- EN: In the past quadrum, we have destroyed an inexcusable number of trees. We need to do so much better. -->
+  <TreeDensityReduced.stages.trees_harmed.description>Pada kuadrum lalu, kami telah menghancurkan jumlah pohon yang tak termaafkan. Kami perlu jauh lebih baik.</TreeDensityReduced.stages.trees_harmed.description>
+  <!-- EN: trees defiled -->
+  <TreeDensityReduced.stages.trees_defiled.label>pohon dinodai</TreeDensityReduced.stages.trees_defiled.label>
+  <!-- EN: In the past quadrum, we have destroyed an inexcusably large number of trees. The guilt lays heavy upon us. -->
+  <TreeDensityReduced.stages.trees_defiled.description>Pada kuadrum lalu, kami telah menghancurkan jumlah pohon yang sangat besar dan tak termaafkan. Rasa bersalah menindih kami dengan berat.</TreeDensityReduced.stages.trees_defiled.description>
+  <!-- EN: trees wrecked -->
+  <TreeDensityReduced.stages.trees_wrecked.label>pohon hancur</TreeDensityReduced.stages.trees_wrecked.label>
+  <!-- EN: In the past quadrum, we have destroyed a very large number of trees. I can hear the leafy screams even now. -->
+  <TreeDensityReduced.stages.trees_wrecked.description>Pada kuadrum lalu, kami telah menghancurkan jumlah pohon yang sangat besar. Aku dapat mendengar jeritan berdaunnya bahkan sekarang.</TreeDensityReduced.stages.trees_wrecked.description>
+  <!-- EN: trees ravaged -->
+  <TreeDensityReduced.stages.trees_ravaged.label>pohon porak-poranda</TreeDensityReduced.stages.trees_ravaged.label>
+  <!-- EN: In the past quadrum, we have destroyed a horrific number of trees. We are the blight on this universe. -->
+  <TreeDensityReduced.stages.trees_ravaged.description>Pada kuadrum lalu, kami telah menghancurkan jumlah pohon yang mengerikan. Kami adalah penyakit bagi alam semesta ini.</TreeDensityReduced.stages.trees_ravaged.description>
+  <!-- EN: amazing trees -->
+  <TreesDesired.stages.amazing_trees.label>pohon menakjubkan</TreesDesired.stages.amazing_trees.label>
+  <!-- EN: I am surrounded by several massive, beautiful trees. The glory of nature astounds me! -->
+  <TreesDesired.stages.amazing_trees.description>Aku dikelilingi beberapa pohon masif yang indah. Kemuliaan alam membuatku takjub!</TreesDesired.stages.amazing_trees.description>
+  <!-- EN: remarkable trees -->
+  <TreesDesired.stages.remarkable_trees.label>pohon luar biasa</TreesDesired.stages.remarkable_trees.label>
+  <!-- EN: I am surrounded by a lush forest. -->
+  <TreesDesired.stages.remarkable_trees.description>Aku dikelilingi hutan subur.</TreesDesired.stages.remarkable_trees.description>
+  <!-- EN: rich forest -->
+  <TreesDesired.stages.rich_forest.label>hutan kaya</TreesDesired.stages.rich_forest.label>
+  <!-- EN: I was recently surrounded by a lush forest. -->
+  <TreesDesired.stages.rich_forest.description>Aku baru-baru ini dikelilingi hutan subur.</TreesDesired.stages.rich_forest.description>
+  <!-- EN: full trees -->
+  <TreesDesired.stages.full_trees.label>pohon penuh</TreesDesired.stages.full_trees.label>
+  <!-- EN: I recently walked among many full trees. -->
+  <TreesDesired.stages.full_trees.description>Aku baru-baru ini berjalan di antara banyak pohon penuh.</TreesDesired.stages.full_trees.description>
+  <!-- EN: mixed trees -->
+  <TreesDesired.stages.mixed_trees.label>pohon campuran</TreesDesired.stages.mixed_trees.label>
+  <!-- EN: I recently walked among a wide variety of trees. -->
+  <TreesDesired.stages.mixed_trees.description>Aku baru-baru ini berjalan di antara beragam pohon.</TreesDesired.stages.mixed_trees.description>
+  <!-- EN: full tree -->
+  <TreesDesired.stages.full_tree.label>pohon penuh</TreesDesired.stages.full_tree.label>
+  <!-- EN: I recently encountered a full tree. -->
+  <TreesDesired.stages.full_tree.description>Aku baru-baru ini bertemu pohon penuh.</TreesDesired.stages.full_tree.description>
+  <!-- EN: mini trees -->
+  <TreesDesired.stages.mini_trees.label>pohon mini</TreesDesired.stages.mini_trees.label>
+  <!-- EN: I was recently surrounded by plenty of miniature trees. -->
+  <TreesDesired.stages.mini_trees.description>Aku baru-baru ini dikelilingi banyak pohon miniatur.</TreesDesired.stages.mini_trees.description>
+  <!-- EN: mini tree -->
+  <TreesDesired.stages.mini_tree.label>pohon mini</TreesDesired.stages.mini_tree.label>
+  <!-- EN: I recently got to enjoy the company of a miniature tree. -->
+  <TreesDesired.stages.mini_tree.description>Aku baru-baru ini menikmati kebersamaan pohon miniatur.</TreesDesired.stages.mini_tree.description>
+  <!-- EN: trees sorely missed -->
+  <TreesDesired.stages.trees_sorely_missed.label>pohon sangat dirindukan</TreesDesired.stages.trees_sorely_missed.label>
+  <!-- EN: It has been way too long since I've been near a tree! -->
+  <TreesDesired.stages.trees_sorely_missed.description>Sudah terlalu lama sejak aku berada di dekat pohon!</TreesDesired.stages.trees_sorely_missed.description>
+</LanguageData>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <TalelessImages.rulePack.rulesStrings>
+    <li>image-&gt;[Character] [desc_pawn] tersendiri</li>
+    <li>image-&gt;[Character] [desc_pawn] sendirian di dekat [TerrainFeature]</li>
+    <li>image-&gt;[Character] [desc_pawn] sendirian di dekat [Community]</li>
+    <li>image-&gt;sebuah [Character] [desc_pawn] dikelilingi oleh [Character]</li>
+    <li>image-&gt;[Character] memainkan [Game]</li>
+    <li>image-&gt;[Character] [desc_pawn] memainkan [Game] dengan [Quantity_adjphrase] [Character]</li>
+    <li>image-&gt;sebuah [Character] [desc_pawn] memegang [Weapon]</li>
+    <li>image-&gt;[Character] [desc_pawn] memakan [Vegetable]</li>
+    <li>image-&gt;[Quantity_adjphrase] [PersonJob] dan [PersonJob] memakan [Vegetable] bersama-sama</li>
+    <li>image-&gt;selebriti kecil [NamePerson] [desc_pawn]</li>
+    <li>image-&gt;[Character] memakai [Apparel] [desc_pawn]</li>
+    <li>image-&gt;sebuah [Community]</li>
+    <li>image-&gt;sebuah [TerrainFeature]</li>
+    <li>image-&gt;sebuah [Weapon]</li>
+    <li>image-&gt;pohon [TreeType]</li>
+    <li>image-&gt;sebuah [NaturalObject]</li>
+    <li>image-&gt;[Quantity_adjphrase] [Weapon]</li>
+    <li>image-&gt;[Quantity_adjphrase] [Vegetable]</li>
+    <li>image-&gt;[Apparel] kosong</li>
+    <li>image-&gt;sebuah [Shape]</li>
+    <li>image-&gt;[Shape] dikelilingi oleh [Shape]</li>
+    <li>image-&gt;rendering abstrak dari [ConceptAny]</li>
+    <li>image-&gt;bentuk abstrak [AdjectiveAny]</li>
+    <li>desc_pawn(p=12)-&gt;</li>
+    <li>desc_pawn-&gt;terbang di udara</li>
+    <li>desc_pawn-&gt;tergantung di udara</li>
+    <li>desc_pawn-&gt;bergerak ke kiri</li>
+    <li>desc_pawn-&gt;bergerak ke kanan</li>
+    <li>desc_pawn-&gt;duduk di atas meja</li>
+    <li>desc_pawn-&gt;dilihat melalui kaca mata</li>
+    <li>desc_pawn-&gt;ditampilkan dalam siluet</li>
+    <li>desc_pawn-&gt;mengendarai [Animal] memakai [Apparel]</li>
+    <li>desc_pawn-&gt;mencari [AdjectiveAny]</li>
+    <li>desc_pawn-&gt;tercakup dalam [Gore]</li>
+  </TalelessImages.rulePack.rulesStrings>
+</LanguageData>

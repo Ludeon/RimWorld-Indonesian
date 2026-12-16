@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <GlobalUtility.rulePack.rulesStrings>
+    <li>Trans-&gt;dari</li>
+    <li>Trans-&gt;untuk</li>
+    <li>Trans-&gt;oleh</li>
+    <li>Trans-&gt;dengan</li>
+    <li>Character(p=6)-&gt;[PersonJob]</li>
+    <li>Character(p=4)-&gt;[Animal]</li>
+    <li>Character(p=3)-&gt;[Enemy]</li>
+    <li>Character-&gt;[Mechanoid]</li>
+    <li>Quantity_adjphrase-&gt;dua</li>
+    <li>Quantity_adjphrase-&gt;tiga</li>
+    <li>Quantity_adjphrase-&gt;empat</li>
+    <li>Quantity_adjphrase-&gt;lima</li>
+    <li>Quantity_adjphrase-&gt;enam</li>
+    <li>Quantity_adjphrase-&gt;tujuh</li>
+    <li>Quantity_adjphrase-&gt;delapan</li>
+    <li>Quantity_adjphrase-&gt;sembilan</li>
+    <li>Quantity_adjphrase-&gt;sepuluh</li>
+    <li>Quantity_adjphrase-&gt;beberapa</li>
+    <li>Quantity_adjphrase-&gt;sekelompok</li>
+    <li>Quantity_adjphrase-&gt;sekelompok besar</li>
+    <li>Quantity_adjphrase-&gt;puluhan</li>
+    <li>Quantity_adjphrase-&gt;ratusan</li>
+    <li>Quantity_adjphrase-&gt;seribu</li>
+    <li>Quantity_adjphrase-&gt;ribuan</li>
+    <li>Shape-&gt;segitiga</li>
+    <li>Shape-&gt;persegi</li>
+    <li>Shape-&gt;persegi panjang</li>
+    <li>Shape-&gt;kerucut</li>
+    <li>Shape-&gt;garis</li>
+    <li>Shape-&gt;hati</li>
+    <li>Shape-&gt;bintang</li>
+    <li>Shape-&gt;lingkaran</li>
+    <li>Shape-&gt;elips</li>
+    <li>AdjectiveAny-&gt;[AdjectiveBadass]</li>
+    <li>AdjectiveAny-&gt;[AdjectiveAngsty]</li>
+    <li>AdjectiveAny-&gt;[AdjectiveFriendly]</li>
+    <li>AdjectiveAny-&gt;[AdjectiveNatural]</li>
+    <li>ConceptAny-&gt;[ConceptPositive]</li>
+    <li>ConceptAny-&gt;[ConceptBadass]</li>
+    <li>ConceptAny-&gt;[ConceptAngsty]</li>
+    <li>PersonalCharacteristic(p=0.15)-&gt;alat kelamin</li>
+    <li>PersonalCharacteristic(p=0.15)-&gt;rambut kemaluan</li>
+    <li>PersonalCharacteristic(p=0.15)-&gt;rambut tubuh</li>
+    <li>PersonalCharacteristic(p=0.15)-&gt;kebiasaan toilet</li>
+    <li>PersonalCharacteristic(p=0.15)-&gt;kemampuan seksual</li>
+    <li>PersonalCharacteristic(p=0.15)-&gt;preferensi seksual</li>
+    <li>PersonalCharacteristic(p=0.15)-&gt;pengalaman seksual</li>
+  </GlobalUtility.rulePack.rulesStrings>
+  <TalkTopicsUtility.rulePack.rulesStrings>
+    <li>TalkTopicAny-&gt;[TalkTopicLight]</li>
+    <li>TalkTopicAny-&gt;[TalkTopicHeavy]</li>
+    <li>TalkTopicHeavy-&gt;[talktopicheavyfile]</li>
+    <li>TalkTopicHeavy(p=0.08)-&gt;hubungan antara [talktopicheavyfile] dan [talktopicheavyfile]</li>
+    <li>TalkTopicHeavy(p=0.08)-&gt;kaitan antara [talktopicheavyfile] dan [talktopicheavyfile]</li>
+    <li>TalkTopicHeavy(p=0.08)-&gt;hubungan antara [talktopicheavyfile] dan [talktopicheavyfile]</li>
+    <li>TalkTopicLight(p=25)-&gt;[talktopiclightfile]</li>
+    <li>TalkTopicLight-&gt;[Vegetable]</li>
+    <li>TalkTopicLight-&gt;makan [Vegetable]</li>
+    <li>TalkTopicLight-&gt;memasak dengan [Vegetable]</li>
+    <li>TalkTopicLight-&gt;[Game]</li>
+    <li>TalkTopicLight-&gt;bermain [Game]</li>
+    <li>TalkTopicLight-&gt;berlatih [Game]</li>
+    <li>TalkTopicLight-&gt;mempelajari [Game]</li>
+    <li>TalkTopicLight-&gt;[Animal]</li>
+    <li>TalkTopicLight-&gt;melatih [Animal]</li>
+    <li>TalkTopicLight-&gt;menjinakkan [Animal]</li>
+    <li>TalkTopicLight-&gt;bertarung melawan [Animal]</li>
+    <li>TalkTopicLight-&gt;[Animal] gila</li>
+    <li>TalkTopicLight-&gt;[Weapon]</li>
+    <li>TalkTopicLight-&gt;menggunakan [Weapon]</li>
+    <li>TalkTopicLight-&gt;berlatih dengan [Weapon]</li>
+    <li>TalkTopicLight-&gt;[TerrainFeature]</li>
+    <li>TalkTopicLight-&gt;[NaturalObject]</li>
+    <li>TalkTopicLight-&gt;pohon [TreeType]</li>
+    <li>TalkTopicLight-&gt;[PersonJob]</li>
+    <li>TalkTopicLight-&gt;[PersonJob] ramah</li>
+    <li>TalkTopicLight-&gt;[PersonJob] bermusuhan</li>
+    <li>TalkTopicLight-&gt;[Enemy]</li>
+    <li>TalkTopicLight-&gt;melawan [Enemy]</li>
+    <li>TalkTopicLight-&gt;[Apparel]</li>
+    <li>TalkTopicLight-&gt;memakai [Apparel]</li>
+    <li>TalkTopicLight-&gt;membuat [Apparel]</li>
+    <li>talktopicheavyfile(p=0.15)-&gt;seks</li>
+    <li>talktopicheavyfile(p=0.15)-&gt;rayuan</li>
+    <li>talktopicheavyfile(p=0.15)-&gt;seksualitas hewan</li>
+    <li>talktopicheavyfile(p=0.15)-&gt;fetis seksual</li>
+  </TalkTopicsUtility.rulePack.rulesStrings>
+</LanguageData>

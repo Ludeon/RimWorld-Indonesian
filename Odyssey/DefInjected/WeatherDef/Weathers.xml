@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: blind fog -->
+  <BlindFog.label>kabut buta</BlindFog.label>
+  <!-- EN: A heavy fog that reduces the accuracy of ranged weapons, as well as their maximum range. -->
+  <BlindFog.description>Kabut tebal yang mengurangi keakuratan senjata jarak jauh, serta jangkauan maksimumnya.</BlindFog.description>
+  <!-- EN: Blind fog -->
+  <BlindFog.letterLabel>Kabut buta</BlindFog.letterLabel>
+  <!-- EN: A thick fog is setting in, dramatically reducing vision. Ranged weapons will be less accurate and their maximum range will be reduced. -->
+  <BlindFog.letterText>Kabut tebal mulai menyelimuti, mengurangi penglihatan secara drastis. Senjata jarak jauh akan menjadi kurang akurat dan jangkauan maksimumnya akan berkurang.</BlindFog.letterText>
+  <!-- EN: blizzard -->
+  <Blizzard.label>badai salju</Blizzard.label>
+  <!-- EN: Snow reduces the accuracy of ranged weapons, extinguishes fire, and slows people down. -->
+  <Blizzard.description>Salju mengurangi keakuratan senjata jarak jauh, memadamkan api, dan memperlambat kecepatan orang.</Blizzard.description>
+  <!-- EN: There is no weather in orbit. -->
+  <Orbit.description>Tidak ada cuaca di orbit.</Orbit.description>
+  <!-- EN: overcast -->
+  <Overcast.label>mendung</Overcast.label>
+  <!-- EN: Thick clouds obscure the sky, reducing light levels. -->
+  <Overcast.description>Awan tebal mengaburkan langit, mengurangi tingkat cahaya.</Overcast.description>
+  <!-- EN: sandstorm -->
+  <Sandstorm.label>badai pasir</Sandstorm.label>
+  <!-- EN: Sandstorms reduce the accuracy of ranged weapons, slow people down, and get sand everywhere. -->
+  <Sandstorm.description>Badai pasir mengurangi keakuratan senjata jarak jauh, memperlambat orang, dan menyebarkan pasir ke mana-mana.</Sandstorm.description>
+  <!-- EN: torrential rain -->
+  <TorrentialRain.label>hujan deras</TorrentialRain.label>
+  <!-- EN: Torrential rain causes flooding. It also reduces the accuracy of ranged weapons, extinguishes fire, and slows people down. -->
+  <TorrentialRain.description>Hujan deras menyebabkan banjir. Ini juga mengurangi keakuratan senjata jarak jauh, memadamkan api, dan memperlambat orang.</TorrentialRain.description>
+  <!-- EN: Torrential rain -->
+  <TorrentialRain.letterLabel>Hujan deras</TorrentialRain.letterLabel>
+  <!-- EN: Heavy rain is beginning to pour from the sky. It will cause temporary flooding around bodies of water. Build barriers to prevent floodwater from spreading. -->
+  <TorrentialRain.letterText>Hujan deras mulai turun dari langit. Ini akan menyebabkan banjir sementara di sekitar badan air. Membangun penghalang untuk mencegah penyebaran air banjir.</TorrentialRain.letterText>
+  <!-- EN: tox rain -->
+  <ToxRain.label>hujan racun</ToxRain.label>
+  <!-- EN: Tox rain makes creatures sick with toxic buildup. It also reduces the accuracy of ranged weapons, extinguishes fire, and slows people down. -->
+  <ToxRain.description>Hujan racun membuat makhluk hidup sakit karena penumpukan racun. Ini juga mengurangi keakuratan senjata jarak jauh, memadamkan api, dan memperlambat orang.</ToxRain.description>
+  <!-- EN: Tox rain -->
+  <ToxRain.letterLabel>Hujan racun</ToxRain.letterLabel>
+  <!-- EN: Toxic rain has begun to fall from the sky. It will slowly sicken anyone it touches. Keep your colonists under a roof. -->
+  <ToxRain.letterText>Hujan beracun mulai turun dari langit. Perlahan-lahan akan membuat siapa pun yang disentuhnya sakit. Jaga kolonis Anda tetap di bawah atap.</ToxRain.letterText>
+  <!-- EN: windy -->
+  <Windy.label>berangin</Windy.label>
+  <!-- EN: Strong winds reduce movement speed. -->
+  <Windy.description>Angin kencang mengurangi kecepatan gerak.</Windy.description>
+  <Orbit.label>orbit</Orbit.label>
+</LanguageData>

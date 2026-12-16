@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: revered -->
+  <Bloodfeeders_Revered.label>dimuliakan</Bloodfeeders_Revered.label>
+  <!-- EN: Bloodfeeders should be worshipped. Believers will be happy if there is a bloodfeeder in the colony and will not mind being fed upon. -->
+  <Bloodfeeders_Revered.description>Pemakan darah harus disembah. Penganut akan bahagia jika ada pemakan darah di koloni dan tidak keberatan menjadi sumber makanan.</Bloodfeeders_Revered.description>
+  <Bloodfeeders_Revered.comps.0.description>Pemakan darah</Bloodfeeders_Revered.comps.0.description>
+  <Bloodfeeders_Revered.comps.2.description>Pemakan darah yang dimuliakan</Bloodfeeders_Revered.comps.2.description>
+  <Bloodfeeders_Revered.comps.3.thoughtStageDescriptions.0>Tidak ada pemakan darah</Bloodfeeders_Revered.comps.3.thoughtStageDescriptions.0>
+  <Bloodfeeders_Revered.comps.3.thoughtStageDescriptions.1>Tidak ada tuan pemakan darah</Bloodfeeders_Revered.comps.3.thoughtStageDescriptions.1>
+  <Bloodfeeders_Revered.comps.3.thoughtStageDescriptions.2>Tuan pemakan darah</Bloodfeeders_Revered.comps.3.thoughtStageDescriptions.2>
+  <!-- EN: reviled -->
+  <Bloodfeeders_Reviled.label>dicela</Bloodfeeders_Reviled.label>
+  <!-- EN: Anyone who drinks blood to survive is a monster. -->
+  <Bloodfeeders_Reviled.description>Siapa pun yang minum darah untuk bertahan hidup adalah monster.</Bloodfeeders_Reviled.description>
+  <Bloodfeeders_Reviled.comps.0.description>Sebarkan gen pemakan darah</Bloodfeeders_Reviled.comps.0.description>
+  <Bloodfeeders_Reviled.comps.1.description>Pemakan darah</Bloodfeeders_Reviled.comps.1.description>
+  <Bloodfeeders_Reviled.comps.3.description>Kebencian diri pemakan darah</Bloodfeeders_Reviled.comps.3.description>
+  <Bloodfeeders_Reviled.comps.4.description>Pemakan darah di antara kita</Bloodfeeders_Reviled.comps.4.description>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: relic destroyed -->
+  <RelicDestroyed.stages.relic_destroyed.label>relik hancur</RelicDestroyed.stages.relic_destroyed.label>
+  <!-- EN: The relic was destroyed! A travesty! -->
+  <RelicDestroyed.stages.relic_destroyed.description>Relik itu telah hancur! Sebuah bencana!</RelicDestroyed.stages.relic_destroyed.description>
+  <!-- EN: relic lost -->
+  <RelicLost.stages.relic_lost.label>relik hilang</RelicLost.stages.relic_lost.label>
+  <!-- EN: The relic has been lost! A travesty! -->
+  <RelicLost.stages.relic_lost.description>Relik itu telah hilang! Sebuah bencana!</RelicLost.stages.relic_lost.description>
+</LanguageData>

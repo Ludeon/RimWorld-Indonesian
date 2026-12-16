@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: The recipe {0} requires a mechanitor to work on it. None of your colonists are mechanitors, so nobody will do this bill. -->
+  <RecipeRequiresMechanitor>Resep {0} memerlukan mekanitor untuk mengerjakannya. Tidak ada kolonis Anda yang merupakan mekanitor, jadi tidak ada yang akan mengerjakan tagihan ini.</RecipeRequiresMechanitor>
+  <!-- EN: genepacks -->
+  <GenepackPlural>paket gen</GenepackPlural>
+  <!-- EN: Traits develop later during childhood -->
+  <TraitsDevelopLaterBaby>Sifat berkembang nanti selama masa kanak-kanak</TraitsDevelopLaterBaby>
+  <!-- EN: Skills develop later during childhood -->
+  <SkillsDevelopLaterBaby>Keterampilan berkembang nanti selama masa kanak-kanak</SkillsDevelopLaterBaby>
+  <!-- EN: Genes -->
+  <TabGenes>Gen</TabGenes>
+  <!-- EN: View genes -->
+  <ViewGenes>Lihat gen</ViewGenes>
+  <!-- EN: Click to view {PAWN_nameDef}'s genes. -->
+  <ViewGenesDesc>Klik untuk melihat gen {PAWN_nameDef}.</ViewGenesDesc>
+  <!-- EN: Feeding -->
+  <TabFeeding>Pemberian makan</TabFeeding>
+  <!-- EN: Auto feed settings -->
+  <AutofeedSectionHeader>Pengaturan pemberian makan otomatis</AutofeedSectionHeader>
+  <!-- EN: never -->
+  <AutofeedModeNever>tidak pernah</AutofeedModeNever>
+  <!-- EN: childcare -->
+  <AutofeedModeChildcare>pengasuhan anak</AutofeedModeChildcare>
+  <!-- EN: urgent -->
+  <AutofeedModeUrgent>mendesak</AutofeedModeUrgent>
+  <!-- EN: Nobody can feed this baby. -->
+  <AutofeedNone>Tidak ada yang bisa memberi makan bayi ini.</AutofeedNone>
+  <!-- EN: {FEEDER_nameDef} will not automatically feed {BABY_nameDef}. -->
+  <AutofeedModeTooltipNever>{FEEDER_nameDef} tidak akan otomatis memberi makan {BABY_nameDef}.</AutofeedModeTooltipNever>
+  <!-- EN: {FEEDER_nameDef} will feed {BABY_nameDef} as childcare work. -->
+  <AutofeedModeTooltipChildcare>{FEEDER_nameDef} akan memberi makan {BABY_nameDef} sebagai pekerjaan pengasuhan anak.</AutofeedModeTooltipChildcare>
+  <!-- EN: {FEEDER_nameDef} will feed {BABY_nameDef} day or night, even if {FEEDER_nameDef} is not assigned to childcare or is incapable of childcare. -->
+  <AutofeedModeTooltipUrgent>{FEEDER_nameDef} akan memberi makan {BABY_nameDef} siang atau malam, bahkan jika {FEEDER_nameDef} tidak ditugaskan untuk pengasuhan anak atau tidak mampu mengasuh anak.</AutofeedModeTooltipUrgent>
+  <!-- EN: Consumable foods -->
+  <BabyFoodConsumables>Makanan yang dapat dikonsumsi</BabyFoodConsumables>
+  <!-- EN: ideoligion exposure -->
+  <IdeoExposureSectionHeader>paparan ideologi</IdeoExposureSectionHeader>
+  <!-- EN: {BABY_labelShort} has not been exposed to any ideoligions yet. -->
+  <IdeoExposureNoExposure>{BABY_labelShort} belum terpapar ideologi apa pun.</IdeoExposureNoExposure>
+  <!-- EN: {BABY_pronoun} can be exposed to ideoligions by interacting with followers of an ideoligion. These interactions include being breastfed, carried, played with, and more. At the age of {CHILDAGE} {BABY_labelShort} will join one of the ideoligions {BABY_pronoun} has been exposed to. -->
+  <IdeoExposureNoExposureDetail>{BABY_pronoun} dapat terpapar ideologi dengan berinteraksi dengan penganut ideologi. Interaksi ini termasuk disusui, digendong, diajak bermain, dan lainnya. Pada usia {CHILDAGE}, {BABY_labelShort} akan bergabung dengan salah satu ideologi yang pernah {BABY_pronoun} alami.</IdeoExposureNoExposureDetail>
+  <!-- EN: {BABY_labelShort} is {PERCENT} likely to join the ideoligion {IDEO_name}. -->
+  <IdeoExposurePointsTooltipJoinLikelihood>{BABY_labelShort} memiliki peluang {PERCENT} untuk bergabung dengan ideologi {IDEO_name}.</IdeoExposurePointsTooltipJoinLikelihood>
+  <!-- EN: As {BABY_labelShort} interacts with followers of an ideoligion {BABY_pronoun} becomes more likely to join that ideoligion. {BABY_labelShort} will join one of the ideoligions {BABY_pronoun} has been exposed to at the age of {CHILDAGE}. -->
+  <IdeoExposurePointsTooltipJoinDescription>Saat {BABY_labelShort} berinteraksi dengan penganut ideologi, {BABY_pronoun} semakin mungkin bergabung dengan ideologi itu. {BABY_labelShort} akan bergabung dengan salah satu ideologi yang pernah {BABY_pronoun} alami pada usia {CHILDAGE}.</IdeoExposurePointsTooltipJoinDescription>
+  <!-- EN: Ideoligion exposure is measured by exposure points. Interactions like being breastfed, carried, or played with will cause {BABY_labelShort} to gain exposure points for the ideoligions followed by those {BABY_pronoun} interacts with. -->
+  <IdeoExposurePointsTooltipExposureDescription>Paparan ideologi diukur dengan poin paparan. Interaksi seperti disusui, digendong, atau diajak bermain akan membuat {BABY_labelShort} mendapatkan poin paparan untuk ideologi yang dianut oleh orang-orang yang {BABY_pronoun} ajak berinteraksi.</IdeoExposurePointsTooltipExposureDescription>
+  <!-- EN: {IDEO_name} exposure points -->
+  <IdeoExposurePointsTooltipIdeoExposure>Poin paparan {IDEO_name}</IdeoExposurePointsTooltipIdeoExposure>
+  <!-- EN: Total exposure points -->
+  <IdeoExposurePointsTooltipTotalExposure>Total poin paparan</IdeoExposurePointsTooltipTotalExposure>
+  <!-- EN: Romance -->
+  <TryRomanceButtonLabel>Rayu</TryRomanceButtonLabel>
+  <!-- EN: Nobody for {0_labelShort} to romance. -->
+  <TryRomanceNoOptsMessage>Tidak ada orang yang bisa dirayu {0_labelShort}.</TryRomanceNoOptsMessage>
+  <!-- EN: unreachable -->
+  <CantRomanceTargetUnreachable>tidak terjangkau</CantRomanceTargetUnreachable>
+  <!-- EN: sleeping -->
+  <CantRomanceTargetSleeping>sedang tidur</CantRomanceTargetSleeping>
+  <!-- EN: incapacitated -->
+  <CantRomanceTargetDowned>tumbang</CantRomanceTargetDowned>
+  <!-- EN: drafted -->
+  <CantRomanceTargetDrafted>sedang diperintah bertempur</CantRomanceTargetDrafted>
+  <!-- EN: mental break -->
+  <CantRomanceTargetMentalState>gangguan mental</CantRomanceTargetMentalState>
+  <!-- EN: incestuous -->
+  <CantRomanceTargetIncest>inses</CantRomanceTargetIncest>
+  <!-- EN: low opinion -->
+  <CantRomanceTargetOpinion>opini rendah</CantRomanceTargetOpinion>
+  <!-- EN: incompatible orientation -->
+  <CantRomanceTargetSexuality>orientasi tidak cocok</CantRomanceTargetSexuality>
+  <!-- EN: prisoner -->
+  <CantRomanceTargetPrisoner>tahanan</CantRomanceTargetPrisoner>
+  <!-- EN: too young -->
+  <CantRomanceTargetYoung>terlalu muda</CantRomanceTargetYoung>
+  <!-- EN: zero chance -->
+  <CantRomanceTargetZeroChance>peluang nol</CantRomanceTargetZeroChance>
+  <!-- EN: {0_labelShort} cannot try to romance because {0_pronoun} is a prisoner. -->
+  <CantRomanceInitiateMessagePrisoner>{0_labelShort} tidak dapat mencoba merayu karena {0_pronoun} adalah tahanan.</CantRomanceInitiateMessagePrisoner>
+  <!-- EN: {0_labelShort} cannot try to romance because {0_pronoun} is a slave. -->
+  <CantRomanceInitiateMessageSlave>{0_labelShort} tidak dapat mencoba merayu karena {0_pronoun} adalah budak.</CantRomanceInitiateMessageSlave>
+  <!-- EN: {0_labelShort} cannot try to romance because {0_pronoun} has the asexual trait. -->
+  <CantRomanceInitiateMessageAsexual>{0_labelShort} tidak dapat mencoba merayu karena {0_pronoun} memiliki sifat aseksual.</CantRomanceInitiateMessageAsexual>
+  <!-- EN: {0_labelShort} cannot try to romance because {0_pronoun} is incapacitated. -->
+  <CantRomanceInitiateMessageDowned>{0_labelShort} tidak dapat mencoba merayu karena {0_pronoun} tumbang.</CantRomanceInitiateMessageDowned>
+  <!-- EN: {0_labelShort} cannot try to romance because {0_pronoun} is drafted. -->
+  <CantRomanceInitiateMessageDrafted>{0_labelShort} tidak dapat mencoba merayu karena {0_pronoun} sedang diperintah bertempur.</CantRomanceInitiateMessageDrafted>
+  <!-- EN: {0_labelShort} cannot try to romance because {0_pronoun} is in an unfit mental state. -->
+  <CantRomanceInitiateMessageMentalState>{0_labelShort} tidak dapat mencoba merayu karena {0_pronoun} berada dalam kondisi mental yang tidak layak.</CantRomanceInitiateMessageMentalState>
+  <!-- EN: {0_labelShort} cannot try to romance because {0_pronoun} is unable to speak. -->
+  <CantRomanceInitiateMessageTalk>{0_labelShort} tidak dapat mencoba merayu karena {0_pronoun} tidak dapat berbicara.</CantRomanceInitiateMessageTalk>
+  <!-- EN: {0_labelShort} tried romancing recently and must wait {1} until trying again. -->
+  <CantRomanceInitiateMessageCooldown>{0_labelShort} baru saja mencoba merayu dan harus menunggu {1} sebelum mencoba lagi.</CantRomanceInitiateMessageCooldown>
+  <!-- EN: {0_labelShort}'s attempt to romance {1_labelShort} was unsuccessful. -->
+  <TryRomanceFailedMessage>Upaya {0_labelShort} untuk merayu {1_labelShort} tidak berhasil.</TryRomanceFailedMessage>
+  <!-- EN: Having {INITIATOR_nameDef} romance {TARGET_nameDef} could sow resentment among existing partners, lead to breakups, and cause altercations. -->
+  <RomanceExistingRelationshipWarning>Membuat {INITIATOR_nameDef} merayu {TARGET_nameDef} dapat menimbulkan kebencian di antara pasangan yang sudah ada, menyebabkan perpisahan, dan memicu pertengkaran.</RomanceExistingRelationshipWarning>
+  <!-- EN: Romance chance -->
+  <RomanceChance>Peluang merayu</RomanceChance>
+  <!-- EN: already {PAWN_nameDef}'s {RELATION} -->
+  <RomanceChanceExistingRelation>sudah menjadi {RELATION} {PAWN_nameDef}</RomanceChanceExistingRelation>
+  <!-- EN: Cannot romance -->
+  <RomanceChanceCant>Tidak dapat merayu</RomanceChanceCant>
+  <!-- EN: Relative age -->
+  <RomanceChanceAgeFactor>Usia relatif</RomanceChanceAgeFactor>
+  <!-- EN: Beauty -->
+  <RomanceChanceBeautyFactor>Kecantikan</RomanceChanceBeautyFactor>
+  <!-- EN: Opinion -->
+  <RomanceChanceOpinionFactor>Opini</RomanceChanceOpinionFactor>
+  <!-- EN: Opinion of partner -->
+  <RomanceChancePartnerFactor>Opini terhadap pasangan</RomanceChancePartnerFactor>
+  <!-- EN: {0_labelShort} was unable to romance {1_labelShort} -->
+  <RomanceFailedUnexpected>{0_labelShort} tidak dapat merayu {1_labelShort}</RomanceFailedUnexpected>
+  <!-- EN: {0_nameDef} is already in a relationship. -->
+  <RomanceWarningMonogamous>{0_nameDef} sudah menjalin hubungan.</RomanceWarningMonogamous>
+  <!-- EN: {0_nameDef} already has {1} partners. -->
+  <RomanceWarningPolygamous>{0_nameDef} sudah memiliki {1} pasangan.</RomanceWarningPolygamous>
+  <!-- EN: Genes -->
+  <FactorForGenes>Gen</FactorForGenes>
+  <!-- EN: Prison breaking is disabled by {GENE_label} gene. -->
+  <PrisonBreakingDisabledDueToGene>Upaya kabur dari penjara dinonaktifkan oleh gen {GENE_label}.</PrisonBreakingDisabledDueToGene>
+</LanguageData>

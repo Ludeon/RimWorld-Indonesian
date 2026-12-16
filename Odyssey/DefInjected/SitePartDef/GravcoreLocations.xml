@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: abandoned settlement -->
+  <AbandonedSettlement.label>permukiman yang ditinggalkan</AbandonedSettlement.label>
+  <!-- EN: The gravcore energy signature is coming from somewhere in this settlement. Explore the abandoned buildings to find the gravcore. -->
+  <AbandonedSettlement.description>Tanda energi gravcore datang dari suatu tempat di permukiman ini. Jelajahi bangunan yang ditinggalkan untuk menemukan gravcore.</AbandonedSettlement.description>
+  <AbandonedSettlement.mainPartAllThreatsLabel>Berisi: Gravcore</AbandonedSettlement.mainPartAllThreatsLabel>
+  <!-- EN: ancient reactor -->
+  <AncientReactor.label>reaktor kuno</AncientReactor.label>
+  <!-- EN: An ancient reactor is hidden within nearby ruins. The reactor is cracked and leaking toxic fallout over the whole region. Locate and disable the reactor to obtain a gravcore and stop the fallout. -->
+  <AncientReactor.description>Sebuah reaktor kuno tersembunyi di dalam reruntuhan di dekatnya. Reaktornya retak dan mengeluarkan dampak beracun ke seluruh wilayah. Temukan dan nonaktifkan reaktor untuk mendapatkan gravcore dan hentikan dampaknya.</AncientReactor.description>
+  <AncientReactor.mainPartAllThreatsLabel>Berisi: Gravcore</AncientReactor.mainPartAllThreatsLabel>
+  <!-- EN: ancient stockpile -->
+  <AncientStockpile.label>timbunan kuno</AncientStockpile.label>
+  <!-- EN: You have detected the energy signature of a gravcore emanating from an ancient underground stockpile. The location is marked on the world map.\n\nObtain gravcores and gravlite panels to increase the size of your gravship. -->
+  <AncientStockpile.description>Anda telah mendeteksi tanda energi gravcore yang berasal dari timbunan bawah tanah kuno. Lokasi ditandai di peta dunia.\n\nDapatkan gravcore dan panel gravlite untuk meningkatkan ukuran gravship Anda.</AncientStockpile.description>
+  <AncientStockpile.mainPartAllThreatsLabel>Berisi: Gravcore</AncientStockpile.mainPartAllThreatsLabel>
+  <!-- EN: crashed mechanoid platform -->
+  <CrashedMechanoidPlatform.label>platform mekanoid yang jatuh</CrashedMechanoidPlatform.label>
+  <!-- EN: The remains of an orbital platform are strewn nearby. Be careful, the wreckage contains hostile mechanoids.\n\nThe gravcore signal is coming from somewhere within the crash site. -->
+  <CrashedMechanoidPlatform.description>Sisa-sisa platform orbital berserakan di dekatnya. Hati-hati, puing-puing berisi mekanoid yang bermusuhan. \n\nSinyal gravcore datang dari suatu tempat di dalam lokasi kecelakaan.</CrashedMechanoidPlatform.description>
+  <CrashedMechanoidPlatform.mainPartAllThreatsLabel>Berisi: Gravcore</CrashedMechanoidPlatform.mainPartAllThreatsLabel>
+  <!-- EN: frozen terraformer -->
+  <FrozenTerraformer.label>terraformer beku</FrozenTerraformer.label>
+  <!-- EN: You have detected the energy signature of a gravcore. The gravcore is powering a malfunctioning ancient terraformer. Its location is marked on the world map.\n\nThe terraformer is cooling the local region to dangerously low temperatures. Be prepared for cold weather.\n\nObtain gravcores and gravlite panels to increase the size of your gravship. -->
+  <FrozenTerraformer.description>Anda telah mendeteksi tanda energi gravcore. Gravcore memberi daya pada terraformer kuno yang tidak berfungsi. Lokasinya ditandai di peta dunia.\n\nTerraformer mendinginkan wilayah lokal hingga suhu sangat rendah. Bersiaplah untuk cuaca dingin.\n\nDapatkan gravcore dan panel gravlite untuk meningkatkan ukuran gravship Anda.</FrozenTerraformer.description>
+  <FrozenTerraformer.mainPartAllThreatsLabel>Berisi: Gravcore</FrozenTerraformer.mainPartAllThreatsLabel>
+  <!-- EN: cave system -->
+  <InsectLair.label>sistem gua</InsectLair.label>
+  <!-- EN: You have detected the energy signature of a gravcore emanating from a cave system deep underground. The entrance to the cave system is marked on the world map.\n\nObtain gravcores and gravlite paneling to upgrade your gravship. -->
+  <InsectLair.description>Anda telah mendeteksi tanda energi gravcore yang berasal dari sistem gua jauh di bawah tanah. Pintu masuk ke sistem gua ditandai di peta dunia.\n\nDapatkan gravcore dan panel gravlite untuk meningkatkan gravship Anda.</InsectLair.description>
+  <InsectLair.mainPartAllThreatsLabel>Berisi: Gravcore</InsectLair.mainPartAllThreatsLabel>
+  <!-- EN: mechanoid relay -->
+  <MechanoidRelay.label>relai mekanisoid</MechanoidRelay.label>
+  <!-- EN: The gravcore energy signature is coming from a mechanoid communication relay here. Disassemble it to acquire the gravcore. -->
+  <MechanoidRelay.description>Tanda energi gravcore berasal dari relai komunikasi mekanoid di sini. Bongkar untuk mendapatkan gravcore.</MechanoidRelay.description>
+  <MechanoidRelay.mainPartAllThreatsLabel>Berisi: Gravcore</MechanoidRelay.mainPartAllThreatsLabel>
+  <!-- EN: abandoned orbital platform -->
+  <OrbitalAncientPlatform.label>platform orbital yang ditinggalkan</OrbitalAncientPlatform.label>
+  <!-- EN: You have detected the energy signature of a gravcore.\n\nBe careful - orbital locations are extremely dangerous. Ensure your gravship is fully enclosed with airtight walls and equip your colonists with vacsuits. Plan your return trip, as living in orbit for long periods is very difficult. -->
+  <OrbitalAncientPlatform.description>Anda telah mendeteksi tanda energi gravcore.\n\nHati-hati - lokasi orbital sangat berbahaya. Pastikan kapal gravitasi Anda tertutup sepenuhnya dengan dinding kedap udara dan lengkapi kolonis Anda dengan pakaian vakum. Rencanakan perjalanan pulang Anda, karena tinggal di orbit dalam waktu lama sangatlah sulit.</OrbitalAncientPlatform.description>
+  <OrbitalAncientPlatform.mainPartAllThreatsLabel>Berisi: Gravcore</OrbitalAncientPlatform.mainPartAllThreatsLabel>
+  <!-- EN: mechanoid platform -->
+  <OrbitalMechanoidPlatform.label>platform mekanisoid</OrbitalMechanoidPlatform.label>
+  <!-- EN: You have detected the energy signature of a gravcore on this platform. There is a heavy mechanoid presence.\n\nBe careful, orbital locations are extremely dangerous. Ensure your gravship is fully enclosed with airtight walls and equip your colonists with vacsuits. Plan your return trip, as living in orbit for long periods is very difficult. -->
+  <OrbitalMechanoidPlatform.description>Anda telah mendeteksi tanda energi gravcore pada platform ini. Terdapat kehadiran mekanoid yang berat.\n\nHati-hati, lokasi orbital sangat berbahaya. Pastikan kapal gravitasi Anda tertutup sepenuhnya dengan dinding kedap udara dan lengkapi kolonis Anda dengan pakaian vakum. Rencanakan perjalanan pulang Anda, karena tinggal di orbit dalam waktu lama sangatlah sulit.</OrbitalMechanoidPlatform.description>
+  <OrbitalMechanoidPlatform.mainPartAllThreatsLabel>Berisi: Gravcore</OrbitalMechanoidPlatform.mainPartAllThreatsLabel>
+  <!-- EN: mechhive -->
+  <OrbitalMechhive.label>sarang lebah</OrbitalMechhive.label>
+  <!-- EN: You have detected the mechhive in orbit above the planet. Its location is marked on the world map.\n\nThe mechhive is the center of mechanoid intelligence and directs mechanoids across planet. If shut down, it will disable mechanoids planet-wide. Alternatively, you may be able to use the mechhive for your own purposes.\n\nBe warned, mechhives are extremely dangerous. Finish exploring other locations first and ensure you're prepared for a long stay in orbit. -->
+  <OrbitalMechhive.description>Anda telah mendeteksi sarang lebah di orbit di atas planet ini. Lokasinya ditandai di peta dunia.\n\nMechhive adalah pusat kecerdasan mekanoid dan mengarahkan mekanoid ke seluruh planet. Jika dimatikan, itu akan menonaktifkan mekanoid di seluruh planet. Atau, Anda mungkin dapat menggunakan mechhive untuk tujuan Anda sendiri.\n\nBerhati-hatilah, mechhive sangat berbahaya. Selesaikan penjelajahan lokasi lain terlebih dahulu dan pastikan Anda siap untuk tinggal lama di orbit.</OrbitalMechhive.description>
+</LanguageData>

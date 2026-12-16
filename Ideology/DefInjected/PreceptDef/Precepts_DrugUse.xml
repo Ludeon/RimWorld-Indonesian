@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: medical only -->
+  <DrugUse_MedicalOnly.label>hanya medis</DrugUse_MedicalOnly.label>
+  <!-- EN: Poisoning the body for recreational purposes is a deeply immoral act. -->
+  <DrugUse_MedicalOnly.description>Meracuni tubuh untuk tujuan rekreasi adalah tindakan sangat tidak bermoral.</DrugUse_MedicalOnly.description>
+  <!-- EN: Ingest recreational drug -->
+  <DrugUse_MedicalOnly.comps.2.description>Konsumsi obat rekreasi</DrugUse_MedicalOnly.comps.2.description>
+  <!-- EN: Administer recreational drug -->
+  <DrugUse_MedicalOnly.comps.5.description>Berikan obat rekreasi</DrugUse_MedicalOnly.comps.5.description>
+  <!-- EN: medical or social only -->
+  <DrugUse_MedicalOrSocial.label>hanya medis atau sosial</DrugUse_MedicalOrSocial.label>
+  <!-- EN: A drink with a smoke is fine, especially with friends, but poisoning the body with powerful chemicals is wrong. -->
+  <DrugUse_MedicalOrSocial.description>Minuman dengan rokok itu baik, terutama bersama teman, tetapi meracuni tubuh dengan bahan kimia kuat adalah salah.</DrugUse_MedicalOrSocial.description>
+  <!-- EN: Ingest hard drug -->
+  <DrugUse_MedicalOrSocial.comps.2.description>Konsumsi obat keras</DrugUse_MedicalOrSocial.comps.2.description>
+  <!-- EN: Administer hard drug -->
+  <DrugUse_MedicalOrSocial.comps.5.description>Berikan obat keras</DrugUse_MedicalOrSocial.comps.5.description>
+  <!-- EN: prohibited -->
+  <DrugUse_Prohibited.label>dilarang</DrugUse_Prohibited.label>
+  <!-- EN: The body should absolutely not be poisoned by chemicals. The only exception is the use of medicine in direct medical care. -->
+  <DrugUse_Prohibited.description>Tubuh sama sekali tidak boleh diracuni bahan kimia. Satu-satunya pengecualian adalah penggunaan obat dalam perawatan medis langsung.</DrugUse_Prohibited.description>
+  <!-- EN: Ingest drug -->
+  <DrugUse_Prohibited.comps.0.description>Konsumsi obat</DrugUse_Prohibited.comps.0.description>
+  <!-- EN: Administer drug -->
+  <DrugUse_Prohibited.comps.5.description>Berikan obat</DrugUse_Prohibited.comps.5.description>
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>decreeIntro->[asker_nameDef], your [asker_bestRoyalTitle], has issued a royal decree.</li>
+    <li>decreeThreatInfo->If you fail to fulfill this decree within [decreeDays] days, [asker_nameDef] will start to become unhappy. [asker_possessive] anger will increase over time until the decree is satisfied.</li>
+  -->
+  <DecreeSetup.questDescriptionRules.rulesStrings>
+    <li>decreeIntro-&gt;[asker_nameDef], [asker_bestRoyalTitle] Anda, telah mengeluarkan dekrit kerajaan.</li>
+    <li>decreeThreatInfo-&gt;Jika Anda gagal memenuhi keputusan ini dalam waktu [decreeDays] hari, [asker_nameDef] akan mulai merasa tidak bahagia. [asker_possessive] kemarahan akan meningkat seiring berjalannya waktu hingga keputusan tersebut terpenuhi.</li>
+  </DecreeSetup.questDescriptionRules.rulesStrings>
+  <!-- EN: [asker_nameDef]'s decree forgotten -->
+  <DecreeSetup.LetterLabelDecreeForgotten.slateRef>Keputusan [asker_nameDef] dilupakan</DecreeSetup.LetterLabelDecreeForgotten.slateRef>
+  <!-- EN: [asker_nameDef] has forgotten about [asker_possessive] decree. -->
+  <DecreeSetup.LetterTextDecreeForgotten.slateRef>[asker_nameDef] telah melupakan keputusan [asker_possessive].</DecreeSetup.LetterTextDecreeForgotten.slateRef>
+  <!-- EN: Decree cancelled -->
+  <DecreeSetup.LetterLabelDecreeCancelled.slateRef>Keputusan dibatalkan</DecreeSetup.LetterLabelDecreeCancelled.slateRef>
+  <!-- EN: [asker_nameDef] has grudgingly cancelled the decree '[resolvedQuestName]' since it cannot be completed. -->
+  <DecreeSetup.LetterTextDecreeCancelled.slateRef>[asker_nameDef] dengan enggan membatalkan keputusan '[resolvedQuestName]' karena tidak dapat diselesaikan.</DecreeSetup.LetterTextDecreeCancelled.slateRef>
+</LanguageData>

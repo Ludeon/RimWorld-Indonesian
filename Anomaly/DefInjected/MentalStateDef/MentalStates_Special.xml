@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: berserk -->
+  <BerserkShort.label>mengamuk</BerserkShort.label>
+  <!-- EN: Mental state: Berserk -->
+  <BerserkShort.baseInspectLine>Keadaan mental: Mengamuk</BerserkShort.baseInspectLine>
+  <!-- EN: {0} has gone berserk.\n\n[PAWN_pronoun] will attack anyone [PAWN_pronoun] sees. -->
+  <BerserkShort.beginLetter>{0} telah mengamuk.\n\n[PAWN_pronoun] akan menyerang siapa pun yang [PAWN_pronoun] lihat.</BerserkShort.beginLetter>
+  <!-- EN: {0}'s berserk rage has come to an end. -->
+  <BerserkShort.recoveryMessage>Amukan mengamuk {0} telah berakhir.</BerserkShort.recoveryMessage>
+  <!-- EN: cube sculpting -->
+  <CubeSculpting.label>mematung kubus</CubeSculpting.label>
+  <!-- EN: Mental state: Cube sculpting -->
+  <CubeSculpting.baseInspectLine>Keadaan mental: Mematung kubus</CubeSculpting.baseInspectLine>
+  <!-- EN: {PAWN_nameDef}'s obsession with the cube has caused {PAWN_objective} to fall into a daze. {PAWN_pronoun} is going to build a sculpture to release the pressure growing in {PAWN_possessive} mind. -->
+  <CubeSculpting.beginLetter>Obsesi {PAWN_nameDef} pada kubus telah menyebabkan {PAWN_objective} jatuh dalam linglung. {PAWN_pronoun} akan membangun patung untuk melepaskan tekanan yang tumbuh dalam pikiran {PAWN_possessive}.</CubeSculpting.beginLetter>
+  <!-- EN: cube obsession -->
+  <CubeSculpting.beginLetterLabel>obsesi kubus</CubeSculpting.beginLetterLabel>
+  <!-- EN: {PAWN_nameDef} has finished {PAWN_possessive} cube structure. -->
+  <CubeSculpting.recoveryMessage>{PAWN_nameDef} telah menyelesaikan struktur kubus {PAWN_possessive}.</CubeSculpting.recoveryMessage>
+  <!-- EN: humanity break -->
+  <HumanityBreak.label>hancurnya kemanusiaan</HumanityBreak.label>
+  <!-- EN: Mental state: Humanity break -->
+  <HumanityBreak.baseInspectLine>Keadaan mental: Hancurnya kemanusiaan</HumanityBreak.baseInspectLine>
+  <!-- EN: {PAWN_nameDef} has relinquished {PAWN_possessive} remaining ties to humanity and embraced {PAWN_possessive} ideology's worship of the void. {PAWN_possessive} concern for health, family, friendship, and love have been broken.\n\n{PAWN_nameDef} is now inhumanized, and will suffer a breakdown as {PAWN_pronoun} tries to grapple with {PAWN_possessive} new mental alignment. -->
+  <HumanityBreak.beginLetter>{PAWN_nameDef} telah melepaskan sisa ikatan {PAWN_possessive} dengan kemanusiaan dan memeluk penyembahan kehampaan dalam ideologi {PAWN_possessive}. Kepedulian {PAWN_possessive} terhadap kesehatan, keluarga, persahabatan, dan cinta telah hancur.\n\n{PAWN_nameDef} sekarang terdehumanisasi, dan akan mengalami keruntuhan saat {PAWN_pronoun} berjuang bergulat dengan keselarasan mental baru {PAWN_possessive}.</HumanityBreak.beginLetter>
+  <!-- EN: manhunter -->
+  <ManhunterBloodRain.label>manhunter</ManhunterBloodRain.label>
+  <!-- EN: Maddened: Manhunter -->
+  <ManhunterBloodRain.baseInspectLine>Gila: Manhunter</ManhunterBloodRain.baseInspectLine>
+  <!-- EN: {0}'s manhunting bloodlust has come to an end. -->
+  <ManhunterBloodRain.recoveryMessage>Dahaga darah manhunter {0} telah berakhir.</ManhunterBloodRain.recoveryMessage>
+</LanguageData>

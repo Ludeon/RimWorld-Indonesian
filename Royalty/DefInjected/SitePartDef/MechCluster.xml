@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: mech cluster -->
+  <MechCluster.label>klaster mekanoid</MechCluster.label>
+  <!-- EN: A mech combat cluster. -->
+  <MechCluster.description>Sebuah klaster tempur mekanoid.</MechCluster.description>
+  <!-- EN: There is a cluster of hostile mechanoids and their combat support structures in this area.\n\nThe cluster can include artillery, turrets, combat mechanoids, and other support and defense structures. -->
+  <MechCluster.arrivedLetter>Ada sebuah klaster mekanoid musuhan dan struktur pendukung tempur mereka di area ini.\n\nKlaster itu dapat memuat artileri, meriam, mekanoid tempur, dan struktur pendukung serta pertahanan lainnya.</MechCluster.arrivedLetter>
+  <!-- EN: mech cluster -->
+  <MechClusterForceNoConditionCauser.label>klaster mekanoid</MechClusterForceNoConditionCauser.label>
+  <!-- EN: A mech combat cluster. -->
+  <MechClusterForceNoConditionCauser.description>Sebuah klaster tempur mekanoid.</MechClusterForceNoConditionCauser.description>
+  <!-- EN: There is a cluster of hostile mechanoids and their combat support structures in this area.\n\nThe cluster can include artillery, turrets, combat mechanoids, and other support and defense structures. -->
+  <MechClusterForceNoConditionCauser.arrivedLetter>Ada sebuah klaster mekanoid musuhan dan struktur pendukung tempur mereka di area ini.\n\nKlaster itu dapat memuat artileri, meriam, mekanoid tempur, dan struktur pendukung serta pertahanan lainnya.</MechClusterForceNoConditionCauser.arrivedLetter>
+</LanguageData>

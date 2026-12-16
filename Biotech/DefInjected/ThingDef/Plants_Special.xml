@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: chopped polux stump -->
+  <ChoppedStump_Polux.label>tunggul polux yang ditebang</ChoppedStump_Polux.label>
+  <!-- EN: A stump left behind after a polux tree has been felled. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+  <ChoppedStump_Polux.description>Tunggul yang tersisa setelah pohon polux ditebang. Tunggul ini dapat diambil, tetapi hanya menghasilkan sedikit kayu berguna. Jika dibiarkan di luar, tunggul akan lapuk seiring waktu.</ChoppedStump_Polux.description>
+  <!-- EN: polux tree -->
+  <Plant_TreePolux.label>pohon polux</Plant_TreePolux.label>
+  <!-- EN: After generations of exposure, these trees have evolved to metabolize pollutants. By drawing pollutants from the ground through wide root networks, they slowly clean polluted terrain in their vicinity. However, they cannot do this if buildings are constructed over their roots.\n\nUnlike most methods of cleaning polluted terrain, polux trees do not create toxic wastepacks. -->
+  <Plant_TreePolux.description>Setelah beberapa generasi terpapar polusi, pohon ini berevolusi untuk memetabolisme polutan. Dengan menyerap polutan dari tanah melalui jaringan akar yang luas, pohon ini perlahan membersihkan medan tercemar di sekitarnya. Namun, proses itu tidak dapat berlangsung jika bangunan didirikan di atas akarnya.\n\nTidak seperti kebanyakan metode untuk membersihkan medan tercemar, pohon polux tidak menghasilkan paket limbah beracun.</Plant_TreePolux.description>
+  <!-- EN: polux seed -->
+  <PoluxSeed.label>benih polux</PoluxSeed.label>
+  <!-- EN: The seed of a polux tree. It can be planted to create a new polux tree which will absorb pollution from nearby terrain. -->
+  <PoluxSeed.description>Benih pohon polux. Benih ini dapat ditanam untuk menumbuhkan pohon polux baru yang akan menyerap polusi dari medan di sekitarnya.</PoluxSeed.description>
+  <!-- EN: smashed polux stump -->
+  <SmashedStump_Polux.label>tunggul polux hancur</SmashedStump_Polux.label>
+  <!-- EN: The remnants of a polux tree destroyed by damage. It's ugly. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+  <SmashedStump_Polux.description>Sisa pohon polux yang hancur akibat kerusakan. Bentuknya jelek. Tunggul ini dapat diambil, tetapi hanya menghasilkan sedikit kayu berguna. Jika dibiarkan di luar, tunggul akan lapuk seiring waktu.</SmashedStump_Polux.description>
+</LanguageData>

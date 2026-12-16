@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <OpportunitySite_BanditCamp.questNameRules.rulesStrings>
+    <li>questName-&gt;[camp] [bandit]</li>
+    <li>questName-&gt;[camp] [bandit]</li>
+    <li>questName-&gt;[camp] [asker_nameDef]</li>
+    <li>camp-&gt;Kamp</li>
+    <li>camp-&gt;Pos terdepan</li>
+    <li>camp-&gt;Sarang</li>
+    <li>camp-&gt;Perkemahan</li>
+    <li>bandit-&gt;Bandit</li>
+    <li>bandit-&gt;Perampok</li>
+    <li>bandit-&gt;Buronan</li>
+    <li>bandit-&gt;Desperado</li>
+    <li>bandit-&gt;Pelarian</li>
+    <li>bandit-&gt;Penjarah</li>
+    <li>bandit-&gt;Perampok</li>
+    <li>bandit-&gt;Penyamun</li>
+  </OpportunitySite_BanditCamp.questNameRules.rulesStrings>
+  <OpportunitySite_BanditCamp.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] dari [asker_faction_name], telah mengirim pesan kepada kita. Rupanya, [siteFaction_pawnsPlural] yang bermarkas di kamp terdekat telah menyerang karavan mereka. Kamp itu dikendalikan oleh [siteFaction_name].\n\n[asker_nameDef] meminta kita menghancurkan kamp itu, yang berarti membasmi semua musuh dan menara. [asker_label] mengatakan bahwa [sitePart0_description].</li>
+  </OpportunitySite_BanditCamp.questDescriptionRules.rulesStrings>
+</LanguageData>

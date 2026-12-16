@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <BeamBypassShields.label>balok</BeamBypassShields.label>
+  <BeamBypassShields.deathMessage>{0} telah dipancarkan sampai mati.</BeamBypassShields.deathMessage>
+  <!-- EN: bullet -->
+  <Bullet_TraitIncendiary.label>peluru</Bullet_TraitIncendiary.label>
+  <Bullet_TraitIncendiary.deathMessage>{0} telah ditembak mati.</Bullet_TraitIncendiary.deathMessage>
+  <!-- EN: bullet -->
+  <Bullet_TraitTox.label>peluru</Bullet_TraitTox.label>
+  <Bullet_TraitTox.deathMessage>{0} telah ditembak mati.</Bullet_TraitTox.deathMessage>
+</LanguageData>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: All quality factors determine how healthy the mom and baby are going to be. -->
+  <ChildBirth.description>Semua faktor kualitas menentukan kesehatan ibu dan bayi.</ChildBirth.description>
+  <ChildBirth.comps.0.label>usia {PAWN_labelShort}</ChildBirth.comps.0.label>
+  <ChildBirth.comps.0.labelAbstract>usia ibu</ChildBirth.comps.0.labelAbstract>
+  <ChildBirth.comps.1.label>kemampuan medis {PAWN_labelShort}</ChildBirth.comps.1.label>
+  <ChildBirth.comps.1.labelAbstract>kemampuan medis dokter</ChildBirth.comps.1.labelAbstract>
+  <ChildBirth.comps.2.label>orang terkasih hadir</ChildBirth.comps.2.label>
+  <ChildBirth.comps.2.labelNotMet>orang terkasih tidak hadir</ChildBirth.comps.2.labelNotMet>
+  <ChildBirth.comps.3.label>di dalam ruangan</ChildBirth.comps.3.label>
+  <ChildBirth.comps.4.label>kebersihan ruangan</ChildBirth.comps.4.label>
+  <ChildBirth.comps.5.label>efek kesehatan ranjang</ChildBirth.comps.5.label>
+  <ChildBirth.extraOutcomeDescriptions.0.description>Selain itu, ibu memiliki peluang {0_percentage} untuk meninggal saat melahirkan.</ChildBirth.extraOutcomeDescriptions.0.description>
+  <ChildBirth.outcomeChances.0.label>Lahir mati</ChildBirth.outcomeChances.0.label>
+  <ChildBirth.outcomeChances.0.description>Bayi {MOTHER_labelShort} lahir mati.</ChildBirth.outcomeChances.0.description>
+  <ChildBirth.outcomeChances.1.label>Sakit</ChildBirth.outcomeChances.1.label>
+  <ChildBirth.outcomeChances.1.description>{MOTHER_labelShort} melahirkan bayi. Sayangnya, bayi itu sakit.</ChildBirth.outcomeChances.1.description>
+  <ChildBirth.outcomeChances.2.label>Sehat</ChildBirth.outcomeChances.2.label>
+  <ChildBirth.outcomeChances.2.description>{MOTHER_labelShort} melahirkan bayi yang sehat!</ChildBirth.outcomeChances.2.description>
+</LanguageData>

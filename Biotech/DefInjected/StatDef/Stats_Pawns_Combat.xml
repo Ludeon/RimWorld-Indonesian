@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: melee door damage factor -->
+  <MeleeDoorDamageFactor.label>faktor kerusakan pintu jarak dekat</MeleeDoorDamageFactor.label>
+  <!-- EN: A special multiplier on the amount of melee damage inflicted on doors. -->
+  <MeleeDoorDamageFactor.description>Pengali khusus untuk jumlah kerusakan jarak dekat yang ditimpakan pada pintu.</MeleeDoorDamageFactor.description>
+  <!-- EN: shooting accuracy multiplier -->
+  <ShootingAccuracyChildFactor.label>pengali akurasi menembak</ShootingAccuracyChildFactor.label>
+</LanguageData>

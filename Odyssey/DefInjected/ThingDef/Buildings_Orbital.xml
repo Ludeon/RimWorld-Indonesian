@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: orbital scanner -->
+  <OrbitalScanner.label>pemindai orbital</OrbitalScanner.label>
+  <!-- EN: A sensor unit that passively scans for irregular objects orbiting the planet. It will periodically detect locations in orbit that can be visited with transport pods, shuttles, or gravships.\n\nThe scanner won't function under a roof. Building multiple orbital scanners does not increase the chance to find new locations. -->
+  <OrbitalScanner.description>Unit sensor yang secara pasif memindai objek tidak beraturan yang mengorbit planet. Ini akan secara berkala mendeteksi lokasi di orbit yang dapat dikunjungi dengan pod transportasi, pesawat ulang-alik, atau kapal gravship.\n\nPemindai tidak akan berfungsi di bawah atap. Membangun beberapa pemindai orbital tidak meningkatkan peluang untuk menemukan lokasi baru.</OrbitalScanner.description>
+  <!-- EN: oxygen pump -->
+  <OxygenPump.label>pompa oksigen</OxygenPump.label>
+  <!-- EN: A small wall-mounted unit that releases oxygen into the surrounding room, allowing enclosed areas to repressurize in space. Essential for long stays in orbit. -->
+  <OxygenPump.description>Unit kecil yang dipasang di dinding yang melepaskan oksigen ke ruangan di sekitarnya, memungkinkan area tertutup memberikan tekanan kembali di dalam ruangan. Penting untuk tinggal lama di orbit.</OxygenPump.description>
+  <!-- EN: vac barrier -->
+  <VacBarrier.label>penghalang vakum</VacBarrier.label>
+  <!-- EN: An ultrasonic barrier that prevents depressurization in space. The field compresses air molecules near the threshold, preventing gases from escaping while allowing people to freely travel through it. A vac barrier will do nothing to prevent intruders.\n\nMust be powered to prevent depressurization. -->
+  <VacBarrier.description>Penghalang ultrasonik yang mencegah depresurisasi di ruang angkasa. Medan tersebut memampatkan molekul udara di dekat ambang batas, mencegah keluarnya gas sekaligus memungkinkan orang untuk bergerak bebas melaluinya. Penghalang vakum tidak akan melakukan apa pun untuk mencegah penyusup.\n\nHarus diberi daya untuk mencegah depresurisasi.</VacBarrier.description>
+</LanguageData>

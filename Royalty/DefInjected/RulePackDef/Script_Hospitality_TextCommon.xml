@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>allLodgerInfo->[healthInfo][minMoodInfo][workInfo][includesChildren]</li>
+    <li>lodgersLabelSingOrPlural(lodgersCount==1)->[lodgers0_nameDef]</li>
+    <li>lodgersLabelSingOrPlural(lodgersCount>=2)->[lodgersLabelPlural]</li>
+    <li>lodgersLabelSingOrPluralDef(lodgersCount==1)->[lodgers0_nameDef]</li>
+    <li>lodgersLabelSingOrPluralDef(lodgersCount>=2)->the [lodgersLabelPlural]</li>
+    <li>includesChildren(priority=-999)-></li>
+    <li>includesChildren(childCount==1)->\n\nOne of [lodgersLabelSingOrPluralDef] is a child.</li>
+    <li>includesChildren(childCount>=2)->\n\nSome of [lodgersLabelSingOrPluralDef] are children.</li>
+    <li>healthInfo-></li>
+    <li>healthInfo(lodgersHaveBloodRotAndParalysis==true,priority=1)->\n\n[paralyzedInfo]\n\n[bloodRotInfo]</li>
+    <li>healthInfo(lodgersAreParalyzed==true,priority=1)->\n\n[paralyzedInfo]</li>
+    <li>healthInfo(lodgersHaveBloodRot==true,priority=1)->\n\n[bloodRotInfo]</li>
+    <li>paralyzedInfo->[lodgersLabelSingOrPluralDef] [areIs] suffering from paralytic abasia and must be kept in bed.</li>
+    <li>bloodRotInfo->[lodgersLabelSingOrPluralDef] [areIs] sick with blood rot and will require daily treatment. The disease can be slowed with high-quality care and medicine, but generally cannot be cured outright. If the disease becomes severe, [lodgersLabelSingOrPluralDef] will die, so ensure you have the necessary medical supplies.</li>
+    <li>minMoodInfo-></li>
+    <li>minMoodInfo(lodgersCountWithMoodThreshold>0,priority=1)->\n\nyou must keep the mood of [lodgersLabelSingOrPluralDef] above [lodgersMoodThreshold_percent].</li>
+    <li>workInfo-></li>
+    <li>workInfo(lodgersWillNotWork==true,priority=1)->\n\n[lodgersLabelSingOrPluralDef] will not do any work.</li>
+    <li>commonDescEnding->[helpersParagraph]</li>
+    <li>enemyGroupsParagraph->[threatDescriptionParagraph]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount==1,threatSize==1)->there will be (*Threat)a raid(/Threat) of roughly this size:\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount==1,threatSize>1)->there will be (*Threat)a raid(/Threat) of strength [threatSize]x and roughly this size:\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount>1,threatSize==1)->there will be (*Threat)[threatCount] raids(/Threat) of roughly this size:\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount>1,threatSize>1)->there will be (*Threat)[threatCount] raids(/Threat) of strength [threatSize]x and roughly this size:\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize==1)->(*Threat)a mech cluster(/Threat) will deploy nearby.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize==1)->(*Threat)two mech clusters(/Threat) will deploy nearby.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize>1)->(*Threat)a mech cluster(/Threat) of [threatSize]x size will deploy nearby.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize>1)->(*Threat)two mech clusters(/Threat) of [threatSize]x size will deploy nearby.</li>
+    <li>threatsInfoMechClustersSingleHuman->[lodgers0_nameDef] recently [mechViolation], and has been targeted by an orbiting mechanoid swarm.</li>
+    <li>threatsInfoMechClustersMultiPrisoners->The prisoners recently [mechViolation], and have been targeted by an orbiting mechanoid swarm.</li>
+    <li>threatsInfoMechRaidsSingleHuman->[lodgers0_nameDef] recently [mechViolation], and has been targeted by a mechanoid hive.</li>
+    <li>threatsInfoMechRaidsMultiHuman->They recently [mechViolation], and have been targeted by a mechanoid hive.</li>
+    <li>mechViolation->angered a machine persona somehow</li>
+    <li>mechViolation->violated an ancient supercomputer terminal</li>
+    <li>mechViolation->murdered a human child favored by an archotech</li>
+    <li>mechViolation->attempted to hack a mechanoid control node</li>
+    <li>mechViolation->attempted to steal from an ancient storage site</li>
+    <li>letterSubject->{SUBJECT_definite}</li>
+    <li>lodgersHasHave(lodgersCount==1)->has</li>
+    <li>lodgersHasHave(lodgersCount>=2)->have</li>
+    <li>lodgersObjective(lodgersCount==1)->[lodgers0_objective]</li>
+    <li>lodgersObjective(lodgersCount>=2)->them</li>
+    <li>areIs(lodgersCount==1)->is</li>
+    <li>areIs(lodgersCount>=2)->are</li>
+    <li>remainingWillNowLeave(lodgersCount==1)-></li>
+    <li>remainingWillNowLeave(lodgersCount>=2)->Any remaining [lodgersLabelPlural] will now leave. </li>
+    <li>failLetterEndingQuest->You have failed the quest '[resolvedQuestName]'.</li>
+    <li>failLetterEndingCommon(askerIsNull==true,priority=1)->[failLetterEndingQuest]</li>
+    <li>failLetterEndingCommon->[failLetterEndingQuest]\n\nYour relations with [asker_faction_name] have decreased by [goodwillPenalty].</li>
+  -->
+  <QuestHospitalityCommon.rulePack.rulesStrings>
+    <li>allLodgerInfo-&gt;[healthInfo][minMoodInfo][workInfo][includesChildren]</li>
+    <li>lodgersLabelSingOrPlural(lodgersCount==1)-&gt;[lodgers0_nameDef]</li>
+    <li>lodgersLabelSingOrPlural(lodgersCount&gt;=2)-&gt;[lodgersLabelPlural]</li>
+    <li>lodgersLabelSingOrPluralDef(lodgersCount==1)-&gt;[lodgers0_nameDef]</li>
+    <li>lodgersLabelSingOrPluralDef(lodgersCount&gt;=2)-&gt;[lodgersLabelPlural]</li>
+    <li>includesChildren(priority=-999)-&gt;</li>
+    <li>includesChildren(childCount==1)-&gt;\n\nSalah satu [lodgersLabelSingOrPluralDef] adalah anak-anak.</li>
+    <li>includesChildren(childCount&gt;=2)-&gt;\n\nBeberapa [lodgersLabelSingOrPluralDef] adalah anak-anak.</li>
+    <li>healthInfo-&gt;</li>
+    <li>healthInfo(lodgersHaveBloodRotAndParalysis==true,priority=1)-&gt;\n\n[paralyzedInfo]\n\n[bloodRotInfo]</li>
+    <li>healthInfo(lodgersAreParalyzed==true,priority=1)-&gt;\n\n[paralyzedInfo]</li>
+    <li>healthInfo(lodgersHaveBloodRot==true,priority=1)-&gt;\n\n[bloodRotInfo]</li>
+    <li>paralyzedInfo-&gt;[lodgersLabelSingOrPluralDef] [areIs] menderita abasia paralitik dan harus dirawat di tempat tidur.</li>
+    <li>bloodRotInfo-&gt;[lodgersLabelSingOrPluralDef] [areIs] sakit busuk darah dan memerlukan perawatan harian. Penyakit ini dapat diperlambat dengan perawatan dan obat-obatan berkualitas tinggi, namun umumnya tidak dapat disembuhkan secara langsung. Jika penyakitnya menjadi parah, [lodgersLabelSingOrPluralDef] akan mati, jadi pastikan Anda memiliki persediaan medis yang diperlukan.</li>
+    <li>minMoodInfo-&gt;</li>
+    <li>minMoodInfo(lodgersCountWithMoodThreshold&gt;0,priority=1)-&gt;\n\nAnda harus menjaga suasana hati [lodgersLabelSingOrPluralDef] di atas [lodgersMoodThreshold_percent].</li>
+    <li>workInfo-&gt;</li>
+    <li>workInfo(lodgersWillNotWork==true,priority=1)-&gt;\n\n[lodgersLabelSingOrPluralDef] tidak akan melakukan pekerjaan apa pun.</li>
+    <li>commonDescEnding-&gt;[helpersParagraph]</li>
+    <li>enemyGroupsParagraph-&gt;[threatDescriptionParagraph]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount==1,threatSize==1)-&gt;akan ada (*Threat)serangan(/Threat) kira-kira sebesar ini:\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount==1,threatSize&gt;1)-&gt;akan ada (*Threat)serangan(/Threat) kekuatan [threatSize]x dan kira-kira sebesar ini:\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount&gt;1,threatSize==1)-&gt;akan ada (*Threat)[threatCount] serangan(/Threat) kira-kira sebesar ini:\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount&gt;1,threatSize&gt;1)-&gt;akan ada (*Threat)serangan [threatCount](/Threat) kekuatan [threatSize]x dan kira-kira sebesar ini:\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize==1)-&gt;(*Threat)klaster mekanoid(/Threat) akan diterapkan di sekitar.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize==1)-&gt;(*Threat)dua klaster mekanoid(/Threat) akan diterapkan di dekatnya.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize&gt;1)-&gt;(*Threat)klaster mekanoid(/Threat) berukuran [threatSize]x akan diterapkan di dekatnya.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize&gt;1)-&gt;(*Threat)dua klaster mekanoid(/Threat) berukuran [threatSize]x akan diterapkan di dekatnya.</li>
+    <li>threatsInfoMechClustersSingleHuman-&gt;[lodgers0_nameDef] baru-baru ini [mechViolation], dan telah ditargetkan oleh kawanan mekanoid yang mengorbit.</li>
+    <li>threatsInfoMechClustersMultiPrisoners-&gt;Para tahanan baru-baru ini [mechViolation], dan telah menjadi sasaran gerombolan mekanoid yang mengorbit.</li>
+    <li>threatsInfoMechRaidsSingleHuman-&gt;[lodgers0_nameDef] baru-baru ini [mechViolation], dan telah menjadi sasaran sarang mekanoid.</li>
+    <li>threatsInfoMechRaidsMultiHuman-&gt;Mereka baru-baru ini [mechViolation], dan telah menjadi sasaran sarang mekanoid.</li>
+    <li>mechViolation-&gt;entah bagaimana membuat marah persona mesin</li>
+    <li>mechViolation-&gt;melanggar terminal superkomputer kuno</li>
+    <li>mechViolation-&gt;membunuh seorang anak manusia yang disukai oleh seorang archotech</li>
+    <li>mechViolation-&gt;mencoba meretas node kontrol mekanoid</li>
+    <li>mechViolation-&gt;mencoba mencuri dari situs penyimpanan kuno</li>
+    <li>letterSubject-&gt;{SUBJECT_definite}</li>
+    <li>lodgersHasHave(lodgersCount==1)-&gt;memiliki</li>
+    <li>lodgersHasHave(lodgersCount&gt;=2)-&gt;memiliki</li>
+    <li>lodgersObjective(lodgersCount==1)-&gt;[lodgers0_objective]</li>
+    <li>lodgersObjective(lodgersCount&gt;=2)-&gt;mereka</li>
+    <li>areIs(lodgersCount==1)-&gt;adalah</li>
+    <li>areIs(lodgersCount&gt;=2)-&gt;adalah</li>
+    <li>remainingWillNowLeave(lodgersCount==1)-&gt;</li>
+    <li>remainingWillNowLeave(lodgersCount&gt;=2)-&gt;[lodgersLabelPlural] yang tersisa sekarang akan keluar.</li>
+    <li>failLetterEndingQuest-&gt;Anda telah gagal dalam misi '[resolvedQuestName]'.</li>
+    <li>failLetterEndingCommon(askerIsNull==true,priority=1)-&gt;[failLetterEndingQuest]</li>
+    <li>failLetterEndingCommon-&gt;[failLetterEndingQuest]\n\nHubungan Anda dengan [asker_faction_name] mengalami penurunan sebesar [goodwillPenalty].</li>
+  </QuestHospitalityCommon.rulePack.rulesStrings>
+</LanguageData>

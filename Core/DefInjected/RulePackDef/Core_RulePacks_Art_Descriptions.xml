@@ -1,0 +1,188 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <ArtDescriptionRoot_HasTale.rulePack.rulesStrings>
+    <li>r_art_description-&gt;[physical_description_root] [context_sentence]</li>
+    <li>circumstance_group-&gt;[circumstance_phrase]</li>
+    <li>desc_sentence_group-&gt;[desc_sentence] [style_group]</li>
+    <li>context_sentence-&gt;[depiction] ini mengacu pada [tale_noun] di [DATE].</li>
+    <li>context_sentence-&gt;[depiction] ini berhubungan dengan [tale_noun] di [DATE].</li>
+    <li>context_sentence-&gt;[depiction] ini menceritakan kisah [tale_noun] di [DATE].</li>
+  </ArtDescriptionRoot_HasTale.rulePack.rulesStrings>
+  <ArtDescriptionRoot_Taleless.rulePack.rulesStrings>
+    <li>r_art_description-&gt;[physical_description_root]</li>
+    <li>desc_sentence_group-&gt;[style_group]</li>
+  </ArtDescriptionRoot_Taleless.rulePack.rulesStrings>
+  <ArtDescriptionUtility_Global.rulePack.rulesStrings>
+    <li>style_group-&gt;[artextra_clause]. [style_clause].</li>
+    <li>style_group-&gt;[style_clause]. [artconjunction] [artextra_clause].</li>
+    <li>style_group-&gt;[style_clause].</li>
+    <li>style_group-&gt;[artextra_clause].</li>
+    <li>style_group-&gt;</li>
+    <li>artconjunction(p=6)-&gt;</li>
+    <li>artconjunction-&gt;sebagai kontras yang menarik,</li>
+    <li>artconjunction-&gt;menyelesaikan pekerjaan,</li>
+    <li>artconjunction-&gt;selain itu,</li>
+    <li>artconjunction-&gt;yang mengejutkan,</li>
+    <li>artconjunction-&gt;secara provokatif,</li>
+    <li>artconjunction-&gt;luar biasa untuk pekerjaan semacam ini,</li>
+    <li>artconjunction-&gt;meski hanya sedikit orang yang mengharapkannya,</li>
+    <li>artconjunction-&gt;selain itu,</li>
+    <li>artextra_clause-&gt;a [PAWN_adj] [Character] [idles] [side_position]</li>
+    <li>artextra_clause-&gt;[Quantity_adjphrase] [PAWN_adj] [Character]s appear [side_position]</li>
+    <li>artextra_clause-&gt;the [emotional_expression] head of a [PAWN_adj] [PersonJob] watches over all</li>
+    <li>artextra_clause-&gt;a [PAWN_adj] [PersonJob] watches over all while [emotional_expression]</li>
+    <li>artextra_clause-&gt;the head of a [PAWN_adj] [PersonJob] watches over all</li>
+    <li>artextra_clause-&gt;adegan tersebut terjadi di tengah-tengah [Community]</li>
+    <li>artextra_clause-&gt;adegan tersebut terjadi di pinggiran [Community]</li>
+    <li>artextra_clause-&gt;adegan tersebut terjadi di dalam [Community] yang dibangun di dekat [TerrainFeature]</li>
+    <li>artextra_clause-&gt;sebuah [Character] [idles] [side_position]</li>
+    <li>artextra_clause-&gt;sebuah [pawn_adj] [Character] [idles] [side_position]</li>
+    <li>artextra_clause-&gt;[Quantity_adjphrase] [Character] muncul [side_position]</li>
+    <li>artextra_clause-&gt;[Quantity_adjphrase] [pawn_adj] [Character] muncul [side_position]</li>
+    <li>artextra_clause-&gt;sebuah [Animal] [idles] [side_position]</li>
+    <li>artextra_clause-&gt;jika Anda menyipitkan mata, komposisi gambar [composition] memperlihatkan garis luar [subimageany]</li>
+    <li>artextra_clause-&gt;kepala [emotional_expression] dari [pawn_adj] [PersonJob] mengawasi semuanya</li>
+    <li>artextra_clause-&gt;a [pawn_adj] [PersonJob] mengawasi semuanya sementara [emotional_expression]</li>
+    <li>artextra_clause-&gt;kepala [pawn_adj] [PersonJob] mengawasi semuanya</li>
+    <li>artextra_clause-&gt;keseluruhan gambar digambarkan dengan pengaturan [subimageplural] yang cermat</li>
+    <li>subimageany-&gt;[subimagesingle]</li>
+    <li>subimageany-&gt;[subimageplural]</li>
+    <li>subimagesingle(p=4)-&gt;sebuah [Character]</li>
+    <li>subimagesingle-&gt;sebuah [TerrainFeature]</li>
+    <li>subimagesingle-&gt;sebuah [Community]</li>
+    <li>subimagesingle-&gt;pohon [TreeType]</li>
+    <li>subimagesingle-&gt;sebuah [Vegetable]</li>
+    <li>subimagesingle-&gt;[AnimalGroup] dari [Animal]</li>
+    <li>subimageplural(p=3)-&gt;[Quantity_adjphrase] [Character]</li>
+    <li>subimageplural-&gt;[Quantity_adjphrase] [Vegetable]</li>
+    <li>subimageplural-&gt;[Quantity_adjphrase] [Shape]</li>
+    <li>pawn_adj-&gt;mati</li>
+    <li>pawn_adj-&gt;sekarat</li>
+    <li>pawn_adj-&gt;terluka</li>
+    <li>pawn_adj-&gt;sedang tidur</li>
+    <li>pawn_adj-&gt;kedudukan</li>
+    <li>pawn_adj-&gt;duduk</li>
+    <li>pawn_adj-&gt;gila</li>
+    <li>pawn_adj-&gt;muda</li>
+    <li>pawn_adj-&gt;tua</li>
+    <li>pawn_adj-&gt;[Gore] tertutup</li>
+    <li>pawn_adj-&gt;kotor</li>
+    <li>pawn_adj-&gt;Memakai [Apparel]</li>
+    <li>pawn_adj-&gt;Penggunaan [Weapon]</li>
+    <li>pawn_adj-&gt;[Vegetable]-makan</li>
+    <li>emotional_expression-&gt;tersenyum</li>
+    <li>emotional_expression-&gt;mengerutkan kening</li>
+    <li>emotional_expression-&gt;cemberut</li>
+    <li>emotional_expression-&gt;tertawa</li>
+    <li>emotional_expression-&gt;menatap</li>
+    <li>emotional_expression-&gt;menangis</li>
+    <li>emotional_expression-&gt;teriakan</li>
+    <li>emotional_expression-&gt;sangat gembira</li>
+    <li>idles-&gt;duduk</li>
+    <li>idles-&gt;berdiri</li>
+    <li>idles-&gt;menunggu</li>
+    <li>idles-&gt;tersenyum</li>
+    <li>idles-&gt;berbohong</li>
+    <li>idles-&gt;pose</li>
+    <li>idles-&gt;muncul</li>
+    <li>idles-&gt;ditampilkan</li>
+    <li>idles-&gt;memudar</li>
+    <li>idles-&gt;mengapung</li>
+    <li>side_position-&gt;pergi ke satu sisi</li>
+    <li>side_position-&gt;di latar belakang</li>
+    <li>side_position-&gt;di kejauhan</li>
+    <li>side_position-&gt;di bagian bawah gambar</li>
+    <li>side_position-&gt;di bagian atas gambar</li>
+    <li>side_position-&gt;di sebelah kiri adegan utama</li>
+    <li>side_position-&gt;di sebelah kanan adegan utama</li>
+    <li>side_position-&gt;dekat tepi gambar</li>
+    <li>side_position-&gt;dekat subjek utama</li>
+    <li>side_position-&gt;jauh dari pokok bahasan utama</li>
+    <li>side_position-&gt;di bawah subjek utama</li>
+    <li>side_position-&gt;di belakang titik fokus</li>
+    <li>style_clause(p=4)-&gt;pekerjaan [symbolizes] [ConceptAny]</li>
+    <li>artextra_clause-&gt;[subimagesingle] [side_position] [symbolizes] [ConceptAny]</li>
+    <li>style_clause-&gt;karya ini dilengkapi dengan ide [ConceptAny] dan dilakukan dengan gaya [artstyle_adj]</li>
+    <li>style_clause-&gt;pekerjaan dilaksanakan dengan gaya [artstyle_adj]</li>
+    <li>style_clause-&gt;gaya [artstyle_adj] pada adegan sentral berbenturan dengan penggambaran latar belakang [artstyle_adj]</li>
+    <li>style_clause-&gt;karya tersebut mempunyai perasaan [artstyle_adj] dan struktur [composition]</li>
+    <li>style_clause-&gt;komposisi keseluruhannya adalah [composition]</li>
+    <li>style_clause-&gt;gayanya adalah [artstyle_adj] dengan elemen [artstyle_adj]</li>
+    <li>style_clause-&gt;gambar tersebut entah bagaimana mengekspresikan [ConceptAny] dan [ConceptAny]</li>
+    <li>style_clause-&gt;gambar kontras [ConceptAny] dengan [ConceptAny]</li>
+    <li>style_clause-&gt;struktur gambar [composition] hampir bertentangan dengan gaya [artstyle_adj]-nya</li>
+    <li>style_clause-&gt;karya ini diarsir dalam warna [Color] dan [Color]</li>
+    <li>style_clause-&gt;hampir setiap bentuk pada gambar tampak seperti [composition]</li>
+    <li>symbolizes-&gt;melambangkan</li>
+    <li>symbolizes-&gt;tampaknya melambangkan</li>
+    <li>symbolizes-&gt;mewakili</li>
+    <li>symbolizes-&gt;tampaknya mewakili</li>
+    <li>symbolizes-&gt;tampaknya mengungkapkan</li>
+    <li>symbolizes-&gt;mengingatkan pemirsa akan</li>
+    <li>symbolizes-&gt;menyampaikan emosi</li>
+    <li>symbolizes-&gt;membuat pemirsa berpikir</li>
+    <li>symbolizes-&gt;mewakili artisnya</li>
+    <li>symbolizes-&gt;menyarankan konsep</li>
+    <li>depicts-&gt;menggambarkan</li>
+    <li>depicts-&gt;menunjukkan</li>
+    <li>depicts-&gt;menggambarkan</li>
+    <li>depicts-&gt;menyerupai</li>
+    <li>depicts-&gt;mengilustrasikan</li>
+    <li>depicts-&gt;mewakili</li>
+    <li>depicts-&gt;berbentuk seperti</li>
+    <li>depiction-&gt;penggambaran</li>
+    <li>depiction-&gt;gambar</li>
+    <li>depiction-&gt;lukisan</li>
+    <li>depiction-&gt;perwakilan</li>
+    <li>depiction-&gt;ilustrasi</li>
+    <li>depiction-&gt;karya seni</li>
+    <li>composition-&gt;segitiga</li>
+    <li>composition-&gt;persegi panjang</li>
+    <li>composition-&gt;persegi</li>
+    <li>composition-&gt;tidak seimbang</li>
+    <li>composition-&gt;seimbang</li>
+    <li>composition-&gt;dinamis</li>
+    <li>composition-&gt;statis</li>
+    <li>composition-&gt;vertikal</li>
+    <li>composition-&gt;horisontal</li>
+    <li>composition-&gt;fokus</li>
+    <li>artstyle_adj-&gt;tidak orisinal</li>
+    <li>artstyle_adj-&gt;sederhana</li>
+    <li>artstyle_adj-&gt;kompleks dan realistis</li>
+    <li>artstyle_adj-&gt;surealis</li>
+    <li>artstyle_adj-&gt;klasik</li>
+    <li>artstyle_adj-&gt;modern</li>
+    <li>artstyle_adj-&gt;simbolis</li>
+    <li>artstyle_adj-&gt;amatir namun menarik</li>
+    <li>artstyle_adj-&gt;berorientasi pada detail</li>
+    <li>artstyle_adj-&gt;kotak-kotak</li>
+    <li>artstyle_adj-&gt;kubisme</li>
+    <li>artstyle_adj-&gt;impresionistis</li>
+    <li>artstyle_adj-&gt;ekspresionis</li>
+    <li>artstyle_adj-&gt;fotografis</li>
+    <li>artstyle_adj-&gt;barok</li>
+    <li>artstyle_adj-&gt;dadais</li>
+    <li>artstyle_adj-&gt;seni kesalahan</li>
+    <li>artstyle_adj-&gt;berpiksel</li>
+    <li>artstyle_adj-&gt;fauvis</li>
+    <li>artstyle_adj-&gt;sederhana</li>
+    <li>artstyle_adj-&gt;kiasan</li>
+    <li>artstyle_adj-&gt;cerdik</li>
+    <li>artstyle_adj-&gt;geometris</li>
+    <li>artstyle_adj-&gt;abstrak</li>
+    <li>artstyle_adj-&gt;hiper-realistis</li>
+    <li>artstyle_adj-&gt;seni pop</li>
+    <li>artstyle_adj-&gt;minimalis</li>
+    <li>artstyle_adj-&gt;neoklasik</li>
+    <li>artstyle_adj-&gt;berbayang cel</li>
+    <li>artstyle_adj-&gt;pasca-impresionistik</li>
+    <li>artstyle_adj-&gt;murni</li>
+    <li>artstyle_adj-&gt;usang</li>
+    <li>artstyle_adj-&gt;romantik</li>
+    <li>artstyle_adj-&gt;romantis</li>
+    <li>artstyle_adj-&gt;seperti grafiti</li>
+    <li>artstyle_adj-&gt;erotis</li>
+    <li>artstyle_adj-&gt;sensual</li>
+    <li>artstyle_adj-&gt;tulus</li>
+  </ArtDescriptionUtility_Global.rulePack.rulesStrings>
+</LanguageData>

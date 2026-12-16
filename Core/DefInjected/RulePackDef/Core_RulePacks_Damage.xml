@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Damage_Bomb.rulePack.rulesStrings>
+    <li>damaged_past(p=2)-&gt;jahanam</li>
+    <li>damaged_past(p=2)-&gt;meledak</li>
+    <li>damaged_past-&gt;terluka</li>
+    <li>damaged_past-&gt;rusak</li>
+    <li>damaged_past-&gt;luka</li>
+    <li>damaged_past-&gt;terluka</li>
+    <li>destroyed_past-&gt;hancur</li>
+    <li>destroyed_past-&gt;hancur</li>
+    <li>destroyed_past-&gt;dilenyapkan</li>
+    <li>destroyed_past-&gt;musnah</li>
+    <li>destroyed_past-&gt;diledakkan</li>
+  </Damage_Bomb.rulePack.rulesStrings>
+  <Damage_Flame.rulePack.rulesStrings>
+    <li>damaged_past(p=2)-&gt;jahanam</li>
+    <li>damaged_past(p=2)-&gt;hangus</li>
+    <li>damaged_past(p=2)-&gt;terbakar</li>
+    <li>damaged_past(p=2)-&gt;latur</li>
+    <li>damaged_past(p=2)-&gt;menyala</li>
+    <li>damaged_past(p=2)-&gt;menyengat</li>
+    <li>damaged_past-&gt;terluka</li>
+    <li>damaged_past-&gt;rusak</li>
+    <li>damaged_past-&gt;luka</li>
+    <li>damaged_past-&gt;terluka</li>
+    <li>damaged_present(p=2)-&gt;peledakan</li>
+    <li>damaged_present(p=2)-&gt;terik</li>
+    <li>damaged_present(p=2)-&gt;pembakaran</li>
+    <li>damaged_present(p=2)-&gt;melepuh</li>
+    <li>damaged_present(p=2)-&gt;menyala</li>
+    <li>damaged_present(p=2)-&gt;membakar</li>
+    <li>damaged_present-&gt;melukai</li>
+    <li>damaged_present-&gt;merusak</li>
+    <li>damaged_present-&gt;melukai</li>
+    <li>damaged_present-&gt;menyakitkan</li>
+    <li>destroyed_past-&gt;dikremasi</li>
+    <li>destroyed_past-&gt;dibakar</li>
+    <li>destroyed_past-&gt;hangus</li>
+    <li>destroyed_past-&gt;dilenyapkan</li>
+    <li>destroyed_past-&gt;musnah</li>
+    <li>destroyed_past-&gt;diledakkan</li>
+    <li>destroyed_present-&gt;mengkremasi</li>
+    <li>destroyed_present-&gt;membakar</li>
+    <li>destroyed_present-&gt;hangus</li>
+    <li>destroyed_present-&gt;melenyapkan</li>
+    <li>destroyed_present-&gt;memusnahkan</li>
+    <li>destroyed_present-&gt;meledak</li>
+  </Damage_Flame.rulePack.rulesStrings>
+  <Damage_Extinguish.rulePack.rulesStrings>
+    <li>damaged_past-&gt;padam</li>
+    <li>damaged_past-&gt;kebanjiran</li>
+    <li>damaged_past-&gt;berbusa</li>
+    <li>damaged_past-&gt;padam</li>
+    <li>destroyed_past-&gt;rusak_masa lalu</li>
+  </Damage_Extinguish.rulePack.rulesStrings>
+  <Damage_Stun.rulePack.rulesStrings>
+    <li>damaged_past-&gt;tertegun</li>
+    <li>damaged_past-&gt;bingung</li>
+    <li>damaged_past-&gt;berhenti</li>
+    <li>damaged_past-&gt;pusing</li>
+    <li>destroyed_past-&gt;rusak_masa lalu</li>
+  </Damage_Stun.rulePack.rulesStrings>
+  <Damage_EMP.rulePack.rulesStrings>
+    <li>damaged_past-&gt;dialiri listrik</li>
+    <li>damaged_past-&gt;terkejut</li>
+    <li>damaged_past-&gt;tersengat listrik</li>
+    <li>destroyed_past-&gt;rusak_masa lalu</li>
+  </Damage_EMP.rulePack.rulesStrings>
+  <Damage_Smoke.rulePack.rulesStrings>
+    <li>damaged_past-&gt;merokok</li>
+    <li>damaged_past-&gt;berkabut</li>
+    <li>damaged_past-&gt;mendung</li>
+    <li>destroyed_past-&gt;rusak_masa lalu</li>
+  </Damage_Smoke.rulePack.rulesStrings>
+</LanguageData>

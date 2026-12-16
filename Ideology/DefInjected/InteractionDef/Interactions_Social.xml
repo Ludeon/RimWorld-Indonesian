@@ -1,0 +1,143 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: failed conversion -->
+  <Convert_Failure.label>konversi gagal</Convert_Failure.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] tried to convert [RECIPIENT_nameDef], but failed.</li>
+  -->
+  <Convert_Failure.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] mencoba mengonversi [RECIPIENT_nameDef], tetapi gagal.</li>
+  </Convert_Failure.logRulesInitiator.rulesStrings>
+  <!-- EN: successful conversion -->
+  <Convert_Success.label>konversi berhasil</Convert_Success.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] tried to convert [RECIPIENT_nameDef] and succeeded.</li>
+  -->
+  <Convert_Success.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] mencoba mengonversi [RECIPIENT_nameDef] dan berhasil.</li>
+  </Convert_Success.logRulesInitiator.rulesStrings>
+  <!-- EN: convert ideoligion attempt -->
+  <ConvertIdeoAttempt.label>upaya konversi ideologi</ConvertIdeoAttempt.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] tried to convert [RECIPIENT_nameDef] to [INITIATOR_possessive] own ideoligion.</li>
+  -->
+  <ConvertIdeoAttempt.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] mencoba mengonversi [RECIPIENT_nameDef] ke ideologi [INITIATOR_possessive] sendiri.</li>
+  </ConvertIdeoAttempt.logRulesInitiator.rulesStrings>
+  <!-- EN: failed counsel -->
+  <Counsel_Failure.label>konseling gagal</Counsel_Failure.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] tried to counsel [RECIPIENT_nameDef], but botched the attempt and made things worse.</li>
+  -->
+  <Counsel_Failure.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] mencoba menasihati [RECIPIENT_nameDef], tetapi mengacaukan upaya dan membuat segalanya lebih buruk.</li>
+  </Counsel_Failure.logRulesInitiator.rulesStrings>
+  <!-- EN: successful counsel -->
+  <Counsel_Success.label>konseling berhasil</Counsel_Success.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] counseled [RECIPIENT_nameDef] on [problems].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] helped [RECIPIENT_nameDef] think through [problems].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] gave [RECIPIENT_nameDef] advice on overcoming negativity.</li>
+    <li>problems-&gt;[RECIPIENT_possessive] problems</li>
+    <li>problems-&gt;[RECIPIENT_possessive] troubles</li>
+    <li>problems-&gt;[RECIPIENT_possessive] painful feelings</li>
+    <li>problems-&gt;recent difficulties</li>
+  -->
+  <Counsel_Success.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] menasihati [RECIPIENT_nameDef] tentang [problems].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] membantu [RECIPIENT_nameDef] memikirkan [problems].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] memberi [RECIPIENT_nameDef] nasihat mengatasi negativitas.</li>
+    <li>problems-&gt;masalah [RECIPIENT_possessive]</li>
+    <li>problems-&gt;kesulitan [RECIPIENT_possessive]</li>
+    <li>problems-&gt;perasaan menyakitkan [RECIPIENT_possessive]</li>
+    <li>problems-&gt;kesulitan terkini</li>
+  </Counsel_Success.logRulesInitiator.rulesStrings>
+  <!-- EN: preached health -->
+  <PreachHealth.label>berhotbah kesehatan</PreachHealth.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] strengthened [RECIPIENT_nameDef]'s health by preaching about [preaching_topic].</li>
+    <li>preaching_topic-&gt;reasons to live</li>
+    <li>preaching_topic-&gt;higher ideoligious goals</li>
+    <li>preaching_topic-&gt;[RECIPIENT_possessive] purpose of existence</li>
+  -->
+  <PreachHealth.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] memperkuat kesehatan [RECIPIENT_nameDef] dengan berkhotbah tentang [preaching_topic].</li>
+    <li>preaching_topic-&gt;alasan untuk hidup</li>
+    <li>preaching_topic-&gt;tujuan ideologis yang lebih tinggi</li>
+    <li>preaching_topic-&gt;tujuan keberadaan [RECIPIENT_possessive]</li>
+  </PreachHealth.logRulesInitiator.rulesStrings>
+  <!-- EN: reassurance -->
+  <Reassure.label>peneguhan</Reassure.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] reinforced [RECIPIENT_nameDef]'s beliefs.</li>
+  -->
+  <Reassure.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] memperkuat keyakinan [RECIPIENT_nameDef].</li>
+  </Reassure.logRulesInitiator.rulesStrings>
+  <!-- EN: accuse -->
+  <Trial_Accuse.label>tuduh</Trial_Accuse.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] presented some evidence.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] appealed to the emotions of the spectators.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] accused [RECIPIENT_nameDef] of [wrongdoing].</li>
+    <li>wrongdoing-&gt;sabotaging the colony</li>
+    <li>wrongdoing-&gt;being lazy</li>
+    <li>wrongdoing-&gt;eating too much</li>
+    <li>wrongdoing-&gt;stealing</li>
+    <li>wrongdoing-&gt;being a horrible person</li>
+    <li>wrongdoing-&gt;disrespecting sacred ideas</li>
+    <li>wrongdoing-&gt;disrespecting respected figures</li>
+    <li>wrongdoing-&gt;heresy</li>
+    <li>wrongdoing-&gt;murder</li>
+    <li>wrongdoing-&gt;blasphemy</li>
+    <li>wrongdoing-&gt;treason</li>
+    <li>wrongdoing-&gt;hateful thinking</li>
+    <li>wrongdoing-&gt;disloyalty</li>
+  -->
+  <Trial_Accuse.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] menyajikan beberapa bukti.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] membangkitkan emosi penonton.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] menuduh [RECIPIENT_nameDef] atas [wrongdoing].</li>
+    <li>wrongdoing-&gt;menyabotase koloni</li>
+    <li>wrongdoing-&gt;pemalas</li>
+    <li>wrongdoing-&gt;makan terlalu banyak</li>
+    <li>wrongdoing-&gt;mencuri</li>
+    <li>wrongdoing-&gt;menjadi orang mengerikan</li>
+    <li>wrongdoing-&gt;tidak menghormati ide suci</li>
+    <li>wrongdoing-&gt;tidak menghormati tokoh dihormati</li>
+    <li>wrongdoing-&gt;bid'ah</li>
+    <li>wrongdoing-&gt;pembunuhan</li>
+    <li>wrongdoing-&gt;menghujat</li>
+    <li>wrongdoing-&gt;pengkhianatan</li>
+    <li>wrongdoing-&gt;pemikiran penuh benci</li>
+    <li>wrongdoing-&gt;ketidaksetiaan</li>
+  </Trial_Accuse.logRulesInitiator.rulesStrings>
+  <!-- EN: defend -->
+  <Trial_Defend.label>bela</Trial_Defend.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] deflected the accusation.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] presented another interpretation.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] pleaded to jury.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] called for mercy.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] stalled the proceedings.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] dismissed the allegations.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] called the trial a sham.</li>
+  -->
+  <Trial_Defend.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] menangkis tuduhan.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] menyajikan interpretasi lain.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] memohon kepada juri.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] memohon belas kasihan.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] mengulur proses.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] menolak tuduhan.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] menyebut sidang ini palsu.</li>
+  </Trial_Defend.logRulesInitiator.rulesStrings>
+  <!-- EN: work drive -->
+  <WorkDrive.label>dorongan kerja</WorkDrive.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] called upon [RECIPIENT_nameDef] to work extra hard for the good of the colony.</li>
+  -->
+  <WorkDrive.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] menyerukan kepada [RECIPIENT_nameDef] bekerja ekstra keras demi kebaikan koloni.</li>
+  </WorkDrive.logRulesInitiator.rulesStrings>
+</LanguageData>

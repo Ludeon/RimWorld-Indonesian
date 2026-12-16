@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: charge blaster turret -->
+  <Gun_ChargeBlasterTurret.label>meriam blaster isi daya</Gun_ChargeBlasterTurret.label>
+  <!-- EN: A small charge blaster designed for use on a defense turret. -->
+  <Gun_ChargeBlasterTurret.description>Blaster isi daya kecil yang dirancang untuk dipasang pada menara pertahanan.</Gun_ChargeBlasterTurret.description>
+  <Gun_ChargeBlasterTurret.verbs.Verb_Shoot.label>meriam blaster isi daya</Gun_ChargeBlasterTurret.verbs.Verb_Shoot.label>
+  <!-- EN: apocriton -->
+  <Mech_Apocriton.label>apokriton</Mech_Apocriton.label>
+  <!-- EN: A mechanoid commander designed to coordinate and motivate other mechs during long extermination campaigns. Its most obvious power is its ability to resurrect recently-killed mechs by supercharging their self-repair processes. Less obviously, it is intelligent and psychically present, radiating hatred into the minds of anyone in a wide radius. It can also move quickly with its built-in jump launcher.\n\nWhile all mechanoids have a dim psychically-present intelligence, only the apocriton and a few others truly feel hatred for their victims and understand the suffering they inflict. -->
+  <Mech_Apocriton.description>Komandan mekanoid yang dirancang untuk mengoordinasikan dan menyemangati mek lain selama kampanye pemusnahan berkepanjangan. Kemampuan utamanya adalah membangkitkan kembali mek yang baru hancur dengan memperkuat proses pemulihan mereka. Ia juga memiliki kecerdasan dan kehadiran psikis yang memancarkan kebencian ke dalam pikiran siapa pun di sekitarnya. Peluncur lompat bawaannya memungkinkannya bergerak cepat.\n\nSemua mekanoid memiliki kecerdasan dengan kehadiran psikis yang samar, tetapi hanya Apokriton dan beberapa lainnya yang benar-benar membenci korbannya serta memahami penderitaan yang mereka timbulkan.</Mech_Apocriton.description>
+  <Mech_Apocriton.tools.head.label>kepala</Mech_Apocriton.tools.head.label>
+  <!-- EN: centurion -->
+  <Mech_Centurion.label>senturion</Mech_Centurion.label>
+  <!-- EN: An ultraheavy mech with a built-in shield bubble generator. The centurion carries a point-defense bulb turret capable of firing while the mechanoid is moving. -->
+  <Mech_Centurion.description>Mekanoid ultra-berat dengan pembangkit gelembung perisai bawaan. Senturion membawa menara kubah pertahanan titik yang dapat menembak sambil bergerak.</Mech_Centurion.description>
+  <Mech_Centurion.tools.head.label>kepala</Mech_Centurion.tools.head.label>
+  <!-- EN: An ultra-heavy mechanoid with an ultra-powerful hellsphere cannon. Made for siegebreaking, its hellsphere cannon takes time to charge up a shot, but can melt concrete and vaporize bone. The diabolus dissipates the hellsphere cannon's waste power in a heat column mounted on its back, which can pulse to ignite flammable objects nearby.\n\nThis mech's name comes from a thousand-year-old poem written by a Haspian monk who survived the erasure of his monastery. His religiously-tinged work describes a razor-bodied fiend pulsing with flesh-searing heat as it crushed scorched bodies under massive claws. The few who have faced a diabolus and survived tend to agree with this depiction. -->
+  <Mech_Diabolus.description>Mekanoid ultra-berat dengan meriam neraka berkekuatan dahsyat. Dirancang untuk menerobos kepungan, meriam ini perlu waktu untuk mengisi daya, tetapi dapat melelehkan beton dan menguapkan tulang. Diabolus membuang daya panas meriamnya melalui kolom panas di punggung yang dapat menyala dan membakar benda mudah terbakar di sekitarnya.\n\nNama mekanoid ini berasal dari puisi berusia seribu tahun karya seorang rahib Haspia yang selamat dari penghancuran biaranya. Puisinya yang bernuansa agama menggambarkan iblis bertubuh tajam yang memancarkan panas pembakar daging dan meremukkan tubuh hangus dengan cakar raksasa. Mereka yang pernah berhadapan dengan Diabolus dan selamat cenderung sepakat dengan gambaran itu.</Mech_Diabolus.description>
+  <Mech_Diabolus.tools.head.label>kepala</Mech_Diabolus.tools.head.label>
+  <!-- EN: war queen -->
+  <Mech_Warqueen.label>ratu perang</Mech_Warqueen.label>
+  <!-- EN: An ultra-heavy mech with a built-in mech gestator. Fed with appropriate resources, the war queen can form small war urchin combat mechs within its massive carapace and deploy them into combat.\n\nEven more than other mechanoids, the war queen resembles a giant, living insect. All war mechs can be terrifying, but humans tend to find the war queen disturbing on a deeper level. -->
+  <Mech_Warqueen.description>Mek ultra-berat dengan tabung gestasi mekanoid bawaan. Jika diberi sumber daya yang sesuai, ratu perang dapat membentuk mek tempur landak perang kecil di dalam karapas besarnya dan mengerahkan mereka ke medan perang.\n\nDibanding mekanoid lain, ratu perang semakin menyerupai serangga raksasa yang hidup. Semua mekanoid perang dapat menakutkan, tetapi manusia biasanya merasa ratu perang jauh lebih mengusik.</Mech_Warqueen.description>
+  <Mech_Warqueen.tools.head.label>kepala</Mech_Warqueen.tools.head.label>
+  <Mech_Diabolus.label>setan</Mech_Diabolus.label>
+</LanguageData>

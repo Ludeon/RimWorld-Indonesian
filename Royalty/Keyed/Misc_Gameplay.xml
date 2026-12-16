@@ -1,0 +1,154 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Satisfies title -->
+  <ThroneMaxSatisfiedTitle>Memenuhi gelar</ThroneMaxSatisfiedTitle>
+  <!-- EN: ({0} impressiveness) -->
+  <ThroneRoomImpressivenessInfo>({0} kesan)</ThroneRoomImpressivenessInfo>
+  <!-- EN: Throne must be placed indoors. -->
+  <ThroneMustBePlacedInside>Takhta harus ditempatkan di dalam ruangan.</ThroneMustBePlacedInside>
+  <!-- EN: Minimum title ({FACTION_name}): {TITLE} -->
+  <MinimumRoyalTitleInspectString>Gelar minimum ({FACTION_name}): {TITLE}</MinimumRoyalTitleInspectString>
+  <!-- EN: Trading here requires title: {0} -->
+  <RequiresTradePermission>Berdagang di sini memerlukan gelar: {0}</RequiresTradePermission>
+  <!-- EN: Personal bedroom (partner allowed) -->
+  <RequirementPersonalBedroom>Kamar tidur pribadi (pasangan diizinkan)</RequirementPersonalBedroom>
+  <!-- EN: psytrainer ({0}) -->
+  <PsycastNeurotrainerLabel>neurotrainer ({0})</PsycastNeurotrainerLabel>
+  <!-- EN: Use psytrainer to learn {0} psycast -->
+  <PsycastNeurotrainerUseLabel>Gunakan neurotrainer untuk mempelajari psikast {0}</PsycastNeurotrainerUseLabel>
+  <!-- EN: A one-use super-dose of mechanites which trains a specific psychic power.\n\nThe dose is administered through the orbit of the eye. Once released into the brain, the mechanites form knowledge of a specific ability, transmuting themselves into neural tissue as needed.\n\n{PSYCAST_label}\n\n{PSYCASTDESCRIPTION} -->
+  <PsycastNeurotrainerDescription>Dosis super mekanit sekali pakai yang melatih kekuatan psikis tertentu.\n\nDosis diberikan melalui orbit mata. Setelah dilepaskan ke otak, mekanit membentuk pengetahuan tentang kemampuan tertentu, mengubah diri mereka menjadi jaringan neural sesuai kebutuhan.\n\n{PSYCAST_label}\n\n{PSYCASTDESCRIPTION}</PsycastNeurotrainerDescription>
+  <!-- EN: {USER_labelShort} used neurotrainer to learn the {1} power. -->
+  <AbilityNeurotrainerUsed>{USER_labelShort} menggunakan neurotrainer untuk mempelajari kekuatan {1}.</AbilityNeurotrainerUsed>
+  <!-- EN: requires psylink -->
+  <PsycastNeurotrainerNoPsylink>memerlukan psilink</PsycastNeurotrainerNoPsylink>
+  <!-- EN: {USER_labelShort} already knows {1}. -->
+  <PsycastNeurotrainerAbilityAlreadyLearned>{USER_labelShort} sudah mengetahui {1}.</PsycastNeurotrainerAbilityAlreadyLearned>
+  <!-- EN: whoever accepted the quest will receive {1} {0_royalFavorLabel} from {0_name} -->
+  <Reward_RoyalFavor>siapa pun yang menerima misi akan menerima {1} {0_royalFavorLabel} dari {0_name}</Reward_RoyalFavor>
+  <!-- EN: you may choose one of the participating {2} to receive {1} {0_royalFavorLabel} from {0_name} -->
+  <Reward_RoyalFavor_ChoosePawn>Anda dapat memilih salah satu dari {2} yang berpartisipasi untuk menerima {1} {0_royalFavorLabel} dari {0_name}</Reward_RoyalFavor_ChoosePawn>
+  <!-- EN: Not usable -->
+  <NotUsable>Tidak dapat digunakan</NotUsable>
+  <!-- EN: unpowered -->
+  <Unpowered>tanpa daya</Unpowered>
+  <!-- EN: Too close to other beacon -->
+  <TooCloseToOtherBeacon>Terlalu dekat dengan beacon lain</TooCloseToOtherBeacon>
+  <!-- EN: Psyfocus -->
+  <Psyfocus>Fokus psi</Psyfocus>
+  <!-- EN: Psyfocus -->
+  <PsyfocusLabelGizmo>Fokus psi</PsyfocusLabelGizmo>
+  <!-- EN: Psyfocus is a special type of mental structuring which is necessary to use psychic powers. Psyfocus dissipates over time, and must be built by regular meditation. Losing all psyfocus makes someone unable to use psychic powers, but has no other consequences.\n\nHigher levels of psyfocus permit higher-level powers, but also increase the rate of psyfocus dissipation -->
+  <PsyfocusDesc>Fokus psi adalah jenis pemformatan mental khusus yang diperlukan untuk menggunakan kekuatan psikis. Fokus psi terurai seiring waktu dan harus dibangun melalui meditasi teratur. Kehilangan seluruh fokus psi membuat seseorang tidak dapat menggunakan kekuatan psikis, tetapi tidak menimbulkan konsekuensi lain.\n\nLevel fokus psi yang lebih tinggi mengizinkan kekuatan level lebih tinggi, tetapi juga meningkatkan laju penguraian fokus psi</PsyfocusDesc>
+  <PsyfocusLevelInfoRange>{0}-{1}%</PsyfocusLevelInfoRange>
+  <!-- EN: Up to level {0} powers. -->
+  <PsyfocusLevelInfoPsycasts>Hingga kekuatan level {0}.</PsyfocusLevelInfoPsycasts>
+  <!-- EN: Psyfocus falls at {0} per day. -->
+  <PsyfocusLevelInfoFallRate>Fokus psi turun {0} per hari.</PsyfocusLevelInfoFallRate>
+  <!-- EN: Meditation focus strength for {LASTUSER_labelShort} -->
+  <UserMeditationFocusStrength>Kekuatan fokus meditasi untuk {LASTUSER_labelShort}</UserMeditationFocusStrength>
+  <!-- EN: Focus effect impacted by -->
+  <MeditationFocusImpacted>Efek fokus dipengaruhi oleh</MeditationFocusImpacted>
+  <!-- EN: {1} per nearby animus stone (max {0}) -->
+  <MeditationFocusPerAnimusStoneAbstract>{1} per batu animus di sekitar (maks {0})</MeditationFocusPerAnimusStoneAbstract>
+  <!-- EN: {2} per nearby animus stone ({0} / {1}) -->
+  <MeditationFocusPerAnimusStone>{2} per batu animus di sekitar ({0} / {1})</MeditationFocusPerAnimusStone>
+  <!-- EN: Per nearby animus stone {2}, nature shrine {1} (max {0}) -->
+  <MeditationFocusPerAnimusStoneAndShrineAbstract>Per batu animus di sekitar {2}, tempat suci alam {1} (maks {0})</MeditationFocusPerAnimusStoneAndShrineAbstract>
+  <!-- EN: Per nearby animus stone {3}, nature shrine {2} ({0} / {1}) -->
+  <MeditationFocusPerAnimusStoneAndShrine>Per batu animus di sekitar {3}, tempat suci alam {2} ({0} / {1})</MeditationFocusPerAnimusStoneAndShrine>
+  <!-- EN: Max {1} per nearby sculpture depending on quality (max {0}) -->
+  <MeditationFocusPerSculptureAbstract>Maks {1} per patung di sekitar tergantung kualitas (maks {0})</MeditationFocusPerSculptureAbstract>
+  <!-- EN: Max {2} per nearby sculpture depending on quality ({0} / {1}) -->
+  <MeditationFocusPerSculpture>Maks {2} per patung di sekitar tergantung kualitas ({0} / {1})</MeditationFocusPerSculpture>
+  <!-- EN: Per nearby grave {1} if empty, {2} for human corpse (up to {0}) -->
+  <MeditationFocusPerGraveAbstract>Per kuburan di sekitar {1} jika kosong, {2} untuk mayat manusia (hingga {0})</MeditationFocusPerGraveAbstract>
+  <!-- EN: Per nearby grave {2} if empty, {3} for human corpse ({0} / {1}) -->
+  <MeditationFocusPerGrave>Per kuburan di sekitar {2} jika kosong, {3} untuk mayat manusia ({0} / {1})</MeditationFocusPerGrave>
+  <!-- EN: {1} per nearby lit flame source (up to {0}) -->
+  <MeditationFocusPerFlameAbstract>{1} per sumber api menyala di sekitar (hingga {0})</MeditationFocusPerFlameAbstract>
+  <!-- EN: {2} per nearby lit flame source ({0} / {1}) -->
+  <MeditationFocusPerFlame>{2} per sumber api menyala di sekitar ({0} / {1})</MeditationFocusPerFlame>
+  <!-- EN: Psyfocus gain rate: {0}/d -->
+  <PsyfocusPerDayOfMeditation>Laju perolehan fokus psi: {0}/h</PsyfocusPerDayOfMeditation>
+  <!-- EN: Desired psyfocus -->
+  <DesiredPsyfocus>Fokus psi yang diinginkan</DesiredPsyfocus>
+  <!-- EN: Click to set desired psyfocus. -->
+  <DesiredPsyfocusDesc>Klik untuk mengatur fokus psi yang diinginkan.</DesiredPsyfocusDesc>
+  <!-- EN: no throne assigned. -->
+  <AbilitySpeechDisabledNoThroneAssigned>takhta belum ditetapkan.</AbilitySpeechDisabledNoThroneAssigned>
+  <!-- EN: throne is not accessible. -->
+  <AbilitySpeechDisabledNoThroneIsNotAccessible>takhta tidak dapat dijangkau.</AbilitySpeechDisabledNoThroneIsNotAccessible>
+  <!-- EN: throne not usable because it is undignified. -->
+  <AbilitySpeechDisabledNoThroneUndignified>takhta tidak dapat digunakan karena tidak bermartabat.</AbilitySpeechDisabledNoThroneUndignified>
+  <!-- EN: already giving a speech. -->
+  <AbilitySpeechDisabledAlreadyGivingSpeech>sedang memberikan pidato.</AbilitySpeechDisabledAlreadyGivingSpeech>
+  <!-- EN: Outcome chances -->
+  <AbilitySpeechPossibleOutcomes>Peluang hasil</AbilitySpeechPossibleOutcomes>
+  <!-- EN: {ORGANIZER_labelShort}'s {1} stat -->
+  <AbilitySpeechStatInfo>Statistik {1} milik {ORGANIZER_labelShort}</AbilitySpeechStatInfo>
+  <!-- EN: Dignified throne -->
+  <AbilitySpeechTargetDescThrone>Takhta bermartabat</AbilitySpeechTargetDescThrone>
+  <!-- EN: no accessible altar. -->
+  <RitualDisabledNoAltar>tidak ada mezbah yang dapat dijangkau.</RitualDisabledNoAltar>
+  <!-- EN: Bestowing Ceremony -->
+  <RitualBestowingCeremony>Upacara Pemberian Gelar</RitualBestowingCeremony>
+  <!-- EN: No suitable location near bestower -->
+  <BestowingSpotUnavailable>Tidak ada lokasi yang cocok di dekat pemberi gelar</BestowingSpotUnavailable>
+  <!-- EN: Total meditation today: {0} (progress multiplier {1}) -->
+  <TotalMeditationToday>Total meditasi hari ini: {0} (pengali progres {1})</TotalMeditationToday>
+  <!-- EN: progress {0} -->
+  <ProgressToNextSubplant>progres {0}</ProgressToNextSubplant>
+  <!-- EN: Begin linking ritual -->
+  <BeginLinkingRitualFloatMenu>Mulai ritual penghubungan</BeginLinkingRitualFloatMenu>
+  <!-- EN: Need {0} {1} here (have {2}) -->
+  <BeginLinkingRitualNeedSubplants>Butuh {0} {1} di sini (punya {2})</BeginLinkingRitualNeedSubplants>
+  <!-- EN: Need {0} psylink focus type -->
+  <BeginLinkingRitualNeedFocus>Butuh jenis fokus psilink {0}</BeginLinkingRitualNeedFocus>
+  <!-- EN: Max psylink level -->
+  <BeginLinkingRitualMaxPsylinkLevel>Level psilink maksimum</BeginLinkingRitualMaxPsylinkLevel>
+  <!-- EN: Need a free, reachable spot within 3 cells for linking -->
+  <BeginLinkingRitualNeedLinkSpot>Butuh tempat bebas yang dapat dijangkau dalam 3 petak untuk penghubungan</BeginLinkingRitualNeedLinkSpot>
+  <!-- EN: Linking ritual completed -->
+  <LetterLabelLinkingRitualCompleted>Ritual penghubungan selesai</LetterLabelLinkingRitualCompleted>
+  <!-- EN: {PAWN_labelShort} has completed the linking ritual with {LINKABLE_labelShort}.\n\n{PAWN_pronoun} now has an upgraded psylink, permitting the use of new psychic powers. -->
+  <LetterTextLinkingRitualCompleted>{PAWN_labelShort} telah menyelesaikan ritual penghubungan dengan {LINKABLE_labelShort}.\n\n{PAWN_pronoun} kini memiliki psilink yang ditingkatkan, yang mengizinkan penggunaan kekuatan psikis baru.</LetterTextLinkingRitualCompleted>
+  <!-- EN: Additionally, {0} anima grass has been restored. -->
+  <LetterTextLinkingRitualCompletedAnimaGrass>Selain itu, {0} rumput anima telah dipulihkan.</LetterTextLinkingRitualCompletedAnimaGrass>
+  <!-- EN: Land shuttle here -->
+  <LandHere>Landaskan pesawat ulang alik di sini</LandHere>
+  <!-- EN: Destination is out of range. -->
+  <MessageShuttleDestinationIsTooFar>Tujuan di luar jangkauan.</MessageShuttleDestinationIsTooFar>
+  <!-- EN: Start bestowing ceremony for {0_labelShort} -->
+  <BeginCeremony>Mulai upacara pemberian gelar untuk {0_labelShort}</BeginCeremony>
+  <!-- EN: {PAWN_definite}'s throneroom does not satisfy the requirements of the title of {TITLE}. -->
+  <BestowingCeremonyThroneroomRequirementsNotSatisfiedShort>Ruang takhta {PAWN_definite} tidak memenuhi syarat gelar {TITLE}.</BestowingCeremonyThroneroomRequirementsNotSatisfiedShort>
+  <!-- EN: The bestower is offended that {PAWN_definite}'s throneroom does not satisfy the requirements of the title of {TITLE}. The bestowing ceremony has been cancelled. -->
+  <BestowingCeremonyThroneroomRequirementsNotSatisfied>Pemberi gelar tersinggung karena ruang takhta {PAWN_definite} tidak memenuhi syarat gelar {TITLE}. Upacara pemberian gelar dibatalkan.</BestowingCeremonyThroneroomRequirementsNotSatisfied>
+  <!-- EN: bestowing ceremony -->
+  <BestowingCeremonyLabel>upacara pemberian gelar</BestowingCeremonyLabel>
+  <!-- EN: Bestowing ceremony total quality was {0}, determined by these factors -->
+  <BestowingOutcomeQualitySpecific>Total kualitas upacara pemberian gelar adalah {0}, ditentukan oleh faktor-faktor berikut</BestowingOutcomeQualitySpecific>
+  <!-- EN: No colonists that can link with anima tree right now. -->
+  <RitualTargetAnimaTreeNoPawnsToLink>Tidak ada kolonis yang dapat terhubung dengan pohon anima saat ini.</RitualTargetAnimaTreeNoPawnsToLink>
+  <!-- EN: No colonists with the natural meditation focus type. -->
+  <RitualTargetAnimaTreeNoPawnsWithNatureFocus>Tidak ada kolonis dengan jenis fokus meditasi alam.</RitualTargetAnimaTreeNoPawnsWithNatureFocus>
+  <!-- EN: Need at least {0} anima grass. -->
+  <RitualTargetAnimaTreeNotEnoughAnimaGrass>Butuh setidaknya {0} rumput anima.</RitualTargetAnimaTreeNotEnoughAnimaGrass>
+  <!-- EN: an anima tree -->
+  <RitualTargetAnimaTreeInfo>sebuah pohon anima</RitualTargetAnimaTreeInfo>
+  <!-- EN: Must be a colonist with the natural meditation focus type who is below maximum psylink level. -->
+  <RitualTargetAnimaTreeMustBeCapableOfNature>Harus kolonis dengan jenis fokus meditasi alam yang berada di bawah level psilink maksimum.</RitualTargetAnimaTreeMustBeCapableOfNature>
+  <!-- EN: Must not be psychically deaf. -->
+  <RitualTargetAnimaTreeMustBePsychicallySensitive>Tidak boleh tuli secara psikis.</RitualTargetAnimaTreeMustBePsychicallySensitive>
+  <!-- EN: The anima linking ceremony is more powerful with more participants. The more people participate, the less time the ceremony takes, and the more anima grass will grow.\n\nWith {0} additional participants, {1} anima grass will be restored at the end of the ceremony. -->
+  <AnimaLinkingExplanationBase>Upacara penghubungan anima menjadi lebih kuat dengan lebih banyak peserta. Semakin banyak orang berpartisipasi, semakin singkat waktu upacara, dan semakin banyak rumput anima yang akan tumbuh.\n\nDengan {0} peserta tambahan, {1} rumput anima akan dipulihkan di akhir upacara.</AnimaLinkingExplanationBase>
+  <!-- EN: Not all required cargo is loaded yet! -->
+  <ShuttleRequiredItemsNotSatisfied>Tidak semua muatan yang disyaratkan telah dimuat!</ShuttleRequiredItemsNotSatisfied>
+  <!-- EN: Cannot load {0_labelShort} -->
+  <CannotLoadIntoShuttle>Tidak dapat memuat {0_labelShort}</CannotLoadIntoShuttle>
+  <!-- EN: no heat to dump. -->
+  <AbilityNoEntropyToDump>tidak ada panas untuk dibuang.</AbilityNoEntropyToDump>
+  <!-- EN: level {0} -->
+  <LevelNum>tingkat {0}</LevelNum>
+</LanguageData>

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_definite] [firedat] [RECIPIENT_definite] with [INITIATOR_possessive] [WEAPON_label].</li>
+    <li>r_logentry-&gt;[INITIATOR_definite] [fired] [INITIATOR_possessive] [WEAPON_label] at [RECIPIENT_definite].</li>
+    <li>r_logentry-&gt;[INITIATOR_definite] [firedat] [RECIPIENT_definite].</li>
+    <li>r_logentry(RECIPIENT_missing==True)-&gt;[INITIATOR_definite] [fired] [INITIATOR_possessive] [WEAPON_label].</li>
+    <li>fired(p=2)-&gt;[verb_fired]</li>
+    <li>fired-&gt;[skillAdv] [verb_fired]</li>
+    <li>firedat-&gt;fired at</li>
+    <li>firedat-&gt;fired [skillAdv] at</li>
+    <li>firedat(p=0.5)-&gt;aimed and fired at</li>
+    <li>firedat(p=0.5)-&gt;[skillAdv] aimed and fired at</li>
+    <li>firedat(p=0.3)-&gt;opened fire at</li>
+    <li>verb_fired-&gt;fired</li>
+  -->
+  <Combat_RangedFlamethrower.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_definite] [firedat] [RECIPIENT_definite] dengan [WEAPON_label] [INITIATOR_possessive].</li>
+    <li>r_logentry-&gt;[INITIATOR_definite] [fired] [WEAPON_label] [INITIATOR_possessive] ke arah [RECIPIENT_definite].</li>
+    <li>r_logentry-&gt;[INITIATOR_definite] [firedat] [RECIPIENT_definite].</li>
+    <li>r_logentry(RECIPIENT_missing==True)-&gt;[INITIATOR_definite] [fired] [WEAPON_label] [INITIATOR_possessive].</li>
+    <li>fired(p=2)-&gt;[verb_fired]</li>
+    <li>fired-&gt;[skillAdv] [verb_fired]</li>
+    <li>firedat-&gt;menembak ke arah</li>
+    <li>firedat-&gt;menembak [skillAdv] ke arah</li>
+    <li>firedat(p=0.5)-&gt;membidik dan menembak ke arah</li>
+    <li>firedat(p=0.5)-&gt;[skillAdv] membidik dan menembak ke arah</li>
+    <li>firedat(p=0.3)-&gt;membuka tembakan ke arah</li>
+    <li>verb_fired-&gt;menembak</li>
+  </Combat_RangedFlamethrower.rulePack.rulesStrings>
+</LanguageData>

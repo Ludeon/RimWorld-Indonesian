@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: A group of {0} have arrived from nearby. -->
+  <EdgeWalkInDarkness.textEnemy>Kelompok {0} telah tiba dari dekat.</EdgeWalkInDarkness.textEnemy>
+  <!-- EN: A group of friendly {0} have arrived nearby. -->
+  <EdgeWalkInDarkness.textFriendly>Kelompok {0} bersahabat telah tiba di dekatnya.</EdgeWalkInDarkness.textFriendly>
+  <!-- EN: {0_pawnsPluralDef} will arrive on foot. -->
+  <EdgeWalkInDarkness.textWillArrive>{0_pawnsPluralDef} akan datang dengan berjalan kaki.</EdgeWalkInDarkness.textWillArrive>
+  <!-- EN: A horde of {0} shambling, rotting corpses is approaching. -->
+  <EdgeWalkInDistributedGroups.textEnemy>Gerombolan {0} mayat berjalan yang membusuk sedang mendekat.</EdgeWalkInDistributedGroups.textEnemy>
+  <!-- EN: A horde of {0} shambling, rotting corpses are about to arrive. -->
+  <EdgeWalkInDistributedGroups.textWillArrive>Gerombolan {0} mayat berjalan yang membusuk akan segera tiba.</EdgeWalkInDistributedGroups.textWillArrive>
+  <!-- EN: A group of {0} from {1} have arrived from nearby. -->
+  <EdgeWalkInHateChanters.textEnemy>Kelompok {0} dari {1} telah tiba dari dekat.</EdgeWalkInHateChanters.textEnemy>
+  <!-- EN: A group of friendly {0} from {1} have arrived nearby. -->
+  <EdgeWalkInHateChanters.textFriendly>Kelompok bersahabat {0} dari {1} telah tiba di dekatnya.</EdgeWalkInHateChanters.textFriendly>
+  <!-- EN: {0_pawnsPluralDef} will arrive on foot. -->
+  <EdgeWalkInHateChanters.textWillArrive>{0_pawnsPluralDef} akan datang dengan berjalan kaki.</EdgeWalkInHateChanters.textWillArrive>
+</LanguageData>

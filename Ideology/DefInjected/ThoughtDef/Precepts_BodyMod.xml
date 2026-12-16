@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: no artificial enhancement -->
+  <HasNoProsthetic_Disapproved.stages.no_artificial_enhancement.label>tanpa peningkatan buatan</HasNoProsthetic_Disapproved.stages.no_artificial_enhancement.label>
+  <!-- EN: I don't have any artificial body enhancements. It's against my beliefs to be so unenhanced. -->
+  <HasNoProsthetic_Disapproved.stages.no_artificial_enhancement.description>Aku tidak memiliki peningkatan tubuh buatan apa pun. Melawan keyakinanku untuk tidak teraugmentasi begitu.</HasNoProsthetic_Disapproved.stages.no_artificial_enhancement.description>
+  <!-- EN: no artificial enhancement -->
+  <HasNoProsthetic_Disapproved_Social.stages.no_artificial_enhancement.label>tanpa peningkatan buatan</HasNoProsthetic_Disapproved_Social.stages.no_artificial_enhancement.label>
+  <!-- EN: artificial enhancement -->
+  <HasProsthetic_Abhorrent.stages.artificial_enhancement.label>peningkatan buatan</HasProsthetic_Abhorrent.stages.artificial_enhancement.label>
+  <!-- EN: I have an artificial body enhancement. It's an abhorrent offense against everything I believe! -->
+  <HasProsthetic_Abhorrent.stages.artificial_enhancement.description>Aku memiliki peningkatan tubuh buatan. Ini adalah pelanggaran sangat dibenci terhadap segala yang kupercayai!</HasProsthetic_Abhorrent.stages.artificial_enhancement.description>
+  <!-- EN: artificial enhancement -->
+  <HasProsthetic_Abhorrent_Social.stages.artificial_enhancement.label>peningkatan buatan</HasProsthetic_Abhorrent_Social.stages.artificial_enhancement.label>
+  <!-- EN: transhumanist modded -->
+  <HasProsthetic_Approved.stages.transhumanist_modded.label>termodifikasi transhumanis</HasProsthetic_Approved.stages.transhumanist_modded.label>
+  <!-- EN: This artificial enhancement matches my belief. -->
+  <HasProsthetic_Approved.stages.transhumanist_modded.description>Peningkatan buatan ini sesuai dengan keyakinanku.</HasProsthetic_Approved.stages.transhumanist_modded.description>
+  <!-- EN: transhumanist connected -->
+  <HasProsthetic_Approved.stages.transhumanist_connected.label>terhubung transhumanis</HasProsthetic_Approved.stages.transhumanist_connected.label>
+  <!-- EN: The more artificial enhancements I get, the stronger my expression of my beliefs. -->
+  <HasProsthetic_Approved.stages.transhumanist_connected.description>Semakin banyak peningkatan buatan yang kudapat, semakin kuat ekspresi keyakinanku.</HasProsthetic_Approved.stages.transhumanist_connected.description>
+  <!-- EN: transhumanist enhanced -->
+  <HasProsthetic_Approved.stages.transhumanist_enhanced.label>teraugmentasi transhumanis</HasProsthetic_Approved.stages.transhumanist_enhanced.label>
+  <!-- EN: My connection to my belief is increased by my third artificial enhancement. But I could use more. -->
+  <HasProsthetic_Approved.stages.transhumanist_enhanced.description>Koneksiku dengan keyakinanku meningkat dengan peningkatan buatan ketigaku. Tetapi aku dapat memakai lebih banyak.</HasProsthetic_Approved.stages.transhumanist_enhanced.description>
+  <!-- EN: transhumanist synchronized -->
+  <HasProsthetic_Approved.stages.transhumanist_synchronized.label>tersinkron transhumanis</HasProsthetic_Approved.stages.transhumanist_synchronized.label>
+  <!-- EN: Only two more artificial enhancements are required to fully synchronize with my beliefs. -->
+  <HasProsthetic_Approved.stages.transhumanist_synchronized.description>Hanya dua peningkatan buatan lagi diperlukan untuk benar-benar tersinkron dengan keyakinanku.</HasProsthetic_Approved.stages.transhumanist_synchronized.description>
+  <!-- EN: transhumanist integrated -->
+  <HasProsthetic_Approved.stages.transhumanist_integrated.label>terintegrasi transhumanis</HasProsthetic_Approved.stages.transhumanist_integrated.label>
+  <!-- EN: Five artificial enhancements! I'm beginning to feel perfect integration with my beliefs. -->
+  <HasProsthetic_Approved.stages.transhumanist_integrated.description>Lima peningkatan buatan! Aku mulai merasa terintegrasi sempurna dengan keyakinanku.</HasProsthetic_Approved.stages.transhumanist_integrated.description>
+  <!-- EN: transhumanist transformed -->
+  <HasProsthetic_Approved.stages.transhumanist_transformed.label>tertransformasi transhumanis</HasProsthetic_Approved.stages.transhumanist_transformed.label>
+  <!-- EN: It's as though I've left the weak flesh behind. -->
+  <HasProsthetic_Approved.stages.transhumanist_transformed.description>Seolah aku telah meninggalkan daging lemah di belakang.</HasProsthetic_Approved.stages.transhumanist_transformed.description>
+  <!-- EN: artificial enhancement -->
+  <HasProsthetic_Disapproved.stages.artificial_enhancement.label>peningkatan buatan</HasProsthetic_Disapproved.stages.artificial_enhancement.label>
+  <!-- EN: I have an artificial body enhancement. I don't believe such things are acceptable. -->
+  <HasProsthetic_Disapproved.stages.artificial_enhancement.description>Aku memiliki peningkatan tubuh buatan. Aku tidak percaya hal-hal seperti itu dapat diterima.</HasProsthetic_Disapproved.stages.artificial_enhancement.description>
+  <!-- EN: artificial enhancement -->
+  <HasProsthetic_Disapproved_Social.stages.artificial_enhancement.label>peningkatan buatan</HasProsthetic_Disapproved_Social.stages.artificial_enhancement.label>
+  <!-- EN: installed enhancement -->
+  <InstalledProsthetic_Abhorrent.stages.installed_enhancement.label>peningkatan terpasang</InstalledProsthetic_Abhorrent.stages.installed_enhancement.label>
+  <!-- EN: I had to install an artificial body enhancement. This was deeply offensive to my beliefs. -->
+  <InstalledProsthetic_Abhorrent.stages.installed_enhancement.description>Aku harus memasang peningkatan tubuh buatan. Ini sangat menyinggung keyakinanku.</InstalledProsthetic_Abhorrent.stages.installed_enhancement.description>
+  <!-- EN: installed enhancement -->
+  <InstalledProsthetic_Disapproved.stages.installed_enhancement.label>peningkatan terpasang</InstalledProsthetic_Disapproved.stages.installed_enhancement.label>
+  <!-- EN: I had to install an artificial body enhancement. This was clearly against my beliefs. -->
+  <InstalledProsthetic_Disapproved.stages.installed_enhancement.description>Aku harus memasang peningkatan tubuh buatan. Ini jelas melawan keyakinanku.</InstalledProsthetic_Disapproved.stages.installed_enhancement.description>
+  <!-- EN: installed enhancement -->
+  <InstalledProsthetic_Know_Abhorrent.stages.installed_enhancement.label>peningkatan terpasang</InstalledProsthetic_Know_Abhorrent.stages.installed_enhancement.label>
+  <!-- EN: installed enhancement -->
+  <InstalledProsthetic_Know_Disapproved.stages.installed_enhancement.label>peningkatan terpasang</InstalledProsthetic_Know_Disapproved.stages.installed_enhancement.label>
+</LanguageData>

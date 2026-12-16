@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Self-resurrect -->
+  <CommandSelfResurrect>Bangkit sendiri</CommandSelfResurrect>
+  <!-- EN: Command this person to self-resurrect, healing wounds and repairing damaged body parts. The process is not perfect and may cause scarring. -->
+  <CommandSelfResurrectDesc>Perintahkan orang ini bangkit sendiri, menyembuhkan luka dan memperbaiki bagian tubuh rusak. Prosesnya tidak sempurna dan mungkin menyebabkan bekas luka.</CommandSelfResurrectDesc>
+  <!-- EN: Study -->
+  <ToggleStudy>Pelajari</ToggleStudy>
+  <!-- EN: When on, a researcher will automatically study the entity restrained on this holding platform. -->
+  <ToggleStudyDesc>Bila aktif, peneliti akan otomatis mempelajari entitas yang ditahan di platform penahanan ini.</ToggleStudyDesc>
+</LanguageData>

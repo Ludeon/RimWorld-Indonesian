@@ -1,0 +1,557 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>r_name(p=0.2)->kutukan [NamePerson]</li>
+    <li>terrain_word(p=2)->kota</li>
+    <li>terrain_word->pos terdepan</li>
+    <li>terrain_word->kota hantu</li>
+  -->
+  <NamerLandmark_AbandonedColonyOutlander.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;kutukan [NamePerson]</li>
+    <li>terrain_word(p=2)-&gt;kota</li>
+    <li>terrain_word-&gt;pos terdepan</li>
+    <li>terrain_word-&gt;kota hantu</li>
+  </NamerLandmark_AbandonedColonyOutlander.rulePack.rulesStrings>
+  <!-- EN:
+    <li>terrain_word(p=2)->desa</li>
+    <li>terrain_word->kamp</li>
+  -->
+  <NamerLandmark_AbandonedColonyTribal.rulePack.rulesStrings>
+    <li>terrain_word(p=2)-&gt;desa</li>
+    <li>terrain_word-&gt;kamp</li>
+  </NamerLandmark_AbandonedColonyTribal.rulePack.rulesStrings>
+  <!-- EN:
+    <li>terrain_word(p=2)->ventilasi panas</li>
+    <li>terrain_word->ventilasi termal</li>
+    <li>terrain_word->ventilasi neraka</li>
+    <li>terrain_word->lubang neraka</li>
+    <li>terrain_word->saluran panas</li>
+  -->
+  <NamerLandmark_AncientHeatVent.rulePack.rulesStrings>
+    <li>terrain_word(p=2)-&gt;ventilasi panas</li>
+    <li>terrain_word-&gt;ventilasi termal</li>
+    <li>terrain_word-&gt;ventilasi neraka</li>
+    <li>terrain_word-&gt;lubang neraka</li>
+    <li>terrain_word-&gt;saluran panas</li>
+  </NamerLandmark_AncientHeatVent.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=0.2)->situs penggalian</li>
+    <li>terrain_word->tambang</li>
+    <li>terrain_word->tambang</li>
+    <li>terrain_word->lubang batu</li>
+  -->
+  <NamerLandmark_AncientQuarry.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;situs penggalian</li>
+    <li>terrain_word-&gt;tambang</li>
+    <li>terrain_word-&gt;tambang</li>
+    <li>terrain_word-&gt;lubang batu</li>
+  </NamerLandmark_AncientQuarry.rulePack.rulesStrings>
+  <!-- EN:
+    <li>terrain_word(p=2)->saluran pembuangan</li>
+    <li>terrain_word->ventilasi</li>
+    <li>terrain_word->fumarol</li>
+    <li>terrain_word->cerobong</li>
+    <li>terrain_word->cerobong asap</li>
+  -->
+  <NamerLandmark_AncientSmokeVent.rulePack.rulesStrings>
+    <li>terrain_word(p=2)-&gt;saluran pembuangan</li>
+    <li>terrain_word-&gt;ventilasi</li>
+    <li>terrain_word-&gt;fumarol</li>
+    <li>terrain_word-&gt;cerobong</li>
+    <li>terrain_word-&gt;cerobong asap</li>
+  </NamerLandmark_AncientSmokeVent.rulePack.rulesStrings>
+  <!-- EN:
+    <li>terrain_word(p=2)->ventilasi racun</li>
+    <li>terrain_word->ventilasi racun</li>
+    <li>terrain_word->ventilasi berbahaya</li>
+    <li>terrain_word->saluran beracun</li>
+    <li>terrain_word->ventilasi asap</li>
+  -->
+  <NamerLandmark_AncientToxVent.rulePack.rulesStrings>
+    <li>terrain_word(p=2)-&gt;ventilasi racun</li>
+    <li>terrain_word-&gt;ventilasi racun</li>
+    <li>terrain_word-&gt;ventilasi berbahaya</li>
+    <li>terrain_word-&gt;saluran beracun</li>
+    <li>terrain_word-&gt;ventilasi asap</li>
+  </NamerLandmark_AncientToxVent.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=0.2)->pulau [narrative_name]</li>
+    <li>terrain_word(p=4)->kepulauan</li>
+    <li>terrain_word(p=3)->pulau-pulau</li>
+    <li>terrain_word(p=3)->kepulauan</li>
+    <li>terrain_word->karang</li>
+    <li>terrain_word->batu</li>
+    <li>terrain_word->pulau kecil</li>
+    <li>terrain_word->poin</li>
+    <li>terrain_word->rantai</li>
+  -->
+  <NamerLandmark_Archipelago.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;pulau [narrative_name]</li>
+    <li>terrain_word(p=4)-&gt;kepulauan</li>
+    <li>terrain_word(p=3)-&gt;pulau-pulau</li>
+    <li>terrain_word(p=3)-&gt;kepulauan</li>
+    <li>terrain_word-&gt;karang</li>
+    <li>terrain_word-&gt;batu</li>
+    <li>terrain_word-&gt;pulau kecil</li>
+    <li>terrain_word-&gt;poin</li>
+    <li>terrain_word-&gt;rantai</li>
+  </NamerLandmark_Archipelago.rulePack.rulesStrings>
+  <!-- EN:
+    <li>terrain_word->atol</li>
+    <li>terrain_word->lingkaran</li>
+  -->
+  <NamerLandmark_Atoll.rulePack.rulesStrings>
+    <li>terrain_word-&gt;atol</li>
+    <li>terrain_word-&gt;lingkaran</li>
+  </NamerLandmark_Atoll.rulePack.rulesStrings>
+  <!-- EN:
+    <li>terrain_word(p=2)->baskom</li>
+    <li>terrain_word->danau pegunungan</li>
+  -->
+  <NamerLandmark_Basin.rulePack.rulesStrings>
+    <li>terrain_word(p=2)-&gt;baskom</li>
+    <li>terrain_word-&gt;danau pegunungan</li>
+  </NamerLandmark_Basin.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=0.2)->jurang [narrative_name]</li>
+    <li>terrain_word(p=6)->teluk</li>
+    <li>terrain_word->gelung</li>
+    <li>terrain_word->teluk</li>
+    <li>terrain_word->pelabuhan</li>
+    <li>terrain_word->teluk kecil</li>
+  -->
+  <NamerLandmark_Bay.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;jurang [narrative_name]</li>
+    <li>terrain_word(p=6)-&gt;teluk</li>
+    <li>terrain_word-&gt;gelung</li>
+    <li>terrain_word-&gt;teluk</li>
+    <li>terrain_word-&gt;pelabuhan</li>
+    <li>terrain_word-&gt;teluk kecil</li>
+  </NamerLandmark_Bay.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=0.2)->Gua [NamePerson]</li>
+    <li>terrain_word(p=2)->gua besar</li>
+    <li>terrain_word->terowongan</li>
+    <li>terrain_word->jaringan gua</li>
+    <li>terrain_word->gua-gua</li>
+  -->
+  <NamerLandmark_Cavern.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;Gua [NamePerson]</li>
+    <li>terrain_word(p=2)-&gt;gua besar</li>
+    <li>terrain_word-&gt;terowongan</li>
+    <li>terrain_word-&gt;jaringan gua</li>
+    <li>terrain_word-&gt;gua-gua</li>
+  </NamerLandmark_Cavern.rulePack.rulesStrings>
+  <!-- EN:
+    <li>terrain_word->jurang</li>
+    <li>terrain_word->lubang pembuangan</li>
+    <li>terrain_word->patah</li>
+  -->
+  <NamerLandmark_Chasm.rulePack.rulesStrings>
+    <li>terrain_word-&gt;jurang</li>
+    <li>terrain_word-&gt;lubang pembuangan</li>
+    <li>terrain_word-&gt;patah</li>
+  </NamerLandmark_Chasm.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=0.2)->[terrain_word] [NamePerson]</li>
+    <li>terrain_word(p=2)->kilang minyak</li>
+    <li>terrain_word->tanaman</li>
+    <li>terrain_word->tanaman kimia</li>
+  -->
+  <NamerLandmark_ChemfuelRefinery.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;[terrain_word] [NamePerson]</li>
+    <li>terrain_word(p=2)-&gt;kilang minyak</li>
+    <li>terrain_word-&gt;tanaman</li>
+    <li>terrain_word-&gt;tanaman kimia</li>
+  </NamerLandmark_ChemfuelRefinery.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=0.2)->akhir [NamePerson]</li>
+    <li>terrain_word(p=2)->tebing</li>
+    <li>terrain_word->benteng</li>
+    <li>terrain_word->dinding</li>
+  -->
+  <NamerLandmark_Cliffs.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;akhir [NamePerson]</li>
+    <li>terrain_word(p=2)-&gt;tebing</li>
+    <li>terrain_word-&gt;benteng</li>
+    <li>terrain_word-&gt;dinding</li>
+  </NamerLandmark_Cliffs.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=0.2)->pulau [narrative_name]</li>
+    <li>terrain_word(p=4)->pulau</li>
+    <li>terrain_word(p=2)->pulau kecil</li>
+    <li>terrain_word->pulau kecil</li>
+  -->
+  <NamerLandmark_CoastalIsland.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;pulau [narrative_name]</li>
+    <li>terrain_word(p=4)-&gt;pulau</li>
+    <li>terrain_word(p=2)-&gt;pulau kecil</li>
+    <li>terrain_word-&gt;pulau kecil</li>
+  </NamerLandmark_CoastalIsland.rulePack.rulesStrings>
+  <!-- EN:
+    <li>terrain_word(p=3)->jurang</li>
+    <li>terrain_word->merusak</li>
+    <li>terrain_word->celah</li>
+  -->
+  <NamerLandmark_Crevasse.rulePack.rulesStrings>
+    <li>terrain_word(p=3)-&gt;jurang</li>
+    <li>terrain_word-&gt;merusak</li>
+    <li>terrain_word-&gt;celah</li>
+  </NamerLandmark_Crevasse.rulePack.rulesStrings>
+  <!-- EN:
+    <li>terrain_word->danau kering</li>
+    <li>terrain_word->danau pasir</li>
+    <li>terrain_word->garam rata</li>
+    <li>terrain_word->danau tandus</li>
+    <li>terrain_word->lubang pasir</li>
+  -->
+  <NamerLandmark_DryLake.rulePack.rulesStrings>
+    <li>terrain_word-&gt;danau kering</li>
+    <li>terrain_word-&gt;danau pasir</li>
+    <li>terrain_word-&gt;garam rata</li>
+    <li>terrain_word-&gt;danau tandus</li>
+    <li>terrain_word-&gt;lubang pasir</li>
+  </NamerLandmark_DryLake.rulePack.rulesStrings>
+  <!-- EN:
+    <li>terrain_word(p=2)->bukit pasir</li>
+    <li>terrain_word->limbah</li>
+  -->
+  <NamerLandmark_Dunes.rulePack.rulesStrings>
+    <li>terrain_word(p=2)-&gt;bukit pasir</li>
+    <li>terrain_word-&gt;limbah</li>
+  </NamerLandmark_Dunes.rulePack.rulesStrings>
+  <!-- EN:
+    <li>terrain_word(p=2)->fyord</li>
+    <li>terrain_word->masuk</li>
+    <li>terrain_word->suara</li>
+  -->
+  <NamerLandmark_Fjord.rulePack.rulesStrings>
+    <li>terrain_word(p=2)-&gt;fyord</li>
+    <li>terrain_word-&gt;masuk</li>
+    <li>terrain_word-&gt;suara</li>
+  </NamerLandmark_Fjord.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=0.4)->[ruin_adjective] [narrative_name]</li>
+    <li>ruin_adjective->hancur</li>
+    <li>ruin_adjective->beku</li>
+    <li>terrain_word(p=2)->reruntuhan beku</li>
+    <li>terrain_word->kota es</li>
+    <li>terrain_word->kota</li>
+  -->
+  <NamerLandmark_FrozenRuins.rulePack.rulesStrings>
+    <li>r_name(p=0.4)-&gt;[ruin_adjective] [narrative_name]</li>
+    <li>ruin_adjective-&gt;hancur</li>
+    <li>ruin_adjective-&gt;beku</li>
+    <li>terrain_word(p=2)-&gt;reruntuhan beku</li>
+    <li>terrain_word-&gt;kota es</li>
+    <li>terrain_word-&gt;kota</li>
+  </NamerLandmark_FrozenRuins.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=0.4)->Benteng [narrative_name]</li>
+    <li>r_name(p=0.4)->[terrain_word] [NamePerson]</li>
+    <li>terrain_word(p=2)->garnisun</li>
+    <li>terrain_word->gudang senjata</li>
+    <li>terrain_word->stasiun</li>
+    <li>terrain_word->basis</li>
+    <li>terrain_word->benteng</li>
+    <li>terrain_word(p=0.5)->kubu</li>
+    <li>terrain_word(p=0.5)->pangkalan militer</li>
+  -->
+  <NamerLandmark_Garrison.rulePack.rulesStrings>
+    <li>r_name(p=0.4)-&gt;Benteng [narrative_name]</li>
+    <li>r_name(p=0.4)-&gt;[terrain_word] [NamePerson]</li>
+    <li>terrain_word(p=2)-&gt;garnisun</li>
+    <li>terrain_word-&gt;gudang senjata</li>
+    <li>terrain_word-&gt;stasiun</li>
+    <li>terrain_word-&gt;basis</li>
+    <li>terrain_word-&gt;benteng</li>
+    <li>terrain_word(p=0.5)-&gt;kubu</li>
+    <li>terrain_word(p=0.5)-&gt;pangkalan militer</li>
+  </NamerLandmark_Garrison.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=0.2)->port [NamePerson]</li>
+    <li>terrain_word->pelabuhan</li>
+    <li>terrain_word->pelabuhan</li>
+  -->
+  <NamerLandmark_Harbor.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;port [NamePerson]</li>
+    <li>terrain_word-&gt;pelabuhan</li>
+    <li>terrain_word-&gt;pelabuhan</li>
+  </NamerLandmark_Harbor.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=0.2)->tempat persembunyian [NamePerson]</li>
+    <li>terrain_word->kosong</li>
+  -->
+  <NamerLandmark_Hollow.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;tempat persembunyian [NamePerson]</li>
+    <li>terrain_word-&gt;kosong</li>
+  </NamerLandmark_Hollow.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=0.2)->Kamar mandi [NamePerson]</li>
+    <li>terrain_word(p=2)->sumber air panas</li>
+    <li>terrain_word(p=2)->sumber air panas</li>
+    <li>terrain_word->musim semi</li>
+    <li>terrain_word->mata air</li>
+  -->
+  <NamerLandmark_HotSprings.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;Kamar mandi [NamePerson]</li>
+    <li>terrain_word(p=2)-&gt;sumber air panas</li>
+    <li>terrain_word(p=2)-&gt;sumber air panas</li>
+    <li>terrain_word-&gt;musim semi</li>
+    <li>terrain_word-&gt;mata air</li>
+  </NamerLandmark_HotSprings.rulePack.rulesStrings>
+  <!-- EN:
+    <li>terrain_word(p=2)->gunung es</li>
+    <li>terrain_word->berg</li>
+  -->
+  <NamerLandmark_Iceberg.rulePack.rulesStrings>
+    <li>terrain_word(p=2)-&gt;gunung es</li>
+    <li>terrain_word-&gt;berg</li>
+  </NamerLandmark_Iceberg.rulePack.rulesStrings>
+  <!-- EN:
+    <li>terrain_word->bukit pasir es</li>
+    <li>terrain_word->gundukan es</li>
+    <li>terrain_word->perbukitan yang membeku</li>
+  -->
+  <NamerLandmark_IceDunes.rulePack.rulesStrings>
+    <li>terrain_word-&gt;bukit pasir es</li>
+    <li>terrain_word-&gt;gundukan es</li>
+    <li>terrain_word-&gt;perbukitan yang membeku</li>
+  </NamerLandmark_IceDunes.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=18)->[fallen] [townname_wordgen]</li>
+    <li>r_name(p=18)->sarang [townname_wordgen]</li>
+    <li>fallen->jatuh</li>
+    <li>fallen->penuh</li>
+  -->
+  <NamerLandmark_InfestedSettlement.rulePack.rulesStrings>
+    <li>r_name(p=18)-&gt;[fallen] [townname_wordgen]</li>
+    <li>r_name(p=18)-&gt;sarang [townname_wordgen]</li>
+    <li>fallen-&gt;jatuh</li>
+    <li>fallen-&gt;penuh</li>
+  </NamerLandmark_InfestedSettlement.rulePack.rulesStrings>
+  <!-- EN:
+    <li>terrain_word(p=4)->danau</li>
+    <li>terrain_word->waduk</li>
+    <li>terrain_word->danau</li>
+  -->
+  <NamerLandmark_Lake.rulePack.rulesStrings>
+    <li>terrain_word(p=4)-&gt;danau</li>
+    <li>terrain_word-&gt;waduk</li>
+    <li>terrain_word-&gt;danau</li>
+  </NamerLandmark_Lake.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=0.4)->[terrain_word] [NamePerson]</li>
+    <li>terrain_word(p=2)->situs peluncuran</li>
+    <li>terrain_word->landasan peluncuran</li>
+  -->
+  <NamerLandmark_LaunchSite.rulePack.rulesStrings>
+    <li>r_name(p=0.4)-&gt;[terrain_word] [NamePerson]</li>
+    <li>terrain_word(p=2)-&gt;situs peluncuran</li>
+    <li>terrain_word-&gt;landasan peluncuran</li>
+  </NamerLandmark_LaunchSite.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=0.2)->Pemandangan neraka [NamePerson]</li>
+    <li>r_name(p=0.2)->Neraka [NamePerson]</li>
+    <li>terrain_word->aliran vulkanik</li>
+    <li>terrain_word->aliran lahar</li>
+  -->
+  <NamerLandmark_LavaFlow.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;Pemandangan neraka [NamePerson]</li>
+    <li>r_name(p=0.2)-&gt;Neraka [NamePerson]</li>
+    <li>terrain_word-&gt;aliran vulkanik</li>
+    <li>terrain_word-&gt;aliran lahar</li>
+  </NamerLandmark_LavaFlow.rulePack.rulesStrings>
+  <!-- EN:
+    <li>terrain_word(p=2)->kawah</li>
+    <li>terrain_word->perapian</li>
+    <li>terrain_word->neraka</li>
+    <li>terrain_word->kolam lava</li>
+  -->
+  <NamerLandmark_LavaLake.rulePack.rulesStrings>
+    <li>terrain_word(p=2)-&gt;kawah</li>
+    <li>terrain_word-&gt;perapian</li>
+    <li>terrain_word-&gt;neraka</li>
+    <li>terrain_word-&gt;kolam lava</li>
+  </NamerLandmark_LavaLake.rulePack.rulesStrings>
+  <!-- EN:
+    <li>terrain_word(p=4)->oase</li>
+    <li>terrain_word->surga</li>
+    <li>terrain_word->tempat berlindung</li>
+  -->
+  <NamerLandmark_Oasis.rulePack.rulesStrings>
+    <li>terrain_word(p=4)-&gt;oase</li>
+    <li>terrain_word-&gt;surga</li>
+    <li>terrain_word-&gt;tempat berlindung</li>
+  </NamerLandmark_Oasis.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=0.2)->titik [narrative_name]</li>
+    <li>r_name(p=0.2)->tanjung [narrative_name]</li>
+    <li>terrain_word(p=5)->semenanjung</li>
+    <li>terrain_word(p=2)->titik</li>
+    <li>terrain_word->tanjung</li>
+    <li>terrain_word->tanjung</li>
+    <li>terrain_word->klakson</li>
+  -->
+  <NamerLandmark_Peninsula.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;titik [narrative_name]</li>
+    <li>r_name(p=0.2)-&gt;tanjung [narrative_name]</li>
+    <li>terrain_word(p=5)-&gt;semenanjung</li>
+    <li>terrain_word(p=2)-&gt;titik</li>
+    <li>terrain_word-&gt;tanjung</li>
+    <li>terrain_word-&gt;tanjung</li>
+    <li>terrain_word-&gt;klakson</li>
+  </NamerLandmark_Peninsula.rulePack.rulesStrings>
+  <!-- EN:
+    <li>terrain_word->dataran tinggi</li>
+    <li>terrain_word->pesan</li>
+    <li>terrain_word->gunung</li>
+    <li>terrain_word->bangkit</li>
+    <li>terrain_word->butte</li>
+  -->
+  <NamerLandmark_Plateau.rulePack.rulesStrings>
+    <li>terrain_word-&gt;dataran tinggi</li>
+    <li>terrain_word-&gt;pesan</li>
+    <li>terrain_word-&gt;gunung</li>
+    <li>terrain_word-&gt;bangkit</li>
+    <li>terrain_word-&gt;butte</li>
+  </NamerLandmark_Plateau.rulePack.rulesStrings>
+  <!-- EN:
+    <li>terrain_word(p=4)->kolam</li>
+    <li>terrain_word->genangan air</li>
+    <li>terrain_word->kolam</li>
+    <li>terrain_word->lubang air</li>
+  -->
+  <NamerLandmark_Pond.rulePack.rulesStrings>
+    <li>terrain_word(p=4)-&gt;kolam</li>
+    <li>terrain_word-&gt;genangan air</li>
+    <li>terrain_word-&gt;kolam</li>
+    <li>terrain_word-&gt;lubang air</li>
+  </NamerLandmark_Pond.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=0.4)->[ruin_adjective] [narrative_name]</li>
+    <li>r_name(p=0.2)->[story_result] [NamePerson]</li>
+    <li>ruin_adjective->hancur</li>
+    <li>ruin_adjective->bobrok</li>
+    <li>terrain_word(p=2)->reruntuhan</li>
+    <li>terrain_word->kota</li>
+    <li>terrain_word->kota</li>
+  -->
+  <NamerLandmark_Ruins.rulePack.rulesStrings>
+    <li>r_name(p=0.4)-&gt;[ruin_adjective] [narrative_name]</li>
+    <li>r_name(p=0.2)-&gt;[story_result] [NamePerson]</li>
+    <li>ruin_adjective-&gt;hancur</li>
+    <li>ruin_adjective-&gt;bobrok</li>
+    <li>terrain_word(p=2)-&gt;reruntuhan</li>
+    <li>terrain_word-&gt;kota</li>
+    <li>terrain_word-&gt;kota</li>
+  </NamerLandmark_Ruins.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=0.3)->[terrain_word] [NamePerson]</li>
+    <li>r_name(p=0.2)->[mistake] [NamePerson]</li>
+    <li>r_name(p=0.2)->[large] [terrain_word]</li>
+    <li>r_name(p=0.1)->[dread] [terrain_word]</li>
+    <li>r_name(p=0.05)->[terrain_word]</li>
+    <li>terrain_word(p=3)->bekas luka</li>
+    <li>terrain_word->keretakan</li>
+    <li>terrain_word->berpisah</li>
+    <li>terrain_word->luka</li>
+    <li>terrain_word->kesalahan</li>
+    <li>terrain_word->melolong</li>
+    <li>mistake->kesalahan</li>
+    <li>mistake->kebodohan</li>
+    <li>mistake->khayalan</li>
+    <li>mistake->kekurangan</li>
+    <li>large->Besar</li>
+    <li>large->agung</li>
+    <li>dread->rasa takut</li>
+    <li>dread->suram</li>
+    <li>dread->keji</li>
+    <li>dread->gelap</li>
+  -->
+  <NamerLandmark_TerraformingScar.rulePack.rulesStrings>
+    <li>r_name(p=0.3)-&gt;[terrain_word] [NamePerson]</li>
+    <li>r_name(p=0.2)-&gt;[mistake] [NamePerson]</li>
+    <li>r_name(p=0.2)-&gt;[large] [terrain_word]</li>
+    <li>r_name(p=0.1)-&gt;[dread] [terrain_word]</li>
+    <li>r_name(p=0.05)-&gt;[terrain_word]</li>
+    <li>terrain_word(p=3)-&gt;bekas luka</li>
+    <li>terrain_word-&gt;keretakan</li>
+    <li>terrain_word-&gt;berpisah</li>
+    <li>terrain_word-&gt;luka</li>
+    <li>terrain_word-&gt;kesalahan</li>
+    <li>terrain_word-&gt;melolong</li>
+    <li>mistake-&gt;kesalahan</li>
+    <li>mistake-&gt;kebodohan</li>
+    <li>mistake-&gt;khayalan</li>
+    <li>mistake-&gt;kekurangan</li>
+    <li>large-&gt;Besar</li>
+    <li>large-&gt;agung</li>
+    <li>dread-&gt;rasa takut</li>
+    <li>dread-&gt;suram</li>
+    <li>dread-&gt;keji</li>
+    <li>dread-&gt;gelap</li>
+  </NamerLandmark_TerraformingScar.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=0.05)->racun [NamePerson]</li>
+    <li>r_name(p=0.05)->Penyakit [NamePerson]</li>
+    <li>r_name(p=0.05)->Tempat pembuangan [NamePerson]</li>
+    <li>terrain_word->danau beracun</li>
+    <li>terrain_word->danau racun</li>
+  -->
+  <NamerLandmark_ToxicLake.rulePack.rulesStrings>
+    <li>r_name(p=0.05)-&gt;racun [NamePerson]</li>
+    <li>r_name(p=0.05)-&gt;Penyakit [NamePerson]</li>
+    <li>r_name(p=0.05)-&gt;Tempat pembuangan [NamePerson]</li>
+    <li>terrain_word-&gt;danau beracun</li>
+    <li>terrain_word-&gt;danau racun</li>
+  </NamerLandmark_ToxicLake.rulePack.rulesStrings>
+  <!-- EN:
+    <li>terrain_word(p=4)->lembah</li>
+    <li>terrain_word(p=3)->selokan</li>
+    <li>terrain_word(p=3)->ngarai</li>
+    <li>terrain_word->lembah</li>
+    <li>terrain_word->jurang</li>
+    <li>terrain_word->jurang</li>
+    <li>terrain_word->jurang dalam</li>
+    <li>terrain_word->membagi</li>
+  -->
+  <NamerLandmark_Valley.rulePack.rulesStrings>
+    <li>terrain_word(p=4)-&gt;lembah</li>
+    <li>terrain_word(p=3)-&gt;selokan</li>
+    <li>terrain_word(p=3)-&gt;ngarai</li>
+    <li>terrain_word-&gt;lembah</li>
+    <li>terrain_word-&gt;jurang</li>
+    <li>terrain_word-&gt;jurang</li>
+    <li>terrain_word-&gt;jurang dalam</li>
+    <li>terrain_word-&gt;membagi</li>
+  </NamerLandmark_Valley.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name->[terrain_word] [NamePerson]</li>
+    <li>terrain_word(p=2)->gudang</li>
+    <li>terrain_word->depot</li>
+    <li>terrain_word->gudang</li>
+  -->
+  <NamerLandmark_Warehouse.rulePack.rulesStrings>
+    <li>r_name-&gt;[terrain_word] [NamePerson]</li>
+    <li>terrain_word(p=2)-&gt;gudang</li>
+    <li>terrain_word-&gt;depo</li>
+    <li>terrain_word-&gt;gudang</li>
+  </NamerLandmark_Warehouse.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=0.2)->[terrain_word] [NamePerson]</li>
+    <li>terrain_word(p=2)->lahan basah</li>
+    <li>terrain_word->rawa</li>
+    <li>terrain_word->rawa</li>
+    <li>terrain_word->rawa</li>
+    <li>terrain_word->rawa</li>
+  -->
+  <NamerLandmark_Wetland.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;[terrain_word] [NamePerson]</li>
+    <li>terrain_word(p=2)-&gt;lahan basah</li>
+    <li>terrain_word-&gt;rawa</li>
+    <li>terrain_word-&gt;rawa</li>
+    <li>terrain_word-&gt;rawa</li>
+    <li>terrain_word-&gt;rawa</li>
+  </NamerLandmark_Wetland.rulePack.rulesStrings>
+</LanguageData>

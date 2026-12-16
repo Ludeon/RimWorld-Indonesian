@@ -1,0 +1,155 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>r_root-&gt;[textDescSentence] [horrorDescSentence] [maybeSignature]</li>
+    <li>maybeSignature(p=3)-&gt;</li>
+    <li>maybeSignature-&gt;The author signs [PAWN_possessive] name: [PAWN_nameDef].</li>
+    <li>maybeSignature-&gt;It ends with a name: [PAWN_nameDef].</li>
+    <li>maybeSignature-&gt;The name [PAWN_nameDef] is scrawled at the bottom.</li>
+    <li>textDescSentence-&gt;The floor etchings are rambling and incoherent.</li>
+    <li>textDescSentence-&gt;The words are hard to make sense of.</li>
+    <li>textDescSentence-&gt;The strange etchings are written backwards.</li>
+    <li>textDescSentence-&gt;The writing is wobbly and weak.</li>
+    <li>textDescSentence-&gt;The writing becomes more and more bizarre as it goes on.</li>
+    <li>textDescSentence-&gt;The text is written in [writingMaterial] and has been partially wiped away.</li>
+    <li>textDescSentence-&gt;Cryptic symbols mix with jagged lettering.</li>
+    <li>textDescSentence-&gt;The writing is fragmented, as if interrupted multiple times.</li>
+    <li>textDescSentence-&gt;The inscriptions fade and reappear as the text goes on.</li>
+    <li>textDescSentence-&gt;This text is scrawled in [writingMaterial], forming frantic patterns.</li>
+    <li>horrorDescSentence-&gt;Only one phrase can clearly be read: [rambling].</li>
+    <li>horrorDescSentence-&gt;One phrase repeats over and over: [rambling].</li>
+    <li>horrorDescSentence-&gt;Every sentence ends with the same phrase: [rambling].</li>
+    <li>horrorDescSentence-&gt;Words run in a circle, endlessly repeating the same phrase: [rambling].</li>
+    <li>horrorDescSentence-&gt;The author seems convinced that a metal parasite lives under [PAWN_possessive] skin. [PAWN_pronoun] describes intense pain as it shifts and squirms.</li>
+    <li>horrorDescSentence-&gt;The author accuses her friend of injecting her with a metal parasite. [PAWN_pronoun] describes the horrible feeling of it growing inside [PAWN_objective].</li>
+    <li>horrorDescSentence-&gt;The author begs for freedom from [PAWN_possessive] tormentor: [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;The same lines repeat over and over, describing [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;An odd poem describes [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;The words struggle to describe [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;The shaky writing describes the author's reaction to a vision of [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Drawings accompany the text, depicting [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Frantic sketches illustrate [horrorDesc], with notes annotating its features.</li>
+    <li>horrorDescSentence-&gt;A chilling chant describes [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Visceral illustrations intersperse the text, all hinting at [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Whispered tales in the margins tell of [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;The writer's frantic tone builds to a climax focused on [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Patterns form within the etchings, each culminating in a depiction of [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;The words are intertwined with vivid images of [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;A haunting lullaby is written alongside descriptions of [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Desperate pleas for mercy are juxtaposed with tales of [horrorDesc].</li>
+    <li>horrorDesc-&gt;an invisible creature that consumes the minds of the unbelievers</li>
+    <li>horrorDesc-&gt;an impossible void-black sphere that pulses with pure suffering</li>
+    <li>horrorDesc-&gt;a creature with bones for limbs, made of twisted meat and flesh</li>
+    <li>horrorDesc-&gt;a being made entirely of shadow, eyes gleaming like stars</li>
+    <li>horrorDesc-&gt;a man made of razor-sharp, blood-soaked knives</li>
+    <li>horrorDesc-&gt;a mass of spinning blades emerging from an abyss</li>
+    <li>horrorDesc-&gt;a silent child with a mouth stretching across its entire face</li>
+    <li>horrorDesc-&gt;a grand twisted tower made of spikes and blades</li>
+    <li>horrorDesc-&gt;a bizarre animal-like creature with features from several different species</li>
+    <li>horrorDesc-&gt;a misshapen human figure with its body parts rearranged</li>
+    <li>horrorDesc-&gt;a vast crowd of humans, all dead and rotten</li>
+    <li>horrorDesc-&gt;human figures in terrifying masks of spikes</li>
+    <li>rambling-&gt;let me out</li>
+    <li>rambling-&gt;help me</li>
+    <li>rambling-&gt;save me</li>
+    <li>rambling-&gt;it watches</li>
+    <li>rambling-&gt;it won't let go</li>
+    <li>rambling-&gt;let go</li>
+    <li>rambling-&gt;I hear its voice</li>
+    <li>rambling-&gt;time is a lie</li>
+    <li>rambling-&gt;take the pain away</li>
+    <li>rambling-&gt;black ocean</li>
+    <li>rambling-&gt;cutting and cutting</li>
+    <li>rambling-&gt;whispers in the void</li>
+    <li>rambling-&gt;it's always behind me</li>
+    <li>rambling-&gt;so many eyes</li>
+    <li>rambling-&gt;inside my head</li>
+    <li>rambling-&gt;drowning in silence</li>
+    <li>rambling-&gt;it knows my name</li>
+    <li>rambling-&gt;shadows move</li>
+    <li>rambling-&gt;no way out</li>
+    <li>rambling-&gt;the darkness speaks</li>
+    <li>rambling-&gt;they are watching</li>
+    <li>writingMaterial-&gt;chalk</li>
+    <li>writingMaterial-&gt;soot</li>
+    <li>writingMaterial-&gt;smeared fluid</li>
+    <li>writingMaterial-&gt;burned ash</li>
+    <li>writingMaterial-&gt;dark ink</li>
+  -->
+  <LabyrinthRamblings.rulePack.rulesStrings>
+    <li>r_root-&gt;[textDescSentence] [horrorDescSentence] [maybeSignature]</li>
+    <li>maybeSignature(p=3)-&gt;</li>
+    <li>maybeSignature-&gt;Penulis membubuhkan nama [PAWN_possessive]: [PAWN_nameDef].</li>
+    <li>maybeSignature-&gt;Diakhiri dengan nama: [PAWN_nameDef].</li>
+    <li>maybeSignature-&gt;Nama [PAWN_nameDef] tercoret di bagian bawah.</li>
+    <li>textDescSentence-&gt;Ukiran lantai mengoceh dan tak koheren.</li>
+    <li>textDescSentence-&gt;Kata-katanya sulit dimengerti.</li>
+    <li>textDescSentence-&gt;Ukiran aneh itu tertulis terbalik.</li>
+    <li>textDescSentence-&gt;Tulisannya goyah dan lemah.</li>
+    <li>textDescSentence-&gt;Tulisannya semakin aneh seiring berlanjut.</li>
+    <li>textDescSentence-&gt;Teks ditulis dengan [writingMaterial] dan sebagian telah terhapus.</li>
+    <li>textDescSentence-&gt;Simbol samar bercampur dengan huruf bergerigi.</li>
+    <li>textDescSentence-&gt;Tulisannya terfragmentasi, seolah terinterupsi berkali-kali.</li>
+    <li>textDescSentence-&gt;Ukiran memudar dan muncul kembali seiring teks berlanjut.</li>
+    <li>textDescSentence-&gt;Teks ini tercoret dengan [writingMaterial], membentuk pola panik.</li>
+    <li>horrorDescSentence-&gt;Hanya satu frasa yang dapat dibaca jelas: [rambling].</li>
+    <li>horrorDescSentence-&gt;Satu frasa berulang terus-menerus: [rambling].</li>
+    <li>horrorDescSentence-&gt;Setiap kalimat berakhir dengan frasa yang sama: [rambling].</li>
+    <li>horrorDescSentence-&gt;Kata-kata berputar melingkar, tanpa akhir mengulang frasa yang sama: [rambling].</li>
+    <li>horrorDescSentence-&gt;Penulis tampaknya yakin parasit logam hidup di bawah kulit [PAWN_possessive]. [PAWN_pronoun] menggambarkan rasa sakit hebat saat ia bergeser dan menggeliat.</li>
+    <li>horrorDescSentence-&gt;Penulis menuduh temannya menyuntiknya parasit logam. [PAWN_pronoun] menggambarkan perasaan mengerikan saat ia tumbuh di dalam [PAWN_objective].</li>
+    <li>horrorDescSentence-&gt;Penulis memohon kebebasan dari penyiksa [PAWN_possessive]: [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Baris yang sama berulang terus-menerus, menggambarkan [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Puisi aneh menggambarkan [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Kata-kata berjuang menggambarkan [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Tulisan goyah menggambarkan reaksi penulis terhadap penglihatan [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Gambar menyertai teks, menggambarkan [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Sketsa panik mengilustrasikan [horrorDesc], dengan catatan yang menjelaskan ciri-cirinya.</li>
+    <li>horrorDescSentence-&gt;Nyanyian dingin menggambarkan [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Ilustrasi mendalam menyela teks, semuanya mengisyaratkan [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Kisah berbisik di margin bercerita tentang [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Nada panik penulis membangun ke klimaks terfokus pada [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Pola terbentuk dalam ukiran, masing-masing berpuncak pada penggambaran [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Kata-kata saling terkait dengan gambar hidup [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Lagu pengantar tidur menghantui tertulis di samping deskripsi [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Mohon ampunan putus asa berdampiran dengan kisah [horrorDesc].</li>
+    <li>horrorDesc-&gt;makhluk tak terlihat yang melahap pikiran orang-orang tak beriman</li>
+    <li>horrorDesc-&gt;bola hitam kehampaan mustahil yang berdenyut dengan penderitaan murni</li>
+    <li>horrorDesc-&gt;makhluk dengan tulang sebagai anggota tubuh, terbuat dari daging dan daging bengkok</li>
+    <li>horrorDesc-&gt;makhluk terbuat sepenuhnya dari bayangan, mata berkilau seperti bintang</li>
+    <li>horrorDesc-&gt;manusia terbuat dari pisau tajam berlumur darah</li>
+    <li>horrorDesc-&gt;massa bilah berputar muncul dari jurang</li>
+    <li>horrorDesc-&gt;anak senyap dengan mulut membentang di seluruh wajahnya</li>
+    <li>horrorDesc-&gt;menara bengkok agung terbuat dari duri dan bilah</li>
+    <li>horrorDesc-&gt;makhluk aneh mirip hewan dengan ciri dari beberapa spesies berbeda</li>
+    <li>horrorDesc-&gt;sosok manusia cacat dengan bagian tubuhnya diatur ulang</li>
+    <li>horrorDesc-&gt;kerumunan luas manusia, semuanya mati dan busuk</li>
+    <li>horrorDesc-&gt;sosok manusia dengan topeng duri mengerikan</li>
+    <li>rambling-&gt;biarkan aku keluar</li>
+    <li>rambling-&gt;tolong aku</li>
+    <li>rambling-&gt;selamatkan aku</li>
+    <li>rambling-&gt;ia mengawasi</li>
+    <li>rambling-&gt;ia tidak akan melepaskan</li>
+    <li>rambling-&gt;lepaskan</li>
+    <li>rambling-&gt;aku mendengar suaranya</li>
+    <li>rambling-&gt;waktu adalah dusta</li>
+    <li>rambling-&gt;hilangkan rasa sakitnya</li>
+    <li>rambling-&gt;samudra hitam</li>
+    <li>rambling-&gt;memotong dan memotong</li>
+    <li>rambling-&gt;bisikan dalam kehampaan</li>
+    <li>rambling-&gt;ia selalu di belakangku</li>
+    <li>rambling-&gt;begitu banyak mata</li>
+    <li>rambling-&gt;di dalam kepalaku</li>
+    <li>rambling-&gt;tenggelam dalam kesunyian</li>
+    <li>rambling-&gt;ia tahu namaku</li>
+    <li>rambling-&gt;bayangan bergerak</li>
+    <li>rambling-&gt;tidak ada jalan keluar</li>
+    <li>rambling-&gt;kegelapan berbicara</li>
+    <li>rambling-&gt;mereka mengawasi</li>
+    <li>writingMaterial-&gt;kapur</li>
+    <li>writingMaterial-&gt;jelaga</li>
+    <li>writingMaterial-&gt;cairan olesan</li>
+    <li>writingMaterial-&gt;abu terbakar</li>
+    <li>writingMaterial-&gt;tinta gelap</li>
+  </LabyrinthRamblings.rulePack.rulesStrings>
+</LanguageData>

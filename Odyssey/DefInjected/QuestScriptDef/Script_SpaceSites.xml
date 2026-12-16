@@ -1,0 +1,391 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <OpportunitySite_AbandonedPlatform.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[discoveryMethod] lokasi platform orbital yang ditinggalkan. Anda tidak mendeteksi tanda-tanda kehidupan.\n\nAnda dapat menerobos masuk untuk mendapatkan jarahan di dalamnya, tetapi platform tersebut mungkin memiliki sistem pertahanan.\n\nAnda dapat melakukan perjalanan ke lokasi orbit menggunakan kapal gravitasi, angkutan, atau pod transportasi.</li>
+  </OpportunitySite_AbandonedPlatform.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName(p=3)->[ancientPlatAdj] [platform]</li>
+    <li>questName->[PlaceOutlander] [platform]</li>
+    <li>questName->[platform] [greekLetter]</li>
+    <li>questName->[platAdj] [platform] [RomanNumeral]</li>
+    <li>ancientPlatAdj->ditinggalkan</li>
+    <li>ancientPlatAdj->kuno</li>
+    <li>ancientPlatAdj->[platAdj]</li>
+    <li>platAdj->cahaya bintang</li>
+    <li>platAdj->nebula</li>
+    <li>platAdj->horison</li>
+    <li>platAdj->gerhana</li>
+    <li>platAdj->puncak</li>
+    <li>platAdj->aurora</li>
+    <li>platAdj->korona</li>
+    <li>platAdj->baru</li>
+    <li>platAdj->keabadian</li>
+    <li>platAdj->penghiburan</li>
+    <li>platAdj->cahaya</li>
+    <li>platAdj->ion</li>
+    <li>platAdj->astralis</li>
+    <li>platAdj->apollo</li>
+    <li>platAdj->are</li>
+    <li>platAdj->neraka</li>
+    <li>platAdj->ajax</li>
+    <li>platAdj->eos</li>
+    <li>platAdj->eros</li>
+    <li>platAdj->krono</li>
+    <li>platAdj->zephyrus</li>
+    <li>platAdj->argumen</li>
+    <li>platAdj->orion</li>
+    <li>platAdj->Hermes</li>
+    <li>platAdj->atlas</li>
+    <li>platAdj->helios</li>
+    <li>platAdj->hephaestus</li>
+    <li>platAdj->talos</li>
+    <li>platAdj->pelopor</li>
+    <li>platAdj->perlindungan</li>
+    <li>platAdj->tenang</li>
+    <li>platAdj->skyforge</li>
+    <li>platAdj->titan</li>
+    <li>platform(p=2)->stasiun</li>
+    <li>platform->platform</li>
+    <li>platform->platform orbit</li>
+    <li>platform->pusat orbit</li>
+    <li>platform(p=0.5)->gerbang langit</li>
+    <li>platform(p=0.5)->spacedock</li>
+    <li>platform(p=0.5)->gerbang</li>
+    <li>greekLetter->alfa</li>
+    <li>greekLetter->beta</li>
+    <li>greekLetter->theta</li>
+    <li>greekLetter->delta</li>
+    <li>greekLetter->Zeta</li>
+    <li>greekLetter->sigma</li>
+    <li>greekLetter->akhir</li>
+    <li>PlaceOutlander(p=3)->[SylE][place_end]</li>
+    <li>PlaceOutlander->[SylE][SylE][place_end]</li>
+  -->
+  <OpportunitySite_AbandonedPlatform.questNameRules.rulesStrings>
+    <li>questName(p=3)-&gt;[ancientPlatAdj] [platform]</li>
+    <li>questName-&gt;[PlaceOutlander] [platform]</li>
+    <li>questName-&gt;[platform] [greekLetter]</li>
+    <li>questName-&gt;[platAdj] [platform] [RomanNumeral]</li>
+    <li>ancientPlatAdj-&gt;ditinggalkan</li>
+    <li>ancientPlatAdj-&gt;kuno</li>
+    <li>ancientPlatAdj-&gt;[platAdj]</li>
+    <li>platAdj-&gt;cahaya bintang</li>
+    <li>platAdj-&gt;nebula</li>
+    <li>platAdj-&gt;horison</li>
+    <li>platAdj-&gt;gerhana</li>
+    <li>platAdj-&gt;puncak</li>
+    <li>platAdj-&gt;aurora</li>
+    <li>platAdj-&gt;korona</li>
+    <li>platAdj-&gt;baru</li>
+    <li>platAdj-&gt;keabadian</li>
+    <li>platAdj-&gt;penghiburan</li>
+    <li>platAdj-&gt;cahaya</li>
+    <li>platAdj-&gt;ion</li>
+    <li>platAdj-&gt;astralis</li>
+    <li>platAdj-&gt;apollo</li>
+    <li>platAdj-&gt;are</li>
+    <li>platAdj-&gt;neraka</li>
+    <li>platAdj-&gt;ajax</li>
+    <li>platAdj-&gt;eos</li>
+    <li>platAdj-&gt;eros</li>
+    <li>platAdj-&gt;krono</li>
+    <li>platAdj-&gt;zephyrus</li>
+    <li>platAdj-&gt;argumen</li>
+    <li>platAdj-&gt;orion</li>
+    <li>platAdj-&gt;Hermes</li>
+    <li>platAdj-&gt;atlas</li>
+    <li>platAdj-&gt;helios</li>
+    <li>platAdj-&gt;hephaestus</li>
+    <li>platAdj-&gt;talos</li>
+    <li>platAdj-&gt;pelopor</li>
+    <li>platAdj-&gt;perlindungan</li>
+    <li>platAdj-&gt;tenang</li>
+    <li>platAdj-&gt;skyforge</li>
+    <li>platAdj-&gt;titan</li>
+    <li>platform(p=2)-&gt;stasiun</li>
+    <li>platform-&gt;platform</li>
+    <li>platform-&gt;platform orbit</li>
+    <li>platform-&gt;pusat orbit</li>
+    <li>platform(p=0.5)-&gt;gerbang langit</li>
+    <li>platform(p=0.5)-&gt;spacedock</li>
+    <li>platform(p=0.5)-&gt;gerbang</li>
+    <li>greekLetter-&gt;alfa</li>
+    <li>greekLetter-&gt;beta</li>
+    <li>greekLetter-&gt;teta</li>
+    <li>greekLetter-&gt;delta</li>
+    <li>greekLetter-&gt;Zeta</li>
+    <li>greekLetter-&gt;sigma</li>
+    <li>greekLetter-&gt;akhir</li>
+    <li>PlaceOutlander(p=3)-&gt;[SylE][place_end]</li>
+    <li>PlaceOutlander-&gt;[SylE][SylE][place_end]</li>
+  </OpportunitySite_AbandonedPlatform.questNameRules.rulesStrings>
+  <OpportunitySite_AbandonedPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>Anda telah menemukan</OpportunitySite_AbandonedPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+  <OpportunitySite_AbandonedPlatform.LetterLabelQuestExpired.slateRef>Quest kedaluwarsa: [resolvedQuestName]</OpportunitySite_AbandonedPlatform.LetterLabelQuestExpired.slateRef>
+  <OpportunitySite_AbandonedPlatform.LetterTextQuestExpired.slateRef>Komunikasi yang disadap menunjukkan bahwa platform tersebut telah diklaim oleh orang lain. Pencarian [resolvedQuestName] telah kedaluwarsa.</OpportunitySite_AbandonedPlatform.LetterTextQuestExpired.slateRef>
+  <OpportunitySite_Asteroid.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[discoveryMethod] lokasi asteroid yang mengorbit planet ini. Ini mengandung sejumlah besar [resource], dan mungkin juga sumber daya lainnya. \n\nPenambang orbital mengarahkan asteroid ke orbit sehingga mereka dapat ditambang dan bijihnya dijual ke pedagang orbital. Anda tidak mendeteksi tanda-tanda kehidupan apa pun dari asteroid ini.\n\nAnda dapat mencapai asteroid dengan transport pod, pesawat ulang-alik, atau gravship. Lengkapi kolonis Anda dengan pakaian orbital yang memadai sebelum berangkat.</li>
+  </OpportunitySite_Asteroid.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->Asteroid [resource]</li>
+  -->
+  <OpportunitySite_Asteroid.questNameRules.rulesStrings>
+    <li>questName-&gt;Asteroid [resource]</li>
+  </OpportunitySite_Asteroid.questNameRules.rulesStrings>
+  <OpportunitySite_Asteroid.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>Anda telah menemukan</OpportunitySite_Asteroid.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+  <OpportunitySite_MechanoidPlatform.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[discoveryMethod] lokasi platform orbital. Anda mendeteksi aktivitas mekanoid tingkat tinggi.\n\nAnda dapat mengais barang berharga dari platform.\n\nAnda dapat melakukan perjalanan ke lokasi orbit menggunakan kapal gravitasi, angkutan, atau pod transportasi.</li>
+  </OpportunitySite_MechanoidPlatform.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->[platAdj] [platform] [designation]</li>
+    <li>questName->[platAdj] [platform]</li>
+    <li>platAdj(p=3)->mekanis</li>
+    <li>platAdj(p=3)->[mechanoid]</li>
+    <li>platAdj->asal</li>
+    <li>platAdj->sintesis</li>
+    <li>platAdj->perakitan</li>
+    <li>platAdj->pembentukan</li>
+    <li>platform->platform</li>
+    <li>platform->stasiun</li>
+    <li>platform->pusat</li>
+    <li>designation->[RomanNumeral]</li>
+    <li>designation->[Letter]-[RomanNumeral]</li>
+    <li>mechanoid->sabit</li>
+    <li>mechanoid->lancer</li>
+    <li>mechanoid->lipan</li>
+    <li>mechanoid->cyclop</li>
+  -->
+  <OpportunitySite_MechanoidPlatform.questNameRules.rulesStrings>
+    <li>questName-&gt;[platAdj] [platform] [designation]</li>
+    <li>questName-&gt;[platAdj] [platform]</li>
+    <li>platAdj(p=3)-&gt;mekanis</li>
+    <li>platAdj(p=3)-&gt;[mechanoid]</li>
+    <li>platAdj-&gt;asal</li>
+    <li>platAdj-&gt;sintesis</li>
+    <li>platAdj-&gt;perakitan</li>
+    <li>platAdj-&gt;pembentukan</li>
+    <li>platform-&gt;platform</li>
+    <li>platform-&gt;stasiun</li>
+    <li>platform-&gt;pusat</li>
+    <li>designation-&gt;[RomanNumeral]</li>
+    <li>designation-&gt;[Letter]-[RomanNumeral]</li>
+    <li>mechanoid-&gt;sabit</li>
+    <li>mechanoid-&gt;lancer</li>
+    <li>mechanoid-&gt;lipan</li>
+    <li>mechanoid-&gt;cyclops</li>
+  </OpportunitySite_MechanoidPlatform.questNameRules.rulesStrings>
+  <OpportunitySite_MechanoidPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>Anda telah menemukan</OpportunitySite_MechanoidPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+  <OpportunitySite_MechanoidPlatform.LetterLabelQuestExpired.slateRef>Quest kedaluwarsa: [resolvedQuestName]</OpportunitySite_MechanoidPlatform.LetterLabelQuestExpired.slateRef>
+  <OpportunitySite_MechanoidPlatform.LetterTextQuestExpired.slateRef>Komunikasi yang disadap menunjukkan bahwa platform tersebut telah diklaim oleh orang lain. Pencarian [resolvedQuestName] telah kedaluwarsa.</OpportunitySite_MechanoidPlatform.LetterTextQuestExpired.slateRef>
+  <OpportunitySite_OrbitalItemStash.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[discoveryMethod] adalah asteroid tidak biasa yang mengorbit planet ini. Asteroid tersebut memiliki inti berongga yang berisi beberapa struktur.\n\nAnda dapat menerobos masuk untuk mendapatkan jarahan di dalamnya.\n\nBerhati-hatilah - bangunan tersebut mungkin berisi sistem pertahanan.</li>
+  </OpportunitySite_OrbitalItemStash.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->[adjective] [orbital] [stash_noun]</li>
+    <li>questName->[orbital] [stash_noun]</li>
+    <li>adjective->Tersembunyi</li>
+    <li>adjective->Rahasia</li>
+    <li>orbital->orbital</li>
+    <li>orbital->Asteroid</li>
+    <li>stash_noun->Menyimpan</li>
+    <li>stash_noun->Cache</li>
+  -->
+  <OpportunitySite_OrbitalItemStash.questNameRules.rulesStrings>
+    <li>questName-&gt;[adjective] [orbital] [stash_noun]</li>
+    <li>questName-&gt;[orbital] [stash_noun]</li>
+    <li>adjective-&gt;Tersembunyi</li>
+    <li>adjective-&gt;Rahasia</li>
+    <li>orbital-&gt;orbital</li>
+    <li>orbital-&gt;Asteroid</li>
+    <li>stash_noun-&gt;Menyimpan</li>
+    <li>stash_noun-&gt;Cache</li>
+  </OpportunitySite_OrbitalItemStash.questNameRules.rulesStrings>
+  <OpportunitySite_OrbitalItemStash.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>Anda telah menemukan</OpportunitySite_OrbitalItemStash.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+  <OpportunitySite_OrbitalWreck.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[discoveryMethod] koordinat puing-puing besar di orbit. Ini bisa berisi sumber daya yang berharga. Bidang puing-puing orbital sering kali ditempati oleh pemulung yang bermusuhan.\n\nAnda dapat melakukan perjalanan ke lokasi orbit menggunakan gravship, pesawat ulang-alik, atau transport pod.</li>
+  </OpportunitySite_OrbitalWreck.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName(p=2)->reruntuhan [platAdj] [platform]</li>
+    <li>questName->[platAdj] [wreckage]</li>
+    <li>questName->[PlaceOutlander] [wreckage]</li>
+    <li>questName->[ruined] [platAdj] [platform]</li>
+    <li>platAdj->cahaya bintang</li>
+    <li>platAdj->nebula</li>
+    <li>platAdj->horison</li>
+    <li>platAdj->gerhana</li>
+    <li>platAdj->puncak</li>
+    <li>platAdj->aurora</li>
+    <li>platAdj->korona</li>
+    <li>platAdj->baru</li>
+    <li>platAdj->keabadian</li>
+    <li>platAdj->penghiburan</li>
+    <li>platAdj->cahaya</li>
+    <li>platAdj->ion</li>
+    <li>platAdj->astralis</li>
+    <li>platAdj->apollo</li>
+    <li>platAdj->are</li>
+    <li>platAdj->neraka</li>
+    <li>platAdj->ajax</li>
+    <li>platAdj->eos</li>
+    <li>platAdj->eros</li>
+    <li>platAdj->krono</li>
+    <li>platAdj->zephyrus</li>
+    <li>platAdj->argumen</li>
+    <li>platAdj->orion</li>
+    <li>platAdj->Hermes</li>
+    <li>platAdj->atlas</li>
+    <li>platAdj->helios</li>
+    <li>platAdj->hephaestus</li>
+    <li>platAdj->talos</li>
+    <li>platAdj->pelopor</li>
+    <li>platAdj->perlindungan</li>
+    <li>platAdj->tenang</li>
+    <li>platAdj->skyforge</li>
+    <li>platAdj->titan</li>
+    <li>wreckage(p=2)->reruntuhan</li>
+    <li>wreckage(p=2)->kecelakaan</li>
+    <li>wreckage->reruntuhan orbit</li>
+    <li>wreckage->bidang puing</li>
+    <li>platform(p=2)->stasiun</li>
+    <li>platform->platform</li>
+    <li>platform(p=0.5)->gerbang langit</li>
+    <li>platform(p=0.5)->spacedock</li>
+    <li>platform(p=0.5)->gerbang</li>
+    <li>ruined->hancur</li>
+    <li>ruined->hancur</li>
+    <li>ruined->bergegas</li>
+    <li>ruined->hilang</li>
+    <li>ruined->hancur</li>
+    <li>PlaceOutlander(p=3)->[SylE][place_end]</li>
+    <li>PlaceOutlander->[SylE][SylE][place_end]</li>
+  -->
+  <OpportunitySite_OrbitalWreck.questNameRules.rulesStrings>
+    <li>questName(p=2)-&gt;reruntuhan [platAdj] [platform]</li>
+    <li>questName-&gt;[platAdj] [wreckage]</li>
+    <li>questName-&gt;[PlaceOutlander] [wreckage]</li>
+    <li>questName-&gt;[ruined] [platAdj] [platform]</li>
+    <li>platAdj-&gt;cahaya bintang</li>
+    <li>platAdj-&gt;nebula</li>
+    <li>platAdj-&gt;horison</li>
+    <li>platAdj-&gt;gerhana</li>
+    <li>platAdj-&gt;puncak</li>
+    <li>platAdj-&gt;aurora</li>
+    <li>platAdj-&gt;korona</li>
+    <li>platAdj-&gt;baru</li>
+    <li>platAdj-&gt;keabadian</li>
+    <li>platAdj-&gt;penghiburan</li>
+    <li>platAdj-&gt;cahaya</li>
+    <li>platAdj-&gt;ion</li>
+    <li>platAdj-&gt;astralis</li>
+    <li>platAdj-&gt;apollo</li>
+    <li>platAdj-&gt;are</li>
+    <li>platAdj-&gt;neraka</li>
+    <li>platAdj-&gt;ajax</li>
+    <li>platAdj-&gt;eos</li>
+    <li>platAdj-&gt;eros</li>
+    <li>platAdj-&gt;krono</li>
+    <li>platAdj-&gt;zephyrus</li>
+    <li>platAdj-&gt;argumen</li>
+    <li>platAdj-&gt;orion</li>
+    <li>platAdj-&gt;Hermes</li>
+    <li>platAdj-&gt;atlas</li>
+    <li>platAdj-&gt;helios</li>
+    <li>platAdj-&gt;hephaestus</li>
+    <li>platAdj-&gt;talos</li>
+    <li>platAdj-&gt;pelopor</li>
+    <li>platAdj-&gt;perlindungan</li>
+    <li>platAdj-&gt;tenang</li>
+    <li>platAdj-&gt;skyforge</li>
+    <li>platAdj-&gt;titan</li>
+    <li>wreckage(p=2)-&gt;reruntuhan</li>
+    <li>wreckage(p=2)-&gt;kecelakaan</li>
+    <li>wreckage-&gt;reruntuhan orbit</li>
+    <li>wreckage-&gt;bidang puing</li>
+    <li>platform(p=2)-&gt;stasiun</li>
+    <li>platform-&gt;platform</li>
+    <li>platform(p=0.5)-&gt;gerbang langit</li>
+    <li>platform(p=0.5)-&gt;spacedock</li>
+    <li>platform(p=0.5)-&gt;gerbang</li>
+    <li>ruined-&gt;hancur</li>
+    <li>ruined-&gt;hancur</li>
+    <li>ruined-&gt;bergegas</li>
+    <li>ruined-&gt;hilang</li>
+    <li>ruined-&gt;hancur</li>
+    <li>PlaceOutlander(p=3)-&gt;[SylE][place_end]</li>
+    <li>PlaceOutlander-&gt;[SylE][SylE][place_end]</li>
+  </OpportunitySite_OrbitalWreck.questNameRules.rulesStrings>
+  <OpportunitySite_OrbitalWreck.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>Anda telah menemukan</OpportunitySite_OrbitalWreck.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+  <OpportunitySite_OrbitalWreck.LetterLabelQuestExpired.slateRef>Quest kedaluwarsa: [resolvedQuestName]</OpportunitySite_OrbitalWreck.LetterLabelQuestExpired.slateRef>
+  <OpportunitySite_OrbitalWreck.LetterTextQuestExpired.slateRef>Komunikasi yang disadap menunjukkan bahwa bangkai kapal orbital tersebut telah diklaim oleh orang lain. Pencarian [resolvedQuestName] telah kedaluwarsa.</OpportunitySite_OrbitalWreck.LetterTextQuestExpired.slateRef>
+  <OpportunitySite_Satellite.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[discoveryMethod] lokasi satelit orbit. Satelit-satelit ini tidak berawak dan seringkali tidak mampu mendukung kehidupan. Satelit melayani berbagai tujuan, mulai dari pengumpulan tenaga hingga platform senjata.\n\nAnda dapat memperoleh teknologi berharga dari satelit namun berhati-hatilah, satelit dijaga ketat oleh sistem keamanan kuno.\n\nAnda dapat melakukan perjalanan ke lokasi orbit menggunakan kapal gravitasi, pesawat ulang-alik, atau pod transportasi.</li>
+  </OpportunitySite_Satellite.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->[PlaceOutlander] [platform]</li>
+    <li>questName->[platAdj] [platform]</li>
+    <li>platAdj(p=4)->orbital</li>
+    <li>platAdj->pengamatan</li>
+    <li>platAdj->jaringan</li>
+    <li>platAdj->imperial</li>
+    <li>platAdj->tenaga surya</li>
+    <li>platAdj->cahaya bintang</li>
+    <li>platAdj->nebula</li>
+    <li>platAdj->horison</li>
+    <li>platAdj->gerhana</li>
+    <li>platAdj->puncak</li>
+    <li>platAdj->aurora</li>
+    <li>platAdj->korona</li>
+    <li>platAdj->baru</li>
+    <li>platAdj->keabadian</li>
+    <li>platAdj->penghiburan</li>
+    <li>platAdj->cahaya</li>
+    <li>platAdj->ion</li>
+    <li>platAdj->astralis</li>
+    <li>platAdj->gema</li>
+    <li>platform(p=4)->satelit</li>
+    <li>platform->menyampaikan</li>
+    <li>platform->cincin</li>
+    <li>platform->satlink</li>
+    <li>platform->penjaga</li>
+    <li>platform->utama</li>
+    <li>platform->suar</li>
+    <li>platform->pembom</li>
+    <li>PlaceOutlander(p=3)->[SylE][place_end]</li>
+    <li>PlaceOutlander->[SylE][SylE][place_end]</li>
+  -->
+  <OpportunitySite_Satellite.questNameRules.rulesStrings>
+    <li>questName-&gt;[PlaceOutlander] [platform]</li>
+    <li>questName-&gt;[platAdj] [platform]</li>
+    <li>platAdj(p=4)-&gt;orbital</li>
+    <li>platAdj-&gt;pengamatan</li>
+    <li>platAdj-&gt;jaringan</li>
+    <li>platAdj-&gt;imperial</li>
+    <li>platAdj-&gt;tenaga surya</li>
+    <li>platAdj-&gt;cahaya bintang</li>
+    <li>platAdj-&gt;nebula</li>
+    <li>platAdj-&gt;horison</li>
+    <li>platAdj-&gt;gerhana</li>
+    <li>platAdj-&gt;puncak</li>
+    <li>platAdj-&gt;aurora</li>
+    <li>platAdj-&gt;korona</li>
+    <li>platAdj-&gt;baru</li>
+    <li>platAdj-&gt;keabadian</li>
+    <li>platAdj-&gt;penghiburan</li>
+    <li>platAdj-&gt;cahaya</li>
+    <li>platAdj-&gt;ion</li>
+    <li>platAdj-&gt;astralis</li>
+    <li>platAdj-&gt;gema</li>
+    <li>platform(p=4)-&gt;satelit</li>
+    <li>platform-&gt;menyampaikan</li>
+    <li>platform-&gt;cincin</li>
+    <li>platform-&gt;satlink</li>
+    <li>platform-&gt;penjaga</li>
+    <li>platform-&gt;utama</li>
+    <li>platform-&gt;suar</li>
+    <li>platform-&gt;pembom</li>
+    <li>PlaceOutlander(p=3)-&gt;[SylE][place_end]</li>
+    <li>PlaceOutlander-&gt;[SylE][SylE][place_end]</li>
+  </OpportunitySite_Satellite.questNameRules.rulesStrings>
+  <OpportunitySite_Satellite.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>Anda telah menemukan</OpportunitySite_Satellite.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+  <OpportunitySite_Satellite.LetterLabelQuestExpired.slateRef>Quest kedaluwarsa: [resolvedQuestName]</OpportunitySite_Satellite.LetterLabelQuestExpired.slateRef>
+  <OpportunitySite_Satellite.LetterTextQuestExpired.slateRef>Pembacaan pemindai menunjukkan bahwa satelit telah meluncur ke orbit yang lebih tinggi dan tidak terjangkau. Pencarian [resolvedQuestName] telah kedaluwarsa.</OpportunitySite_Satellite.LetterTextQuestExpired.slateRef>
+</LanguageData>

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Gravship range offset -->
+  <StatsReport_GravshipRangeOffset>Rentang gravitasi diimbangi</StatsReport_GravshipRangeOffset>
+  <!-- EN: How much further this building lets a gravship travel on the world map. -->
+  <StatsReport_GravshipRangeOffset_Desc>Seberapa jauh bangunan ini memungkinkan sebuah kapal gravitasi melakukan perjalanan di peta dunia.</StatsReport_GravshipRangeOffset_Desc>
+  <!-- EN: Fuel savings -->
+  <StatsReport_GravshipFuelSavings>Penghematan bahan bakar</StatsReport_GravshipFuelSavings>
+  <!-- EN: How much this building reduces fuel needed for gravship travel. -->
+  <StatsReport_GravshipFuelSavings_Desc>Seberapa besar bangunan ini mengurangi kebutuhan bahan bakar untuk perjalanan gravitasi.</StatsReport_GravshipFuelSavings_Desc>
+  <!-- EN: Fuel consumption -->
+  <StatsReport_GravEngineFuelConsumption>Konsumsi bahan bakar</StatsReport_GravEngineFuelConsumption>
+  <!-- EN: A multiplier on how much fuel is needed during gravship travel. -->
+  <StatsReport_GravEngineFuelConsumption_Desc>Pengganda berapa banyak bahan bakar yang dibutuhkan selama perjalanan gravitasi.</StatsReport_GravEngineFuelConsumption_Desc>
+  <!-- EN: Traits -->
+  <Stat_ThingUniqueWeaponTrait_Label>Sifat-sifat</Stat_ThingUniqueWeaponTrait_Label>
+  <!-- EN: This weapon's individual traits. -->
+  <Stat_ThingUniqueWeaponTrait_Desc>Ciri-ciri individual senjata ini.</Stat_ThingUniqueWeaponTrait_Desc>
+  <!-- EN: Weapon traits -->
+  <StatsReport_WeaponTraits>Ciri-ciri senjata</StatsReport_WeaponTraits>
+  <!-- EN: Burst shot count multiplier -->
+  <StatsReport_BurstShotCountMultiplier>Pengganda jumlah tembakan beruntun</StatsReport_BurstShotCountMultiplier>
+  <!-- EN: Fire rate multiplier -->
+  <StatsReport_BurstShotSpeedMultiplier>Pengganda laju kebakaran</StatsReport_BurstShotSpeedMultiplier>
+  <!-- EN: Stopping power offset -->
+  <StatsReport_AdditionalStoppingPower>Menghentikan offset daya</StatsReport_AdditionalStoppingPower>
+  <!-- EN: Airtight -->
+  <Stat_Airtight>Kedap udara</Stat_Airtight>
+  <!-- EN: Airtight walls prevent a room from depressurizing in the vacuum of space. -->
+  <Stat_Airtight_Desc>Dinding kedap udara mencegah ruangan mengalami penurunan tekanan dalam ruang hampa.</Stat_Airtight_Desc>
+  <!-- EN: Contained apparel beauty -->
+  <ContainedApparelBeauty>Berisi keindahan pakaian</ContainedApparelBeauty>
+  <!-- EN: Sentience catalyst installed. -->
+  <StatsReport_SentienceCatalystInstalled>Katalis perasaan terpasang.</StatsReport_SentienceCatalystInstalled>
+</LanguageData>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Minimum title ({FACTION_name}) -->
+  <Stat_Thing_MinimumRoyalTitle_Name>Gelar minimum ({FACTION_name})</Stat_Thing_MinimumRoyalTitle_Name>
+  <!-- EN: {FACTION_name} has laws which limit the use of this implant to those with specific titles. Simply having the implant installed is undetectable, but if you use it, there is a chance they will detect the psychic emissions. This will cause diplomatic consequences. -->
+  <Stat_Thing_MinimumRoyalTitle_Desc>{FACTION_name} memiliki hukum yang membatasi penggunaan implan ini hanya bagi mereka yang memiliki gelar tertentu. Sekadar memasang implan tidak terdeteksi, tetapi jika Anda menggunakannya, ada kemungkinan mereka mendeteksi pancaran psikisnya. Ini akan menimbulkan konsekuensi diplomatik.</Stat_Thing_MinimumRoyalTitle_Desc>
+  <!-- EN: {FACTION_name} has laws which limit the use of this weapon to those with specific titles. Each time you attack with the weapon, there is a chance they will detect the psychic emissions. This will cause diplomatic consequences. -->
+  <Stat_Thing_Weapon_MinimumRoyalTitle_Desc>{FACTION_name} memiliki hukum yang membatasi penggunaan senjata ini hanya bagi mereka yang memiliki gelar tertentu. Setiap kali Anda menyerang dengan senjata itu, ada kemungkinan mereka mendeteksi pancaran psikisnya. Ini akan menimbulkan konsekuensi diplomatik.</Stat_Thing_Weapon_MinimumRoyalTitle_Desc>
+  <!-- EN: Each upgrade level of this implant requires a specific title in {FACTION_name} to be used legally. -->
+  <Stat_Thing_MinimumRoyalTitle_Level_Desc>Setiap level peningkatan implan ini mensyaratkan gelar tertentu di {FACTION_name} agar dapat digunakan secara sah.</Stat_Thing_MinimumRoyalTitle_Level_Desc>
+  <!-- EN: Max satisfied title -->
+  <Stat_Thing_Apparel_MaxSatisfiedTitle>Gelar tertinggi yang terpenuhi</Stat_Thing_Apparel_MaxSatisfiedTitle>
+  <!-- EN: Highest royal title whose apparel requirements are satisfied by this. -->
+  <Stat_Thing_Apparel_MaxSatisfiedTitle_Desc>Gelar kerajaan tertinggi yang syarat pakaiannya dipenuhi oleh ini.</Stat_Thing_Apparel_MaxSatisfiedTitle_Desc>
+  <!-- EN: Max satisfied title -->
+  <Stat_Thing_Ingestible_MaxSatisfiedTitle>Gelar tertinggi yang terpenuhi</Stat_Thing_Ingestible_MaxSatisfiedTitle>
+  <!-- EN: The highest royal title whose food requirements are satisfied by this. -->
+  <Stat_Thing_Ingestible_MaxSatisfiedTitle_Desc>Gelar kerajaan tertinggi yang syarat makanannya dipenuhi oleh ini.</Stat_Thing_Ingestible_MaxSatisfiedTitle_Desc>
+  <!-- EN: Traits -->
+  <Stat_Thing_PersonaWeaponTrait_Label>Ciri</Stat_Thing_PersonaWeaponTrait_Label>
+  <!-- EN: This weapon's individual traits. -->
+  <Stat_Thing_PersonaWeaponTrait_Desc>Ciri khusus senjata ini.</Stat_Thing_PersonaWeaponTrait_Desc>
+  <!-- EN: Multiplier for pain -->
+  <StatsReport_Pain>Pengali rasa sakit</StatsReport_Pain>
+</LanguageData>

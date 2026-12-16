@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Arrow.deathMessage>{0} telah terpanah sampai mati.</Arrow.deathMessage>
+  <Arrow.label>panah</Arrow.label>
+  <ArrowHighVelocity.deathMessage>{0} telah terpanah sampai mati.</ArrowHighVelocity.deathMessage>
+  <ArrowHighVelocity.label>panah</ArrowHighVelocity.label>
+  <Bullet.deathMessage>{0} telah tertembak sampai mati.</Bullet.deathMessage>
+  <Bullet.label>peluru</Bullet.label>
+  <Burn.deathMessage>{0} telah terbakar sampai mati.</Burn.deathMessage>
+  <Burn.label>membara</Burn.label>
+  <EMP.deathMessage>{0} telah terkena radiasi EMP sampai mati.</EMP.deathMessage>
+  <EMP.label>EMP</EMP.label>
+  <ExecutionCut.deathMessage>{0} telah dieksekusi.</ExecutionCut.deathMessage>
+  <ExecutionCut.label>eksekusi potong</ExecutionCut.label>
+  <Flame.deathMessage>{0} telah terbakar sampai mati.</Flame.deathMessage>
+  <Flame.label>api</Flame.label>
+  <Frostbite.deathMessage>{0} telah mati karena kedinginan.</Frostbite.deathMessage>
+  <Frostbite.label>radang dingin</Frostbite.label>
+  <RangedStab.deathMessage>{0} telah ditusuk sampai mati.</RangedStab.deathMessage>
+  <RangedStab.label>tusukan</RangedStab.label>
+  <Stun.deathMessage>{0} telah tersetrum sampai mati.</Stun.deathMessage>
+  <Stun.label>setrum</Stun.label>
+  <SurgicalCut.deathMessage>{0} telah meninggal saat operasi</SurgicalCut.deathMessage>
+  <SurgicalCut.label>operasi </SurgicalCut.label>
+  <TornadoScratch.deathMessage>{0} telah terbunuh karena angin topan.</TornadoScratch.deathMessage>
+  <TornadoScratch.label>goresan</TornadoScratch.label>
+  <Cut.deathMessage>{0} telah terbelah sampai mati.</Cut.deathMessage>
+  <Cut.label>belah</Cut.label>
+  <Crush.deathMessage>{0} telah hancur sampai mati.</Crush.deathMessage>
+  <Crush.label>hancur</Crush.label>
+  <Blunt.deathMessage>{0} telah dipukuli sampai mati.</Blunt.deathMessage>
+  <Blunt.label>lebam</Blunt.label>
+  <Poke.deathMessage>{0} telah terkalahkan sampai mati.</Poke.deathMessage>
+  <Poke.label>lebam</Poke.label>
+  <Demolish.deathMessage>{0} telah dirempak sampai mati.</Demolish.deathMessage>
+  <Demolish.label>tumpul</Demolish.label>
+  <Stab.deathMessage>{0} telah tertusuk sampai mati.</Stab.deathMessage>
+  <Stab.label>tusuk</Stab.label>
+  <Scratch.deathMessage>{0} telah terobek sampai mati.</Scratch.deathMessage>
+  <Scratch.label>gores</Scratch.label>
+  <ScratchToxic.deathMessage>{0} telah diricuhkan sampai mati.</ScratchToxic.deathMessage>
+  <ScratchToxic.label>garukan beracun</ScratchToxic.label>
+  <Bite.deathMessage>{0} telah tergigit sampai mati.</Bite.deathMessage>
+  <Bite.label>gigitan</Bite.label>
+  <ToxicBite.deathMessage>{0} telah tergigit smapai mati.</ToxicBite.deathMessage>
+  <ToxicBite.label>gigitan beracun</ToxicBite.label>
+  <Deterioration.label>kerusakan</Deterioration.label>
+  <Mining.label>penambangan</Mining.label>
+  <Rotting.label>pembusukan</Rotting.label>
+  <Extinguish.label>pemadaman</Extinguish.label>
+  <Bomb.deathMessage>{0} telah mati akibat ledakan.</Bomb.deathMessage>
+  <Bomb.label>bom</Bomb.label>
+  <BombSuper.deathMessage>{0} telah mati di dalam ledakan.</BombSuper.deathMessage>
+  <BombSuper.label>bom</BombSuper.label>
+  <Smoke.label>asap</Smoke.label>
+  <Thump.deathMessage>{0} telah ditembak sampai mati.</Thump.deathMessage>
+  <Thump.label>ledakan</Thump.label>
+  <Vaporize.deathMessage>{0} telah diaporakan oleh panas ekstrem.</Vaporize.deathMessage>
+  <Vaporize.label>aporasi</Vaporize.label>
+  <AcidBurn.deathMessage>{0} telah terbakar sampai mati.</AcidBurn.deathMessage>
+  <AcidBurn.label>luka asam</AcidBurn.label>
+  <Decayed.deathMessage>{0} mati karena gangguan metabolik yang disebabkan oleh kerusakan organ.</Decayed.deathMessage>
+  <Decayed.label>organ busuk</Decayed.label>
+  <Beam.deathMessage>{0} telah dimusnahkan oleh sinar.</Beam.deathMessage>
+  <Beam.label>sinar</Beam.label>
+  <Nerve.deathMessage>{0} telah terbunuh oleh kejut saraf.</Nerve.deathMessage>
+  <Nerve.label>saraf</Nerve.label>
+  <NerveStun.label>stun saraf</NerveStun.label>
+  <Deterioration.deathMessage>{0} telah terbunuh.</Deterioration.deathMessage>
+  <Mining.deathMessage>{0} telah terbunuh.</Mining.deathMessage>
+  <Rotting.deathMessage>{0} telah terbunuh.</Rotting.deathMessage>
+  <Extinguish.deathMessage>{0} telah terbunuh.</Extinguish.deathMessage>
+  <Smoke.deathMessage>{0} telah mati.</Smoke.deathMessage>
+  <NerveStun.deathMessage>{0} telah terbunuh.</NerveStun.deathMessage>
+</LanguageData>

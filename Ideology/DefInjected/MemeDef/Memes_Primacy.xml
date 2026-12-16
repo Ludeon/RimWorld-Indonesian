@@ -1,0 +1,173 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: human primacy -->
+  <HumanPrimacy.label>keunggulan manusia</HumanPrimacy.label>
+  <!-- EN: Humans are the moral center of the universe. -->
+  <HumanPrimacy.description>Manusia adalah pusat moral alam semesta.</HumanPrimacy.description>
+  <!-- EN:
+    <li>creation(tag=meme_HumanPrimacy)        -&gt;[deity0_name] created all of nature, and gave it to man as a gift, to serve man and his purposes forever.</li>
+    <li>episode(uses=1,tag=meme_HumanPrimacy)  -&gt;The people fought with the beasts of the forest, and [deity0_name] saw their struggle, and gave them weapons to control nature.</li>
+    <li>intro(tag=meme_HumanPrimacy)           -&gt;The first crashlanded settlers of the [place_summary] [place_name] were beset by manhunting [Animal]s. [deity0_name] intervened, slaying the beasts and making clear [deity0_possessive] preference for the human race.</li>
+    <li>conflict(tag=meme_HumanPrimacy)        -&gt;An anti-human [foeLeader] made an edict giving some equal rights to both animals and humans. [deity0_name] wept as the [memberNamePlural] were forced to give their rights to [Animal]s and [Animal]s.</li>
+    <li>founderJoin(tag=meme_HumanPrimacy)     -&gt;A [place_job] named [founderName] founded the now-famous xeno-zoo on [place_name]. [founder_pronoun] used animal slaughter performances to teach visitors about [deity0_name]'s desire for humanity to rule nature.</li>
+    <li>victory(tag=meme_HumanPrimacy)         -&gt;Because of [founderName]'s actions, the [foeLeader]'s [foeSoldiers] saw [deity0_name]'s truth. They celebrated their shared humanity with the [memberNamePlural] and banished the [foeLeader] to live in the wilderness like an animal.</li>
+    <li>setup(tag=meme_HumanPrimacy)           -&gt;[founderName] built a colony on a green world, spreading the dominion of humanity over every field and forest.</li>
+    <li>story(uses=1,tag=meme_HumanPrimacy)    -&gt;Once, [founderName] saw a dog growl at a boy. [founder_pronoun] ordered the dog killed on the spot.</li>
+    <li>lessonIntro(tag=meme_HumanPrimacy)         -&gt;I visited a well-run farm full of healthy animals and thriving crops. Beside it was a forest in its natural state, gnarled and vicious. It was obvious that</li>
+    <li>lesson(tag=meme_HumanPrimacy)              -&gt;human beings alone are what give meaning to the universe</li>
+    <li>lesson(tag=meme_HumanPrimacy)              -&gt;nature is an endless frenzy of immoral destruction, and humans are the solution</li>
+    <li>lessonReinforcement(tag=meme_HumanPrimacy) -&gt;If the contest is survival of the fittest, then we have clearly won.</li>
+    <li>archistBasis(tag=meme_HumanPrimacy)    -&gt;Archotechs are machines of vast will and power, but only humanity could create them.</li>
+    <li>archistFact(tag=meme_HumanPrimacy)     -&gt;Humans are the device-makers, and the archotechs are their devices.</li>
+    <li>archistProphecy(tag=meme_HumanPrimacy) -&gt;[inTheEnd], by observing humanity, the archotechs will finally understand their purpose, and lift confident humanity up to rule them.</li>
+    <li>animistFact(tag=meme_HumanPrimacy)     -&gt;Nature's animals are the spirits of slaves, and demand to be taken into service.</li>
+  -->
+  <HumanPrimacy.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_HumanPrimacy)        -&gt;[deity0_name] menciptakan seluruh alam, dan memberikannya kepada manusia sebagai hadiah, agar melayani manusia dan tujuannya selamanya.</li>
+    <li>episode(uses=1,tag=meme_HumanPrimacy)  -&gt;Rakyat bertarung dengan binatang hutan, dan [deity0_name] melihat perjuangan mereka, dan memberi mereka senjata untuk mengendalikan alam.</li>
+    <li>intro(tag=meme_HumanPrimacy)           -&gt;Para pemukim yang terhempas pertama di [place_summary] [place_name] diserang [Animal] yang memburu manusia. [deity0_name] campur tangan, membunuh binatang-binatang itu dan menegaskan dengan jelas preferensi [deity0_possessive] terhadap ras manusia.</li>
+    <li>conflict(tag=meme_HumanPrimacy)        -&gt;Seorang [foeLeader] anti-manusia membuat maklumat memberi hak setara kepada hewan dan manusia. [deity0_name] menangis saat [memberNamePlural] dipaksa menyerahkan hak mereka kepada [Animal] dan [Animal].</li>
+    <li>founderJoin(tag=meme_HumanPrimacy)     -&gt;Seorang [place_job] bernama [founderName] mendirikan xeno-zoo yang kini terkenal di [place_name]. [founder_pronoun] menggunakan pertunjukan pembantaian hewan untuk mengajari pengunjung tentang keinginan [deity0_name] agar manusia memerintah alam.</li>
+    <li>victory(tag=meme_HumanPrimacy)         -&gt;Karena tindakan [founderName], [foeSoldiers] milik [foeLeader] melihat kebenaran [deity0_name]. Mereka merayakan kemanusiaan bersama dengan [memberNamePlural] dan mengasingkan [foeLeader] untuk hidup di alam liar seperti hewan.</li>
+    <li>setup(tag=meme_HumanPrimacy)           -&gt;[founderName] membangun koloni di dunia hijau, menyebarkan dominasi umat manusia ke setiap ladang dan hutan.</li>
+    <li>story(uses=1,tag=meme_HumanPrimacy)    -&gt;Suatu kali, [founderName] melihat seekor anjing menggeram kepada seorang anak laki-laki. [founder_pronoun] memerintahkan anjing itu dibunuh di tempat.</li>
+    <li>lessonIntro(tag=meme_HumanPrimacy)         -&gt;Aku mengunjungi peternakan tertata rapi penuh hewan sehat dan tanaman subur. Di sebelahnya adalah hutan dalam keadaan alaminya, bengkok dan ganas. Jelaslah bahwa</li>
+    <li>lesson(tag=meme_HumanPrimacy)              -&gt;manusia sendirilah yang memberi makna pada alam semesta</li>
+    <li>lesson(tag=meme_HumanPrimacy)              -&gt;alam adalah kegilaan kehancuran tanpa moral yang tak berkesudahan, dan manusia adalah solusinya</li>
+    <li>lessonReinforcement(tag=meme_HumanPrimacy) -&gt;Bila kontesnya adalah seleksi alam yang terkuat, maka kita jelas telah menang.</li>
+    <li>archistBasis(tag=meme_HumanPrimacy)    -&gt;Para archotech adalah mesin dengan kehendak dan kekuatan besar, tetapi hanya umat manusia yang dapat menciptakannya.</li>
+    <li>archistFact(tag=meme_HumanPrimacy)     -&gt;Manusia adalah pembuat perangkat, dan para archotech adalah perangkat mereka.</li>
+    <li>archistProphecy(tag=meme_HumanPrimacy) -&gt;[inTheEnd], dengan mengamati umat manusia, para archotech akhirnya akan memahami tujuan mereka, dan mengangkat umat manusia yang percaya diri untuk memerintah mereka.</li>
+    <li>animistFact(tag=meme_HumanPrimacy)     -&gt;Hewan-hewan alam adalah roh para budak, dan menuntut untuk dibawa ke dalam pelayanan.</li>
+  </HumanPrimacy.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective-&gt;human</li>
+    <li>memeAdjective-&gt;mortal</li>
+    <li>memeAdjective-&gt;hominid</li>
+    <li>memeHyphenPrefix-&gt;anthro</li>
+    <li>memeConcept-&gt;mankind</li>
+    <li>memeConcept-&gt;humanity</li>
+    <li>memeLeaderNoun-&gt;human</li>
+    <li>memeLeaderNoun-&gt;hominid</li>
+    <li>memeLeaderNoun-&gt;mortal</li>
+    <li>memeLeaderNoun-&gt;person</li>
+    <li>memeLeaderNoun-&gt;sapient</li>
+  -->
+  <HumanPrimacy.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;manusia</li>
+    <li>memeAdjective-&gt;fana</li>
+    <li>memeAdjective-&gt;hominid</li>
+    <li>memeHyphenPrefix-&gt;antro</li>
+    <li>memeConcept-&gt;umat manusia</li>
+    <li>memeConcept-&gt;kemanusiaan</li>
+    <li>memeLeaderNoun-&gt;manusia</li>
+    <li>memeLeaderNoun-&gt;hominid</li>
+    <li>memeLeaderNoun-&gt;fana</li>
+    <li>memeLeaderNoun-&gt;orang</li>
+    <li>memeLeaderNoun-&gt;sapient</li>
+  </HumanPrimacy.generalRules.rulesStrings>
+  <!-- EN: humanitist -->
+  <HumanPrimacy.symbolPacks.0.adjective>humanistis</HumanPrimacy.symbolPacks.0.adjective>
+  <!-- EN: Humanitism -->
+  <HumanPrimacy.symbolPacks.0.ideoName>Humanitisme</HumanPrimacy.symbolPacks.0.ideoName>
+  <!-- EN: humanitor -->
+  <HumanPrimacy.symbolPacks.0.member>humanitor</HumanPrimacy.symbolPacks.0.member>
+  <!-- EN: humanity -->
+  <HumanPrimacy.symbolPacks.0.theme>kemanusiaan</HumanPrimacy.symbolPacks.0.theme>
+  <!-- EN: pro-man -->
+  <HumanPrimacy.symbolPacks.1.adjective>pro-manusia</HumanPrimacy.symbolPacks.1.adjective>
+  <!-- EN: Mankindism -->
+  <HumanPrimacy.symbolPacks.1.ideoName>Manusiaisme</HumanPrimacy.symbolPacks.1.ideoName>
+  <!-- EN: mankindist -->
+  <HumanPrimacy.symbolPacks.1.member>manusiaistis</HumanPrimacy.symbolPacks.1.member>
+  <!-- EN: mankind -->
+  <HumanPrimacy.symbolPacks.1.theme>umat manusia</HumanPrimacy.symbolPacks.1.theme>
+  <!-- EN: nature primacy -->
+  <NaturePrimacy.label>keunggulan alam</NaturePrimacy.label>
+  <!-- EN: Man is a stain on nature's perfection. -->
+  <NaturePrimacy.description>Manusia adalah noda pada kesempurnaan alam.</NaturePrimacy.description>
+  <!-- EN:
+    <li>creation(tag=meme_NaturePrimacy)        -&gt;[deity0_name] created nature, and placed man inside it, to act as part of [deity0_possessive] great breathing tapestry of life.</li>
+    <li>episode(uses=1,tag=meme_NaturePrimacy)  -&gt;The people fought with the beasts of the forest, and [deity0_name] saw their rapacity, and struck down those who harmed the trees and beasts.</li>
+    <li>intro(tag=meme_NaturePrimacy)           -&gt;The first settlers that arrived at the [place_summary] [place_name] paved over the natural world and killed the animals. [deity0_name] wiped them out to punish them for their disrespect towards [deity0_possessive] creations.</li>
+    <li>conflict(tag=meme_NaturePrimacy)        -&gt;A greedy [foeLeader] built a factory that spewed toxins into the environment, poisoning the plants and animals.</li>
+    <li>founderJoin(tag=meme_NaturePrimacy)     -&gt;As an infant, [founderName] was abandoned in the wilderness. [deity0_name] sent [Animal]s to raise the [founder_objective], and they did. After growing up, [founderName] worked to spread knowledge of the need to unify with nature.</li>
+    <li>victory(tag=meme_NaturePrimacy)         -&gt;[founderName] came to the [place_powerCenter], [memberNamePlural] at [founder_possessive] right, and fierce animals at [founder_possessive] left. Together, they fought and won against the [foeLeader] and [foeLeader_possessive] [foeSoldiers].</li>
+    <li>setup(tag=meme_NaturePrimacy)           -&gt;In a dark land, evil people chopped the trees and dug the ground to satisfy their greed. [founderName] began a righteous movement to smash the machines and live harmoniously under nature.</li>
+    <li>story(uses=1,tag=meme_NaturePrimacy)    -&gt;We learned that the eternal growth of humanity is a path to hell; we must live in nature instead of consuming it.</li>
+    <li>lessonIntro(tag=meme_NaturePrimacy)         -&gt;You can't have witnessed a sunrise, or looked into the eyes of a [Animal], or stood beneath a mighty [TreeType], and not realized that</li>
+    <li>lesson(tag=meme_NaturePrimacy)              -&gt;the animals and plants have owned this universe since long before us - we are just passing through</li>
+    <li>lessonReinforcement(tag=meme_NaturePrimacy) -&gt;All the animals I've spoken with seem to understand this.</li>
+    <li>archistBasis(tag=meme_NaturePrimacy)    -&gt;Archotechs rose from our machines, but they are in themselves natural entities, not one we could create.</li>
+    <li>archistFact(tag=meme_NaturePrimacy)     -&gt;Archotechs represent the universe's most recent attempt to understand itself. All of nature is part of this process of understanding.</li>
+    <li>archistProphecy(tag=meme_NaturePrimacy) -&gt;[inTheEnd], there will be a resonance between the plants, the animals, humanity and the archotechs. All people who are in tune with this natural resonance will become part of the final universal consciousness.</li>
+    <li>animistFact(tag=meme_NaturePrimacy)     -&gt;Spirits become restless when humanity attempts to change them from their true nature.</li>
+  -->
+  <NaturePrimacy.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_NaturePrimacy)        -&gt;[deity0_name] menciptakan alam, dan menempatkan manusia di dalamnya, untuk bertindak sebagai bagian dari permadani kehidupan besar yang bernapas milik [deity0_possessive].</li>
+    <li>episode(uses=1,tag=meme_NaturePrimacy)  -&gt;Rakyat bertarung dengan binatang hutan, dan [deity0_name] melihat kerakusan mereka, dan menjatuhkan mereka yang menyakiti pohon dan binatang.</li>
+    <li>intro(tag=meme_NaturePrimacy)           -&gt;Para pemukim pertama yang tiba di [place_summary] [place_name] mengaspal dunia alami dan membunuh hewan-hewan. [deity0_name] memusnahkan mereka untuk menghukum rasa tidak hormat mereka terhadap ciptaan [deity0_possessive].</li>
+    <li>conflict(tag=meme_NaturePrimacy)        -&gt;Seorang [foeLeader] rakus membangun pabrik yang menyemburkan racun ke lingkungan, meracuni tanaman dan hewan.</li>
+    <li>founderJoin(tag=meme_NaturePrimacy)     -&gt;Sebagai bayi, [founderName] ditinggalkan di alam liar. [deity0_name] mengirim [Animal] untuk membesarkan [founder_objective], dan mereka pun melakukannya. Setelah dewasa, [founderName] bekerja menyebarkan pengetahuan tentang kebutuhan menyatu dengan alam.</li>
+    <li>victory(tag=meme_NaturePrimacy)         -&gt;[founderName] datang ke [place_powerCenter], [memberNamePlural] di kanan [founder_possessive], dan hewan ganas di kiri [founder_possessive]. Bersama-sama, mereka bertarung dan menang melawan [foeLeader] dan [foeSoldiers] milik [foeLeader_possessive].</li>
+    <li>setup(tag=meme_NaturePrimacy)           -&gt;Di tanah gelap, orang-orang jahat menebang pohon dan menggali tanah demi memuaskan keserakahan mereka. [founderName] memulai gerakan saleh untuk menghancurkan mesin dan hidup harmonis di bawah alam.</li>
+    <li>story(uses=1,tag=meme_NaturePrimacy)    -&gt;Kami belajar bahwa pertumbuhan abadi umat manusia adalah jalan menuju neraka; kita harus hidup di alam alih-alih mengonsumsinya.</li>
+    <li>lessonIntro(tag=meme_NaturePrimacy)         -&gt;Anda tidak mungkin telah menyaksikan matahari terbit, atau menatap mata seekor [Animal], atau berdiri di bawah [TreeType] yang perkasa, dan tidak menyadari bahwa</li>
+    <li>lesson(tag=meme_NaturePrimacy)              -&gt;hewan dan tanaman telah memiliki alam semesta ini jauh sebelum kita — kita hanya sekadar lewat</li>
+    <li>lessonReinforcement(tag=meme_NaturePrimacy) -&gt;Semua hewan yang pernah kuajak bicara tampak memahami hal ini.</li>
+    <li>archistBasis(tag=meme_NaturePrimacy)    -&gt;Para archotech bangkit dari mesin kita, tetapi mereka pada dirinya adalah entitas alami, bukan yang dapat kita ciptakan.</li>
+    <li>archistFact(tag=meme_NaturePrimacy)     -&gt;Para archotech mewakili upaya terbaru alam semesta memahami dirinya sendiri. Seluruh alam adalah bagian dari proses pemahaman ini.</li>
+    <li>archistProphecy(tag=meme_NaturePrimacy) -&gt;[inTheEnd], akan ada resonansi antara tumbuhan, hewan, umat manusia, dan para archotech. Semua orang yang selaras dengan resonansi alami ini akan menjadi bagian dari kesadaran universal final.</li>
+    <li>animistFact(tag=meme_NaturePrimacy)     -&gt;Roh menjadi gelisah bila umat manusia mencoba mengubah mereka dari sifat sejatinya.</li>
+  </NaturePrimacy.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective-&gt;natural</li>
+    <li>memeAdjective-&gt;wild</li>
+    <li>memeAdjective-&gt;organic</li>
+    <li>memeCreed-&gt;den</li>
+    <li>memeCreed-&gt;garden</li>
+    <li>memeCreed-&gt;meadow</li>
+    <li>memeConcept-&gt;nature</li>
+  -->
+  <NaturePrimacy.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;alami</li>
+    <li>memeAdjective-&gt;liar</li>
+    <li>memeAdjective-&gt;organik</li>
+    <li>memeCreed-&gt;sarang</li>
+    <li>memeCreed-&gt;taman</li>
+    <li>memeCreed-&gt;padang rumput</li>
+    <li>memeConcept-&gt;alam</li>
+  </NaturePrimacy.generalRules.rulesStrings>
+  <!-- EN: naturist -->
+  <NaturePrimacy.symbolPacks.0.adjective>naturistis</NaturePrimacy.symbolPacks.0.adjective>
+  <!-- EN: Naturism -->
+  <NaturePrimacy.symbolPacks.0.ideoName>Naturisme</NaturePrimacy.symbolPacks.0.ideoName>
+  <!-- EN: naturist -->
+  <NaturePrimacy.symbolPacks.0.member>naturistis</NaturePrimacy.symbolPacks.0.member>
+  <!-- EN: nature -->
+  <NaturePrimacy.symbolPacks.0.theme>alam</NaturePrimacy.symbolPacks.0.theme>
+  <!-- EN: earthist -->
+  <NaturePrimacy.symbolPacks.1.adjective>earthistis</NaturePrimacy.symbolPacks.1.adjective>
+  <!-- EN: Earthism -->
+  <NaturePrimacy.symbolPacks.1.ideoName>Eartisme</NaturePrimacy.symbolPacks.1.ideoName>
+  <!-- EN: earthist -->
+  <NaturePrimacy.symbolPacks.1.member>earthistis</NaturePrimacy.symbolPacks.1.member>
+  <!-- EN: earth -->
+  <NaturePrimacy.symbolPacks.1.theme>bumi</NaturePrimacy.symbolPacks.1.theme>
+  <!-- EN: soilist -->
+  <NaturePrimacy.symbolPacks.2.adjective>soilistis</NaturePrimacy.symbolPacks.2.adjective>
+  <!-- EN: Soilism -->
+  <NaturePrimacy.symbolPacks.2.ideoName>Soilisme</NaturePrimacy.symbolPacks.2.ideoName>
+  <!-- EN: soilist -->
+  <NaturePrimacy.symbolPacks.2.member>soilistis</NaturePrimacy.symbolPacks.2.member>
+  <!-- EN: soil -->
+  <NaturePrimacy.symbolPacks.2.theme>tanah</NaturePrimacy.symbolPacks.2.theme>
+  <!-- EN: lifeist -->
+  <NaturePrimacy.symbolPacks.3.adjective>lifeistis</NaturePrimacy.symbolPacks.3.adjective>
+  <!-- EN: Lifism -->
+  <NaturePrimacy.symbolPacks.3.ideoName>Lifisme</NaturePrimacy.symbolPacks.3.ideoName>
+  <!-- EN: lifeist -->
+  <NaturePrimacy.symbolPacks.3.member>lifeistis</NaturePrimacy.symbolPacks.3.member>
+  <!-- EN: life -->
+  <NaturePrimacy.symbolPacks.3.theme>kehidupan</NaturePrimacy.symbolPacks.3.theme>
+</LanguageData>

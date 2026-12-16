@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: harp -->
+  <Harp.label>harpa</Harp.label>
+  <!-- EN: A simple stationary musical instrument. A row of strings are stretched over a frame and plucked directly by a musician's fingers.\n\nIt can be crafted at a crafting spot or smithy. -->
+  <Harp.description>Alat musik stasioner sederhana. Deretan dawai dibentangkan di atas bingkai dan dipetik langsung oleh jari seorang musisi.\n\nAlat ini dapat dirakit di tempat kerja atau bengkel besi.</Harp.description>
+  <!-- EN: harpsichord -->
+  <Harpsichord.label>harpsikord</Harpsichord.label>
+  <!-- EN: A complex stationary musical instrument crafted at a smithy. A musician touches a row of keys on the front of the instrument. Each key is attached to an internal mechanism which plucks one of a row of strings stretched over a wooden frame. While it permits more complex composition than the harp, its wooden construction and plucking mechanism limit its output volume and expressiveness. -->
+  <Harpsichord.description>Alat musik stasioner kompleks yang dirakit di bengkel besi. Seorang musisi menyentuh deretan tuts di depan alat musik itu. Setiap tuts terhubung ke mekanisme internal yang memetik salah satu dari deretan dawai yang dibentangkan di atas bingkai kayu. Meski mengizinkan komposisi lebih kompleks daripada harpa, konstruksi kayu dan mekanisme pemetiknya membatasi volume dan ekspresivitas outputnya.</Harpsichord.description>
+  <Piano.label>piano</Piano.label>
+  <!-- EN: An advanced stationary musical instrument. It is played by pressing a row of keys, which causes hammers to strike internal strings stretched over a steel frame. The hammer mechanism and high-tension strings allow the musician to play both very soft and very loud, making the piano a very expressive instrument.\n\nIt can be crafted at a smithy. -->
+  <Piano.description>Alat musik stasioner canggih. Alat ini dimainkan dengan menekan deretan tuts, yang menyebabkan palu memukul dawai internal yang dibentangkan di atas bingkai baja. Mekanisme palu dan dawai tegangan tinggi memungkinkan musisi memainkan baik sangat pelan maupun sangat keras, menjadikan piano alat musik yang sangat ekspresif.\n\nAlat ini dapat dirakit di bengkel besi.</Piano.description>
+  <!-- EN: unfinished piano -->
+  <UnfinishedPiano.label>piano belum selesai</UnfinishedPiano.label>
+  <!-- EN: An unfinished piano. -->
+  <UnfinishedPiano.description>Sebuah piano yang belum selesai.</UnfinishedPiano.description>
+</LanguageData>

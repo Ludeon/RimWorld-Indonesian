@@ -3,8 +3,9 @@ import xml.etree.ElementTree as ET
 from langdetect import detect, DetectorFactory
 DetectorFactory.seed = 0
 
-# Folder tempat DefInjected berada
-target_folder = os.path.join("Indonesian", "DefInjected")
+# Folder tempat DefInjected berada (struktur per-DLC sejak merge 1.7)
+DLCS = ["Core", "Royalty", "Ideology", "Biotech", "Anomaly", "Odyssey"]
+target_folders = [os.path.join(d, "DefInjected") for d in DLCS]
 
 # Lokasi file progress
 progress_file = "PROGRESS.md"
@@ -49,13 +50,14 @@ def get_all_texts_from_xml(filepath):
         except:
             return []
 
-# Ambil semua file .xml dari target_folder
+# Ambil semua file .xml dari folder DefInjected per-DLC
 xml_files = []
-for root, dirs, files in os.walk(target_folder):
-    for file in files:
-        if file.endswith(".xml"):
-            full_path = os.path.join(root, file)
-            xml_files.append(full_path)
+for target_folder in target_folders:
+    for root, dirs, files in os.walk(target_folder):
+        for file in files:
+            if file.endswith(".xml"):
+                full_path = os.path.join(root, file)
+                xml_files.append(full_path)
 
 # Proses file
 for file_path in xml_files:
@@ -80,11 +82,9 @@ with open(progress_file, "w", encoding="utf-8") as f:
     f.write(f"**Progres:** {percentage:.2f}%\n\n")
 
     for file in sorted(translated_files):
-        relative_path = os.path.relpath(file, "Indonesian")
-        f.write(f"- [x] {relative_path}\n")
+        f.write(f"- [x] {file}\n")
 
     for file in sorted(untranslated_files):
-        relative_path = os.path.relpath(file, "Indonesian")
-        f.write(f"- [ ] {relative_path}\n")
+        f.write(f"- [ ] {file}\n")
 
 print(f"[✓] PROGRESS.md diperbarui. {translated_count}/{total_files} file selesai ({percentage:.2f}%).")

@@ -1,0 +1,331 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>r_root->[firstSentence] [secondSentence]</li>
+    <li>firstSentence(tierSection==4)->[PAWN_pronoun] menunjukkan [nounGrowth] yang luar biasa dan memiliki [nounAttitudeGood] yang [adjGood] terhadap [nounFuture].</li>
+    <li>firstSentence(tierSection==4)->[PAWN_pronoun] menemukan banyak minat baru lewat [situationLearning].</li>
+    <li>firstSentence(tierSection==4)->Lewat [situationLearning], [PAWN_pronoun] menemukan banyak minat baru.</li>
+    <li>firstSentence(tierSection==4)->Selama setahun terakhir, [PAWN_pronoun] menunjukkan [nounGrowth] yang luar biasa.</li>
+    <li>secondSentence(tierSection==4)->[PAWN_nameDef] ingin lebih banyak [situationLearning] dan [situationFun].</li>
+    <li>secondSentence(tierSection==4)->[PAWN_nameDef] menikmati [situationLearning], tetapi paling [PAWN_pronoun] menyukai [situationFun].</li>
+    <li>secondSentence(tierSection==4)->[PAWN_nameDef] menikmati [situationLearning] dan bercita-cita [situationAspirational].</li>
+    <li>secondSentence(tierSection==4)->[PAWN_nameDef] berharap dengan [situationLearning], [PAWN_pronoun] dapat [situationAspirational].</li>
+    <li>firstSentence(tierSection==3)->Belakangan ini, [PAWN_pronoun] memiliki [nounAttitudeGood] yang [adjGood] terhadap [nounFuture].</li>
+    <li>firstSentence(tierSection==3)->[PAWN_pronoun] merasa [nounAttitudeGood] terhadap [nounFuture].</li>
+    <li>firstSentence(tierSection==3)->[PAWN_pronoun] mulai tertarik pada berbagai kegiatan baru, termasuk [situationLearning].</li>
+    <li>firstSentence(tierSection==3)->[PAWN_pronoun] menunjukkan [nounGrowth] yang luar biasa.</li>
+    <li>secondSentence(tierSection==3)->[PAWN_nameDef] bersyukur karena [PAWN_pronoun] jarang merasa [feelingBad] dan ingin lebih banyak [situationFun].</li>
+    <li>secondSentence(tierSection==3)->[PAWN_nameDef] menyukai [situationLearning], tetapi [PAWN_pronoun] paling bahagia saat [situationFun].</li>
+    <li>secondSentence(tierSection==3)->Saat dewasa nanti, [PAWN_nameDef] ingin menggunakan [PAWN_pronoun] [PAWN_possessive] waktu untuk [taskWork].</li>
+    <li>secondSentence(tierSection==3)->[PAWN_nameDef] paling senang [situationFun].</li>
+    <li>firstSentence(tierSection==2)->[PAWN_pronoun] menunjukkan sedikit [nounGrowth] dan ingin terus [situationLearning].</li>
+    <li>firstSentence(tierSection==2)->[PAWN_pronoun] cukup [nounAttitudeGood] untuk terus belajar.</li>
+    <li>firstSentence(tierSection==2)->Karena bersemangat menyambut [nounFuture], [PAWN_pronoun] ingin meluangkan waktu untuk [situationLearning].</li>
+    <li>firstSentence(tierSection==2)->[PAWN_pronoun] menemukan minat baru lewat [situationLearning].</li>
+    <li>secondSentence(tierSection==2)->[PAWN_nameDef] senang [situationFun].</li>
+    <li>secondSentence(tierSection==2)->[PAWN_nameDef] berharap dapat lebih banyak [situationFun].</li>
+    <li>secondSentence(tierSection==2)->[PAWN_nameDef] menganggap [taskWork] membosankan.</li>
+    <li>secondSentence(tierSection==2)->Secara khusus, [PAWN_nameDef] ingin berfokus pada [situationLearning].</li>
+    <li>firstSentence(tierSection==1)->[PAWN_pronoun] hanya menunjukkan sedikit [nounGrowth] dan pesimistis terhadap [nounFuture].</li>
+    <li>firstSentence(tierSection==1)->Meski optimistis terhadap [nounFuture], [PAWN_pronoun] hanya menunjukkan sedikit [nounGrowth].</li>
+    <li>firstSentence(tierSection==1)->[PAWN_pronoun] berharap keadaan akan membaik pada [nounFuture].</li>
+    <li>firstSentence(tierSection==1)->[PAWN_pronoun] hampir tidak menunjukkan [nounGrowth] dan mengeluh bahwa [situationLearning] membosankan.</li>
+    <li>secondSentence(tierSection==1)->[PAWN_nameDef] ingin lebih banyak [situationFun], tetapi terlalu sibuk mengkhawatirkan [situationBad].</li>
+    <li>secondSentence(tierSection==1)->[PAWN_nameDef] sering merasa [feelingBad] saat [situationFun].</li>
+    <li>secondSentence(tierSection==1)->[PAWN_nameDef] takut bahwa [situationFun] akan membuat[PAWN_pronoun] mengalami [situationBad].</li>
+    <li>secondSentence(tierSection==1)->[PAWN_nameDef] sering bermimpi buruk tentang [situationBad].</li>
+    <li>firstSentence(tierSection==0)->[PAWN_pronoun] sering ingin [situationLearning], tetapi [PAWN_pronoun] jarang mendapat kesempatan.</li>
+    <li>firstSentence(tierSection==0)->[PAWN_pronoun] sama sekali tidak menunjukkan [nounGrowth].</li>
+    <li>firstSentence(tierSection==0)->[PAWN_pronoun] gagal menemukan minat baru dan kurang [nounAttitudeGood] terhadap [nounFuture].</li>
+    <li>firstSentence(tierSection==0)->[PAWN_pronoun] kurang tertarik belajar dan sangat tidak menyukai [situationLearning].</li>
+    <li>secondSentence(tierSection==0)->[PAWN_nameDef] hanya tertarik pada [situationFun].</li>
+    <li>secondSentence(tierSection==0)->[PAWN_nameDef] terus terhambat oleh rasa takut akan [situationBad].</li>
+    <li>secondSentence(tierSection==0)->[PAWN_nameDef] selalu takut akan terluka parah akibat [situationBad].</li>
+    <li>secondSentence(tierSection==0)->[PAWN_nameDef] berulang kali bermimpi buruk bahwa saat [situationFun], [PAWN_pronoun] mengalami [situationBad].</li>
+    <li>adjGood->luar biasa</li>
+    <li>adjGood->tak terpuaskan</li>
+    <li>adjGood->kuat</li>
+    <li>adjGood->berapi-api</li>
+    <li>adjGood->tulus</li>
+    <li>adjGood->tak terbatas</li>
+    <li>adjGood->besar</li>
+    <li>adjGood->patut dipuji</li>
+    <li>adjGood->tak berujung</li>
+    <li>adjGood->murni</li>
+    <li>adjGood->mengesankan</li>
+    <li>feelingBad->kesepian</li>
+    <li>feelingBad->ketakutan</li>
+    <li>feelingBad->terluka</li>
+    <li>feelingBad->sakit parah</li>
+    <li>feelingBad->sakit</li>
+    <li>nounAttitudeGood->semangat</li>
+    <li>nounAttitudeGood->antusiasme</li>
+    <li>nounAttitudeGood->optimisme</li>
+    <li>nounFuture->beberapa minggu ke depan</li>
+    <li>nounFuture->bulan-bulan mendatang</li>
+    <li>nounFuture->tahun mendatang</li>
+    <li>nounFuture->masa depan</li>
+    <li>nounGrowth->pertumbuhan diri</li>
+    <li>nounGrowth->pengembangan diri</li>
+    <li>situationFun->menjelajahi alam liar bersama [friendNamePlural]</li>
+    <li>situationFun->bermain [Game]</li>
+    <li>situationFun->bermain [Game] bersama teman</li>
+    <li>situationFun->bermain bersama [friendNameSingular]</li>
+    <li>situationFun->mengobrol dengan [friendNameSingular]</li>
+    <li>situationFun->bergosip tentang [friendNamePlural]</li>
+    <li>situationFun->mencari teman</li>
+    <li>situationFun->berada di luar di bawah sinar matahari</li>
+    <li>situationFun->mengamati meteor di langit malam</li>
+    <li>situationFun->membicarakan [topicLearning] lewat radio</li>
+    <li>situationFun->mengobrol lewat radio dengan orang luar</li>
+    <li>situationFun->menggambar [friendNamePlural] di lantai</li>
+    <li>situationFun->melamun tentang [topicLearning]</li>
+    <li>situationFun->berlari di alam terbuka</li>
+    <li>situationFun->berpetualang bersama [friendNamePlural]</li>
+    <li>situationFun->menemukan harta karun tersembunyi</li>
+    <li>situationFun->menggambar [enemyNamePlural]</li>
+    <li>situationFun->menggambar [friendNameSingular]</li>
+    <li>situationFun->menulis cerita tentang [friendNameSingular] yang memburu [enemyNamePlural]</li>
+    <li>situationFun->berpura-pura melawan [enemyNamePlural]</li>
+    <li>situationFun->bercerita tentang [enemyNamePlural]</li>
+    <li>situationLearning->mengamati orang lain [taskWork]</li>
+    <li>situationLearning->belajar tentang [taskWork]</li>
+    <li>situationLearning->mempelajari [topicLearning]</li>
+    <li>situationLearning->mendalami [topicLearning]</li>
+    <li>situationLearning->membaca tentang [topicLearning]</li>
+    <li>situationLearning->melakukan pekerjaan yang bermakna</li>
+    <li>situationAspirational->membawa perubahan bagi dunia</li>
+    <li>situationAspirational->menjadi sangat kaya</li>
+    <li>situationAspirational->menyelamatkan dunia</li>
+    <li>situationAspirational->membantu orang lain</li>
+    <li>situationAspirational->menjadi sangat terkenal</li>
+    <li>situationAspirational->meninggalkan planet ini</li>
+    <li>situationBad->diserang oleh [enemyNamePlural]</li>
+    <li>situationBad->diculik oleh [enemyNamePlural]</li>
+    <li>situationBad->diburu oleh [enemyNameSingular]</li>
+    <li>situationBad->dikejar oleh [enemyNameSingular]</li>
+    <li>situationBad->menghirup gas beracun</li>
+    <li>situationBad->terjangkit busuk paru</li>
+    <li>situationBad->terjangkit wabah</li>
+    <li>situationBad->keracunan makanan</li>
+    <li>situationBad->menyaksikan orang terkasih meninggal</li>
+    <li>situationBad->makan tanpa meja</li>
+    <li>topicLearning->alam semesta</li>
+    <li>topicLearning->sains</li>
+    <li>topicLearning->beragam kebudayaan</li>
+    <li>topicLearning->arkotek</li>
+    <li>topicLearning->ekonomi antarplanet</li>
+    <li>topicLearning->psikologi</li>
+    <li>topicLearning->biologi serangga</li>
+    <li>topicLearning->gestasi mekanoid</li>
+    <li>topicLearning->penyuntingan gen</li>
+    <li>topicLearning->ilmu peroketan</li>
+    <li>topicLearning->menambang bijih</li>
+    <li>taskWork->memasak makanan</li>
+    <li>taskWork->melatih hewan</li>
+    <li>taskWork->merawat orang sakit</li>
+    <li>taskWork->membantu [friendNamePlural]</li>
+    <li>taskWork->berburu muffalo</li>
+    <li>taskWork->menanam bahan pangan</li>
+    <li>taskWork->menjahit pakaian</li>
+    <li>friendNamePlural->teman-teman</li>
+    <li>friendNamePlural->orang-orang terkasih</li>
+    <li>friendNamePlural->hewan yang [friendAdj]</li>
+    <li>friendNamePlural->mekanoid yang [friendAdj]</li>
+    <li>friendNamePlural->anak-anak yang [friendAdj]</li>
+    <li>friendNamePlural->teman khayalan</li>
+    <li>friendNameSingular->teman</li>
+    <li>friendNameSingular->anjing</li>
+    <li>friendNameSingular->kucing yang [friendAdj]</li>
+    <li>friendNameSingular->anak</li>
+    <li>friendNameSingular->anak yang [friendAdj]</li>
+    <li>friendNameSingular->anggota keluarga</li>
+    <li>friendAdj->baik hati</li>
+    <li>friendAdj->suka menolong</li>
+    <li>friendAdj->ramah</li>
+    <li>friendAdj->nakal</li>
+    <li>friendAdj->lucu</li>
+    <li>enemyNamePlural->penyerbu</li>
+    <li>enemyNamePlural->penyerbu [AdjectiveBadass]</li>
+    <li>enemyNamePlural->orang asing misterius</li>
+    <li>enemyNamePlural->serangga [AdjectiveBadass]</li>
+    <li>enemyNamePlural->boomalope pemburu manusia</li>
+    <li>enemyNamePlural->pengisap darah misterius</li>
+    <li>enemyNamePlural->dewa mesin</li>
+    <li>enemyNamePlural->mekanoid liar</li>
+    <li>enemyNamePlural->makhluk psikis dengan kekuatan mengerikan</li>
+    <li>enemyNameSingular->[Enemy] [AdjectiveBadass]</li>
+    <li>enemyNameSingular->[AnimalBadass] [AdjectiveBadass]</li>
+    <li>enemyNameSingular->[AnimalBadass]</li>
+    <li>enemyNameSingular->[Mechanoid]</li>
+    <li>enemyNameSingular->manusia limbah [AdjectiveBadass]</li>
+    <li>enemyNameSingular->orang asing</li>
+    <li>enemyNameSingular->sanguofag</li>
+    <li>enemyNameSingular->perempuan tanpa mata</li>
+    <li>enemyNameSingular->pria bertangan kait</li>
+  -->
+  <GrowthMomentFlavor.rulePack.rulesStrings>
+    <li>r_root-&gt;[firstSentence] [secondSentence]</li>
+    <li>firstSentence(tierSection==4)-&gt;[PAWN_pronoun] menunjukkan [nounGrowth] yang luar biasa dan memiliki [nounAttitudeGood] yang [adjGood] terhadap [nounFuture].</li>
+    <li>firstSentence(tierSection==4)-&gt;[PAWN_pronoun] menemukan banyak minat baru lewat [situationLearning].</li>
+    <li>firstSentence(tierSection==4)-&gt;Lewat [situationLearning], [PAWN_pronoun] menemukan banyak minat baru.</li>
+    <li>firstSentence(tierSection==4)-&gt;Selama setahun terakhir, [PAWN_pronoun] menunjukkan [nounGrowth] yang luar biasa.</li>
+    <li>secondSentence(tierSection==4)-&gt;[PAWN_nameDef] ingin lebih banyak [situationLearning] dan [situationFun].</li>
+    <li>secondSentence(tierSection==4)-&gt;[PAWN_nameDef] menikmati [situationLearning], tetapi paling [PAWN_pronoun] menyukai [situationFun].</li>
+    <li>secondSentence(tierSection==4)-&gt;[PAWN_nameDef] menikmati [situationLearning] dan bercita-cita [situationAspirational].</li>
+    <li>secondSentence(tierSection==4)-&gt;[PAWN_nameDef] berharap dengan [situationLearning], [PAWN_pronoun] dapat [situationAspirational].</li>
+    <li>firstSentence(tierSection==3)-&gt;Belakangan ini, [PAWN_pronoun] memiliki [nounAttitudeGood] yang [adjGood] terhadap [nounFuture].</li>
+    <li>firstSentence(tierSection==3)-&gt;[PAWN_pronoun] merasa [nounAttitudeGood] terhadap [nounFuture].</li>
+    <li>firstSentence(tierSection==3)-&gt;[PAWN_pronoun] mulai tertarik pada berbagai kegiatan baru, termasuk [situationLearning].</li>
+    <li>firstSentence(tierSection==3)-&gt;[PAWN_pronoun] menunjukkan [nounGrowth] yang luar biasa.</li>
+    <li>secondSentence(tierSection==3)-&gt;[PAWN_nameDef] bersyukur karena [PAWN_pronoun] jarang merasa [feelingBad] dan ingin lebih banyak [situationFun].</li>
+    <li>secondSentence(tierSection==3)-&gt;[PAWN_nameDef] menyukai [situationLearning], tetapi [PAWN_pronoun] paling bahagia saat [situationFun].</li>
+    <li>secondSentence(tierSection==3)-&gt;Saat dewasa nanti, [PAWN_nameDef] ingin menggunakan [PAWN_pronoun] [PAWN_possessive] waktu untuk [taskWork].</li>
+    <li>secondSentence(tierSection==3)-&gt;[PAWN_nameDef] paling senang [situationFun].</li>
+    <li>firstSentence(tierSection==2)-&gt;[PAWN_pronoun] menunjukkan sedikit [nounGrowth] dan ingin terus [situationLearning].</li>
+    <li>firstSentence(tierSection==2)-&gt;[PAWN_pronoun] cukup [nounAttitudeGood] untuk terus belajar.</li>
+    <li>firstSentence(tierSection==2)-&gt;Karena bersemangat menyambut [nounFuture], [PAWN_pronoun] ingin meluangkan waktu untuk [situationLearning].</li>
+    <li>firstSentence(tierSection==2)-&gt;[PAWN_pronoun] menemukan minat baru lewat [situationLearning].</li>
+    <li>secondSentence(tierSection==2)-&gt;[PAWN_nameDef] senang [situationFun].</li>
+    <li>secondSentence(tierSection==2)-&gt;[PAWN_nameDef] berharap dapat lebih banyak [situationFun].</li>
+    <li>secondSentence(tierSection==2)-&gt;[PAWN_nameDef] menganggap [taskWork] membosankan.</li>
+    <li>secondSentence(tierSection==2)-&gt;Secara khusus, [PAWN_nameDef] ingin berfokus pada [situationLearning].</li>
+    <li>firstSentence(tierSection==1)-&gt;[PAWN_pronoun] hanya menunjukkan sedikit [nounGrowth] dan pesimistis terhadap [nounFuture].</li>
+    <li>firstSentence(tierSection==1)-&gt;Meski optimistis terhadap [nounFuture], [PAWN_pronoun] hanya menunjukkan sedikit [nounGrowth].</li>
+    <li>firstSentence(tierSection==1)-&gt;[PAWN_pronoun] berharap keadaan akan membaik pada [nounFuture].</li>
+    <li>firstSentence(tierSection==1)-&gt;[PAWN_pronoun] hampir tidak menunjukkan [nounGrowth] dan mengeluh bahwa [situationLearning] membosankan.</li>
+    <li>secondSentence(tierSection==1)-&gt;[PAWN_nameDef] ingin lebih banyak [situationFun], tetapi terlalu sibuk mengkhawatirkan [situationBad].</li>
+    <li>secondSentence(tierSection==1)-&gt;[PAWN_nameDef] sering merasa [feelingBad] saat [situationFun].</li>
+    <li>secondSentence(tierSection==1)-&gt;[PAWN_nameDef] takut bahwa [situationFun] akan membuat[PAWN_pronoun] mengalami [situationBad].</li>
+    <li>secondSentence(tierSection==1)-&gt;[PAWN_nameDef] sering bermimpi buruk tentang [situationBad].</li>
+    <li>firstSentence(tierSection==0)-&gt;[PAWN_pronoun] sering ingin [situationLearning], tetapi [PAWN_pronoun] jarang mendapat kesempatan.</li>
+    <li>firstSentence(tierSection==0)-&gt;[PAWN_pronoun] sama sekali tidak menunjukkan [nounGrowth].</li>
+    <li>firstSentence(tierSection==0)-&gt;[PAWN_pronoun] gagal menemukan minat baru dan kurang [nounAttitudeGood] terhadap [nounFuture].</li>
+    <li>firstSentence(tierSection==0)-&gt;[PAWN_pronoun] kurang tertarik belajar dan sangat tidak menyukai [situationLearning].</li>
+    <li>secondSentence(tierSection==0)-&gt;[PAWN_nameDef] hanya tertarik pada [situationFun].</li>
+    <li>secondSentence(tierSection==0)-&gt;[PAWN_nameDef] terus terhambat oleh rasa takut akan [situationBad].</li>
+    <li>secondSentence(tierSection==0)-&gt;[PAWN_nameDef] selalu takut akan terluka parah akibat [situationBad].</li>
+    <li>secondSentence(tierSection==0)-&gt;[PAWN_nameDef] berulang kali bermimpi buruk bahwa saat [situationFun], [PAWN_pronoun] mengalami [situationBad].</li>
+    <li>adjGood-&gt;luar biasa</li>
+    <li>adjGood-&gt;tak terpuaskan</li>
+    <li>adjGood-&gt;kuat</li>
+    <li>adjGood-&gt;berapi-api</li>
+    <li>adjGood-&gt;tulus</li>
+    <li>adjGood-&gt;tak terbatas</li>
+    <li>adjGood-&gt;besar</li>
+    <li>adjGood-&gt;patut dipuji</li>
+    <li>adjGood-&gt;tak berujung</li>
+    <li>adjGood-&gt;murni</li>
+    <li>adjGood-&gt;mengesankan</li>
+    <li>feelingBad-&gt;kesepian</li>
+    <li>feelingBad-&gt;ketakutan</li>
+    <li>feelingBad-&gt;terluka</li>
+    <li>feelingBad-&gt;sakit parah</li>
+    <li>feelingBad-&gt;sakit</li>
+    <li>nounAttitudeGood-&gt;semangat</li>
+    <li>nounAttitudeGood-&gt;antusiasme</li>
+    <li>nounAttitudeGood-&gt;optimisme</li>
+    <li>nounFuture-&gt;beberapa minggu ke depan</li>
+    <li>nounFuture-&gt;bulan-bulan mendatang</li>
+    <li>nounFuture-&gt;tahun mendatang</li>
+    <li>nounFuture-&gt;masa depan</li>
+    <li>nounGrowth-&gt;pertumbuhan diri</li>
+    <li>nounGrowth-&gt;pengembangan diri</li>
+    <li>situationFun-&gt;menjelajahi alam liar bersama [friendNamePlural]</li>
+    <li>situationFun-&gt;bermain [Game]</li>
+    <li>situationFun-&gt;bermain [Game] bersama teman</li>
+    <li>situationFun-&gt;bermain bersama [friendNameSingular]</li>
+    <li>situationFun-&gt;mengobrol dengan [friendNameSingular]</li>
+    <li>situationFun-&gt;bergosip tentang [friendNamePlural]</li>
+    <li>situationFun-&gt;mencari teman</li>
+    <li>situationFun-&gt;berada di luar di bawah sinar matahari</li>
+    <li>situationFun-&gt;mengamati meteor di langit malam</li>
+    <li>situationFun-&gt;membicarakan [topicLearning] lewat radio</li>
+    <li>situationFun-&gt;mengobrol lewat radio dengan orang luar</li>
+    <li>situationFun-&gt;menggambar [friendNamePlural] di lantai</li>
+    <li>situationFun-&gt;melamun tentang [topicLearning]</li>
+    <li>situationFun-&gt;berlari di alam terbuka</li>
+    <li>situationFun-&gt;berpetualang bersama [friendNamePlural]</li>
+    <li>situationFun-&gt;menemukan harta karun tersembunyi</li>
+    <li>situationFun-&gt;menggambar [enemyNamePlural]</li>
+    <li>situationFun-&gt;menggambar [friendNameSingular]</li>
+    <li>situationFun-&gt;menulis cerita tentang [friendNameSingular] yang memburu [enemyNamePlural]</li>
+    <li>situationFun-&gt;berpura-pura melawan [enemyNamePlural]</li>
+    <li>situationFun-&gt;bercerita tentang [enemyNamePlural]</li>
+    <li>situationLearning-&gt;mengamati orang lain [taskWork]</li>
+    <li>situationLearning-&gt;belajar tentang [taskWork]</li>
+    <li>situationLearning-&gt;mempelajari [topicLearning]</li>
+    <li>situationLearning-&gt;mendalami [topicLearning]</li>
+    <li>situationLearning-&gt;membaca tentang [topicLearning]</li>
+    <li>situationLearning-&gt;melakukan pekerjaan yang bermakna</li>
+    <li>situationAspirational-&gt;membawa perubahan bagi dunia</li>
+    <li>situationAspirational-&gt;menjadi sangat kaya</li>
+    <li>situationAspirational-&gt;menyelamatkan dunia</li>
+    <li>situationAspirational-&gt;membantu orang lain</li>
+    <li>situationAspirational-&gt;menjadi sangat terkenal</li>
+    <li>situationAspirational-&gt;meninggalkan planet ini</li>
+    <li>situationBad-&gt;diserang oleh [enemyNamePlural]</li>
+    <li>situationBad-&gt;diculik oleh [enemyNamePlural]</li>
+    <li>situationBad-&gt;diburu oleh [enemyNameSingular]</li>
+    <li>situationBad-&gt;dikejar oleh [enemyNameSingular]</li>
+    <li>situationBad-&gt;menghirup gas beracun</li>
+    <li>situationBad-&gt;terjangkit busuk paru</li>
+    <li>situationBad-&gt;terjangkit wabah</li>
+    <li>situationBad-&gt;keracunan makanan</li>
+    <li>situationBad-&gt;menyaksikan orang terkasih meninggal</li>
+    <li>situationBad-&gt;makan tanpa meja</li>
+    <li>topicLearning-&gt;alam semesta</li>
+    <li>topicLearning-&gt;sains</li>
+    <li>topicLearning-&gt;beragam kebudayaan</li>
+    <li>topicLearning-&gt;arkotek</li>
+    <li>topicLearning-&gt;ekonomi antarplanet</li>
+    <li>topicLearning-&gt;psikologi</li>
+    <li>topicLearning-&gt;biologi serangga</li>
+    <li>topicLearning-&gt;gestasi mekanoid</li>
+    <li>topicLearning-&gt;penyuntingan gen</li>
+    <li>topicLearning-&gt;ilmu peroketan</li>
+    <li>topicLearning-&gt;menambang bijih</li>
+    <li>taskWork-&gt;memasak makanan</li>
+    <li>taskWork-&gt;melatih hewan</li>
+    <li>taskWork-&gt;merawat orang sakit</li>
+    <li>taskWork-&gt;membantu [friendNamePlural]</li>
+    <li>taskWork-&gt;berburu muffalo</li>
+    <li>taskWork-&gt;menanam bahan pangan</li>
+    <li>taskWork-&gt;menjahit pakaian</li>
+    <li>friendNamePlural-&gt;teman-teman</li>
+    <li>friendNamePlural-&gt;orang-orang terkasih</li>
+    <li>friendNamePlural-&gt;hewan yang [friendAdj]</li>
+    <li>friendNamePlural-&gt;mekanoid yang [friendAdj]</li>
+    <li>friendNamePlural-&gt;anak-anak yang [friendAdj]</li>
+    <li>friendNamePlural-&gt;teman khayalan</li>
+    <li>friendNameSingular-&gt;teman</li>
+    <li>friendNameSingular-&gt;anjing</li>
+    <li>friendNameSingular-&gt;kucing yang [friendAdj]</li>
+    <li>friendNameSingular-&gt;anak</li>
+    <li>friendNameSingular-&gt;anak yang [friendAdj]</li>
+    <li>friendNameSingular-&gt;anggota keluarga</li>
+    <li>friendAdj-&gt;baik hati</li>
+    <li>friendAdj-&gt;suka menolong</li>
+    <li>friendAdj-&gt;ramah</li>
+    <li>friendAdj-&gt;nakal</li>
+    <li>friendAdj-&gt;lucu</li>
+    <li>enemyNamePlural-&gt;penyerbu</li>
+    <li>enemyNamePlural-&gt;penyerbu [AdjectiveBadass]</li>
+    <li>enemyNamePlural-&gt;orang asing misterius</li>
+    <li>enemyNamePlural-&gt;serangga [AdjectiveBadass]</li>
+    <li>enemyNamePlural-&gt;boomalope pemburu manusia</li>
+    <li>enemyNamePlural-&gt;pengisap darah misterius</li>
+    <li>enemyNamePlural-&gt;dewa mesin</li>
+    <li>enemyNamePlural-&gt;mekanoid liar</li>
+    <li>enemyNamePlural-&gt;makhluk psikis dengan kekuatan mengerikan</li>
+    <li>enemyNameSingular-&gt;[Enemy] [AdjectiveBadass]</li>
+    <li>enemyNameSingular-&gt;[AnimalBadass] [AdjectiveBadass]</li>
+    <li>enemyNameSingular-&gt;[AnimalBadass]</li>
+    <li>enemyNameSingular-&gt;[Mechanoid]</li>
+    <li>enemyNameSingular-&gt;manusia limbah [AdjectiveBadass]</li>
+    <li>enemyNameSingular-&gt;orang asing</li>
+    <li>enemyNameSingular-&gt;sanguofag</li>
+    <li>enemyNameSingular-&gt;perempuan tanpa mata</li>
+    <li>enemyNameSingular-&gt;pria bertangan kait</li>
+  </GrowthMomentFlavor.rulePack.rulesStrings>
+</LanguageData>

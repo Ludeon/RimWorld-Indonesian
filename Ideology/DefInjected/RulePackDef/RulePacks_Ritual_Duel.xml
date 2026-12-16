@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>r_ritualName-&gt;[ritNoun] of [keyDeity]</li>
+    <li>r_ritualName-&gt;[ritNoun] of [chosenTheme]</li>
+    <li>r_ritualName-&gt;[ritNoun] of [memeConcept]</li>
+    <li>r_ritualName-&gt;[memeAdjective] [ritNoun]</li>
+    <li>ritNoun-&gt;fight</li>
+    <li>ritNoun-&gt;duel</li>
+    <li>ritNoun-&gt;battle</li>
+    <li>ritNoun-&gt;brawl</li>
+    <li>ritNoun-&gt;contest</li>
+  -->
+  <NamerRitualGladiatorDuel.rulePack.rulesStrings>
+    <li>r_ritualName-&gt;[ritNoun] dari [keyDeity]</li>
+    <li>r_ritualName-&gt;[ritNoun] dari [chosenTheme]</li>
+    <li>r_ritualName-&gt;[ritNoun] dari [memeConcept]</li>
+    <li>r_ritualName-&gt;[memeAdjective] [ritNoun]</li>
+    <li>ritNoun-&gt;pertarungan</li>
+    <li>ritNoun-&gt;duel</li>
+    <li>ritNoun-&gt;pertempuran</li>
+    <li>ritNoun-&gt;perkelahian</li>
+    <li>ritNoun-&gt;kontes</li>
+  </NamerRitualGladiatorDuel.rulePack.rulesStrings>
+</LanguageData>

@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: ancient light -->
+  <AncientEmergencyLight_Blue.label>cahaya kuno</AncientEmergencyLight_Blue.label>
+  <AncientEmergencyLight_Blue.description>Cahaya kuno berisi baterai yang tahan lama.</AncientEmergencyLight_Blue.description>
+  <!-- EN: mechanoid light -->
+  <AncientEmergencyLight_Green.label>cahaya mekanoid</AncientEmergencyLight_Green.label>
+  <!-- EN: A light used in mechanoid facilities. The green hue is optimal for mechanoid optical arrays. -->
+  <AncientEmergencyLight_Green.description>Lampu yang digunakan di fasilitas mekanoid. Rona hijau optimal untuk susunan optik mekanoid.</AncientEmergencyLight_Green.description>
+  <!-- EN: ancient emergency light -->
+  <AncientEmergencyLight_Red.label>lampu darurat kuno</AncientEmergencyLight_Red.label>
+  <AncientEmergencyLight_Red.description>Cahaya kuno berisi baterai yang tahan lama.</AncientEmergencyLight_Red.description>
+  <!-- EN: ancient heat vent -->
+  <AncientHeatVent.label>ventilasi panas kuno</AncientHeatVent.label>
+  <!-- EN: A massive duct that drops endlessly into the ground. It will regularly vent heat from an underground megastructure, dramatically raising the temperature of the surrounding area. -->
+  <AncientHeatVent.description>Sebuah saluran besar yang mengalir tanpa henti ke dalam tanah. Ini secara teratur akan melepaskan panas dari megastruktur bawah tanah, sehingga secara dramatis meningkatkan suhu daerah sekitarnya.</AncientHeatVent.description>
+  <!-- EN: ancient smoke vent -->
+  <AncientSmokeVent.label>lubang asap kuno</AncientSmokeVent.label>
+  <!-- EN: The exhaust vent of some long forgotten underground megastructure. It periodically vents a large amount of smoke, blocking the sun for days at a time. -->
+  <AncientSmokeVent.description>Ventilasi pembuangan dari beberapa megastruktur bawah tanah yang telah lama terlupakan. Secara berkala ia mengeluarkan asap dalam jumlah besar, menghalangi sinar matahari selama berhari-hari.</AncientSmokeVent.description>
+  <!-- EN: ancient toxic vent -->
+  <AncientToxVent.label>lubang racun kuno</AncientToxVent.label>
+  <!-- EN: A massive duct that vents toxic fumes from an underground megastructure. It will regularly cause toxic fallout in the area. -->
+  <AncientToxVent.description>Saluran besar yang mengeluarkan asap beracun dari megastruktur bawah tanah. Ini secara teratur akan menyebabkan dampak beracun di area tersebut.</AncientToxVent.description>
+  <!-- EN: burrow wall -->
+  <BurrowWall.label>dinding liang</BurrowWall.label>
+  <!-- EN: A compact mix of dirt, rock, and insect secretion. -->
+  <BurrowWall.description>Campuran padat kotoran, batu, dan sekresi serangga.</BurrowWall.description>
+  <!-- EN: sulfur spout -->
+  <GeothermalVent.label>semburan belerang</GeothermalVent.label>
+  <!-- EN: A naturally-occurring break in the ground from which volcanic gases escape. These vents bring nutrients to the surface from deep underground. Collectively, the fumes they spew are enough to block out the sun. -->
+  <GeothermalVent.description>Sebuah retakan yang terjadi secara alami pada tanah tempat keluarnya gas vulkanik. Ventilasi ini membawa nutrisi ke permukaan dari bawah tanah. Secara kolektif, asap yang mereka keluarkan cukup untuk menghalangi sinar matahari.</GeothermalVent.description>
+  <!-- EN: cave entrance -->
+  <InsectLairEntrance.label>pintu masuk gua</InsectLairEntrance.label>
+  <!-- EN: The entrance to a cave network. It is possible to climb down into the caves below. -->
+  <InsectLairEntrance.description>Pintu masuk ke jaringan gua. Dimungkinkan untuk turun ke gua-gua di bawah.</InsectLairEntrance.description>
+  <InsectLairEntrance.comps.CompSealable.cannotSealLabel>Tidak bisa runtuh</InsectLairEntrance.comps.CompSealable.cannotSealLabel>
+  <InsectLairEntrance.comps.CompSealable.confirmSealText>Runtuhnya pintu masuk gua bersifat permanen. Apa pun atau siapa pun yang tertinggal di bawah akan hilang selamanya.{0}\n\nApakah Anda yakin ingin melanjutkan?</InsectLairEntrance.comps.CompSealable.confirmSealText>
+  <InsectLairEntrance.comps.CompSealable.sealCommandDesc>Pilih kolonis untuk menutup pintu masuk secara permanen. Apa pun atau siapa pun yang tertinggal di bawah akan hilang selamanya.</InsectLairEntrance.comps.CompSealable.sealCommandDesc>
+  <InsectLairEntrance.comps.CompSealable.sealCommandLabel>Runtuhnya pintu masuk gua</InsectLairEntrance.comps.CompSealable.sealCommandLabel>
+  <!-- EN: life support unit -->
+  <LifeSupportUnit.label>satuan penunjang kehidupan</LifeSupportUnit.label>
+  <!-- EN: A unit connected to the orbital platform's larger life support network. It keeps rooms heated and pressurized. -->
+  <LifeSupportUnit.description>Sebuah unit yang terhubung ke jaringan pendukung kehidupan platform orbital yang lebih besar. Itu membuat ruangan tetap panas dan bertekanan.</LifeSupportUnit.description>
+  <!-- EN: Volcanic rock formed by rapidly cooling lava. It can be mined for obsidian glass. -->
+  <MineableObsidian.description>Batuan vulkanik terbentuk dari lava yang mendingin dengan cepat. Itu dapat ditambang untuk kaca obsidian.</MineableObsidian.description>
+  <MineableObsidian.label>obsidian</MineableObsidian.label>
+</LanguageData>

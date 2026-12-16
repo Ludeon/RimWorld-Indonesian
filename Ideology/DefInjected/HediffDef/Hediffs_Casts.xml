@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: berserk trance -->
+  <BerserkTrance.label>trans mengamuk</BerserkTrance.label>
+  <!-- EN: Driven by fierce moral certainty and stories of ideoligious grievance, this person has driven him or herself into a rage. Every muscle is at peak performance, but it's hard to shut down the anger. -->
+  <BerserkTrance.description>Didorong keyakinan moral sengit dan kisah keluhan ideologis, orang ini telah mendorong dirinya sendiri ke dalam amarah. Setiap otot berada pada kinerja puncak, tetapi sulit mematikan amarah.</BerserkTrance.description>
+  <!-- EN: combat command -->
+  <CombatCommand.label>perintah tempur</CombatCommand.label>
+  <!-- EN: By encouraging and commanding nearby allies, this person can enhance their focus in combat and thus their battle performance. -->
+  <CombatCommand.description>Dengan mendorong dan memerintah sekutu di dekatnya, orang ini dapat meningkatkan fokus mereka dalam pertarungan dan dengan demikian kinerja tempur mereka.</CombatCommand.description>
+  <!-- EN: combat command -->
+  <CombatCommandBuff.label>perintah tempur</CombatCommandBuff.label>
+  <!-- EN: Combat abilities are boosted thanks to being near someone who is using the combat command ability. -->
+  <CombatCommandBuff.description>Kemampuan tempur ditingkatkan berkat berada di dekat seseorang yang menggunakan kemampuan perintah tempur.</CombatCommandBuff.description>
+  <!-- EN: farming command -->
+  <FarmingCommand.label>perintah pertanian</FarmingCommand.label>
+  <!-- EN: This person is offering guidance on farming techniques, boosting the farming abilities for everyone nearby. -->
+  <FarmingCommand.description>Orang ini menawarkan panduan teknik pertanian, meningkatkan kemampuan bertani semua orang di dekatnya.</FarmingCommand.description>
+  <!-- EN: farming command -->
+  <FarmingCommandBuff.label>perintah pertanian</FarmingCommandBuff.label>
+  <!-- EN: This person's farming abilities are boosted thanks to being near someone who is using the farming command ability. -->
+  <FarmingCommandBuff.description>Kemampuan bertani orang ini ditingkatkan berkat berada di dekat seseorang yang menggunakan kemampuan perintah pertanian.</FarmingCommandBuff.description>
+  <!-- EN: immunity drive -->
+  <ImmunityDrive.label>dorongan kekebalan</ImmunityDrive.label>
+  <!-- EN: This person has received moral support of an ideoligious nature. Their mental certainty has energized their body and boosted their immune system. -->
+  <ImmunityDrive.description>Orang ini telah menerima dukungan moral bersifat ideologis. Keyakinan mentalnya mengenergikan tubuh dan meningkatkan sistem kekebalannya.</ImmunityDrive.description>
+  <!-- EN: marksman command -->
+  <MarksmanCommand.label>perintah penembak jitu</MarksmanCommand.label>
+  <!-- EN: This person is using a special ability to call out shots. Everyone within an effect radius gains shooting bonuses. -->
+  <MarksmanCommand.description>Orang ini menggunakan kemampuan khusus menyerukan tembakan. Semua orang dalam radius efek memperoleh bonus menembak.</MarksmanCommand.description>
+  <!-- EN: marksman command -->
+  <MarksmanCommandBuff.label>perintah penembak jitu</MarksmanCommandBuff.label>
+  <!-- EN: Someone is using the marksman command ability nearby, boosting this person's shooting abilities. -->
+  <MarksmanCommandBuff.description>Seseorang menggunakan kemampuan perintah penembak jitu di dekatnya, meningkatkan kemampuan menembak orang ini.</MarksmanCommandBuff.description>
+  <!-- EN: mining command -->
+  <MiningCommand.label>perintah tambang</MiningCommand.label>
+  <!-- EN: This person is offering guidance on mining techniques, boosting the mining speed for everyone nearby. -->
+  <MiningCommand.description>Orang ini menawarkan panduan teknik menambang, meningkatkan kecepatan menambang semua orang di dekatnya.</MiningCommand.description>
+  <!-- EN: mining command -->
+  <MiningCommandBuff.label>perintah tambang</MiningCommandBuff.label>
+  <!-- EN: This person's mining speed is boosted thanks to being near someone who is using the mining command ability. -->
+  <MiningCommandBuff.description>Kecepatan menambang orang ini ditingkatkan berkat berada di dekat seseorang yang menggunakan kemampuan perintah tambang.</MiningCommandBuff.description>
+  <!-- EN: preach health -->
+  <PreachHealth.label>khotbah kesehatan</PreachHealth.label>
+  <!-- EN: This person's will to survive was reinforced by a talk with a moral guide of their ideoligion. That moral certainty has improved their healing and immunization gain rates. -->
+  <PreachHealth.description>Kemauan hidup orang ini diperkuat oleh pembicaraan dengan pembimbing moral ideologinya. Keyakinan moral itu telah memperbaiki tingkat penyembuhan dan imunisasinya.</PreachHealth.description>
+  <!-- EN: production command -->
+  <ProductionCommand.label>perintah produksi</ProductionCommand.label>
+  <!-- EN: This person is offering guidance on construction techniques, boosting construction and crafting abilities for everyone nearby. -->
+  <ProductionCommand.description>Orang ini menawarkan panduan teknik konstruksi, meningkatkan kemampuan konstruksi dan crafting semua orang di dekatnya.</ProductionCommand.description>
+  <!-- EN: production command -->
+  <ProductionCommandBuff.label>perintah produksi</ProductionCommandBuff.label>
+  <!-- EN: This person's construction and crafting speeds are boosted thanks to being near someone who is using the production command ability. -->
+  <ProductionCommandBuff.description>Kecepatan konstruksi dan crafting orang ini ditingkatkan berkat berada di dekat seseorang yang menggunakan kemampuan perintah produksi.</ProductionCommandBuff.description>
+  <!-- EN: research command -->
+  <ResearchCommand.label>perintah riset</ResearchCommand.label>
+  <!-- EN: This person is using a special ability to provide suggestions and mental support, boosting the research speed of everyone nearby. -->
+  <ResearchCommand.description>Orang ini menggunakan kemampuan khusus memberi saran dan dukungan mental, meningkatkan kecepatan riset semua orang di dekatnya.</ResearchCommand.description>
+  <!-- EN: research command -->
+  <ResearchCommandBuff.label>perintah riset</ResearchCommandBuff.label>
+  <!-- EN: This person's research speed is boosted because they are near someone who is using the research command ability. -->
+  <ResearchCommandBuff.description>Kecepatan riset orang ini ditingkatkan karena ia berada di dekat seseorang yang menggunakan kemampuan perintah riset.</ResearchCommandBuff.description>
+  <!-- EN: work drive -->
+  <WorkDrive.label>dorongan kerja</WorkDrive.label>
+  <!-- EN: The sense of being called upon by a leader to work harder. -->
+  <WorkDrive.description>Perasaan diserukan pemimpin bekerja lebih keras.</WorkDrive.description>
+</LanguageData>

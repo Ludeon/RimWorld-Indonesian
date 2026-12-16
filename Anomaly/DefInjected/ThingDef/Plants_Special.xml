@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: chopped harbinger stump -->
+  <ChoppedStump_Harbinger.label>tunggul harbinger ditebang</ChoppedStump_Harbinger.label>
+  <!-- EN: A stump left behind after an harbinger tree has been felled. The stump can be extracted but yields very little usable material. Left outdoors, the stump will deteriorate in time. -->
+  <ChoppedStump_Harbinger.description>Tunggul yang tertinggal setelah pohon harbinger ditebang. Tunggul dapat diekstrak tetapi menghasilkan sangat sedikit material berguna. Dibiarkan di luar ruangan, tunggul akan memburuk seiring waktu.</ChoppedStump_Harbinger.description>
+  <!-- EN: harbinger seed -->
+  <HarbingerSeed.label>benih harbinger</HarbingerSeed.label>
+  <!-- EN: The seed of a harbinger tree. It can be planted to grow a new harbinger tree, which will eat any corpses or meat placed nearby. -->
+  <HarbingerSeed.description>Benih pohon harbinger. Dapat ditanam untuk menumbuhkan pohon harbinger baru, yang akan memakan mayat atau daging apa pun yang ditempatkan di dekatnya.</HarbingerSeed.description>
+  <!-- EN: harbinger tree -->
+  <Plant_TreeHarbinger.label>pohon harbinger</Plant_TreeHarbinger.label>
+  <!-- EN: A gnarled tree that grows a flesh-like covering around a bioferrite skeleton. Harbinger trees are capable of feeding on corpses and raw meat, and will consume those placed nearby. If well fed, the grove will continue to grow.\n\nThe tree can be harvested for twisted meat and bioferrite.\n\nIn a tribal myth, these trees are the emissaries of a mad, shapeless god who rules an endless black ocean. The myth ends after the shapeless god reaches up from the water and tears down the sky. -->
+  <Plant_TreeHarbinger.description>Pohon bengkok yang menumbuhkan penutup mirip daging di sekitar kerangka bioferrit. Pohon harbinger mampu memakan mayat dan daging mentah, dan akan mengonsumsi yang ditempatkan di dekatnya. Jika diberi makan dengan baik, rerumpunan akan terus tumbuh.\n\nPohon dapat dipanen untuk daging bengkok dan bioferrit.\n\nDalam mitos suku, pohon-pohon ini adalah utusan dewa gila tak berbentuk yang menguasai samudra hitam tak berujung. Mitos berakhir setelah dewa tak berbentuk mengulurkan tangan dari air dan merobohkan langit.</Plant_TreeHarbinger.description>
+  <!-- EN: smashed harbinger stump -->
+  <SmashedStump_Harbinger.label>tunggul harbinger hancur</SmashedStump_Harbinger.label>
+  <!-- EN: The remnants of an harbinger tree destroyed by damage. It's ugly. The stump can be extracted but yields very little usable material. Left outdoors, the stump will deteriorate in time. -->
+  <SmashedStump_Harbinger.description>Sisa pohon harbinger yang hancur oleh kerusakan. Jelek. Tunggul dapat diekstrak tetapi menghasilkan sangat sedikit material berguna. Dibiarkan di luar ruangan, tunggul akan memburuk seiring waktu.</SmashedStump_Harbinger.description>
+</LanguageData>

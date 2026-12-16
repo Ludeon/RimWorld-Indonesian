@@ -1,0 +1,1874 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <AteRawHumanlikeMeat.label>memakan daging humanoid mentah</AteRawHumanlikeMeat.label>
+  <AttendedParty.label>menghadiri pesta</AttendedParty.label>
+  <Aurora.label>aurora</Aurora.label>
+  <BecameLover.label>menjadi kekasih</BecameLover.label>
+  <BondedWithAnimal.label>menjalin ikatan</BondedWithAnimal.label>
+  <Breakup.label>perpisahan</Breakup.label>
+  <BuiltSnowman.label>membuat manusia salju</BuiltSnowman.label>
+  <BuriedCorpse.label>menguburkan jasad</BuriedCorpse.label>
+  <ButcheredHumanlikeCorpse.label>menyembelih mayat humanoid</ButcheredHumanlikeCorpse.label>
+  <Captured.label>seseorang ditawan</Captured.label>
+  <CaravanAmbushDefeated.label>mengalahkan penyergap karavan</CaravanAmbushDefeated.label>
+  <CaravanAmbushedByHumanlike.label>karavan disergap</CaravanAmbushedByHumanlike.label>
+  <CaravanAmbushedByManhunter.label>karavan disergap pemburu manusia</CaravanAmbushedByManhunter.label>
+  <CaravanAssaultSuccessful.label>serangan karavan berhasil</CaravanAssaultSuccessful.label>
+  <CaravanDemand.label>tuntutan karavan</CaravanDemand.label>
+  <CaravanFled.label>karavan melarikan diri fled</CaravanFled.label>
+  <CaravanFormed.label>karavan terbuat</CaravanFormed.label>
+  <CaravanMeeting.label>pertemuan karavan</CaravanMeeting.label>
+  <CaravanRemoteMining.label>penambangan jarak jauh oleh karavan</CaravanRemoteMining.label>
+  <CollapseDodged.label>berhasil menghindari reruntuhan</CollapseDodged.label>
+  <CompletedLongConstructionProject.label>menyelesaikan proyek pembangunan jangka panjang</CompletedLongConstructionProject.label>
+  <CompletedLongCraftingProject.label>menyelesaikan proyek kerajinan jangka panjang</CompletedLongCraftingProject.label>
+  <CraftedArt.label>membuat karya seni</CraftedArt.label>
+  <DefeatedHostileFactionLeader.label>mengalahkan pemimpin faksi musuh</DefeatedHostileFactionLeader.label>
+  <DidSurgery.label>operasi dilakukan</DidSurgery.label>
+  <Downed.label>tumbang</Downed.label>
+  <Drunk.label>mabuk</Drunk.label>
+  <Eclipse.label>gerhana</Eclipse.label>
+  <EndGame_ShipEscape.label>tawaran perjalanan</EndGame_ShipEscape.label>
+  <EnteredCryptosleep.label>memasuki tidur krio</EnteredCryptosleep.label>
+  <ExecutedPrisoner.label>tahanan dieksekusi</ExecutedPrisoner.label>
+  <Exhausted.label>kelelahan</Exhausted.label>
+  <FinishedResearchProject.label>menyelesaikan proyek penelitian</FinishedResearchProject.label>
+  <Flashstorm.label>badai kilat</Flashstorm.label>
+  <GainedMasterSkillWithPassion.label>menguasai keterampilan yang diminati</GainedMasterSkillWithPassion.label>
+  <GainedMasterSkillWithoutPassion.label>menguasai keterampilan</GainedMasterSkillWithoutPassion.label>
+  <GaveBirth.label>melahirkan</GaveBirth.label>
+  <HeatstrokeRevealed.label>serangan panas terungkap</HeatstrokeRevealed.label>
+  <Hunted.label>hewan diburu</Hunted.label>
+  <HypothermiaRevealed.label>hipotermia terungkap</HypothermiaRevealed.label>
+  <IllnessRevealed.label>penyakit terungkap</IllnessRevealed.label>
+  <IncreasedMenagerie.label>menambah koleksi hewan</IncreasedMenagerie.label>
+  <Infestation.label>infestasi</Infestation.label>
+  <KidnappedColonist.label>kolonis diculik</KidnappedColonist.label>
+  <KilledBy.label>kematian</KilledBy.label>
+  <KilledCapacity.label>tewas</KilledCapacity.label>
+  <KilledColonist.label>kolonis dibunuh</KilledColonist.label>
+  <KilledColonyAnimal.label>hewan koloni dibunuh</KilledColonyAnimal.label>
+  <KilledLongRange.label>tewas dari jarak jauh</KilledLongRange.label>
+  <KilledMajorThreat.label>membunuh ancaman besar</KilledMajorThreat.label>
+  <KilledMelee.label>tewas dalam pertarungan jarak dekat</KilledMelee.label>
+  <KilledMortar.label>tewas akibat mortir</KilledMortar.label>
+  <LandedInPod.label>mendarat di kapsul</LandedInPod.label>
+  <LaunchedShip.label>meluncurkan kapal</LaunchedShip.label>
+  <ManhunterPack.label>kawanan pemburu manusia</ManhunterPack.label>
+  <Marriage.label>pernikahan</Marriage.label>
+  <Meditated.label>bermeditasi</Meditated.label>
+  <MentalStateBerserk.label>mengamuk liar</MentalStateBerserk.label>
+  <MentalStateGaveUp.label>menyerah</MentalStateGaveUp.label>
+  <MeteoriteImpact.label>jatuhnya meteorit</MeteoriteImpact.label>
+  <MinedValuable.label>menambang barang berharga</MinedValuable.label>
+  <PlayedGame.label>bermain gim</PlayedGame.label>
+  <Prayed.label>berdoa</Prayed.label>
+  <PutIntoCryptosleep.label>dimasukkan ke tidur krio</PutIntoCryptosleep.label>
+  <Raid.label>serangan</Raid.label>
+  <ReadBook.label>membaca buku</ReadBook.label>
+  <Recruited.label>seseorang direkrut</Recruited.label>
+  <ShipPartCrash.label>jatuhnya bagian kapal</ShipPartCrash.label>
+  <SocialFight.label>perkelahian sosial</SocialFight.label>
+  <SoldPrisoner.label>tahanan dijual</SoldPrisoner.label>
+  <Stripped.label>menelanjangi</Stripped.label>
+  <StruckMineable.label>menemukan bahan tambang</StruckMineable.label>
+  <TamedAnimal.label>hewan dijinakkan</TamedAnimal.label>
+  <Tornado.label>puting beliung</Tornado.label>
+  <TornadoFromItem.label>puting beliung</TornadoFromItem.label>
+  <ToxicFallout.label>hujan beracun</ToxicFallout.label>
+  <ToxicityRevealed.label>keracunan terungkap</ToxicityRevealed.label>
+  <TradedWith.label>berdagang dengan seseorang</TradedWith.label>
+  <TrainedAnimal.label>hewan dilatih</TrainedAnimal.label>
+  <VisitedGrave.label>mengunjungi makam</VisitedGrave.label>
+  <VolcanicWinter.label>musim dingin vulkanik</VolcanicWinter.label>
+  <Vomited.label>muntah</Vomited.label>
+  <WalkedNaked.label>berjalan telanjang</WalkedNaked.label>
+  <WasOnFire.label>terbakar</WasOnFire.label>
+  <Wounded.label>terluka</Wounded.label>
+  <AteRawHumanlikeMeat.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] memakan daging manusia</li>
+    <li>image-&gt;[PAWN_nameFull] [eat_gerund] daging sesama humanoid [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] [eat_gerund] daging dari lengan mirip manusia [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] [eat_gerund] daging humanoid [circumstance_group]</li>
+    <li>eat_gerund-&gt;makan</li>
+    <li>eat_gerund-&gt;menelan</li>
+    <li>eat_gerund-&gt;mengunyah</li>
+    <li>eat_gerund-&gt;makan</li>
+    <li>eat_gerund-&gt;memakan</li>
+    <li>eat_gerund-&gt;menelan</li>
+    <li>eat_gerund-&gt;melakukan kanibalisme</li>
+    <li>circumstance_phrase-&gt;dengan perasaan mempunyai tujuan</li>
+    <li>circumstance_phrase-&gt;tanpa sedikit pun rasa malu</li>
+    <li>circumstance_phrase-&gt;dengan ekspresi malu</li>
+    <li>circumstance_phrase-&gt;sementara yang lain melihat</li>
+    <li>circumstance_phrase-&gt;dengan penuh semangat</li>
+    <li>circumstance_phrase-&gt;dengan panik, seperti hidup [PAWN_possessive] bergantung padanya</li>
+    <li>desc_sentence-&gt;Wajah [PAWN_nameDef] berlumuran darah dan cairan.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] menjilati jari [PAWN_possessive].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] memiliki darah dan darah kental di seluruh bagian depan [PAWN_possessive].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] berada di tengah genangan darah yang besar.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] sedang mengincar orang lain di dekatnya dengan minat gelap.</li>
+    <li>desc_sentence-&gt;Dagingnya berkilau dan tampak sangat lezat.</li>
+    <li>desc_sentence-&gt;Dagingnya tumpah ke seluruh tubuh [PAWN_nameDef].</li>
+  </AteRawHumanlikeMeat.rulePack.rulesStrings>
+  <AttendedParty.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[ATTENDER_nameDef] menghadiri pesta [ORGANIZER_nameDef]</li>
+    <li>tale_noun-&gt;[ATTENDER_nameDef] bersantai dengan [ORGANIZER_nameDef] di sebuah pesta</li>
+    <li>image-&gt;[ATTENDER_nameFull] melakukan percakapan dengan [ORGANIZER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[ATTENDER_nameFull] mendapatkan minuman dari [ORGANIZER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[ATTENDER_nameFull] mengobrol dengan [ORGANIZER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[ORGANIZER_nameFull] menyambut [ATTENDER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[ORGANIZER_nameFull] memperkenalkan [ATTENDER_nameFull] kepada teman [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;dengan senyum lebar</li>
+    <li>circumstance_phrase-&gt;sambil tertawa</li>
+    <li>circumstance_phrase-&gt;dengan senyum [AdjectiveFriendly]</li>
+    <li>circumstance_phrase-&gt;sambil tertawa terbahak-bahak</li>
+    <li>circumstance_phrase-&gt;sementara [AdjectiveFriendly]</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] terlibat dalam percakapan.</li>
+    <li>desc_sentence-&gt;Area tersebut dihiasi dengan [Color] dan [Color].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] bermain di dekatnya.</li>
+  </AttendedParty.rulePack.rulesStrings>
+  <Aurora.rulePack.rulesStrings>
+    <li>tale_noun-&gt;saat aurora muncul di atas [Community] [PAWN_nameDef]</li>
+    <li>tale_noun-&gt;saat lampu kutub menyinari [Community] [PAWN_nameDef]</li>
+    <li>tale_noun-&gt;[Community] [PAWN_nameDef] diterangi oleh cahaya aurora</li>
+    <li>image-&gt;langit diterangi dalam [Color] dan [Color] [circumstance_phrase]</li>
+    <li>image-&gt;pola sinar [Color] yang menakjubkan [circumstance_phrase]</li>
+    <li>image-&gt;jaringan lampu [Color] [circumstance_phrase]</li>
+    <li>image-&gt;[Color] menukik busur dengan sorotan [Color] [circumstance_phrase]</li>
+    <li>image-&gt;menari lampu [Color] [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;melalui [TerrainFeature]</li>
+    <li>circumstance_phrase-&gt;menerangi [TerrainFeature]</li>
+    <li>circumstance_phrase-&gt;mengambang di atas [Community]</li>
+    <li>circumstance_phrase-&gt;diberi tanda kurung antara [TerrainFeature] dan [TerrainFeature]</li>
+    <li>desc_sentence-&gt;Di bawah, [PAWN_nameDef] memainkan [Game] dengan tampilan [AdjectiveFriendly].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] menyaksikan dengan kagum pada wajah [PAWN_possessive].</li>
+    <li>desc_sentence-&gt;Jam tangan [Quantity_adjphrase] [PersonJob] dari bawah.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] duduk di dekat [TerrainFeature], menatap ke langit.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] berkeliaran dengan damai.</li>
+    <li>desc_sentence-&gt;Tidak ada [Enemy] yang terlihat.</li>
+  </Aurora.rulePack.rulesStrings>
+  <BecameLover.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PURSUER_nameDef] dan [ACCEPTER_nameDef] menjadi sepasang kekasih</li>
+    <li>image-&gt;[PURSUER_nameFull] membisikkan hal-hal manis ke telinga [ACCEPTER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[PURSUER_nameFull] memimpin [ACCEPTER_nameFull] dengan tangan ke tempat tidur [circumstance_group]</li>
+    <li>image-&gt;[PURSUER_nameFull] berjudi di tempat tidur dengan [ACCEPTER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[PURSUER_nameFull] berciuman dalam-dalam [ACCEPTER_nameFull] [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;di tempat tidur besar yang tidak realistis</li>
+    <li>circumstance_phrase-&gt;di antara seprai</li>
+    <li>circumstance_phrase-&gt;dengan sedikit pakaian yang terlihat</li>
+    <li>circumstance_phrase-&gt;sementara keduanya basah kuyup oleh keringat</li>
+    <li>desc_sentence-&gt;[PURSUER_nameDef] meringkuk melawan [ACCEPTER_nameDef].</li>
+    <li>desc_sentence-&gt;[PURSUER_nameDef] menarik perhatian dengan [ACCEPTER_nameDef].</li>
+    <li>desc_sentence-&gt;[PURSUER_nameDef] meniupkan udara di [ACCEPTER_nameDef].</li>
+    <li>desc_sentence-&gt;[PURSUER_nameDef] terikat secara gaya dengan [ACCEPTER_nameDef].</li>
+    <li>desc_sentence-&gt;[PURSUER_nameDef] adalah gambar dekat-cermin dari [ACCEPTER_nameDef].</li>
+    <li>desc_sentence-&gt;[PURSUER_nameDef] menyentuh [ACCEPTER_nameDef] secara agresif.</li>
+  </BecameLover.rulePack.rulesStrings>
+  <BondedWithAnimal.rulePack.rulesStrings>
+    <li>tale_noun-&gt;Ikatan [HUMAN_nameDef] dengan [ANIMAL_nameDef]</li>
+    <li>image-&gt;Ikatan [HUMAN_nameFull] dengan [ANIMAL_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[HUMAN_nameFull] membentuk ikatan mendalam dengan [ANIMAL_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[HUMAN_nameFull] menyadari [HUMAN_possessive] sangat mencintai [ANIMAL_nameFull] [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;sementara hewan lain melihatnya</li>
+    <li>circumstance_phrase-&gt;sambil menatap mata [ANIMAL_nameDef]</li>
+    <li>circumstance_phrase-&gt;dengan rasa puas</li>
+    <li>desc_sentence-&gt;[ANIMAL_nameDef] meringkuk melawan [HUMAN_nameDef].</li>
+    <li>desc_sentence-&gt;[ANIMAL_nameDef] terlihat mengantuk dan mabuk cinta.</li>
+    <li>desc_sentence-&gt;[ANIMAL_nameDef] berdiri tegak dan terlihat mulia.</li>
+    <li>desc_sentence-&gt;[ANIMAL_nameDef] merespons secara positif.</li>
+  </BondedWithAnimal.rulePack.rulesStrings>
+  <Breakup.rulePack.rulesStrings>
+    <li>tale_noun-&gt;pecahnya [DUMPER_nameDef] dan [REJECTED_nameDef]</li>
+    <li>image-&gt;[DUMPER_nameFull] duduk [REJECTED_nameFull] untuk pembicaraan yang tidak menyenangkan [circumstance_group]</li>
+    <li>image-&gt;[DUMPER_nameFull] berdiri agak jauh dari [REJECTED_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[DUMPER_nameFull] mendorong [REJECTED_nameFull] dari tempat tidur [circumstance_group]</li>
+    <li>image-&gt;[DUMPER_nameFull] menolak pelukan dari [REJECTED_nameFull] [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;di saat kesedihan yang luar biasa</li>
+    <li>circumstance_phrase-&gt;sementara yang lain membuang muka dengan canggung</li>
+    <li>circumstance_phrase-&gt;saat orang lain melihatnya</li>
+    <li>desc_sentence-&gt;[REJECTED_nameDef] menangis tersedu-sedu.</li>
+    <li>desc_sentence-&gt;[REJECTED_nameDef] mencibir dan menangis pada saat bersamaan.</li>
+    <li>desc_sentence-&gt;[REJECTED_nameDef] berwajah kaku karena terkejut.</li>
+    <li>desc_sentence-&gt;[DUMPER_nameDef] dipisahkan secara gaya dari [REJECTED_nameDef].</li>
+    <li>desc_sentence-&gt;[REJECTED_nameDef] telah roboh di lantai dalam tumpukan yang bergetar.</li>
+    <li>desc_sentence-&gt;[REJECTED_nameDef] memberi isyarat dengan marah pada [DUMPER_nameDef].</li>
+  </Breakup.rulePack.rulesStrings>
+  <BuiltSnowman.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] membuat manusia salju</li>
+    <li>tale_noun-&gt;[PAWN_nameDef] bermain di salju</li>
+    <li>image-&gt;[PAWN_nameFull] membentuk bola salju [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menggelindingkan bola salju raksasa di tanah [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menyusun [Vegetable] menjadi wajah manusia yang kasar [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berbaring di salju [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;sambil diselimuti parka [Quantity_adjphrase]</li>
+    <li>circumstance_phrase-&gt;sambil tertutup badai salju ringan</li>
+    <li>circumstance_phrase-&gt;sementara teman-teman [PAWN_possessive] membangun benteng</li>
+    <li>circumstance_phrase-&gt;sementara teman-teman [PAWN_possessive] membangun keluarga manusia salju</li>
+    <li>desc_sentence-&gt;Aurora [Color] bersinar di latar belakang.</li>
+    <li>desc_sentence-&gt;Di kejauhan, [Community] tertutup salju.</li>
+    <li>desc_sentence-&gt;Bidang [Vegetable] hampir tidak terlihat di balik salju.</li>
+    <li>desc_sentence-&gt;[TerrainFeature] yang tertutup salju dapat dilihat dari kejauhan.</li>
+  </BuiltSnowman.rulePack.rulesStrings>
+  <BuriedCorpse.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[DIGGER_nameDef] mengubur [CORPSE_nameDef]</li>
+    <li>tale_noun-&gt;[DIGGER_nameDef] meletakkan [CORPSE_nameDef] untuk beristirahat</li>
+    <li>image-&gt;[DIGGER_nameFull] berdiri di samping makam [CORPSE_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[DIGGER_nameFull] duduk di sebelah makam [CORPSE_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[DIGGER_nameFull] bersandar di makam [CORPSE_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[DIGGER_nameFull] menulis teks di makam [CORPSE_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[DIGGER_nameFull] seni menggambar di makam [CORPSE_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[DIGGER_nameFull] menempatkan tubuh [CORPSE_nameFull] di dalam kuburan [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;dengan ekspresi [AdjectiveAngsty]</li>
+    <li>circumstance_phrase-&gt;dan tenggelam dalam pikiran</li>
+    <li>circumstance_phrase-&gt;sambil menatap [TerrainFeature] di kejauhan</li>
+    <li>circumstance_phrase-&gt;dan berbicara dengan tenang ke peringatan itu</li>
+    <li>desc_sentence-&gt;Aurora [Color] bersinar di latar belakang.</li>
+    <li>desc_sentence-&gt;Di kejauhan, [Community] tertutup salju.</li>
+    <li>desc_sentence-&gt;Gambar spektral [CORPSE_nameDef] terlihat di atas pemandangan dengan ekspresi [AdjectiveFriendly].</li>
+    <li>desc_sentence-&gt;Gambar spektral [CORPSE_nameDef] berdiri di samping [DIGGER_nameDef], menggunakan ekspresi [AdjectiveFriendly].</li>
+    <li>desc_sentence-&gt;Gambar spektral [CORPSE_nameDef] terlihat di atas pemandangan dengan ekspresi [AdjectiveAngsty].</li>
+    <li>desc_sentence-&gt;Gambar spektral [CORPSE_nameDef] berdiri di samping [DIGGER_nameDef], menggunakan ekspresi [AdjectiveAngsty].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] beristirahat di dekat lokasi kejadian.</li>
+  </BuriedCorpse.rulePack.rulesStrings>
+  <Captured.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[CAPTURER_nameDef] menangkap [PRISONER_nameDef]</li>
+    <li>tale_noun-&gt;[PRISONER_nameDef] ditangkap oleh [CAPTURER_nameDef]</li>
+    <li>tale_noun-&gt;penangkapan [PRISONER_nameDef]</li>
+    <li>image-&gt;[CAPTURER_nameFull] menangkap [PRISONER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[CAPTURER_nameFull] mengikat tangan [PRISONER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[CAPTURER_nameFull] memukul [PRISONER_nameFull] sambil menangkap [PRISONER_objective] [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;saat [PRISONER_pronoun] menggeliat di tanah</li>
+    <li>circumstance_phrase-&gt;saat [PRISONER_pronoun] berputar kesakitan</li>
+    <li>circumstance_phrase-&gt;dengan efisiensi profesional</li>
+    <li>circumstance_phrase-&gt;secara kasar dan amatiran</li>
+    <li>circumstance_phrase-&gt;dengan kekuatan yang jelas berlebihan</li>
+    <li>circumstance_phrase-&gt;dengan kesenangan yang jelas</li>
+    <li>circumstance_phrase-&gt;sambil tersenyum dengan dominasi</li>
+    <li>desc_sentence-&gt;[CAPTURER_nameDef] menatap mata [PRISONER_nameDef] dengan kesan mendominasi.</li>
+    <li>desc_sentence-&gt;[PRISONER_nameDef] terluka dan sepertinya kesakitan.</li>
+    <li>desc_sentence-&gt;[PRISONER_nameDef] terlihat pasrah dengan nasib [PRISONER_possessive].</li>
+    <li>desc_sentence-&gt;[PRISONER_nameDef] menggeram karena kekalahan.</li>
+    <li>desc_sentence-&gt;[CAPTURER_nameDef] menampar [PRISONER_nameDef] untuk menundukkan [PRISONER_objective].</li>
+    <li>desc_sentence-&gt;[CAPTURER_nameDef] memutar telinga [PRISONER_nameDef].</li>
+    <li>desc_sentence-&gt;[CAPTURER_nameDef] memegang [PRISONER_nameDef] di kunci gabungan.</li>
+    <li>desc_sentence-&gt;[CAPTURER_nameDef] meludah ke wajah [PRISONER_nameDef].</li>
+    <li>desc_sentence-&gt;[CAPTURER_nameDef] tertawa dan air mata mengalir di mata [PRISONER_nameDef].</li>
+    <li>desc_sentence-&gt;[CAPTURER_nameDef] menendang [PRISONER_nameDef] tanpa alasan yang jelas.</li>
+  </Captured.rulePack.rulesStrings>
+  <CaravanAmbushDefeated.rulePack.rulesStrings>
+    <li>tale_noun-&gt;keberhasilan pertahanan karavan [PAWN_nameDef]</li>
+    <li>tale_noun-&gt;Karavan [PAWN_nameDef] melawan penyergapan</li>
+    <li>image-&gt;[PAWN_nameFull] mengorganisir perlawanan sedangkan [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menggunakan [Weapon] untuk bertahan sementara [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] membalas dengan [PAWN_possessive] [Weapon] sementara [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berdiri setinggi gedung sedangkan [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] memakai ekspresi [AdjectiveBadass] sementara [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] memakai ekspresi [AdjectiveAngsty] sementara [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;bersiap melawan gerombolan yang maju</li>
+    <li>circumstance_phrase-&gt;mengitari gerbong</li>
+    <li>circumstance_phrase-&gt;bersorak kemenangan</li>
+    <li>circumstance_phrase-&gt;mengacungkan [Weapon]</li>
+    <li>circumstance_phrase-&gt;tercakup dalam [Gore]</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy] maju, mengacungkan [Weapon].</li>
+    <li>desc_sentence-&gt;[Enemy] yang sangat besar maju, mengacungkan [Weapon].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy] maju dengan tatapan [AdjectiveBadass] di mata mereka.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy] maju dengan tatapan [AdjectiveAngsty] di mata mereka.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] maju dengan mata [Color] yang bersinar.</li>
+    <li>desc_sentence-&gt;Kemajuan [Quantity_adjphrase] [Animal], tercakup dalam [Gore].</li>
+    <li>desc_sentence-&gt;Tanah dilapisi [Gore].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] meninggalkan area tersebut.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] meninggalkan area tersebut.</li>
+  </CaravanAmbushDefeated.rulePack.rulesStrings>
+  <CaravanAmbushedByHumanlike.rulePack.rulesStrings>
+    <li>tale_noun-&gt;Karavan [PAWN_nameDef] disergap</li>
+    <li>image-&gt;[PAWN_nameFull] grapping with an opponent [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] bergerak untuk melindungi sekutu [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] bergerak menyerang [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menyerang [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berteriak keras [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menjalankan [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] bergulat dengan lawan [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] membela [PAWN_objective]diri [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;dengan ekspresi [AdjectiveBadass]</li>
+    <li>circumstance_phrase-&gt;dengan ekspresi [AdjectiveBadass]</li>
+    <li>circumstance_phrase-&gt;sambil memegang senjata [PAWN_possessive]</li>
+    <li>circumstance_phrase-&gt;sambil berkeringat karena pengerahan tenaga</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] sosok jauh mendekat dari belakang [TerrainFeature].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy] dapat dilihat dari kejauhan.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] praktis dikelilingi oleh [Enemy].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] dihadapkan oleh [Enemy].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] melarikan diri dari lokasi konflik karena ketakutan.</li>
+    <li>desc_sentence-&gt;Di kejauhan, [PersonJob] mengamati.</li>
+  </CaravanAmbushedByHumanlike.rulePack.rulesStrings>
+  <CaravanAmbushedByManhunter.rulePack.rulesStrings>
+    <li>tale_noun-&gt;Karavan [PAWN_nameDef] disergap</li>
+    <li>image-&gt;[PAWN_nameFull] gemetar ketakutan [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] bergerak untuk melindungi sekutu [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] bergerak menyerang [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menyerang [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berteriak keras [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menjalankan [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;dengan ekspresi [AdjectiveBadass]</li>
+    <li>circumstance_phrase-&gt;dengan ekspresi [AdjectiveBadass]</li>
+    <li>circumstance_phrase-&gt;sambil memegang senjata [PAWN_possessive]</li>
+    <li>circumstance_phrase-&gt;sambil berkeringat karena pengerahan tenaga</li>
+    <li>circumstance_phrase-&gt;sambil ditutup dengan [Gore]</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] hewan jauh mendekat dari belakang [TerrainFeature].</li>
+    <li>desc_sentence-&gt;[Gore] menutupi tanah.</li>
+    <li>desc_sentence-&gt;Tanah telah diinjak-injak menjadi [Gore] yang berantakan.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] melarikan diri dari lokasi konflik karena ketakutan.</li>
+    <li>desc_sentence-&gt;Di kejauhan, [PersonJob] mengamati.</li>
+  </CaravanAmbushedByManhunter.rulePack.rulesStrings>
+  <CaravanAssaultSuccessful.rulePack.rulesStrings>
+    <li>tale_noun-&gt;Karavan [PAWN_nameDef] mengalahkan benteng musuh</li>
+    <li>image-&gt;[PAWN_nameFull] berlari menuju [Enemy], [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menggunakan [Weapon], [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] mengayunkan [Weapon], [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berdiri setinggi gedung, [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;mengenakan tampilan [AdjectiveBadass] di mata [PAWN_possessive]</li>
+    <li>circumstance_phrase-&gt;mengenakan tampilan [AdjectiveAngsty] di mata [PAWN_possessive]</li>
+    <li>circumstance_phrase-&gt;bersorak kemenangan</li>
+    <li>circumstance_phrase-&gt;tercakup dalam [Gore]</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy] gemetar ketakutan karena serangan itu.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy] meninggalkan area tersebut.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy] terlihat terluka.</li>
+    <li>desc_sentence-&gt;[Community] terbakar di kejauhan.</li>
+    <li>desc_sentence-&gt;[Community] merokok di kejauhan.</li>
+    <li>desc_sentence-&gt;Tanah dilapisi [Gore].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] meninggalkan area tersebut.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] meninggalkan area tersebut.</li>
+  </CaravanAssaultSuccessful.rulePack.rulesStrings>
+  <CaravanDemand.rulePack.rulesStrings>
+    <li>tale_noun-&gt;Karavan [PAWN_nameDef] menerima permintaan</li>
+    <li>tale_noun-&gt;Karavan [PAWN_nameDef] terancam</li>
+    <li>image-&gt;[PAWN_nameFull] gemetar ketakutan [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berteriak keras [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berpikir [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menatap [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull], diancam oleh [PersonJob], [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] mengacungkan [Weapon] [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;dengan ekspresi [AdjectiveBadass]</li>
+    <li>circumstance_phrase-&gt;dengan ekspresi [AdjectiveAngsty]</li>
+    <li>circumstance_phrase-&gt;saat orang lain melihatnya</li>
+    <li>circumstance_phrase-&gt;sambil diancam oleh [Enemy]</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] praktis dikelilingi oleh [Enemy].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy] ada di dekatnya, [action].</li>
+    <li>desc_sentence-&gt;Matahari terbenam di atas [TerrainFeature].</li>
+    <li>desc_sentence-&gt;Matahari terbit di atas [TerrainFeature].</li>
+    <li>desc_sentence-&gt;Di kejauhan, [PersonJob] mengamati.</li>
+    <li>action-&gt;mengasah senjata mereka</li>
+    <li>action-&gt;mengawasi bahaya</li>
+    <li>action-&gt;menjaga sandera</li>
+    <li>action-&gt;menunggu keputusan</li>
+    <li>action-&gt;mengejek [PAWN_nameDef]</li>
+  </CaravanDemand.rulePack.rulesStrings>
+  <CaravanFled.rulePack.rulesStrings>
+    <li>tale_noun-&gt;Karavan [PAWN_nameDef] melarikan diri dari bahaya</li>
+    <li>tale_noun-&gt;Karavan [PAWN_nameDef] lolos dari bahaya</li>
+    <li>tale_noun-&gt;Karavan [PAWN_nameDef] nyaris lolos dari bahaya</li>
+    <li>tale_noun-&gt;Karavan [PAWN_nameDef] dikejar musuh</li>
+    <li>image-&gt;[PAWN_nameFull] berjalan dengan panik [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berlari [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] terselip di belakang [TerrainFeature], menyembunyikan [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] melakukan kemunduran pertempuran [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] dengan santai berjalan menjauh [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;from a [huge] [Enemy]</li>
+    <li>circumstance_phrase-&gt;sementara pencarian [Quantity_adjphrase] [Enemy]</li>
+    <li>circumstance_phrase-&gt;dari [Quantity_adjphrase] [Enemy]</li>
+    <li>circumstance_phrase-&gt;dari [Quantity_adjphrase] musuh [Animal]</li>
+    <li>circumstance_phrase-&gt;dari [AdjectiveLarge] [Enemy]</li>
+    <li>desc_sentence-&gt;Pengejar [PAWN_nameDef] mengacungkan [Weapon].</li>
+    <li>desc_sentence-&gt;Pengejar [PAWN_nameDef] diselimuti asap [Color].</li>
+    <li>desc_sentence-&gt;Pengejar [PAWN_nameDef] memakai ekspresi [AdjectiveAngsty].</li>
+    <li>desc_sentence-&gt;Pengejar [PAWN_nameDef] mengacungkan [Weapon].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] berkeringat.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] terengah-engah.</li>
+  </CaravanFled.rulePack.rulesStrings>
+  <CaravanFormed.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] pergi untuk berpetualang</li>
+    <li>tale_noun-&gt;[PAWN_nameDef] membentuk sebuah karavan</li>
+    <li>image-&gt;[PAWN_nameFull] Berjalan dengan tujuan [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menatap kepada horizon [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] mengepak persediaan untuk perjalanan [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] merencanakan rute perjalanan [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;dan siap untuk pertarungan</li>
+    <li>circumstance_phrase-&gt;dan siap untuk bertahan hidup</li>
+    <li>circumstance_phrase-&gt;dan siap untuk eksplorasi</li>
+    <li>circumstance_phrase-&gt;dengan tatapan penuh semangat di mata [PAWN_possessive]</li>
+    <li>circumstance_phrase-&gt;dengan tatapan yang [AdjectiveAny] di mata [PAWN_possessive]</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [ally] mengawasi persiapan.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [ally] membantu persiapan.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy] melarikan diri dari lokasi.</li>
+    <li>desc_sentence-&gt;Sebuah [TerrainFeature] terlihat di ujung.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] mengawasi dari jauh.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] mengembara dengan damai.</li>
+  </CaravanFormed.rulePack.rulesStrings>
+  <CaravanMeeting.rulePack.rulesStrings>
+    <li>tale_noun-&gt;Karavan [PAWN_nameDef] ditemui oleh orang lain</li>
+    <li>image-&gt;[PAWN_nameFull] menyapa [PersonJob] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] memeriksa [PersonJob] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] memanggil [PersonJob] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berjalan menuju [PersonJob] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berbicara pelan [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berteriak keras [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] memainkan [Game] dengan [PersonJob] [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;dengan ekspresi [AdjectiveFriendly]</li>
+    <li>circumstance_phrase-&gt;dengan ekspresi [AdjectiveFriendly]</li>
+    <li>circumstance_phrase-&gt;sementara [VerbFriendly]</li>
+    <li>circumstance_phrase-&gt;saat orang lain melihatnya</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] adalah [event].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] adalah [event].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] mengelilingi grup.</li>
+    <li>desc_sentence-&gt;Matahari terbenam di atas [TerrainFeature].</li>
+    <li>desc_sentence-&gt;Matahari terbit di atas [TerrainFeature].</li>
+    <li>desc_sentence-&gt;Di kejauhan, [PersonJob] mengamati.</li>
+    <li>event-&gt;mengadakan pesta</li>
+    <li>event-&gt;makan bersama</li>
+    <li>event-&gt;membahas kejadian terkini</li>
+    <li>event-&gt;menghidupkan kembali persahabatan lama</li>
+    <li>event-&gt;berbicara dengan ragu-ragu</li>
+  </CaravanMeeting.rulePack.rulesStrings>
+  <CaravanRemoteMining.rulePack.rulesStrings>
+    <li>tale_noun-&gt;Karavan [PAWN_nameDef] menambang kekayaan [MATERIAL_label] di negeri asing</li>
+    <li>image-&gt;[PAWN_nameFull] mengerjakan dinding [MATERIAL_label] dengan alat penambangan, [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] memegang sebagian [MATERIAL_label], [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] bersandar pada dinding [MATERIAL_label], [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] mengoordinasikan tim penggalian melawan aliran kaya [MATERIAL_label], [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] dengan cermat memeriksa rangkaian kaya [MATERIAL_label], [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;berkeringat banyak</li>
+    <li>circumstance_phrase-&gt;memakai ekspresi [AdjectiveFriendly]</li>
+    <li>circumstance_phrase-&gt;tersenyum bangga</li>
+    <li>circumstance_phrase-&gt;ekspresi puas di wajah [PAWN_possessive]</li>
+    <li>circumstance_phrase-&gt;melihat sekeliling dengan waspada terhadap bahaya</li>
+    <li>desc_sentence-&gt;Bantuan [Quantity_adjphrase] [ally].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] berkeliaran di area tersebut.</li>
+    <li>desc_sentence-&gt;Ada tempat berlindung sementara di latar belakang.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] pembuluh darah selanjutnya terlihat di kejauhan.</li>
+    <li>desc_sentence-&gt;[TerrainFeature] terlihat di kejauhan.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] berkeringat dan kotor karena pekerjaan.</li>
+  </CaravanRemoteMining.rulePack.rulesStrings>
+  <CollapseDodged.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] menghindari keruntuhan</li>
+    <li>tale_noun-&gt;[PAWN_nameDef] hampir tertimpa benda jatuh</li>
+    <li>image-&gt;[PAWN_nameFull] melompat menjauh dari runtuhnya puing-puing [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] nyaris menghindari keruntuhan [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menghindari jatuhnya plafon [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menghindari kematian karena batu yang jatuh [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;yang lenyap di balik tirai puing dan debu</li>
+    <li>circumstance_phrase-&gt;yang menghancurkan segala sesuatu di bawahnya</li>
+    <li>circumstance_phrase-&gt;yang berdampak dengan kekuatan luar biasa</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] berkeringat karena tenaga.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] tampaknya ketakutan.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] tergores dan berdarah.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] kehilangan saldo [PAWN_possessive].</li>
+  </CollapseDodged.rulePack.rulesStrings>
+  <CompletedLongConstructionProject.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] menyelesaikan konstruksi pada [OBJECT_label]</li>
+    <li>image-&gt;[PAWN_nameFull] membangun [OBJECT_label] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menyusun [OBJECT_label] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] memoles permukaan [OBJECT_label] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menuliskan nama [PAWN_possessive] pada [OBJECT_label] [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;dengan kilauan di mata [PAWN_possessive]</li>
+    <li>circumstance_phrase-&gt;sambil menyeka keringat di kening [PAWN_possessive]</li>
+    <li>circumstance_phrase-&gt;sambil berlumuran kotoran</li>
+    <li>circumstance_phrase-&gt;sambil tersenyum bangga</li>
+    <li>circumstance_phrase-&gt;dengan ekspresi puas di wajah [PAWN_possessive]</li>
+    <li>desc_sentence-&gt;[OBJECT_label] tampaknya menjulang di atas [PAWN_nameDef].</li>
+    <li>desc_sentence-&gt;[OBJECT_label] memancarkan [Color] yang lembut.</li>
+    <li>desc_sentence-&gt;[OBJECT_label] memiliki detail yang rumit.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] kagum pada [OBJECT_label].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] menatap dengan kagum.</li>
+  </CompletedLongConstructionProject.rulePack.rulesStrings>
+  <CompletedLongCraftingProject.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] menyelesaikan pekerjaan pada [OBJECT_label]</li>
+    <li>image-&gt;[PAWN_nameFull] mengerjakan [OBJECT_label] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] memoles permukaan [OBJECT_label] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menambahkan detail permukaan ke [OBJECT_label] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menuliskan nama [PAWN_possessive] pada [OBJECT_label] [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;dengan kilauan di mata [PAWN_possessive]</li>
+    <li>circumstance_phrase-&gt;sambil menyeka keringat di kening [PAWN_possessive]</li>
+    <li>circumstance_phrase-&gt;sambil berlumuran kotoran</li>
+    <li>circumstance_phrase-&gt;sambil tersenyum bangga</li>
+    <li>circumstance_phrase-&gt;dengan ekspresi puas di wajah [PAWN_possessive]</li>
+    <li>desc_sentence-&gt;[OBJECT_label] memancarkan [Color] yang lembut.</li>
+    <li>desc_sentence-&gt;[OBJECT_label] memiliki detail yang rumit.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] mengangkat [OBJECT_label] dengan mudah.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] kagum dengan perangkat ini.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] menatap dengan kagum.</li>
+  </CompletedLongCraftingProject.rulePack.rulesStrings>
+  <CraftedArt.rulePack.rulesStrings>
+    <li>tale_noun-&gt;waktu [PAWN_nameDef] membuat [THING_indefinite]</li>
+    <li>image-&gt;[PAWN_nameFull] membuat [THING_indefinite] [circumstance_group]. [quality_sentence]. [title_sentence]</li>
+    <li>image-&gt;[PAWN_nameFull] menyelesaikan pekerjaan [PAWN_possessive] pada [THING_indefinite] [circumstance_group]. [quality_sentence]. [title_sentence]</li>
+    <li>image-&gt;[PAWN_nameFull] sedang mengerjakan [THING_indefinite] [circumstance_group]. [quality_sentence]. [title_sentence]</li>
+    <li>image-&gt;[PAWN_nameFull] membuat [THING_indefinite] [circumstance_group]. [quality_sentence]. [title_sentence]</li>
+    <li>circumstance_phrase-&gt;dengan konsentrasi total</li>
+    <li>circumstance_phrase-&gt;dengan raut kepuasan di wajah [PAWN_possessive]</li>
+    <li>circumstance_phrase-&gt;di meja kerja [PAWN_possessive]</li>
+    <li>circumstance_phrase-&gt;dengan intensitas yang besar</li>
+    <li>desc_sentence-&gt;Ada peralatan yang tersebar di mana-mana.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] tergores dan terluka akibat cedera kerja.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] berlumuran keringat.</li>
+    <li>desc_sentence-&gt;Area kerja sangat terorganisir, dengan setiap peralatan berada pada tempatnya.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] dirender secara berlebihan agar tampil lebih bertenaga.</li>
+    <li>desc_sentence-&gt;Ukuran [THING_definite] dibesar-besarkan untuk menekankan pentingnya.</li>
+    <li>desc_sentence-&gt;[THING_definite] memiliki sentuhan artistik yang ditambahkan padanya. Tampaknya hampir seperti malaikat.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] memudar ke latar belakang untuk menekankan kreasi baru [PAWN_possessive].</li>
+    <li>desc_sentence-&gt;Penonton [Quantity_adjphrase] mengelilingi [PAWN_objective].</li>
+    <li>desc_sentence-&gt;Kerumunan bersorak dari latar belakang.</li>
+    <li>quality_sentence-&gt;[THING_definite] tampaknya memiliki kualitas [THING_quality]</li>
+    <li>quality_sentence-&gt;[THING_definite] memiliki kualitas [THING_quality]</li>
+    <li>quality_sentence-&gt;Karya [PAWN_nameDef] berkualitas [THING_quality]</li>
+    <li>title_sentence-&gt;Judul [PAWN_nameDef] untuk [THING_definite] tertulis di bawahnya: [THING_title]</li>
+    <li>title_sentence-&gt;[THING_definite] dihiasi dengan judulnya: [THING_title]</li>
+    <li>title_sentence-&gt;Judul [THING_definite], [THING_title], tergantung di latar belakang</li>
+  </CraftedArt.rulePack.rulesStrings>
+  <DidSurgery.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[SURGEON_nameDef] beroperasi pada [PATIENT_nameDef]</li>
+    <li>tale_noun-&gt;[SURGEON_nameDef] melakukan operasi medis pada [PATIENT_nameDef]</li>
+    <li>tale_noun-&gt;Operasi medis [PATIENT_nameDef]</li>
+    <li>image-&gt;[SURGEON_nameFull] menidurkan [PATIENT_nameFull] dengan anestesi [circumstance_group]</li>
+    <li>image-&gt;[SURGEON_nameFull] sedalam siku di dalam [PATIENT_nameFull] selama operasi [circumstance_group]</li>
+    <li>image-&gt;[SURGEON_nameFull] mengiris menjadi [PATIENT_nameFull] selama operasi [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;saat [PATIENT_pronoun] gemetar ketakutan</li>
+    <li>circumstance_phrase-&gt;saat darah menggenang di kaki [SURGEON_nameDef]</li>
+    <li>circumstance_phrase-&gt;sambil dikelilingi oleh peralatan bedah yang tampak menakutkan</li>
+    <li>circumstance_phrase-&gt;dengan alat seadanya namun efektif</li>
+    <li>desc_sentence-&gt;[SURGEON_nameDef] berkeringat deras.</li>
+    <li>desc_sentence-&gt;[SURGEON_nameDef] terlihat sangat fokus pada tugas.</li>
+    <li>desc_sentence-&gt;[SURGEON_nameDef] berlumuran darah di wajah [SURGEON_possessive].</li>
+    <li>desc_sentence-&gt;[PATIENT_nameDef] gemetar dan menggeliat.</li>
+  </DidSurgery.rulePack.rulesStrings>
+  <Downed.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef]</li>
+    <li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] dengan [WEAPON_label]</li>
+    <li>tale_noun-&gt;[wound_name_present] dari [VICTIM_nameDef] oleh [KILLER_nameDef]</li>
+    <li>tale_noun-&gt;[wound_name_present] dari [VICTIM_nameDef] dengan [WEAPON_label]</li>
+    <li>tale_noun-&gt;[wound_name_present] dari [VICTIM_nameDef]</li>
+    <li>image-&gt;[VICTIM_nameFull] menjadi [wound_name_past] oleh [KILLER_nameFull] [with_weapon_optional]</li>
+    <li>image-&gt;[KILLER_nameFull] [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
+    <li>image-&gt;[KILLER_nameFull] secara brutal [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
+    <li>image-&gt;[VICTIM_nameFull] menjadi [wound_name_past] [with_weapon_optional]</li>
+    <li>wound_name_past-&gt;tidak berdaya</li>
+    <li>wound_name_past-&gt;lumpuh</li>
+    <li>wound_name_past-&gt;pingsan</li>
+    <li>wound_name_past-&gt;dengan disabilitas</li>
+    <li>wound_name_present-&gt;melumpuhkan</li>
+    <li>wound_name_present-&gt;merugikan</li>
+    <li>wound_name_present-&gt;mengetuk hingga tak sadarkan diri</li>
+    <li>wound_name_present-&gt;menonaktifkan</li>
+    <li>with_weapon_optional-&gt;dengan [WEAPON_label] [circumstance_group]</li>
+    <li>with_weapon_optional-&gt;[circumstance_group]</li>
+    <li>circumstance_phrase-&gt;tampaknya tanpa penyesalan</li>
+    <li>circumstance_phrase-&gt;dengan efisiensi dingin</li>
+    <li>circumstance_phrase-&gt;dengan amarah yang membara</li>
+    <li>circumstance_phrase-&gt;dengan gerakan yang cepat dan efisien</li>
+    <li>circumstance_phrase-&gt;tanpa emosi atau ekspresi</li>
+    <li>circumstance_phrase-&gt;karena kebutuhan yang suram</li>
+    <li>circumstance_phrase-&gt;dengan cara yang pengecut dan setengah hati</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] lihatlah.</li>
+    <li>desc_sentence-&gt;[PersonJob] menonton secara senyap [side_position].</li>
+    <li>desc_sentence-&gt;[VICTIM_nameDef] terlihat [AdjectiveAngsty].</li>
+    <li>desc_sentence-&gt;Mata [VICTIM_nameDef] tertutup.</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] memamerkan gigi [KILLER_possessive].</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] nampaknya puas.</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] terlihat tertekan dengan apa yang dilakukan [KILLER_pronoun].</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] terlihat senang dengan situasi ini.</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] tampil penuh kemenangan.</li>
+  </Downed.rulePack.rulesStrings>
+  <Drunk.rulePack.rulesStrings>
+    <li>tale_noun-&gt;Kemabukan ekstrim [PAWN_nameDef]</li>
+    <li>tale_noun-&gt;[PAWN_nameDef] menjadi sangat mabuk</li>
+    <li>image-&gt;[PAWN_nameFull] terhuyung-huyung di sekitar [circumstance_group] yang mabuk</li>
+    <li>image-&gt;[PAWN_nameFull] memiringkan kepala [PAWN_possessive] ke belakang dan menenggak minuman keras [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] dengan rakus mengumpulkan botol minuman keras [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] minum banyak [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;tidak menyadari lingkungan [PAWN_possessive]</li>
+    <li>circumstance_phrase-&gt;dalam keadaan pingsan</li>
+    <li>circumstance_phrase-&gt;sambil mempertanyakan keberadaan [PAWN_possessive] sendiri</li>
+    <li>circumstance_phrase-&gt;dengan air mata di mata [PAWN_possessive]</li>
+    <li>circumstance_phrase-&gt;sambil tertawa terbahak-bahak</li>
+    <li>circumstance_phrase-&gt;sambil menangis</li>
+    <li>circumstance_phrase-&gt;sambil terlihat menyedihkan</li>
+    <li>circumstance_phrase-&gt;sambil menatap marah pada orang-orang di sekitar [PAWN_objective]</li>
+    <li>circumstance_phrase-&gt;sambil melirik seseorang di dekatnya</li>
+    <li>circumstance_phrase-&gt;saat mencoba melepaskan jubahnya</li>
+    <li>circumstance_phrase-&gt;dengan jari di mulut [PAWN_possessive]</li>
+    <li>circumstance_phrase-&gt;sambil menahan muntah</li>
+    <li>circumstance_phrase-&gt;tanpa peduli di dunia</li>
+    <li>circumstance_phrase-&gt;dengan kilatan penuh nafsu di mata [PAWN_possessive]</li>
+    <li>circumstance_phrase-&gt;sambil mengulas hantu [PAWN_possessive] masa lalu</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] sepertinya sama sekali tidak menyadari apa yang ada di sekitar [PAWN_objective].</li>
+    <li>desc_sentence-&gt;Wajah [PAWN_possessive] sendiri tampak bengkak.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] hampir pingsan, lidah [PAWN_possessive] terjulur, air liur menetes.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] terlihat senang dan sedih secara bersamaan.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] ada noda di bagian depan [PAWN_possessive].</li>
+    <li>desc_sentence-&gt;Ada jejak wadah minuman yang dibuang di belakang [PAWN_objective].</li>
+    <li>desc_sentence-&gt;Terdapat zat berwarna putih pada celana [PAWN_possessive].</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] sepertinya kehilangan sepatunya.</li>
+    <li>desc_sentence-&gt;Rambut [PAWN_possessive] benar-benar acak-acakan.</li>
+  </Drunk.rulePack.rulesStrings>
+  <Eclipse.rulePack.rulesStrings>
+    <li>tale_noun-&gt;gerhana di atas [Community] [PAWN_nameDef]</li>
+    <li>image-&gt;langit gelap yang tidak wajar, [circumstance_phrase]</li>
+    <li>image-&gt;langit krepuskular, [circumstance_phrase]</li>
+    <li>image-&gt;bulan, dikelilingi oleh lingkaran samar sinar matahari, [circumstance_phrase]</li>
+    <li>image-&gt;[Quantity_adjphrase] [Animal] berseliweran tak menentu dalam kegelapan, [circumstance_phrase]</li>
+    <li>circumstance_phrase-&gt;udaranya tenang dan sunyi</li>
+    <li>circumstance_phrase-&gt;senja menyelimuti [TerrainFeature] di dekatnya</li>
+    <li>circumstance_phrase-&gt;senja menyelimuti [Quantity_adjphrase] di dekat [TerrainFeature]</li>
+    <li>circumstance_phrase-&gt;dengan bintang terlihat</li>
+    <li>desc_sentence-&gt;Di bawah, [PAWN_nameDef] memainkan [Game] dengan tampilan [AdjectiveFriendly].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] menyaksikan dengan kagum pada wajah [PAWN_possessive].</li>
+    <li>desc_sentence-&gt;Jam tangan [Quantity_adjphrase] [PersonJob] dari bawah.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] duduk di dekat [TerrainFeature], menatap ke langit.</li>
+    <li>desc_sentence-&gt;[Community] penonton menyaksikan langit dengan damai.</li>
+    <li>desc_sentence-&gt;Tidak ada [Enemy] yang terlihat.</li>
+  </Eclipse.rulePack.rulesStrings>
+  <EndGame_ShipEscape.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] menerima pesan dari teman lama</li>
+    <li>tale_noun-&gt;sebuah kesempatan tiba untuk [Community] [PAWN_nameDef]</li>
+    <li>image-&gt;[PAWN_nameDef] pembukaan surat disampaikan oleh [delivery_method] sedangkan [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameDef] menggunakan kristal data yang dikirimkan oleh [delivery_method] sedangkan [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameDef] membuka gulungan gulungan yang dikirimkan oleh [delivery_method] sementara [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameDef] menerima transmisi dari [transmission_source] sedangkan [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameDef] menerima pesan dari [transmission_source] sementara [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameDef] menyetel pesan dari [transmission_source] sementara [circumstance_group]</li>
+    <li>delivery_method-&gt;sebuah [Animal]</li>
+    <li>delivery_method-&gt;sebuah [PersonJob]</li>
+    <li>delivery_method-&gt;[Quantity_adjphrase] [Animal]</li>
+    <li>transmission_source-&gt;frekuensi yang jarang digunakan</li>
+    <li>transmission_source-&gt;pemancar kuno</li>
+    <li>transmission_source-&gt;sinyal berdaya rendah</li>
+    <li>transmission_source-&gt;sinyal jarak jauh</li>
+    <li>transmission_source-&gt;sinyal misterius</li>
+    <li>circumstance_phrase-&gt;berdiri sendirian di dekat [TerrainFeature]</li>
+    <li>circumstance_phrase-&gt;menjelajahi [TerrainFeature]</li>
+    <li>circumstance_phrase-&gt;merawat tanaman</li>
+    <li>circumstance_phrase-&gt;sebuah [Animal] lewat</li>
+    <li>circumstance_phrase-&gt;memainkan [Game]</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] berkeliaran di dekatnya, tanpa sadar.</li>
+    <li>desc_sentence-&gt;Saat [PAWN_pronoun] dibaca, [PAWN_pronoun] memulai [VerbFriendly].</li>
+    <li>desc_sentence-&gt;[PersonJob] spektral terlihat dari awan.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] berada di dekat [TerrainFeature].</li>
+    <li>desc_sentence-&gt;[Community] terlihat di kejauhan.</li>
+    <li>desc_sentence-&gt;Sebuah pesawat luar angkasa terlihat di kejauhan.</li>
+  </EndGame_ShipEscape.rulePack.rulesStrings>
+  <EnteredCryptosleep.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] memasuki cryptosleep</li>
+    <li>image-&gt;[PAWN_nameFull] berbaring di dalam peti mati cryptosleep [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] membuka peti mati cryptosleep yang kosong [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menyegel diri mereka di dalam peti mati cryptosleep [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] melihat melalui dinding peti mati cryptosleep ke dunia yang akan mereka tinggalkan [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;dengan ekspresi [AdjectiveAngsty]</li>
+    <li>circumstance_phrase-&gt;sambil tenggelam dalam pikiran</li>
+    <li>circumstance_phrase-&gt;sambil menatap [TerrainFeature] di kejauhan</li>
+    <li>circumstance_phrase-&gt;dan berbicara pelan pada diri mereka sendiri</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] beristirahat di dekat lokasi kejadian.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy] mendekati area tersebut.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] memancarkan tekad.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] tampak terluka.</li>
+    <li>desc_sentence-&gt;Aurora [Color] bersinar di latar belakang.</li>
+    <li>desc_sentence-&gt;Peti mati cryptosleep berisi [Quantity_adjphrase] mengelilingi tempat kejadian.</li>
+  </EnteredCryptosleep.rulePack.rulesStrings>
+  <ExecutedPrisoner.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[executioner] executing [PRISONER_nameDef]</li>
+    <li>tale_noun-&gt;[PRISONER_nameDef] dieksekusi oleh [EXECUTIONER_nameDef]</li>
+    <li>tale_noun-&gt;eksekusi [PRISONER_nameDef]</li>
+    <li>image-&gt;[EXECUTIONER_nameFull] mengeksekusi [PRISONER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[EXECUTIONER_nameFull] mematikan [PRISONER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[EXECUTIONER_nameFull] bersiap untuk mengeksekusi [PRISONER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[EXECUTIONER_nameFull] memasuki sel penjara, akan mengeksekusi [PRISONER_nameFull] [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;saat [PRISONER_pronoun] menggeliat di tanah</li>
+    <li>circumstance_phrase-&gt;saat [PRISONER_pronoun] berputar kesakitan</li>
+    <li>circumstance_phrase-&gt;saat [PRISONER_pronoun] berteriak ketakutan</li>
+    <li>circumstance_phrase-&gt;dengan efisiensi profesional</li>
+    <li>circumstance_phrase-&gt;secara kasar dan amatiran</li>
+    <li>circumstance_phrase-&gt;dengan kekuatan yang jelas berlebihan</li>
+    <li>circumstance_phrase-&gt;dengan kesenangan yang jelas</li>
+    <li>circumstance_phrase-&gt;sambil tersenyum dengan dominasi</li>
+    <li>circumstance_phrase-&gt;dengan air mata di mata [EXECUTIONER_possessive]</li>
+    <li>circumstance_phrase-&gt;dengan ekspresi acuh tak acuh</li>
+    <li>circumstance_phrase-&gt;sambil menimbulkan rasa sakit yang tidak perlu</li>
+    <li>circumstance_phrase-&gt;sambil memikirkan hal lain</li>
+    <li>circumstance_phrase-&gt;demi kebaikan yang lebih besar</li>
+    <li>desc_sentence-&gt;[EXECUTIONER_nameDef] berkeringat deras.</li>
+    <li>desc_sentence-&gt;[EXECUTIONER_nameDef] sedikit ngiler.</li>
+    <li>desc_sentence-&gt;[EXECUTIONER_nameDef] berlumuran darah di wajah [EXECUTIONER_possessive].</li>
+    <li>desc_sentence-&gt;[PRISONER_nameDef] gemetar dan menggeliat.</li>
+    <li>desc_sentence-&gt;[PRISONER_nameDef] sepertinya sudah menyerah sepenuhnya.</li>
+    <li>desc_sentence-&gt;[PRISONER_nameDef] telah menutup mata [PRISONER_possessive], seolah berdoa kepada kekuatan yang lebih tinggi.</li>
+    <li>desc_sentence-&gt;[PRISONER_nameDef] terlihat menantang.</li>
+  </ExecutedPrisoner.rulePack.rulesStrings>
+  <Exhausted.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] pingsan karena kelelahan</li>
+    <li>image-&gt;[PAWN_nameFull] roboh di tanah [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] tergeletak di tanah [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berbaring di tempat tidur [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] ambruk di kursi [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] tidur nyenyak [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;dengan mata tertutup</li>
+    <li>circumstance_phrase-&gt;dengan ekspresi kelelahan yang terlihat</li>
+    <li>circumstance_phrase-&gt;sambil berlumuran keringat</li>
+    <li>circumstance_phrase-&gt;dan tidak mampu menggerakkan satu otot pun</li>
+    <li>desc_sentence-&gt;Proyek terakhir [PAWN_nameDef] berada di dekatnya, selesai.</li>
+    <li>desc_sentence-&gt;Konstruksi luar biasa mengelilingi [PAWN_nameDef].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] terlihat bersyukur atas upaya heroik [PAWN_nameDef].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] terletak di dekatnya dalam kondisi yang sama.</li>
+    <li>desc_sentence-&gt;Adegan terjadi di dalam [Community] yang baru dibangun.</li>
+  </Exhausted.rulePack.rulesStrings>
+  <FinishedResearchProject.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] menyelesaikan penelitian pada [PROJECT_label]</li>
+    <li>image-&gt;[PAWN_nameFull] working on [PROJECT_label] research project [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] mempelajari rahasia [PROJECT_label] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] meneliti [PROJECT_label] [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;dengan intensitas yang besar</li>
+    <li>circumstance_phrase-&gt;sendirian di bangku [PAWN_possessive]</li>
+    <li>circumstance_phrase-&gt;sambil memegang kertas di tangan [PAWN_possessive]</li>
+    <li>circumstance_phrase-&gt;dengan ekspresi terpesona gembira</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] berkeringat.</li>
+    <li>desc_sentence-&gt;Pekerjaan ini tampaknya sangat rumit.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] sepenuhnya dikelilingi oleh serangkaian alat dan perlengkapan.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] menatap penemuan [PAWN_possessive] dengan rasa takjub.</li>
+  </FinishedResearchProject.rulePack.rulesStrings>
+  <Flashstorm.rulePack.rulesStrings>
+    <li>tale_noun-&gt;badai petir yang mengancam [Community] [PAWN_nameDef]</li>
+    <li>tale_noun-&gt;[Community] [PAWN_nameDef] terancam oleh badai petir yang mematikan</li>
+    <li>image-&gt;[Quantity_adjphrase] petir menyambar [circumstance_phrase]</li>
+    <li>image-&gt;[behavior] dinding api [circumstance_phrase]</li>
+    <li>image-&gt;[behavior] dinding [Color] api [circumstance_phrase]</li>
+    <li>image-&gt;[behavior] awan abu dan asap [circumstance_phrase]</li>
+    <li>image-&gt;[behavior] gelombang api [circumstance_phrase]</li>
+    <li>behavior-&gt;A</li>
+    <li>behavior-&gt;sebuah kemajuan</li>
+    <li>behavior-&gt;sebuah pendekatan</li>
+    <li>circumstance_phrase-&gt;maju menuju [Community]</li>
+    <li>circumstance_phrase-&gt;di bawah awan yang mengintimidasi</li>
+    <li>circumstance_phrase-&gt;hampir menyelimuti [TerrainFeature]</li>
+    <li>circumstance_phrase-&gt;hampir menyelimuti [Quantity_adjphrase] [TerrainFeature]</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] menonton dengan ketakutan yang terlihat.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] menyaksikan dengan kagum pada wajah [PAWN_possessive].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] mengoordinasikan langkah-langkah pertahanan.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] bergegas bersiap.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] meninggalkan area tersebut.</li>
+    <li>desc_sentence-&gt;Semua kehidupan hewan telah meninggalkan daerah tersebut.</li>
+  </Flashstorm.rulePack.rulesStrings>
+  <GainedMasterSkillWithPassion.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] menjadi ahli dalam tugas [SKILL_label]</li>
+    <li>image-&gt;[PAWN_nameFull] berlatih keterampilan [SKILL_label] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] membaca buku tebal tentang metode [SKILL_label] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menerima pelatihan keterampilan [SKILL_label] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] bekerja dengan tergesa-gesa [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menyelesaikan proyek [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;dengan ekspresi [AdjectiveFriendly]</li>
+    <li>circumstance_phrase-&gt;dengan ekspresi gembira</li>
+    <li>circumstance_phrase-&gt;sementara [VerbFriendly]</li>
+    <li>circumstance_phrase-&gt;dengan teriakan gembira</li>
+    <li>circumstance_phrase-&gt;sambil berlumuran keringat</li>
+    <li>circumstance_phrase-&gt;dengan kelelahan yang terlihat</li>
+    <li>desc_sentence-&gt;Subjek dikelilingi oleh hasil eksperimen [Quantity_adjphrase] yang gagal.</li>
+    <li>desc_sentence-&gt;Subjek dikelilingi oleh buku [Quantity_adjphrase].</li>
+    <li>desc_sentence-&gt;Keterampilan [PAWN_possessive] terlihat dalam pekerjaan.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] menonton dengan takjub.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] menonton dengan takjub.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] roh halus para empu kuno mengawasi dari atas.</li>
+  </GainedMasterSkillWithPassion.rulePack.rulesStrings>
+  <GainedMasterSkillWithoutPassion.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] menjadi ahli dalam tugas [SKILL_label]</li>
+    <li>image-&gt;[PAWN_nameFull] berlatih keterampilan [SKILL_label] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] membaca buku tebal tentang metode [SKILL_label] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menerima pelatihan keterampilan [SKILL_label] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] bekerja dengan tergesa-gesa [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menyelesaikan proyek [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;sambil berlumuran keringat</li>
+    <li>circumstance_phrase-&gt;dengan kelelahan yang terlihat</li>
+    <li>circumstance_phrase-&gt;dengan ekspresi [AdjectiveAngsty]</li>
+    <li>circumstance_phrase-&gt;dengan ekspresi bosan</li>
+    <li>desc_sentence-&gt;Adegan ini dikelilingi oleh eksperimen [Quantity_adjphrase] yang gagal.</li>
+    <li>desc_sentence-&gt;Adegan itu dikelilingi oleh buku-buku [Quantity_adjphrase].</li>
+    <li>desc_sentence-&gt;Keterampilan [PAWN_possessive] terlihat dalam pekerjaan.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] menonton dengan takjub.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] menonton dengan takjub.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] roh halus para empu kuno mengawasi dari atas.</li>
+  </GainedMasterSkillWithoutPassion.rulePack.rulesStrings>
+  <GaveBirth.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[MOTHER_nameDef] melahirkan [CHILD_nameDef]</li>
+    <li>image-&gt;[MOTHER_nameFull] melahirkan [circumstance_group]</li>
+    <li>image-&gt;[MOTHER_nameFull] memegang [MOTHER_possessive] [baby], [circumstance_group]</li>
+    <li>image-&gt;[MOTHER_nameFull] berbaring di tempat tidur di sebelah [MOTHER_possessive] [baby], [circumstance_group]</li>
+    <li>image-&gt;[MOTHER_nameFull] ambruk di kursi bersama [MOTHER_possessive] [baby] [circumstance_group]</li>
+    <li>baby-&gt;bayi</li>
+    <li>baby-&gt;baru lahir</li>
+    <li>baby-&gt;Sayang</li>
+    <li>circumstance_phrase-&gt;[CHILD_nameFull] yang berdarah dan menangis</li>
+    <li>circumstance_phrase-&gt;[CHILD_nameFull] yang bersinar lembut [Color]</li>
+    <li>circumstance_phrase-&gt;[CHILD_nameFull], yang sudah mencoba menarik [CHILD_objective]self</li>
+    <li>circumstance_phrase-&gt;[CHILD_nameFull], yang melihat sekeliling dengan ekspresi tenang</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] tidur nyenyak di dekatnya.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] menatap pemandangan itu.</li>
+    <li>desc_sentence-&gt;[PersonJob] menonton dari kejauhan.</li>
+    <li>desc_sentence-&gt;Adegan terjadi di dalam [Community] yang baru dibangun.</li>
+  </GaveBirth.rulePack.rulesStrings>
+  <HeatstrokeRevealed.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] terkena sengatan panas</li>
+    <li>tale_noun-&gt;[PAWN_nameDef] terlalu panas</li>
+    <li>image-&gt;[PAWN_nameFull] berjalan dengan susah payah melewati pasir [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] meringkuk di bawah naungan [TerrainFeature] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] mencari air [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] mencari warna [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] merangkak melintasi tanah yang terpanggang sinar matahari [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;dengan kulit merah kering</li>
+    <li>circumstance_phrase-&gt;dan dipenuhi keringat</li>
+    <li>circumstance_phrase-&gt;dengan bibir kering pecah-pecah</li>
+    <li>circumstance_phrase-&gt;sambil muntah</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] dessicated [Animal] corpses surround the area.</li>
+    <li>desc_sentence-&gt;Pakaian [PAWN_nameDef] compang-camping dan sobek.</li>
+    <li>desc_sentence-&gt;Matahari yang terik tampak di latar belakang.</li>
+    <li>desc_sentence-&gt;Adegan itu terjadi di dalam gurun yang menyala-nyala.</li>
+    <li>desc_sentence-&gt;Adegan tersebut tampaknya terjadi di dalam, di samping pemanas.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] yang tidak bergerak mengelilingi tempat kejadian.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] sekarat [Animal] tergeletak di tanah.</li>
+  </HeatstrokeRevealed.rulePack.rulesStrings>
+  <Hunted.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[HUNTER_nameDef] berburu [PREY_nameDef]</li>
+    <li>tale_noun-&gt;[PREY_nameDef] diburu oleh [HUNTER_nameDef]</li>
+    <li>tale_noun-&gt;Perburuan sukses [HUNTER_nameDef]</li>
+    <li>image-&gt;[PREY_nameFull] diburu oleh [HUNTER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[HUNTER_nameFull] mengintai [PREY_nameFull] dari jauh [circumstance_group]</li>
+    <li>image-&gt;[HUNTER_nameFull] berburu [PREY_nameFull] [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;saat [PREY_nameDef] rileks</li>
+    <li>circumstance_phrase-&gt;saat [PREY_nameDef] bergerak</li>
+    <li>circumstance_phrase-&gt;saat [PREY_nameDef] makan</li>
+    <li>desc_sentence-&gt;[PREY_nameDef] sepertinya sama sekali tidak menyadarinya.</li>
+    <li>desc_sentence-&gt;[HUNTER_nameDef] menggenggam senjata [HUNTER_possessive] dengan erat.</li>
+    <li>desc_sentence-&gt;[PREY_nameDef] melihat sekeliling seolah-olah [PREY_pronoun] merasakan ada sesuatu yang salah.</li>
+  </Hunted.rulePack.rulesStrings>
+  <HypothermiaRevealed.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] freezing to death</li>
+    <li>image-&gt;[PAWN_nameFull] berjalan dengan susah payah melewati salju [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] meringkuk di samping [TerrainFeature] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] mencari [Apparel] [circumstance_group] yang hangat</li>
+    <li>image-&gt;[PAWN_nameFull] berjongkok di samping api [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] mencoba menyalakan api [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;sementara wajah [PAWN_possessive] perlahan berubah menjadi biru</li>
+    <li>circumstance_phrase-&gt;dan menggigil tak terkendali</li>
+    <li>circumstance_phrase-&gt;sementara tertutup es</li>
+    <li>circumstance_phrase-&gt;sambil mengembuskan awan kabut</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] mayat [Animal] yang membeku mengelilingi area tersebut.</li>
+    <li>desc_sentence-&gt;Pakaian [PAWN_nameDef] compang-camping dan usang.</li>
+    <li>desc_sentence-&gt;Bulan biru yang dingin tampak di latar belakang.</li>
+    <li>desc_sentence-&gt;Adegan tersebut terjadi di dalam hutan [TreeType] yang tertutup salju.</li>
+    <li>desc_sentence-&gt;Adegan itu tampaknya terjadi di dalam freezer.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] menggigil [Animal] mengelilingi tempat kejadian.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] sekarat [Animal] tergeletak di tanah.</li>
+  </HypothermiaRevealed.rulePack.rulesStrings>
+  <IllnessRevealed.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] terserang [ILLNESS_label]</li>
+    <li>image-&gt;[PAWN_nameFull] terhuyung-huyung melewati lapangan [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] tergeletak di tanah [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berbaring di tempat tidur [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] terbaring di ranjang rumah sakit [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] ambruk di kursi [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berjongkok di samping api [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;dan berkeringat tak terkendali</li>
+    <li>circumstance_phrase-&gt;dan menggigil tak terkendali</li>
+    <li>circumstance_phrase-&gt;sambil berkeringat dan menggigil</li>
+    <li>circumstance_phrase-&gt;dengan bibir kering pecah-pecah</li>
+    <li>circumstance_phrase-&gt;sambil muntah</li>
+    <li>circumstance_phrase-&gt;dengan ruam yang terlihat</li>
+    <li>circumstance_phrase-&gt;selama dirawat oleh dokter</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob]s are stricken with the same afflication.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] memutar [Color] [TerrainFeature] mengelilingi tempat kejadian.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] dilanda penderitaan yang sama.</li>
+    <li>desc_sentence-&gt;Adegan terjadi di dalam hutan [TreeType].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] sekarat [Animal] tergeletak di tanah.</li>
+  </IllnessRevealed.rulePack.rulesStrings>
+  <IncreasedMenagerie.rulePack.rulesStrings>
+    <li>tale_noun(p=3)-&gt;[HUMAN_nameDef] merekrut hewan lain untuk [HUMAN_possessive] mengembangkan [AnimalGroup]</li>
+    <li>tale_noun-&gt;[HUMAN_nameDef] diikuti oleh [AnimalGroup]</li>
+    <li>tale_noun-&gt;Penjinakan [HUMAN_nameDef] atas [ANIMAL_nameDef]</li>
+    <li>image-&gt;[HUMAN_nameFull] whispering to a skittish [ANIMAL_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[HUMAN_nameFull] calming a wild [ANIMAL_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[HUMAN_nameFull] berbisik kepada [ANIMAL_label] [circumstance_group] yang gelisah</li>
+    <li>image-&gt;[HUMAN_nameFull] menenangkan [ANIMAL_label] [circumstance_group] yang liar</li>
+    <li>circumstance_phrase-&gt;dengan sangat hati-hati dan hati-hati</li>
+    <li>circumstance_phrase-&gt;sambil tersenyum</li>
+    <li>circumstance_phrase-&gt;sambil kelelahan tapi bahagia</li>
+    <li>circumstance_phrase-&gt;dengan [AnimalGroup] di latar belakang</li>
+    <li>desc_sentence-&gt;[HUMAN_nameDef] dikelilingi oleh [Animal] yang tak terhitung jumlahnya.</li>
+    <li>desc_sentence-&gt;[ANIMAL_nameDef] pindah untuk bergabung dengan [AnimalGroup] sejenisnya.</li>
+    <li>desc_sentence-&gt;Adegan ini dikemas dengan [Animal] dan [Animal].</li>
+    <li>desc_sentence-&gt;Sederet [Animal] yang tak terhitung jumlahnya menunggu untuk dijinakkan oleh [HUMAN_nameDef].</li>
+  </IncreasedMenagerie.rulePack.rulesStrings>
+  <Infestation.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[Community] [PAWN_nameDef] dipenuhi oleh serangga raksasa</li>
+    <li>image-&gt;segerombolan kumbang [circumstance_phrase]</li>
+    <li>image-&gt;[Quantity_adjphrase] laba-laba besar [circumstance_phrase]</li>
+    <li>image-&gt;gelombang besar serangga [Color] [circumstance_phrase]</li>
+    <li>image-&gt;kabut tebal bintik hitam [circumstance_phrase]</li>
+    <li>circumstance_phrase-&gt;maju melalui [TerrainFeature]</li>
+    <li>circumstance_phrase-&gt;sepenuhnya mengelilingi [Community]</li>
+    <li>circumstance_phrase-&gt;menyerang [Quantity_adjphrase] [PersonJob]</li>
+    <li>circumstance_phrase-&gt;meledak dari tanah</li>
+    <li>circumstance_phrase-&gt;menyembelih [Quantity_adjphrase] [Animal]</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] mengorganisir perlawanan.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] menggunakan [Weapon] untuk bertahan.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] tergeletak di tanah, terluka.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] membalas dengan [PAWN_possessive] [Weapon].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] memakai ekspresi [AdjectiveBadass].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] memakai ekspresi [AdjectiveAngsty].</li>
+    <li>desc_sentence-&gt;Tanah dilapisi [Gore].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] meninggalkan area tersebut.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] meninggalkan area tersebut.</li>
+    <li>desc_sentence-&gt;Semua kehidupan hewan telah meninggalkan daerah tersebut.</li>
+  </Infestation.rulePack.rulesStrings>
+  <KidnappedColonist.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[KIDNAPPER_nameDef] menculik [VICTIM_nameDef]</li>
+    <li>tale_noun-&gt;[VICTIM_nameDef] diculik oleh [KIDNAPPER_nameDef]</li>
+    <li>tale_noun-&gt;penculikan [VICTIM_nameDef]</li>
+    <li>image-&gt;[KIDNAPPER_nameFull] membawa [VICTIM_nameFull] ke [KIDNAPPER_factionName] [circumstance_group]</li>
+    <li>image-&gt;[KIDNAPPER_nameFull] dari [KIDNAPPER_factionName] penculikan [VICTIM_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[KIDNAPPER_nameFull] penculikan [VICTIM_nameFull] [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;saat [VICTIM_pronoun] berputar kesakitan</li>
+    <li>circumstance_phrase-&gt;dengan efisiensi profesional</li>
+    <li>circumstance_phrase-&gt;secara kasar dan amatiran</li>
+    <li>circumstance_phrase-&gt;dengan kekuatan yang jelas berlebihan</li>
+    <li>circumstance_phrase-&gt;dengan kesenangan yang jelas</li>
+    <li>circumstance_phrase-&gt;sambil tersenyum dengan dominasi</li>
+    <li>circumstance_phrase-&gt;sambil berlumuran darah dan kotoran</li>
+    <li>desc_sentence-&gt;[VICTIM_nameDef] sepertinya sudah menyerah sepenuhnya.</li>
+    <li>desc_sentence-&gt;[VICTIM_nameDef] telah menutup mata [VICTIM_possessive], seolah berdoa kepada kekuatan yang lebih tinggi.</li>
+    <li>desc_sentence-&gt;[VICTIM_nameDef] terlihat menantang.</li>
+    <li>desc_sentence-&gt;[VICTIM_nameDef] berteriak marah dan ketakutan.</li>
+    <li>desc_sentence-&gt;[VICTIM_nameDef] terlihat rusak dan habis.</li>
+    <li>desc_sentence-&gt;[VICTIM_nameDef] tampaknya terluka parah.</li>
+  </KidnappedColonist.rulePack.rulesStrings>
+  <KilledBy.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[KILLER_nameDef] membunuh [VICTIM_nameDef]</li>
+    <li>tale_noun-&gt;[VICTIM_nameDef] dibunuh oleh [KILLER_nameDef]</li>
+    <li>tale_noun-&gt;pembunuhan [VICTIM_nameDef] oleh [KILLER_nameDef]</li>
+    <li>tale_noun-&gt;pembunuhan [VICTIM_nameDef]</li>
+    <li>image-&gt;[VICTIM_nameFull] dibunuh oleh [KILLER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[KILLER_nameFull] membunuh [VICTIM_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[KILLER_nameFull] mengakhiri hidup [VICTIM_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[KILLER_nameFull] membunuh secara brutal [VICTIM_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[VICTIM_nameFull] terbunuh [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;tampaknya tanpa penyesalan</li>
+    <li>circumstance_phrase-&gt;dengan efisiensi dingin</li>
+    <li>circumstance_phrase-&gt;dengan amarah yang membara</li>
+    <li>circumstance_phrase-&gt;dengan gerakan yang cepat dan efisien</li>
+    <li>circumstance_phrase-&gt;tanpa emosi atau ekspresi</li>
+    <li>circumstance_phrase-&gt;karena kebutuhan yang suram</li>
+    <li>circumstance_phrase-&gt;dengan cara yang pengecut dan setengah hati</li>
+    <li>desc_sentence-&gt;Matahari terbenam di belakang mereka sebagai gema simbolis dari peristiwa tersebut.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] lihatlah.</li>
+    <li>desc_sentence-&gt;[PersonJob] menonton secara senyap [side_position].</li>
+    <li>desc_sentence-&gt;Darah menggenang di sekitar tubuh [VICTIM_nameDef].</li>
+    <li>desc_sentence-&gt;Mata [VICTIM_nameDef] ditampilkan secara realistis tanpa kehidupan.</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] memamerkan gigi [KILLER_possessive].</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] nampaknya puas.</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] terlihat tertekan dengan apa yang dilakukan [KILLER_pronoun].</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] terlihat senang dengan situasi ini.</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] tampil penuh kemenangan.</li>
+  </KilledBy.rulePack.rulesStrings>
+  <KilledCapacity.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef]</li>
+    <li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] dengan [WEAPON_label]</li>
+    <li>image-&gt;Kapasitas [KILLER_nameFull] [cap_removal] [VICTIM_nameFull] untuk [CAPACITY_label] [with_weapon_optional]</li>
+    <li>image-&gt;[KILLER_nameFull] [wound_name_present] [VICTIM_nameFull] oleh [cap_removal] [VICTIM_possessive] [CAPACITY_label] [with_weapon_optional]</li>
+    <li>cap_removal-&gt;menghancurkan</li>
+    <li>cap_removal-&gt;menghilangkan</li>
+    <li>cap_removal-&gt;akhir</li>
+    <li>wound_name_past-&gt;dibunuh</li>
+    <li>wound_name_past-&gt;dieksekusi</li>
+    <li>wound_name_past-&gt;dibunuh</li>
+    <li>wound_name_past-&gt;dihilangkan</li>
+    <li>wound_name_present-&gt;membunuh</li>
+    <li>wound_name_present-&gt;mengeksekusi</li>
+    <li>wound_name_present-&gt;membunuh</li>
+    <li>wound_name_present-&gt;menghilangkan</li>
+    <li>with_weapon_optional-&gt;dengan [WEAPON_label] [circumstance_group]</li>
+    <li>with_weapon_optional-&gt;[circumstance_group]</li>
+    <li>circumstance_phrase-&gt;tampaknya tanpa penyesalan</li>
+    <li>circumstance_phrase-&gt;dengan efisiensi dingin</li>
+    <li>circumstance_phrase-&gt;dengan gerakan yang cepat dan efisien</li>
+    <li>circumstance_phrase-&gt;tanpa emosi atau ekspresi</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] lihatlah.</li>
+    <li>desc_sentence-&gt;[PersonJob] menonton secara senyap [side_position].</li>
+    <li>desc_sentence-&gt;[VICTIM_nameDef] terlihat [AdjectiveAngsty].</li>
+    <li>desc_sentence-&gt;Mata [VICTIM_nameDef] tertutup.</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] nampaknya puas.</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] terlihat tertekan dengan apa yang dilakukan [KILLER_pronoun].</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] terlihat senang dengan situasi ini.</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] tampil penuh kemenangan.</li>
+  </KilledCapacity.rulePack.rulesStrings>
+  <KilledLongRange.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] pada jarak ekstrim</li>
+    <li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] pada jarak ekstrim dengan [WEAPON_label]</li>
+    <li>tale_noun-&gt;[wound_name_present] jarak jauh dari [VICTIM_nameDef] oleh [KILLER_nameDef]</li>
+    <li>tale_noun-&gt;[wound_name_present] jarak jauh dari [VICTIM_nameDef] oleh [KILLER_nameDef] dengan [WEAPON_label]</li>
+    <li>image-&gt;[KILLER_nameFull] membidik [VICTIM_nameFull] [with_weapon_optional]</li>
+    <li>image-&gt;[KILLER_nameFull] [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
+    <li>image-&gt;[KILLER_nameFull] dengan dingin [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
+    <li>wound_name_past-&gt;dibunuh</li>
+    <li>wound_name_past-&gt;terbunuh</li>
+    <li>wound_name_past-&gt;disembelih</li>
+    <li>wound_name_past-&gt;dihilangkan</li>
+    <li>wound_name_present-&gt;pembunuhan</li>
+    <li>wound_name_present-&gt;membunuh</li>
+    <li>wound_name_present-&gt;penyembelihan</li>
+    <li>wound_name_present-&gt;menghilangkan</li>
+    <li>with_weapon_optional-&gt;dengan [WEAPON_label] [circumstance_group]</li>
+    <li>with_weapon_optional-&gt;[circumstance_group]</li>
+    <li>circumstance_phrase-&gt;tampaknya tanpa penyesalan</li>
+    <li>circumstance_phrase-&gt;dengan efisiensi dingin</li>
+    <li>circumstance_phrase-&gt;dari jarak jauh</li>
+    <li>circumstance_phrase-&gt;dari ketinggian</li>
+    <li>circumstance_phrase-&gt;tanpa emosi atau ekspresi</li>
+    <li>circumstance_phrase-&gt;dengan cara yang pengecut dan setengah hati</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] lihatlah.</li>
+    <li>desc_sentence-&gt;[PersonJob] menonton secara senyap [side_position].</li>
+    <li>desc_sentence-&gt;[VICTIM_nameDef] terlihat [AdjectiveAngsty].</li>
+    <li>desc_sentence-&gt;Mata [VICTIM_nameDef] tertutup.</li>
+    <li>desc_sentence-&gt;[VICTIM_nameDef] tercakup dalam [Gore].</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] memamerkan gigi [KILLER_possessive].</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] nampaknya puas.</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] terlihat tertekan dengan apa yang dilakukan [KILLER_pronoun].</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] terlihat senang dengan situasi ini.</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] tampil penuh kemenangan.</li>
+  </KilledLongRange.rulePack.rulesStrings>
+  <KilledMajorThreat.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef]</li>
+    <li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] dengan [WEAPON_label]</li>
+    <li>tale_noun-&gt;[wound_name_present] dari [VICTIM_nameDef] oleh [KILLER_nameDef]</li>
+    <li>tale_noun-&gt;[wound_name_present] dari [VICTIM_nameDef] oleh [KILLER_nameDef] dengan [WEAPON_label]</li>
+    <li>image-&gt;[VICTIM_nameFull] menjadi [wound_name_past] oleh [KILLER_nameFull] [with_weapon_optional]</li>
+    <li>image-&gt;[KILLER_nameFull] [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
+    <li>image-&gt;[KILLER_nameFull] secara brutal [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
+    <li>image-&gt;[VICTIM_nameFull] menjadi [wound_name_past] [with_weapon_optional]</li>
+    <li>wound_name_past-&gt;terbunuh</li>
+    <li>wound_name_past-&gt;dikalahkan</li>
+    <li>wound_name_past-&gt;mengatasi</li>
+    <li>wound_name_present-&gt;membunuh</li>
+    <li>wound_name_present-&gt;mengalahkan</li>
+    <li>wound_name_present-&gt;mengatasi</li>
+    <li>with_weapon_optional-&gt;dengan [WEAPON_label] [circumstance_group]</li>
+    <li>with_weapon_optional-&gt;[circumstance_group]</li>
+    <li>circumstance_phrase-&gt;dengan efisiensi dingin</li>
+    <li>circumstance_phrase-&gt;dengan gerakan yang cepat dan efisien</li>
+    <li>circumstance_phrase-&gt;tanpa emosi atau ekspresi</li>
+    <li>circumstance_phrase-&gt;dengan kepahlawanan yang besar</li>
+    <li>circumstance_phrase-&gt;dengan kekuatan yang luar biasa</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] lihatlah.</li>
+    <li>desc_sentence-&gt;[PersonJob] menonton secara senyap [side_position].</li>
+    <li>desc_sentence-&gt;[VICTIM_nameDef] terlihat [AdjectiveAngsty].</li>
+    <li>desc_sentence-&gt;Mata [VICTIM_nameDef] tertutup.</li>
+    <li>desc_sentence-&gt;[VICTIM_nameDef] tercakup dalam [Gore].</li>
+    <li>desc_sentence-&gt;[VICTIM_nameDef] dan [KILLER_nameDef] keduanya tercakup dalam [Gore].</li>
+    <li>desc_sentence-&gt;Mayat [VICTIM_nameDef] menjulang di atas [KILLER_nameDef].</li>
+    <li>desc_sentence-&gt;Mayat besar [VICTIM_nameDef] menutupi [TerrainFeature].</li>
+    <li>desc_sentence-&gt;Mata [VICTIM_nameDef] bersinar [Color].</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] tercakup dalam [Gore].</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] memamerkan gigi [KILLER_possessive].</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] nampaknya puas.</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] tampil penuh kemenangan.</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] terlihat [AdjectiveBadass].</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] bersinar dengan aura heroik.</li>
+  </KilledMajorThreat.rulePack.rulesStrings>
+  <KilledMelee.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] dalam pertempuran jarak dekat</li>
+    <li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] dalam jarak dekat dengan [WEAPON_label]</li>
+    <li>tale_noun-&gt;jarak dekat [wound_name_present] dari [VICTIM_nameDef] oleh [KILLER_nameDef]</li>
+    <li>tale_noun-&gt;pertarungan jarak dekat [wound_name_present] dari [VICTIM_nameDef] oleh [KILLER_nameDef] dengan [WEAPON_label]</li>
+    <li>image-&gt;[VICTIM_nameFull] menjadi [wound_name_past] oleh [KILLER_nameFull] [with_weapon_optional]</li>
+    <li>image-&gt;[KILLER_nameFull] [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
+    <li>image-&gt;[KILLER_nameFull] secara brutal [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
+    <li>image-&gt;[VICTIM_nameFull] menjadi [wound_name_past] [with_weapon_optional]</li>
+    <li>wound_name_past-&gt;dibunuh</li>
+    <li>wound_name_past-&gt;terbunuh</li>
+    <li>wound_name_past-&gt;disembelih</li>
+    <li>wound_name_past-&gt;dimutilasi</li>
+    <li>wound_name_present-&gt;pembunuhan</li>
+    <li>wound_name_present-&gt;membunuh</li>
+    <li>wound_name_present-&gt;penyembelihan</li>
+    <li>wound_name_present-&gt;mutilasi</li>
+    <li>with_weapon_optional-&gt;dengan [WEAPON_label] [circumstance_group]</li>
+    <li>with_weapon_optional-&gt;[circumstance_group]</li>
+    <li>circumstance_phrase-&gt;tampaknya tanpa penyesalan</li>
+    <li>circumstance_phrase-&gt;dengan efisiensi dingin</li>
+    <li>circumstance_phrase-&gt;dengan gerakan yang cepat dan efisien</li>
+    <li>circumstance_phrase-&gt;tanpa emosi atau ekspresi</li>
+    <li>circumstance_phrase-&gt;dengan cara yang pengecut dan setengah hati</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] lihatlah.</li>
+    <li>desc_sentence-&gt;[PersonJob] menonton secara senyap [side_position].</li>
+    <li>desc_sentence-&gt;[VICTIM_nameDef] terlihat [AdjectiveAngsty].</li>
+    <li>desc_sentence-&gt;Mata [VICTIM_nameDef] tertutup.</li>
+    <li>desc_sentence-&gt;[VICTIM_nameDef] tercakup dalam [Gore].</li>
+    <li>desc_sentence-&gt;[VICTIM_nameDef] dan [KILLER_nameDef] keduanya tercakup dalam [Gore].</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] tercakup dalam [Gore].</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] memamerkan gigi [KILLER_possessive].</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] nampaknya puas.</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] terlihat tertekan dengan apa yang dilakukan [KILLER_pronoun].</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] terlihat senang dengan situasi ini.</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] tampil penuh kemenangan.</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] memasang ekspresi liar.</li>
+  </KilledMelee.rulePack.rulesStrings>
+  <KilledMortar.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] dengan mortar</li>
+    <li>tale_noun-&gt;[VICTIM_nameDef] dibunuh oleh artileri [KILLER_nameDef]</li>
+    <li>image-&gt;[KILLER_nameFull] dengan hati-hati menyetel tabung penyala [circumstance_group]</li>
+    <li>image-&gt;[KILLER_nameFull] melihat ke kejauhan [circumstance_group]</li>
+    <li>image-&gt;[KILLER_nameFull] melakukan perhitungan di atas kertas [circumstance_group]</li>
+    <li>image-&gt;[KILLER_nameFull] menguji arah angin [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;sementara [VICTIM_nameFull] dikonsumsi dalam ledakan besar</li>
+    <li>circumstance_phrase-&gt;sebagai cangkang melengkung ke bawah menuju [VICTIM_nameFull]</li>
+    <li>circumstance_phrase-&gt;sementara [VICTIM_nameFull] berjalan tanpa sadar</li>
+    <li>circumstance_phrase-&gt;saat [VICTIM_nameFull] berlari</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] lihatlah.</li>
+    <li>desc_sentence-&gt;[PersonJob] menonton secara senyap [side_position].</li>
+    <li>desc_sentence-&gt;[VICTIM_nameDef] terlihat [AdjectiveAngsty].</li>
+    <li>desc_sentence-&gt;[VICTIM_nameDef] tercakup dalam [Gore].</li>
+    <li>desc_sentence-&gt;[VICTIM_nameDef] dikelilingi oleh ledakan.</li>
+    <li>desc_sentence-&gt;[VICTIM_nameDef] dikelilingi oleh kawah.</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] nampaknya puas.</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] terlihat tertekan dengan apa yang dilakukan [KILLER_pronoun].</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] terlihat senang dengan situasi ini.</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] tampil penuh kemenangan.</li>
+  </KilledMortar.rulePack.rulesStrings>
+  <LandedInPod.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] mendarat di drop pod</li>
+    <li>image-&gt;[PAWN_nameFull] mendarat di drop pod [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] mendarat di drop pod [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menghantam bumi dalam drop pod [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] mengendarai drop pod [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;di depan [TerrainFeature]</li>
+    <li>circumstance_phrase-&gt;dengan kekuatan yang luar biasa</li>
+    <li>circumstance_phrase-&gt;dalam gumpalan debu dan batu</li>
+    <li>circumstance_phrase-&gt;dengan roket retro yang ditembakkan secara dramatis</li>
+    <li>circumstance_phrase-&gt;dalam pendaratan yang presisi</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] berkonsentrasi penuh pada kontrol.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] memiliki mata [PAWN_possessive] yang tertutup dan terlihat ketakutan.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] tidak sadarkan diri, lidah [PAWN_possessive] terjulur, air liur menetes.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] tersenyum dengan sukacita yang suram.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] sepertinya tidak tahu apa yang dilakukan [PAWN_pronoun].</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] diikat dengan mata tertutup [PAWN_possessive], sama sekali tidak berdaya.</li>
+    <li>desc_sentence-&gt;Ada jejak api yang menjilat bagian belakang polong.</li>
+    <li>desc_sentence-&gt;[Animal] di dekatnya melihat ke atas, terkejut.</li>
+    <li>desc_sentence-&gt;[Animal] melarikan diri dari dampak karena ketakutan.</li>
+    <li>desc_sentence-&gt;Ada [TerrainFeature] di latar belakang.</li>
+    <li>desc_sentence-&gt;[PersonJob] menonton tanpa suara dari jauh.</li>
+  </LandedInPod.rulePack.rulesStrings>
+  <LaunchedShip.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] melarikan diri dari planet ini</li>
+    <li>tale_noun-&gt;[PAWN_nameDef] lepas landas dengan pesawat luar angkasa</li>
+    <li>image-&gt;[PAWN_nameFull] diluncurkan menuju bintang [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berpacu menuju surga [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berakselerasi untuk menghindari kecepatan [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] mengemudikan roket [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;di depan [TerrainFeature]</li>
+    <li>circumstance_phrase-&gt;dengan kekuatan yang luar biasa</li>
+    <li>circumstance_phrase-&gt;dalam gumpalan debu dan batu</li>
+    <li>circumstance_phrase-&gt;dengan roket yang ditembakkan secara dramatis</li>
+    <li>circumstance_phrase-&gt;dalam lepas landas yang presisi</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] berkonsentrasi penuh pada kontrol.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] memiliki mata [PAWN_possessive] yang tertutup dan terlihat percaya diri.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] sedang tidur, mata [PAWN_possessive] terpejam dengan damai.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] tersenyum dengan sukacita yang suram.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] tampaknya sepenuhnya mengendalikan situasi.</li>
+    <li>desc_sentence-&gt;Ada jejak api yang menjilat bagian belakang kapal.</li>
+    <li>desc_sentence-&gt;[Animal] di dekatnya melihat ke atas, terkejut.</li>
+    <li>desc_sentence-&gt;[Animal] melarikan diri dari peluncuran karena ketakutan.</li>
+    <li>desc_sentence-&gt;Ada [TerrainFeature] di latar belakang.</li>
+    <li>desc_sentence-&gt;[PersonJob] menonton tanpa suara dari jauh.</li>
+  </LaunchedShip.rulePack.rulesStrings>
+  <ManhunterPack.rulePack.rulesStrings>
+    <li>tale_noun-&gt;pemburuan binatang buas yang mengancam [Community] [PAWN_nameDef]</li>
+    <li>tale_noun-&gt;[Community] [PAWN_nameDef] diserang oleh binatang gila</li>
+    <li>image-&gt;a [huge] [Animal] [circumstance_phrase]</li>
+    <li>image-&gt;[Quantity_adjphrase] [Animal] [circumstance_phrase]</li>
+    <li>image-&gt;sebuah [AdjectiveLarge] [Animal] [circumstance_phrase]</li>
+    <li>image-&gt;[Quantity_adjphrase] sosok bayangan [circumstance_phrase]</li>
+    <li>image-&gt;[Quantity_adjphrase] bayangan berkaki empat [circumstance_phrase]</li>
+    <li>circumstance_phrase-&gt;maju melalui [TerrainFeature]</li>
+    <li>circumstance_phrase-&gt;sepenuhnya mengelilingi [Community]</li>
+    <li>circumstance_phrase-&gt;menyerang [Quantity_adjphrase] [PersonJob]</li>
+    <li>circumstance_phrase-&gt;menyembelih [Quantity_adjphrase] [Animal]</li>
+    <li>circumstance_phrase-&gt;dimiliki oleh [hate_emotion]</li>
+    <li>circumstance_phrase-&gt;tercakup dalam [Gore]</li>
+    <li>hate_emotion-&gt;kebencian</li>
+    <li>hate_emotion-&gt;amarah</li>
+    <li>hate_emotion-&gt;kemarahan</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] mengorganisir perlawanan.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] menggunakan [Weapon] untuk bertahan.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] tergeletak di tanah, terluka.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] membalas dengan [PAWN_possessive] [Weapon].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] memakai ekspresi [AdjectiveBadass].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] memakai ekspresi [AdjectiveAngsty].</li>
+    <li>desc_sentence-&gt;Tanah dilapisi [Gore].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] meninggalkan area tersebut.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] meninggalkan area tersebut.</li>
+  </ManhunterPack.rulePack.rulesStrings>
+  <Marriage.rulePack.rulesStrings>
+    <li>tale_noun-&gt;pernikahan [SPOUSE1_nameDef] dan [SPOUSE2_nameDef]</li>
+    <li>image-&gt;[SPOUSE1_nameFull] menikah dengan [SPOUSE2_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[SPOUSE1_nameFull] mengucapkan [SPOUSE1_possessive] sumpah pernikahan kepada [SPOUSE2_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[SPOUSE1_nameFull] berjalan menyusuri lorong dengan [SPOUSE2_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[SPOUSE1_nameFull] berpegangan tangan dengan [SPOUSE2_nameFull] saat upacara pernikahan [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;dalam upacara yang bermartabat</li>
+    <li>circumstance_phrase-&gt;sementara keduanya tertawa riang</li>
+    <li>circumstance_phrase-&gt;sementara yang lain memandang dengan sungguh-sungguh</li>
+    <li>desc_sentence-&gt;[SPOUSE1_nameDef] meringkuk melawan [SPOUSE2_nameDef].</li>
+    <li>desc_sentence-&gt;[SPOUSE1_nameDef] menarik perhatian dengan [SPOUSE2_nameDef].</li>
+    <li>desc_sentence-&gt;[SPOUSE1_nameDef] meniupkan udara di [SPOUSE2_nameDef].</li>
+    <li>desc_sentence-&gt;[SPOUSE1_nameDef] terikat secara gaya dengan [SPOUSE2_nameDef].</li>
+    <li>desc_sentence-&gt;[SPOUSE1_nameDef] adalah gambar dekat-cermin dari [SPOUSE2_nameDef].</li>
+    <li>desc_sentence-&gt;[SPOUSE1_nameDef] menyentuh [SPOUSE2_nameDef] secara agresif.</li>
+  </Marriage.rulePack.rulesStrings>
+  <Meditated.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] bermeditasi</li>
+    <li>image-&gt;[PAWN_nameFull] duduk di bawah pohon [TreeType], [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] duduk dengan tenang, [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menatap ke kejauhan dan [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menutup mata [PAWN_possessive] dan [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;memancarkan ketenangan</li>
+    <li>circumstance_phrase-&gt;dengan senyuman yang tenang</li>
+    <li>circumstance_phrase-&gt;dengan senyum [VerbFriendly]</li>
+    <li>circumstance_phrase-&gt;bersinar lembut</li>
+    <li>circumstance_phrase-&gt;dikelilingi oleh aura [Color]</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob]s gaze upon [PAWN_pronoun].</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] dikelilingi oleh [Quantity_adjphrase] [Animal].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] beristirahat dengan tenang.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy] terpesona oleh pemandangan itu.</li>
+  </Meditated.rulePack.rulesStrings>
+  <MentalStateBerserk.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] mengamuk</li>
+    <li>image-&gt;[PAWN_nameFull] terbang dalam kemarahan yang mengamuk [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menjadi [circumstance_group] yang sangat gila</li>
+    <li>image-&gt;[PAWN_nameFull] tersandung ke depan dengan tampilan psikotik di wajah [PAWN_possessive] [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;saat mencoba melepaskan jubahnya</li>
+    <li>circumstance_phrase-&gt;tampaknya tanpa alasan</li>
+    <li>circumstance_phrase-&gt;sementara yang lain gemetar ketakutan</li>
+    <li>circumstance_phrase-&gt;saat seorang teman melarikan diri</li>
+    <li>circumstance_phrase-&gt;karena stres</li>
+    <li>circumstance_phrase-&gt;sebagai langkah terakhir</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] gemetar karena amarah yang tak terkendali.</li>
+    <li>desc_sentence-&gt;Gigi [PAWN_possessive] terlihat dalam geraman mematikan.</li>
+    <li>desc_sentence-&gt;Mata [PAWN_possessive] adalah kumpulan kegilaan yang mati.</li>
+    <li>desc_sentence-&gt;Ludah beterbangan dari mulut [PAWN_possessive] saat [PAWN_possessive] berteriak dengan amarah yang gila.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] telah kehilangan sebagian pakaian [PAWN_possessive].</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] meringis kesakitan.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] tampak tersenyum gila.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] digambarkan dengan wajah menggeram seperti [Animal].</li>
+    <li>desc_sentence-&gt;[Animal] secara simbolis mengelilingi kepala [PAWN_possessive].</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] memiliki kilatan mematikan di mata [PAWN_possessive].</li>
+    <li>desc_sentence-&gt;Seluruh tubuh [PAWN_possessive] tampak gemetar karena kebencian.</li>
+    <li>desc_sentence-&gt;Wajah [PAWN_possessive] diatur dalam tampilan ketenangan yang memutar.</li>
+    <li>desc_sentence-&gt;Setetes air mata mengalir di wajah [PAWN_possessive].</li>
+  </MentalStateBerserk.rulePack.rulesStrings>
+  <MentalStateGaveUp.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] menyerah dalam keputusasaan</li>
+    <li>image-&gt;[PAWN_nameFull] akhirnya menyerah di bawah tekanan [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] terisak tak terkendali [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] tersandung dengan ekspresi yang benar-benar rusak di wajah [PAWN_possessive] [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;saat mencoba melepaskan jubahnya</li>
+    <li>circumstance_phrase-&gt;tampaknya tanpa alasan</li>
+    <li>circumstance_phrase-&gt;saat orang lain menawarkan simpati</li>
+    <li>circumstance_phrase-&gt;saat seorang teman menangis</li>
+    <li>circumstance_phrase-&gt;karena stres</li>
+    <li>circumstance_phrase-&gt;sebagai langkah terakhir</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] meneteskan air mata di wajah [PAWN_possessive].</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] tertawa di tengah depresi [PAWN_possessive].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] melihat ke atas, seolah meminta bantuan dari atas.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] merobek pakaian [PAWN_possessive] sendiri.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] sepertinya sama sekali tidak menyadari apa yang ada di sekitar [PAWN_objective].</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] terlihat senang dan sedih secara bersamaan.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] ada noda di bagian depan [PAWN_possessive].</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] sepertinya kehilangan sepatunya.</li>
+    <li>desc_sentence-&gt;Rambut [PAWN_possessive] benar-benar acak-acakan.</li>
+  </MentalStateGaveUp.rulePack.rulesStrings>
+  <MeteoriteImpact.rulePack.rulesStrings>
+    <li>tale_noun-&gt;sebuah meteorit jatuh di dekat [Community] [PAWN_nameDef]</li>
+    <li>tale_noun-&gt;sebuah meteorit bertabrakan di dekat [Community] [PAWN_nameDef]</li>
+    <li>image-&gt;batu [AdjectiveLarge] mengikuti api [Color] [airborne_circumstance]</li>
+    <li>image-&gt;tempat yang bersinar terang [airborne_circumstance]</li>
+    <li>image-&gt;bola api [AdjectiveLarge] [Color] [airborne_circumstance]</li>
+    <li>airborne_circumstance-&gt;berkobar melintasi langit</li>
+    <li>airborne_circumstance-&gt;jatuh ke tanah dalam awan abu</li>
+    <li>airborne_circumstance-&gt;menumpahkan batu dan puing-puing saat terbang</li>
+    <li>image-&gt;monolit [AdjectiveLarge], [ground_circumstance]</li>
+    <li>image-&gt;batu hangus [AdjectiveLarge] [Color], [ground_circumstance]</li>
+    <li>image-&gt;pilar batu [Color], [ground_circumstance]</li>
+    <li>ground_circumstance-&gt;dikelilingi asap dan abu</li>
+    <li>ground_circumstance-&gt;merokok karena panas</li>
+    <li>ground_circumstance-&gt;dikelilingi oleh puing-puing cair</li>
+    <li>ground_circumstance-&gt;sebagian tertanam di dalam tanah</li>
+    <li>ground_circumstance-&gt;tergeletak di kawah yang retak</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] terlihat terkejut.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] melihatnya dengan penuh semangat.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] terlihat kaget.</li>
+    <li>desc_sentence-&gt;Angka [Quantity_adjphrase] mendekat dari [TerrainFeature] terdekat.</li>
+    <li>desc_sentence-&gt;Tokoh [Quantity_adjphrase] menyiapkan alat dan perlengkapan.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] berputar-putar dengan tidak menentu.</li>
+    <li>desc_sentence-&gt;Lingkungan sekitar sunyi dan membosankan.</li>
+  </MeteoriteImpact.rulePack.rulesStrings>
+  <MinedValuable.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] menambang lapisan [MATERIAL_label] yang kaya</li>
+    <li>image-&gt;[PAWN_nameFull] mengerjakan dinding [MATERIAL_label] dengan alat penambangan, [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] memegang sebagian [MATERIAL_label], [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] bersandar pada dinding [MATERIAL_label], [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] mengoordinasikan tim penggalian melawan aliran kaya [MATERIAL_label], [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] dengan cermat memeriksa rangkaian kaya [MATERIAL_label], [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;berkeringat banyak</li>
+    <li>circumstance_phrase-&gt;memakai ekspresi [AdjectiveFriendly]</li>
+    <li>circumstance_phrase-&gt;memakai ekspresi [AdjectiveFriendly]</li>
+    <li>circumstance_phrase-&gt;tersenyum bangga</li>
+    <li>circumstance_phrase-&gt;ekspresi puas di wajah [PAWN_possessive]</li>
+    <li>desc_sentence-&gt;Bantuan [Quantity_adjphrase] [ally].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] berkeliaran di area tersebut.</li>
+    <li>desc_sentence-&gt;Ada [Community] di latar belakang.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] pembuluh darah selanjutnya terlihat di kejauhan.</li>
+    <li>desc_sentence-&gt;[TerrainFeature] terlihat di kejauhan.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] berkeringat dan kotor karena pekerjaan.</li>
+  </MinedValuable.rulePack.rulesStrings>
+  <PlayedGame.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] bersantai di [OBJECT_label]</li>
+    <li>tale_noun-&gt;[PAWN_nameDef] bermain game di [OBJECT_label]</li>
+    <li>tale_noun-&gt;[PAWN_nameDef] menikmati [PAWN_objective]self di [OBJECT_label]</li>
+    <li>image-&gt;[PAWN_nameFull] menunggu di kursi, [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] siap di atas [OBJECT_label], [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] duduk di sebelah [OBJECT_label], [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menang di [OBJECT_label], [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] kalah di [OBJECT_label], [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;tegang dengan energi</li>
+    <li>circumstance_phrase-&gt;[PAWN_possessive] tubuh kendur dan rileks</li>
+    <li>circumstance_phrase-&gt;merencanakan [PAWN_possessive] tindakan selanjutnya</li>
+    <li>circumstance_phrase-&gt;memijat lembut pergelangan tangan [PAWN_possessive]</li>
+    <li>circumstance_phrase-&gt;[angstyverb] dengan ekspresi [AdjectiveAngsty]</li>
+    <li>circumstance_phrase-&gt;mengenakan tampilan [AdjectiveAngsty]</li>
+    <li>circumstance_phrase-&gt;[angstyverb]</li>
+    <li>desc_sentence-&gt;Aurora [Color] bersinar di latar belakang.</li>
+    <li>desc_sentence-&gt;Di kejauhan terlihat [Community].</li>
+    <li>desc_sentence-&gt;Di kejauhan terlihat [TerrainFeature].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] juga diputar.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] bermain di dekatnya.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] bersinar dengan aura [Color].</li>
+    <li>desc_sentence-&gt;Fitur [PAWN_nameDef] dilebih-lebihkan.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] menjulang di atas tempat kejadian.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] terpuruk dalam kekalahan.</li>
+  </PlayedGame.rulePack.rulesStrings>
+  <Prayed.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] berdoa</li>
+    <li>tale_noun-&gt;[PAWN_nameDef] berdoa kepada kekuatan yang lebih tinggi</li>
+    <li>image-&gt;[PAWN_nameFull] menatap ke kejauhan dan [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menutup mata [PAWN_possessive] dan [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menggenggam tangan [PAWN_possessive] dan [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] melihat ke langit dan [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;memancarkan ketenangan</li>
+    <li>circumstance_phrase-&gt;berbisik pelan</li>
+    <li>circumstance_phrase-&gt;memasang ekspresi penuh harapan</li>
+    <li>circumstance_phrase-&gt;bersinar lembut</li>
+    <li>circumstance_phrase-&gt;dikelilingi oleh aura [Color]</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob]s gaze upon [PAWN_pronoun].</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] dikelilingi oleh [Quantity_adjphrase] [Animal].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] beristirahat dengan tenang.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy] terpesona oleh pemandangan itu.</li>
+  </Prayed.rulePack.rulesStrings>
+  <PutIntoCryptosleep.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[CARRIER_nameDef] memasukkan [SLEEPER_nameDef] ke dalam cryptosleep</li>
+    <li>image-&gt;[CARRIER_nameFull] menempatkan [SLEEPER_nameDef] di dalam peti cryptosleep [circumstance_group]</li>
+    <li>image-&gt;[CARRIER_nameFull] membuka peti mati cryptosleep kosong sambil mendukung [SLEEPER_nameDef] [circumstance_group]</li>
+    <li>image-&gt;[CARRIER_nameFull] menyegel [SLEEPER_nameDef] di dalam peti cryptosleep [circumstance_group]</li>
+    <li>image-&gt;[CARRIER_nameFull] berjalan pergi saat [SLEEPER_nameDef] melihat melalui dinding peti mati cryptosleep [circumstance_group]</li>
+    <li>circumstance_phrase(p=3)-&gt;dengan ekspresi [AdjectiveAny]</li>
+    <li>circumstance_phrase-&gt;sambil tenggelam dalam pikiran</li>
+    <li>circumstance_phrase-&gt;sambil menatap [TerrainFeature] di kejauhan</li>
+    <li>circumstance_phrase-&gt;dengan ketegangan yang terlihat di antara keduanya</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] beristirahat di dekat lokasi kejadian.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy] mendekati area tersebut.</li>
+    <li>desc_sentence-&gt;[CARRIER_nameDef] memancarkan tekad.</li>
+    <li>desc_sentence-&gt;[SLEEPER_nameDef] tampak terluka.</li>
+    <li>desc_sentence-&gt;[SLEEPER_nameDef] terlihat kelelahan.</li>
+    <li>desc_sentence-&gt;Peti mati cryptosleep berisi [Quantity_adjphrase] mengelilingi tempat kejadian.</li>
+  </PutIntoCryptosleep.rulePack.rulesStrings>
+  <Raid.rulePack.rulesStrings>
+    <li>tale_noun-&gt;penggerebekan terhadap [Community] [PAWN_nameDef]</li>
+    <li>tale_noun-&gt;serangan terhadap [Community] [PAWN_nameDef]</li>
+    <li>tale_noun-&gt;[PAWN_nameDef] [Community] diserang oleh [Enemy]</li>
+    <li>image-&gt;[Quantity_adjphrase] [Enemy] [circumstance_phrase]</li>
+    <li>image-&gt;tentara [circumstance_phrase]</li>
+    <li>image-&gt;kekuatan yang luar biasa [circumstance_phrase]</li>
+    <li>image-&gt;kekuatan penyerang [circumstance_phrase]</li>
+    <li>image-&gt;spanduk [Color] bergaya [circumstance_phrase]</li>
+    <li>image-&gt;[Enemy] [circumstance_phrase] yang sangat besar</li>
+    <li>circumstance_phrase-&gt;maju melalui [TerrainFeature]</li>
+    <li>circumstance_phrase-&gt;sepenuhnya mengelilingi [Community]</li>
+    <li>circumstance_phrase-&gt;menyerang [Quantity_adjphrase] [PersonJob]</li>
+    <li>circumstance_phrase-&gt;bersorak kemenangan</li>
+    <li>circumstance_phrase-&gt;mengacungkan [Weapon]</li>
+    <li>circumstance_phrase-&gt;tercakup dalam [Gore]</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] mengorganisir perlawanan sementara [defender_circumstance].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] menggunakan [Weapon] untuk bertahan sementara [defender_circumstance].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] tergeletak di tanah, terluka.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] membalas dengan [PAWN_possessive] [Weapon] sementara [defender_circumstance].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] berdiri setinggi gedung, [defender_circumstance].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] memakai ekspresi [AdjectiveBadass].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] memakai ekspresi [AdjectiveAngsty].</li>
+    <li>desc_sentence-&gt;Tanah dilapisi [Gore].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] meninggalkan area tersebut.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] meninggalkan area tersebut.</li>
+    <li>defender_circumstance-&gt;berteriak penuh kemenangan</li>
+    <li>defender_circumstance-&gt;bersinar [Color]</li>
+    <li>defender_circumstance-&gt;mengangkat tinju sebagai pembangkangan</li>
+    <li>defender_circumstance-&gt;melenturkan otot [PAWN_possessive]</li>
+  </Raid.rulePack.rulesStrings>
+  <ReadBook.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] menyelesaikan [THING_title]</li>
+    <li>image-&gt;[PAWN_nameFull] menutup [THING_title] untuk terakhir kalinya, senyum puas menghiasi wajah [PAWN_possessive] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] membalik halaman [THING_title], menyerap pengetahuan dalam [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menempatkan [THING_title] kembali ke rak, rasa pencapaian terpancar dari [PAWN_objective] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] duduk dalam kontemplasi yang tenang, merenungkan kebenaran mendalam di dalam [THING_title] [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;sambil bersantai di pojok baca favorit [PAWN_possessive]</li>
+    <li>circumstance_phrase-&gt;dengan secangkir teh di sisi [PAWN_possessive]</li>
+    <li>circumstance_phrase-&gt;di bawah cahaya lembut lampu baca</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] dikelilingi oleh catatan [PAWN_possessive] di [THING_title].</li>
+    <li>desc_sentence-&gt;Mata [PAWN_nameDef] berbinar dengan kebijaksanaan baru.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] selamanya diubah oleh ajaran [THING_title].</li>
+    <li>desc_sentence-&gt;Ada perasaan bahwa beberapa rahasia belum terungkap.</li>
+  </ReadBook.rulePack.rulesStrings>
+  <Recruited.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[RECRUITER_nameDef] merekrut [JOINER_nameDef]</li>
+    <li>tale_noun-&gt;[JOINER_nameDef] direkrut oleh [RECRUITER_nameDef]</li>
+    <li>tale_noun-&gt;perekrutan [JOINER_nameDef]</li>
+    <li>image-&gt;[RECRUITER_nameFull] merekrut [JOINER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[RECRUITER_nameFull] menyambut [JOINER_nameFull] saat [JOINER_pronoun] menjadi kolonis [circumstance_group]</li>
+    <li>image-&gt;[RECRUITER_nameFull] berbicara dengan meyakinkan kepada [JOINER_nameFull] [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;dengan niat baik yang jelas</li>
+    <li>circumstance_phrase-&gt;dengan jabat tangan yang hangat</li>
+    <li>circumstance_phrase-&gt;dengan senyuman di sekelilingnya</li>
+    <li>circumstance_phrase-&gt;di depan seluruh koloni</li>
+    <li>circumstance_phrase-&gt;di sel penjara</li>
+    <li>desc_sentence-&gt;[JOINER_nameDef] mengangguk mengerti.</li>
+    <li>desc_sentence-&gt;[JOINER_nameDef] tersenyum dan melakukan kontak mata.</li>
+    <li>desc_sentence-&gt;[JOINER_nameDef] terlihat lega.</li>
+    <li>desc_sentence-&gt;[JOINER_nameDef] tampak penuh harapan.</li>
+  </Recruited.rulePack.rulesStrings>
+  <ShipPartCrash.rulePack.rulesStrings>
+    <li>tale_noun-&gt;bagian kapal kuno jatuh di dekat [Community] [PAWN_nameDef]</li>
+    <li>tale_noun-&gt;bagian kapal kuno mendarat di dekat [Community] [PAWN_nameDef]</li>
+    <li>tale_noun-&gt;bagian kapal yang rusak mendarat di dekat [Community] [PAWN_nameDef]</li>
+    <li>image-&gt;a [huge] [Mechanoid] [circumstance_phrase]</li>
+    <li>image-&gt;pasukan [Mechanoid] [circumstance_phrase]</li>
+    <li>image-&gt;[Quantity_adjphrase] [Mechanoid] [circumstance_phrase]</li>
+    <li>image-&gt;sebuah [AdjectiveLarge] [Mechanoid] [circumstance_phrase]</li>
+    <li>image-&gt;[Quantity_adjphrase] [Mechanoid] siluet [circumstance_phrase]</li>
+    <li>image-&gt;[Quantity_adjphrase] [Mechanoid] dengan sensor [Color] yang bersinar [circumstance_phrase]</li>
+    <li>circumstance_phrase-&gt;maju melalui [TerrainFeature]</li>
+    <li>circumstance_phrase-&gt;sepenuhnya mengelilingi [Community]</li>
+    <li>circumstance_phrase-&gt;menyerang [Quantity_adjphrase] [PersonJob]</li>
+    <li>circumstance_phrase-&gt;menyembelih [Quantity_adjphrase] [Animal]</li>
+    <li>circumstance_phrase-&gt;tercakup dalam [Gore]</li>
+    <li>circumstance_phrase-&gt;penyok dan memicu</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] mengorganisir perlawanan sementara [defender_circumstance].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] menggunakan [Weapon] untuk bertahan sementara [defender_circumstance].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] tergeletak di tanah, terluka.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] membalas dengan [PAWN_possessive] [Weapon] sementara [defender_circumstance].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] berdiri setinggi gedung, [defender_circumstance].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] memakai ekspresi [AdjectiveBadass].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] memakai ekspresi [AdjectiveAngsty].</li>
+    <li>desc_sentence-&gt;Tanah dilapisi [Gore].</li>
+    <li>desc_sentence-&gt;Tanahnya dilapisi besi tua.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] meninggalkan area tersebut.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] meninggalkan area tersebut.</li>
+    <li>defender_circumstance-&gt;berteriak penuh kemenangan</li>
+    <li>defender_circumstance-&gt;bersinar [Color]</li>
+    <li>defender_circumstance-&gt;mengangkat tinju sebagai pembangkangan</li>
+    <li>defender_circumstance-&gt;melenturkan otot [PAWN_possessive]</li>
+  </ShipPartCrash.rulePack.rulesStrings>
+  <SocialFight.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[INITIATOR_nameDef] [fight_name_present] [RESPONDER_nameDef]</li>
+    <li>image-&gt;[INITIATOR_nameFull] menghina [RESPONDER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[INITIATOR_nameFull] mengejek [RESPONDER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[INITIATOR_nameFull] mengancam [RESPONDER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[INITIATOR_nameFull] mengintimidasi [RESPONDER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[INITIATOR_nameFull] menyerang [RESPONDER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[INITIATOR_nameFull] menyerang [RESPONDER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[INITIATOR_nameFull] meninju [RESPONDER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[INITIATOR_nameFull] menendang [RESPONDER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[INITIATOR_nameFull] meringkuk dari [RESPONDER_nameFull] [circumstance_group]</li>
+    <li>fight_name_present-&gt;menyerang</li>
+    <li>fight_name_present-&gt;menyerang</li>
+    <li>fight_name_present-&gt;berkelahi</li>
+    <li>circumstance_phrase-&gt;sedangkan [RESPONDER_nameDef] menghina [INITIATOR_objective]</li>
+    <li>circumstance_phrase-&gt;sementara [RESPONDER_nameDef] mengejek [INITIATOR_objective]</li>
+    <li>circumstance_phrase-&gt;sementara [RESPONDER_nameDef] mengancam [INITIATOR_objective]</li>
+    <li>circumstance_phrase-&gt;sementara [RESPONDER_nameDef] mengintimidasi [INITIATOR_objective]</li>
+    <li>circumstance_phrase-&gt;sementara [RESPONDER_nameDef] menyerang [INITIATOR_objective]</li>
+    <li>circumstance_phrase-&gt;sementara [RESPONDER_nameDef] menyerang [INITIATOR_objective]</li>
+    <li>circumstance_phrase-&gt;sementara [RESPONDER_nameDef] meninju [INITIATOR_objective]</li>
+    <li>circumstance_phrase-&gt;sementara [RESPONDER_nameDef] menendang [INITIATOR_objective]</li>
+    <li>circumstance_phrase-&gt;sementara [RESPONDER_nameDef] gemetar ketakutan dari [INITIATOR_objective]</li>
+    <li>desc_sentence-&gt;[target] muncul tanpa penyesalan.</li>
+    <li>desc_sentence-&gt;[target] dikonsumsi dengan amarah yang membara.</li>
+    <li>desc_sentence-&gt;[target] tidak memiliki emosi atau ekspresi.</li>
+    <li>desc_sentence-&gt;Badan [target] dilapisi [Gore].</li>
+    <li>desc_sentence-&gt;[target] berteriak dengan marah.</li>
+    <li>desc_sentence-&gt;[target] tampak terluka.</li>
+    <li>desc_sentence-&gt;Mata [target] bersinar [Color].</li>
+    <li>target-&gt;[INITIATOR_nameDef]</li>
+    <li>target-&gt;[RESPONDER_nameDef]</li>
+  </SocialFight.rulePack.rulesStrings>
+  <SoldPrisoner.rulePack.rulesStrings>
+    <li>tale_noun-&gt;penjualan [PRISONER_nameDef] kepada pedagang</li>
+    <li>tale_noun-&gt;[SELLER_nameDef] menjual [PRISONER_nameDef] sebagai budak</li>
+    <li>tale_noun-&gt;[PRISONER_nameDef] dijual sebagai budak oleh [SELLER_nameDef]</li>
+    <li>image-&gt;[TRADER_nameFull] membeli [PRISONER_nameFull] dari [SELLER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[SELLER_nameFull] menjual [PRISONER_nameFull] ke [TRADER_nameFull] [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;seperti yang dilihat oleh kolonis lainnya dengan ketidaksetujuan</li>
+    <li>circumstance_phrase-&gt;sedangkan [SELLER_nameDef] menghitung uang [TRADER_possessive]</li>
+    <li>circumstance_phrase-&gt;sementara [PRISONER_nameDef] mengerang sedih</li>
+    <li>circumstance_phrase-&gt;membuat [PRISONER_nameDef] kecewa</li>
+    <li>desc_sentence-&gt;[TRADER_nameDef] tersenyum jahat.</li>
+    <li>desc_sentence-&gt;[SELLER_nameDef] tertawa terbahak-bahak.</li>
+    <li>desc_sentence-&gt;[SELLER_nameDef] dengan enggan menyerahkan [PRISONER_nameDef] kepada pedagang.</li>
+    <li>desc_sentence-&gt;[PRISONER_nameDef] menatap dengan menantang pada master baru [PRISONER_possessive].</li>
+    <li>desc_sentence-&gt;[TRADER_nameDef] menyeret [PRISONER_nameDef] dengan rantai [PRISONER_possessive].</li>
+    <li>desc_sentence-&gt;[PRISONER_nameDef] menatap [SELLER_nameDef], merencanakan balas dendam [PRISONER_possessive].</li>
+    <li>desc_sentence-&gt;[PRISONER_nameDef] menangis.</li>
+    <li>desc_sentence-&gt;[PRISONER_nameDef] meludahi wajah [SELLER_nameDef].</li>
+    <li>desc_sentence-&gt;[PRISONER_nameDef] meleleh ke dalam tanah.</li>
+    <li>desc_sentence-&gt;[SELLER_nameDef] menyodorkan rantai [PRISONER_nameDef] ke tangan [TRADER_nameDef].</li>
+    <li>desc_sentence-&gt;Suasana putus asa menyelimuti situasi ini.</li>
+  </SoldPrisoner.rulePack.rulesStrings>
+  <Stripped.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[TAKER_nameDef] pengupasan [STRIPPED_nameDef]</li>
+    <li>image-&gt;[TAKER_nameFull] melepas jubah [STRIPPED_nameFull] di depan umum [circumstance_group]</li>
+    <li>image-&gt;[TAKER_nameFull] melepas pakaian [STRIPPED_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[TAKER_nameFull] memegang setumpuk [Apparel] sambil berdiri di samping [STRIPPED_nameFull], yang telanjang bulat [circumstance_group]</li>
+    <li>image-&gt;[TAKER_nameFull] menunggu dengan sabar saat [STRIPPED_nameFull] melepas pakaian [STRIPPED_possessive] [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;dengan perasaan mempunyai tujuan</li>
+    <li>circumstance_phrase-&gt;tanpa sedikit pun rasa malu</li>
+    <li>circumstance_phrase-&gt;sementara yang lain melihat</li>
+    <li>circumstance_phrase-&gt;tanpa alasan yang jelas</li>
+    <li>circumstance_phrase-&gt;sementara hewan-hewan kebingungan melihatnya</li>
+    <li>desc_sentence-&gt;[STRIPPED_nameDef] tampak terangsang.</li>
+    <li>desc_sentence-&gt;[STRIPPED_nameDef] tertutup kelembapan yang tidak dapat dijelaskan.</li>
+    <li>desc_sentence-&gt;[STRIPPED_nameDef] terengah-engah tanpa alasan yang jelas.</li>
+    <li>desc_sentence-&gt;[STRIPPED_nameDef] sedang membelai semak.</li>
+    <li>desc_sentence-&gt;[STRIPPED_nameDef] hanya memakai ekspresi [AdjectiveAngsty].</li>
+  </Stripped.rulePack.rulesStrings>
+  <StruckMineable.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] mencolok [THING_label]</li>
+    <li>image-&gt;[PAWN_nameFull] mencolok [THING_label] [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;saat menambang</li>
+    <li>circumstance_phrase-&gt;sambil menggali</li>
+    <li>circumstance_phrase-&gt;saat melakukan terowongan</li>
+    <li>circumstance_phrase-&gt;dengan ekspresi terkejut</li>
+    <li>circumstance_phrase-&gt;dengan ekspresi puas</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] sedang menyeka alis [PAWN_possessive].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] melompat kegirangan.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] sedang melakukan tos kepada seorang teman.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] berteriak kegirangan.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] tertawa tak terkendali.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] berkeringat dan kotor karena pekerjaan.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] berkeringat dan kotor karena pekerjaan.</li>
+  </StruckMineable.rulePack.rulesStrings>
+  <TamedAnimal.rulePack.rulesStrings>
+    <li>tale_noun-&gt;penjinakan [ANIMAL_nameDef] oleh [TAMER_nameDef]</li>
+    <li>tale_noun-&gt;Penjinakan [TAMER_nameDef] atas [ANIMAL_nameDef]</li>
+    <li>image-&gt;[TAMER_nameFull] whispering to a skittish [ANIMAL_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[TAMER_nameFull] calming a wild [ANIMAL_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[TAMER_nameFull] berbisik kepada [ANIMAL_label] [circumstance_group] yang gelisah</li>
+    <li>image-&gt;[TAMER_nameFull] menenangkan [ANIMAL_label] [circumstance_group] yang liar</li>
+    <li>circumstance_phrase-&gt;dengan sangat hati-hati dan hati-hati</li>
+    <li>circumstance_phrase-&gt;sambil tersenyum</li>
+    <li>circumstance_phrase-&gt;sambil kelelahan tapi bahagia</li>
+    <li>desc_sentence-&gt;[ANIMAL_nameDef] menggeram dengan agresif.</li>
+    <li>desc_sentence-&gt;[ANIMAL_nameDef] terlihat mengantuk dan mabuk cinta.</li>
+    <li>desc_sentence-&gt;[ANIMAL_nameDef] tampaknya berada dalam kondisi terhipnotis.</li>
+    <li>desc_sentence-&gt;[ANIMAL_nameDef] terlihat takut tapi tertarik.</li>
+    <li>desc_sentence-&gt;[ANIMAL_nameDef] tampak terpesona.</li>
+    <li>desc_sentence-&gt;[TAMER_nameDef] memproyeksikan rasa cinta yang kuat terhadap [ANIMAL_nameDef].</li>
+  </TamedAnimal.rulePack.rulesStrings>
+  <Tornado.rulePack.rulesStrings>
+    <li>tale_noun-&gt;tornado yang mendarat di dekat [Community] [PAWN_nameDef]</li>
+    <li>tale_noun-&gt;[Community] [PAWN_nameDef] terancam oleh tornado</li>
+    <li>image-&gt;[behavior] kerucut udara memutar [circumstance_phrase]</li>
+    <li>image-&gt;Tornado [behavior] [circumstance_phrase]</li>
+    <li>image-&gt;Badai [behavior] [circumstance_phrase]</li>
+    <li>image-&gt;[behavior] [Color] pembentukan awan [circumstance_phrase]</li>
+    <li>behavior-&gt;sebuah kemajuan</li>
+    <li>behavior-&gt;sebuah pendekatan</li>
+    <li>behavior-&gt;yang bergerak cepat</li>
+    <li>behavior-&gt;berputar-putar</li>
+    <li>circumstance_phrase-&gt;membawa puing-puing bersamanya</li>
+    <li>circumstance_phrase-&gt;melewati [TerrainFeature]</li>
+    <li>circumstance_phrase-&gt;mengaburkan [TerrainFeature]</li>
+    <li>circumstance_phrase-&gt;membungkus [TerrainFeature]</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] menonton dengan ketakutan yang terlihat.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] menyaksikan dengan kagum pada wajah [PAWN_possessive].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] mengoordinasikan langkah-langkah pertahanan.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] bergegas bersiap.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] meninggalkan area tersebut.</li>
+    <li>desc_sentence-&gt;Semua kehidupan hewan telah meninggalkan daerah tersebut.</li>
+  </Tornado.rulePack.rulesStrings>
+  <TornadoFromItem.rulePack.rulesStrings>
+    <li>tale_noun-&gt;tornado yang mendarat di dekat [Community] [COLONIST_nameDef]</li>
+    <li>tale_noun-&gt;[Community] milik [COLONIST_nameDef] terancam oleh angin puting beliung</li>
+    <li>image-&gt;[behavior] kerucut udara memutar [circumstance_phrase]</li>
+    <li>image-&gt;Tornado [behavior] [circumstance_phrase]</li>
+    <li>image-&gt;Badai [behavior] [circumstance_phrase]</li>
+    <li>image-&gt;[behavior] [Color] pembentukan awan [circumstance_phrase]</li>
+    <li>behavior-&gt;sebuah kemajuan</li>
+    <li>behavior-&gt;sebuah pendekatan</li>
+    <li>behavior-&gt;yang bergerak cepat</li>
+    <li>behavior-&gt;berputar-putar</li>
+    <li>circumstance_phrase-&gt;membawa puing-puing bersamanya</li>
+    <li>circumstance_phrase-&gt;melewati [TerrainFeature]</li>
+    <li>circumstance_phrase-&gt;mengaburkan [TerrainFeature]</li>
+    <li>circumstance_phrase-&gt;membungkus [TerrainFeature]</li>
+    <li>desc_sentence-&gt;[COLONIST_nameDef] menonton dengan ketakutan yang terlihat.</li>
+    <li>desc_sentence(p=0.5)-&gt;[COLONIST_nameDef] menyaksikan dengan kagum pada wajah [COLONIST_possessive].</li>
+    <li>desc_sentence(p=0.5)-&gt;[ATTACKER_nameDef] menyaksikan dengan kagum pada wajah [ATTACKER_possessive].</li>
+    <li>desc_sentence-&gt;[COLONIST_nameDef] mengoordinasikan langkah-langkah pertahanan.</li>
+    <li>desc_sentence-&gt;[ATTACKER_nameDef] tertawa gembira.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] bergegas bersiap.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] meninggalkan area tersebut.</li>
+    <li>desc_sentence-&gt;Semua kehidupan hewan telah meninggalkan daerah tersebut.</li>
+  </TornadoFromItem.rulePack.rulesStrings>
+  <ToxicFallout.rulePack.rulesStrings>
+    <li>tale_noun-&gt;dampak buruk menimpa [Community] [PAWN_nameDef]</li>
+    <li>tale_noun-&gt;suasana di dekat [Community] [PAWN_nameDef] menjadi beracun</li>
+    <li>image-&gt;langit yang tidak menyenangkan, [circumstance_group]</li>
+    <li>image-&gt;udara menjadi kental dan [circumstance_group]</li>
+    <li>image-&gt;tanah bersinar lembut dan [circumstance_group]</li>
+    <li>image-&gt;ladang tanaman mati [circumstance_group]</li>
+    <li>image-&gt;[Quantity_adjphrase] kuburan [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;tanpa ada kehidupan yang terlihat</li>
+    <li>circumstance_phrase-&gt;ditutupi oleh kilau samar debu bercahaya</li>
+    <li>circumstance_phrase-&gt;tersusun dalam pola yang menyerupai tulang</li>
+    <li>circumstance_phrase-&gt;menunggu racunnya berhenti</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] tergeletak di tanah, bodi [PAWN_possessive] terpelintir dengan sudut yang tidak biasa.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] bersembunyi di dekat [TerrainFeature], menatap keluar dengan tampilan [AdjectiveAngsty].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] terlihat kaget.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] menempel dengan tenang dengan lapisan keringat di wajah [PAWN_possessive].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] mati tergeletak di tanah.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] sekarat [Animal] tergeletak di tanah.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] berputar-putar dengan tidak menentu.</li>
+  </ToxicFallout.rulePack.rulesStrings>
+  <ToxicityRevealed.rulePack.rulesStrings>
+    <li>tale_noun-&gt;Tubuh [PAWN_nameDef] menjadi beracun</li>
+    <li>tale_noun-&gt;[PAWN_nameDef] diracuni oleh racun</li>
+    <li>image-&gt;[PAWN_nameFull] terhuyung-huyung melewati lapangan [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] tergeletak di tanah [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berbaring di tempat tidur [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berjongkok di samping api [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] mencoba menyalakan api [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] tanpa berpikir panjang melepas pakaian [PAWN_possessive] [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;dan berkeringat tak terkendali</li>
+    <li>circumstance_phrase-&gt;dan menggigil tak terkendali</li>
+    <li>circumstance_phrase-&gt;sambil berkeringat dan menggigil</li>
+    <li>circumstance_phrase-&gt;dengan bibir kering pecah-pecah</li>
+    <li>circumstance_phrase-&gt;sambil muntah</li>
+    <li>circumstance_phrase-&gt;dengan ruam yang terlihat</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] mayat [Animal] mengelilingi area tersebut.</li>
+    <li>desc_sentence-&gt;Pakaian [PAWN_nameDef] berantakan.</li>
+    <li>desc_sentence-&gt;Langitnya [Color] keruh.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] memutar [Color] [TerrainFeature] mengelilingi tempat kejadian.</li>
+    <li>desc_sentence-&gt;Adegan terjadi di dalam hutan [TreeType] yang berkelok-kelok.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] sekarat [Animal] tergeletak di tanah.</li>
+  </ToxicityRevealed.rulePack.rulesStrings>
+  <TradedWith.rulePack.rulesStrings>
+    <li>tale_noun-&gt;perdagangan antara [SELLER_nameFull] dan [BUYER_nameFull]</li>
+    <li>image-&gt;[BUYER_nameFull] membeli barang dari [SELLER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[SELLER_nameFull] menjual barang ke [BUYER_nameFull] [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;dengan niat serakah</li>
+    <li>circumstance_phrase-&gt;sementara [SELLER_nameDef] menyeringai pada [BUYER_shortNameDef]</li>
+    <li>desc_sentence-&gt;[BUYER_nameDef] sedang memeriksa barang [SELLER_nameDef].</li>
+    <li>desc_sentence-&gt;[SELLER_nameDef] mempertimbangkan suatu item.</li>
+    <li>desc_sentence-&gt;[SELLER_nameDef] mulai menawar.</li>
+    <li>desc_sentence-&gt;[BUYER_nameDef] berdebat dengan [SELLER_nameDef].</li>
+    <li>desc_sentence-&gt;[SELLER_nameDef] dan [BUYER_nameDef] menyepakati harga.</li>
+    <li>desc_sentence-&gt;[BUYER_nameDef] membayar barang tersebut.</li>
+    <li>desc_sentence-&gt;[SELLER_nameDef] sedang menghitung uang [SELLER_possessive].</li>
+    <li>desc_sentence-&gt;[BUYER_nameDef] menerima barang [BUYER_possessive].</li>
+  </TradedWith.rulePack.rulesStrings>
+  <TrainedAnimal.rulePack.rulesStrings>
+    <li>tale_noun-&gt;Pelatihan [TRAINER_nameDef] [ANIMAL_nameDef]</li>
+    <li>tale_noun-&gt;pelatihan [ANIMAL_nameDef]</li>
+    <li>tale_noun-&gt;pelatihan [ANIMAL_nameDef] oleh [TRAINER_nameDef]</li>
+    <li>image-&gt;[TRAINER_nameFull] [train_syn] [ANIMAL_nameFull] dalam [TRAINABLE_label] [circumstance_group]</li>
+    <li>image-&gt;[TRAINER_nameFull] mengajar [TRAINABLE_label] ke [ANIMAL_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[TRAINER_nameFull] berlatih [TRAINABLE_label] dengan [ANIMAL_nameFull] [circumstance_group]</li>
+    <li>train_syn-&gt;pelatihan</li>
+    <li>train_syn-&gt;pengeboran</li>
+    <li>train_syn-&gt;pembinaan</li>
+    <li>train_syn-&gt;mengindoktrinasi</li>
+    <li>train_syn-&gt;mendidik</li>
+    <li>circumstance_phrase-&gt;saat orang lain melihatnya</li>
+    <li>circumstance_phrase-&gt;saat [Animal] liar terlihat jijik</li>
+    <li>circumstance_phrase-&gt;seperti yang dipikirkan [ANIMAL_nameDef] tentang hari-hari sederhana ketika [ANIMAL_pronoun] masih menjadi binatang buas</li>
+    <li>circumstance_phrase-&gt;saat [TRAINER_nameDef] memikirkan menu makan siangnya apa</li>
+    <li>circumstance_phrase-&gt;saat kolonis lainnya melakukan pekerjaan nyata</li>
+    <li>desc_sentence-&gt;[TRAINER_nameDef] is depicted with [quantity] arms.</li>
+    <li>desc_sentence-&gt;[TRAINER_nameDef] is morphing into [ANIMAL_ShortDefinite].</li>
+    <li>desc_sentence-&gt;[TRAINER_nameDef] terlihat bosan.</li>
+    <li>desc_sentence-&gt;[TRAINER_nameDef] mengancam mengacungkan tinju [TRAINER_possessive].</li>
+    <li>desc_sentence-&gt;[TRAINER_nameDef] mengerutkan alis [TRAINER_possessive] dalam konsentrasi.</li>
+    <li>desc_sentence-&gt;[ANIMAL_nameDef] terlihat bingung.</li>
+    <li>desc_sentence-&gt;[ANIMAL_nameDef] memiliki senjata di mulut [ANIMAL_possessive].</li>
+    <li>desc_sentence-&gt;[ANIMAL_nameDef] mengeluarkan geraman keras.</li>
+    <li>desc_sentence-&gt;[TRAINER_nameDef] menggelengkan kepala [TRAINER_possessive] karena frustrasi.</li>
+    <li>desc_sentence-&gt;[ANIMAL_nameDef] gemetar ketakutan.</li>
+    <li>desc_sentence-&gt;[ANIMAL_nameDef] tampaknya berubah menjadi [Vegetable].</li>
+    <li>desc_sentence-&gt;[ANIMAL_nameDef] direpresentasikan sebagai tumpukan perkakas listrik.</li>
+    <li>desc_sentence-&gt;[ANIMAL_nameDef] adalah setengah [Color] dan setengah [Color].</li>
+    <li>desc_sentence-&gt;[ANIMAL_nameDef] tercakup dalam skala.</li>
+    <li>desc_sentence-&gt;[TRAINER_nameDef] digambarkan dengan lengan [Quantity_adjphrase].</li>
+    <li>desc_sentence-&gt;[TRAINER_nameDef] berubah menjadi [ANIMAL_definite].</li>
+  </TrainedAnimal.rulePack.rulesStrings>
+  <VisitedGrave.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[VISITOR_nameDef] mengunjungi makam [CORPSE_nameDef]</li>
+    <li>tale_noun-&gt;[VISITOR_nameDef] mengunjungi makam [CORPSE_nameDef]</li>
+    <li>image-&gt;[VISITOR_nameFull] berdiri di samping makam [CORPSE_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[VISITOR_nameFull] duduk di samping makam [CORPSE_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[VISITOR_nameFull] bersandar di makam [CORPSE_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[VISITOR_nameFull] membaca teks di makam [CORPSE_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[VISITOR_nameFull] melihat karya seni di makam [CORPSE_nameFull] [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;dengan ekspresi [AdjectiveAngsty]</li>
+    <li>circumstance_phrase-&gt;dan tenggelam dalam pikiran</li>
+    <li>circumstance_phrase-&gt;sambil menatap [TerrainFeature] di kejauhan</li>
+    <li>circumstance_phrase-&gt;dan berbicara dengan tenang ke peringatan itu</li>
+    <li>desc_sentence-&gt;Aurora [Color] bersinar di latar belakang.</li>
+    <li>desc_sentence-&gt;Di kejauhan, [Community] tertutup salju.</li>
+    <li>desc_sentence-&gt;Gambar spektral [CORPSE_nameDef] terlihat di atas pemandangan dengan ekspresi [AdjectiveFriendly].</li>
+    <li>desc_sentence-&gt;Gambar spektral [CORPSE_nameDef] berdiri di samping [VISITOR_nameDef], menggunakan ekspresi [AdjectiveFriendly].</li>
+    <li>desc_sentence-&gt;Gambar spektral [CORPSE_nameDef] terlihat di atas pemandangan dengan ekspresi [AdjectiveAngsty].</li>
+    <li>desc_sentence-&gt;Gambar spektral [CORPSE_nameDef] berdiri di samping [VISITOR_nameDef], menggunakan ekspresi [AdjectiveAngsty].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] beristirahat di dekat lokasi kejadian.</li>
+  </VisitedGrave.rulePack.rulesStrings>
+  <VolcanicWinter.rulePack.rulesStrings>
+    <li>tale_noun-&gt;musim dingin vulkanik dimulai di [Community] [PAWN_nameDef]</li>
+    <li>image-&gt;langit yang gelap dan dingin, [circumstance_group]</li>
+    <li>image-&gt;udara terisi abu, [circumstance_group]</li>
+    <li>image-&gt;[TerrainFeature] [circumstance_group] tandus yang tertutup es</li>
+    <li>image-&gt;[Quantity_adjphrase] bidang tanaman yang tertutup abu [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;tanpa ada kehidupan yang terlihat</li>
+    <li>circumstance_phrase-&gt;nyaris tidak diterangi oleh berkas cahaya tipis</li>
+    <li>circumstance_phrase-&gt;terang benderang dengan cahaya biru dingin</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] meringkuk di dekat api.</li>
+    <li>desc_sentence-&gt;Agar tetap hangat, [PAWN_nameDef] memakai [Quantity_adjphrase] [Apparel].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] duduk di dekatnya, tampak kelelahan karena cobaan tersebut.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] bersembunyi di dekat [TerrainFeature], menatap keluar dengan tampilan [AdjectiveAngsty].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] yang kelaparan mengelilingi tempat kejadian.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] menggigil [Animal] mengelilingi tempat kejadian.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] sekarat [Animal] tergeletak di tanah.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] berputar-putar dengan tidak menentu.</li>
+  </VolcanicWinter.rulePack.rulesStrings>
+  <Vomited.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] muntah</li>
+    <li>image-&gt;[PAWN_nameFull] memuntahkan muntahan ke tanah [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] terlihat jijik sambil dilumuri muntahan kering [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berlipat ganda dan muntah ke lantai [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berlutut [PAWN_possessive], muntah di lantai [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;sambil terlihat sedih</li>
+    <li>circumstance_phrase-&gt;dengan sangat malu</li>
+    <li>circumstance_phrase-&gt;saat orang lain melihatnya</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] sepertinya sama sekali tidak menyadari apa yang ada di sekitar [PAWN_objective].</li>
+    <li>desc_sentence-&gt;Wajah [PAWN_possessive] sendiri tampak bengkak.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] hampir pingsan, lidah [PAWN_possessive] terjulur, air liur menetes.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] mengejang hebat.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] terlihat malu.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] sepertinya mencoba tertawa, meski dalam keadaan seperti itu.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] terlihat hampir kempes, seolah-olah kosong total karena muntah-muntah yang hebat.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] dikelilingi oleh lingkaran kotoran yang ditampilkan secara artistik.</li>
+    <li>desc_sentence-&gt;[Animal] sedang makan dari jejak muntahan di latar belakang.</li>
+  </Vomited.rulePack.rulesStrings>
+  <WalkedNaked.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] berjalan telanjang</li>
+    <li>image-&gt;[PAWN_nameFull] [nude_action] saat berada di alam [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] [nude_action] dalam keadaan telanjang [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] [nude_action], telanjang, [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] [nude_action] tanpa pakaian apa pun di [circumstance_group]</li>
+    <li>nude_action-&gt;angkuh</li>
+    <li>nude_action-&gt;bermain-main</li>
+    <li>nude_action-&gt;berjudi</li>
+    <li>nude_action-&gt;sedang berjalan</li>
+    <li>nude_action-&gt;mondar-mandir barang [PAWN_possessive]</li>
+    <li>nude_action-&gt;sashaying</li>
+    <li>nude_action-&gt;berjinjit</li>
+    <li>nude_action-&gt;berjalan-jalan</li>
+    <li>nude_action-&gt;mensurvei daerah tersebut</li>
+    <li>circumstance_phrase-&gt;dengan perasaan mempunyai tujuan</li>
+    <li>circumstance_phrase-&gt;tanpa sedikit pun rasa malu</li>
+    <li>circumstance_phrase-&gt;sementara yang lain melihat</li>
+    <li>circumstance_phrase-&gt;tanpa alasan yang jelas</li>
+    <li>circumstance_phrase-&gt;sementara hewan-hewan kebingungan melihatnya</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] tampak terangsang.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] tertutup kelembapan yang tidak dapat dijelaskan.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] terengah-engah tanpa alasan yang jelas.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] sedang membelai semak.</li>
+  </WalkedNaked.rulePack.rulesStrings>
+  <WasOnFire.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] terbakar</li>
+    <li>image-&gt;[PAWN_nameFull] dengan panik memadamkan api yang menempel di badan [PAWN_possessive] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] diselimuti api [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berlutut, tangan di atas kepala, berusaha memadamkan api di badan [PAWN_possessive] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berguling-guling di lantai sambil membakar [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;sementara yang lain melihat</li>
+    <li>circumstance_phrase-&gt;sambil hampir telanjang</li>
+    <li>circumstance_phrase-&gt;dengan niat terfokus</li>
+    <li>desc_sentence-&gt;The flames are about to envelope his head.</li>
+    <li>desc_sentence-&gt;A symbolic halo of fire surrounds his face.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] tampaknya hampir tidak sadar; Mata [PAWN_possessive] tidak bernyawa.</li>
+    <li>desc_sentence-&gt;Mulut [PAWN_possessive] terbuka saat [PAWN_pronoun] berteriak minta tolong.</li>
+    <li>desc_sentence-&gt;Nyala api akan menyelimuti kepala [PAWN_possessive].</li>
+    <li>desc_sentence-&gt;Lingkaran api simbolis mengelilingi wajah [PAWN_possessive].</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] tertawa terbahak-bahak.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] sepertinya kehilangan [PAWN_objective]self.</li>
+    <li>desc_sentence-&gt;Kepulan asap mengepul dari [PAWN_objective].</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] ditampilkan secara artistik seperti mayat.</li>
+  </WasOnFire.rulePack.rulesStrings>
+  <Wounded.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef]</li>
+    <li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] dengan [WEAPON_label]</li>
+    <li>tale_noun-&gt;[wound_name_present] dari [VICTIM_nameDef] oleh [KILLER_nameDef]</li>
+    <li>tale_noun-&gt;[wound_name_present] dari [VICTIM_nameDef] dengan [WEAPON_label]</li>
+    <li>tale_noun-&gt;[wound_name_present] dari [VICTIM_nameDef]</li>
+    <li>image-&gt;[VICTIM_nameFull] menjadi [wound_name_past] oleh [KILLER_nameFull] [with_weapon_optional]</li>
+    <li>image-&gt;[KILLER_nameFull] [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
+    <li>image-&gt;[KILLER_nameFull] secara brutal [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
+    <li>image-&gt;[VICTIM_nameFull] menjadi [wound_name_past] [with_weapon_optional]</li>
+    <li>wound_name_past-&gt;luka</li>
+    <li>wound_name_past-&gt;dirugikan</li>
+    <li>wound_name_past-&gt;terluka</li>
+    <li>wound_name_past-&gt;diserang</li>
+    <li>wound_name_past-&gt;terserang</li>
+    <li>wound_name_present-&gt;melukai</li>
+    <li>wound_name_present-&gt;merugikan</li>
+    <li>wound_name_present-&gt;menyakitkan</li>
+    <li>wound_name_present-&gt;menyerang</li>
+    <li>wound_name_present-&gt;menyerang</li>
+    <li>with_weapon_optional-&gt;dengan [WEAPON_label] [circumstance_group]</li>
+    <li>with_weapon_optional-&gt;[circumstance_group]</li>
+    <li>circumstance_phrase-&gt;tampaknya tanpa penyesalan</li>
+    <li>circumstance_phrase-&gt;dengan efisiensi dingin</li>
+    <li>circumstance_phrase-&gt;dengan amarah yang membara</li>
+    <li>circumstance_phrase-&gt;dengan gerakan yang cepat dan efisien</li>
+    <li>circumstance_phrase-&gt;tanpa emosi atau ekspresi</li>
+    <li>circumstance_phrase-&gt;karena kebutuhan yang suram</li>
+    <li>circumstance_phrase-&gt;dengan cara yang pengecut dan setengah hati</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] lihatlah.</li>
+    <li>desc_sentence-&gt;[PersonJob] menonton secara senyap [side_position].</li>
+    <li>desc_sentence-&gt;Darah menggenang di sekitar tubuh [VICTIM_nameDef].</li>
+    <li>desc_sentence-&gt;[VICTIM_nameDef] tercakup dalam [Gore].</li>
+    <li>desc_sentence-&gt;[VICTIM_nameDef] terlihat [AdjectiveAngsty].</li>
+    <li>desc_sentence-&gt;[VICTIM_nameDef] meringis kesakitan.</li>
+    <li>desc_sentence-&gt;[VICTIM_nameDef] meringis kesakitan.</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] memamerkan gigi [KILLER_possessive].</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] nampaknya puas.</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] terlihat tertekan dengan apa yang dilakukan [KILLER_pronoun].</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] terlihat senang dengan situasi ini.</li>
+    <li>desc_sentence-&gt;[KILLER_nameDef] tampil penuh kemenangan.</li>
+  </Wounded.rulePack.rulesStrings>
+</LanguageData>

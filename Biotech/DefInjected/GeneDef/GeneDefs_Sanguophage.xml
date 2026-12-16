@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: ageless -->
+  <Ageless.label>awet muda</Ageless.label>
+  <!-- EN: Carriers of this gene have archites in the bloodstream which continuously reverse the process of aging. Starting at the age of 13, carriers begin to biologically age slower. By 18, the aging process stops completely. -->
+  <Ageless.description>Pembawa gen ini memiliki arkite dalam aliran darah yang terus membalikkan proses penuaan. Mulai usia 13 tahun, pembawa gen menua lebih lambat secara biologis. Pada usia 18 tahun, proses penuaan berhenti sepenuhnya.</Ageless.description>
+  <!-- EN: archite metabolism -->
+  <ArchiteMetabolism.label>metabolisme arkite</ArchiteMetabolism.label>
+  <!-- EN: Carriers of this gene have special archites in their cells that facilitate and optimize metabolism. This improves overall genetic and metabolic quality. -->
+  <ArchiteMetabolism.description>Pembawa gen ini memiliki arkite khusus di dalam sel yang memfasilitasi dan mengoptimalkan metabolisme. Hal ini meningkatkan kualitas genetik dan metabolisme secara keseluruhan.</ArchiteMetabolism.description>
+  <!-- EN: archite-metabolic -->
+  <ArchiteMetabolism.labelShortAdj>bermetabolisme arkite</ArchiteMetabolism.labelShortAdj>
+  <!-- EN: deathless -->
+  <Deathless.label>tak bisa mati</Deathless.label>
+  <!-- EN: Carriers of this gene have archites in the blood which will sustain their life processes no matter what. As long as the brain remains intact, a carrier of this gene will never die. -->
+  <Deathless.description>Pembawa gen ini memiliki arkite dalam darah yang mempertahankan fungsi tubuhnya apa pun yang terjadi. Selama otaknya tetap utuh, pembawa gen ini tidak akan pernah mati.</Deathless.description>
+  <Deathless.customEffectDescriptions.0>Hanya bisa mati jika otaknya hancur.</Deathless.customEffectDescriptions.0>
+  <!-- EN: Carriers of this gene must periodically regenerate themselves in a special coma called deathrest. Deathrest takes days, but can confer substantial bonuses. Deathrest can be accelerated and its effects enhanced by the use of a variety of special buildings and technologies.\n\nThose who put off deathresting will suffer from deathrest exhaustion. -->
+  <Deathrest.description>Pembawa gen ini harus memulihkan diri secara berkala dalam koma khusus bernama deathrest. Deathrest berlangsung selama beberapa hari, tetapi dapat memberikan bonus besar. Berbagai gedung dan teknologi khusus dapat mempercepat deathrest dan meningkatkan efeknya.\n\nMereka yang menunda deathrest akan mengalami kelelahan deathrest.</Deathrest.description>
+  <!-- EN: non-senescent -->
+  <DiseaseFree.label>bebas penuaan</DiseaseFree.label>
+  <!-- EN: Carriers of this gene do not go through senescence in the normal way. They never get chronic age-related diseases like cancer, bad back, cataracts, or dementia. -->
+  <DiseaseFree.description>Pembawa gen ini tidak mengalami penuaan biologis seperti biasanya. Mereka tidak pernah terkena penyakit kronis terkait usia seperti kanker, sakit punggung, katarak, atau demensia.</DiseaseFree.description>
+  <!-- EN: pyrophobia -->
+  <FireTerror.label>takut api</FireTerror.label>
+  <!-- EN: Carriers of this gene have an intense fear of fire. When fires are close, there is a chance they will have a mental breakdown at any moment. -->
+  <FireTerror.description>Pembawa gen ini sangat takut pada api. Saat ada api di dekatnya, mereka bisa mengalami gangguan mental kapan saja.</FireTerror.description>
+  <FireTerror.customEffectDescriptions.0>Bisa mengalami gangguan mental saat berada di dekat api.</FireTerror.customEffectDescriptions.0>
+  <!-- EN: pyrophobic -->
+  <FireTerror.labelShortAdj>fobia api</FireTerror.labelShortAdj>
+  <!-- EN: tinderskin -->
+  <FireWeakness.label>kulit mudah terbakar</FireWeakness.label>
+  <!-- EN: Carriers have dry, thin skin which burns easily from fire, and their immune systems react very poorly to this kind of threat. Damage from fire is multiplied by 4. -->
+  <FireWeakness.description>Pembawa gen ini memiliki kulit kering dan tipis yang mudah terbakar, dan sistem kekebalannya bereaksi sangat buruk terhadap ancaman seperti ini. Kerusakan akibat api dikalikan 4.</FireWeakness.description>
+  <!-- EN: tinderskin -->
+  <FireWeakness.labelShortAdj>mudah terbakar</FireWeakness.labelShortAdj>
+  <!-- EN: hemogen drain -->
+  <HemogenDrain.label>penguras hemogen</HemogenDrain.label>
+  <!-- EN: Carriers lose an additional 8 hemogen per day from biological entropy. -->
+  <HemogenDrain.description>Pembawa gen ini kehilangan tambahan 8 hemogen per hari akibat entropi biologis.</HemogenDrain.description>
+  <!-- EN: draining -->
+  <HemogenDrain.labelShortAdj>menguras</HemogenDrain.labelShortAdj>
+  <!-- EN: hemogenic -->
+  <Hemogenic.label>hemogenik</Hemogenic.label>
+  <!-- EN: Carriers of this gene have a reserve of biological strength powered by a resource called hemogen. The resource can be gained and spent in various ways, all of which are unlocked by other genes.\n\nCarriers lose 2 hemogen per day from biological entropy. -->
+  <Hemogenic.description>Pembawa gen ini memiliki cadangan kekuatan biologis yang ditenagai sumber daya bernama hemogen. Hemogen bisa diperoleh dan digunakan dengan berbagai cara, yang semuanya terbuka melalui gen lain.\n\nPembawa gen kehilangan 2 hemogen per hari akibat entropi biologis.</Hemogenic.description>
+  <Hemogenic.customEffectDescriptions.0>Menyediakan hemogen.</Hemogenic.customEffectDescriptions.0>
+  <!-- EN: A reserve of biological strength which can be gained and spent in a variety of ways.\n\nHemogen can be increased by bloodfeeding from a human or consuming hemogen packs. You can obtain hemogen packs using the 'extract hemogen pack' medical operation on a non-hemogenic human.\n\nIf hemogen reaches zero, {PAWN_nameDef} will become very unhappy. -->
+  <Hemogenic.resourceDescription>Cadangan kekuatan biologis yang bisa diperoleh dan digunakan dengan berbagai cara.\n\nHemogen dapat bertambah dengan mengisap darah manusia atau memakan paket hemogen. Anda bisa memperoleh paket hemogen dengan menjalankan operasi medis 'ekstrak paket hemogen' pada manusia yang tidak hemogenik.\n\nJika hemogen mencapai nol, {PAWN_nameDef} akan sangat tidak bahagia.</Hemogenic.resourceDescription>
+  <!-- EN: perfect immunity -->
+  <PerfectImmunity.label>kekebalan sempurna</PerfectImmunity.label>
+  <!-- EN: Carriers of this gene have archite-enhanced immune systems which intelligently destroy invaders. They are totally immune to most normal illnesses. -->
+  <PerfectImmunity.description>Pembawa gen ini memiliki sistem kekebalan yang diperkuat arkite dan mampu menghancurkan penyusup dengan cerdas. Mereka kebal sepenuhnya terhadap sebagian besar penyakit biasa.</PerfectImmunity.description>
+  <!-- EN: perfect-immune -->
+  <PerfectImmunity.labelShortAdj>kebal sempurna</PerfectImmunity.labelShortAdj>
+  <!-- EN: scarless -->
+  <TotalHealing.label>tanpa bekas luka</TotalHealing.label>
+  <!-- EN: Carriers of this gene have a special type of regenerator cell which can heal old wounds and chronic illnesses like bad back. -->
+  <TotalHealing.description>Pembawa gen ini memiliki jenis sel regeneratif khusus yang dapat menyembuhkan luka lama dan penyakit kronis seperti sakit punggung.</TotalHealing.description>
+  <TotalHealing.customEffectDescriptions.0>Setiap (*DateTime)15-30 hari(/DateTime), satu luka lama atau penyakit kronis akan sembuh.</TotalHealing.customEffectDescriptions.0>
+  <!-- EN: scarless -->
+  <TotalHealing.labelShortAdj>tanpa bekas luka</TotalHealing.labelShortAdj>
+  <Hemogenic.resourceLabel>hemogen</Hemogenic.resourceLabel>
+  <Hemogenic.symbolPack.prefixSymbols.0.symbol>hemo</Hemogenic.symbolPack.prefixSymbols.0.symbol>
+  <HemogenDrain.resourceLabel>hemogen</HemogenDrain.resourceLabel>
+  <FireWeakness.symbolPack.prefixSymbols.0.symbol>dry</FireWeakness.symbolPack.prefixSymbols.0.symbol>
+  <FireWeakness.symbolPack.prefixSymbols.1.symbol>tinder</FireWeakness.symbolPack.prefixSymbols.1.symbol>
+  <FireWeakness.symbolPack.prefixSymbols.2.symbol>kindle</FireWeakness.symbolPack.prefixSymbols.2.symbol>
+  <Deathrest.label>deathrest</Deathrest.label>
+  <Deathrest.symbolPack.prefixSymbols.0.symbol>death</Deathrest.symbolPack.prefixSymbols.0.symbol>
+  <Deathrest.symbolPack.prefixSymbols.1.symbol>dead</Deathrest.symbolPack.prefixSymbols.1.symbol>
+  <Deathrest.symbolPack.prefixSymbols.2.symbol>still</Deathrest.symbolPack.prefixSymbols.2.symbol>
+  <Deathrest.symbolPack.suffixSymbols.0.symbol>rester</Deathrest.symbolPack.suffixSymbols.0.symbol>
+  <Ageless.symbolPack.prefixSymbols.0.symbol>god</Ageless.symbolPack.prefixSymbols.0.symbol>
+  <Ageless.symbolPack.prefixSymbols.1.symbol>deo</Ageless.symbolPack.prefixSymbols.1.symbol>
+  <Ageless.symbolPack.prefixSymbols.2.symbol>deu</Ageless.symbolPack.prefixSymbols.2.symbol>
+  <Ageless.symbolPack.prefixSymbols.3.symbol>methu</Ageless.symbolPack.prefixSymbols.3.symbol>
+  <Ageless.symbolPack.suffixSymbols.0.symbol>god</Ageless.symbolPack.suffixSymbols.0.symbol>
+  <Ageless.symbolPack.suffixSymbols.1.symbol>deus</Ageless.symbolPack.suffixSymbols.1.symbol>
+  <Ageless.symbolPack.wholeNameSymbols.0.symbol>immortal</Ageless.symbolPack.wholeNameSymbols.0.symbol>
+  <Ageless.symbolPack.wholeNameSymbols.1.symbol>methuselah</Ageless.symbolPack.wholeNameSymbols.1.symbol>
+  <Deathless.symbolPack.prefixSymbols.0.symbol>god</Deathless.symbolPack.prefixSymbols.0.symbol>
+  <Deathless.symbolPack.prefixSymbols.1.symbol>deo</Deathless.symbolPack.prefixSymbols.1.symbol>
+  <Deathless.symbolPack.prefixSymbols.2.symbol>deu</Deathless.symbolPack.prefixSymbols.2.symbol>
+  <Deathless.symbolPack.suffixSymbols.0.symbol>god</Deathless.symbolPack.suffixSymbols.0.symbol>
+  <Deathless.symbolPack.suffixSymbols.1.symbol>deus</Deathless.symbolPack.suffixSymbols.1.symbol>
+  <Deathless.symbolPack.wholeNameSymbols.0.symbol>immortal</Deathless.symbolPack.wholeNameSymbols.0.symbol>
+</LanguageData>

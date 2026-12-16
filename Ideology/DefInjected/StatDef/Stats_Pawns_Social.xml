@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: animal products price improvement -->
+  <AnimalProductsSellImprovement.label>peningkatan harga produk hewan</AnimalProductsSellImprovement.label>
+  <!-- EN: When this person sells meat, leather, or wool, prices are improved by this percentage. -->
+  <AnimalProductsSellImprovement.description>Ketika orang ini menjual daging, kulit, atau wol, harga ditingkatkan sebesar persentase ini.</AnimalProductsSellImprovement.description>
+  <!-- EN: slave suppression fall rate -->
+  <SlaveSuppressionFallRate.label>tingkat penurunan penekanan budak</SlaveSuppressionFallRate.label>
+  <!-- EN: The rate at which slave suppression falls. -->
+  <SlaveSuppressionFallRate.description>Tingkat penurunan penekanan budak.</SlaveSuppressionFallRate.description>
+  <!-- EN: {0} per day -->
+  <SlaveSuppressionFallRate.formatString>{0} per hari</SlaveSuppressionFallRate.formatString>
+  <!-- EN: {0} per day -->
+  <SlaveSuppressionFallRate.formatStringUnfinalized>{0} per hari</SlaveSuppressionFallRate.formatStringUnfinalized>
+</LanguageData>

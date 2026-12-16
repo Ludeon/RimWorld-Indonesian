@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: adrenal heart -->
+  <AdrenalHeart.label>jantung adrenal</AdrenalHeart.label>
+  <!-- EN: A special bioferrite prosthetic that allows a ghoul to saturate its bloodstream with stress hormones and liquid energy. The ghoul will move and attack at incredible speeds for a short amount of time. The prosthetic slightly increases the ghoul's metabolism, causing it to eat more.\n\nDue to the extremely painful nature of the prosthetic, only ghouls can tolerate this enhancement. -->
+  <AdrenalHeart.description>Prostetik bioferrit khusus yang memungkinkan ghoul menjenuhkan aliran darahnya dengan hormon stres dan energi cair. Ghoul akan bergerak dan menyerang dengan kecepatan luar biasa untuk waktu singkat. Prostetik sedikit meningkatkan metabolisme ghoul, menyebabkan ia makan lebih banyak.\n\nKarena sifat prostetik yang sangat menyakitkan, hanya ghoul yang dapat menoleransi peningkatan ini.</AdrenalHeart.description>
+  <!-- EN: corrosive heart -->
+  <CorrosiveHeart.label>jantung korosif</CorrosiveHeart.label>
+  <!-- EN: A special bioferrite prosthetic that allows the ghoul to spray a corrosive fluid. The prosthetic repurposes a chamber of the ghoul's heart to create a strong acid, which can be projected from the ghoul's mouth.\n\nDue to the extremely painful nature of the prosthetic, only ghouls can tolerate this enhancement. -->
+  <CorrosiveHeart.description>Prostetik bioferrit khusus yang memungkinkan ghoul menyemprotkan cairan korosif. Prostetik memakai ulang ruang jantung ghoul untuk menciptakan asam kuat, yang dapat diproyeksikan dari mulut ghoul.\n\nKarena sifat prostetik yang sangat menyakitkan, hanya ghoul yang dapat menoleransi peningkatan ini.</CorrosiveHeart.description>
+  <!-- EN: ghoul barbs -->
+  <GhoulBarbs.label>duri ghoul</GhoulBarbs.label>
+  <!-- EN: A number of barbed bioferrite spikes that can be surgically attached to a ghoul. They drastically increase a ghoul's melee damage but also limit its range of motion, slowing it down.\n\nDue to the extremely painful nature of the prosthetic, only ghouls can tolerate this enhancement. -->
+  <GhoulBarbs.description>Sejumlah duri bioferrit berduri yang dapat dipasang secara bedah pada ghoul. Mereka sangat meningkatkan kerusakan melee ghoul tetapi juga membatasi rentang geraknya, memperlambatnya.\n\nKarena sifat prostetik yang sangat menyakitkan, hanya ghoul yang dapat menoleransi peningkatan ini.</GhoulBarbs.description>
+  <!-- EN: ghoul plating -->
+  <GhoulPlating.label>pelat ghoul</GhoulPlating.label>
+  <!-- EN: Bioferrite plates that can be surgically attached to a ghoul, protecting vulnerable areas. The plates will reduce incoming damage significantly but also slow the ghoul down.\n\nDue to the extremely painful nature of the prosthetic, only ghouls can tolerate this enhancement. -->
+  <GhoulPlating.description>Pelat bioferrit yang dapat dipasang secara bedah pada ghoul, melindungi area rentan. Pelat akan mengurangi kerusakan masuk signifikan tetapi juga memperlambat ghoul.\n\nKarena sifat prostetik yang sangat menyakitkan, hanya ghoul yang dapat menoleransi peningkatan ini.</GhoulPlating.description>
+  <!-- EN: metalblood heart -->
+  <MetalbloodHeart.label>jantung metalblood</MetalbloodHeart.label>
+  <!-- EN: A special bioferrite prosthetic that can pump a small amount of metalblood into a ghoul's bloodstream, making it more resistant to damage for a short period of time. Metalblood also makes the ghoul more vulnerable to fire. The prosthetic causes widespread swelling, slowing the ghoul down.\n\nDue to the extremely painful nature of the prosthetic, only ghouls can tolerate this enhancement. -->
+  <MetalbloodHeart.description>Prostetik bioferrit khusus yang dapat memompa sejumlah kecil metalblood ke aliran darah ghoul, membuatnya lebih tahan terhadap kerusakan untuk sementara waktu. Metalblood juga membuat ghoul lebih rentan terhadap api. Prostetik menyebabkan pembengkakan meluas, memperlambat ghoul.\n\nKarena sifat prostetik yang sangat menyakitkan, hanya ghoul yang dapat menoleransi peningkatan ini.</MetalbloodHeart.description>
+  <!-- EN: revenant vertebrae -->
+  <RevenantVertebrae.label>vertebra revenant</RevenantVertebrae.label>
+  <!-- EN: A prosthetic spine that allows the user to temporarily become invisible. The prosthetic is crafted from a modified revenant spine and uses archotech shards to restrain the dormant revenant. The user can manipulate the visual centers of those nearby, effectively turning themself invisible for a short time. -->
+  <RevenantVertebrae.description>Tulang belakang prostetik yang memungkinkan pengguna menjadi tidak terlihat sementara. Prostetik dibuat dari tulang belakang revenant yang dimodifikasi dan menggunakan pecahan archotech untuk menahan revenant yang tertidur. Pengguna dapat memanipulasi pusat visual orang-orang di dekatnya, secara efektif membuat dirinya tidak terlihat untuk waktu singkat.</RevenantVertebrae.description>
+  <!-- EN: unfinished ghoul prosthetic -->
+  <UnfinishedHealthItemGhoul.label>prostetik ghoul belum selesai</UnfinishedHealthItemGhoul.label>
+  <!-- EN: An unfinished ghoul prosthetic. -->
+  <UnfinishedHealthItemGhoul.description>Prostetik ghoul yang belum selesai.</UnfinishedHealthItemGhoul.description>
+</LanguageData>

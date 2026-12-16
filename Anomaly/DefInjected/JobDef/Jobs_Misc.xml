@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: activating TargetA. -->
+  <ActivateMonolith.reportString>mengaktifkan TargetA.</ActivateMonolith.reportString>
+  <!-- EN: low activity dormancy -->
+  <ActivityDormant.reportString>dormansi aktivitas rendah</ActivityDormant.reportString>
+  <!-- EN: building a {0} sculpture. -->
+  <BuildCubeSculpture.reportString>membangun patung {0}.</BuildCubeSculpture.reportString>
+  <!-- EN: carrying TargetB to TargetA. -->
+  <CarryToEntityHolder.reportString>membawa TargetB ke TargetA.</CarryToEntityHolder.reportString>
+  <!-- EN: carrying TargetB to TargetA. -->
+  <CarryToEntityHolderAlreadyHolding.reportString>membawa TargetB ke TargetA.</CarryToEntityHolderAlreadyHolding.reportString>
+  <!-- EN: attacking. -->
+  <ChimeraSwitchToAttackMode.reportString>menyerang.</ChimeraSwitchToAttackMode.reportString>
+  <!-- EN: Doing something. -->
+  <DevourerDigest.reportString>Melakukan sesuatu.</DevourerDigest.reportString>
+  <!-- EN: going dormant -->
+  <EntityGoPassive.reportString>menjadi dorman</EntityGoPassive.reportString>
+  <!-- EN: executing TargetA. -->
+  <ExecuteEntity.reportString>mengeksekusi TargetA.</ExecuteEntity.reportString>
+  <!-- EN: extracting bioferrite from TargetA. -->
+  <ExtractBioferrite.reportString>mengekstrak bioferrit dari TargetA.</ExtractBioferrite.reportString>
+  <!-- EN: fleeing. -->
+  <FleeAndCowerShort.reportString>kabur.</FleeAndCowerShort.reportString>
+  <!-- EN: playing with golden cube. -->
+  <GoldenCubePlay.reportString>bermain dengan kubus emas.</GoldenCubePlay.reportString>
+  <!-- EN: hate chanting. -->
+  <HateChanting.reportString>menyanyikan nyanyian kebencian.</HateChanting.reportString>
+  <!-- EN: investigating TargetA. -->
+  <InvestigateMonolith.reportString>menyelidiki TargetA.</InvestigateMonolith.reportString>
+  <!-- EN: departing -->
+  <NociosphereDepart.reportString>pergi</NociosphereDepart.reportString>
+  <!-- EN: releasing TargetB -->
+  <ReleaseEntity.reportString>melepaskan TargetB</ReleaseEntity.reportString>
+  <!-- EN: stalking TargetA. -->
+  <RevenantAttack.reportString>menguntit TargetA.</RevenantAttack.reportString>
+  <!-- EN: escaping -->
+  <RevenantEscape.reportString>kabur</RevenantEscape.reportString>
+  <!-- EN: hibernating -->
+  <RevenantSleep.reportString>berhibernasi</RevenantSleep.reportString>
+  <!-- EN: wandering -->
+  <RevenantWander.reportString>mengembara</RevenantWander.reportString>
+  <!-- EN: smashing TargetA. -->
+  <SmashThing.reportString>menghancurkan TargetA.</SmashThing.reportString>
+  <!-- EN: taking bioferrite out of TargetA. -->
+  <TakeBioferriteOutOfHarvester.reportString>mengambil bioferrit dari TargetA.</TakeBioferriteOutOfHarvester.reportString>
+  <!-- EN: talking to TargetA. -->
+  <TalkCreepJoiner.reportString>berbicara dengan TargetA.</TalkCreepJoiner.reportString>
+  <!-- EN: tending to TargetA. -->
+  <TendEntity.reportString>merawat TargetA.</TendEntity.reportString>
+  <!-- EN: transferring TargetC to another holding location. -->
+  <TransferBetweenEntityHolders.reportString>mentransfer TargetC ke lokasi penahanan lain.</TransferBetweenEntityHolders.reportString>
+  <!-- EN: chasing TargetA. -->
+  <UnnaturalCorpseAttack.reportString>mengejar TargetA.</UnnaturalCorpseAttack.reportString>
+  <!-- EN: chasing TargetA. -->
+  <UnnaturalCorpseSkip.reportString>mengejar TargetA.</UnnaturalCorpseSkip.reportString>
+</LanguageData>

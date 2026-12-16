@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>r_deityType-&gt;[god] of [memeConcept]</li>
+    <li>god(p=7, gender!=Female)-&gt;God</li>
+    <li>god(p=7, gender==Female)-&gt;Goddess</li>
+    <li>god(p=4)-&gt;[memeGod]</li>
+    <li>god(p=3)-&gt;Spirit</li>
+    <li>god-&gt;Creator</li>
+    <li>god-&gt;Master</li>
+  -->
+  <DeityTypeMakerGlobal.rulePack.rulesStrings>
+    <li>r_deityType-&gt;[god] dari [memeConcept]</li>
+    <li>god(p=7, gender!=Female)-&gt;Dewa</li>
+    <li>god(p=7, gender==Female)-&gt;Dewi</li>
+    <li>god(p=4)-&gt;[memeGod]</li>
+    <li>god(p=3)-&gt;Roh</li>
+    <li>god-&gt;Pencipta</li>
+    <li>god-&gt;Tuan</li>
+  </DeityTypeMakerGlobal.rulePack.rulesStrings>
+</LanguageData>

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: {RELICNAME} at ritual -->
+  <RelicAtRitual.stages.at_ritual.label>{RELICNAME} di ritual</RelicAtRitual.stages.at_ritual.label>
+  <!-- EN: {RELICNAME} was present during our ritual. -->
+  <RelicAtRitual.stages.at_ritual.description>{RELICNAME} hadir selama ritual kami.</RelicAtRitual.stages.at_ritual.description>
+  <!-- EN: two relics at ritual -->
+  <RelicAtRitual.stages.two_relics_at_ritual.label>dua relik di ritual</RelicAtRitual.stages.two_relics_at_ritual.label>
+  <!-- EN: Two relics were present during our ritual. -->
+  <RelicAtRitual.stages.two_relics_at_ritual.description>Dua relik hadir selama ritual kami.</RelicAtRitual.stages.two_relics_at_ritual.description>
+  <!-- EN: three relics at ritual -->
+  <RelicAtRitual.stages.three_relics_at_ritual.label>tiga relik di ritual</RelicAtRitual.stages.three_relics_at_ritual.label>
+  <!-- EN: Three relics were present during our ritual. -->
+  <RelicAtRitual.stages.three_relics_at_ritual.description>Tiga relik hadir selama ritual kami.</RelicAtRitual.stages.three_relics_at_ritual.description>
+  <!-- EN: convicted -->
+  <TrialConvicted.stages.convicted.label>tervonis</TrialConvicted.stages.convicted.label>
+  <!-- EN: I was unjustly convicted of a terrible wrongdoing! -->
+  <TrialConvicted.stages.convicted.description>Aku secara tidak adil divonis atas kesalahan mengerikan!</TrialConvicted.stages.convicted.description>
+  <!-- EN: exonerated -->
+  <TrialExonerated.stages.exonerated.label>dibebaskan</TrialExonerated.stages.exonerated.label>
+  <!-- EN: They had nothing on me, and I showed them! -->
+  <TrialExonerated.stages.exonerated.description>Mereka tidak punya bukti melawanku, dan kutunjukkan kepada mereka!</TrialExonerated.stages.exonerated.description>
+  <!-- EN: failed trial -->
+  <TrialFailed.stages.failed_trial.label>sidang gagal</TrialFailed.stages.failed_trial.label>
+  <!-- EN: I made an accusation and couldn't even make it stick. This is humiliating. -->
+  <TrialFailed.stages.failed_trial.description>Aku membuat tuduhan dan bahkan tidak bisa membuatnya melekat. Ini memalukan.</TrialFailed.stages.failed_trial.description>
+</LanguageData>

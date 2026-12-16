@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: bluebird -->
+  <Bluebird.label>blue Bird</Bluebird.label>
+  <Bluebird.labelPlural>blue Bird</Bluebird.labelPlural>
+  <!-- EN: crow -->
+  <Crow.label>burung gagak</Crow.label>
+  <Crow.labelPlural>burung gagak</Crow.labelPlural>
+  <!-- EN: heron -->
+  <Heron.label>bangau</Heron.label>
+  <Heron.labelPlural>bangau</Heron.labelPlural>
+  <!-- EN: peafowl -->
+  <Peacock.label>merak jantan</Peacock.label>
+  <!-- EN: peahen -->
+  <Peacock.labelFemale>merak betina</Peacock.labelFemale>
+  <!-- EN: peacock -->
+  <Peacock.labelMale>merak</Peacock.labelMale>
+  <Peacock.labelPlural>merak jantan</Peacock.labelPlural>
+  <!-- EN: quail -->
+  <Quail.label>burung puyuh</Quail.label>
+  <Quail.labelPlural>burung puyuh</Quail.labelPlural>
+  <!-- EN: sparrow -->
+  <Sparrow.label>burung gereja</Sparrow.label>
+  <Sparrow.labelPlural>burung gereja</Sparrow.labelPlural>
+  <!-- EN: swan -->
+  <Swan.label>angsa</Swan.label>
+  <Swan.labelPlural>angsa</Swan.labelPlural>
+  <!-- EN: vulture -->
+  <Vulture.label>burung bangkai</Vulture.label>
+  <Vulture.labelPlural>burung bangkai</Vulture.labelPlural>
+</LanguageData>

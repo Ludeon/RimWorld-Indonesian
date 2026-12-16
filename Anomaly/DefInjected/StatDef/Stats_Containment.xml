@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: cold containment bonus -->
+  <ColdContainmentBonus.label>bonus penahanan dingin</ColdContainmentBonus.label>
+  <!-- EN: This entity is less likely to escape if kept in a very cold room. -->
+  <ColdContainmentBonus.description>Entitas ini kecil kemungkinannya kabur jika disimpan di ruangan sangat dingin.</ColdContainmentBonus.description>
+  <!-- EN: containment strength -->
+  <ContainmentStrength.label>kekuatan penahanan</ContainmentStrength.label>
+  <!-- EN: How securely this can contain an entity. This is improved by stronger walls and doors, more light, fewer other entities in the room, and special containment devices. Some entities are easier to contain in cold temperatures. -->
+  <ContainmentStrength.description>Seberapa aman ini dapat menahan entitas. Ini ditingkatkan oleh dinding dan pintu lebih kuat, lebih banyak cahaya, lebih sedikit entitas lain di ruangan, dan perangkat penahanan khusus. Beberapa entitas lebih mudah ditahan dalam suhu dingin.</ContainmentStrength.description>
+  <!-- EN: containment offset -->
+  <ContainmentStrength.offsetLabel>offset penahanan</ContainmentStrength.offsetLabel>
+  <!-- EN: min containment strength -->
+  <MinimumContainmentStrength.label>kekuatan penahanan minimum</MinimumContainmentStrength.label>
+  <!-- EN: The containment strength needed to contain this entity properly. An entity in a chamber below its minimum containment strength will have a very high chance to escape. -->
+  <MinimumContainmentStrength.description>Kekuatan penahanan yang dibutuhkan untuk menahan entitas ini dengan benar. Entitas dalam ruang di bawah kekuatan penahanan minimumnya akan memiliki peluang sangat tinggi untuk kabur.</MinimumContainmentStrength.description>
+</LanguageData>

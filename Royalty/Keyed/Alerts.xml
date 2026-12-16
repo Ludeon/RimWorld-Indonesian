@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Need throneroom -->
+  <NeedThroneAssigned>Ruang takhta belum ditetapkan</NeedThroneAssigned>
+  <!-- EN: One of your people has a royal title that requires a throneroom, but no throneroom is assigned.\n\nEnsure the title holder is assigned a throne inside a throneroom.\n\nThe throneroom should be appropriately sized and decorated to satisfy the title's specific requirements.\n\nMultiple thrones may be placed in one throneroom. -->
+  <NeedThroneAssignedDesc>Salah satu orang Anda memiliki gelar kerajaan yang mensyaratkan ruang takhta, tetapi belum ada ruang takhta yang ditetapkan.\n\nPastikan pemegang gelar memiliki takhta di dalam ruang takhta.\n\nRuang takhta harus berukuran dan didekorasi sesuai untuk memenuhi syarat khusus gelar tersebut.\n\nBeberapa takhta dapat ditempatkan dalam satu ruang takhta.</NeedThroneAssignedDesc>
+  <!-- EN: Undignified bedroom -->
+  <UndignifiedBedroom>Kamar tidur tak bermartabat</UndignifiedBedroom>
+  <!-- EN: One of your people has a royal title that requires a bedroom with specific features. Either no bedroom is assigned, or the assigned bedroom doesn't satisfy the requirements. -->
+  <UndignifiedBedroomDesc>Salah satu orang Anda memiliki gelar kerajaan yang mensyaratkan kamar tidur dengan fitur tertentu. Entah belum ada kamar tidur yang ditetapkan, atau kamar tidur yang ditetapkan tidak memenuhi syaratnya.</UndignifiedBedroomDesc>
+  <!-- EN: Title requires bedroom -->
+  <NeedBedroomAssigned>Gelar mensyaratkan kamar tidur</NeedBedroomAssigned>
+  <!-- EN: One of your people has a royal title that requires a personal bedroom, but no bedroom is assigned.\n\nAssign them a personal bedroom. The bedroom should be appropriately sized and decorated to satisfy the title's specific requirements. -->
+  <NeedBedroomAssignedDesc>Salah satu orang Anda memiliki gelar kerajaan yang mensyaratkan kamar tidur pribadi, tetapi belum ada kamar tidur yang ditetapkan.\n\nTetapkan kamar tidur pribadi untuknya. Kamar tidur harus berukuran dan didekorasi sesuai untuk memenuhi syarat khusus gelar tersebut.</NeedBedroomAssignedDesc>
+  <!-- EN: Undignified throneroom -->
+  <UndignifiedThroneroom>Ruang takhta tak bermartabat</UndignifiedThroneroom>
+  <!-- EN: One of your people has a royal title and a throne, but the throne room does not satisfy the title's requirements. -->
+  <UndignifiedThroneroomDesc>Salah satu orang Anda memiliki gelar kerajaan dan takhta, tetapi ruang takhta tidak memenuhi syarat gelar tersebut.</UndignifiedThroneroomDesc>
+  <!-- EN: No acceptable food -->
+  <RoyalNoAcceptableFood>Tidak ada makanan yang sesuai</RoyalNoAcceptableFood>
+  <!-- EN: One of your people has a royal title with specific food requirements. But there's no food available that satisfies these requirements. -->
+  <RoyalNoAcceptableFoodDesc>Salah satu orang Anda memiliki gelar kerajaan dengan syarat makanan tertentu. Namun tidak ada makanan yang tersedia dan memenuhi syarat itu.</RoyalNoAcceptableFoodDesc>
+  <!-- EN: {0} days until requirement begins -->
+  <RoomRequirementGracePeriodDesc>{0} hari sebelum syarat mulai berlaku</RoomRequirementGracePeriodDesc>
+  <!-- EN: Throne not usable -->
+  <ThroneroomInvalidConfiguration>Takhta tidak dapat digunakan</ThroneroomInvalidConfiguration>
+  <!-- EN: A throne is not usable because of how it is set up: -->
+  <ThroneroomInvalidConfigurationDesc>Sebuah takhta tidak dapat digunakan karena cara pemasangannya:</ThroneroomInvalidConfigurationDesc>
+  <!-- EN: Monument missing blueprints -->
+  <MonumentMarkerMissingBlueprints>Monumen kekurangan gambar kerja</MonumentMarkerMissingBlueprints>
+  <!-- EN: The monument won't be completed because blueprints have not been placed for all its parts.\n\nSelect the monument marker and click "Place blueprints", or place the blueprints manually. -->
+  <MonumentMarkerMissingBlueprintsDesc>Monumen tidak akan selesai karena gambar kerja belum ditempatkan untuk semua bagiannya.\n\nPilih penanda monumen lalu klik "Tempatkan gambar kerja", atau tempatkan gambar kerja secara manual.</MonumentMarkerMissingBlueprintsDesc>
+  <!-- EN: Beacon unusable -->
+  <ShipLandingBeaconUnusable>Beacon tidak dapat digunakan</ShipLandingBeaconUnusable>
+  <!-- EN: A ship landing beacon is powered but can't be used. To be usable, four of these must be placed on the corners of a square at least 9 tiles wide, and the entire square area must be clear of obstructions including buildings, people, and animals. -->
+  <ShipLandingBeaconUnusableDesc>Sebuah beacon pendaratan kapal mendapat daya tetapi tidak dapat digunakan. Agar dapat digunakan, empat beacon harus ditempatkan di sudut-sudut persegi yang lebarnya setidaknya 9 petak, dan seluruh area persegi harus bebas dari penghalang termasuk bangunan, orang, dan hewan.</ShipLandingBeaconUnusableDesc>
+  <!-- EN: Need meditation spot -->
+  <NeedMeditationSpotAlert>Butuh tempat meditasi</NeedMeditationSpotAlert>
+  <!-- EN: These colonists have a psyfocus need or are scheduled to meditate, but don't have any meditation spots available for them.\n{0}\n\nPlace a meditation spot and ensure it is reachable and usable. Colonists will prefer the meditation spot near the best focus object they can use. Colonists won't meditate in another colonist's bedroom. -->
+  <NeedMeditationSpotAlertDesc>Kolonis-kolonis ini memiliki kebutuhan fokus psi atau dijadwalkan bermeditasi, tetapi tidak memiliki tempat meditasi yang tersedia untuk mereka.\n{0}\n\nTempatkan sebuah tempat meditasi dan pastikan dapat dijangkau serta dapat digunakan. Kolonis akan memilih tempat meditasi di dekat objek fokus terbaik yang dapat mereka gunakan. Kolonis tidak akan bermeditasi di kamar tidur kolonis lain.</NeedMeditationSpotAlertDesc>
+  <!-- EN: Unusable meditation focus -->
+  <UnusableMeditationFocusAlert>Fokus meditasi tak terpakai</UnusableMeditationFocusAlert>
+  <!-- EN: These colonists are meditating near a focus object they can't use.\n{0}\n\nEach person can meditate to different objects, depending on their meditation focus types. A person's focus types depend on their backstories, traits, and titles. To see a person's meditation focus types, look at their details window by selecting them and clicking the 'i' button. -->
+  <UnusableMeditationFocusAlertDesc>Kolonis-kolonis ini sedang bermeditasi di dekat objek fokus yang tidak dapat mereka gunakan.\n{0}\n\nSetiap orang dapat bermeditasi pada objek yang berbeda, bergantung pada jenis fokus meditasi mereka. Jenis fokus seseorang bergantung pada latar belakang, ciri, dan gelarnya. Untuk melihat jenis fokus meditasi seseorang, lihat jendela detailnya dengan memilihnya lalu mengklik tombol 'i'.</UnusableMeditationFocusAlertDesc>
+  <!-- EN: Permit choice ready -->
+  <PermitChoiceReadyAlert>Pilihan izin siap</PermitChoiceReadyAlert>
+  <!-- EN: {PAWN_nameDef} can choose a new permit. -->
+  <PermitChoiceReadyAlertDesc>{PAWN_nameDef} dapat memilih izin baru.</PermitChoiceReadyAlertDesc>
+  <!-- EN: Bestower waiting -->
+  <BestowerWaitingAlert>Pemberi gelar menunggu</BestowerWaitingAlert>
+  <!-- EN: A bestower is waiting to begin the bestowing ceremony. -->
+  <BestowerWaitingAlertDesc>Seorang pemberi gelar sedang menunggu untuk memulai upacara pemberian gelar.</BestowerWaitingAlertDesc>
+  <!-- EN: Anima linking ceremony ready -->
+  <AnimaLinkingReadyLabel>Upacara penghubungan anima siap</AnimaLinkingReadyLabel>
+  <!-- EN: An anima tree has enough anima grass to carry out the linking ceremony and level up psylink for these colonists -->
+  <AnimaLinkingReadyDesc>Sebuah pohon anima memiliki cukup rumput anima untuk melaksanakan upacara penghubungan dan menaikkan level psilink bagi kolonis-kolonis ini</AnimaLinkingReadyDesc>
+  <!-- EN: In order to start the ceremony, select a colonist, click the 'begin anima tree linking' button and select the anima tree you want to use. -->
+  <AnimaLinkingReadyDescExtra>Untuk memulai upacara, pilih seorang kolonis, klik tombol 'mulai penghubungan pohon anima' lalu pilih pohon anima yang ingin Anda gunakan.</AnimaLinkingReadyDescExtra>
+</LanguageData>

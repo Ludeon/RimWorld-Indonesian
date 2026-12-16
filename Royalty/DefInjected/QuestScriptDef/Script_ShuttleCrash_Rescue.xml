@@ -1,0 +1,139 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>failLetterEndingCommon->You have failed the quest '[resolvedQuestName]'.</li>
+    <li>successLetterEndingCommon->You have succesfully completed the quest '[resolvedQuestName]'.</li>
+    <li>goodwillSomeCiviliansLost->Not all the [asker_faction_pawnSingular] [pawnLabel] could be rescued. [goodwillNegativelyAffected]</li>
+    <li>goodwillAllCiviliansLost->None of the [asker_faction_pawnSingular] [pawnLabelPlural] could be rescued. [goodwillNegativelyAffected]</li>
+    <li>goodwillNegativelyAffected->Your goodwill with [asker_faction_name] has been negatively affected for every [pawnLabel] left.</li>
+    <li>commanderLandingDesc->[asker_nameDef], the commander who asked to land [asker_possessive] shuttle at [map_definite]</li>
+    <li>raidArrivedLetterLabel->Raid: [enemyFaction_name]</li>
+    <li>raidArrivedLetterText->[enemyFaction_pawnsPlural] from the [enemyFaction_name] have arrived. They will attack the [asker_faction_pawnsPlural] who crashed at [map_definite].\n\nDefend the [asker_faction_pawnsPlural] until their rescue shuttle arrives in [rescueShuttleAfterRaidDelay_duration].</li>
+    <li>rescueShuttleArrivedLetterLabel->Rescue shuttle arrived</li>
+    <li>rescueShuttleArrivedLetterText->The rescue shuttle has arrived to collect the [pawnLabelSingleOrPlural] who crashed landed. Make sure to have these people on the shuttle before it leaves in [leaveDelay_duration]:\n\n[civilians]</li>
+    <li>questCompletedSuccessLetterLabel->Quest completed: [resolvedQuestName]</li>
+    <li>questCompletedSuccessLetterText->[commanderLandingDesc], has escaped. [asker_pronoun] is grateful for the help [asker_pronoun] received at [map_definite].\n\n[successLetterEndingCommon]</li>
+    <li>questCompletedCiviliansLostSuccessLetterLabel->Quest completed: [resolvedQuestName]</li>
+    <li>questCompletedCiviliansLostSuccessLetterText->[commanderLandingDesc], has escaped.\n\n[goodwillSomeCiviliansLost]\n\n[successLetterEndingCommon]</li>
+    <li>askerLostLetterLabel->Quest failed: [resolvedQuestName]</li>
+    <li>askerLostLetterText->[commanderLandingDesc] was not on board when the shuttle departed.\n\n[goodwillSomeCiviliansLost]\n\n[failLetterEndingCommon]</li>
+    <li>allLostLetterLabel->Quest failed: [resolvedQuestName]</li>
+    <li>allLostLetterText->The rescue shuttle for the crashed [asker_faction_pawnsPlural] has departed without anyone on board.\n\n[goodwillAllCiviliansLost]\n\n[failLetterEndingCommon]</li>
+    <li>askerDiedLetterLabel->Quest failed: [resolvedQuestName]</li>
+    <li>askerDiedLetterText->[commanderLandingDesc] has died.\n\n[failLetterEndingCommon]</li>
+    <li>civilianDiedLetterLabel->Quest failed: [resolvedQuestName]</li>
+    <li>civilianDiedLetterText->a civilian has died.\n\n[failLetterEndingCommon]</li>
+    <li>shuttleDestroyedLetterLabel->Quest failed: [resolvedQuestName]</li>
+    <li>shuttleDestroyedLetterText->The shuttle sent to collect the crashed [asker_faction_pawnsPlural] has been destroyed. The [asker_faction_pawnsPlural] will now leave on foot.\n\n[failLetterEndingCommon]</li>
+    <li>shuttleLeftBehindLetterLabel->Quest failed: [resolvedQuestName]</li>
+    <li>shuttleLeftBehindLetterText->The shuttle sent to collect the crashed [asker_faction_pawnsPlural] has been left behind. The [asker_faction_pawnsPlural] will now leave on foot.\n\n[failLetterEndingCommon]</li>
+    <li>mapRemovedLetterLabel->Quest failed: [resolvedQuestName]</li>
+    <li>mapRemovedLetterText->The map was left behind before the crashed [asker_faction_pawnsPlural] could be collected. The [asker_faction_pawnsPlural] will now leave on foot.\n\n[failLetterEndingCommon]</li>
+  -->
+  <ShuttleCrash_Rescue.questContentRules.rulesStrings>
+    <li>failLetterEndingCommon-&gt;Anda telah gagal dalam misi '[resolvedQuestName]'.</li>
+    <li>successLetterEndingCommon-&gt;Anda telah berhasil menyelesaikan misi '[resolvedQuestName]'.</li>
+    <li>goodwillSomeCiviliansLost-&gt;Tidak semua [asker_faction_pawnSingular] [pawnLabel] dapat diselamatkan. [goodwillNegativelyAffected]</li>
+    <li>goodwillAllCiviliansLost-&gt;Tak satu pun dari [asker_faction_pawnSingular] [pawnLabelPlural] dapat diselamatkan. [goodwillNegativelyAffected]</li>
+    <li>goodwillNegativelyAffected-&gt;Niat baik Anda dengan [asker_faction_name] telah terkena dampak negatif untuk setiap [pawnLabel] yang tersisa.</li>
+    <li>commanderLandingDesc-&gt;[asker_nameDef], komandan yang meminta untuk mendaratkan pesawat ulang-alik [asker_possessive] di [map_definite]</li>
+    <li>raidArrivedLetterLabel-&gt;Serangan: [enemyFaction_name]</li>
+    <li>raidArrivedLetterText-&gt;[enemyFaction_pawnsPlural] dari [enemyFaction_name] telah tiba. Mereka akan menyerang [asker_faction_pawnsPlural] yang jatuh di [map_definite].\n\nPertahankan [asker_faction_pawnsPlural] hingga pesawat penyelamat mereka tiba di [rescueShuttleAfterRaidDelay_duration].</li>
+    <li>rescueShuttleArrivedLetterLabel-&gt;Pesawat penyelamat tiba</li>
+    <li>rescueShuttleArrivedLetterText-&gt;Pesawat penyelamat telah tiba untuk mengambil [pawnLabelSingleOrPlural] yang jatuh saat mendarat. Pastikan orang-orang ini ada di pesawat ulang-alik sebelum berangkat di [leaveDelay_duration]:\n\n[civilians]</li>
+    <li>questCompletedSuccessLetterLabel-&gt;Quest selesai: [resolvedQuestName]</li>
+    <li>questCompletedSuccessLetterText-&gt;[commanderLandingDesc], telah lolos. [asker_pronoun] berterima kasih atas bantuan yang diterima [asker_pronoun] di [map_definite].\n\n[successLetterEndingCommon]</li>
+    <li>questCompletedCiviliansLostSuccessLetterLabel-&gt;Quest selesai: [resolvedQuestName]</li>
+    <li>questCompletedCiviliansLostSuccessLetterText-&gt;[commanderLandingDesc], telah lolos.\n\n[goodwillSomeCiviliansLost]\n\n[successLetterEndingCommon]</li>
+    <li>askerLostLetterLabel-&gt;Pencarian gagal: [resolvedQuestName]</li>
+    <li>askerLostLetterText-&gt;[commanderLandingDesc] tidak berada di dalam pesawat ketika pesawat ulang-alik berangkat.\n\n[goodwillSomeCiviliansLost]\n\n[failLetterEndingCommon]</li>
+    <li>allLostLetterLabel-&gt;Pencarian gagal: [resolvedQuestName]</li>
+    <li>allLostLetterText-&gt;Pesawat penyelamat untuk [asker_faction_pawnsPlural] yang jatuh telah berangkat tanpa ada seorang pun di dalamnya.\n\n[goodwillAllCiviliansLost]\n\n[failLetterEndingCommon]</li>
+    <li>askerDiedLetterLabel-&gt;Pencarian gagal: [resolvedQuestName]</li>
+    <li>askerDiedLetterText-&gt;[commanderLandingDesc] telah meninggal.\n\n[failLetterEndingCommon]</li>
+    <li>civilianDiedLetterLabel-&gt;Pencarian gagal: [resolvedQuestName]</li>
+    <li>civilianDiedLetterText-&gt;seorang warga sipil tewas.\n\n[failLetterEndingCommon]</li>
+    <li>shuttleDestroyedLetterLabel-&gt;Pencarian gagal: [resolvedQuestName]</li>
+    <li>shuttleDestroyedLetterText-&gt;Pesawat ulang-alik yang dikirim untuk mengambil [asker_faction_pawnsPlural] yang jatuh telah dihancurkan. [asker_faction_pawnsPlural] sekarang akan berangkat dengan berjalan kaki.\n\n[failLetterEndingCommon]</li>
+    <li>shuttleLeftBehindLetterLabel-&gt;Pencarian gagal: [resolvedQuestName]</li>
+    <li>shuttleLeftBehindLetterText-&gt;Pesawat ulang-alik yang dikirim untuk mengambil [asker_faction_pawnsPlural] yang jatuh telah tertinggal. [asker_faction_pawnsPlural] sekarang akan berangkat dengan berjalan kaki.\n\n[failLetterEndingCommon]</li>
+    <li>mapRemovedLetterLabel-&gt;Pencarian gagal: [resolvedQuestName]</li>
+    <li>mapRemovedLetterText-&gt;Peta tertinggal sebelum [asker_faction_pawnsPlural] yang rusak dapat diambil. [asker_faction_pawnsPlural] sekarang akan berangkat dengan berjalan kaki.\n\n[failLetterEndingCommon]</li>
+  </ShuttleCrash_Rescue.questContentRules.rulesStrings>
+  <!-- EN:
+    <li>pawnLabel->civilian</li>
+    <li>pawnLabelPlural->civilians</li>
+  -->
+  <ShuttleCrash_Rescue.questDescriptionAndNameRules.rulesStrings>
+    <li>pawnLabel-&gt;sipil</li>
+    <li>pawnLabelPlural-&gt;warga sipil</li>
+  </ShuttleCrash_Rescue.questDescriptionAndNameRules.rulesStrings>
+  <!-- EN:
+    <li>pawnLabelSingleOrPlural(civilians_count==1)->[pawnLabel]</li>
+    <li>pawnLabelSingleOrPlural(civilians_count>=2)->[pawnLabelPlural]</li>
+    <li>questDescription->A shuttle of [asker_faction_name] has taken damage and is seeking a place to land. Its commander [asker_nameDef] wants to land at [map_definite].\n\n[enemyFaction_pawnsPlural] from [enemyFaction_name] will attack the crashed shuttle site in an attempt to kill its occupants. You must defend them.\n\nThe shuttle contains [asker_nameDef][andOtherCivilians] and [soldierCountKinds]. The commander [andCivilians] must be rescued, but the [soldiers0_kindPlural] may be sacrificed.\n\nAfter [rescueDelay_duration], a rescue shuttle will come to pick up the survivors. You'll need to get them all on board within [leaveDelay_duration].</li>
+    <li>andOtherCivilians(civilians_count==1)-></li>
+    <li>andOtherCivilians(civilians_count==2)->, another [pawnLabel],</li>
+    <li>andOtherCivilians(civilians_count>=3)->, [civilianCountMinusOne] other [pawnLabelSingleOrPlural],</li>
+    <li>andCivilians(civilians_count==1)-></li>
+    <li>andCivilians(civilians_count==2)->and [pawnLabel]</li>
+    <li>andCivilians(civilians_count>=3)->and [pawnLabelPlural]</li>
+    <li>soldierCountKinds(soldiers_count==1)->[soldiers_count] [soldiers0_kind]</li>
+    <li>soldierCountKinds(soldiers_count>1)->[soldiers_count] [soldiers0_kindPlural]</li>
+  -->
+  <ShuttleCrash_Rescue.questDescriptionRules.rulesStrings>
+    <li>pawnLabelSingleOrPlural(civilians_count==1)-&gt;[pawnLabel]</li>
+    <li>pawnLabelSingleOrPlural(civilians_count&gt;=2)-&gt;[pawnLabelPlural]</li>
+    <li>questDescription-&gt;Pesawat ulang-alik [asker_faction_name] mengalami kerusakan dan sedang mencari tempat untuk mendarat. Komandannya [asker_nameDef] ingin mendarat di [map_definite].\n\n[enemyFaction_pawnsPlural] dari [enemyFaction_name] akan menyerang lokasi pesawat ulang-alik yang jatuh dalam upaya untuk membunuh penumpangnya. Anda harus mempertahankannya.\n\nPesawat ulang-alik berisi [asker_nameDef][andOtherCivilians] dan [soldierCountKinds]. Komandan [andCivilians] harus diselamatkan, tetapi [soldiers0_kindPlural] boleh dikorbankan.\n\nSetelah [rescueDelay_duration], pesawat penyelamat akan datang untuk menjemput para korban. Anda harus memasukkan semuanya ke dalam [leaveDelay_duration].</li>
+    <li>andOtherCivilians(civilians_count==1)-&gt;</li>
+    <li>andOtherCivilians(civilians_count==2)-&gt;, [pawnLabel] lainnya,</li>
+    <li>andOtherCivilians(civilians_count&gt;=3)-&gt;, [civilianCountMinusOne] [pawnLabelSingleOrPlural] lainnya,</li>
+    <li>andCivilians(civilians_count==1)-&gt;</li>
+    <li>andCivilians(civilians_count==2)-&gt;dan [pawnLabel]</li>
+    <li>andCivilians(civilians_count&gt;=3)-&gt;dan [pawnLabelPlural]</li>
+    <li>soldierCountKinds(soldiers_count==1)-&gt;[soldiers_count] [soldiers0_kind]</li>
+    <li>soldierCountKinds(soldiers_count&gt;1)-&gt;[soldiers_count] [soldiers0_kindPlural]</li>
+  </ShuttleCrash_Rescue.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->[shuttle] [crash]</li>
+    <li>questName->[asker_faction_pawnSingular] [shuttle] [crash]</li>
+    <li>questName->[damaged] [shuttle]</li>
+    <li>questName->[asker_nameDef]'s [damaged] [shuttle]</li>
+    <li>questName->[emergency] [landing]</li>
+    <li>questName->[asker_nameDef]'s [emergency] [landing]</li>
+    <li>shuttle->shuttle</li>
+    <li>shuttle->transporter</li>
+    <li>shuttle->ship</li>
+    <li>crash->crash</li>
+    <li>crash->down</li>
+    <li>damaged->damaged</li>
+    <li>damaged->busted</li>
+    <li>damaged->failing</li>
+    <li>emergency->emergency</li>
+    <li>emergency->forced</li>
+    <li>landing->landing</li>
+    <li>landing->descent</li>
+    <li>landing->approach</li>
+  -->
+  <ShuttleCrash_Rescue.questNameRules.rulesStrings>
+    <li>questName-&gt;[shuttle] [crash]</li>
+    <li>questName-&gt;[asker_faction_pawnSingular] [shuttle] [crash]</li>
+    <li>questName-&gt;[damaged] [shuttle]</li>
+    <li>questName-&gt;[asker_nameDef] [damaged] [shuttle]</li>
+    <li>questName-&gt;[emergency] [landing]</li>
+    <li>questName-&gt;[asker_nameDef] [emergency] [landing]</li>
+    <li>shuttle-&gt;antar-jemput</li>
+    <li>shuttle-&gt;pengangkut</li>
+    <li>shuttle-&gt;mengirimkan</li>
+    <li>crash-&gt;menabrak</li>
+    <li>crash-&gt;turun</li>
+    <li>damaged-&gt;rusak</li>
+    <li>damaged-&gt;ditangkap basah</li>
+    <li>damaged-&gt;kegagalan</li>
+    <li>emergency-&gt;keadaan darurat</li>
+    <li>emergency-&gt;dipaksa</li>
+    <li>landing-&gt;pendaratan</li>
+    <li>landing-&gt;turun</li>
+    <li>landing-&gt;mendekati</li>
+  </ShuttleCrash_Rescue.questNameRules.rulesStrings>
+</LanguageData>

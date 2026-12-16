@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: destroyed natural wall -->
+  <MineableDestroyed_Disapproved.stages.destroyed_natural_wall.label>menghancurkan dinding alami</MineableDestroyed_Disapproved.stages.destroyed_natural_wall.label>
+  <!-- EN: I destroyed a natural wall. It's wrong to scar the world this way. -->
+  <MineableDestroyed_Disapproved.stages.destroyed_natural_wall.description>Aku menghancurkan dinding alami. Salah mengotori dunia dengan cara ini.</MineableDestroyed_Disapproved.stages.destroyed_natural_wall.description>
+  <!-- EN: destroyed natural wall -->
+  <MineableDestroyed_Horrible.stages.destroyed_natural_wall.label>menghancurkan dinding alami</MineableDestroyed_Horrible.stages.destroyed_natural_wall.label>
+  <!-- EN: I destroyed a natural wall. It was a horrible violation of nature. -->
+  <MineableDestroyed_Horrible.stages.destroyed_natural_wall.description>Aku menghancurkan dinding alami. Itu adalah pelanggaran mengerikan terhadap alam.</MineableDestroyed_Horrible.stages.destroyed_natural_wall.description>
+  <!-- EN: destroyed natural wall -->
+  <MineableDestroyed_Prohibited.stages.destroyed_natural_wall.label>menghancurkan dinding alami</MineableDestroyed_Prohibited.stages.destroyed_natural_wall.label>
+  <!-- EN: I destroyed a natural wall. What a terrible offense against nature. -->
+  <MineableDestroyed_Prohibited.stages.destroyed_natural_wall.description>Aku menghancurkan dinding alami. Pelanggaran mengerikan terhadap alam sungguh.</MineableDestroyed_Prohibited.stages.destroyed_natural_wall.description>
+  <!-- EN: mined -->
+  <Mined_Disapproved.stages.mined.label>menambang</Mined_Disapproved.stages.mined.label>
+  <!-- EN: I had to mine a hole. I disapprove of harming the earth this way. -->
+  <Mined_Disapproved.stages.mined.description>Aku harus menambang lubang. Aku tidak menyetujui menyakiti bumi dengan cara ini.</Mined_Disapproved.stages.mined.description>
+  <!-- EN: mined -->
+  <Mined_Horrible.stages.mined.label>menambang</Mined_Horrible.stages.mined.label>
+  <!-- EN: I had to mine a hole. It was an offense against the earth. -->
+  <Mined_Horrible.stages.mined.description>Aku harus menambang lubang. Itu adalah pelanggaran terhadap bumi.</Mined_Horrible.stages.mined.description>
+  <!-- EN: mined -->
+  <Mined_Know_Disapproved.stages.mined.label>menambang</Mined_Know_Disapproved.stages.mined.label>
+  <!-- EN: mined -->
+  <Mined_Know_Disapproved_Mood.stages.mined.label>menambang</Mined_Know_Disapproved_Mood.stages.mined.label>
+  <!-- EN: Someone mined a hole in the pure earth. It's wrong to scar the world this way. -->
+  <Mined_Know_Disapproved_Mood.stages.mined.description>Seseorang menambang lubang di bumi murni. Salah mengotori dunia dengan cara ini.</Mined_Know_Disapproved_Mood.stages.mined.description>
+  <!-- EN: mined -->
+  <Mined_Know_Horrible.stages.mined.label>menambang</Mined_Know_Horrible.stages.mined.label>
+  <!-- EN: mined -->
+  <Mined_Know_Horrible_Mood.stages.mined.label>menambang</Mined_Know_Horrible_Mood.stages.mined.label>
+  <!-- EN: Someone mined a hole in the pure earth. It was a horrible violation of nature. -->
+  <Mined_Know_Horrible_Mood.stages.mined.description>Seseorang menambang lubang di bumi murni. Itu adalah pelanggaran mengerikan terhadap alam.</Mined_Know_Horrible_Mood.stages.mined.description>
+  <!-- EN: mined -->
+  <Mined_Know_Prohibited.stages.mined.label>menambang</Mined_Know_Prohibited.stages.mined.label>
+  <!-- EN: mined -->
+  <Mined_Know_Prohibited_Mood.stages.mined.label>menambang</Mined_Know_Prohibited_Mood.stages.mined.label>
+  <!-- EN: We mined a hole in the pure earth. What a terrible offense against nature. -->
+  <Mined_Know_Prohibited_Mood.stages.mined.description>Kami menambang lubang di bumi murni. Pelanggaran mengerikan terhadap alam sungguh.</Mined_Know_Prohibited_Mood.stages.mined.description>
+</LanguageData>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: chopped gauranlen stump -->
+  <ChoppedStump_Gauranlen.label>tunggul Gauranlen terpotong</ChoppedStump_Gauranlen.label>
+  <!-- EN: A stump left behind after a gauranlen tree has been felled. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+  <ChoppedStump_Gauranlen.description>Tunggul tertinggal setelah pohon Gauranlen ditebang. Tunggul dapat dicabut tetapi menghasilkan sangat sedikit kayu berguna. Dibiarkan di luar ruangan, tunggul akan membusuk seiring waktu.</ChoppedStump_Gauranlen.description>
+  <!-- EN: Gauranlen seed -->
+  <GauranlenSeed.label>biji Gauranlen</GauranlenSeed.label>
+  <!-- EN: The seed of a Gauranlen tree. It can be planted to create a new Gauranlen tree. -->
+  <GauranlenSeed.description>Biji pohon Gauranlen. Ia dapat ditanam untuk menciptakan pohon Gauranlen baru.</GauranlenSeed.description>
+  <!-- EN: fibercorn -->
+  <Plant_Fibercorn.label>fibercorn</Plant_Fibercorn.label>
+  <!-- EN: An inedible, fibrous plant which produces a small amount of a wood-like substance. -->
+  <Plant_Fibercorn.description>Tumbuhan berserat tak dapat dimakan yang menghasilkan sedikit zat seperti kayu.</Plant_Fibercorn.description>
+  <!-- EN: Gauranlen moss -->
+  <Plant_MossGauranlen.label>lumut Gauranlen</Plant_MossGauranlen.label>
+  <!-- EN: Symbiotic moss that grows near Gauranlen trees. -->
+  <Plant_MossGauranlen.description>Lumut simbiotik yang tumbuh di dekat pohon-pohon Gauranlen.</Plant_MossGauranlen.description>
+  <!-- EN: nutrifungus -->
+  <Plant_Nutrifungus.label>nutrifungus</Plant_Nutrifungus.label>
+  <!-- EN: A meaty bioengineered mushroom grown for its nutritious value. It can grow on fungal gravel, but only in darkness - exposing it to any kind of light, including darklights, will kill it. -->
+  <Plant_Nutrifungus.description>Jamur berdaging hasil rekayasa yang ditumbuhkan karena nilai gizinya. Ia dapat tumbuh di kerikil jamur, tetapi hanya dalam kegelapan — memaparkannya ke cahaya jenis apa pun, termasuk darklight, akan membunuhnya.</Plant_Nutrifungus.description>
+  <!-- EN: Gauranlen pod -->
+  <Plant_PodGauranlen.label>pod Gauranlen</Plant_PodGauranlen.label>
+  <!-- EN: A small pod that protects a single Gauranlen seed. This seed can be harvested and used to plant a Gauranlen tree. -->
+  <Plant_PodGauranlen.description>Pod kecil yang melindungi satu biji Gauranlen. Biji ini dapat dipanen dan digunakan menanam pohon Gauranlen.</Plant_PodGauranlen.description>
+  <!-- EN: bonsai tree -->
+  <Plant_TreeBonsai.label>pohon bonsai</Plant_TreeBonsai.label>
+  <!-- EN: A small tree, pruned and shaped to look visually pleasing. -->
+  <Plant_TreeBonsai.description>Pohon kecil, dipangkas dan dibentuk agar tampak menyenangkan secara visual.</Plant_TreeBonsai.description>
+  <!-- EN: Gauranlen tree -->
+  <Plant_TreeGauranlen.label>pohon Gauranlen</Plant_TreeGauranlen.label>
+  <!-- EN: A large, distinctive-looking tree with a unique life-cycle. Each Gauranlen tree contains a small non-conscious dryad queen. The queen births creatures called dryads which guard and tend the tree. In exchange, the tree nurtures its protectors by feeding them directly. From the outside, it appears the dryads are created by the tree directly and act as part of it.\n\nIt is possible for a person to form a connection with a Gauranlen tree and partially control the dryads it produces.\n\nSome say Gauranlen trees are the homes of nature spirits that follow humanity across worlds. -->
+  <Plant_TreeGauranlen.description>Pohon besar berpenampilan khas dengan siklus hidup unik. Setiap pohon Gauranlen berisi ratu dryad kecil tak sadar. Ratu melahirkan makhluk bernama dryad yang menjaga dan merawat pohon. Sebagai gantinya, pohon memelihara pelindungnya dengan memberi mereka makan langsung. Dari luar, tampak dryad diciptakan pohon secara langsung dan bertindak sebagai bagian darinya.\n\nMungkin bagi seseorang membentuk koneksi dengan pohon Gauranlen dan sebagian mengendalikan dryad yang dihasilkannya.\n\nSebagian mengatakan pohon-pohon Gauranlen adalah rumah roh-roh alam yang mengikuti umat manusia antar dunia.</Plant_TreeGauranlen.description>
+  <!-- EN: smashed gauranlen stump -->
+  <SmashedStump_Gauranlen.label>tunggul Gauranlen hancur</SmashedStump_Gauranlen.label>
+  <!-- EN: The remnants of a gauranlen tree destroyed by damage. It's ugly. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+  <SmashedStump_Gauranlen.description>Sisa pohon Gauranlen yang dihancurkan kerusakan. Itu jelek. Tunggul dapat dicabut tetapi menghasilkan sangat sedikit kayu berguna. Dibiarkan di luar ruangan, tunggul akan membusuk seiring waktu.</SmashedStump_Gauranlen.description>
+</LanguageData>

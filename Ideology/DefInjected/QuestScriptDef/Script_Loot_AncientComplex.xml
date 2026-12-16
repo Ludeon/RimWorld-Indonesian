@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>questDescription-&gt;You've learned of an ancient complex nearby that is said to contain ancient treasure.\n\nYou can break in to collect the loot inside.\n\nBe warned - these kinds of structures can contain a variety of threats. In addition, your activity at the complex might draw unwanted attention.</li>
+  -->
+  <OpportunitySite_AncientComplex.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Anda telah mengetahui kompleks kuno di dekatnya yang dikatakan berisi harta kuno.\n\nAnda dapat membobol untuk mengumpulkan jarahan di dalamnya.\n\nWaspadalah - struktur semacam ini dapat berisi berbagai ancaman. Selain itu, aktivitas Anda di kompleks mungkin menarik perhatian tak diinginkan.</li>
+  </OpportunitySite_AncientComplex.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName(p=3)-&gt;[complexAdj] [complex] [finalWord]</li>
+    <li>questName-&gt;[complex] [finalWord]</li>
+    <li>complexAdj-&gt;secret</li>
+    <li>complexAdj-&gt;mysterious</li>
+    <li>complexAdj-&gt;ancient</li>
+    <li>complexAdj-&gt;old</li>
+    <li>complexAdj-&gt;hidden</li>
+    <li>complexAdj-&gt;deathly</li>
+    <li>complex-&gt;complex</li>
+    <li>complex-&gt;installation</li>
+    <li>complex-&gt;structure</li>
+    <li>finalWord-&gt;treasure</li>
+    <li>finalWord-&gt;riches</li>
+    <li>finalWord-&gt;trove</li>
+    <li>finalWord-&gt;cache</li>
+    <li>finalWord-&gt;loot</li>
+    <li>finalWord-&gt;robbing</li>
+    <li>finalWord-&gt;looting</li>
+    <li>finalWord-&gt;raiding</li>
+    <li>finalWord-&gt;theft</li>
+    <li>finalWord-&gt;heist</li>
+    <li>finalWord-&gt;caper</li>
+    <li>finalWord-&gt;booty</li>
+  -->
+  <OpportunitySite_AncientComplex.questNameRules.rulesStrings>
+    <li>questName(p=3)-&gt;[complexAdj] [complex] [finalWord]</li>
+    <li>questName-&gt;[complex] [finalWord]</li>
+    <li>complexAdj-&gt;rahasia</li>
+    <li>complexAdj-&gt;misterius</li>
+    <li>complexAdj-&gt;kuno</li>
+    <li>complexAdj-&gt;tua</li>
+    <li>complexAdj-&gt;tersembunyi</li>
+    <li>complexAdj-&gt;mematikan</li>
+    <li>complex-&gt;kompleks</li>
+    <li>complex-&gt;instalasi</li>
+    <li>complex-&gt;struktur</li>
+    <li>finalWord-&gt;harta karun</li>
+    <li>finalWord-&gt;kekayaan</li>
+    <li>finalWord-&gt;harta simpanan</li>
+    <li>finalWord-&gt;cache</li>
+    <li>finalWord-&gt;jarahan</li>
+    <li>finalWord-&gt;perampokan</li>
+    <li>finalWord-&gt;penjarahan</li>
+    <li>finalWord-&gt;penyerbuan</li>
+    <li>finalWord-&gt;pencurian</li>
+    <li>finalWord-&gt;perampokan</li>
+    <li>finalWord-&gt;kejahatan</li>
+    <li>finalWord-&gt;rampasan</li>
+  </OpportunitySite_AncientComplex.questNameRules.rulesStrings>
+</LanguageData>

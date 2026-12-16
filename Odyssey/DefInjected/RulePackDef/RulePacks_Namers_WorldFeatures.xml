@@ -1,0 +1,159 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>r_name(p=0.2)->[glacialPlain_adjective] [narrative_name]</li>
+    <li>glacialPlain_adjective(p=2)->glasial</li>
+    <li>glacialPlain_adjective->dingin</li>
+    <li>glacialPlain_adjective->dingin</li>
+    <li>glacialPlain_adjective->megah</li>
+    <li>glacialPlain_adjective->beku</li>
+    <li>terrain_word->gletser</li>
+    <li>terrain_word(p=0.5)->lapangan es</li>
+    <li>terrain_word(p=0.5)->es</li>
+    <li>terrain_word(p=0.3)->bidang</li>
+    <li>terrain_word(p=0.3)->dataran glasial</li>
+    <li>terrain_word(p=0.3)->menggeliat</li>
+    <li>terrain_word(p=0.3)->sistem</li>
+  -->
+  <NamerGlacialPlain.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;[glacialPlain_adjective] [narrative_name]</li>
+    <li>glacialPlain_adjective(p=2)-&gt;glasial</li>
+    <li>glacialPlain_adjective-&gt;dingin</li>
+    <li>glacialPlain_adjective-&gt;dingin</li>
+    <li>glacialPlain_adjective-&gt;megah</li>
+    <li>glacialPlain_adjective-&gt;beku</li>
+    <li>terrain_word-&gt;gletser</li>
+    <li>terrain_word(p=0.5)-&gt;lapangan es</li>
+    <li>terrain_word(p=0.5)-&gt;es</li>
+    <li>terrain_word(p=0.3)-&gt;bidang</li>
+    <li>terrain_word(p=0.3)-&gt;dataran glasial</li>
+    <li>terrain_word(p=0.3)-&gt;menggeliat</li>
+    <li>terrain_word(p=0.3)-&gt;sistem</li>
+  </NamerGlacialPlain.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=0.3)->[glowForest_adjective] [narrative_name]</li>
+    <li>glowForest_adjective(p=2)->jamur</li>
+    <li>glowForest_adjective->berbunga</li>
+    <li>glowForest_adjective->gelap</li>
+    <li>glowForest_adjective->ditumbuhi terlalu banyak</li>
+    <li>glowForest_adjective->monggol</li>
+    <li>terrain_word(p=3)->hutan bercahaya</li>
+    <li>terrain_word->tempat tidur miselium</li>
+    <li>terrain_word->hutan jamur</li>
+    <li>terrain_word->tanah gelap</li>
+    <li>terrain_word->hutan gelap</li>
+  -->
+  <NamerGlowforest.rulePack.rulesStrings>
+    <li>r_name(p=0.3)-&gt;[glowForest_adjective] [narrative_name]</li>
+    <li>glowForest_adjective(p=2)-&gt;jamur</li>
+    <li>glowForest_adjective-&gt;berbunga</li>
+    <li>glowForest_adjective-&gt;gelap</li>
+    <li>glowForest_adjective-&gt;ditumbuhi terlalu banyak</li>
+    <li>glowForest_adjective-&gt;monggol</li>
+    <li>terrain_word(p=3)-&gt;hutan bercahaya</li>
+    <li>terrain_word-&gt;tempat tidur miselium</li>
+    <li>terrain_word-&gt;hutan jamur</li>
+    <li>terrain_word-&gt;tanah gelap</li>
+    <li>terrain_word-&gt;hutan gelap</li>
+  </NamerGlowforest.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=0.3)->[grasslands_adjective] [narrative_name]</li>
+    <li>grasslands_adjective(p=2)->datar</li>
+    <li>grasslands_adjective->kering</li>
+    <li>grasslands_adjective->keanginan</li>
+    <li>grasslands_adjective->bergulir</li>
+    <li>grasslands_adjective->tak ada habisnya</li>
+    <li>terrain_word(p=2)->padang rumput</li>
+    <li>terrain_word(p=2)->padang rumput</li>
+    <li>terrain_word(p=2)->dataran</li>
+    <li>terrain_word->sabana</li>
+    <li>terrain_word->padang rumput</li>
+    <li>terrain_word->flat</li>
+  -->
+  <NamerGrasslands.rulePack.rulesStrings>
+    <li>r_name(p=0.3)-&gt;[grasslands_adjective] [narrative_name]</li>
+    <li>grasslands_adjective(p=2)-&gt;datar</li>
+    <li>grasslands_adjective-&gt;kering</li>
+    <li>grasslands_adjective-&gt;keanginan</li>
+    <li>grasslands_adjective-&gt;bergulir</li>
+    <li>grasslands_adjective-&gt;tak ada habisnya</li>
+    <li>terrain_word(p=2)-&gt;padang rumput</li>
+    <li>terrain_word(p=2)-&gt;padang rumput</li>
+    <li>terrain_word(p=2)-&gt;dataran</li>
+    <li>terrain_word-&gt;sabana</li>
+    <li>terrain_word-&gt;padang rumput</li>
+    <li>terrain_word-&gt;flat</li>
+  </NamerGrasslands.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=0.3)->[lavaField_adjective] [narrative_name]</li>
+    <li>lavaField_adjective(p=2)->vulkanik</li>
+    <li>lavaField_adjective->berapi</li>
+    <li>lavaField_adjective->celaka</li>
+    <li>lavaField_adjective->pembakaran</li>
+    <li>lavaField_adjective->terik</li>
+    <li>terrain_word(p=3)->ladang lava</li>
+    <li>terrain_word->keretakan</li>
+    <li>terrain_word->dataran tinggi</li>
+    <li>terrain_word->dataran magma</li>
+    <li>terrain_word->lubang angin</li>
+    <li>terrain_word->perapian</li>
+    <li>terrain_word->neraka</li>
+    <li>terrain_word->jangkauan</li>
+  -->
+  <NamerLavaField.rulePack.rulesStrings>
+    <li>r_name(p=0.3)-&gt;[lavaField_adjective] [narrative_name]</li>
+    <li>lavaField_adjective(p=2)-&gt;vulkanik</li>
+    <li>lavaField_adjective-&gt;berapi</li>
+    <li>lavaField_adjective-&gt;celaka</li>
+    <li>lavaField_adjective-&gt;pembakaran</li>
+    <li>lavaField_adjective-&gt;terik</li>
+    <li>terrain_word(p=3)-&gt;ladang lava</li>
+    <li>terrain_word-&gt;keretakan</li>
+    <li>terrain_word-&gt;dataran tinggi</li>
+    <li>terrain_word-&gt;dataran magma</li>
+    <li>terrain_word-&gt;lubang angin</li>
+    <li>terrain_word-&gt;perapian</li>
+    <li>terrain_word-&gt;neraka</li>
+    <li>terrain_word-&gt;jangkauan</li>
+  </NamerLavaField.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=0.2)->[ruin_adjective] [narrative_name]</li>
+    <li>r_name(p=0.2)->[narrative_name] [terrain_word]</li>
+    <li>ruin_adjective(p=2)->hancur</li>
+    <li>ruin_adjective->kuno</li>
+    <li>ruin_adjective->tua</li>
+    <li>ruin_adjective->hancur</li>
+    <li>ruin_adjective->rusak</li>
+    <li>ruin_adjective->kelabu</li>
+    <li>terrain_word(p=6)->reruntuhan</li>
+    <li>terrain_word(p=3)->bekas luka</li>
+    <li>terrain_word->megastruktur</li>
+    <li>terrain_word->tanah terlantar</li>
+    <li>terrain_word->limbah</li>
+    <li>terrain_word->tandus</li>
+    <li>terrain_word->sisa</li>
+    <li>terrain_word->tanah beracun</li>
+    <li>terrain_word->tanah</li>
+    <li>terrain_word->benteng pertahanan</li>
+  -->
+  <NamerScarlands.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;[ruin_adjective] [narrative_name]</li>
+    <li>r_name(p=0.2)-&gt;[narrative_name] [terrain_word]</li>
+    <li>ruin_adjective(p=2)-&gt;hancur</li>
+    <li>ruin_adjective-&gt;kuno</li>
+    <li>ruin_adjective-&gt;tua</li>
+    <li>ruin_adjective-&gt;hancur</li>
+    <li>ruin_adjective-&gt;rusak</li>
+    <li>ruin_adjective-&gt;kelabu</li>
+    <li>terrain_word(p=6)-&gt;reruntuhan</li>
+    <li>terrain_word(p=3)-&gt;bekas luka</li>
+    <li>terrain_word-&gt;megastruktur</li>
+    <li>terrain_word-&gt;tanah terlantar</li>
+    <li>terrain_word-&gt;limbah</li>
+    <li>terrain_word-&gt;tandus</li>
+    <li>terrain_word-&gt;sisa</li>
+    <li>terrain_word-&gt;tanah beracun</li>
+    <li>terrain_word-&gt;tanah</li>
+    <li>terrain_word-&gt;benteng pertahanan</li>
+  </NamerScarlands.rulePack.rulesStrings>
+</LanguageData>

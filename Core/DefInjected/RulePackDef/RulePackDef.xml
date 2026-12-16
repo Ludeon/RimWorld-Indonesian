@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Sentence_MarriageProposalAccepted.rulePack.rulesStrings>
+    <li>sent-&gt;[RECIPIENT_nameDef] setuju dan keduanya sekarang bertunangan.</li>
+  </Sentence_MarriageProposalAccepted.rulePack.rulesStrings>
+  <Sentence_MarriageProposalRejected.rulePack.rulesStrings>
+    <li>sent-&gt;[RECIPIENT_nameDef] menolak proposal tersebut.</li>
+  </Sentence_MarriageProposalRejected.rulePack.rulesStrings>
+  <Sentence_MarriageProposalRejectedBrokeUp.rulePack.rulesStrings>
+    <li>sent-&gt;Terlalu berat untuk melanjutkan hubungan, dan keduanya kini telah putus.</li>
+  </Sentence_MarriageProposalRejectedBrokeUp.rulePack.rulesStrings>
+  <Sentence_RecruitAttemptAccepted.rulePack.rulesStrings>
+    <li>sent-&gt;[RECIPIENT_nameDef] telah menerima dan bergabung dengan komunitas [INITIATOR_nameDef].</li>
+  </Sentence_RecruitAttemptAccepted.rulePack.rulesStrings>
+  <Sentence_RecruitAttemptRejected.rulePack.rulesStrings>
+    <li>sent-&gt;[RECIPIENT_nameDef] menolak.</li>
+  </Sentence_RecruitAttemptRejected.rulePack.rulesStrings>
+  <Sentence_RomanceAttemptAccepted.rulePack.rulesStrings>
+    <li>sent-&gt;[RECIPIENT_nameDef] tertarik dan kini menjadi kekasih [INITIATOR_nameDef].</li>
+    <li>sent-&gt;[RECIPIENT_nameDef] merespon dengan baik dan kini menjadi kekasih [INITIATOR_nameDef].</li>
+    <li>sent-&gt;[RECIPIENT_nameDef] menjadi terangsang dan setuju untuk menjadi kekasih [INITIATOR_nameDef].</li>
+  </Sentence_RomanceAttemptAccepted.rulePack.rulesStrings>
+  <Sentence_RomanceAttemptRejected.rulePack.rulesStrings>
+    <li>sent-&gt;[RECIPIENT_nameDef] menolak uang muka.</li>
+    <li>sent-&gt;[RECIPIENT_nameDef] mengabaikan kemajuan tersebut.</li>
+    <li>sent-&gt;[RECIPIENT_nameDef] membalikkan [RECIPIENT_possessive].</li>
+    <li>sent-&gt;[RECIPIENT_nameDef] berbalik.</li>
+    <li>sent-&gt;[RECIPIENT_nameDef] memberikan respon yang minim.</li>
+    <li>sent-&gt;[RECIPIENT_nameDef] tidak merespons.</li>
+    <li>sent-&gt;[RECIPIENT_nameDef] menolak [INITIATOR_objective].</li>
+  </Sentence_RomanceAttemptRejected.rulePack.rulesStrings>
+  <Sentence_SocialFightStarted.rulePack.rulesStrings>
+    <li>sent-&gt;Hal ini membuat [RECIPIENT_nameDef] menjadi marah dan [RECIPIENT_pronoun] memulai perkelahian!</li>
+  </Sentence_SocialFightStarted.rulePack.rulesStrings>
+</LanguageData>

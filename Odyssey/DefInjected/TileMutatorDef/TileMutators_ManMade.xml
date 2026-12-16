@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <AbandonedColonyOutlander.label>koloni yang ditinggalkan</AbandonedColonyOutlander.label>
+  <AbandonedColonyOutlander.description>Koloni yang baru saja ditinggalkan.</AbandonedColonyOutlander.description>
+  <AbandonedColonyTribal.label>koloni yang ditinggalkan</AbandonedColonyTribal.label>
+  <AbandonedColonyTribal.description>Koloni yang baru saja ditinggalkan.</AbandonedColonyTribal.description>
+  <!-- EN: ancient heat vent -->
+  <AncientHeatVent.label>ventilasi panas kuno</AncientHeatVent.label>
+  <!-- EN: Ancient ducts will regularly vent heat from an underground megastructure, dramatically raising the temperature of the surrounding area. -->
+  <AncientHeatVent.description>Saluran-saluran kuno secara teratur akan mengeluarkan panas dari megastruktur bawah tanah, sehingga secara dramatis meningkatkan suhu daerah sekitarnya.</AncientHeatVent.description>
+  <!-- EN: ancient quarry -->
+  <AncientQuarry.label>tambang kuno</AncientQuarry.label>
+  <!-- EN: This area was once mined for its natural resources, and the remains of the ancient quarry are still here. -->
+  <AncientQuarry.description>Kawasan ini pernah ditambang untuk diambil sumber daya alamnya, dan sisa-sisa tambang kuno masih ada di sini.</AncientQuarry.description>
+  <!-- EN: ruins -->
+  <AncientRuins.label>reruntuhan</AncientRuins.label>
+  <!-- EN: The remains of an ancient settlement. These ruins may contain a wide variety of possible threats. -->
+  <AncientRuins.description>Sisa-sisa permukiman kuno. Reruntuhan ini mungkin mengandung berbagai kemungkinan ancaman.</AncientRuins.description>
+  <!-- EN: frozen ruins -->
+  <AncientRuins_Frozen.label>reruntuhan beku</AncientRuins_Frozen.label>
+  <!-- EN: The ruins of an ancient settlement, now encased in solid ice. These ruins may contain untold dangers. -->
+  <AncientRuins_Frozen.description>Reruntuhan permukiman kuno, kini terbungkus es padat. Reruntuhan ini mungkin mengandung bahaya yang tak terkira.</AncientRuins_Frozen.description>
+  <!-- EN: ancient smoke vent -->
+  <AncientSmokeVent.label>lubang asap kuno</AncientSmokeVent.label>
+  <!-- EN: This area has a number of massive exhaust vents. An ancient mechanism buried deep beneath the earth will occasionally vent large amounts of smoke, blocking out the sun for days at a time. -->
+  <AncientSmokeVent.description>Daerah ini memiliki sejumlah ventilasi pembuangan yang besar. Mekanisme kuno yang terkubur jauh di bawah bumi terkadang mengeluarkan asap dalam jumlah besar, menghalangi sinar matahari selama berhari-hari.</AncientSmokeVent.description>
+  <!-- EN: ancient toxic vent -->
+  <AncientToxVent.label>lubang racun kuno</AncientToxVent.label>
+  <!-- EN: Massive toxic vents will regularly spew toxic fallout into the air. The vents connect to an ancient substructure buried deep beneath the earth. -->
+  <AncientToxVent.description>Ventilasi beracun yang besar akan secara teratur memuntahkan racun ke udara. Ventilasi tersebut terhubung ke substruktur kuno yang terkubur jauh di bawah bumi.</AncientToxVent.description>
+  <!-- EN: ancient uplink -->
+  <AncientUplink.label>tautan naik kuno</AncientUplink.label>
+  <!-- EN: This area contains an uplink used for communication with a low orbit satellite. Hacking the uplink will reveal a hidden location in orbit. -->
+  <AncientUplink.description>Area ini berisi uplink yang digunakan untuk komunikasi dengan satelit orbit rendah. Meretas uplink akan mengungkap lokasi tersembunyi di orbit.</AncientUplink.description>
+  <!-- EN: harbor -->
+  <Harbor.label>pelabuhan</Harbor.label>
+  <!-- EN: An abandoned coastal settlement. -->
+  <Harbor.description>Permukiman pesisir yang ditinggalkan.</Harbor.description>
+  <!-- EN: stockpile -->
+  <Stockpile.label>persediaan</Stockpile.label>
+  <!-- EN: This area contains an underground stockpile of resources. Be careful, some of the ancient defense systems may still be active. -->
+  <Stockpile.description>Daerah ini berisi timbunan sumber daya bawah tanah. Hati-hati, beberapa sistem pertahanan kuno mungkin masih aktif.</Stockpile.description>
+</LanguageData>

@@ -1,0 +1,287 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Tool>Alat</Tool>
+  <DamageLower>kerusakan</DamageLower>
+  <SecondsPerAttackLower>detik per serangan</SecondsPerAttackLower>
+  <StatsReport_BaseValue>Nilai dasar</StatsReport_BaseValue>
+  <StatsReport_RelevantTraits>Sifat yang relevan</StatsReport_RelevantTraits>
+  <StatsReport_RelevantGear>Perlengkapan yang relevan</StatsReport_RelevantGear>
+  <StatsReport_RelevantHediffs>Kondisi kesehatan yang relevan</StatsReport_RelevantHediffs>
+  <StatsReport_LifeStage>Tahap kehidupan</StatsReport_LifeStage>
+  <StatsReport_ShamblerCrawling>Shambler merangkak</StatsReport_ShamblerCrawling>
+  <StatsReport_Material>Bahan</StatsReport_Material>
+  <StatsReport_CharacterQuality>Kualitas karakter</StatsReport_CharacterQuality>
+  <StatsReport_Skills>Keterampilan</StatsReport_Skills>
+  <StatsReport_OtherStats>Statistik lainnya</StatsReport_OtherStats>
+  <StatsReport_Health>Kesehatan</StatsReport_Health>
+  <HealthFactorPercentImpact>{0} pentingnya</HealthFactorPercentImpact>
+  <HealthOffsetScale>{0} dampak</HealthOffsetScale>
+  <HealthFactorMaxImpact>{0} maksimum</HealthFactorMaxImpact>
+  <HealthFactorAllowedDefect>jika di bawah {0}</HealthFactorAllowedDefect>
+  <StatsReport_PostProcessed>Kurva pasca-proses</StatsReport_PostProcessed>
+  <StatsReport_ShootingExampleDistances>Peluang mengenai sasaran pada jarak yang semakin jauh adalah</StatsReport_ShootingExampleDistances>
+  <StatsReport_FinalValue>Nilai akhir</StatsReport_FinalValue>
+  <StatsReport_MaxValue>Nilai maksimum</StatsReport_MaxValue>
+  <StatsReport_MultiplierFor>Pengali untuk {0}</StatsReport_MultiplierFor>
+  <StatsReport_MarketValueFromStuffsAndWork>Material dan tenaga kerja</StatsReport_MarketValueFromStuffsAndWork>
+  <StatsReport_QualityMultiplier>Pengganda kualitas</StatsReport_QualityMultiplier>
+  <StatsReport_QualityOffset>Penyesuaian kualitas</StatsReport_QualityOffset>
+  <StatsReport_MaxGain>Maksimum keuntungan</StatsReport_MaxGain>
+  <StatsReport_AgeMultiplier>Pengganda untuk usia {0}</StatsReport_AgeMultiplier>
+  <StatsReport_AgeOffset>Penyesuaian usia {0}</StatsReport_AgeOffset>
+  <StatsReport_HealthMultiplier>Pengganda untuk kesehatan {0}</StatsReport_HealthMultiplier>
+  <StatsReport_ReloadMarketValue>Biaya isi ulang ({COUNT} {AMMO_label})</StatsReport_ReloadMarketValue>
+  <StatsReport_ReloadRemainingChargesMultipler>Pengali untuk {CHARGENOUN_plural} tersisa ({0})</StatsReport_ReloadRemainingChargesMultipler>
+  <StatsReport_MoodMultiplier>Pengganda untuk suasana hati {0}</StatsReport_MoodMultiplier>
+  <StatsReport_LightMultiplier>Pengganda untuk cahaya {0}</StatsReport_LightMultiplier>
+  <StatsReport_DifficultyMultiplier>Pengganda untuk kesulitan {0}</StatsReport_DifficultyMultiplier>
+  <StatsReport_InBed>Di tempat tidur</StatsReport_InBed>
+  <StatsReport_Facilities>Fasilitas</StatsReport_Facilities>
+  <StatsReport_BodySize>Pengganda untuk ukuran tubuh {0}</StatsReport_BodySize>
+  <StatsReport_HasHediffExplanation>Rusak</StatsReport_HasHediffExplanation>
+  <StatsReport_MeleeDPSExplanation>DPS = Kerusakan jarak dekat * Peluang hit jarak dekat / Waktu cooldown dalam detik</StatsReport_MeleeDPSExplanation>
+  <StatsReport_MeleeDamage>Kerusakan jarak dekat</StatsReport_MeleeDamage>
+  <StatsReport_Cooldown>Waktu cooldown</StatsReport_Cooldown>
+  <StatsReport_MeleeHitChance>Peluang hit jarak dekat</StatsReport_MeleeHitChance>
+  <StatsReport_CooldownFormat>{0} d</StatsReport_CooldownFormat>
+  <StatsReport_BlockedByFences>Terhalang pagar</StatsReport_BlockedByFences>
+  <StatsReport_RoamInterval>Jeda waktu berkeliaran</StatsReport_RoamInterval>
+  <StatsReport_CaravanRideableAge>Usia untuk ditunggangi karavan</StatsReport_CaravanRideableAge>
+  <StatsReport_LifeExpectancy>Harapan hidup</StatsReport_LifeExpectancy>
+  <StatsReport_MissingBodyParts>Pengganda untuk bagian tubuh yang hilang</StatsReport_MissingBodyParts>
+  <StatsReport_GearAndInventoryMass>Berat perlengkapan dan inventaris</StatsReport_GearAndInventoryMass>
+  <StatsReport_WornByCorpse>Pengganda untuk dikenakan oleh mayat</StatsReport_WornByCorpse>
+  <AverageOfAllAttacks>rata-rata dari semua serangan</AverageOfAllAttacks>
+  <StatsReport_ScenarioFactor>Skema</StatsReport_ScenarioFactor>
+  <StatsReport_IngredientsMass>Berat bahan</StatsReport_IngredientsMass>
+  <StatsReport_PermanentlyDisabled>Dinonaktifkan secara permanen.</StatsReport_PermanentlyDisabled>
+  <StatsReport_Inspiration>{0}</StatsReport_Inspiration>
+  <StatsReport_AddedBodyPartsMass>Berat bagian tubuh yang ditambahkan</StatsReport_AddedBodyPartsMass>
+  <StatsReport_StuffEffectMultiplier>Pengganda efek material</StatsReport_StuffEffectMultiplier>
+  <StatsReport_Resting>Istirahat</StatsReport_Resting>
+  <StatsReport_JoyKind>jenis rekreasi</StatsReport_JoyKind>
+  <StatsReport_WorkToUninstall>kerja untuk mencopot</StatsReport_WorkToUninstall>
+  <StatsReport_Fence>Pagar</StatsReport_Fence>
+  <StatsReport_PlantGrowth>Pengganda untuk pertumbuhan {0}</StatsReport_PlantGrowth>
+  <StatsReport_PlantGrowth_Wild>diskalakan karena liar</StatsReport_PlantGrowth_Wild>
+  <StatsReport_NotFlesh>Tidak daging</StatsReport_NotFlesh>
+  <StatsReport_NotFresh>Tidak segar</StatsReport_NotFresh>
+  <StatsReport_WildMan>Manusia liar</StatsReport_WildMan>
+  <StatsReport_NonToolAttack>Serangan</StatsReport_NonToolAttack>
+  <StatsReport_Ideoligion>Ideoligion</StatsReport_Ideoligion>
+  <StatsReport_Malnutrition>Pengali malnutrisi {0}</StatsReport_Malnutrition>
+  <StatsReport_OptimalRoom>Ruangan optimal</StatsReport_OptimalRoom>
+  <StatReport_PossibleOffsets>Penyesuaian yang mungkin</StatReport_PossibleOffsets>
+  <StatsReport_RoomImpressiveness>Kesan ruangan</StatsReport_RoomImpressiveness>
+  <StatsReport_Lit>Terang</StatsReport_Lit>
+  <StatsReport_GraveFull>Berisi {0}</StatsReport_GraveFull>
+  <StatsReport_GraveFullAbstract>Berisi mayat manusia</StatsReport_GraveFullAbstract>
+  <StatsReport_GraveCorpseRelatedAbstract>Meditator memiliki hubungan dengan mayat di dalamnya</StatsReport_GraveCorpseRelatedAbstract>
+  <StatsReport_FromQuality>Dari kualitas</StatsReport_FromQuality>
+  <StatsReport_NearbyArtificialStructures>Bangunan buatan di sekitar</StatsReport_NearbyArtificialStructures>
+  <StatsReport_SatisfiesTitle>Memenuhi persyaratan gelar pemilik</StatsReport_SatisfiesTitle>
+  <Stat_Age_Label>Usia</Stat_Age_Label>
+  <Stat_RecreationType_Desc>Sumber rekreasi yang berbeda memenuhi jenis rekreasi yang berbeda. Kolonis akan bosan jika terus melakukan jenis rekreasi yang sama, jadi penting untuk menyediakan beragam sumber rekreasi dengan jenis yang berbeda.</Stat_RecreationType_Desc>
+  <Stat_JoyKind_AllTypes>Semua jenis rekreasi</Stat_JoyKind_AllTypes>
+  <Stat_MineableThing_Name>Hasil tambang</Stat_MineableThing_Name>
+  <Stat_MineableThing_Desc>Barang yang akan diperoleh dari penambangan ini.</Stat_MineableThing_Desc>
+  <Stat_MiningYield_Name>Hasil penambangan</Stat_MiningYield_Name>
+  <Stat_MiningYield_Desc>Jumlah maksimum barang yang diperoleh saat menambang ini. Hasil sebenarnya disesuaikan dengan keterampilan menambang penambang.</Stat_MiningYield_Desc>
+  <Stat_SourceSpecies_Name>Spesies asal</Stat_SourceSpecies_Name>
+  <Stat_SourceSpecies_Desc>Spesies makhluk asal bahan ini.</Stat_SourceSpecies_Desc>
+  <Stat_Stuff_Name>Bahan</Stat_Stuff_Name>
+  <Stat_Stuff_Desc>Bahan penyusun benda ini. Bahan ini memengaruhi banyak statistik lain, termasuk kerusakan senjata, perlindungan dan insulasi pakaian, daya tahan barang dan bangunan, keindahan, nilai pasar, dan banyak lagi.</Stat_Stuff_Desc>
+  <Stat_Weapon_Name>Senjata</Stat_Weapon_Name>
+  <Stat_Weapon_Desc>Senjata yang digunakan menara senjata ini.</Stat_Weapon_Desc>
+  <Stat_HitPoints_Desc>Jumlah kerusakan yang dapat ditahan benda sebelum hancur.</Stat_HitPoints_Desc>
+  <Stat_Thing_WorkToUninstall_Desc>Jumlah waktu kerja yang diperlukan untuk melepas benda ini.</Stat_Thing_WorkToUninstall_Desc>
+  <Stat_Thing_Fence_Desc>Apakah bangunan ini termasuk jenis pagar. Pagar menghalangi hewan berikut</Stat_Thing_Fence_Desc>
+  <Stat_Thing_CreatedAt_Desc>Fasilitas yang dapat digunakan untuk membuat benda ini.</Stat_Thing_CreatedAt_Desc>
+  <Stat_Thing_Damage_Desc>Jumlah kerusakan yang ditimbulkan senjata ini.\n\nKerusakan ini dapat ditangkis atau dikurangi oleh zirah sasaran.</Stat_Thing_Damage_Desc>
+  <Stat_Thing_Drug_MedicineXpGainFactor_Desc>Pengali jumlah pengalaman yang diperoleh dokter saat menggunakan ini untuk merawat pasien.</Stat_Thing_Drug_MedicineXpGainFactor_Desc>
+  <Stat_Thing_Plant_Attributes_Desc>Karakteristik tanaman ini.</Stat_Thing_Plant_Attributes_Desc>
+  <Stat_Thing_Apparel_CountsAsClothingNudity_Name>Pakaian (untuk ketelanjangan)</Stat_Thing_Apparel_CountsAsClothingNudity_Name>
+  <Stat_Thing_Apparel_CountsAsClothingNudity_Desc>Apakah kaum nudis menganggap benda ini sebagai pakaian. Jika tidak, kaum nudis tidak akan terganggu saat mengenakannya.</Stat_Thing_Apparel_CountsAsClothingNudity_Desc>
+  <Stat_Thing_Apparel_Gender>Jenis kelamin</Stat_Thing_Apparel_Gender>
+  <Stat_Thing_Apparel_Gender_Desc>Pakaian tertentu umumnya disukai oleh salah satu jenis kelamin. Orang lain mungkin tidak senang mengenakannya.</Stat_Thing_Apparel_Gender_Desc>
+  <Stat_Thing_Apparel_Covers_Desc>Bagian tubuh yang ditutupi pakaian ini.\n\nZirah tidak melindungi bagian tubuh yang tidak tertutup.</Stat_Thing_Apparel_Covers_Desc>
+  <Stat_Thing_Apparel_Layer_Desc>Lapisan pakaian yang diisi benda ini.\n\nUntuk setiap bagian tubuh, hanya satu pakaian yang dapat dikenakan pada tiap lapisan.</Stat_Thing_Apparel_Layer_Desc>
+  <Stat_Thing_Plant_FertilityRequirement_Desc>Kesuburan tanah minimum yang dibutuhkan tanaman ini untuk tumbuh.</Stat_Thing_Plant_FertilityRequirement_Desc>
+  <Stat_Thing_Plant_FertilitySensitivity_Desc>Tingkat kepekaan tanaman ini terhadap kesuburan tanah.\n\nKepekaan rendah berarti tanaman tumbuh dengan kecepatan hampir sama di tanah subur maupun tandus. Kepekaan tinggi berarti tanaman tumbuh lambat di tanah tandus dan lebih cepat di tanah subur.</Stat_Thing_Plant_FertilitySensitivity_Desc>
+  <Stat_Thing_Plant_LightRequirement_Desc>Jumlah cahaya yang dibutuhkan tanaman ini untuk tumbuh.</Stat_Thing_Plant_LightRequirement_Desc>
+  <Stat_Thing_Plant_LifeSpan_Desc>Masa hidup tanaman.\n\nTanaman akan mati secara alami setelah mencapai usia tertentu, meskipun belum dipanen.</Stat_Thing_Plant_LifeSpan_Desc>
+  <Stat_Thing_Plant_HarvestYield_Desc>Jumlah hasil yang diberikan tanaman ini saat dipanen.</Stat_Thing_Plant_HarvestYield_Desc>
+  <Stat_Thing_Plant_MinGrowthTemperature_Desc>Suhu minimum yang dapat ditahan tanaman ini.\n\nSuhu di bawah nilai ini akan menyebabkan kerusakan seiring waktu.</Stat_Thing_Plant_MinGrowthTemperature_Desc>
+  <Stat_Thing_Plant_MaxGrowthTemperature_Desc>Suhu maksimum yang dapat ditahan tanaman ini.\n\nSuhu di atas nilai ini akan menyebabkan kerusakan seiring waktu.</Stat_Thing_Plant_MaxGrowthTemperature_Desc>
+  <Stat_Thing_Plant_MinGrowingSkillToSow_Desc>Keterampilan minimum yang dibutuhkan petani untuk menanam tanaman ini.</Stat_Thing_Plant_MinGrowingSkillToSow_Desc>
+  <Stat_Race_Diet_Desc>Jenis makanan yang dapat dimakan makhluk ini.\n\nDapat memakan: {0}</Stat_Race_Diet_Desc>
+  <Stat_Race_LeatherType_Desc>Jenis kulit yang dihasilkan saat makhluk ini disembelih.</Stat_Race_LeatherType_Desc>
+  <Stat_Race_Animal_TameFailedRevengeChance_Desc>Peluang makhluk ini menyerang jika penjinak gagal menjinakkannya.</Stat_Race_Animal_TameFailedRevengeChance_Desc>
+  <Stat_Race_Trainability_Desc>Kemampuan mental umum makhluk ini untuk dilatih. Ini merupakan gabungan kecerdasan dan daya perhatian, serta menentukan jenis tugas yang dapat diajarkan kepadanya.</Stat_Race_Trainability_Desc>
+  <Stat_Race_LifeExpectancy_Desc>Harapan hidup rata-rata makhluk ini.</Stat_Race_LifeExpectancy_Desc>
+  <Stat_Race_BlockedByFences_Desc>Apakah makhluk ini terhalang oleh pagar dan barikade.</Stat_Race_BlockedByFences_Desc>
+  <Stat_Race_RoamInterval_Desc>Seberapa sering hewan jinak mencoba berkeliaran dan meninggalkan peta.\n\nHewan hanya akan berkeliaran jika memiliki jalur langsung ke tepi peta. Gunakan pagar, barikade, tembok, atau pintu untuk mencegahnya.\n\nPawang hewan dapat menambatkan hewan yang berkeliaran dan membawanya kembali ke kandang.</Stat_Race_RoamInterval_Desc>
+  <Stat_Thing_Ingestible_Joy_Desc>Nilai rekreasi dari mengonsumsi benda ini. Nilai yang lebih tinggi akan lebih banyak memenuhi kebutuhan rekreasi.</Stat_Thing_Ingestible_Joy_Desc>
+  <Stat_Mass_Desc>Berat makhluk ini beserta perlengkapannya.</Stat_Mass_Desc>
+  <Stat_Mass_Base>Berat dasar</Stat_Mass_Base>
+  <Stat_Mass_Equipment>Berat perlengkapan</Stat_Mass_Equipment>
+  <Stat_Mass_Total>Berat total</Stat_Mass_Total>
+  <Stat_Race_BodySize_Desc>Ukuran tubuh makhluk ini dibandingkan dengan manusia dewasa rata-rata.</Stat_Race_BodySize_Desc>
+  <Stat_Race_Growth_Desc>Seberapa dekat makhluk ini dengan usia dewasa.\n\nPertumbuhan membutuhkan nutrisi. Hewan yang lapar akan tumbuh lebih lambat daripada hewan yang cukup makan.</Stat_Race_Growth_Desc>
+  <Stat_Thing_Weapon_MeleeWarmupTime_Desc>Waktu antara dimulainya serangan jarak dekat dengan senjata ini dan saat serangan mengenai sasaran.</Stat_Thing_Weapon_MeleeWarmupTime_Desc>
+  <Stat_Thing_Weapon_RangedWarmupTime_Desc>Waktu antara dimulainya membidik dalam serangan jarak jauh dan saat senjata ditembakkan.</Stat_Thing_Weapon_RangedWarmupTime_Desc>
+  <Stat_Thing_Weapon_BurstShotCount_Desc>Jumlah tembakan yang dilepaskan senjata ini dalam setiap rentetan.</Stat_Thing_Weapon_BurstShotCount_Desc>
+  <Stat_Thing_Weapon_BurstShotFireRate_Desc>Laju tembakan senjata ini selama setiap rentetan.</Stat_Thing_Weapon_BurstShotFireRate_Desc>
+  <Stat_Thing_Weapon_Range_Desc>Jarak maksimum senjata ini.</Stat_Thing_Weapon_Range_Desc>
+  <Stat_Thing_Weapon_Range_Multiplier>Pengali jangkauan</Stat_Thing_Weapon_Range_Multiplier>
+  <Stat_Thing_Weapon_Range_Clamped>Dikurangi dari {ORIGINAL} menjadi {CAP} akibat cuaca.</Stat_Thing_Weapon_Range_Clamped>
+  <Stat_Thing_Weapon_WarmupTime_Multiplier>Pengali waktu membidik</Stat_Thing_Weapon_WarmupTime_Multiplier>
+  <Stat_Thing_Weapon_MissRadius_Desc>Radius sebaran acak tembakan senjata ini.\n\nNilai tinggi membuat proyektil menyebar secara acak di sekitar sasaran.</Stat_Thing_Weapon_MissRadius_Desc>
+  <Stat_Thing_Weapon_DirectHitChance_Desc>Peluang tembakan langsung mengenai sasaran jika tidak dicegat, dihindari, atau dihentikan.</Stat_Thing_Weapon_DirectHitChance_Desc>
+  <Stat_Thing_MoodChange_Desc>Pengaruh bagian tubuh ini terhadap suasana hati pemiliknya.</Stat_Thing_MoodChange_Desc>
+  <Stat_Recipe_Skill_Desc>Keterampilan utama yang digunakan untuk mengerjakan resep ini.\n\nKeterampilan ini menentukan kualitas hasil dan akan meningkat saat resep dikerjakan.</Stat_Recipe_Skill_Desc>
+  <Stat_Recipe_Ingredients_Desc>Bahan yang dibutuhkan untuk mengerjakan resep ini.</Stat_Recipe_Ingredients_Desc>
+  <Stat_Recipe_SkillRequirements_Desc>Keterampilan yang dibutuhkan untuk mengerjakan resep ini.</Stat_Recipe_SkillRequirements_Desc>
+  <Stat_Recipe_Products_Desc>Hasil yang diproduksi oleh resep ini.</Stat_Recipe_Products_Desc>
+  <Stat_Recipe_WorkSpeedStat_Desc>Statistik karakter yang menentukan kecepatan kerja resep ini.\n\nSemakin tinggi statistik pekerja, semakin cepat pekerjaan selesai.</Stat_Recipe_WorkSpeedStat_Desc>
+  <Stat_Recipe_EfficiencyStat_Desc>Statistik yang menentukan kualitas atau jumlah hasil.\n\nSemakin tinggi statistik pekerja, semakin tinggi kualitas atau hasilnya.</Stat_Recipe_EfficiencyStat_Desc>
+  <Stat_Thing_Surgery_SuccessChanceFactor_Desc>Pengali peluang keberhasilan operasi ini. Operasi yang lebih sulit memiliki pengali lebih rendah.\n\nPeluang keberhasilan sebenarnya juga dipengaruhi dokter, fasilitas, dan obat yang digunakan.</Stat_Thing_Surgery_SuccessChanceFactor_Desc>
+  <Stat_Thing_Surgery_SuccessChanceFactor_CantFail>Tidak mungkin gagal</Stat_Thing_Surgery_SuccessChanceFactor_CantFail>
+  <Stat_Thing_Surgery_SuccessChanceFactor_CantFail_Desc>Operasi ini aman bagi pasien.</Stat_Thing_Surgery_SuccessChanceFactor_CantFail_Desc>
+  <Stat_Thing_Surgery_DeathOnFailChance_Desc>Peluang pasien meninggal jika operasi ini gagal.</Stat_Thing_Surgery_DeathOnFailChance_Desc>
+  <Stat_Hediff_TotalBleedFactor_Name>Pengali pendarahan total</Stat_Hediff_TotalBleedFactor_Name>
+  <Stat_Hediff_TotalBleedFactor_Desc>Pengali laju kehilangan darah secara keseluruhan.</Stat_Hediff_TotalBleedFactor_Desc>
+  <Stat_Hediff_NaturalHealingFactor_Name>Pengali penyembuhan alami</Stat_Hediff_NaturalHealingFactor_Name>
+  <Stat_Hediff_NaturalHealingFactor_Desc>Pengali laju penyembuhan luka alami secara keseluruhan.</Stat_Hediff_NaturalHealingFactor_Desc>
+  <Stat_Hediff_FoodPoisoningChanceFactor_Name>Pengali peluang keracunan makanan</Stat_Hediff_FoodPoisoningChanceFactor_Name>
+  <Stat_Hediff_FoodPoisoningChanceFactor_Desc>Pengali peluang mengalami keracunan makanan.</Stat_Hediff_FoodPoisoningChanceFactor_Desc>
+  <Stat_Hediff_BleedingRate_Desc>Laju kondisi ini menyebabkan kehilangan darah.</Stat_Hediff_BleedingRate_Desc>
+  <Stat_Hediff_Pain_Desc>Tingkat rasa sakit yang disebabkan kondisi ini.</Stat_Hediff_Pain_Desc>
+  <Stat_Hediff_PartEfficiency_Desc>Penyesuaian efisiensi bagian tubuh yang terkena kondisi ini.</Stat_Hediff_PartEfficiency_Desc>
+  <Stat_Hediff_PartEfficiencyAbsolute_Desc>Efisiensi fungsi bagian ini dibandingkan dengan bagian tubuh alami.</Stat_Hediff_PartEfficiencyAbsolute_Desc>
+  <Stat_Hediff_Affects_Desc>Kemampuan mental yang dipengaruhi kondisi ini.</Stat_Hediff_Affects_Desc>
+  <Stat_Hediff_HungerRateOffset_Name>Penyesuaian laju lapar</Stat_Hediff_HungerRateOffset_Name>
+  <Stat_Hediff_HungerRateFactor_Desc>Pengali laju terkurasnya kebutuhan makanan.</Stat_Hediff_HungerRateFactor_Desc>
+  <Stat_Hediff_HungerRateOffset_Desc>Penyesuaian laju terkurasnya kebutuhan makanan.</Stat_Hediff_HungerRateOffset_Desc>
+  <Stat_Hediff_TirednessOffset_Name>Laju berkurangnya kebutuhan tidur</Stat_Hediff_TirednessOffset_Name>
+  <Stat_Hediff_TirednessOffset_Desc>Penyesuaian laju berkurangnya kebutuhan tidur makhluk ini.</Stat_Hediff_TirednessOffset_Desc>
+  <Stat_Hediff_TirednessFactor_Desc>Pengali laju berkurangnya kebutuhan tidur makhluk ini.</Stat_Hediff_TirednessFactor_Desc>
+  <Stat_Hediff_PreventsInfection_Desc>Apakah kondisi ini mencegah infeksi.</Stat_Hediff_PreventsInfection_Desc>
+  <Stat_Thing_Terrain_Supports_Desc>Benda yang dapat ditopang tanah ini.</Stat_Thing_Terrain_Supports_Desc>
+  <Stat_Thing_TerrainRequirement_Desc>Benda ini hanya dapat ditempatkan di jenis tanah berikut.</Stat_Thing_TerrainRequirement_Desc>
+  <Stat_Thing_Terrain_Fine_Name>Dianggap</Stat_Thing_Terrain_Fine_Name>
+  <Stat_Thing_Terrain_Fine_Value>Mewah</Stat_Thing_Terrain_Fine_Value>
+  <Stat_Thing_Terrain_Fine_Desc>Lantai ini dianggap mewah dan sesuai untuk bangsawan.</Stat_Thing_Terrain_Fine_Desc>
+  <Stat_Thing_PowerConsumption_Desc>Jumlah daya yang ditarik bangunan ini dari jaringan listrik.</Stat_Thing_PowerConsumption_Desc>
+  <Stat_Thing_ReloadChargesRemaining_Name>Sisa {CHARGENOUN_plural}</Stat_Thing_ReloadChargesRemaining_Name>
+  <Stat_Thing_ReloadChargesRemaining_Desc>Jumlah {CHARGENOUN_plural} yang tersisa pada benda ini. Jika habis, kemampuan khususnya tidak dapat digunakan lagi.</Stat_Thing_ReloadChargesRemaining_Desc>
+  <Stat_Thing_ReloadMaxCharges_Name>{CHARGENOUN_plural}</Stat_Thing_ReloadMaxCharges_Name>
+  <Stat_Thing_ReloadMaxCharges_Desc>Jumlah maksimum {CHARGENOUN_plural} yang dimiliki benda ini.</Stat_Thing_ReloadMaxCharges_Desc>
+  <Stat_Thing_ReloadRefill_Name>Biaya isi ulang {CHARGENOUN}</Stat_Thing_ReloadRefill_Name>
+  <Stat_Thing_ReloadRefill_Desc>Jumlah barang yang dibutuhkan untuk mengisi ulang benda ini sepenuhnya.\n\nBenda ini dapat diisi ulang sebelum habis, tetapi biayanya sama seperti saat benar-benar habis.</Stat_Thing_ReloadRefill_Desc>
+  <Stat_Thing_ReloadPerCharge_Name>Biaya isi ulang per {CHARGENOUN}</Stat_Thing_ReloadPerCharge_Name>
+  <Stat_Thing_ReloadPerCharge_Desc>Jumlah barang yang dibutuhkan untuk mengisi ulang satu {CHARGENOUN}. Beberapa {CHARGENOUN_plural} dapat diisi ulang sekaligus.</Stat_Thing_ReloadPerCharge_Desc>
+  <Stat_Thing_ReloadDestroyOnEmpty_Name>Lenyap saat habis</Stat_Thing_ReloadDestroyOnEmpty_Name>
+  <Stat_Thing_ReloadDestroyOnEmpty_Desc>Benda ini akan lenyap saat {CHARGENOUN} terakhirnya digunakan.</Stat_Thing_ReloadDestroyOnEmpty_Desc>
+  <Stat_Thing_BodyPartEfficiency_Desc>Efisiensi keseluruhan bagian tubuh ini.</Stat_Thing_BodyPartEfficiency_Desc>
+  <Stat_Thing_InstallSites>Lokasi pemasangan</Stat_Thing_InstallSites>
+  <Stat_Thing_InstallSites_Desc>Area tubuh tempat benda ini dapat dipasang.</Stat_Thing_InstallSites_Desc>
+  <Stat_Thing_ReplacesParts>Menggantikan bagian</Stat_Thing_ReplacesParts>
+  <Stat_Thing_ReplacesParts_Desc>Bagian tubuh yang digantikan benda ini saat dipasang.</Stat_Thing_ReplacesParts_Desc>
+  <Stat_Thing_Biocoded_Name>Biokode</Stat_Thing_Biocoded_Name>
+  <Stat_Thing_Biocoded_Desc>Benda ini dikodekan agar hanya menerima tanda biologis individu tertentu.</Stat_Thing_Biocoded_Desc>
+  <Stat_Pawn_RequiredApparel_Name>Pakaian wajib</Stat_Pawn_RequiredApparel_Name>
+  <Stat_Thing_Plant_GrowthRate>Laju pertumbuhan</Stat_Thing_Plant_GrowthRate>
+  <Stat_Thing_Plant_GrowthRate_Desc>Laju pertumbuhan tanaman ini.\n\nLaju pertumbuhan dipengaruhi kesuburan tanah, suhu, cahaya, dan kondisi lingkungan.</Stat_Thing_Plant_GrowthRate_Desc>
+  <Stat_Thing_Plant_Age>Usia</Stat_Thing_Plant_Age>
+  <Stat_Thing_Plant_AgeDesc>Lama tanaman ini telah hidup.</Stat_Thing_Plant_AgeDesc>
+  <Stat_Thing_Plant_Lifespan>Masa hidup</Stat_Thing_Plant_Lifespan>
+  <Stat_Building_Paintable>Dapat dicat</Stat_Building_Paintable>
+  <Stat_Building_PaintableDesc>Apakah benda ini dapat dicat menggunakan pewarna.</Stat_Building_PaintableDesc>
+  <Stat_Building_PaintColor>Warna cat</Stat_Building_PaintColor>
+  <Stat_Building_PaintColorDesc>Warna yang digunakan untuk mengecat bangunan ini.</Stat_Building_PaintColorDesc>
+  <Stat_Building_ResourcesToMake>Sumber daya untuk membuat</Stat_Building_ResourcesToMake>
+  <Stat_Building_ResourcesToMakeDesc>Sumber daya yang dibutuhkan untuk membangun benda ini.</Stat_Building_ResourcesToMakeDesc>
+  <Stat_Thing_TurretDesc>Senjata yang dipasang pada makhluk ini.</Stat_Thing_TurretDesc>
+  <Stat_Thing_Ingredients>Bahan-bahan yang diperlukan untuk membuat benda ini.</Stat_Thing_Ingredients>
+  <Stat_Building_OptimalRoom_Desc>Pekerjaan di bangunan ini akan lebih lambat jika tidak berada dalam jenis ruangan yang sesuai.</Stat_Building_OptimalRoom_Desc>
+  <Stat_Thing_Drug_Chemical_Desc>Zat aktif di dalam obat ini.\n\nDalam beberapa kasus, zat yang sama terdapat di beberapa jenis obat. Obat-obat tersebut memenuhi kecanduan yang sama dengan cara berbeda.</Stat_Thing_Drug_Chemical_Desc>
+  <Stat_Thing_Drug_Category_Desc>Kategori obat ini.</Stat_Thing_Drug_Category_Desc>
+  <Stat_Thing_Drug_HighGainPerDose_Desc>Intensitas efek mabuk yang diperoleh dari setiap dosis obat ini.</Stat_Thing_Drug_HighGainPerDose_Desc>
+  <Stat_Thing_Drug_HighFallPerDay_Desc>Besarnya efek mabuk obat ini berkurang setiap hari.</Stat_Thing_Drug_HighFallPerDay_Desc>
+  <Stat_Thing_Drug_HighDurationPerDose_Desc>Lama efek mabuk bertahan dari setiap dosis obat ini.\n\nNilai ini dihitung dari efek mabuk per dosis dan laju penurunannya.</Stat_Thing_Drug_HighDurationPerDose_Desc>
+  <Stat_Thing_Drug_ToleranceGainPerDose_Desc>Besarnya toleransi pengguna terhadap zat ini meningkat dari setiap dosis obat.\n\nNilainya dapat berbeda untuk bentuk obat lain dengan zat yang sama.</Stat_Thing_Drug_ToleranceGainPerDose_Desc>
+  <Stat_Thing_Drug_ToleranceFallPerDay_Desc>Besarnya toleransi pengguna terhadap zat ini berkurang setiap hari.</Stat_Thing_Drug_ToleranceFallPerDay_Desc>
+  <Stat_Thing_Drug_MinToleranceForAddiction_Desc>Toleransi minimum untuk mulai kecanduan obat ini.\n\nJika toleransi pengguna berada di bawah tingkat ini, dosis obat tidak akan menyebabkan kecanduan baru.</Stat_Thing_Drug_MinToleranceForAddiction_Desc>
+  <Stat_Thing_Drug_SafeDoseInterval_Desc>Orang dewasa hanya akan kecanduan jika mengonsumsi obat lebih sering daripada jeda ini.\n\nNilai ini dihitung dari toleransi minimum untuk kecanduan, peningkatan toleransi per dosis, dan laju penurunan toleransi. Beberapa obat tidak memiliki jeda aman dan dapat menyebabkan kecanduan dari dosis mana pun, bahkan dosis pertama.\n\nPerlu diketahui, jeda dosis aman bergantung pada ukuran tubuh seseorang.</Stat_Thing_Drug_SafeDoseInterval_Desc>
+  <Stat_Thing_Drug_RandomODChance_Desc>Peluang overdosis acak saat mengonsumsi obat ini. Overdosis acak dapat terjadi pada dosis apa pun, baik percobaan pertama pengguna baru maupun konsumsi yang keseratus oleh pecandu berpengalaman.</Stat_Thing_Drug_RandomODChance_Desc>
+  <Stat_Thing_Drug_Addictiveness_Desc>Peluang kecanduan dari setiap dosis obat ini.\n\nJika obat memiliki toleransi minimum untuk kecanduan, toleransi harus melampaui tingkat tersebut agar berlaku. Jika tidak ada toleransi minimum, dosis apa pun dapat menyebabkan kecanduan.</Stat_Thing_Drug_Addictiveness_Desc>
+  <Stat_Thing_Drug_AddictionSeverityInitial_Desc>Kecanduan baru akibat obat ini dimulai pada tingkat keparahan ini.\n\nMengonsumsi lebih banyak obat akan meningkatkan keparahan kecanduan, sedangkan waktu akan menguranginya.</Stat_Thing_Drug_AddictionSeverityInitial_Desc>
+  <Stat_Thing_Drug_AddictionRecoveryTime_Desc>Waktu yang dibutuhkan untuk pulih dari kecanduan awal terhadap obat ini.\n\nNilai ini dihitung dari keparahan kecanduan baru dibagi laju pemulihan kecanduan. Kecanduan yang terus dipenuhi akan membutuhkan waktu lebih lama untuk pulih.</Stat_Thing_Drug_AddictionRecoveryTime_Desc>
+  <Stat_Thing_Drug_AddictionSeverityPerDose_Desc>Besarnya keparahan yang ditambahkan ke kecanduan yang sudah ada dari setiap dosis obat ini.\n\nKeparahan kecanduan tidak dapat melebihi 100%.</Stat_Thing_Drug_AddictionSeverityPerDose_Desc>
+  <Stat_Thing_Drug_AddictionNeedDoseInterval_Desc>Seberapa sering pecandu perlu mengonsumsi obat ini untuk memenuhi kecanduan dan mencegah gejala putus zat.\n\nNilai ini dihitung dari laju penurunan kebutuhan akibat kecanduan dan pemenuhan kebutuhan per dosis.</Stat_Thing_Drug_AddictionNeedDoseInterval_Desc>
+  <Stat_Thing_Drug_AddictionNeedOffset_Desc>Besarnya kebutuhan pecandu akan zat ini yang dipenuhi setiap dosis obat.</Stat_Thing_Drug_AddictionNeedOffset_Desc>
+  <Stat_Thing_Drug_AddictionNeedFallRate_Desc>Seberapa cepat kebutuhan pecandu akan zat ini berkurang.</Stat_Thing_Drug_AddictionNeedFallRate_Desc>
+  <Stat_Thing_Drug_AddictionCost_Desc>Nilai pasar obat yang harus dikonsumsi per hari untuk memenuhi kecanduan terhadap obat ini tanpa mengalami gejala putus zat.\n\nNilai ini dihitung dari kebutuhan zat pecandu per dosis, laju penurunan kebutuhan, dan nilai pasar obat ini.\n\nPerlu diketahui, zat yang sama mungkin dapat diperoleh dengan biaya berbeda melalui cara lain.</Stat_Thing_Drug_AddictionCost_Desc>
+  <Stat_Thing_StyleLabel>Gaya</Stat_Thing_StyleLabel>
+  <Stat_Thing_StyleDesc>Gaya suatu benda menentukan tampilannya. Gaya tidak memengaruhi permainan. Gaya sering mencerminkan perbedaan cara membangun yang digunakan orang dengan keyakinan dan budaya berbeda.</Stat_Thing_StyleDesc>
+  <Stat_Animal_GestationTime>Masa kebuntingan</Stat_Animal_GestationTime>
+  <Stat_Animal_GestationTimeDesc>Waktu yang dibutuhkan spesies ini untuk mengandung anak atau telur.</Stat_Animal_GestationTimeDesc>
+  <Stat_Animal_LitterSize>Jumlah anak per kelahiran</Stat_Animal_LitterSize>
+  <Stat_Animal_LitterSizeDesc>Jumlah anak yang dilahirkan makhluk ini dalam satu kelahiran. Jika berupa rentang, jumlah anak tiap kelahiran akan dipilih secara acak dari rentang tersebut.</Stat_Animal_LitterSizeDesc>
+  <Stat_Animal_AdultMeatAmount>Jumlah daging dewasa</Stat_Animal_AdultMeatAmount>
+  <Stat_Animal_AdultMeatAmountDesc>Jumlah dasar daging yang dihasilkan dari menyembelih anggota dewasa spesies ini. Hasil sebenarnya dipengaruhi faktor lain, seperti kerusakan tubuh dan keterampilan tukang jagal.</Stat_Animal_AdultMeatAmountDesc>
+  <Stat_Animal_GrowthTime>Waktu tumbuh</Stat_Animal_GrowthTime>
+  <Stat_Animal_GrowthTimeDesc>Waktu normal yang dibutuhkan makhluk ini untuk mencapai usia dewasa. Waktu ini akan lebih lama jika makhluk tersebut kelaparan.</Stat_Animal_GrowthTimeDesc>
+  <Stat_Animal_MeatPerDayDuringGrowth>Daging per hari selama pertumbuhan</Stat_Animal_MeatPerDayDuringGrowth>
+  <Stat_Animal_MeatPerDayDuringGrowthDesc>Makhluk ini menghasilkan sejumlah daging ini setiap hari selama tumbuh hingga dewasa.\n\nNilai ini dihitung dari jumlah daging dan waktu tumbuh.</Stat_Animal_MeatPerDayDuringGrowthDesc>
+  <Stat_Animal_GrassToMaintain>Rumput untuk mencukupi kebutuhan</Stat_Animal_GrassToMaintain>
+  <Stat_Animal_GrassToMaintainDesc>Jumlah rata-rata tanaman rumput yang dibutuhkan makhluk ini untuk memenuhi kebutuhan makannya. Perhitungan ini berdasarkan rumput biasa pada laju pertumbuhan normal dan tidak memperhitungkan musim dingin.</Stat_Animal_GrassToMaintainDesc>
+  <Stat_Animal_EggType>Jenis telur</Stat_Animal_EggType>
+  <Stat_Animal_EggTypeDesc>Jenis telur yang dihasilkan makhluk ini.</Stat_Animal_EggTypeDesc>
+  <Stat_Animal_EggsPerYear>Telur per tahun</Stat_Animal_EggsPerYear>
+  <Stat_Animal_EggsPerYearDesc>Jumlah telur yang dihasilkan makhluk ini per tahun. Beberapa makhluk harus dibuahi agar dapat bertelur. Produksi telur melambat jika makhluk ini kelaparan.</Stat_Animal_EggsPerYearDesc>
+  <Stat_Animal_EggNutrition>Nutrisi telur</Stat_Animal_EggNutrition>
+  <Stat_Animal_EggNutritionDesc>Jumlah nutrisi dalam satu telur yang dihasilkan makhluk ini.</Stat_Animal_EggNutritionDesc>
+  <Stat_Animal_EggNutritionYearly>Nutrisi telur per tahun</Stat_Animal_EggNutritionYearly>
+  <Stat_Animal_EggNutritionYearlyDesc>Jumlah nutrisi tahunan yang dihasilkan telur makhluk ini.\n\nNilai ini dihitung dari jumlah telur per tahun dan nutrisi telur.</Stat_Animal_EggNutritionYearlyDesc>
+  <Stat_Animal_EggMarketValue>Nilai pasar telur</Stat_Animal_EggMarketValue>
+  <Stat_Animal_EggMarketValueDesc>Nilai pasar satu telur yang dihasilkan.</Stat_Animal_EggMarketValueDesc>
+  <Stat_Animal_EggMarketValueYearly>Nilai telur per tahun</Stat_Animal_EggMarketValueYearly>
+  <Stat_Animal_EggMarketValueYearlyDesc>Nilai total telur yang biasanya dihasilkan selama setahun.\n\nNilai ini dihitung dari jumlah telur per tahun dan nilai pasar telur.</Stat_Animal_EggMarketValueYearlyDesc>
+  <Stat_Animal_MilkType>Jenis susu</Stat_Animal_MilkType>
+  <Stat_Animal_MilkTypeDesc>Jenis susu yang dihasilkan makhluk ini.</Stat_Animal_MilkTypeDesc>
+  <Stat_Animal_MilkAmount>Jumlah susu</Stat_Animal_MilkAmount>
+  <Stat_Animal_MilkAmountDesc>Jumlah susu yang dihasilkan makhluk ini setiap kali diperah.</Stat_Animal_MilkAmountDesc>
+  <Stat_Animal_MilkGrowthTime>Jeda pemerahan</Stat_Animal_MilkGrowthTime>
+  <Stat_Animal_MilkGrowthTimeDesc>Lama waktu yang dibutuhkan makhluk ini di antara setiap pemerahan.</Stat_Animal_MilkGrowthTimeDesc>
+  <Stat_Animal_MilkPerYear>Susu per tahun</Stat_Animal_MilkPerYear>
+  <Stat_Animal_MilkPerYearDesc>Jumlah susu yang dihasilkan hewan ini selama setahun.\n\nNilai ini dihitung dari jumlah susu dan jeda pemerahan.</Stat_Animal_MilkPerYearDesc>
+  <Stat_Animal_MilkValue>Nilai pasar susu</Stat_Animal_MilkValue>
+  <Stat_Animal_MilkValueDesc>Nilai satu unit susu dari makhluk ini.</Stat_Animal_MilkValueDesc>
+  <Stat_Animal_MilkValuePerYear>Nilai susu per tahun</Stat_Animal_MilkValuePerYear>
+  <Stat_Animal_MilkValuePerYearDesc>Nilai pasar susu yang dihasilkan makhluk ini selama setahun, dengan asumsi makhluk tersebut tidak pernah kelaparan dan langsung diperah setiap kali siap.\n\nNilai ini dihitung dari jumlah susu per tahun dan nilai pasar susu.</Stat_Animal_MilkValuePerYearDesc>
+  <Stat_Animal_WoolType>Jenis wol</Stat_Animal_WoolType>
+  <Stat_Animal_WoolTypeDesc>Jenis wol yang dihasilkan makhluk ini.</Stat_Animal_WoolTypeDesc>
+  <Stat_Animal_WoolAmount>Jumlah wol</Stat_Animal_WoolAmount>
+  <Stat_Animal_WoolAmountDesc>Jumlah wol yang dihasilkan makhluk ini setiap kali dicukur.</Stat_Animal_WoolAmountDesc>
+  <Stat_Animal_WoolGrowthTime>Jeda pencukuran wol</Stat_Animal_WoolGrowthTime>
+  <Stat_Animal_WoolGrowthTimeDesc>Waktu yang dibutuhkan setelah dicukur sebelum makhluk ini dapat dicukur kembali.</Stat_Animal_WoolGrowthTimeDesc>
+  <Stat_Animal_WoolPerYear>Jumlah wol per tahun</Stat_Animal_WoolPerYear>
+  <Stat_Animal_WoolPerYearDesc>Jumlah wol yang dihasilkan makhluk ini per tahun.\n\nNilai ini dihitung dari jumlah wol dan jeda pencukuran.</Stat_Animal_WoolPerYearDesc>
+  <Stat_Animal_WoolValue>Nilai pasar wol</Stat_Animal_WoolValue>
+  <Stat_Animal_WoolValueDesc>Nilai pasar satu unit wol dari makhluk ini.</Stat_Animal_WoolValueDesc>
+  <Stat_Animal_WoolValuePerYear>Nilai wol per tahun</Stat_Animal_WoolValuePerYear>
+  <Stat_Animal_WoolValuePerYearDesc>Nilai pasar wol yang dihasilkan makhluk ini selama setahun.\n\nNilai ini dihitung dari jumlah wol per tahun dan nilai pasar wol.</Stat_Animal_WoolValuePerYearDesc>
+  <Stat_Studiable_Desc>Seberapa banyak penelitian yang telah Anda lakukan terhadap benda ini dibandingkan dengan total yang mungkin.</Stat_Studiable_Desc>
+  <Stat_Source_Label>Sumber</Stat_Source_Label>
+  <Stat_Source_OfficialExpansionReport>Konten ini berasal dari ekspansi resmi</Stat_Source_OfficialExpansionReport>
+  <Stat_Source_ModReport>Konten ini berasal dari mod</Stat_Source_ModReport>
+  <ContainedBookBeauty>Keindahan buku di dalam</ContainedBookBeauty>
+  <Stat_TrapDamageHitCount>{0} kali terkena serangan</Stat_TrapDamageHitCount>
+  <Stat_Thing_HackingProgress>Progres yang telah dicapai untuk meretas benda ini.</Stat_Thing_HackingProgress>
+  <StatsReport_TerrainSpeedMultiplier>Pengali untuk tanah {0}</StatsReport_TerrainSpeedMultiplier>
+  <StatsReport_Trainable>{0} terlatih</StatsReport_Trainable>
+  <StatsReport_AvailableTraining>Pelatihan tersedia</StatsReport_AvailableTraining>
+  <StatsReport_AvailableTraining_Desc>Tugas yang dapat diajarkan kepada makhluk ini. Jenis pelatihan yang tersedia bergantung pada kemampuan dilatih, ukuran tubuh, dan spesies makhluk tersebut.</StatsReport_AvailableTraining_Desc>
+</LanguageData>

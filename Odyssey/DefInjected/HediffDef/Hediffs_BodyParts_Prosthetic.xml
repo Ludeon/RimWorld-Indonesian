@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: pilot assistant -->
+  <PilotAssistant.label>asisten pilot</PilotAssistant.label>
+  <!-- EN: An installed pilot assistant. This neural interface connects a pilot's brain directly to a vehicle, enhancing the pilot's control and reaction speed. -->
+  <PilotAssistant.description>Asisten pilot yang terpasang. Antarmuka saraf ini menghubungkan otak pilot langsung ke kendaraan, sehingga meningkatkan kendali pilot dan kecepatan reaksi.</PilotAssistant.description>
+  <!-- EN: a pilot assistant -->
+  <PilotAssistant.labelNoun>seorang asisten pilot</PilotAssistant.labelNoun>
+  <!-- EN: sentience catalyst -->
+  <SentienceCatalyst.label>katalis perasaan</SentienceCatalyst.label>
+  <!-- EN: Special mechanites have enhanced the neural pathways of this animal, allowing for training that would not otherwise be possible. -->
+  <SentienceCatalyst.description>Mekanik khusus telah meningkatkan jalur saraf hewan ini, memungkinkan pelatihan yang tidak mungkin dilakukan.</SentienceCatalyst.description>
+  <!-- EN: sentience catalyst -->
+  <SentienceCatalyst.labelNoun>katalis perasaan</SentienceCatalyst.labelNoun>
+  <!-- EN: vacskin gland -->
+  <VacskinGland.label>kelenjar kulit vakum</VacskinGland.label>
+  <!-- EN: An installed vacskin gland. Releases a waxy substance that forms an insulating barrier on the skin, preventing vacuum burns but restricting movement. The gland also regulates blood oxygen levels, allowing longer survival in the vacuum of space. -->
+  <VacskinGland.description>Kelenjar vakum yang terpasang. Melepaskan zat lilin yang membentuk penghalang isolasi pada kulit, mencegah luka bakar akibat vakum namun membatasi pergerakan. Kelenjar ini juga mengatur kadar oksigen darah, memungkinkan kelangsungan hidup lebih lama di ruang hampa.</VacskinGland.description>
+  <!-- EN: a vacskin gland -->
+  <VacskinGland.labelNoun>kelenjar kulit vakum</VacskinGland.labelNoun>
+</LanguageData>

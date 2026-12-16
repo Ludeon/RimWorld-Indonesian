@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <LessonInteractionCommonSituations.rulePack.rulesStrings>
+    <li>situation(p=2)-&gt;dengan aman</li>
+    <li>situation-&gt;pada malam hari</li>
+    <li>situation-&gt;saat cuaca dingin</li>
+    <li>situation-&gt;saat terluka</li>
+    <li>situation(p=0.2)-&gt;saat mabuk</li>
+  </LessonInteractionCommonSituations.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_logentry(p=0.5)->[INITIATOR_nameDef] [teach_adverb] [teach_verb] cara [action] [article_tool] kepada [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] [teach_verb] cara [action] [article_tool] kepada [RECIPIENT_nameDef].</li>
+  -->
+  <LessonInteractionHowTo.rulePack.rulesStrings>
+    <li>r_logentry(p=0.5)-&gt;[INITIATOR_nameDef] [teach_adverb] [teach_verb] cara [action] [article_tool] kepada [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [teach_verb] cara [action] [article_tool] kepada [RECIPIENT_nameDef].</li>
+  </LessonInteractionHowTo.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_logentry(p=0.5)->[INITIATOR_nameDef] [teach_test] [RECIPIENT_nameDef] tentang [action_gerund] [article_tool] [situation].</li>
+    <li>teach_test->menguji</li>
+    <li>teach_test->menguji</li>
+    <li>teach_test->mencecar</li>
+    <li>teach_test->menginterogasi</li>
+  -->
+  <LessonInteractionQuiz.rulePack.rulesStrings>
+    <li>r_logentry(p=0.5)-&gt;[INITIATOR_nameDef] [teach_test] [RECIPIENT_nameDef] tentang [action_gerund] [article_tool] [situation].</li>
+    <li>teach_test-&gt;menguji</li>
+    <li>teach_test-&gt;menguji</li>
+    <li>teach_test-&gt;mencecar</li>
+    <li>teach_test-&gt;menginterogasi</li>
+  </LessonInteractionQuiz.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_logentry(p=0.25)->[INITIATOR_nameDef] [teach_adverb] [study_verb] [subject] bersama [RECIPIENT_nameDef].</li>
+    <li>r_logentry(p=0.5)->[INITIATOR_nameDef] [study_verb] [subject] bersama [RECIPIENT_nameDef].</li>
+    <li>study_verb->membahas</li>
+    <li>study_verb->mengulas</li>
+    <li>study_verb->meneliti</li>
+    <li>study_verb->mempelajari</li>
+  -->
+  <LessonInteractionStudySubjectWith.rulePack.rulesStrings>
+    <li>r_logentry(p=0.25)-&gt;[INITIATOR_nameDef] [teach_adverb] [study_verb] [subject] bersama [RECIPIENT_nameDef].</li>
+    <li>r_logentry(p=0.5)-&gt;[INITIATOR_nameDef] [study_verb] [subject] bersama [RECIPIENT_nameDef].</li>
+    <li>study_verb-&gt;membahas</li>
+    <li>study_verb-&gt;mengulas</li>
+    <li>study_verb-&gt;meneliti</li>
+    <li>study_verb-&gt;mempelajari</li>
+  </LessonInteractionStudySubjectWith.rulePack.rulesStrings>
+  <LessonInteractionTeachingAdverbs.rulePack.rulesStrings>
+    <li>teach_adverb-&gt;dengan tenang</li>
+    <li>teach_adverb-&gt;dengan antusias</li>
+    <li>teach_adverb-&gt;dengan sungguh-sungguh</li>
+    <li>teach_adverb-&gt;dengan cepat</li>
+    <li>teach_adverb-&gt;dengan santai</li>
+    <li>teach_adverb-&gt;dengan cermat</li>
+  </LessonInteractionTeachingAdverbs.rulePack.rulesStrings>
+  <!-- EN:
+    <li>teach_verb->mendemonstrasikan</li>
+    <li>teach_verb->menjelaskan</li>
+    <li>teach_verb->menunjukkan</li>
+    <li>teach_verb->mengajarkan</li>
+  -->
+  <LessonInteractionTeachingVerbs.rulePack.rulesStrings>
+    <li>teach_verb-&gt;mendemonstrasikan</li>
+    <li>teach_verb-&gt;menjelaskan</li>
+    <li>teach_verb-&gt;menunjukkan</li>
+    <li>teach_verb-&gt;mengajarkan</li>
+  </LessonInteractionTeachingVerbs.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_logentry(p=0.25)->[INITIATOR_nameDef] [teach_adverb] [talk_verb] [subject] kepada [RECIPIENT_nameDef].</li>
+    <li>r_logentry(p=0.5)->[INITIATOR_nameDef] [talk_verb] [subject] kepada [RECIPIENT_nameDef].</li>
+    <li>talk_verb->membicarakan</li>
+    <li>talk_verb->memberi gambaran tentang</li>
+    <li>talk_verb->merangkum</li>
+    <li>talk_verb->mengajar tentang</li>
+  -->
+  <LessonInteractionTeachSubjectTo.rulePack.rulesStrings>
+    <li>r_logentry(p=0.25)-&gt;[INITIATOR_nameDef] [teach_adverb] [talk_verb] [subject] kepada [RECIPIENT_nameDef].</li>
+    <li>r_logentry(p=0.5)-&gt;[INITIATOR_nameDef] [talk_verb] [subject] kepada [RECIPIENT_nameDef].</li>
+    <li>talk_verb-&gt;membicarakan</li>
+    <li>talk_verb-&gt;memberi gambaran tentang</li>
+    <li>talk_verb-&gt;merangkum</li>
+    <li>talk_verb-&gt;mengajar tentang</li>
+  </LessonInteractionTeachSubjectTo.rulePack.rulesStrings>
+</LanguageData>

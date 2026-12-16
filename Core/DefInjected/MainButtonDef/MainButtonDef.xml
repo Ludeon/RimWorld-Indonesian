@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Inspect.label>periksa</Inspect.label>
+  <Architect.description>Tentukan di mana membangun, bertani, menyimpan barang, dan sebagainya.</Architect.description>
+  <Architect.label>arsitek</Architect.label>
+  <Work.description>Pilih kolonis mana yang melakukan jenis pekerjaan apa, dan dalam urutan apa.</Work.description>
+  <Work.label>pekerjaan</Work.label>
+  <Schedule.description>Jadwalkan aktivitas kolonis ke waktu tertentu dalam hari, dan tetapkan area yang diizinkan mereka.</Schedule.description>
+  <Schedule.label>jadwal</Schedule.label>
+  <Assign.description>Tugaskan perilaku ke kolonis seperti apa yang harus dipakai, obat apa yang dikonsumsi, atau bagaimana merespons musuh.</Assign.description>
+  <Assign.label>penugasan</Assign.label>
+  <Animals.description>Atur bagaimana hewan jinak koloni harus diperlakukan.</Animals.description>
+  <Animals.label>hewan</Animals.label>
+  <Wildlife.description>Daftar hewan liar di area dan tetapkan untuk diburu atau dijinakkan.</Wildlife.description>
+  <Wildlife.label>satwa liar</Wildlife.label>
+  <Research.description>Tinjau dan pilih proyek penelitian.</Research.description>
+  <Research.label>riset</Research.label>
+  <Quests.description>Lihat quest yang tersedia, aktif, dan historis.</Quests.description>
+  <Quests.label>misi</Quests.label>
+  <World.description>Lihat peta dunia, bentuk, dan kelola karavan.</World.description>
+  <World.label>dunia</World.label>
+  <History.description>Tinjau catatan sejarah.</History.description>
+  <History.label>sejarah</History.label>
+  <Factions.description>Tinjau faksi lain di dunia ini dan hubungan mereka.</Factions.description>
+  <Factions.label>faksi</Factions.label>
+  <Menu.description>Ubah opsi, simpan, muat, atau keluar dari permainan.</Menu.description>
+  <Menu.label>menu</Menu.label>
+  <Restrict.description>Batasi kolonis pada aktivitas tertentu di waktu tertentu, atau ke area yang diizinkan.</Restrict.description>
+</LanguageData>

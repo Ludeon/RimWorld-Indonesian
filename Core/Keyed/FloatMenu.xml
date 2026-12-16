@@ -1,0 +1,293 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <CallOnRadio>Hubungi {0}</CallOnRadio>
+  <CannotUseReason>Tidak dapat digunakan ({0})</CannotUseReason>
+  <CannotUseSolarFlare>Tidak dapat digunakan (flare matahari)</CannotUseSolarFlare>
+  <CannotUseNoPower>Tidak dapat digunakan (tidak ada daya)</CannotUseNoPower>
+  <CannotUseNoPath>Tidak dapat digunakan (tidak ada jalur)</CannotUseNoPath>
+  <CannotUseReserved>Tidak dapat digunakan (dipesan)</CannotUseReserved>
+  <CannotUseFull>Tidak dapat digunakan (penuh)</CannotUseFull>
+  <LeaderUnavailable>pemimpin {1_labelShort} tidak tersedia</LeaderUnavailable>
+  <LeaderUnavailableNoLeader>pemimpin tidak tersedia</LeaderUnavailableNoLeader>
+  <NotAllowed>Tidak diizinkan</NotAllowed>
+  <Attack>Serang {1_labelShort}</Attack>
+  <FireAt>Tembak {1_labelShort}</FireAt>
+  <Remove>Hapus</Remove>
+  <OutOfRange>di luar jangkauan</OutOfRange>
+  <TooClose>terlalu dekat</TooClose>
+  <CannotHitTarget>tidak dapat mengenai target</CannotHitTarget>
+  <IsIncapableOfViolenceLower>{1_labelShort} tidak mampu melakukan kekerasan</IsIncapableOfViolenceLower>
+  <IncapableOfViolenceLower>tidak mampu melakukan kekerasan</IncapableOfViolenceLower>
+  <IsIncapableOfShootingLower>{0_labelShort} tidak mampu menembak</IsIncapableOfShootingLower>
+  <IsNotDraftedLower>{1_labelShort} tidak sedang didraf</IsNotDraftedLower>
+  <CannotOrderNonControlledLower>tidak dapat memerintahkan karakter yang tidak Anda kendalikan</CannotOrderNonControlledLower>
+  <CannotAttack>tidak dapat menyerang</CannotAttack>
+  <CannotAttackSelf>tidak dapat menyerang diri sendiri</CannotAttackSelf>
+  <CannotAttackSameFactionMember>tidak dapat menyerang anggota faksi sendiri</CannotAttackSameFactionMember>
+  <IncapableOfFirefighting>Tidak mampu memadamkan api.</IncapableOfFirefighting>
+  <OrderManThing>Orang {1_labelShort}</OrderManThing>
+  <MeleeAttack>Serang jarak dekat {1_labelShort}</MeleeAttack>
+  <MeleeAttackToDeath>Serang {1_labelShort} sampai mati</MeleeAttackToDeath>
+  <NoPath>tidak ada jalur</NoPath>
+  <Burying>menguburkan</Burying>
+  <DesignatedFor>ditandai untuk {0}</DesignatedFor>
+  <ForbiddenLower>terlarang</ForbiddenLower>
+  <ForbiddenOutsideAllowedAreaLower>di luar area yang diizinkan</ForbiddenOutsideAllowedAreaLower>
+  <NotInHomeArea>tidak di area rumah</NotInHomeArea>
+  <BurningLower>terbakar</BurningLower>
+  <NoEmptyPlaceLower>tidak ada tempat kosong yang dapat diakses untuk menyimpannya</NoEmptyPlaceLower>
+  <NoMergeTarget>tidak ada tumpukan yang tersedia untuk digabungkan</NoMergeTarget>
+  <AlreadyFilledLower>sudah cukup terisi</AlreadyFilledLower>
+  <MissingMaterials>kekurangan {0}</MissingMaterials>
+  <NoMedicineMatchingCategory>Tidak ada obat yang sesuai dengan batasan “{CATEGORY}”.</NoMedicineMatchingCategory>
+  <UnderRequiredSkill>di bawah keterampilan yang diperlukan {0}</UnderRequiredSkill>
+  <UnderAllowedSkill>di bawah keterampilan yang diizinkan {0}</UnderAllowedSkill>
+  <AboveAllowedSkill>di atas keterampilan yang diizinkan {0}</AboveAllowedSkill>
+  <NoReachableOutsideCell>tidak ada petak luar yang dapat dijangkau</NoReachableOutsideCell>
+  <CannotExitMap>tidak dapat meninggalkan peta</CannotExitMap>
+  <MissingRequiredSkillLevel>kekurangan tingkat keterampilan yang diperlukan</MissingRequiredSkillLevel>
+  <AnimalInteractedTooRecently>hewan baru saja berinteraksi</AnimalInteractedTooRecently>
+  <PrisonerInteractedTooRecently>baru saja diajak berinteraksi</PrisonerInteractedTooRecently>
+  <NoUsableFood>tidak ada makanan yang dapat digunakan</NoUsableFood>
+  <NoFood>tidak ada makanan</NoFood>
+  <NoFoodMatchingRestrictions>tidak ada makanan yang sesuai dengan pembatasan</NoFoodMatchingRestrictions>
+  <NoIngredient>Tidak ada {0_label}</NoIngredient>
+  <FoodBelowTitleRequirements>tidak memenuhi persyaratan {0}</FoodBelowTitleRequirements>
+  <AnimalsSkillTooLow>keterampilan hewan terlalu rendah - perlu {0}</AnimalsSkillTooLow>
+  <CantInteractAnimalDowned>hewan terjatuh</CantInteractAnimalDowned>
+  <CantInteractAnimalAsleep>hewan tidur</CantInteractAnimalAsleep>
+  <CantInteractAnimalBusy>hewan sibuk</CantInteractAnimalBusy>
+  <CantRopeAnimalNoUsableReachablePens>tidak ada kandang yang diizinkan dan dapat dijangkau</CantRopeAnimalNoUsableReachablePens>
+  <CantRopeAnimalNoEnclosedPens>tidak ada kandang tertutup</CantRopeAnimalNoEnclosedPens>
+  <CantRopeAnimalNoAllowedPens>tidak ada kandang yang diizinkan</CantRopeAnimalNoAllowedPens>
+  <CantRopeAnimalNoReachablePens>tidak ada kandang yang dapat dijangkau</CantRopeAnimalNoReachablePens>
+  <CantRopeAnimalCantTouch>tidak dapat menyentuh</CantRopeAnimalCantTouch>
+  <CantRopeAnimalNoSpace>kandang tidak memiliki ruang</CantRopeAnimalNoSpace>
+  <CantRopeAnimalMentalState>{0_labelShort} sedang dalam kondisi {1}</CantRopeAnimalMentalState>
+  <CantRopeAnimalAlreadyInBestPen>sudah berada di kandang terbaik</CantRopeAnimalAlreadyInBestPen>
+  <SkillTooLowForConstruction>keterampilan {0} terlalu rendah</SkillTooLowForConstruction>
+  <NoComponentsToRepair>perlu komponen</NoComponentsToRepair>
+  <NoFuelToRefuel>perlu {0}</NoFuelToRefuel>
+  <NoWort>perlu wort</NoWort>
+  <TheOnlyAvailableFoodIsInStorageOfHigherPriority>makanan yang tersedia ada di penyimpanan dengan prioritas lebih tinggi</TheOnlyAvailableFoodIsInStorageOfHigherPriority>
+  <NoFoodToFillHopper>tidak ada makanan yang sesuai</NoFoodToFillHopper>
+  <SelfTendDisabled>perawatan diri dinonaktifkan</SelfTendDisabled>
+  <ReservedForPrisoners>dipesan untuk tahanan</ReservedForPrisoners>
+  <CannotReach>tidak dapat dijangkau</CannotReach>
+  <NotSurgeryReady>tidak siap untuk operasi</NotSurgeryReady>
+  <SkillDisabled>keterampilan tidak mampu</SkillDisabled>
+  <CantSowCavePlantBecauseOfLight>terlalu terang</CantSowCavePlantBecauseOfLight>
+  <CantSowCavePlantBecauseUnroofed>tanpa atap</CantSowCavePlantBecauseUnroofed>
+  <IncapableOfDeconstruction>tidak mampu melakukan pembongkaran</IncapableOfDeconstruction>
+  <IncapableOfMining>tidak mampu melakukan penambangan</IncapableOfMining>
+  <TreeMarkedForExtraction>pohon ditandai untuk dicabut</TreeMarkedForExtraction>
+  <AngersFaction>memicu kemarahan faksi</AngersFaction>
+  <InstallImplantNoBodyPart>tidak ada bagian tubuh</InstallImplantNoBodyPart>
+  <InstallImplantNotAllowedForNonColonists>bukan kolonis</InstallImplantNotAllowedForNonColonists>
+  <InstallImplantAlreadyInstalled>sudah terpasang</InstallImplantAlreadyInstalled>
+  <InstallImplantHediffRequired>membutuhkan {0} yang sudah ada</InstallImplantHediffRequired>
+  <InstallImplantAlreadyMaxLevel>sudah mencapai tingkat maksimum</InstallImplantAlreadyMaxLevel>
+  <InstallImplantMinLevel>membutuhkan tingkat minimum {0}</InstallImplantMinLevel>
+  <InstallImplantPsychicallyDeaf>tuli psikis</InstallImplantPsychicallyDeaf>
+  <UpgradeImplant>Tingkatkan {0} ke tingkat {1}</UpgradeImplant>
+  <SurgeryViolationFellowFactionMember>melanggar aturan terhadap sekutu faksi</SurgeryViolationFellowFactionMember>
+  <BeingCarriedBy>sedang digendong oleh {0_labelShort}</BeingCarriedBy>
+  <ContainerFull>penuh</ContainerFull>
+  <AlreadyAssigned>sudah ditugaskan</AlreadyAssigned>
+  <ConsumeThing>Konsumsi {1_labelShort}</ConsumeThing>
+  <CannotGoNoPath>Tidak dapat pergi ke sini (tidak ada jalur)</CannotGoNoPath>
+  <GoHere>Pergi ke sini</GoHere>
+  <CleanRoom>Bersihkan {0}</CleanRoom>
+  <Arrest>Tangkap {0}</Arrest>
+  <TryToArrest>Coba tangkap {1_labelShort} (peluang {2})</TryToArrest>
+  <CannotArrest>Tidak dapat menangkap</CannotArrest>
+  <ArrestChance>Peluang penangkapan {0}</ArrestChance>
+  <Capture>Tawan {1_labelShort}</Capture>
+  <CaptureLower>tawan {0_labelShort}</CaptureLower>
+  <CannotCapture>Tidak dapat menangkap</CannotCapture>
+  <Unrecruitable>loyalitas tak tergoyahkan</Unrecruitable>
+  <UnrecruitableNoFaction>tidak dapat direkrut</UnrecruitableNoFaction>
+  <TransferEntity>Pindahkan {0_label}</TransferEntity>
+  <Rescue>Selamatkan {1_labelShort}</Rescue>
+  <PutSomewhereSafe>Letakkan {1_labelShort} di tempat aman</PutSomewhereSafe>
+  <TakingToBed>Membawa {0_labelShort} ke tempat tidur.</TakingToBed>
+  <CannotRescue>Tidak dapat menyelamatkan</CannotRescue>
+  <CannotRescuePawn>Tidak dapat menyelamatkan {PAWN_labelShort}</CannotRescuePawn>
+  <CarryToCryptosleepCasket>Bawa {1_labelShort} ke sarkofagus tidur krio</CarryToCryptosleepCasket>
+  <CannotCarryToCryptosleepCasket>Tidak dapat membawa ke peti cryptosleep</CannotCarryToCryptosleepCasket>
+  <CarryToShuttle>Bawa {0_labelShort} ke pesawat ulang-alik</CarryToShuttle>
+  <NoCryptosleepCasket>Tidak ada peti cryptosleep yang tersedia.</NoCryptosleepCasket>
+  <CryptosleepCasketGuestsNotAllowed>Anggota faksi sementara tidak diizinkan.</CryptosleepCasketGuestsNotAllowed>
+  <CryptosleepCasketGuestPrisonersNotAllowed>Tahanan titipan tidak diizinkan.</CryptosleepCasketGuestPrisonersNotAllowed>
+  <CryptosleepCasketOccupied>Sudah ditempati</CryptosleepCasketOccupied>
+  <NoPrisonerBed>Tidak ada tempat tidur tahanan yang dapat dijangkau, tidak dipesan, dan tertutup dalam suhu yang aman.</NoPrisonerBed>
+  <NoPrisonerBedShort>Tidak ada tempat tidur tahanan yang tersedia.</NoPrisonerBedShort>
+  <NoNonPrisonerBed>Tidak ada tempat tidur non-tahanan yang dapat dijangkau, tidak dipesan, dan dalam suhu yang aman.</NoNonPrisonerBed>
+  <NoAnimalBed>Tidak ada tempat tidur hewan yang dapat dijangkau, tidak dipesan, dan dalam suhu yang aman.</NoAnimalBed>
+  <NoItemReservedOrReachable>Tidak ada {0} yang tidak terlarang, tidak dipesan, dan dapat dijangkau</NoItemReservedOrReachable>
+  <NoItemReserved>Tidak ada {0} yang tidak terlarang dan tidak dipesan</NoItemReserved>
+  <Reserved>Dipesan oleh orang lain.</Reserved>
+  <ReservedBy>Dipesan oleh {1_labelShort}</ReservedBy>
+  <IsReservedBy>{0} dipesan oleh {1}.</IsReservedBy>
+  <TooHeavy>Terlalu berat</TooHeavy>
+  <SameFaction>{0_labelShort} berasal dari faksi yang sama.</SameFaction>
+  <Incapable>tidak mampu</Incapable>
+  <IncapableOfCapacity>tidak mampu {0}</IncapableOfCapacity>
+  <MustHaveHediff>Harus memiliki {0_label}</MustHaveHediff>
+  <MinSkill>keterampilan minimum</MinSkill>
+  <Equip>Pasang {0}</Equip>
+  <EquipWarningBrawler>(petarung akan tidak senang)</EquipWarningBrawler>
+  <CannotEquip>Tidak dapat memasang {0}</CannotEquip>
+  <CannotManThing>Tidak dapat mengoperasikan {1_labelShort}</CannotManThing>
+  <ForceWear>Paksa pakai {1_labelShort}</ForceWear>
+  <ForceTargetToWear>Paksa sasaran mengenakan {1_labelShort}...</ForceTargetToWear>
+  <CannotWear>Tidak dapat memakai {1_label}</CannotWear>
+  <CannotForceTargetToWear>Tidak dapat memaksa sasaran mengenakan {1_label}</CannotForceTargetToWear>
+  <ForceEquipApparel>Paksa {1_labelShort} mengenakan pakaian</ForceEquipApparel>
+  <ForceTargetToEquipApparel>Paksa sasaran mengenakan {1_labelShort}...</ForceTargetToEquipApparel>
+  <CannotEquipApparel>Tidak dapat mengenakan {1_label}</CannotEquipApparel>
+  <CannotForceTargetToEquipApparel>Tidak dapat memaksa sasaran mengenakan {1_label}</CannotForceTargetToEquipApparel>
+  <CannotWearBecauseOfMissingBodyParts>kekurangan bagian tubuh</CannotWearBecauseOfMissingBodyParts>
+  <Reload>Isi ulang {GEAR_labelShort} dengan {AMMO_label}</Reload>
+  <ReloadFull>Penuh</ReloadFull>
+  <ReloadNotEnough>Tidak cukup</ReloadNotEnough>
+  <ReloadCannotCarryEnough>Tidak dapat membawa cukup {AMMO_label} untuk mengisi ulang 1 kali.</ReloadCannotCarryEnough>
+  <CannotPickUp>Tidak dapat mengambil {1_labelShort}</CannotPickUp>
+  <CannotPickUpAll>Tidak dapat mengambil {1_label} (semua)</CannotPickUpAll>
+  <PickUpOne>Ambil {1_labelShort} x1</PickUpOne>
+  <PickUpAll>Ambil {1_label} (semua)</PickUpAll>
+  <PickUpSome>Ambil {1_labelShort}...</PickUpSome>
+  <PickUpCount>Ambil {1_labelShort} x{{0}}</PickUpCount>
+  <CannotPickUpSome>Tidak dapat mengambil {1_labelShort}</CannotPickUpSome>
+  <MaxPickUpAllowed>{0} {1} diizinkan</MaxPickUpAllowed>
+  <CannotGiveToPackAnimal>Tidak dapat memberikan {1_label} kepada hewan pembawa</CannotGiveToPackAnimal>
+  <CannotGiveToPackAnimalAll>Tidak dapat memberikan {1_label} (semua) kepada hewan pembawa</CannotGiveToPackAnimalAll>
+  <GiveToPackAnimal>Berikan {1_label} kepada hewan pembawa</GiveToPackAnimal>
+  <GiveToPackAnimalAll>Berikan {1_label} (semua) kepada hewan pembawa</GiveToPackAnimalAll>
+  <GiveToPackAnimalSome>Berikan {1_labelShort} kepada hewan pembawa...</GiveToPackAnimalSome>
+  <GiveToPackAnimalCount>Ambil {1_labelShort} x{{0}}</GiveToPackAnimalCount>
+  <CannotLoadIntoCaravan>Tidak dapat memuat {1_label} ke dalam karavan</CannotLoadIntoCaravan>
+  <CannotLoadIntoCaravanAll>Tidak dapat memuat {1_label} (semua) ke dalam karavan</CannotLoadIntoCaravanAll>
+  <LoadIntoCaravan>Muatan {1_label} ke dalam karavan</LoadIntoCaravan>
+  <LoadIntoCaravanAll>Muatan {1_label} (semua) ke dalam karavan</LoadIntoCaravanAll>
+  <LoadIntoCaravanSome>Muatan {1_labelShort} ke dalam karavan...</LoadIntoCaravanSome>
+  <LoadIntoCaravanCount>Muatan {1_labelShort} x{{0}}</LoadIntoCaravanCount>
+  <OverweightLower>kelebihan berat</OverweightLower>
+  <CannotCarryToExit>Tidak dapat membawa {1_labelShort} dan meninggalkan area</CannotCarryToExit>
+  <CarryToExit>Bawa {1_labelShort} dan tinggalkan area</CarryToExit>
+  <CarryToExitAndCapture>Tawan {1_labelShort} dan tinggalkan area</CarryToExitAndCapture>
+  <Strip>Lepaskan pakaian {1_labelShort}</Strip>
+  <CannotStrip>Tidak dapat melepas pakaian {1_labelShort}</CannotStrip>
+  <CannotDrop>Tidak dapat menjatuhkan {1_labelShort}</CannotDrop>
+  <Carry>Bawa {0_labelShort}</Carry>
+  <CannotCarry>Tidak dapat membawa {0_labelShort}</CannotCarry>
+  <CarriedPawnHostile>bermusuhan</CarriedPawnHostile>
+  <QuestRelated>anggota faksi sementara</QuestRelated>
+  <QuestRelated_Outfit>Tidak dapat mengganti pakaian anggota faksi sementara</QuestRelated_Outfit>
+  <WouldReplaceLockedApparel>akan mengganti pakaian yang dikunci</WouldReplaceLockedApparel>
+  <CannotPlaceIn>Tidak dapat menaruh {0_label} di {1_label}</CannotPlaceIn>
+  <PlaceIn>Taruh {0_label} di {1_label}</PlaceIn>
+  <SelfDestructHere>Hancurkan diri di sini</SelfDestructHere>
+  <Drop>Jatuhkan {1_labelShort}</Drop>
+  <UseMedicalBed>Istirahat hingga sembuh</UseMedicalBed>
+  <NotInjured>tidak terluka</NotInjured>
+  <NoDoctor>tidak ada dokter</NoDoctor>
+  <NotForSlaves>tempat tidur medis bukan untuk budak</NotForSlaves>
+  <MedicalCareDisabled>Perawatan medis dinonaktifkan</MedicalCareDisabled>
+  <SomeoneElseSleeping>terisi oleh {0}</SomeoneElseSleeping>
+  <TradeWith>Perdagangan dengan {0}</TradeWith>
+  <DismissTrader>Suruh pedagang pergi</DismissTrader>
+  <CannotTrade>Tidak dapat berdagang</CannotTrade>
+  <TraderDismissed>Pedagang disuruh pergi</TraderDismissed>
+  <Open>Buka {0_label}</Open>
+  <CannotOpen>Tidak dapat membuka {0_label}</CannotOpen>
+  <EnterMap>Masuk ke {0}</EnterMap>
+  <VisitSettlement>Kunjungi {0}</VisitSettlement>
+  <VisitPeaceTalks>Kunjungi {0}</VisitPeaceTalks>
+  <VisitEscapeShip>Kunjungi {0}</VisitEscapeShip>
+  <AttackSettlement>Serang {0}</AttackSettlement>
+  <ApproachSite>Dekati {0}</ApproachSite>
+  <ApproachingSite>Mendekati {0}</ApproachingSite>
+  <OfferGifts>Tawarkan hadiah</OfferGifts>
+  <TradeWithSettlement>Berdagang dengan {0}</TradeWithSettlement>
+  <EnterCryptosleepCasket>Masuk ke peti cryptosleep</EnterCryptosleepCasket>
+  <OpenCryptosleepCasket>Buka peti cryptosleep</OpenCryptosleepCasket>
+  <EnterShuttle>Masuk ke pesawat ulang-alik</EnterShuttle>
+  <CannotGenericWork>Tidak dapat {0} {1}</CannotGenericWork>
+  <CannotGenericWorkCustom>Tidak dapat {0}</CannotGenericWorkCustom>
+  <CannotMissingHealthActivities>Tidak dapat memprioritaskan (tidak mampu {0})</CannotMissingHealthActivities>
+  <CannotGenericAlreadyAm>Sudah {0} {2_labelShort}</CannotGenericAlreadyAm>
+  <CannotGenericAlreadyAmCustom>Sudah {0}</CannotGenericAlreadyAmCustom>
+  <CannotPrioritizeWorkTypeDisabled>Tidak dapat memprioritaskan (tidak akan pernah melakukan {0})</CannotPrioritizeWorkTypeDisabled>
+  <MissingTitleAbility>tidak memiliki kemampuan gelar yang diperlukan</MissingTitleAbility>
+  <CannotPrioritizeWorkGiverDisabled>Tidak dapat memprioritaskan (tidak akan pernah {0})</CannotPrioritizeWorkGiverDisabled>
+  <WillNever>tidak akan pernah {0}</WillNever>
+  <CannotPrioritizeNotAssignedToWorkType>Tidak dapat memprioritaskan (tidak ditugaskan untuk {0})</CannotPrioritizeNotAssignedToWorkType>
+  <NotAssigned>tidak ditugaskan</NotAssigned>
+  <NotAssignedToWorkType>tidak ditugaskan ke {0}</NotAssignedToWorkType>
+  <CannotPrioritizeResearch>Tidak dapat memprioritaskan (penelitian adalah tugas jangka panjang)</CannotPrioritizeResearch>
+  <CannotPrioritizeForbidden>Tidak dapat memprioritaskan ({1_label} terlarang)</CannotPrioritizeForbidden>
+  <CannotPrioritizeCellForbidden>Tidak dapat memprioritaskan (terlarang)</CannotPrioritizeCellForbidden>
+  <CannotPrioritizeForbiddenOutsideAllowedArea>Di luar area yang diizinkan</CannotPrioritizeForbiddenOutsideAllowedArea>
+  <CannotPrioritizeBurying>Tidak dapat memprioritaskan penguburan</CannotPrioritizeBurying>
+  <PrioritizeGeneric>Prioritaskan {0} {1}</PrioritizeGeneric>
+  <PrioritizeGenericSimple>Prioritaskan {0}</PrioritizeGenericSimple>
+  <LaunchTo>Luncurkan ke {LOCATION_label}</LaunchTo>
+  <LaunchToConfirmation>Yakin ingin meluncurkan?</LaunchToConfirmation>
+  <DropAtEdge>Jatuhkan di tepi</DropAtEdge>
+  <DropInCenter>Jatuhkan di tengah</DropInCenter>
+  <AttackShuttle>Serang {0}</AttackShuttle>
+  <AttackAndDropAtEdge>Serang {0}: Jatuhkan di tepi</AttackAndDropAtEdge>
+  <AttackAndDropInCenter>Serang {0}: Jatuhkan di tengah</AttackAndDropInCenter>
+  <VomitingLower>muntah</VomitingLower>
+  <NotInterruptibleLower>tidak dapat dihentikan</NotInterruptibleLower>
+  <AddWaypoint>Tambahkan titik waypoint baru di sini</AddWaypoint>
+  <RemoveWaypoint>Hapus titik waypoint ini</RemoveWaypoint>
+  <RemoveAllDesignations>Batal semua penunjukan</RemoveAllDesignations>
+  <DesignateAll>Tunjuk semua</DesignateAll>
+  <CountToDesignate>{0} terpengaruh</CountToDesignate>
+  <ForbidAllItems>Larangan semua barang</ForbidAllItems>
+  <UnforbidAllItems>Izinkan semua barang</UnforbidAllItems>
+  <LandInExistingMap>Perbesar dan pilih tempat pendaratan di {0}</LandInExistingMap>
+  <TransportPodsContentsWillBeLost>Isi akan hilang</TransportPodsContentsWillBeLost>
+  <FormCaravanHere>Bentuk karavan di sini</FormCaravanHere>
+  <GiveToCaravan>Berikan kepada {0}</GiveToCaravan>
+  <GiveGiftViaTransportPods>Berikan sebagai hadiah kepada {0} ({1})</GiveGiftViaTransportPods>
+  <NotPartOfLaunchGroup>Bukan bagian dari kelompok peluncuran</NotPartOfLaunchGroup>
+  <FreePrisoner>Bebaskan tahanan</FreePrisoner>
+  <OfferHelp>Tawarkan bantuan</OfferHelp>
+  <ApplyTechprint>terapkan {0}</ApplyTechprint>
+  <EnterCooldownBlocksEntering>Terlalu berbahaya</EnterCooldownBlocksEntering>
+  <NoCommsTarget>Tidak ada yang dapat dihubungi</NoCommsTarget>
+  <Invoke>Aktifkan {0}</Invoke>
+  <CannotInvoke>Tidak dapat mengaktifkan {0}</CannotInvoke>
+  <Power>daya</Power>
+  <AlreadyInvoked>sudah diaktifkan</AlreadyInvoked>
+  <Tend>Rawat {0}</Tend>
+  <CannotTend>Tidak dapat merawat {0}</CannotTend>
+  <TendingNotRequired>{0} tidak memerlukan perawatan</TendingNotRequired>
+  <WithoutMedicine>tanpa obat</WithoutMedicine>
+  <RepairThing>Perbaiki {0}</RepairThing>
+  <CannotRepair>Tidak dapat memperbaiki {0}</CannotRepair>
+  <CannotEnter>Tidak dapat masuk</CannotEnter>
+  <CannotEnterPortal>Tidak dapat memasuki {0}</CannotEnterPortal>
+  <PortalClosed>tertutup</PortalClosed>
+  <CannotRomance>Tidak dapat merayu {0}</CannotRomance>
+  <CanRomance>Rayu {0}</CanRomance>
+  <WarningFoodDisliked>makanan yang tidak disukai</WarningFoodDisliked>
+  <FoodNotSuitable>Makanan tidak cocok</FoodNotSuitable>
+  <DrugNotSuitable>Obat tidak cocok</DrugNotSuitable>
+  <AssignReading>Tetapkan bacaan...</AssignReading>
+  <AssignReadNow>Baca {0}</AssignReadNow>
+  <AssignCannotReadNow>Tidak dapat membaca {0}</AssignCannotReadNow>
+  <ExtinguishFiresNearby>Prioritaskan pemadaman api</ExtinguishFiresNearby>
+  <AlreadyAnalyzed>sudah dianalisis</AlreadyAnalyzed>
+  <NoResearchBench>tidak ada meja penelitian yang dapat dijangkau dan tidak dipesan</NoResearchBench>
+  <Hack>Retas {0}</Hack>
+  <HackDesc>Pilih kolonis untuk meretas ini.</HackDesc>
+  <CannotHack>Tidak dapat meretas {0}</CannotHack>
+  <LockedOut>Terkunci</LockedOut>
+  <AlreadyHacked>Sudah diretas</AlreadyHacked>
+  <IncapableOfHacking>Tidak mampu meretas</IncapableOfHacking>
+  <ToDropSupplies>untuk menurunkan persediaan</ToDropSupplies>
+</LanguageData>
