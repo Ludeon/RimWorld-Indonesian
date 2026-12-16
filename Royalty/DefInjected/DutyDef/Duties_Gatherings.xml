@@ -1,5 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
+  <!-- EN: bestow -->
+  <Bestow.label>memberikan gelar</Bestow.label>
   <!-- EN: concert -->
   <Concert.label>konser</Concert.label>
+  <!-- EN: link with anima tree -->
+  <LinkWithAnimaTree.label>terhubung dengan pohon anima</LinkWithAnimaTree.label>
+  <!-- EN: link with anima tree secondary -->
+  <LinkWithAnimaTreeSecondary.label>terhubung dengan pohon anima sekunder</LinkWithAnimaTreeSecondary.label>
 </LanguageData>
