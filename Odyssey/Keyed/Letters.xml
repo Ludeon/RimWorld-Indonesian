@@ -9,6 +9,8 @@
   <!-- EN: Mechanoids are arriving to defend the relay!\n\nThey are arriving by transport pod and will attack immediately. -->
   <GravcoreMechRelayRaidLetterText>mekanoid datang untuk mempertahankan relay!\n\nMereka tiba dengan transport pod dan akan segera menyerang.</GravcoreMechRelayRaidLetterText>
   <GravEngineInspectedLetterContents>Di antara reruntuhan platform mekanoid yang jatuh, sebuah mesin gravitasi masih utuh dan berdengung dengan energi.\n\nAnda dapat membangun substruktur di sekitar mesin ini untuk membuat gravship. Mesin ini melawan gravitasi, mengangkat kapal agar dapat melakukan perjalanan jarak jauh.\n\nUntuk meluncurkan gravship, teliti teknologi grav dasar, lalu bangun tangki bahan bakar, pendorong, dan konsol pilot.\n\nPeluncuran gravship akan membuat Anda meninggalkan peta saat ini, kecuali Anda membangun jangkar grav terlebih dahulu.\n\n - Riset yang terbuka: teknologi grav dasar\n - Lantai yang terbuka: substruktur grav</GravEngineInspectedLetterContents>
+  <!-- EN: View quest -->
+  <ViewQuest>Lihat misi</ViewQuest>
   <!-- EN: {RESOURCE} asteroid -->
   <AsteroidLetter>Asteroid {RESOURCE}</AsteroidLetter>
   <!-- EN: You've discovered the location of an asteroid orbiting the planet. It contains significant amounts of {RESOURCE}, and potentially other resources.\n\nOrbital miners steer valuable asteroids into planetary orbit so that they can be easily mined and sold to orbital traders. You do not detect any signs of life from this asteroid.\n\nYou can reach the asteroid with transport pods, shuttles, or a gravship. -->
