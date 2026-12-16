@@ -53,6 +53,13 @@ Lihat dokumen: [PROGRESS.md](PROGRESS.md)
         <code>@Rixenses</code>
       </a>
     </td>
+    <td align="center">
+      <a href="https://github.com/Alkirhmdni">
+        <img src="https://avatars.githubusercontent.com/u/91581317?v=4" height="96"/><br/>
+        <b>Alkirhmdni</b><br/>
+        <code>@Alkirhmdni</code>
+      </a>
+    </td>
   </tr>
 </table>
 
