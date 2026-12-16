@@ -152,4 +152,17 @@
   <Gun_HeavySMG_Unique.comps.CompUniqueWeapon.namerLabels.1>SMG</Gun_HeavySMG_Unique.comps.CompUniqueWeapon.namerLabels.1>
   <Gun_HeavySMG_Unique.comps.CompUniqueWeapon.namerLabels.2>chugger</Gun_HeavySMG_Unique.comps.CompUniqueWeapon.namerLabels.2>
   <Gun_LMG_Unique.comps.CompUniqueWeapon.namerLabels.0>LMG</Gun_LMG_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <Gun_HellcatRifle_Unique.label>senapan hellcat unik</Gun_HellcatRifle_Unique.label>
+  <Gun_HellcatRifle_Unique.description>Senapan hellcat dengan komponen yang disesuaikan.</Gun_HellcatRifle_Unique.description>
+  <Gun_HellcatRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>muatan burner</Gun_HellcatRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Gun_HellcatRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>dalam pendinginan</Gun_HellcatRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>senapan hellcat</Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>hellcat</Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>penyembur api</Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>senapan api</Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+  <Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>burner</Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>
+  <Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>senapan bakar</Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>
+  <Gun_HellcatRifle_Unique.tools.stock.label>popor</Gun_HellcatRifle_Unique.tools.stock.label>
+  <Gun_HellcatRifle_Unique.tools.barrel.label>laras</Gun_HellcatRifle_Unique.tools.barrel.label>
+  <Gun_HellcatRifle_Unique.verbs.Verb_Shoot.label>senapan hellcat unik</Gun_HellcatRifle_Unique.verbs.Verb_Shoot.label>
 </LanguageData>

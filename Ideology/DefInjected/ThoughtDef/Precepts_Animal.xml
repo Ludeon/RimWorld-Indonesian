@@ -8,4 +8,14 @@
   <TameVeneratedAnimalDied.stages.venerated_died.label>{ANIMALKIND} dimuliakan mati</TameVeneratedAnimalDied.stages.venerated_died.label>
   <!-- EN: A tame {ANIMALKIND} passed away. The death of such a noble beast is cause for sadness. -->
   <TameVeneratedAnimalDied.stages.venerated_died.description>{ANIMALKIND} jinak telah meninggal. Kematian binatang mulia semacam itu adalah sebab kesedihan.</TameVeneratedAnimalDied.stages.venerated_died.description>
+  <VeneratedAnimalsOnMapOrCaravan.stages.venerated-0.label>{ANIMAL_label} yang dihormati</VeneratedAnimalsOnMapOrCaravan.stages.venerated-0.label>
+  <VeneratedAnimalsOnMapOrCaravan.stages.venerated-0.description>Ada hewan yang dihormati di sekitarku.</VeneratedAnimalsOnMapOrCaravan.stages.venerated-0.description>
+  <VeneratedAnimalsOnMapOrCaravan.stages.venerated-1.label>{ANIMAL_label} yang dihormati</VeneratedAnimalsOnMapOrCaravan.stages.venerated-1.label>
+  <VeneratedAnimalsOnMapOrCaravan.stages.venerated-1.description>Ada beberapa hewan yang dihormati di sekitarku.</VeneratedAnimalsOnMapOrCaravan.stages.venerated-1.description>
+  <VeneratedAnimalsOnMapOrCaravan.stages.venerated-2.label>{ANIMAL_label} yang dihormati</VeneratedAnimalsOnMapOrCaravan.stages.venerated-2.label>
+  <VeneratedAnimalsOnMapOrCaravan.stages.venerated-2.description>Ada banyak hewan yang dihormati di sekitarku.</VeneratedAnimalsOnMapOrCaravan.stages.venerated-2.description>
+  <VeneratedAnimalsOnMapOrCaravan.stages.venerated-3.label>{ANIMAL_label} yang dihormati</VeneratedAnimalsOnMapOrCaravan.stages.venerated-3.label>
+  <VeneratedAnimalsOnMapOrCaravan.stages.venerated-3.description>Ada banyak sekali hewan yang dihormati di sekitarku!</VeneratedAnimalsOnMapOrCaravan.stages.venerated-3.description>
+  <VeneratedAnimalsOnMapOrCaravan.stages.venerated-4.label>{ANIMAL_label} yang dihormati</VeneratedAnimalsOnMapOrCaravan.stages.venerated-4.label>
+  <VeneratedAnimalsOnMapOrCaravan.stages.venerated-4.description>Ada sangat banyak sekali hewan yang dihormati di sekitarku!</VeneratedAnimalsOnMapOrCaravan.stages.venerated-4.description>
 </LanguageData>

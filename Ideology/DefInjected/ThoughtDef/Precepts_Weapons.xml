@@ -8,4 +8,8 @@
   <UsedDespisedWeapon.stages.used_despised_weapon.label>menggunakan senjata dibenci</UsedDespisedWeapon.stages.used_despised_weapon.label>
   <!-- EN: I used a filthy weapon which ought never to be used. How humiliating. -->
   <UsedDespisedWeapon.stages.used_despised_weapon.description>Aku menggunakan senjata kotor yang tidak boleh pernah digunakan. Betapa memalukan.</UsedDespisedWeapon.stages.used_despised_weapon.description>
+  <WieldingNobleOrDespisedWeapon.stages.wielding-0.label>memegang {WEAPON}</WieldingNobleOrDespisedWeapon.stages.wielding-0.label>
+  <WieldingNobleOrDespisedWeapon.stages.wielding-0.description>Aku memegang {WEAPON_indefinite}. Senjata yang mulia!</WieldingNobleOrDespisedWeapon.stages.wielding-0.description>
+  <WieldingNobleOrDespisedWeapon.stages.wielding-1.label>memegang {WEAPON}</WieldingNobleOrDespisedWeapon.stages.wielding-1.label>
+  <WieldingNobleOrDespisedWeapon.stages.wielding-1.description>Aku memegang {WEAPON_indefinite}. Senjata yang menjijikkan!</WieldingNobleOrDespisedWeapon.stages.wielding-1.description>
 </LanguageData>
