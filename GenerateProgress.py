@@ -22,12 +22,14 @@ Lokasi sumber EN dicari dari (berurutan):
 Bila sumber EN tidak ditemukan, script jatuh ke deteksi bahasa
 (langdetect) seperti versi lama dan menandainya di header PROGRESS.md.
 """
+import datetime
 import glob
 import os
 import re
+import subprocess
 import sys
 import xml.etree.ElementTree as ET
-from collections import defaultdict
+from collections import Counter, defaultdict
 
 DLCS = ["Core", "Royalty", "Ideology", "Biotech", "Anomaly", "Odyssey"]
 PROGRESS_FILE = "PROGRESS.md"
@@ -231,7 +233,15 @@ def main():
             detect = None
 
     translated, untranslated = [], []
+    entry_stats = {d: [0, 0] for d in DLCS}  # per DLC: [entri selesai, total entri]
+    unknown_dot_by_dlc = defaultdict(set)
+    unknown_gram_by_dlc = defaultdict(set)
+    parse_errors = 0
     for fp in xml_files:
+        try:
+            ET.parse(fp)
+        except Exception:
+            parse_errors += 1
         if contains_skip_translation(fp):
             translated.append(fp)
             continue
@@ -242,6 +252,7 @@ def main():
                 done = bool(texts) and all(t.strip() for t in texts)
             else:
                 done = True
+                dlc_of = fp.split(os.sep)[0]
                 for kind, key, val in leaves:
                     en_vals = en_dotted.get(key) if kind == "dot" else en_grammar.get(key)
                     ukey = None
@@ -251,10 +262,16 @@ def main():
                         ukey = f"{key[0]}:{key[1]}"
                     if ukey is not None:
                         unknown_keys.add(ukey)
-                        unknown_by_dlc[fp.split(os.sep)[0]].add(ukey)
-                    if not is_done_value(val, en_vals):
+                        unknown_by_dlc[dlc_of].add(ukey)
+                        if kind == "dot":
+                            unknown_dot_by_dlc[dlc_of].add(ukey)
+                        else:
+                            unknown_gram_by_dlc[dlc_of].add(ukey)
+                    entry_stats[dlc_of][1] += 1
+                    if is_done_value(val, en_vals):
+                        entry_stats[dlc_of][0] += 1
+                    else:
                         done = False
-                        break
             (translated if done else untranslated).append(fp)
         else:
             texts = get_all_texts_from_xml(fp)
@@ -276,7 +293,7 @@ def main():
     if en_keyed is not None:
         id_keyed = set()
         for dlc in DLCS:
-            en_dlc = set()
+            en_dlc = {}
             for kf in glob.glob(os.path.join(en_root, dlc, "Languages", "English", "Keyed", "*.xml")):
                 try:
                     kroot = ET.parse(kf).getroot()
@@ -284,9 +301,9 @@ def main():
                     continue
                 for ch in kroot:
                     if isinstance(ch.tag, str) and len(ch) == 0:
-                        en_dlc.add(ch.tag)
+                        en_dlc[ch.tag] = "".join(ch.itertext())
             en_keyed_by_dlc[dlc] = en_dlc
-            id_dlc = set()
+            id_dlc = {}
             for kf in glob.glob(os.path.join(dlc, "Keyed", "*.xml")):
                 try:
                     kroot = ET.parse(kf).getroot()
@@ -294,46 +311,91 @@ def main():
                     continue
                 for ch in kroot:
                     if isinstance(ch.tag, str) and len(ch) == 0:
-                        id_dlc.add(ch.tag)
+                        id_dlc[ch.tag] = "".join(ch.itertext())
             id_keyed_by_dlc[dlc] = id_dlc
-            id_keyed |= id_dlc
+            id_keyed |= set(id_dlc)
         keyed_missing = sorted(en_keyed - id_keyed)
         keyed_foreign = sorted(id_keyed - en_keyed)
 
     total = len(xml_files)
     pct = (len(translated) / total * 100) if total else 0
+    try:
+        git_sha = subprocess.run(["git", "rev-parse", "--short", "HEAD"],
+                                 cwd=os.path.dirname(os.path.abspath(__file__)),
+                                 capture_output=True, text=True, timeout=10).stdout.strip() or "-"
+    except Exception:
+        git_sha = "-"
+
+    def numeric_counter(v):
+        return Counter(
+            t for t in re.findall(r"\{[^{}]*\}", v or "") if re.match(r"\{\d", t))
+
+    numeric_by_dlc = {}
+    for dlc in DLCS:
+        en_d0 = en_keyed_by_dlc.get(dlc, {})
+        id_d0 = id_keyed_by_dlc.get(dlc, {})
+        numeric_by_dlc[dlc] = sum(1 for k in set(en_d0) & set(id_d0)
+                                  if numeric_counter(en_d0[k]) != numeric_counter(id_d0[k]))
+
     with open(PROGRESS_FILE, "w", encoding="utf-8") as f:
         f.write("# 📊 Progress Penerjemahan DefInjected\n\n")
         f.write(f"**Selesai:** {len(translated)} / {total} file\n")
         f.write(f"**Progres:** {pct:.2f}%\n\n")
         f.write(f"_(Dihitung dengan {mode_note}.)_\n\n")
+        f.write(f"**Terakhir diperbarui:** {datetime.date.today().isoformat()} · "
+                f"**Commit:** `{git_sha}` · **File XML tidak valid:** {parse_errors}\n\n")
         if keyed_missing is not None:
             f.write(f"**Keyed vs EN:** hilang {len(keyed_missing)}, asing {len(keyed_foreign)}"
-                    f" ({len(en_keyed)} key EN)\n")
+                    f" ({len(en_keyed)} key EN unik lintas-DLC)\n")
             if keyed_missing:
                 f.write("Hilang: " + ", ".join(keyed_missing[:20]) + "\n")
             if keyed_foreign:
                 f.write("Asing: " + ", ".join(keyed_foreign[:20]) + "\n")
+            f.write(f"**Placeholder numerik beda (Keyed):** {sum(numeric_by_dlc.values())} key (total per DLC)\n")
             f.write(f"**Key DefInjected tak terindeks EN statis:** {len(unknown_keys)} "
                     "(umumnya field warisan ParentName; pemeriksaan otoritatif: "
                     "TranslationReport dalam game)\n\n")
-            # Ringkasan per DLC (checklist di bawah tetap per file, terurut per path DLC)
+            # Ringkasan per DLC (checklist di bawah tetap per file, berkelompok per DLC)
             f.write("## Ringkasan per DLC\n\n")
-            f.write("| DLC | File selesai | Total file | % | Key EN | Key hilang | Key asing | Tak terindeks |\n")
-            f.write("|---|---|---|---|---|---|---|---|\n")
+            f.write("| DLC | File selesai | Total file | % file | Entri selesai | Total entri | % entri | "
+                    "Key EN | Hilang | Asing | Numerik beda | Tak terindeks (dot/grammar) |\n")
+            f.write("|---|---|---|---|---|---|---|---|---|---|---|---|\n")
             for dlc in DLCS:
                 done_d = sum(1 for fp in translated if fp.split(os.sep)[0] == dlc)
                 tot_d = done_d + sum(1 for fp in untranslated if fp.split(os.sep)[0] == dlc)
                 pct_d = (done_d / tot_d * 100) if tot_d else 0
-                en_d = en_keyed_by_dlc.get(dlc, set())
-                id_d = id_keyed_by_dlc.get(dlc, set())
-                f.write(f"| {dlc} | {done_d} | {tot_d} | {pct_d:.2f}% | {len(en_d)} | "
-                        f"{len(en_d - id_d)} | {len(id_d - en_d)} | {len(unknown_by_dlc.get(dlc, set()))} |\n")
-            f.write("\n## Checklist file DefInjected\n\n")
-        for fp in translated:
-            f.write(f"- [x] {fp}\n")
-        for fp in untranslated:
-            f.write(f"- [ ] {fp}\n")
+                e_done, e_tot = entry_stats.get(dlc, [0, 0])
+                pct_e = (e_done / e_tot * 100) if e_tot else 0
+                en_d = en_keyed_by_dlc.get(dlc, {})
+                id_d = id_keyed_by_dlc.get(dlc, {})
+                f.write(f"| {dlc} | {done_d} | {tot_d} | {pct_d:.2f}% | {e_done} | {e_tot} | {pct_e:.2f}% | "
+                        f"{len(en_d)} | {len(set(en_d) - set(id_d))} | {len(set(id_d) - set(en_d))} | "
+                        f"{numeric_by_dlc.get(dlc, 0)} | "
+                        f"{len(unknown_dot_by_dlc.get(dlc, set()))} / {len(unknown_gram_by_dlc.get(dlc, set()))} |\n")
+            f.write("\n_Catatan: total Key EN pada header adalah gabungan unik lintas-DLC; jumlah per DLC "
+                    "dapat lebih besar bila key yang sama ada di beberapa DLC. Entri tak terindeks EN statis "
+                    "umumnya field warisan/virtual (slateRef, alias li, label turunan defName) yang tidak "
+                    "terindeks oleh generator ini. File berlabel SKIP_TRANSLATION tidak dihitung entrinya. "
+                    "% entri mengikuti definisi generator: nilai identik EN dianggap selesai bila termasuk "
+                    "pengecualian sah (simbol/kosong/label pendek ≤3 kata), dan entri tak terindeks EN statis "
+                    "dihitung selesai — pemeriksaan otoritatif tetap TranslationReport dalam game._\n\n")
+            f.write("## Checklist file DefInjected\n\n")
+        translated_set = set(translated)
+        written = set()
+        for dlc in DLCS:
+            grp = [fp for fp in translated + untranslated if fp.split(os.sep)[0] == dlc]
+            if not grp:
+                continue
+            f.write(f"### {dlc}\n\n")
+            for fp in grp:
+                f.write(f"- [{'x' if fp in translated_set else ' '}] {fp}\n")
+                written.add(fp)
+            f.write("\n")
+        leftovers = [fp for fp in translated + untranslated if fp not in written]
+        if leftovers:
+            f.write("### Lainnya\n\n")
+            for fp in leftovers:
+                f.write(f"- [{'x' if fp in translated_set else ' '}] {fp}\n")
     print(f"[✓] PROGRESS.md diperbarui. {len(translated)}/{total} file selesai ({pct:.2f}%), mode: {mode_note}.")
     if keyed_missing is not None:
         print(f"    Keyed vs EN: hilang {len(keyed_missing)}, asing {len(keyed_foreign)}; "
