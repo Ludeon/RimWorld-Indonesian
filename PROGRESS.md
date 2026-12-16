@@ -5,9 +5,8 @@
 
 _(Dihitung dengan dibandingkan ke sumber EN 1.7.)_
 
-**Keyed vs EN:** hilang 0, asing 2 (8211 key EN)
-Asing: PreparingWorkshopUpload, WorkshopUploadStagingFailed
-**Key DefInjected tak terindeks EN statis:** 4853 (umumnya field warisan ParentName; pemeriksaan otoritatif: TranslationReport dalam game)
+**Keyed vs EN:** hilang 0, asing 0 (8211 key EN)
+**Key DefInjected tak terindeks EN statis:** 4958 (umumnya field warisan ParentName; pemeriksaan otoritatif: TranslationReport dalam game)
 
 - [x] Anomaly/DefInjected/AbilityDef/Abilities.xml
 - [x] Anomaly/DefInjected/AbilityDef/Weapons_Ranged.xml
