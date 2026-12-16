@@ -5,7 +5,7 @@
   <AncientTile.description>Ubin logam kuno.</AncientTile.description>
   <AncientTile.label>ubin kuno</AncientTile.label>
   <AncientWoodPlankFloor.label>lantai kayu kuno</AncientWoodPlankFloor.label>
-  <Bridge.description>A flat wooden surface on supportive beams which can be built over water. You can build non-heavy structures on bridges, but be careful - bridges are fragile. If a bridge falls, buildings on top of it fall as well.</Bridge.description>
+  <Bridge.description>Permukaan kayu datar di atas balok-balok penyangga yang dapat dibangun di atas air. Anda dapat membangun struktur ringan di atas jembatan, tetapi hati-hati - jembatan rapuh. Jika jembatan jatuh, bangunan di atasnya juga ikut jatuh.</Bridge.description>
   <Bridge.label>jembatan</Bridge.label>
   <BrokenAsphalt.label>aspal rusak</BrokenAsphalt.label>
   <BurnedCarpet.description>Karpet yang hangus terbakar.</BurnedCarpet.description>
@@ -56,13 +56,13 @@
   <PavedTile.label>tegel beton</PavedTile.label>
   <WoodPlankFloor.description>Lantai papan kayu untuk perasaan hangat dan nyaman. Sambil cepat dipasang, sangat mudah terbakar.</WoodPlankFloor.description>
   <WoodPlankFloor.label>lantai kayu</WoodPlankFloor.label>
-  <MetalTile.description>Metal tiles, for that spaceship look. They are pretty, and the smooth tile surface gets a bonus to cleanliness.</MetalTile.description>
+  <MetalTile.description>Ubin baja, untuk tampilan kapal luar angkasa. Ubin ini cepat dibersihkan dan mendapat bonus kebersihan untuk digunakan di lingkungan medis.</MetalTile.description>
   <MetalTile.label>metal tile</MetalTile.label>
   <SilverTile.description>For a futuristic but royal look, silver tiles fit perfectly into luxurious rooms. They get a bonus to cleanliness.</SilverTile.description>
   <SilverTile.label>tegel perak</SilverTile.label>
   <GoldTile.description>Untuk kelebihan mewah yang berlebihan, tidak ada yang mengalahkan tegel emas. Sangat mahal, sangat indah, dan orang akan mengira Anda sangat sombong jika benar-benar tinggal di atasnya.</GoldTile.description>
   <GoldTile.label>tegel emas</GoldTile.label>
-  <SterileTile.description>Sterile tiles with special cleanliness-enhancing properties. Extra-clean rooms improve outcomes in hospitals and research labs. This tile is very slow to build.</SterileTile.description>
+  <SterileTile.description>Ubin steril dengan sifat khusus yang meningkatkan kebersihan. Ruangan yang sangat bersih meningkatkan hasil di rumah sakit dan laboratorium penelitian. Ubin ini sangat lambat dibangun, tetapi cepat dibersihkan.</SterileTile.description>
   <SterileTile.label>tegel steril</SterileTile.label>
   <TileSandstone.description>Tegel batu yang dipotong dan dipasang dengan hati-hati untuk nuansa kastel. Indah dipandang, tetapi memakan waktu lama untuk dipasang.</TileSandstone.description>
   <TileSandstone.label>tegel batu pasir</TileSandstone.label>

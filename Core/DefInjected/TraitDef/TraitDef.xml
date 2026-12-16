@@ -24,7 +24,7 @@
   <Bloodlust.degreeDatas.0.label>haus darah</Bloodlust.degreeDatas.0.label>
   <Bloodlust.degreeDatas.0.description>{PAWN_nameDef} merasa senang saat melukai orang, dan tidak pernah terganggu oleh darah atau kematian. {PAWN_pronoun} empat kali lebih mungkin memulai perkelahian sosial dibandingkan orang lain.</Bloodlust.degreeDatas.0.description>
   <BodyPurist.degreeDatas.0.label>penganut kemurnian tubuh</BodyPurist.degreeDatas.0.label>
-  <BodyPurist.degreeDatas.0.description>{PAWN_nameDef} believes the human body is limited for a reason. To {PAWN_objective}, artificial body parts are unethical and disgusting.</BodyPurist.degreeDatas.0.description>
+  <BodyPurist.degreeDatas.0.description>{PAWN_nameDef} percaya tubuh manusia terbatas karena suatu alasan. Bagi {PAWN_objective}, bagian tubuh buatan dan xenogen tidak etis dan menjijikkan.</BodyPurist.degreeDatas.0.description>
   <Brawler.degreeDatas.0.label>petarung jarak dekat</Brawler.degreeDatas.0.label>
   <Brawler.degreeDatas.0.description>{PAWN_nameDef} suka bertarung jarak dekat dan personal. Akurasi {PAWN_possessive} sangat meningkat dalam pertempuran jarak dekat, tetapi {PAWN_pronoun} akan sangat tidak bahagia jika diminta membawa senjata jarak jauh.</Brawler.degreeDatas.0.description>
   <Cannibal.degreeDatas.0.label>kanibal</Cannibal.degreeDatas.0.label>
@@ -72,7 +72,7 @@
   <Transhumanist.degreeDatas.0.label>transhumanist</Transhumanist.degreeDatas.0.label>
   <Transhumanist.degreeDatas.0.description>{PAWN_nameDef} feels limited in {PAWN_possessive} feeble human body. {PAWN_pronoun} often dreams of being enhanced by artificial body parts.</Transhumanist.degreeDatas.0.description>
   <Undergrounder.degreeDatas.0.label>penghuni bawah tanah</Undergrounder.degreeDatas.0.label>
-  <Undergrounder.degreeDatas.0.description>{PAWN_nameDef} has no need to experience the outdoors or light. {PAWN_pronoun} will never feel cooped up or get cabin fever, no matter how long {PAWN_pronoun} stays inside, and is not bothered by darkness.</Undergrounder.degreeDatas.0.description>
+  <Undergrounder.degreeDatas.0.description>{PAWN_nameDef} tidak membutuhkan berada di luar ruangan atau cahaya. {PAWN_pronoun} tidak akan pernah merasa terkurung atau mengalami demam kabin dan tidak terganggu oleh kegelapan. Namun, {PAWN_nameDef} akan merasa tidak senang saat berada di luar ruangan.</Undergrounder.degreeDatas.0.description>
   <Wimp.degreeDatas.0.label>pengecut</Wimp.degreeDatas.0.label>
   <Wimp.degreeDatas.0.description>{PAWN_nameDef} lemah dan penakut. Sedikit rasa sakit saja akan melumpuhkan {PAWN_objective}.</Wimp.degreeDatas.0.description>
   <Beauty.degreeDatas.0.label>cantik</Beauty.degreeDatas.0.label>
@@ -84,9 +84,9 @@
   <Beauty.degreeDatas.3.label>sangat jelek</Beauty.degreeDatas.3.label>
   <Beauty.degreeDatas.3.description>Wajah [PAWN_nameDef] sangat jelek. Wajah [PAWN_possessive] tampak seperti perpaduan antara gambar anak yang tidak berbakat, janin cacat dalam toples formaldehida, dan karya seni modern. Orang lain harus berusaha sadar untuk melihat [PAWN_objective] saat berbincang.</Beauty.degreeDatas.3.description>
   <DrugDesire.degreeDatas.0.label>terpesona kimia</DrugDesire.degreeDatas.0.label>
-  <DrugDesire.degreeDatas.0.description>[PAWN_nameDef] has an intense fascination with chemical sources of enjoyment. [PAWN_pronoun] will consume much more of them and, if not already addicted to any drug and satisfied, will sometimes go on hard drug binges. [PAWN_pronoun] will ignore directives to not use pleasurable drugs.</DrugDesire.degreeDatas.0.description>
+  <DrugDesire.degreeDatas.0.description>[PAWN_nameDef] sangat terobsesi dengan sumber kesenangan kimiawi. Mengonsumsi obat rekreasional akan menciptakan suasana hati yang baik, sementara tidak mengonsumsinya akan menimbulkan frustrasi yang meningkat seiring waktu dan kemungkinan pesta obat. [PAWN_pronoun] akan mengabaikan perintah untuk tidak menggunakan obat rekreasional, dan akan mengonsumsi lebih banyak daripada orang normal.</DrugDesire.degreeDatas.0.description>
   <DrugDesire.degreeDatas.1.label>tertarik kimia</DrugDesire.degreeDatas.1.label>
-  <DrugDesire.degreeDatas.1.description>[PAWN_nameDef] has an unusual interest in chemical sources of enjoyment. [PAWN_pronoun] will consume more of them and, if not already addicted to any drug and satisfied, will sometimes go on social drug binges. [PAWN_pronoun] will ignore directives to not use pleasurable drugs.</DrugDesire.degreeDatas.1.description>
+  <DrugDesire.degreeDatas.1.description>[PAWN_nameDef] memiliki minat yang tidak biasa pada sumber kesenangan kimiawi. Mengonsumsi obat rekreasional akan menciptakan suasana hati yang baik, sementara tidak mengonsumsinya akan menimbulkan frustrasi yang meningkat seiring waktu dan kemungkinan pesta obat. [PAWN_pronoun] akan mengabaikan perintah untuk tidak menggunakan obat rekreasional, dan akan mengonsumsi lebih banyak daripada orang normal.</DrugDesire.degreeDatas.1.description>
   <DrugDesire.degreeDatas.2.label>anti-obat</DrugDesire.degreeDatas.2.label>
   <DrugDesire.degreeDatas.2.description>[PAWN_nameDef] membenci gagasan memperoleh kesenangan dari bahan kimia. [PAWN_pronoun] benar-benar menghindari alkohol dan obat rekreasional.</DrugDesire.degreeDatas.2.description>
   <Immunity.degreeDatas.0.label>kekebalan super</Immunity.degreeDatas.0.label>

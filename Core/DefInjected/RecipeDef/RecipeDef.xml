@@ -58,10 +58,10 @@
   <Make_PemmicanBulk.jobString>Membuat pemmikan.</Make_PemmicanBulk.jobString>
   <Make_PemmicanBulk.label>buat pemmikan x4</Make_PemmicanBulk.label>
   <Make_StoneBlocksAny.description>Potong bongkahan batu menjadi blok batu yang bisa digunakan.</Make_StoneBlocksAny.description>
-  <Make_StoneBlocksAny.jobString>Cutting stone blocks from chunk.</Make_StoneBlocksAny.jobString>
+  <Make_StoneBlocksAny.jobString>Memotong balok batu dari bongkahan.</Make_StoneBlocksAny.jobString>
   <Make_StoneBlocksAny.label>buat blok batu apa saja</Make_StoneBlocksAny.label>
   <Make_StoneBlocksSandstone.description>Memotong bongkahan batupasir menjadi blok yang bisa digunakan.</Make_StoneBlocksSandstone.description>
-  <Make_StoneBlocksSandstone.jobString>Cutting stone blocks from chunk.</Make_StoneBlocksSandstone.jobString>
+  <Make_StoneBlocksSandstone.jobString>Memotong balok batu dari bongkahan.</Make_StoneBlocksSandstone.jobString>
   <Make_StoneBlocksSandstone.label>buat blok batupasir</Make_StoneBlocksSandstone.label>
   <Make_Wort.description>Buat wort dari hop.</Make_Wort.description>
   <Make_Wort.jobString>Membuat wort.</Make_Wort.jobString>
@@ -157,7 +157,7 @@
   <CookMealFine_Veg.ingredients.0.filter.customSummary>bahan vegetarian</CookMealFine_Veg.ingredients.0.filter.customSummary>
   <CookMealFine_Veg.jobString>Memasak hidangan lezat vegetarian.</CookMealFine_Veg.jobString>
   <CookMealFine_Veg.label>masak hidangan lezat vegetarian</CookMealFine_Veg.label>
-  <CookMealLavish.description>Cook a very complex meal from a combination of meat and plant ingredients. Much of the ingredients are wasted.</CookMealLavish.description>
+  <CookMealLavish.description>Masak hidangan yang sangat kompleks dari kombinasi bahan daging dan tumbuhan. Sebagian besar bahan terbuang demi menciptakan pengalaman makan terbaik.</CookMealLavish.description>
   <CookMealLavish.ingredients.0.filter.customSummary>protein</CookMealLavish.ingredients.0.filter.customSummary>
   <CookMealLavish.jobString>Memasak hidangan mewah.</CookMealLavish.jobString>
   <CookMealLavish.label>masak hidangan mewah</CookMealLavish.label>
@@ -212,16 +212,16 @@
   <RemovePainstopper.jobString>Melepas penahan nyeri.</RemovePainstopper.jobString>
   <RemovePainstopper.label>lepas penahan nyeri</RemovePainstopper.label>
   <Make_StoneBlocksGranite.description>Memotong bongkahan granit menjadi blok yang dapat digunakan.</Make_StoneBlocksGranite.description>
-  <Make_StoneBlocksGranite.jobString>Cutting stone blocks from chunk.</Make_StoneBlocksGranite.jobString>
+  <Make_StoneBlocksGranite.jobString>Memotong balok batu dari bongkahan.</Make_StoneBlocksGranite.jobString>
   <Make_StoneBlocksGranite.label>buat blok granit</Make_StoneBlocksGranite.label>
   <Make_StoneBlocksLimestone.description>Memotong bongkahan batu kapur menjadi blok yang dapat digunakan.</Make_StoneBlocksLimestone.description>
-  <Make_StoneBlocksLimestone.jobString>Cutting stone blocks from chunk.</Make_StoneBlocksLimestone.jobString>
+  <Make_StoneBlocksLimestone.jobString>Memotong balok batu dari bongkahan.</Make_StoneBlocksLimestone.jobString>
   <Make_StoneBlocksLimestone.label>buat blok batu kapur</Make_StoneBlocksLimestone.label>
   <Make_StoneBlocksMarble.description>Memotong bongkahan marmer menjadi blok yang dapat digunakan.</Make_StoneBlocksMarble.description>
-  <Make_StoneBlocksMarble.jobString>Cutting stone blocks from chunk.</Make_StoneBlocksMarble.jobString>
+  <Make_StoneBlocksMarble.jobString>Memotong balok batu dari bongkahan.</Make_StoneBlocksMarble.jobString>
   <Make_StoneBlocksMarble.label>buat blok marmer</Make_StoneBlocksMarble.label>
   <Make_StoneBlocksSlate.description>Memotong bongkahan batu tulis menjadi blok yang dapat digunakan.</Make_StoneBlocksSlate.description>
-  <Make_StoneBlocksSlate.jobString>Cutting stone blocks from chunk.</Make_StoneBlocksSlate.jobString>
+  <Make_StoneBlocksSlate.jobString>Memotong balok batu dari bongkahan.</Make_StoneBlocksSlate.jobString>
   <Make_StoneBlocksSlate.label>buat blok batu tulis</Make_StoneBlocksSlate.label>
   <DestroyApparel.label>hancurkan pakaian</DestroyApparel.label>
   <DestroyApparel.description>Gunakan panas untuk menghancurkan pakaian yang tidak diinginkan. Proses ini lebih cepat daripada peleburan, dan berfungsi pada barang yang tidak dapat dilebur, tetapi tidak menghasilkan sumber daya.</DestroyApparel.description>

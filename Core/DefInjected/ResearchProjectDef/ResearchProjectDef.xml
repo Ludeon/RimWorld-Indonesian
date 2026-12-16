@@ -36,7 +36,7 @@
   <Cryptosleep.label>sarkofagus tidur krio</Cryptosleep.label>
   <ReconArmor.description>Buat armor mata-mata, baju armor listrik ringan yang digunakan oleh pasukan pengintai yang perlu perlindungan saat bergerak.</ReconArmor.description>
   <ReconArmor.label>armor mata-mata</ReconArmor.label>
-  <PoweredArmor.description>Build the power armor and power armor helmets. Note that these also require advanced components.</PoweredArmor.description>
+  <PoweredArmor.description>Bangun armor marinir, setelan armor bertenaga serba guna yang digunakan oleh pasukan kejut teknologi tinggi. Perlu diperhatikan bahwa armor ini juga memerlukan komponen canggih.</PoweredArmor.description>
   <PoweredArmor.label>powered armor</PoweredArmor.label>
   <ChargedShot.description>Buat senjata yang menembakan munisi berkunci pulsa untuk kerusakan tambahan. Perhatikan bahwa ini juga membutuhkan komponen canggih.</ChargedShot.description>
   <ChargedShot.label>munisi berkunci pulsa</ChargedShot.label>
@@ -54,7 +54,7 @@
   <HospitalBed.label>ranjang rumah sakit</HospitalBed.label>
   <DeepDrilling.description>Borin dalam untuk mengekstraksi sumber daya dari bawah tanah. Anda perlu pemindai tanah yang menembus.</DeepDrilling.description>
   <DeepDrilling.label>boring dalam</DeepDrilling.label>
-  <GroundPenetratingScanner.description>Build ground-penetrating scanners that can detect drillable resources under the surface. Requires advanced components to construct.</GroundPenetratingScanner.description>
+  <GroundPenetratingScanner.description>Bangun pemindai penembus tanah yang dapat mendeteksi sumber daya yang dapat dibor di bawah permukaan. Memerlukan satu komponen canggih untuk dibangun.</GroundPenetratingScanner.description>
   <GroundPenetratingScanner.label>pemindai tanah yang menembus</GroundPenetratingScanner.label>
   <TransportPod.description>Buat kapsul transportasi yang dapat diluncurkan yang dapat Anda gunakan untuk mengirim orang dan barang ke jarak jauh.</TransportPod.description>
   <TransportPod.label>kapsul transportasi</TransportPod.label>
@@ -125,7 +125,7 @@
   <CarpetMaking.label>carpet making</CarpetMaking.label>
   <CarpetMaking.description>Tenun karpet indah dari kain.</CarpetMaking.description>
   <Cocoa.label>kakao</Cocoa.label>
-  <Cocoa.description>Sow cocoa trees to create your own delicious chocolate. Eating chocolate fulfills the need for recreation, and it's valuable on the market too.</Cocoa.description>
+  <Cocoa.description>Tanam pohon kakao untuk membuat cokelat lezat buatan Anda sendiri. Makan cokelat memenuhi kebutuhan rekreasi dan cokelat juga merupakan barang dagang yang berharga.</Cocoa.description>
   <ComplexClothing.label>pakaian rumit</ComplexClothing.label>
   <ComplexClothing.description>Jahit pakaian rumit seperti celana, duster, dan topi koboi.</ComplexClothing.description>
   <ComplexFurniture.label>perabot rumit</ComplexFurniture.label>

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <AIPersonaCore.description>A hyper-advanced computer core that houses a peak-human-equivalent AI persona. In its isolated state, the core is dormant. Installed in a proper support structure, however, it can become a mind of great power.</AIPersonaCore.description>
-  <AIPersonaCore.label>AI persona core</AIPersonaCore.label>
+  <AIPersonaCore.description>Inti komputer yang sangat canggih yang menampung persona mesin setara manusia puncak. Dalam keadaan terisolasi, inti ini tidak aktif. Namun, jika dipasang pada struktur pendukung yang tepat, inti ini dapat menjadi pikiran dengan kekuatan besar.</AIPersonaCore.description>
+  <AIPersonaCore.label>inti persona</AIPersonaCore.label>
   <ActiveDropPod.label>kapsul jatuh</ActiveDropPod.label>
   <ActiveDropPodMechanoid.label>kapsul jatuh</ActiveDropPodMechanoid.label>
   <Agarilux.description>Jamur ungu raksasa. Ukurannya dan tonjolan yang bercahaya membuat jamur ini indah dipandang. Jamur ini mati jika terkena cahaya.</Agarilux.description>
@@ -151,7 +151,7 @@
   <Apparel_Parka.label>parka</Apparel_Parka.label>
   <Apparel_PlateArmor.description>Lempeng zirah padat yang saling menutupi dan melindungi seluruh tubuh dari leher hingga kaki.</Apparel_PlateArmor.description>
   <Apparel_PlateArmor.label>zirah lempeng</Apparel_PlateArmor.label>
-  <Apparel_PowerArmor.description>A suit of light powered armor. Layered plasteel-weave plates are very effective at stopping attacks, with few vulnerable joint sections. Neuro-memetic assistors allow a human to wear the armor and still move easily.\n\nArmor like this is often used by imperial janissaries and rapid-incursion space marines.</Apparel_PowerArmor.description>
+  <Apparel_PowerArmor.description>Setelan armor bertenaga. Pelat anyaman plasteel berlapis sangat efektif menghentikan serangan, dengan sedikit bagian sambungan yang rentan. Alat bantu neuro-memetik memungkinkan manusia memakai armor dan tetap bergerak dengan mudah.\n\nArmor seperti ini sering digunakan oleh marinir antariksa penyerbu cepat.</Apparel_PowerArmor.description>
   <Apparel_PowerArmor.label>zirah marinir</Apparel_PowerArmor.label>
   <Apparel_PsychicInsanityLance.description>Pemancar psikis dengan penggunaan terbatas. Alat ini membanjiri pikiran sasaran dengan distorsi persepsi yang mengerikan hingga membuatnya mengamuk. Ada risiko kerusakan otak. Jangkauannya jauh, tetapi membutuhkan garis pandang.</Apparel_PsychicInsanityLance.description>
   <Apparel_PsychicInsanityLance.label>tombak kegilaan psikis</Apparel_PsychicInsanityLance.label>
@@ -165,7 +165,7 @@
   <Apparel_Robe.label>jubah</Apparel_Robe.label>
   <Apparel_ShieldBelt.description>Perangkat penolak proyektil. Perangkat ini berusaha menghentikan proyektil atau serpihan yang datang, tetapi tidak melindungi dari serangan jarak dekat atau panas. Pemakainya tidak dapat menembak ke luar, dan perangkat langsung mati jika terkena EMP.</Apparel_ShieldBelt.description>
   <Apparel_ShieldBelt.label>sabuk perisai</Apparel_ShieldBelt.label>
-  <Apparel_SmokepopBelt.description>An automatic single-use defensive smokescreen. If the wearer is hit by a projectile, it will release a cloud of smoke, obscuring incoming shots and preventing turrets from locking on.</Apparel_SmokepopBelt.description>
+  <Apparel_SmokepopBelt.description>Layar asap defensif. Saat diaktifkan, alat ini akan melepaskan awan asap, menghalangi tembakan yang masuk dan mencegah turret mengunci sasaran.</Apparel_SmokepopBelt.description>
   <Apparel_SmokepopBelt.label>smokepop belt</Apparel_SmokepopBelt.label>
   <Apparel_SmokepopBelt.verbs.0.label>semburkan asap</Apparel_SmokepopBelt.verbs.0.label>
   <Apparel_TribalA.description>Pakaian seluruh tubuh yang dibuat dengan perkakas zaman batu. Meski terlihat primitif, pakaian ini efektif menahan panas tubuh pemakainya.</Apparel_TribalA.description>
@@ -209,7 +209,7 @@
   <Beer.tools.1.label>leher</Beer.tools.1.label>
   <BiofuelRefinery.description>Memurnikan bahan biologis seperti kayu atau bagian tanaman menjadi bahan bakar kimia.</BiofuelRefinery.description>
   <BiofuelRefinery.label>kilang bahan bakar hayati</BiofuelRefinery.label>
-  <BionicEye.description>An advanced artifical eye. With its biogel nerve-link, internal signal pre-processor, and wide-spectrum sensors, it is better than a biological eye in almost every way. A lattice-dust healing system allows it to recover from damage.</BionicEye.description>
+  <BionicEye.description>Mata buatan canggih. Dengan tautan saraf biogel, praprosesor sinyal internal, dan sensor spektrum lebar, mata ini lebih baik daripada mata biologis dalam hampir segala hal. Sistem penyembuhan debu kisi memungkinkan mata ini pulih dari kerusakan.</BionicEye.description>
   <BionicEye.label>bionic mata</BionicEye.label>
   <Bison.description>Mamalia besar pemakan tumbuhan yang hidup di alam liar sabana. Bison jinak cukup tenang, tetapi saat mengamuk mereka cepat dan berbahaya.</Bison.description>
   <Bison.label>bison</Bison.label>
@@ -275,7 +275,7 @@
   <ButcherSpot.label>area penyembelihan</ButcherSpot.label>
   <Campfire.description>Memasak makanan dan menghasilkan panas, tetapi akan padam setelah beberapa hari. Seperti semua sumber panas, api unggun harus ditempatkan di dalam ruangan tertutup agar dapat menghangatkannya. Dapat diisi bahan bakar.</Campfire.description>
   <Campfire.label>api unggun</Campfire.label>
-  <CaravanPackingSpot.description>Designates a spot for forming caravans. Put this near your stockpiles to speed up the caravan loading process.</CaravanPackingSpot.description>
+  <CaravanPackingSpot.description>Menandai tempat untuk mengikatkan hewan dan membentuk kafilah. Para kolonis akan mengikatkan hewan di sini saat memuat kafilah. Anda juga dapat menggunakan tempat ini saat jauh dari rumah untuk mencegah hewan berkeliaran.</CaravanPackingSpot.description>
   <CaravanPackingSpot.label>caravan packing spot</CaravanPackingSpot.label>
   <Caribou.description>Anggota keluarga rusa yang besar dan beradaptasi dengan baik untuk hidup di iklim dingin. Karibu dapat diperah, tetapi tidak mau membawa barang.</Caribou.description>
   <Caribou.label>karibu</Caribou.label>
@@ -380,7 +380,7 @@
   <DoubleSleepingSpot.label>lokasi tidur berdua</DoubleSleepingSpot.label>
   <Dresser.description>Lemari laci. Memberikan sedikit bonus kenyamanan pada semua ranjang di dekatnya. Menempatkan lebih dari satu lemari laci di dekat ranjang yang sama tidak memberi efek tambahan.</Dresser.description>
   <Dresser.label>lemari laci</Dresser.label>
-  <Dromedary.description>A large land mammal adapted to arid environments. Domesticated since ancient times, its wool and leather are both exceptionally good at insulating against the desert heat, and its milk is quite nourishing. It can be used as a pack animal, but its bouncing gait makes it too uncomfortable to ride for any distance.\n\nBy storing water in its large humps and reclaiming moisture from its breath as it exhales, it can go weeks without drinking.</Dromedary.description>
+  <Dromedary.description>Mamalia darat besar yang beradaptasi dengan lingkungan kering. Dijinakkan sejak zaman kuno, kulitnya sangat baik untuk mengisolasi dari panas gurun, dan susunya cukup bergizi. Hewan ini dapat digunakan sebagai hewan beban dan tunggangan, tetapi langkahnya yang memantul membuatnya lebih lambat ditunggangi daripada kuda.\n\nDengan menyimpan air di punuknya yang besar dan mengambil kembali kelembapan dari napasnya saat mengembuskan napas, hewan ini dapat bertahan berminggu-minggu tanpa minum.\n\nSaat berada dalam kafilah, orang dapat menunggangi dromedary untuk meningkatkan kecepatan kafilah.</Dromedary.description>
   <Dromedary.label>unta dromedari</Dromedary.label>
   <Dromedary.tools.0.label>kuku kiri</Dromedary.tools.0.label>
   <Dromedary.tools.0.labelNoLocation>kuku</Dromedary.tools.0.labelNoLocation>
@@ -404,7 +404,7 @@
   <ElectricStove.label>kompor listrik</ElectricStove.label>
   <ElectricTailoringBench.description>Meja kerja dengan mesin jahit untuk membuat pakaian dengan cepat. Dapat digunakan tanpa listrik dengan kecepatan 50% dari biasanya.</ElectricTailoringBench.description>
   <ElectricTailoringBench.label>meja jahit listrik</ElectricTailoringBench.label>
-  <Elephant.description>The largest unmodified land animal. Elephants has a long trunk they use to manipulate objects, and sharp tusks they use to gore attackers. A dead elephant's valuable tusks can be recovered by butchering it.\n\nIntelligent creatures with complex social relationships, elephants can be used as pack animals or trained to carry out the most complex of tasks. They live a long time, and are known to remember events and relationships from many decades before.</Elephant.description>
+  <Elephant.description>Hewan darat terbesar yang tidak dimodifikasi. Gajah memiliki belalai panjang yang digunakan untuk memanipulasi benda, dan gading tajam yang digunakan untuk menyeruduk penyerang. Gading berharga dari gajah yang mati dapat diperoleh kembali dengan menyembelihnya.\n\nMakhluk cerdas dengan hubungan sosial yang kompleks, gajah dapat digunakan sebagai hewan beban atau dilatih untuk melakukan tugas yang paling kompleks. Mereka hidup lama, dan dikenal mampu mengingat kejadian dan hubungan dari beberapa dekade sebelumnya.</Elephant.description>
   <Elephant.label>gajah</Elephant.label>
   <Elephant.tools.0.label>gading</Elephant.tools.0.label>
   <Elephant.tools.1.label>kaki kiri</Elephant.tools.1.label>
@@ -467,7 +467,7 @@
   <Goat.tools.1.label>kepala</Goat.tools.1.label>
   <Grave.description>Tempat peristirahatan terakhir yang layak. Kolonis akan mengunjungi makam yang berisi jenazah untuk memperoleh kesenangan dari meditasi.</Grave.description>
   <Grave.label>makam</Grave.label>
-  <GroundPenetratingScanner.description>A downward-facing penetrating radar, combined with sonar and magnetic imagers, allows you to detect (but not identify) minerals buried deep under the surface. Requires a huge amount of electricity.</GroundPenetratingScanner.description>
+  <GroundPenetratingScanner.description>Unit sensor yang digunakan oleh peneliti untuk mencari sumber daya yang terkubur. Peluang menemukan sumber daya bergantung pada kemampuan riset operator. Alat ini mengonsumsi banyak listrik. Jika Anda menemukan sumber daya yang terkubur, Anda perlu menggunakan bor dalam untuk mengekstraknya. Alat ini tidak berfungsi di bawah atap.</GroundPenetratingScanner.description>
   <GroundPenetratingScanner.label>pemindai penembus tanah</GroundPenetratingScanner.label>
   <GuineaPig.description>Bukan babi maupun hewan asal Guinea, hewan pengerat kecil ini dipelihara sebagai hewan peliharaan sekaligus santapan lezat.</GuineaPig.description>
   <GuineaPig.label>marmot guinea</GuineaPig.label>
@@ -522,7 +522,7 @@
   <Gun_IncendiaryLauncher.label>peluncur pembakar</Gun_IncendiaryLauncher.label>
   <Gun_IncendiaryLauncher.tools.0.label>popor</Gun_IncendiaryLauncher.tools.0.label>
   <Gun_IncendiaryLauncher.tools.1.label>laras</Gun_IncendiaryLauncher.tools.1.label>
-  <Gun_InfernoCannon.description>An incendiary-shot mini-artillery device. It fires a large incendiary warhead.</Gun_InfernoCannon.description>
+  <Gun_InfernoCannon.description>Perangkat artileri mini penembak pembakar. Alat ini menembakkan hulu ledak pembakar berukuran besar.</Gun_InfernoCannon.description>
   <Gun_InfernoCannon.label>inferno cannon</Gun_InfernoCannon.label>
   <Gun_InfernoCannon.tools.0.label>barrel</Gun_InfernoCannon.tools.0.label>
   <Gun_InfernoCannonTurret.description>Perangkat artileri mini dengan tembakan pembakar. Menembakkan hulu ledak pembakar berukuran besar.</Gun_InfernoCannonTurret.description>
@@ -567,7 +567,7 @@
   <Gun_ThumpCannon.description>Peluncur peledak pendobrak yang digunakan mekanoid. Senjata ini menembakkan bom kejut yang sangat efektif terhadap tembok dan bangunan, tetapi menimbulkan jauh lebih sedikit kerusakan pada sasaran kecil.</Gun_ThumpCannon.description>
   <Gun_ThumpCannon.label>meriam kejut</Gun_ThumpCannon.label>
   <Gun_ThumpCannon.tools.0.label>laras</Gun_ThumpCannon.tools.0.label>
-  <Gun_TripleRocket.description>A single-use rocket launcher that fires a cluster of three large-bore explosive rockets. Good against smalll groups of tough targets.\n\nBecause of its unwieldiness, single-use limitation, and the massive destruction it causes, it's said that one must be slightly crazy to use this weapon.</Gun_TripleRocket.description>
+  <Gun_TripleRocket.description>Peluncur roket sekali pakai yang menembakkan tiga roket peledak berkaliber besar. Cocok melawan kelompok kecil target yang tangguh.\n\nKarena sulit ditangani, hanya sekali pakai, dan kehancuran besar yang ditimbulkannya, dikatakan seseorang harus sedikit gila untuk menggunakan senjata ini.</Gun_TripleRocket.description>
   <Gun_TripleRocket.label>peluncur roket tiga laras</Gun_TripleRocket.label>
   <Gun_TripleRocket.tools.0.label>laras</Gun_TripleRocket.tools.0.label>
   <Gun_TurretFoam.description>Penyemprot busa pemadam bertekanan tinggi yang biasanya dipasang pada turret.</Gun_TurretFoam.description>
@@ -628,7 +628,7 @@
   <LabradorRetriever.tools.3.label>kepala</LabradorRetriever.tools.3.label>
   <Leather_Plain.description>Kulit disamak, dikeringkan, dikikis. Bahan tradisional yang baik untuk membuat pakaian dan tas.</Leather_Plain.description>
   <Leather_Plain.label>kulit polos</Leather_Plain.label>
-  <LongRangeMineralScanner.description>Can be used by researchers to detect a specific type of mineral across the planet. The time it takes to find the resource is somewhat random, and depends on researcher skill.</LongRangeMineralScanner.description>
+  <LongRangeMineralScanner.description>Unit sensor lateral yang digunakan oleh peneliti untuk mendeteksi jenis mineral tertentu di seluruh planet. Peluang menemukan sumber daya bergantung pada kemampuan riset operator. Sensor ini dapat diatur untuk menargetkan jenis sumber daya tertentu. Sensor ini mengonsumsi banyak listrik. Jika Anda menemukan sumber daya, Anda perlu bepergian untuk mengumpulkannya.</LongRangeMineralScanner.description>
   <LongRangeMineralScanner.label>pemindai mineral jarak jauh</LongRangeMineralScanner.label>
   <Luciferium.description>Racikan mekanit yang sangat meningkatkan fungsi tubuh. Seiring waktu, racikan ini bahkan dapat menyembuhkan luka lama yang telah berparut atau kerusakan otak, tetapi tidak dapat menumbuhkan kembali anggota tubuh yang hilang. Sayangnya, tanpa efek penstabil dari dosis rutin setiap lima atau enam hari, mekanit akan kehilangan kohesi, menyebabkan amukan liar tanpa henti dan akhirnya kematian.\n\nSetelah dosis pertama, mekanit tidak akan pernah bisa dikeluarkan lagi.\n\nDi dunia urban, luciferium disebut 'Tawaran Iblis'. Banyak orang terpaksa membunuh teman mereka saat tak lagi menemukan pil merah menggoda ini.</Luciferium.description>
   <Luciferium.ingestible.ingestCommandString>Take {0}</Luciferium.ingestible.ingestCommandString>
@@ -649,7 +649,7 @@
   <MechSerumHealer.description>Dosis super mekanit sekali pakai yang dirancang untuk menyembuhkan gangguan kesehatan. Mekanit akan menargetkan dan menyembuhkan satu gangguan kesehatan terparah yang sedang dialami seseorang. Serum ini juga dapat menyembuhkan gangguan yang biasanya tidak bisa disembuhkan. Mekanit bahkan dapat mengubah dirinya menjadi materi organik untuk membentuk anggota tubuh atau organ baru sesuai kebutuhan.</MechSerumHealer.description>
   <MechSerumHealer.label>serum mekanit penyembuh</MechSerumHealer.label>
   <MechSerumResurrector.comps.1.useLabel>Use resurrector mech serum</MechSerumResurrector.comps.1.useLabel>
-  <MechSerumResurrector.description>A one-use super-dose of mechanites tuned to resurrect the dead. Administered to a corpse, mechanites repair broken-down tissues and kickstart the body back to life. Unfortunately, the resurrected sometimes come back with brain damage, blindness, or progressive psychosis. Outcomes are better when the mechanites are administered to a fresher body. If a body is preserved, it can even be resurrected long after death.</MechSerumResurrector.description>
+  <MechSerumResurrector.description>Superdosis sekali pakai berisi mekanit yang diatur untuk menghidupkan kembali orang mati. Ketika diberikan kepada mayat, mekanit memperbaiki jaringan yang rusak dan menghidupkan kembali tubuh. Sayangnya, orang yang dibangkitkan terkadang kembali dengan kerusakan otak, kebutaan, atau psikosis progresif. Hasilnya lebih baik ketika mekanit diberikan kepada tubuh yang lebih segar. Jika tubuh diawetkan, tubuh bahkan dapat dibangkitkan lama setelah kematian.\n\nOrang yang dibangkitkan juga mengalami amnesia retrograd terbatas, melupakan beberapa ingatan terbaru dan interaksi sosial.</MechSerumResurrector.description>
   <MechSerumResurrector.label>serum mekanit penghidup kembali</MechSerumResurrector.label>
   <Mech_CentipedeBlaster.description>Mekanik tempur berat yang meluncur dengan puluhan kaki kecil. Karapas dan daya tembaknya yang tebal membuat mereka sangat efektif melawan pemain bertahan statis yang berkumpul. Mereka agak rentan terhadap taktik tabrak lari ponsel.</Mech_CentipedeBlaster.description>
   <Mech_CentipedeBlaster.label>kelabang blaster</Mech_CentipedeBlaster.label>
@@ -664,11 +664,11 @@
   <MedicineIndustrial.label>obat</MedicineIndustrial.label>
   <MedicineUltratech.description>Paket perlengkapan medis berteknologi ultra-canggih, mungkin dibuat di dunia gemerlap yang jauh. Isinya obat polimorfik canggih, nanit pembantu diagnosis dan penyembuhan, perangkat pencitra mini, serta berbagai alat serbaguna.</MedicineUltratech.description>
   <MedicineUltratech.label>obat dunia gemerlap</MedicineUltratech.label>
-  <Megascarab.description>A large, genetically-engineered beetle. Once the worker caste of an artifical ecosystem of insectoids designed to fight mechanoid invasions, it is now often seen without its deadlier insectoid cousins. Still, its size and hard shell make it dangerous when it attacks. A eusocial creature, it cannot reproduce individually.</Megascarab.description>
+  <Megascarab.description>Kumbang besar hasil rekayasa genetika. Dahulu merupakan kasta pekerja dalam ekosistem buatan berisi insektoid yang dirancang untuk melawan invasi mekanoid, kini makhluk ini sering terlihat tanpa kerabat insektoidnya yang lebih mematikan. Walaupun begitu, ukuran dan cangkang kerasnya membuatnya berbahaya saat menyerang. Sebagai makhluk eusosial, ia tidak dapat bereproduksi secara individu.</Megascarab.description>
   <Megascarab.label>megascarab</Megascarab.label>
   <Megascarab.tools.0.label>mandibles</Megascarab.tools.0.label>
   <Megascarab.tools.1.label>kepala</Megascarab.tools.1.label>
-  <Megaspider.description>Not actually a spider, the megaspider is a genetically-engineered giant insectoid the size of a bear. Designed for heavy work and combat, its thick chitinous armor makes it hard to kill, while its long ripper-blades make it deadly at close quarters. It is, however, quite slow in open terrain.</Megaspider.description>
+  <Megaspider.description>Sebenarnya bukan laba-laba, megaspider adalah insektoid raksasa hasil rekayasa genetika seukuran beruang kecil. Dirancang untuk pekerjaan berat dan pertempuran, armor kitinnya yang tebal membuatnya sulit dibunuh, sementara bilah perobeknya yang panjang membuatnya mematikan dalam pertempuran jarak dekat. Namun, ia cukup lambat di medan terbuka.</Megaspider.description>
   <Megaspider.label>megaspider</Megaspider.label>
   <Megaspider.race.meatLabel>serangga meat</Megaspider.race.meatLabel>
   <Megaspider.tools.0.label>cakar kepala</Megaspider.tools.0.label>
@@ -769,7 +769,7 @@
   <Penoxycyline.ingestible.ingestCommandString>Take {0}</Penoxycyline.ingestible.ingestCommandString>
   <Penoxycyline.ingestible.ingestReportString>Taking {0}.</Penoxycyline.ingestible.ingestReportString>
   <Penoxycyline.label>penoksisiklin</Penoxycyline.label>
-  <Pig.description>The pig was one of the first animals domesticated by humans. It is commonly raised for meat, and is easy to feed because of its omnivorous diet. Though pigs are self-serving by disposition, they can be trained in complex tasks.</Pig.description>
+  <Pig.description>Babi adalah salah satu hewan pertama yang didomestikasi manusia. Babi adalah sumber daging yang efisien, dan mudah diberi makan karena mereka memakan hampir semua hal.</Pig.description>
   <Pig.label>babi</Pig.label>
   <Pig.race.meatLabel>pork</Pig.race.meatLabel>
   <Pig.tools.1.label>kepala</Pig.tools.1.label>
@@ -790,7 +790,7 @@
   <Plant_Brambles.label>semak berduri</Plant_Brambles.label>
   <Plant_Bush.description>Semak pendek. Biasanya tidak berbicara.</Plant_Bush.description>
   <Plant_Bush.label>semak</Plant_Bush.label>
-  <Plant_Chokevine.description>Tangled masses of cord-like, spiky vines which coil in great masses along the ground. Chokevine greatky slows down anyone who moves over it. Multiple tribes have independently generated stories of chokevine strangling children to death in the night, as a way to scare kids into coming home before dark.</Plant_Chokevine.description>
+  <Plant_Chokevine.description>Gumpalan kusut sulur berduri mirip tali yang melingkar dalam jumlah besar di sepanjang tanah. Chokevine sangat memperlambat siapa pun yang bergerak melewatinya. Berbagai suku secara independen telah menciptakan cerita tentang chokevine yang mencekik anak-anak sampai mati pada malam hari, sebagai cara menakuti anak-anak agar pulang ke rumah sebelum gelap.</Plant_Chokevine.description>
   <Plant_Chokevine.label>tanaman pencekik</Plant_Chokevine.label>
   <Plant_Dandelion.description>Bunga kuning kecil yang tumbuh dalam kelompok besar. Meskipun sering dianggap sebagai gulma, bunga dandelion yang sedang mekar cukup indah.</Plant_Dandelion.description>
   <Plant_Dandelion.label>dandelion</Plant_Dandelion.label>
@@ -804,7 +804,7 @@
   <Plant_Moss.label>lumut</Plant_Moss.label>
   <Plant_PincushionCactus.description>Kaktus pendek yang dinamai demikian karena bentuknya menyerupai bantalan jarum.</Plant_PincushionCactus.description>
   <Plant_PincushionCactus.label>kaktus bantalan jarum</Plant_PincushionCactus.label>
-  <Plant_Rice.description>A short, fast-growing crop that yields small edible grains. Its great nutritional ouput and ease of cultivation has made it the economic core of many great civilizations. While rice grows quickly, it is sensitive to soil fertility and will not fare well in poor soil.</Plant_Rice.description>
+  <Plant_Rice.description>Tanaman pendek yang tumbuh cepat dan menghasilkan biji-bijian kecil yang dapat dimakan. Hasil gizinya yang besar dan kemudahan budidayanya telah menjadikannya inti ekonomi banyak peradaban besar. Meskipun padi tumbuh dengan cepat, tanaman ini sensitif terhadap kesuburan tanah dan tidak akan tumbuh dengan baik di tanah yang tidak subur.</Plant_Rice.description>
   <Plant_Rice.label>tanaman padi</Plant_Rice.label>
   <Plant_Rose.description>Mawar adalah bunga budidaya yang indah dan telah menjadi lambang cinta sejak zaman kuno di Bumi.</Plant_Rose.description>
   <Plant_Rose.label>mawar</Plant_Rose.label>
@@ -842,7 +842,7 @@
   <PsychicAmplifier.description>Perangkat konsumsi buatan arkoteknologi yang membentuk atau meningkatkan psylink dalam pikiran pengguna.\n\nPengguna menekan perangkat ke mata; perangkat lalu terhubung langsung ke otak dan menyusun ulang sebagian strukturnya. Setelah itu, perangkat hancur menjadi abu tak berharga.</PsychicAmplifier.description>
   <PsychicAmplifier.label>neuroformer psylink</PsychicAmplifier.label>
   <PsychicAnimalPulser.comps.1.useLabel>Activate</PsychicAnimalPulser.comps.1.useLabel>
-  <PsychicAnimalPulser.description>A one-use broad-wave psychic effector. The psychic pulse fills lower minds with terrifying imagery, driving all animals in the region into a manhunting rage.</PsychicAnimalPulser.description>
+  <PsychicAnimalPulser.description>Alat pemicu efek psikis gelombang luas sekali pakai. Pulsa psikis mengisi pikiran yang lebih rendah dengan gambaran menakutkan, mendorong semua hewan di wilayah itu menjadi marah memburu manusia. Hewan yang saat ini berada di bawah kendali Anda tidak akan terpengaruh.</PsychicAnimalPulser.description>
   <PsychicAnimalPulser.label>pemancar amuk hewan psikis</PsychicAnimalPulser.label>
   <PsychicDronerShipPart.description>Sebuah kapal kuno bagian, robek dari kerajinan yang tidak diketahui asalnya. Mungkin ribuan tahun lamanya.\n\nYang ini berisi perangkat gangguan psikis. Menggunakan arkoteknologi yang tidak dapat dipahami, ia menghasilkan sinyal psikis yang membuat manusia dan hewan menjadi gila dalam radius luas di sekelilingnya.</PsychicDronerShipPart.description>
   <PsychicDronerShipPart.label>bagian kapal (drone psikis)</PsychicDronerShipPart.label>
@@ -947,13 +947,13 @@
   <SunLamp.comps.3.offMessage>Off for plant resting period</SunLamp.comps.3.offMessage>
   <SunLamp.description>Lampu industri yang menerangi area dengan cukup terang untuk menanam tanaman, tetapi mengonsumsi sangat banyak listrik. Otomatis mati pada malam hari.</SunLamp.description>
   <SunLamp.label>lampu matahari</SunLamp.label>
-  <Table1x2c.description>People eat off tables when chairs are placed facing them.</Table1x2c.description>
+  <Table1x2c.description>Orang makan di meja ketika kursi ditempatkan menghadap meja.</Table1x2c.description>
   <Table1x2c.label>meja (1x2)</Table1x2c.label>
-  <Table2x2c.description>People eat off tables when chairs are placed facing them.</Table2x2c.description>
+  <Table2x2c.description>Orang makan di meja ketika kursi ditempatkan menghadap meja.</Table2x2c.description>
   <Table2x2c.label>meja (2x2)</Table2x2c.label>
-  <Table2x4c.description>People eat off tables when chairs are placed facing them.</Table2x4c.description>
+  <Table2x4c.description>Orang makan di meja ketika kursi ditempatkan menghadap meja.</Table2x4c.description>
   <Table2x4c.label>meja (2x4)</Table2x4c.label>
-  <Table3x3c.description>People eat off tables when chairs are placed facing them.</Table3x3c.description>
+  <Table3x3c.description>Orang makan di meja ketika kursi ditempatkan menghadap meja.</Table3x3c.description>
   <Table3x3c.label>meja (3x3)</Table3x3c.label>
   <TableButcher.description>A heavy table for butchering dead creatures into pieces of raw meat.</TableButcher.description>
   <TableButcher.label>meja penyembelihan</TableButcher.label>
@@ -1038,19 +1038,19 @@
   <Turret_Sniper.comps.6.fuelGizmoLabel>Proyektil uranium</Turret_Sniper.comps.6.fuelGizmoLabel>
   <Turret_Sniper.comps.6.fuelLabel>Jumlah tembakan sebelum diisi ulang</Turret_Sniper.comps.6.fuelLabel>
   <Turret_Sniper.comps.6.outOfFuelMessage>Tidak ada proyektil</Turret_Sniper.comps.6.outOfFuelMessage>
-  <Turret_Sniper.description>A long-ranged armor-piercing turret. Its ultra-dense uranium shells can punch through heavy armor at long ranges, but it requires new uranium slugs to be loaded after use. It's more accurate at longer ranges, and can't fire at all close up. May explode when damaged.</Turret_Sniper.description>
+  <Turret_Sniper.description>Turret penembus armor. Proyektil uranium ultra-padanya dapat menembus armor berat, tetapi turret ini memerlukan proyektil uranium baru untuk dimuat setelah digunakan. Turret ini lebih akurat pada jarak yang lebih jauh, dan tidak dapat menembak sama sekali dari jarak dekat. Dapat meledak saat rusak.</Turret_Sniper.description>
   <Turret_Sniper.label>turret proyektil uranium</Turret_Sniper.label>
   <UnfinishedMusicalInstrument.description>Alat musik yang belum selesai dibuat.</UnfinishedMusicalInstrument.description>
   <UnfinishedMusicalInstrument.label>alat musik belum selesai</UnfinishedMusicalInstrument.label>
   <Urn.description>Wadah hias bergaya kuno.</Urn.description>
   <Urn.label>guci</Urn.label>
-  <VanometricPowerCell.description>Generates free energy, forever, without using fuel. This technology is developed by archotech AIs, and is beyond even most glitterworld societies. While nobody knows exactly how it works, scholars believe it somehow extracts energy directly from fluctuations in the quantum foam.</VanometricPowerCell.description>
+  <VanometricPowerCell.description>Menghasilkan energi gratis, selamanya, tanpa menggunakan bahan bakar. Teknologi ini dikembangkan oleh archotech, dan berada di luar kemampuan bahkan sebagian besar masyarakat glitterworld. Meskipun tidak ada yang tahu persis cara kerjanya, para ilmuwan percaya energi diekstrak secara langsung dari fluktuasi busa kuantum.</VanometricPowerCell.description>
   <VanometricPowerCell.label>sel daya vanometrik</VanometricPowerCell.label>
   <Vent.description>Ventilasi untuk menyamakan suhu antara dua ruangan tanpa memungkinkan orang berjalan di antaranya.</Vent.description>
   <Vent.label>ventilasi</Vent.label>
   <VitalsMonitor.description>Meningkatkan mutu perawatan medis, peluang keberhasilan operasi, dan kecepatan peningkatan imunitas jika diletakkan tepat di samping ranjang rumah sakit. Hanya berfungsi untuk ranjang rumah sakit; ranjang biasa tidak mendapat manfaat. Menempelkan lebih dari satu monitor tanda vital pada ranjang yang sama tidak memberi efek tambahan.</VitalsMonitor.description>
   <VitalsMonitor.label>monitor tanda vital</VitalsMonitor.label>
-  <WakeUp.description>A synthetic stimulant. Wake-up fills the user's need for rest, and allows users to work for extended periods without getting tired. However, repeated use will produce an addiction which reduces mental performance and can even generate psychotic breaks.\n\nIn the most competitive universities and companies of many worlds, high-flying achievers are known for occasionally breaking down into psychosis due to wake-up addiction.</WakeUp.description>
+  <WakeUp.description>Stimulan sintetis. Wake-up memenuhi kebutuhan istirahat penggunanya, memungkinkan mereka bekerja dalam waktu lama tanpa merasa lelah. Namun, mengonsumsi wake-up berisiko menimbulkan kecanduan.\n\nDi universitas dan perusahaan paling kompetitif di banyak dunia, orang yang berprestasi tinggi terkadang disebut 'wake-ups' karena berhubungan dengan obat ini.</WakeUp.description>
   <WakeUp.ingestible.ingestCommandString>Take {0}</WakeUp.ingestible.ingestCommandString>
   <WakeUp.ingestible.ingestReportString>Taking {0}.</WakeUp.ingestible.ingestReportString>
   <WakeUp.label>wake-up</WakeUp.label>
@@ -1094,7 +1094,7 @@
   <Yak.tools.2.labelNoLocation>kuku</Yak.tools.2.labelNoLocation>
   <Yak.tools.3.label>kuku kanan</Yak.tools.3.label>
   <Yak.tools.3.labelNoLocation>kuku</Yak.tools.3.labelNoLocation>
-  <YorkshireTerrier.description>A small, even-tempered dog. Originally bred to hunt rats, it later became a show and companionship animal. Some consider it useless, but the mood boost it gives by nuzzling can outweight the cost of feeding it.</YorkshireTerrier.description>
+  <YorkshireTerrier.description>Anjing kecil yang berwatak tenang. Awalnya dibiakkan untuk berburu tikus, anjing ini kemudian menjadi hewan pertunjukan dan teman. Beberapa orang menganggapnya tidak berguna, tetapi peningkatan suasana hati yang diberikannya dengan menyenggolkan moncongnya dapat melebihi biaya memberinya makan.</YorkshireTerrier.description>
   <YorkshireTerrier.label>yorkshire terrier</YorkshireTerrier.label>
   <YorkshireTerrier.tools.0.label>cakar kiri</YorkshireTerrier.tools.0.label>
   <YorkshireTerrier.tools.0.labelNoLocation>cakar</YorkshireTerrier.tools.0.labelNoLocation>
@@ -1184,19 +1184,19 @@
   <Sandbags.label>kantong pasir</Sandbags.label>
   <Barricade.description>Barikade setinggi pinggulan untuk digunakan sebagai penutup dari tembakan masuk. Barikade jelek, tetapi menyediakan perlindungan.</Barricade.description>
   <Barricade.label>barikade</Barricade.label>
-  <TrapSpike.description>Five spikes under tension, connected to a touch-activated trigger. When the victim disturbs the trigger, the spikes spring forthm and strike the victim. Since it is hidden in the surrounding terrain, it cannot be placed adjacent to other traps. Animals can sense these when calm.</TrapSpike.description>
+  <TrapSpike.description>Lima duri tajam yang berada di bawah tegangan, terhubung ke pemicu yang diaktifkan sentuhan. Ketika korban mengganggu pemicu, duri-duri itu meloncat keluar dan menyerang korban. Karena tersembunyi di medan di sekitarnya, jebakan ini tidak dapat ditempatkan bersebelahan dengan jebakan lain. Hewan dapat mendeteksi jebakan ini saat tenang.</TrapSpike.description>
   <TrapSpike.label>perangkap duri</TrapSpike.label>
-  <TrapIED_HighExplosive.description>A pair of high-explosive shells connected to a touch-activated trigger. Since it is hidden in the surrounding terrain, it cannot be placed adjacent to other traps. Animals can sense these when calm.</TrapIED_HighExplosive.description>
+  <TrapIED_HighExplosive.description>Sepasang proyektil berdaya ledak tinggi yang terhubung ke pemicu yang meledak saat disentuh atau terkena hantaman peluru. Karena tersembunyi di medan di sekitarnya, alat ini tidak dapat ditempatkan bersebelahan dengan jebakan lain. Hewan dapat mendeteksi jebakan ini saat tenang.</TrapIED_HighExplosive.description>
   <TrapIED_HighExplosive.label>perangkap IED</TrapIED_HighExplosive.label>
-  <TrapIED_Incendiary.description>A pair of incendiary shells connected to a touch-activated trigger. Since it is hidden in the surrounding terrain, it cannot be placed adjacent to other traps. Animals can sense these when calm.</TrapIED_Incendiary.description>
+  <TrapIED_Incendiary.description>Sepasang proyektil pembakar yang terhubung ke pemicu yang meledak saat disentuh atau terkena hantaman peluru. Karena tersembunyi di medan di sekitarnya, alat ini tidak dapat ditempatkan bersebelahan dengan jebakan lain. Hewan dapat mendeteksi jebakan ini saat tenang.</TrapIED_Incendiary.description>
   <TrapIED_Incendiary.label>perangkap IED api</TrapIED_Incendiary.label>
-  <TrapIED_EMP.description>A pair of EMP shells connected to a touch-activated trigger. The explosion can paralyze mechanoids for a few seconds. Since it is hidden in the surrounding terrain, it cannot be placed adjacent to other traps. Animals can sense these when calm.</TrapIED_EMP.description>
+  <TrapIED_EMP.description>Sepasang proyektil EMP yang terhubung ke pemicu yang meledak saat disentuh atau terkena hantaman peluru. Ledakannya dapat melumpuhkan mekanoid selama beberapa detik. Karena tersembunyi di medan di sekitarnya, alat ini tidak dapat ditempatkan bersebelahan dengan jebakan lain. Hewan dapat mendeteksi jebakan ini saat tenang.</TrapIED_EMP.description>
   <TrapIED_EMP.label>perangkap IED EMP</TrapIED_EMP.label>
   <TrapIED_Smoke.description>Sepasang peluru asap yang terhubung ke pemicu yang meledak saat tersentuh atau terkena tembakan. Karena tersembunyi di medan sekitarnya, perangkap ini tidak dapat ditempatkan berdampingan dengan perangkap lain. Hewan dapat merasakannya saat sedang tenang.</TrapIED_Smoke.description>
   <TrapIED_Smoke.label>perangkap IED asap</TrapIED_Smoke.label>
-  <TrapIED_Firefoam.description>A pair of firefoam shells connected to a touch-activated trigger. Since it is hidden in the surrounding terrain, it cannot be placed adjacent to other traps. Animals can sense these when calm.</TrapIED_Firefoam.description>
+  <TrapIED_Firefoam.description>Sepasang proyektil firefoam yang terhubung ke pemicu yang meledak saat disentuh atau terkena hantaman peluru. Karena tersembunyi di medan di sekitarnya, alat ini tidak dapat ditempatkan bersebelahan dengan jebakan lain. Hewan dapat mendeteksi jebakan ini saat tenang.</TrapIED_Firefoam.description>
   <TrapIED_Firefoam.label>perangkap IED busa api</TrapIED_Firefoam.label>
-  <TrapIED_AntigrainWarhead.description>An antimatter-powered antigrain warhead connected to a touch-activated trigger. Since it is hidden in the surrounding terrain, it cannot be placed adjacent to other traps. Animals can sense these when calm.</TrapIED_AntigrainWarhead.description>
+  <TrapIED_AntigrainWarhead.description>Hulu ledak antigrain bertenaga antimateri yang terhubung ke pemicu yang meledak saat disentuh atau terkena hantaman peluru. Karena tersembunyi di medan di sekitarnya, alat ini tidak dapat ditempatkan bersebelahan dengan jebakan lain. Hewan dapat mendeteksi jebakan ini saat tenang.</TrapIED_AntigrainWarhead.description>
   <TrapIED_AntigrainWarhead.label>perangkap IED hulu ledak antigrain</TrapIED_AntigrainWarhead.label>
   <MeleeWeapon_Club.description>Tongkat yang dibentuk, berat di satu ujung, untuk memukul musuh sampai mati. Senjata ini begitu tua sehingga menjadi bagian dari biologi manusia. Para ahli biologi evolusi mengatakan bahwa salah satu alasan utama manusia dapat memutar pergelangan tangan ke kiri dan kanan (bukan hanya ke depan dan belakang seperti primata lain) adalah agar dapat mengayunkan gada dengan lebih baik.</MeleeWeapon_Club.description>
   <MeleeWeapon_Club.label>palu</MeleeWeapon_Club.label>
@@ -1319,7 +1319,7 @@
   <Plant_Psychoid.label>tanaman psychite</Plant_Psychoid.label>
   <Plant_TreeCocoa.description>Pohon tropis yang menghasilkan cokelat, dimodifikasi genetik untuk memaniskan produknya sendiri, dan bertahan.</Plant_TreeCocoa.description>
   <Plant_TreeCocoa.label>pohon cokelat</Plant_TreeCocoa.label>
-  <Alpaca.description>A medium-sized ungulate closely related to the llama, the alpaca is usually raised for its remarkably soft and insulating wool. Alpacas have also been used as pack animals since they hauled cargo on the rugged mountain trails of ancient South America</Alpaca.description>
+  <Alpaca.description>Hewan berkuku berukuran sedang yang berkerabat dekat dengan llama, alpaca biasanya dipelihara karena bulunya yang sangat lembut dan hangat. Alpaca juga telah digunakan sebagai hewan beban sejak mereka mengangkut kargo di jalur pegunungan yang terjal di Amerika Selatan kuno.</Alpaca.description>
   <Alpaca.tools.0.label>kaki kiri</Alpaca.tools.0.label>
   <Alpaca.tools.1.label>kaki kanan</Alpaca.tools.1.label>
   <Alpaca.tools.1.labelNoLocation>kuku</Alpaca.tools.1.labelNoLocation>
@@ -1335,7 +1335,7 @@
   <Capybara.tools.1.label>cakar kanan</Capybara.tools.1.label>
   <Capybara.tools.1.labelNoLocation>cakar</Capybara.tools.1.labelNoLocation>
   <Capybara.tools.3.label>kepala</Capybara.tools.3.label>
-  <GoJuice.description>A synthetic performance-enhancing drug developed for space marines during the early days of interplanetary warfare. Go-juice blocks pain, increases movement speed, and improves the user's melee and shooting abilities.\n\nMilitary chemists who created it were never able to remove its addictiveness. Some saw this as a downside; others saw it as a benefit.</GoJuice.description>
+  <GoJuice.description>Obat sintetis peningkat performa yang dikembangkan untuk marinir luar angkasa selama hari-hari awal perang antarplanet. Go-juice memblokir rasa sakit, meningkatkan kecepatan gerak, dan memperbaiki kemampuan jarak dekat dan menembak penggunanya.\n\nAhli kimia militer yang menciptakannya tidak pernah mampu menghilangkan sifat adiktifnya. Ada yang menganggapnya sebagai kekurangan; yang lain menganggapnya sebagai manfaat.</GoJuice.description>
   <GoJuice.ingestible.ingestCommandString>Suntik {0}</GoJuice.ingestible.ingestCommandString>
   <GoJuice.ingestible.ingestReportString>Menyuntik {0}.</GoJuice.ingestible.ingestReportString>
   <Yayo.description>Sediaan bubuk halus yang disempurnakan dari obat psychite. Ketika dihirup, menghasilkan kegembiraan yang cepat, secara dramatis mengurangi kebutuhan pengguna akan istirahat, dan menekan rasa sakit. Seperti semua bentuk psychite, ini membuat kecanduan, meskipun tidak sebagaimana flake yang lebih kasar.\n\nKarena biaya tinggi dan penampilan yang disempurnakan, banyak budaya mengaitkan yayo dengan kekayaan yang mengecewakan. Baik di ruang takhta atau dewan direksi, banyak skema kebijakan yang otak-ngeri telah dikembangkan selama pesta mabuk yayo.</Yayo.description>
@@ -1354,7 +1354,7 @@
   <Apparel_TribalHeaddress.label>toupet suku</Apparel_TribalHeaddress.label>
   <Apparel_Tuque.description>Topi lunak dan tebal. Sangat baik untuk tetap hangat di musim dingin.</Apparel_Tuque.description>
   <Apparel_Tuque.label>topi kupluk</Apparel_Tuque.label>
-  <Apparel_WarMask.description>An artistically terrifying war mask. Hides the wearer's face and makes them more confident.</Apparel_WarMask.description>
+  <Apparel_WarMask.description>Topeng perang yang menakutkan secara artistik. Topeng ini menyembunyikan wajah pemakainya dan membuatnya lebih percaya diri.</Apparel_WarMask.description>
   <Apparel_WarMask.label>topi perang</Apparel_WarMask.label>
   <Apparel_WarVeil.description>A war veil, made out of reinforced cloth torn to appear damaged in combat. Some believe this functions as a talisman of courage.</Apparel_WarVeil.description>
   <Apparel_WarVeil.label>war veil</Apparel_WarVeil.label>
@@ -1362,7 +1362,7 @@
   <Apparel_SimpleHelmet.label>helm sederhana</Apparel_SimpleHelmet.label>
   <Apparel_AdvancedHelmet.description>Helm pertarungan ringan dengan desain kompleks, dilapis dengan plasteel. Tidak efektif terhadap basi.</Apparel_AdvancedHelmet.description>
   <Apparel_AdvancedHelmet.label>advanced helmet</Apparel_AdvancedHelmet.label>
-  <Apparel_PowerArmorHelmet.description>A marine armor helmet, with a built-in status computer and layered plasteel-weave plates.\n\nArmor like this is often used by imperial janissaries and rapid-incursion space marines.</Apparel_PowerArmorHelmet.description>
+  <Apparel_PowerArmorHelmet.description>Helm armor marinir, dengan komputer status bawaan dan pelat anyaman plasteel berlapis.\n\nArmor seperti ini sering digunakan oleh marinir antariksa penyerbu cepat.</Apparel_PowerArmorHelmet.description>
   <Apparel_PowerArmorHelmet.label>helm marine</Apparel_PowerArmorHelmet.label>
   <Apparel_ArmorHelmetRecon.description>Helm bertenaga canggih dengan komputer status bawaan dan pelat plasteel-sulit pelindung.\n\nArmor ini ringan dan nyaman.</Apparel_ArmorHelmetRecon.description>
   <Apparel_ArmorHelmetRecon.label>helm recon</Apparel_ArmorHelmetRecon.label>
@@ -1493,11 +1493,11 @@
   <WoolBison.description>Wol bison yang tebal dan kasar. Sangat hangat.</WoolBison.description>
   <WoolBison.label>wol bison</WoolBison.label>
   <ArchotechEye.label>mata archotech</ArchotechEye.label>
-  <ArchotechEye.description>An artifical eye built by an archotech. It perceives every type of electromagnetic radiation, including radio waves, infrared, light, x-rays, and gamma rays. Its visual acuity is precise enough to read handwriting from twenty meters away. It can emit various wavelengths of radiation like a flashlight, and has an internal subpersona AI which helps highlight useful visual information. Externally, it looks like a natural human eye, except it can change color at will. Its internal workings are a mystery to all human minds.</ArchotechEye.description>
+  <ArchotechEye.description>Mata buatan yang dibuat oleh archotech. Mata ini dapat merasakan setiap jenis radiasi elektromagnetik, termasuk gelombang radio, inframerah, cahaya, sinar-x, dan sinar gamma. Ketajaman visualnya cukup presisi untuk membaca tulisan tangan dari jarak dua puluh meter. Mata ini dapat memancarkan berbagai panjang gelombang radiasi seperti senter, dan memiliki AI subpersona internal yang membantu menyoroti informasi visual yang berguna. Cara kerja internalnya merupakan misteri bagi pikiran manusia.</ArchotechEye.description>
   <ArchotechArm.label>lengan archotech</ArchotechArm.label>
-  <ArchotechArm.description>An artifical arm built by an archotech. It's strong enough to crush a thick hardwood branch in its hand, and precise enough to write a sonnet on a grain of rice. It looks and feels like natural flesh, but it's harder to damage than plasteel. Even if it is harmed, it repairs itself over time. Its internal workings are a mystery to all human minds.</ArchotechArm.description>
+  <ArchotechArm.description>Lengan buatan yang dibuat oleh archotech. Lengan ini cukup kuat untuk menghancurkan cabang kayu keras yang tebal dengan tangannya, dan cukup presisi untuk menulis soneta pada sebutir beras. Lengan ini tampak dan terasa seperti daging alami, tetapi lebih sulit dirusak daripada plasteel. Bahkan jika rusak, lengan ini memperbaiki dirinya sendiri seiring waktu. Cara kerja internalnya merupakan misteri bagi semua pikiran manusia.</ArchotechArm.description>
   <ArchotechLeg.label>kaki archotech</ArchotechLeg.label>
-  <ArchotechLeg.description>An artifical leg built by an archotech. It looks and feels like natural flesh, but a pair of these can move the user as fast as a decent car, and it's harder to damage than plasteel. Even if it is harmed, it repairs itself over time. Its internal workings are a mystery to all human minds.</ArchotechLeg.description>
+  <ArchotechLeg.description>Kaki buatan yang dibuat oleh archotech. Kaki ini tampak dan terasa seperti daging alami, tetapi sepasang kaki ini dapat menggerakkan penggunanya secepat mobil yang layak, dan lebih sulit dirusak daripada plasteel. Bahkan jika rusak, kaki ini memperbaiki dirinya sendiri seiring waktu. Cara kerja internalnya merupakan misteri bagi semua pikiran manusia.</ArchotechLeg.description>
   <BionicArm.label>lengan bionik</BionicArm.label>
   <BionicArm.description>Lengan buatan canggih. Servo mini yang senyap memberikan kekuatan besar, sementara sambungan saraf biogel memberikan kendali yang sangat halus. Sistem penyembuhan debu kisi memungkinkannya pulih dari kerusakan. Dalam hampir segala hal, ini lebih baik daripada lengan biologis.</BionicArm.description>
   <BionicEar.label>telinga bionik</BionicEar.label>
@@ -1523,7 +1523,7 @@
   <Painstopper.label>penahan nyeri</Painstopper.label>
   <Painstopper.description>Implan otak yang menghambat nosiseptor, atau sensasi nyeri. Meskipun memungkinkan penggunanya berbuat lebih banyak, ternyata rasa sakit memiliki tujuan. Saat Anda tidak merasakannya, Anda bisa terluka sangat parah dengan sangat mudah.</Painstopper.description>
   <PowerClaw.label>cakar daya</PowerClaw.label>
-  <PowerClaw.description>A combat-oriented hand replacement consisting of a mechanical hand with a vicious claw on each finger. It is vicious in combat, and its powerful mini-servos can crush a skull like a natural hand crushes an egg. The blades can be retracted, making it as useful as a biological hand for non-combat tasks.</PowerClaw.description>
+  <PowerClaw.description>Pengganti tangan yang berorientasi tempur, terdiri atas tangan mekanis dengan cakar kait pada setiap jari. Alat ini memotong dalam, dan cukup kuat untuk menghancurkan tengkorak seperti tangan menghancurkan telur. Cakar-cakarnya dapat ditarik masuk, membuatnya sama bergunanya seperti tangan alami untuk tugas non-tempur, namun kecanggungannya secara keseluruhan sedikit memperlambat gerakan.</PowerClaw.description>
   <SimpleProstheticArm.label>lengan prostetik</SimpleProstheticArm.label>
   <SimpleProstheticArm.description>Prostesis lengan. Meskipun tidak memiliki antarmuka saraf, susunan sendi internalnya yang rumit memungkinkannya meniru gerakan alami dengan cukup meyakinkan. Namun, ini tetap lebih rendah daripada lengan sungguhan.</SimpleProstheticArm.description>
   <SimpleProstheticHeart.label>jantung prostetik</SimpleProstheticHeart.label>
@@ -1538,13 +1538,13 @@
   <BlocksSandstone.label>blok batu pasir</BlocksSandstone.label>
   <BlocksSlate.description>Blok batu tulis padat. Batuan yang tampak kusam dan mudah pecah.</BlocksSlate.description>
   <BlocksSlate.label>blok batu tulis</BlocksSlate.label>
-  <ChunkGranite.description>A chunk of rock. Can be cut into usable stone blocks.</ChunkGranite.description>
+  <ChunkGranite.description>Sebongkah batu. Dapat dipotong menjadi balok batu yang dapat digunakan.</ChunkGranite.description>
   <ChunkGranite.label>bongkahan granit</ChunkGranite.label>
-  <ChunkLimestone.description>A chunk of rock. Can be cut into usable stone blocks.</ChunkLimestone.description>
+  <ChunkLimestone.description>Sebongkah batu. Dapat dipotong menjadi balok batu yang dapat digunakan.</ChunkLimestone.description>
   <ChunkLimestone.label>bongkahan batu kapur</ChunkLimestone.label>
-  <ChunkMarble.description>A chunk of rock. Can be cut into usable stone blocks.</ChunkMarble.description>
+  <ChunkMarble.description>Sebongkah batu. Dapat dipotong menjadi balok batu yang dapat digunakan.</ChunkMarble.description>
   <ChunkMarble.label>bongkahan marmer</ChunkMarble.label>
-  <ChunkSlate.description>A chunk of rock. Can be cut into usable stone blocks.</ChunkSlate.description>
+  <ChunkSlate.description>Sebongkah batu. Dapat dipotong menjadi balok batu yang dapat digunakan.</ChunkSlate.description>
   <ChunkSlate.label>bongkahan batu tulis</ChunkSlate.label>
   <Granite.description>Batuan beku yang sangat keras.</Granite.description>
   <Granite.label>granit</Granite.label>
@@ -1566,7 +1566,7 @@
   <SmoothedSandstone.label>batu pasir dihaluskan</SmoothedSandstone.label>
   <SmoothedSlate.description>Batuan metamorf berwarna gelap. Lapisan halusnya menjadi ciri khas belahan batu tulis. Lapisan dalamnya terlihat jelas melalui permukaan yang dipoles.</SmoothedSlate.description>
   <SmoothedSlate.label>batu tulis dihaluskan</SmoothedSlate.label>
-  <ChunkSandstone.description>A chunk of rock. Can be cut into usable stone blocks.</ChunkSandstone.description>
+  <ChunkSandstone.description>Sebongkah batu. Dapat dipotong menjadi balok batu yang dapat digunakan.</ChunkSandstone.description>
   <ChunkSandstone.label>bongkahan batu pasir</ChunkSandstone.label>
   <AncientBarrel.label>barel kuno</AncientBarrel.label>
   <AncientBarrel.description>Barel kuno yang rusak, tampaknya pernah berisi semacam limbah. Sekarang isinya hanya sisa endapan yang mengering.</AncientBarrel.description>
@@ -1791,11 +1791,11 @@
   <Mech_CentipedeGunner.label>centipede penembak</Mech_CentipedeGunner.label>
   <Mech_CentipedeGunner.description>Mekanoid tempur berat yang meluncur di puluhan kaki kecil. Karapas tebal dan daya tembaknya membuat mereka sangat efektif melawan pembela statis yang berkelompok. Mereka agak rentan terhadap taktik tembak-lari yang mobile.</Mech_CentipedeGunner.description>
   <Mech_Lancer.label>lancer</Mech_Lancer.label>
-  <Mech_Lancer.description>A human-sized combat mechanoid with huge optical sensors on its face for aiming weapons at long range. While effective at distance, it is weaker in melee combat. Veterans of mechanoid wars know that often, the safest thing to do against a lancer is to charge.</Mech_Lancer.description>
+  <Mech_Lancer.description>Mekanoid tempur cepat seukuran manusia yang dibangun untuk pertempuran jarak menengah dan jauh. Tubuh mereka ringan, membuat mereka menjadi target yang rentan pada jarak dekat - terutama dalam pertempuran jarak dekat.</Mech_Lancer.description>
   <Mech_Pikeman.label>pikeman</Mech_Pikeman.label>
   <Mech_Pikeman.description>Mekanoid tempur berkaki banyak yang canggung, dikhususkan sebagai platform senjata jarak jauh. Meskipun efektif dari kejauhan, ia lemah dalam pertarungan jarak dekat dan pertempuran jarak dekat.\n\nVeteran perang mekanoid tahu bahwa sering kali, tempat teraman di sekitar pikeman adalah menyentuhnya.</Mech_Pikeman.description>
   <Mech_Scyther.label>scyther</Mech_Scyther.label>
-  <Mech_Scyther.description>Fast, spindly, human-sized combat mechanoids specializing in rapid approach and close-range combat. Their bodies are covered in points and blades, but their mostly use two arm blades to lop off limbs or gut their victims alive.</Mech_Scyther.description>
+  <Mech_Scyther.description>Mekanoid tempur cepat, kurus tinggi, dan seukuran manusia yang berspesialisasi dalam pendekatan cepat dan pertempuran jarak dekat. Tubuh mereka dipenuhi ujung tajam dan bilah, tetapi mereka kebanyakan menggunakan dua bilah lengan untuk memotong anggota tubuh atau menyayat perut korban hidup-hidup.</Mech_Scyther.description>
   <Mech_Termite.label>rayap</Mech_Termite.label>
   <Mech_Termite.description>Mekanoid berukuran sedang. Rayap mengkhususkan diri dalam menggali, mengebor, dan menerobos struktur pertahanan. Penjaga harus memutuskan apakah akan mencoba melenyapkan rayap sebelum dapat menggali menembus pertahanan mereka, atau menyerangnya saat muncul.</Mech_Termite.description>
   <Mech_CentipedeBurner.tools.0.label>kepala</Mech_CentipedeBurner.tools.0.label>
