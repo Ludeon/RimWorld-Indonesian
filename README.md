@@ -6,6 +6,21 @@
 
 ---
 
+## 📌 Status: repo ini sekarang rumah utama pengembangan
+
+Mulai **16 Desember 2026**, fork ini menjadi rumah utama pengembangan aktif terjemahan Bahasa Indonesia RimWorld 1.7.
+
+Repo resmi [Ludeon/RimWorld-Indonesian](https://github.com/Ludeon/RimWorld-Indonesian) terakhir diperbarui maintainer pada Agustus 2025 dan PR penggabungan 1.7 ([PR #6](https://github.com/Ludeon/RimWorld-Indonesian/pull/6)) masih menunggu review. Pengembangan tidak berhenti menunggu — perubahan terbaru, termasuk terjemahan kontributor lama yang dipertahankan, diteruskan di sini.
+
+- **Unduh paket jadi:** lihat [Releases](https://github.com/Alkirhmdni/RimWorld-Indonesian/releases) (ekstrak/memuat sebagai language pack, lalu pilih Bahasa Indonesia di opsi bahasa game).
+- **Bangun sendiri dari sumber:** `python3 tools/build_pack.py --zip`
+- **Validasi:** `python3 tools/validate.py` dan `python3 GenerateProgress.py`
+- Paket pribadi lama tetap tersedia di [Rimworld-indonesian-translation](https://github.com/Alkirhmdni/Rimworld-indonesian-translation).
+
+> Jika maintainer resmi kembali aktif dan PR #6 digabung, isi kedua repo akan diselaraskan kembali.
+
+---
+
 ## 📝 Cara Berkontribusi | How to Contribute  
 1. Fork repositori ini  
 2. Lakukan perubahan terjemahan di repositori Anda  
@@ -17,13 +32,13 @@
 ---
 
 ## 📌 Progress
-![Status Terjemahan](https://img.shields.io/badge/terjemahan-47,21%25-yellow)  
+![Status Terjemahan](https://img.shields.io/badge/terjemahan-100%25-green)  
 Lihat dokumen: [PROGRESS.md](PROGRESS.md)
 
 **Target:**
-- [ ] Selesai: 30 Agustus 2025  
-- [ ] Uji coba di dalam game  
-- [ ] Submit ke Ludeon
+- [x] Terjemahan 1.7 lengkap (Core, Royalty, Ideology, Biotech, Anomaly, Odyssey)  
+- [ ] Uji coba di dalam game dengan semua DLC aktif  
+- [ ] Submit ke Ludeon (PR #6 terbuka, menunggu review maintainer)
 
 ---
 
