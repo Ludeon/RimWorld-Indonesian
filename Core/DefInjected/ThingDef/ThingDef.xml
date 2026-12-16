@@ -6,14 +6,14 @@
   <ActiveDropPodMechanoid.label>kapsul jatuh</ActiveDropPodMechanoid.label>
   <Agarilux.description>Jamur ungu raksasa. Ukurannya dan tonjolan yang bercahaya membuat jamur ini indah dipandang. Jamur ini mati jika terkena cahaya.</Agarilux.description>
   <Agarilux.label>agarilux</Agarilux.label>
-  <Alpaca.tools.0.labelNoLocation>hoof</Alpaca.tools.0.labelNoLocation>
+  <Alpaca.tools.0.labelNoLocation>kuku</Alpaca.tools.0.labelNoLocation>
   <Alpaca.tools.3.label>kepala</Alpaca.tools.3.label>
   <Alphabeaver.description>Makhluk besar mirip berang-berang yang direkayasa secara genetik untuk memanen kayu dengan efisiensi seperti mesin. Tanpa pakan khusus, hewan ini akan memasuki keadaan mania yang mendorongnya memakan pohon utuh, dan cenderung menyerang jika diganggu.</Alphabeaver.description>
   <Alphabeaver.label>berang-berang alfa</Alphabeaver.label>
   <Alphabeaver.tools.0.label>cakar kiri</Alphabeaver.tools.0.label>
-  <Alphabeaver.tools.0.labelNoLocation>claw</Alphabeaver.tools.0.labelNoLocation>
+  <Alphabeaver.tools.0.labelNoLocation>cakar</Alphabeaver.tools.0.labelNoLocation>
   <Alphabeaver.tools.1.label>cakar kanan</Alphabeaver.tools.1.label>
-  <Alphabeaver.tools.1.labelNoLocation>claw</Alphabeaver.tools.1.labelNoLocation>
+  <Alphabeaver.tools.1.labelNoLocation>cakar</Alphabeaver.tools.1.labelNoLocation>
   <Alphabeaver.tools.3.label>kepala</Alphabeaver.tools.3.label>
   <Ambrosia.description>Buah langka yang lembut. Rasanya sangat lezat dan menimbulkan efek euforia ringan yang memperbaiki suasana hati. Namun, terlalu sering memakannya dapat menyebabkan kecanduan ringan.</Ambrosia.description>
   <Ambrosia.label>ambrosia</Ambrosia.label>
@@ -183,18 +183,18 @@
   <Bear_Grizzly.description>Mamalia omnivora besar yang beradaptasi dengan iklim dingin. Lemak dan bulu beruang yang tebal membuat mereka tetap hangat di musim dingin. \n\nMeskipun makanan mereka biasanya terdiri dari ikan, beri, madu, dan daging pemulung, grizzly mampu menggunakan kekuatan besar dan cakarnya yang mematikan untuk membunuh mangsa hidup. Mereka sangat cepat menghadapi makhluk yang lamban seperti itu.</Bear_Grizzly.description>
   <Bear_Grizzly.label>grizzly beruang</Bear_Grizzly.label>
   <Bear_Grizzly.race.meatLabel>beruang meat</Bear_Grizzly.race.meatLabel>
-  <Bear_Grizzly.tools.0.label>left claw</Bear_Grizzly.tools.0.label>
-  <Bear_Grizzly.tools.0.labelNoLocation>claw</Bear_Grizzly.tools.0.labelNoLocation>
-  <Bear_Grizzly.tools.1.label>right claw</Bear_Grizzly.tools.1.label>
-  <Bear_Grizzly.tools.1.labelNoLocation>claw</Bear_Grizzly.tools.1.labelNoLocation>
-  <Bear_Grizzly.tools.3.label>head</Bear_Grizzly.tools.3.label>
+  <Bear_Grizzly.tools.0.label>cakar kiri</Bear_Grizzly.tools.0.label>
+  <Bear_Grizzly.tools.0.labelNoLocation>cakar</Bear_Grizzly.tools.0.labelNoLocation>
+  <Bear_Grizzly.tools.1.label>cakar kanan</Bear_Grizzly.tools.1.label>
+  <Bear_Grizzly.tools.1.labelNoLocation>cakar</Bear_Grizzly.tools.1.labelNoLocation>
+  <Bear_Grizzly.tools.3.label>kepala</Bear_Grizzly.tools.3.label>
   <Bear_Polar.description>Beruang putih besar yang beradaptasi dengan iklim beku. Lapisan lemak dan bulunya yang tebal menjaga tubuhnya tetap hangat pada musim dingin.\n\nMakanan utamanya ikan dan daging bangkai, tetapi beruang kutub juga dapat menggunakan kekuatan besarnya dan cakar mematikannya untuk membunuh mangsa hidup. Beruang kutub bergerak sangat cepat untuk hewan sebesar dan secanggung itu.</Bear_Polar.description>
   <Bear_Polar.label>beruang kutub</Bear_Polar.label>
-  <Bear_Polar.tools.0.label>left claw</Bear_Polar.tools.0.label>
+  <Bear_Polar.tools.0.label>cakar kiri</Bear_Polar.tools.0.label>
   <Bear_Polar.tools.0.labelNoLocation>cakar</Bear_Polar.tools.0.labelNoLocation>
-  <Bear_Polar.tools.1.label>right claw</Bear_Polar.tools.1.label>
+  <Bear_Polar.tools.1.label>cakar kanan</Bear_Polar.tools.1.label>
   <Bear_Polar.tools.1.labelNoLocation>cakar</Bear_Polar.tools.1.labelNoLocation>
-  <Bear_Polar.tools.3.label>head</Bear_Polar.tools.3.label>
+  <Bear_Polar.tools.3.label>kepala</Bear_Polar.tools.3.label>
   <Bed.description>Kasur nyaman dengan seprai di atas rangka untuk beristirahat.</Bed.description>
   <Bed.label>ranjang</Bed.label>
   <Bedroll.description>Tempat tidur sederhana yang dibentangkan di lantai, biasanya terbuat dari kain atau kulit dan sering dilapisi bulu. Ringan dan dapat digulung agar mudah dibawa, tetapi tidak senyaman ranjang biasa. Karavan dapat menggunakan kasur gulung selama perjalanan agar tidur lebih nyenyak.</Bedroll.description>
@@ -205,7 +205,7 @@
   <Beer.ingestible.ingestCommandString>Minum {0}</Beer.ingestible.ingestCommandString>
   <Beer.ingestible.ingestReportString>Meminum {0}.</Beer.ingestible.ingestReportString>
   <Beer.label>bir</Beer.label>
-  <Beer.tools.0.label>bottle</Beer.tools.0.label>
+  <Beer.tools.0.label>botol</Beer.tools.0.label>
   <Beer.tools.1.label>leher</Beer.tools.1.label>
   <BiofuelRefinery.description>Memurnikan bahan biologis seperti kayu atau bagian tanaman menjadi bahan bakar kimia.</BiofuelRefinery.description>
   <BiofuelRefinery.label>kilang bahan bakar hayati</BiofuelRefinery.label>
@@ -286,7 +286,7 @@
   <Caribou.tools.3.label>kepala</Caribou.tools.3.label>
   <Cassowary.description>Burung besar yang tidak bisa terbang dengan bulu berwarna cerah. Meski tampak cantik, tendangannya ganas. Burung ini dikenal mudah menyerang jika terluka akibat kekerasan atau berhadapan dengan pawang hewan yang tidak cakap.</Cassowary.description>
   <Cassowary.label>kasuari</Cassowary.label>
-  <Cassowary.race.meatLabel>bird meat</Cassowary.race.meatLabel>
+  <Cassowary.race.meatLabel>daging burung</Cassowary.race.meatLabel>
   <Cassowary.tools.0.label>cakar</Cassowary.tools.0.label>
   <Cassowary.tools.1.label>paruh</Cassowary.tools.1.label>
   <Cassowary.tools.2.label>kepala</Cassowary.tools.2.label>
@@ -303,8 +303,8 @@
   <Chemfuel.label>bahan bakar kimia</Chemfuel.label>
   <Chicken.description>Burung peternakan tradisional terbanyak, ayam dipelihara untuk diambil telur dan dagingnya. Tumbuh sangat cepat dan sering bertelur.</Chicken.description>
   <Chicken.label>ayam</Chicken.label>
-  <Chicken.tools.0.label>claws</Chicken.tools.0.label>
-  <Chicken.tools.1.label>beak</Chicken.tools.1.label>
+  <Chicken.tools.0.label>cakar</Chicken.tools.0.label>
+  <Chicken.tools.1.label>paruh</Chicken.tools.1.label>
   <Chicken.tools.2.label>kepala</Chicken.tools.2.label>
   <Chocolate.description>Olahan lezat dari biji kakao yang digiling bersama gula dan vanila. Cokelat memenuhi kebutuhan rekreasi, tetapi kandungan nutrisinya rendah.</Chocolate.description>
   <Chocolate.label>cokelat</Chocolate.label>
@@ -314,7 +314,7 @@
   <ChunkSlagSteel.label>bongkahan terak baja</ChunkSlagSteel.label>
   <Cobra.description>Ular pemangsa berukuran besar. Kobra dapat sangat agresif jika diprovokasi, dan gigitannya menyuntikkan bisa beracun ke tubuh korbannya.</Cobra.description>
   <Cobra.label>kobra</Cobra.label>
-  <Cobra.race.meatLabel>cobra meat</Cobra.race.meatLabel>
+  <Cobra.race.meatLabel>daging ular kobra</Cobra.race.meatLabel>
   <Cobra.tools.0.label>taring berbisa</Cobra.tools.0.label>
   <Cobra.tools.1.label>kepala</Cobra.tools.1.label>
   <CollapsedRocks.description>Bebatuan yang runtuh, dikemas rapat, cukup untuk menopang atap.</CollapsedRocks.description>
@@ -334,11 +334,11 @@
   <Couch.label>sofa</Couch.label>
   <Cougar.description>Salah satu kucing paling berbahaya, cougars adalah pemburu soliter dengan gigi dan cakar yang panjang dan tajam. Mereka mengintai mangsanya dari posisi tersembunyi sebelum menerkam.\n\nMeskipun manusia tidak menjalani pola makan normal, mereka tidak akan menolak makanan dari daging manusia yang rentan.</Cougar.description>
   <Cougar.label>puma</Cougar.label>
-  <Cougar.tools.0.label>left claw</Cougar.tools.0.label>
-  <Cougar.tools.0.labelNoLocation>claw</Cougar.tools.0.labelNoLocation>
-  <Cougar.tools.1.label>right claw</Cougar.tools.1.label>
-  <Cougar.tools.1.labelNoLocation>claw</Cougar.tools.1.labelNoLocation>
-  <Cougar.tools.3.label>head</Cougar.tools.3.label>
+  <Cougar.tools.0.label>cakar kiri</Cougar.tools.0.label>
+  <Cougar.tools.0.labelNoLocation>cakar</Cougar.tools.0.labelNoLocation>
+  <Cougar.tools.1.label>cakar kanan</Cougar.tools.1.label>
+  <Cougar.tools.1.labelNoLocation>cakar</Cougar.tools.1.labelNoLocation>
+  <Cougar.tools.3.label>kepala</Cougar.tools.3.label>
   <Cow.description>Ungulata besar yang telah dijinakkan. Sapi telah dikembangbiakkan selama ribuan tahun untuk menghasilkan susu, daging, dan kulit dalam jumlah besar. Hewan ini sangat jinak dan tidak akan pernah membalas dendam, sebanyak apa pun mereka disakiti. Kebanyakan sapi begitu beradaptasi dengan kehidupan di peternakan sehingga tidak dapat bertahan hidup di alam liar.</Cow.description>
   <Cow.label>sapi</Cow.label>
   <Cow.race.meatLabel>daging sapi</Cow.race.meatLabel>
@@ -495,7 +495,7 @@
   <Gun_ChainShotgun.tools.0.label>popor</Gun_ChainShotgun.tools.0.label>
   <Gun_ChainShotgun.tools.1.label>laras</Gun_ChainShotgun.tools.1.label>
   <Gun_ChargeBlasterHeavy.description>A pulse-charged rapid-fire blaster for area suppressive fire.</Gun_ChargeBlasterHeavy.description>
-  <Gun_ChargeBlasterHeavy.label>heavy charge blaster</Gun_ChargeBlasterHeavy.label>
+  <Gun_ChargeBlasterHeavy.label>charge blaster berat</Gun_ChargeBlasterHeavy.label>
   <Gun_ChargeBlasterHeavy.tools.0.label>barrel</Gun_ChargeBlasterHeavy.tools.0.label>
   <Gun_ChargeBlasterHeavyTurret.description>Blaster tembak cepat berenergi pulsa untuk menembak area.</Gun_ChargeBlasterHeavyTurret.description>
   <Gun_ChargeBlasterHeavyTurret.label>blaster berenergi ringan</Gun_ChargeBlasterHeavyTurret.label>
@@ -523,7 +523,7 @@
   <Gun_IncendiaryLauncher.tools.0.label>popor</Gun_IncendiaryLauncher.tools.0.label>
   <Gun_IncendiaryLauncher.tools.1.label>laras</Gun_IncendiaryLauncher.tools.1.label>
   <Gun_InfernoCannon.description>Perangkat artileri mini penembak pembakar. Alat ini menembakkan hulu ledak pembakar berukuran besar.</Gun_InfernoCannon.description>
-  <Gun_InfernoCannon.label>inferno cannon</Gun_InfernoCannon.label>
+  <Gun_InfernoCannon.label>meriam inferno</Gun_InfernoCannon.label>
   <Gun_InfernoCannon.tools.0.label>barrel</Gun_InfernoCannon.tools.0.label>
   <Gun_InfernoCannonTurret.description>Perangkat artileri mini dengan tembakan pembakar. Menembakkan hulu ledak pembakar berukuran besar.</Gun_InfernoCannonTurret.description>
   <Gun_InfernoCannonTurret.label>meriam inferno</Gun_InfernoCannonTurret.label>
@@ -578,7 +578,7 @@
   <HandTailoringBench.label>meja jahit manual</HandTailoringBench.label>
   <Hare.description>Herbivor kecil penyendiri ini dapat melompat cepat untuk menjauh dari bahaya.</Hare.description>
   <Hare.label>kelinci</Hare.label>
-  <Hare.tools.1.label>head</Hare.tools.1.label>
+  <Hare.tools.1.label>kepala</Hare.tools.1.label>
   <Heater.description>Alat yang mengubah listrik menjadi panas. Alat ini dapat menyala atau mati secara otomatis untuk mencapai suhu target tertentu.</Heater.description>
   <Heater.label>pemanas</Heater.label>
   <HiTechResearchBench.description>Meja berteknologi tinggi dengan komputer dan peralatan ukur elektronik. Memungkinkan penelitian lebih cepat dan membuka proyek penelitian tingkat lanjut.</HiTechResearchBench.description>
@@ -614,8 +614,8 @@
   <Husky.tools.3.label>kepala</Husky.tools.3.label>
   <HydroponicsBasin.description>Bak nutrien buatan untuk menanam tanaman. Pompa nutrien harus terus bekerja; tanaman akan mati jika listrik terputus.</HydroponicsBasin.description>
   <HydroponicsBasin.label>bak hidroponik</HydroponicsBasin.label>
-  <Ibex.tools.0.labelNoLocation>hoof</Ibex.tools.0.labelNoLocation>
-  <Ibex.tools.1.labelNoLocation>hoof</Ibex.tools.1.labelNoLocation>
+  <Ibex.tools.0.labelNoLocation>kuku</Ibex.tools.0.labelNoLocation>
+  <Ibex.tools.1.labelNoLocation>kuku</Ibex.tools.1.labelNoLocation>
   <Ibex.tools.3.label>kepala</Ibex.tools.3.label>
   <InfiniteChemreactor.description>Menghasilkan bahan bakar kimia secara perlahan melalui rangkaian reaksi kimia yang rumit dengan menggunakan atom yang diekstrak dari udara.</InfiniteChemreactor.description>
   <InfiniteChemreactor.label>reaktor kimia tak terbatas</InfiniteChemreactor.label>
@@ -631,8 +631,8 @@
   <LongRangeMineralScanner.description>Unit sensor lateral yang digunakan oleh peneliti untuk mendeteksi jenis mineral tertentu di seluruh planet. Peluang menemukan sumber daya bergantung pada kemampuan riset operator. Sensor ini dapat diatur untuk menargetkan jenis sumber daya tertentu. Sensor ini mengonsumsi banyak listrik. Jika Anda menemukan sumber daya, Anda perlu bepergian untuk mengumpulkannya.</LongRangeMineralScanner.description>
   <LongRangeMineralScanner.label>pemindai mineral jarak jauh</LongRangeMineralScanner.label>
   <Luciferium.description>Racikan mekanit yang sangat meningkatkan fungsi tubuh. Seiring waktu, racikan ini bahkan dapat menyembuhkan luka lama yang telah berparut atau kerusakan otak, tetapi tidak dapat menumbuhkan kembali anggota tubuh yang hilang. Sayangnya, tanpa efek penstabil dari dosis rutin setiap lima atau enam hari, mekanit akan kehilangan kohesi, menyebabkan amukan liar tanpa henti dan akhirnya kematian.\n\nSetelah dosis pertama, mekanit tidak akan pernah bisa dikeluarkan lagi.\n\nDi dunia urban, luciferium disebut 'Tawaran Iblis'. Banyak orang terpaksa membunuh teman mereka saat tak lagi menemukan pil merah menggoda ini.</Luciferium.description>
-  <Luciferium.ingestible.ingestCommandString>Take {0}</Luciferium.ingestible.ingestCommandString>
-  <Luciferium.ingestible.ingestReportString>Taking {0}.</Luciferium.ingestible.ingestReportString>
+  <Luciferium.ingestible.ingestCommandString>Ambil {0}</Luciferium.ingestible.ingestCommandString>
+  <Luciferium.ingestible.ingestReportString>Mengambil {0}.</Luciferium.ingestible.ingestReportString>
   <Luciferium.label>luciferium</Luciferium.label>
   <Lynx.description>Kucing liar yang lebih besar daripada kucing rumahan, tetapi lebih kecil daripada puma. Lynx bertahan hidup dengan memangsa burung dan hewan kecil. Bulunya yang sangat hangat melindunginya dari suhu dingin ekstrem di wilayah beku tempatnya hidup.</Lynx.description>
   <Lynx.label>lynx</Lynx.label>
@@ -654,9 +654,9 @@
   <Mech_CentipedeBlaster.description>Mekanik tempur berat yang meluncur dengan puluhan kaki kecil. Karapas dan daya tembaknya yang tebal membuat mereka sangat efektif melawan pemain bertahan statis yang berkumpul. Mereka agak rentan terhadap taktik tabrak lari ponsel.</Mech_CentipedeBlaster.description>
   <Mech_CentipedeBlaster.label>kelabang blaster</Mech_CentipedeBlaster.label>
   <Mech_CentipedeBlaster.tools.0.label>kepala</Mech_CentipedeBlaster.tools.0.label>
-  <Mech_Lancer.tools.0.labelNoLocation>fist</Mech_Lancer.tools.0.labelNoLocation>
+  <Mech_Lancer.tools.0.labelNoLocation>kepalan</Mech_Lancer.tools.0.labelNoLocation>
   <Mech_Lancer.tools.1.label>benar fist</Mech_Lancer.tools.1.label>
-  <Mech_Lancer.tools.1.labelNoLocation>fist</Mech_Lancer.tools.1.labelNoLocation>
+  <Mech_Lancer.tools.1.labelNoLocation>kepalan</Mech_Lancer.tools.1.labelNoLocation>
   <Mech_Lancer.tools.2.label>kepala</Mech_Lancer.tools.2.label>
   <MedicineHerbal.description>Sebungkus ramuan herbal yang diekstrak dari tanaman healroot. Ini kurang kuat dibandingkan obat-obatan industri, tetapi lebih baik daripada tidak sama sekali.</MedicineHerbal.description>
   <MedicineHerbal.label>herbal obat</MedicineHerbal.label>
@@ -666,7 +666,7 @@
   <MedicineUltratech.label>obat dunia gemerlap</MedicineUltratech.label>
   <Megascarab.description>Kumbang besar hasil rekayasa genetika. Dahulu merupakan kasta pekerja dalam ekosistem buatan berisi insektoid yang dirancang untuk melawan invasi mekanoid, kini makhluk ini sering terlihat tanpa kerabat insektoidnya yang lebih mematikan. Walaupun begitu, ukuran dan cangkang kerasnya membuatnya berbahaya saat menyerang. Sebagai makhluk eusosial, ia tidak dapat bereproduksi secara individu.</Megascarab.description>
   <Megascarab.label>megascarab</Megascarab.label>
-  <Megascarab.tools.0.label>mandibles</Megascarab.tools.0.label>
+  <Megascarab.tools.0.label>rahang</Megascarab.tools.0.label>
   <Megascarab.tools.1.label>kepala</Megascarab.tools.1.label>
   <Megaspider.description>Sebenarnya bukan laba-laba, megaspider adalah insektoid raksasa hasil rekayasa genetika seukuran beruang kecil. Dirancang untuk pekerjaan berat dan pertempuran, armor kitinnya yang tebal membuatnya sulit dibunuh, sementara bilah perobeknya yang panjang membuatnya mematikan dalam pertempuran jarak dekat. Namun, ia cukup lambat di medan terbuka.</Megaspider.description>
   <Megaspider.label>megaspider</Megaspider.label>
@@ -680,7 +680,7 @@
   <MeteoriteCraterIncoming.label>meteorit (mendekat)</MeteoriteCraterIncoming.label>
   <MeteoriteIncoming.label>meteorit (mendekat)</MeteoriteIncoming.label>
   <Milk.description>Susu dari hewan.</Milk.description>
-  <Milk.label>milk</Milk.label>
+  <Milk.label>susu</Milk.label>
   <MoisturePump.description>Secara perlahan menyeimbangkan kelembapan tanah di sekitarnya, mengubah rawa atau air dangkal menjadi tanah kering serta pasir lunak menjadi pasir biasa. Tidak memengaruhi air dalam.</MoisturePump.description>
   <MoisturePump.label>pompa kelembapan</MoisturePump.label>
   <Monkey.description>Primata kecil yang menggunakan ekornya yang melengkung untuk berpegangan pada dahan, sehingga tangannya bebas melakukan hal lain. Monyet egois tetapi cerdas, dan dapat dilatih mengerjakan tugas yang cukup rumit.</Monkey.description>
@@ -746,16 +746,16 @@
   <OrnateDoor.label>pintu berukir</OrnateDoor.label>
   <Ostrich.description>Spesies burung terbesar yang belum dimodifikasi, burung unta dikenal karena larinya yang cepat, telurnya yang besar, dan tendangannya yang kuat. Ia mudah marah.</Ostrich.description>
   <Ostrich.label>burung unta</Ostrich.label>
-  <Ostrich.tools.0.label>claws</Ostrich.tools.0.label>
-  <Ostrich.tools.1.label>beak</Ostrich.tools.1.label>
+  <Ostrich.tools.0.label>cakar</Ostrich.tools.0.label>
+  <Ostrich.tools.1.label>paruh</Ostrich.tools.1.label>
   <Ostrich.tools.2.label>kepala</Ostrich.tools.2.label>
   <Panther.description>Kucing besar yang gesit dan kuat, berasal dari hutan rimba Bumi kuno. Sebagai pemangsa penyergap yang hidup menyendiri, macan kumbang ahli menjatuhkan mangsa besar maupun kecil. Orang yang melihatnya biasanya terpukau oleh gerakannya yang anggun, sedangkan mereka yang berinteraksi lebih dekat akan menyadari kekuatannya yang mampu meremukkan tengkorak.</Panther.description>
   <Panther.label>macan kumbang</Panther.label>
-  <Panther.tools.0.label>left claw</Panther.tools.0.label>
+  <Panther.tools.0.label>cakar kiri</Panther.tools.0.label>
   <Panther.tools.0.labelNoLocation>cakar</Panther.tools.0.labelNoLocation>
-  <Panther.tools.1.label>right claw</Panther.tools.1.label>
+  <Panther.tools.1.label>cakar kanan</Panther.tools.1.label>
   <Panther.tools.1.labelNoLocation>cakar</Panther.tools.1.labelNoLocation>
-  <Panther.tools.3.label>head</Panther.tools.3.label>
+  <Panther.tools.3.label>kepala</Panther.tools.3.label>
   <PartySpot.description>Menetapkan lokasi untuk mengadakan pesta.</PartySpot.description>
   <PartySpot.label>lokasi pesta</PartySpot.label>
   <PassiveCooler.description>Pendingin tradisional tanpa daya yang bekerja dengan menguapkan air. Harus rutin diisi ulang dengan kayu. Tidak cukup efisien untuk mendinginkan makanan.</PassiveCooler.description>
@@ -766,17 +766,17 @@
   <PenMarker.description>Tiang dengan papan penanda kandang hewan. Harus ditempatkan di area yang dikelilingi pagar, barikade, tembok, dan pintu. Anda dapat menetapkan jenis hewan yang diterima untuk setiap penanda kandang, lalu penangan hewan akan membawa mereka ke kandang yang sesuai.</PenMarker.description>
   <PenMarker.label>penanda kandang</PenMarker.label>
   <Penoxycyline.description>Obat untuk mencegah infeksi sebelum berkembang. Mencegah malaria, penyakit tidur, dan wabah. Harus diminum setiap lima hari agar tetap efektif.\n\nObat ini hanya mencegah infeksi baru. Obat ini tidak menyembuhkan infeksi yang sudah ada, bahkan yang belum terdeteksi.</Penoxycyline.description>
-  <Penoxycyline.ingestible.ingestCommandString>Take {0}</Penoxycyline.ingestible.ingestCommandString>
-  <Penoxycyline.ingestible.ingestReportString>Taking {0}.</Penoxycyline.ingestible.ingestReportString>
+  <Penoxycyline.ingestible.ingestCommandString>Ambil {0}</Penoxycyline.ingestible.ingestCommandString>
+  <Penoxycyline.ingestible.ingestReportString>Mengambil {0}.</Penoxycyline.ingestible.ingestReportString>
   <Penoxycyline.label>penoksisiklin</Penoxycyline.label>
   <Pig.description>Babi adalah salah satu hewan pertama yang didomestikasi manusia. Babi adalah sumber daging yang efisien, dan mudah diberi makan karena mereka memakan hampir semua hal.</Pig.description>
   <Pig.label>babi</Pig.label>
-  <Pig.race.meatLabel>pork</Pig.race.meatLabel>
+  <Pig.race.meatLabel>daging babi</Pig.race.meatLabel>
   <Pig.tools.1.label>kepala</Pig.tools.1.label>
   <Pila.description>Pila adalah lembing untuk dilempar. Melemparkannya membutuhkan waktu lama, tetapi satu lemparan dapat menimbulkan kerusakan besar. Senjata ini mewakili seikat pila yang dapat dilempar berulang kali. Bentuk tunggal pila adalah pilum.</Pila.description>
   <Pila.label>pila</Pila.label>
   <Pila.tools.0.label>batang tombak</Pila.tools.0.label>
-  <Pila.tools.1.label>point</Pila.tools.1.label>
+  <Pila.tools.1.label>ujung</Pila.tools.1.label>
   <Pilum_Thrown.label>pilum</Pilum_Thrown.label>
   <PlantPot.description>Tanam bunga hias di sini untuk memperbaiki suasana hati orang-orang di dekatnya.</PlantPot.description>
   <PlantPot.label>pot tanaman</PlantPot.label>
@@ -879,11 +879,11 @@
   <Sheep.description>Peternakan domba dilakukan di sebagian besar dunia yang dihuni, namun baru belakangan ini diperkenalkan ke dunia dunia pinggiran. Domba domestik merupakan hewan herbivora yang berukuran relatif kecil, biasanya memiliki bulu berwarna kekuningan dan tanduk berukuran sedang.</Sheep.description>
   <Sheep.label>domba</Sheep.label>
   <Sheep.tools.0.label>kepala</Sheep.tools.0.label>
-  <Sheep.tools.1.label>left hoof</Sheep.tools.1.label>
-  <Sheep.tools.1.labelNoLocation>hoof</Sheep.tools.1.labelNoLocation>
+  <Sheep.tools.1.label>kuku kiri</Sheep.tools.1.label>
+  <Sheep.tools.1.labelNoLocation>kuku</Sheep.tools.1.labelNoLocation>
   <Sheep.tools.2.label>benar hoof</Sheep.tools.2.label>
-  <Sheep.tools.2.labelNoLocation>hoof</Sheep.tools.2.labelNoLocation>
-  <Shelf.description>A shelf for storing miscellaneous items. Items stored in this will not deteriorate, even if outside.</Shelf.description>
+  <Sheep.tools.2.labelNoLocation>kuku</Sheep.tools.2.labelNoLocation>
+  <Shelf.description>Rak susun tiga yang menampung tiga kali lebih banyak daripada tanah kosong. Barang yang disimpan di dalamnya tidak akan pernah rusak dan tidak memengaruhi keindahan sekitarnya.\n\nKarena ruang rak terbatas, rak tidak dapat menampung bongkahan, bangunan, tanaman, dan mayat besar.</Shelf.description>
   <Shelf.label>rak penyimpanan</Shelf.label>
   <ShelfSmall.description>Rak kecil bertingkat tiga yang mampu menampung barang tiga kali lebih banyak daripada lantai kosong. Barang yang disimpan di dalamnya tidak akan rusak dan tidak memengaruhi keindahan sekitarnya.\\n\\nKarena ruang rak terbatas, rak tidak dapat menampung bongkah, bangunan, tanaman, atau jenazah besar.</ShelfSmall.description>
   <ShelfSmall.label>rak penyimpanan kecil</ShelfSmall.label>
@@ -896,7 +896,7 @@
   <ShipChunkIncoming_SmallExplosion.label>puing kapal (mendekat)</ShipChunkIncoming_SmallExplosion.label>
   <Ship_Beam.description>Balok struktural untuk membangun kapal antarbintang. Sudah dilengkapi saluran dan pipa transit yang diperlukan untuk komunikasi, daya, dan pengangkutan material.</Ship_Beam.description>
   <Ship_Beam.label>balok rangka kapal</Ship_Beam.label>
-  <Ship_ComputerCore.description>A computer core housing an AI persona who can guide a starship through any challenge during a multi-decade starflight.</Ship_ComputerCore.description>
+  <Ship_ComputerCore.description>Inti komputer yang menampung persona mesin yang dapat memandu kapal bintang melalui tantangan apa pun selama penerbangan antarbintang beberapa dekade.</Ship_ComputerCore.description>
   <Ship_ComputerCore.label>inti komputer kapal</Ship_ComputerCore.label>
   <Ship_CryptosleepCasket.description>Kapsul tidur krio yang diperkuat untuk menghadapi bahaya luar angkasa. Mampu menjaga seseorang tetap dalam tidur krio selama berabad-abad dan bertahan saat memasuki kembali atmosfer.</Ship_CryptosleepCasket.description>
   <Ship_CryptosleepCasket.label>kapsul tidur krio kapal</Ship_CryptosleepCasket.label>
@@ -921,7 +921,7 @@
   <SleepingSpot.label>lokasi tidur</SleepingSpot.label>
   <Snowhare.description>Hewan tangguh ini bertahan melewati musim dingin yang keras di tanah asalnya dengan menggali salju untuk mencari tanaman yang dapat dimakan.</Snowhare.description>
   <Snowhare.label>kelinci salju</Snowhare.label>
-  <Snowhare.tools.1.label>head</Snowhare.tools.1.label>
+  <Snowhare.tools.1.label>kepala</Snowhare.tools.1.label>
   <Snowman.description>Tumpukan bola salju besar yang dibentuk menyerupai manusia. Orang membuatnya untuk bersenang-senang.</Snowman.description>
   <Snowman.label>manusia salju</Snowman.label>
   <Spark.label>percikan</Spark.label>
@@ -931,10 +931,10 @@
   <Spelopede.tools.1.label>kepala</Spelopede.tools.1.label>
   <Squirrel.description>Salah satu dari sekian banyak spesies hewan pengerat tangguh yang mengikuti umat manusia di mana pun ia menyebar. Tupai dibedakan dari ekornya yang lebat, yang mereka gunakan sebagai payung saat cuaca buruk.</Squirrel.description>
   <Squirrel.label>tupai</Squirrel.label>
-  <Squirrel.tools.0.label>left claw</Squirrel.tools.0.label>
-  <Squirrel.tools.0.labelNoLocation>claw</Squirrel.tools.0.labelNoLocation>
+  <Squirrel.tools.0.label>cakar kiri</Squirrel.tools.0.label>
+  <Squirrel.tools.0.labelNoLocation>cakar</Squirrel.tools.0.labelNoLocation>
   <Squirrel.tools.1.label>benar claw</Squirrel.tools.1.label>
-  <Squirrel.tools.1.labelNoLocation>claw</Squirrel.tools.1.labelNoLocation>
+  <Squirrel.tools.1.labelNoLocation>cakar</Squirrel.tools.1.labelNoLocation>
   <Squirrel.tools.3.label>kepala</Squirrel.tools.3.label>
   <StandingLamp.description>Lampu berdiri listrik yang menerangi suatu area. Orang memerlukan cahaya agar dapat bergerak dan bekerja dengan kecepatan penuh.</StandingLamp.description>
   <StandingLamp.label>lampu berdiri</StandingLamp.label>
@@ -955,7 +955,7 @@
   <Table2x4c.label>meja (2x4)</Table2x4c.label>
   <Table3x3c.description>Orang makan di meja ketika kursi ditempatkan menghadap meja.</Table3x3c.description>
   <Table3x3c.label>meja (3x3)</Table3x3c.label>
-  <TableButcher.description>A heavy table for butchering dead creatures into pieces of raw meat.</TableButcher.description>
+  <TableButcher.description>Meja berat untuk memotong makhluk mati menjadi daging mentah. Mayat yang membusuk atau mengering tidak dapat dipotong.</TableButcher.description>
   <TableButcher.label>meja penyembelihan</TableButcher.label>
   <TableMachining.description>Stasiun kerja untuk merakit mesin seperti senjata dan amunisi, atau membongkar mekanoid yang mati.</TableMachining.description>
   <TableMachining.label>meja pemesinan</TableMachining.label>
@@ -970,7 +970,7 @@
   <TextBook.label>buku teks</TextBook.label>
   <Thrumbo.description>Makhluk raksasa dan anggun yang asal usulnya tidak diketahui. Thrumbo pada dasarnya lembut, tetapi sangat berbahaya saat marah. Meskipun bulunya yang panjang sangat indah, kulitnya juga sangat tahan terhadap kerusakan. Tanduknya yang setajam silet memiliki harga yang sangat mahal. \n\nL Legenda mengatakan bahwa lama thrumbo adalah makhluk paling bijaksana di alam semesta - ia memilih untuk tidak berbicara.</Thrumbo.description>
   <Thrumbo.label>thrumbo</Thrumbo.label>
-  <Thrumbo.tools.0.label>horn</Thrumbo.tools.0.label>
+  <Thrumbo.tools.0.label>tanduk</Thrumbo.tools.0.label>
   <Thrumbo.tools.2.label>left kaki</Thrumbo.tools.2.label>
   <Thrumbo.tools.2.labelNoLocation>kaki</Thrumbo.tools.2.labelNoLocation>
   <Thrumbo.tools.3.label>benar kaki</Thrumbo.tools.3.label>
@@ -978,9 +978,9 @@
   <Thrumbo.tools.4.label>kepala</Thrumbo.tools.4.label>
   <ThrumboHorn.description>Tanduk thrumbo. Sangat tajam seperti pisau cukur, sekeras batu, dan tak ternilai di hampir semua pasar. Trofi sejati sekaligus senjata jarak dekat yang mematikan.</ThrumboHorn.description>
   <ThrumboHorn.label>tanduk thrumbo</ThrumboHorn.label>
-  <ThrumboHorn.tools.0.label>point</ThrumboHorn.tools.0.label>
+  <ThrumboHorn.tools.0.label>ujung</ThrumboHorn.tools.0.label>
   <ThrumboHorn.tools.1.label>basis</ThrumboHorn.tools.1.label>
-  <ToolCabinet.description>Increases work speed when placed near a workbench. One workbench use to up to two tool cabinets.</ToolCabinet.description>
+  <ToolCabinet.description>Meningkatkan kecepatan kerja bila ditempatkan di dekat meja kerja. Satu meja kerja dapat menggunakan hingga dua kabinet perkakas.</ToolCabinet.description>
   <ToolCabinet.label>lemari perkakas</ToolCabinet.label>
   <TorchLamp.description>Obor kayu untuk menerangi suatu area. Orang memerlukan cahaya agar dapat bergerak dan bekerja dengan kecepatan penuh. Dapat diisi ulang otomatis dengan kayu. Menghasilkan sedikit panas.</TorchLamp.description>
   <TorchLamp.label>lampu obor</TorchLamp.label>
@@ -993,7 +993,7 @@
   <Tortoise.label>kura-kura darat</Tortoise.label>
   <Tortoise.tools.0.label>paruh</Tortoise.tools.0.label>
   <Tortoise.tools.1.label>kepala</Tortoise.tools.1.label>
-  <TransportPod.description>A launchable sub-orbital cargo pod capable of carrying people, items, or animals. Can be used for sending gifts, transporting people or supplies, surprise attacks, or reinforcing battles.</TransportPod.description>
+  <TransportPod.description>Pod kargo yang dapat diluncurkan, mampu membawa orang, barang, atau hewan. Dapat digunakan untuk mengirim hadiah, mengangkut orang atau persediaan, serangan mendadak, atau memperkuat pertempuran.</TransportPod.description>
   <TransportPod.label>kapsul angkut</TransportPod.label>
   <TriggerContainerEmptied.label>pemicu wadah dikosongkan</TriggerContainerEmptied.label>
   <TriggerUnfogged.label>pemicu area terungkap</TriggerUnfogged.label>
@@ -1051,8 +1051,8 @@
   <VitalsMonitor.description>Meningkatkan mutu perawatan medis, peluang keberhasilan operasi, dan kecepatan peningkatan imunitas jika diletakkan tepat di samping ranjang rumah sakit. Hanya berfungsi untuk ranjang rumah sakit; ranjang biasa tidak mendapat manfaat. Menempelkan lebih dari satu monitor tanda vital pada ranjang yang sama tidak memberi efek tambahan.</VitalsMonitor.description>
   <VitalsMonitor.label>monitor tanda vital</VitalsMonitor.label>
   <WakeUp.description>Stimulan sintetis. Wake-up memenuhi kebutuhan istirahat penggunanya, memungkinkan mereka bekerja dalam waktu lama tanpa merasa lelah. Namun, mengonsumsi wake-up berisiko menimbulkan kecanduan.\n\nDi universitas dan perusahaan paling kompetitif di banyak dunia, orang yang berprestasi tinggi terkadang disebut 'wake-ups' karena berhubungan dengan obat ini.</WakeUp.description>
-  <WakeUp.ingestible.ingestCommandString>Take {0}</WakeUp.ingestible.ingestCommandString>
-  <WakeUp.ingestible.ingestReportString>Taking {0}.</WakeUp.ingestible.ingestReportString>
+  <WakeUp.ingestible.ingestCommandString>Ambil {0}</WakeUp.ingestible.ingestCommandString>
+  <WakeUp.ingestible.ingestReportString>Mengambil {0}.</WakeUp.ingestible.ingestReportString>
   <WakeUp.label>wake-up</WakeUp.label>
   <Wall.description>Dinding yang tidak dapat dilewati dan mampu menopang atap.</Wall.description>
   <Wall.label>dinding</Wall.label>
@@ -1080,11 +1080,11 @@
   <Wolf_Timber.description>Predator tangguh yang sudah lama ditakuti oleh banyak budaya kuno Bumi. Sebagai pemburu kelompok, serigala memiliki kehidupan sosial yang kompleks dan sangat cerdas.</Wolf_Timber.description>
   <Wolf_Timber.label>timber serigala</Wolf_Timber.label>
   <Wolf_Timber.race.meatLabel>serigala meat</Wolf_Timber.race.meatLabel>
-  <Wolf_Timber.tools.0.label>left claw</Wolf_Timber.tools.0.label>
-  <Wolf_Timber.tools.0.labelNoLocation>claw</Wolf_Timber.tools.0.labelNoLocation>
-  <Wolf_Timber.tools.1.label>right claw</Wolf_Timber.tools.1.label>
-  <Wolf_Timber.tools.1.labelNoLocation>claw</Wolf_Timber.tools.1.labelNoLocation>
-  <Wolf_Timber.tools.3.label>head</Wolf_Timber.tools.3.label>
+  <Wolf_Timber.tools.0.label>cakar kiri</Wolf_Timber.tools.0.label>
+  <Wolf_Timber.tools.0.labelNoLocation>cakar</Wolf_Timber.tools.0.labelNoLocation>
+  <Wolf_Timber.tools.1.label>cakar kanan</Wolf_Timber.tools.1.label>
+  <Wolf_Timber.tools.1.labelNoLocation>cakar</Wolf_Timber.tools.1.labelNoLocation>
+  <Wolf_Timber.tools.3.label>kepala</Wolf_Timber.tools.3.label>
   <WoodLog.tools.0.label>catatan</WoodLog.tools.0.label>
   <Yak.description>Yak adalah hewan ternak tangguh dengan tubuh besar, kaki pendek tetapi tebal, dan kuku belah membulat yang melebar agar dapat berjalan di salju.</Yak.description>
   <Yak.label>yak</Yak.label>
@@ -1166,9 +1166,9 @@
   <HoopstoneRing.label>cincan hoopstone</HoopstoneRing.label>
   <GameOfUrBoard.description>Berdasarkan 2500 SM, papan permainan ini yang menarik namun menggeram dapat dimainkan oleh satu atau dua orang.</GameOfUrBoard.description>
   <GameOfUrBoard.label>game-of-Ur board</GameOfUrBoard.label>
-  <ChessTable.description>The ancient game of kings. Fun for a few hours here and there, even playing alone. It trains intellectual skills.</ChessTable.description>
+  <ChessTable.description>Permainan kuno para raja. Menyenangkan selama beberapa jam di sana-sini, bahkan bermain sendiri. Melatih keterampilan intelektual.\n\nBangunan ini memerlukan kursi atau bangku di sebelahnya untuk digunakan.</ChessTable.description>
   <ChessTable.label>meja catur</ChessTable.label>
-  <PokerTable.description>A table designed for playing gambling card games like poker. A great way to test your strategic skills and a bit of luck.</PokerTable.description>
+  <PokerTable.description>Meja yang dirancang untuk memainkan permainan kartu judi seperti poker. Cara yang bagus untuk menguji keterampilan strategis dan sedikit keberuntungan.\n\nBangunan ini memerlukan kursi atau bangku di sebelahnya untuk digunakan.</PokerTable.description>
   <PokerTable.label>meja poker</PokerTable.label>
   <BilliardsTable.description>Meja terbatas permukaan lembut untuk bermain berbagai jenis permainan biljard. Melatih kemampuan menembak.</BilliardsTable.description>
   <BilliardsTable.label>meja biljard</BilliardsTable.label>
@@ -1180,7 +1180,7 @@
   <MegascreenTelevision.label>televisi layar besar</MegascreenTelevision.label>
   <Telescope.description>Teleskop untuk melakukan astronomi amatir. Hobi yang menyenangkan untuk jenis orang tertentu. Hanya dapat.</Telescope.description>
   <Telescope.label>teleskop</Telescope.label>
-  <Sandbags.description>Bags of locally-sourced dirt or sand held in place by steel rods. Sandbags are ugly, but provide excellent cover from ranged attacks.</Sandbags.description>
+  <Sandbags.description>Kantong berisi tanah atau pasir yang bersumber lokal, ditumpuk untuk digunakan sebagai perlindungan. Karung pasir jelek, tetapi memberikan perlindungan yang lebih baik daripada objek rendah lainnya.</Sandbags.description>
   <Sandbags.label>kantong pasir</Sandbags.label>
   <Barricade.description>Barikade setinggi pinggulan untuk digunakan sebagai penutup dari tembakan masuk. Barikade jelek, tetapi menyediakan perlindungan.</Barricade.description>
   <Barricade.label>barikade</Barricade.label>
@@ -1233,7 +1233,7 @@
   <Goose.tools.2.label>kepala</Goose.tools.2.label>
   <HiddenConduit.description>Kabel listrik tersembunyi untuk memindahkan daya. Mereka lebih tahan lama dari saluran reguler, tetapi juga lebih lambat.</HiddenConduit.description>
   <HiddenConduit.label>saluran tersembunyi</HiddenConduit.label>
-  <WaterproofConduit.description>Insulated electrical cables for transmitting power under shallow water.</WaterproofConduit.description>
+  <WaterproofConduit.description>Kabel listrik terisolasi untuk mengalirkan daya melalui air dangkal atau lumpur.</WaterproofConduit.description>
   <WaterproofConduit.label>saluran tahan air</WaterproofConduit.label>
   <PowerSwitch.description>Mengaktifkan/mematikan daya.</PowerSwitch.description>
   <PowerSwitch.label>saklar daya</PowerSwitch.label>
@@ -1511,7 +1511,7 @@
   <BionicSpine.label>tulang punggung bionik</BionicSpine.label>
   <BionicSpine.description>Tulang punggung buatan canggih. Berkas saraf biogel mengalir di sepanjang inti plasteel berartikulasi, dikelilingi sistem penyembuhan debu kisi. Kemampuannya setara dengan tulang punggung biologis.</BionicSpine.description>
   <BionicStomach.label>lambung bionik</BionicStomach.label>
-  <BionicStomach.description>An advanced artificial stomach. A set of sensors and chemical synthesizers efficiently digest nearly any energy-bearing foodstuff. An integrated lattice-dust healing system automatically repairs any damage caused by the powerful acids. It is better than a biological stomach in almost every way.</BionicStomach.description>
+  <BionicStomach.description>Lambung buatan canggih dengan sensor dan sintetisator kimia yang efisien mencerna hampir semua bahan makanan berenergi. Orang dengan ini memiliki peluang jauh lebih kecil terkena keracunan makanan, dan kebal terhadap beberapa penyakit lambung. Sistem penyembuhan lattice-dust terintegrasi secara otomatis memperbaiki kerusakan pada organ buatan. Lebih baik daripada lambung biologis dalam hampir segala hal.</BionicStomach.description>
   <BionicTongue.label>lidah bionik</BionicTongue.label>
   <BionicTongue.description>Pengganti lidah buatan. Terbuat dari serat halus sintetis dan terhubung melalui antarmuka neurogel, lidah ini mampu menyamai lidah alami dalam berbicara, makan, dan merasakan.</BionicTongue.description>
   <DeathAcidifier.label>penghancur asam kematian</DeathAcidifier.label>
@@ -1620,32 +1620,32 @@
   <AncientSystemRack.description>Unit rak kuno yang penuh perangkat tak dikenal. Bagian berharganya hilang, dan sisanya rusak hingga tak berguna.</AncientSystemRack.description>
   <Fox_Arctic.description>Predator kecil yang beradaptasi dengan iklim dingin. Biasanya berburu mangsa kecil seperti tikus dan vole, kadang menggali salju setebal satu meter untuk mencapai mangsanya.</Fox_Arctic.description>
   <Fox_Arctic.label>rubah arktik</Fox_Arctic.label>
-  <Fox_Arctic.tools.0.label>left claw</Fox_Arctic.tools.0.label>
+  <Fox_Arctic.tools.0.label>cakar kiri</Fox_Arctic.tools.0.label>
   <Fox_Arctic.tools.0.labelNoLocation>cakar</Fox_Arctic.tools.0.labelNoLocation>
-  <Fox_Arctic.tools.1.label>right claw</Fox_Arctic.tools.1.label>
+  <Fox_Arctic.tools.1.label>cakar kanan</Fox_Arctic.tools.1.label>
   <Fox_Arctic.tools.1.labelNoLocation>cakar</Fox_Arctic.tools.1.labelNoLocation>
-  <Fox_Arctic.tools.3.label>head</Fox_Arctic.tools.3.label>
+  <Fox_Arctic.tools.3.label>kepala</Fox_Arctic.tools.3.label>
   <Fox_Fennec.description>Rubah kecil yang berasal dari bagian utara benua Afrika di Bumi. Ia berburu makhluk kecil dan memiliki telinga sangat besar untuk mendinginkan diri di cuaca panas.</Fox_Fennec.description>
   <Fox_Fennec.label>rubah fennec</Fox_Fennec.label>
-  <Fox_Fennec.tools.0.label>left claw</Fox_Fennec.tools.0.label>
+  <Fox_Fennec.tools.0.label>cakar kiri</Fox_Fennec.tools.0.label>
   <Fox_Fennec.tools.0.labelNoLocation>cakar</Fox_Fennec.tools.0.labelNoLocation>
-  <Fox_Fennec.tools.1.label>right claw</Fox_Fennec.tools.1.label>
+  <Fox_Fennec.tools.1.label>cakar kanan</Fox_Fennec.tools.1.label>
   <Fox_Fennec.tools.1.labelNoLocation>cakar</Fox_Fennec.tools.1.labelNoLocation>
-  <Fox_Fennec.tools.3.label>head</Fox_Fennec.tools.3.label>
+  <Fox_Fennec.tools.3.label>kepala</Fox_Fennec.tools.3.label>
   <Fox_Red.description>Anjing liar kecil yang hidup menyendiri, berevolusi untuk berburu mangsa kecil di iklim sedang. Peternak ayam membenci rubah karena kemampuannya menghancurkan seluruh kandang dalam hitungan menit.</Fox_Red.description>
   <Fox_Red.label>rubah merah</Fox_Red.label>
-  <Fox_Red.tools.0.label>left claw</Fox_Red.tools.0.label>
+  <Fox_Red.tools.0.label>cakar kiri</Fox_Red.tools.0.label>
   <Fox_Red.tools.0.labelNoLocation>cakar</Fox_Red.tools.0.labelNoLocation>
-  <Fox_Red.tools.1.label>right claw</Fox_Red.tools.1.label>
+  <Fox_Red.tools.1.label>cakar kanan</Fox_Red.tools.1.label>
   <Fox_Red.tools.1.labelNoLocation>cakar</Fox_Red.tools.1.labelNoLocation>
-  <Fox_Red.tools.3.label>head</Fox_Red.tools.3.label>
+  <Fox_Red.tools.3.label>kepala</Fox_Red.tools.3.label>
   <Wolf_Arctic.description>Varian arktik dari serigala Bumi kuno. Sebagai pemburu berkelompok, serigala memiliki kehidupan sosial yang rumit dan sangat cerdas.</Wolf_Arctic.description>
   <Wolf_Arctic.label>serigala arktik</Wolf_Arctic.label>
-  <Wolf_Arctic.tools.0.label>left claw</Wolf_Arctic.tools.0.label>
+  <Wolf_Arctic.tools.0.label>cakar kiri</Wolf_Arctic.tools.0.label>
   <Wolf_Arctic.tools.0.labelNoLocation>cakar</Wolf_Arctic.tools.0.labelNoLocation>
-  <Wolf_Arctic.tools.1.label>right claw</Wolf_Arctic.tools.1.label>
+  <Wolf_Arctic.tools.1.label>cakar kanan</Wolf_Arctic.tools.1.label>
   <Wolf_Arctic.tools.1.labelNoLocation>cakar</Wolf_Arctic.tools.1.labelNoLocation>
-  <Wolf_Arctic.tools.3.label>head</Wolf_Arctic.tools.3.label>
+  <Wolf_Arctic.tools.3.label>kepala</Wolf_Arctic.tools.3.label>
   <Fox_Fennec.race.meatLabel>daging rubah</Fox_Fennec.race.meatLabel>
   <EggCassowaryFertilized.description>Telur kasuari yang telah dibuahi. Jika semuanya berjalan baik, telur ini harus menetas menjadi anak kasuari. Telur ini bisa dimakan mentah, tetapi jauh lebih baik dimasak.</EggCassowaryFertilized.description>
   <EggCassowaryFertilized.label>telur kasuari (fertil)</EggCassowaryFertilized.label>
@@ -1753,7 +1753,7 @@
   <Leather_Pig.label>kulit babi</Leather_Pig.label>
   <Leather_Pig.description>Kulit babi yang disamak, dikeringkan, dan dikerok. Meskipun kulit yang layak, kulit ini tidak melindungi atau menyekat dengan baik.</Leather_Pig.description>
   <Leather_Rhinoceros.label>kulit badak</Leather_Rhinoceros.label>
-  <Leather_Rhinoceros.description>Tanned, dried, scraped rhinocerous skin. It is exceptionally durable in combat, but provides little protection from weather.</Leather_Rhinoceros.description>
+  <Leather_Rhinoceros.description>Kulit badak yang disamak, dikeringkan, dan dikerok. Kulit ini sangat awet dalam pertarungan, tetapi memberikan sedikit perlindungan dari cuaca.</Leather_Rhinoceros.description>
   <Leather_Thrumbo.label>bulu thrumbo</Leather_Thrumbo.label>
   <Leather_Thrumbo.description>Kulit berbulu thrumbo. Mewah dan luar biasa tahan lama. Digunakan untuk kerajinan berkualitas tertinggi karena isolasi dan kekuatannya.</Leather_Thrumbo.description>
   <Leather_Wolf.label>kulit serigala</Leather_Wolf.label>

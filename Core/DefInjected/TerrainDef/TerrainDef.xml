@@ -1,5 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
+  <AncientBridge.description>Jembatan kuno dari kayu. Anda dapat membangun struktur ringan di atas jembatan, tetapi hati-hati - jembatan rapuh. Jika jembatan jatuh, bangunan di atasnya juga ikut jatuh.</AncientBridge.description>
+  <AncientBridge.label>jembatan kuno</AncientBridge.label>
   <AncientConcrete.description>Lantai beton kuno.</AncientConcrete.description>
   <AncientConcrete.label>beton kuno</AncientConcrete.label>
   <AncientTile.description>Ubin logam kuno.</AncientTile.description>
@@ -18,20 +20,20 @@
   <Marsh.tools.0.label>water</Marsh.tools.0.label>
   <PackedDirt.label>tanah padat</PackedDirt.label>
   <Soil.label>tanah</Soil.label>
-  <Soil.tools.0.label>dirt</Soil.tools.0.label>
+  <Soil.tools.0.label>tanah</Soil.tools.0.label>
   <Underwall.label>di bawah tembok</Underwall.label>
   <WaterDeep.label>air dalam</WaterDeep.label>
-  <WaterDeep.tools.0.label>water</WaterDeep.tools.0.label>
+  <WaterDeep.tools.0.label>air</WaterDeep.tools.0.label>
   <WaterMovingChestDeep.label>air mengalir setinggi dada</WaterMovingChestDeep.label>
-  <WaterMovingChestDeep.tools.0.label>water</WaterMovingChestDeep.tools.0.label>
+  <WaterMovingChestDeep.tools.0.label>air</WaterMovingChestDeep.tools.0.label>
   <WaterMovingShallow.label>air dangkal yang mengalir</WaterMovingShallow.label>
-  <WaterMovingShallow.tools.0.label>water</WaterMovingShallow.tools.0.label>
+  <WaterMovingShallow.tools.0.label>air</WaterMovingShallow.tools.0.label>
   <WaterOceanDeep.label>air laut dalam</WaterOceanDeep.label>
-  <WaterOceanDeep.tools.0.label>water</WaterOceanDeep.tools.0.label>
+  <WaterOceanDeep.tools.0.label>air</WaterOceanDeep.tools.0.label>
   <WaterOceanShallow.label>air laut dangkal</WaterOceanShallow.label>
-  <WaterOceanShallow.tools.0.label>water</WaterOceanShallow.tools.0.label>
+  <WaterOceanShallow.tools.0.label>air</WaterOceanShallow.tools.0.label>
   <WaterShallow.label>air dangkal</WaterShallow.label>
-  <WaterShallow.tools.0.label>water</WaterShallow.tools.0.label>
+  <WaterShallow.tools.0.label>air</WaterShallow.tools.0.label>
   <Gravel.label>tanah berbatuan</Gravel.label>
   <Gravel.tools.0.label>kerikil</Gravel.tools.0.label>
   <Ice.label>Es</Ice.label>
@@ -50,15 +52,15 @@
   <SoilRich.tools.0.label>tanah</SoilRich.tools.0.label>
   <StrawMatting.description>Tirai jerami kasar untuk digunakan di kandang hewan. Murah dan hanya menerima sedikit kotoran.</StrawMatting.description>
   <StrawMatting.label>tirai jerami</StrawMatting.label>
-  <Concrete.description>Rough concrete. It is fast to walk on, cheap, and quick to build, but quite ugly.</Concrete.description>
+  <Concrete.description>Beton kasar. Murah dan cepat dibangun, tetapi juga cukup jelek.</Concrete.description>
   <Concrete.label>beton</Concrete.label>
-  <PavedTile.description>Concrete tiles. Cheap and quick to move around on, but neutral in terms of looks and slow to build.</PavedTile.description>
+  <PavedTile.description>Ubin beton. Murah, tetapi netral dari segi tampilan dan lambat dibangun.</PavedTile.description>
   <PavedTile.label>tegel beton</PavedTile.label>
   <WoodPlankFloor.description>Lantai papan kayu untuk perasaan hangat dan nyaman. Sambil cepat dipasang, sangat mudah terbakar.</WoodPlankFloor.description>
   <WoodPlankFloor.label>lantai kayu</WoodPlankFloor.label>
   <MetalTile.description>Ubin baja, untuk tampilan kapal luar angkasa. Ubin ini cepat dibersihkan dan mendapat bonus kebersihan untuk digunakan di lingkungan medis.</MetalTile.description>
   <MetalTile.label>metal tile</MetalTile.label>
-  <SilverTile.description>For a futuristic but royal look, silver tiles fit perfectly into luxurious rooms. They get a bonus to cleanliness.</SilverTile.description>
+  <SilverTile.description>Untuk tampilan futuristik tetapi mewah, ubin perak sangat cocok untuk ruangan mewah. Ubin ini cepat dibersihkan dan mendapat bonus kebersihan.</SilverTile.description>
   <SilverTile.label>tegel perak</SilverTile.label>
   <GoldTile.description>Untuk kelebihan mewah yang berlebihan, tidak ada yang mengalahkan tegel emas. Sangat mahal, sangat indah, dan orang akan mengira Anda sangat sombong jika benar-benar tinggal di atasnya.</GoldTile.description>
   <GoldTile.label>tegel emas</GoldTile.label>

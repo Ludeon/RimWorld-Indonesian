@@ -16,7 +16,7 @@
   <ShipBasics.discoveredLetterText>Meninggalkan planet ini berarti akhirnya bebas, dan mungkin bisa pulang.\n\nNamun, itu juga sangat berbahaya.\n\nKategori Kapal baru tersedia di menu Arsitek. Di sana Anda dapat membangun bagian kapal setelah meneliti teknologi yang sesuai. Kapal memerlukan beberapa bagian berbeda agar dapat diluncurkan, termasuk reaktor kapal.\n\nReaktor kapal memerlukan 15 hari untuk mengisi daya, dan banyak jiwa putus asa ingin meninggalkan planet ini. Setelah proses itu dimulai, reaktor kapal akan memancarkan tanda energi yang dapat dideteksi dari jarak ribuan kilometer. Para penyerbu akan berbondong-bondong menyerang Anda dalam gelombang dengan intensitas yang belum pernah Anda lihat. Mekanoid juga diketahui tertarik pada tanda energi seperti itu.\n\nSemua itu belum dimulai sampai Anda mengaktifkan reaktor kapal, tetapi setelah aktif serangannya akan ganas. Anda perlu menimbun sumber daya, senjata, dan pertahanan untuk menghadapi gempuran itu jika ingin melarikan diri hidup-hidup.</ShipBasics.discoveredLetterText>
   <ShipBasics.discoveredLetterTitle>Tentang: Meluncurkan kapal</ShipBasics.discoveredLetterTitle>
   <ShipBasics.label>dasar penerbangan antarbintang</ShipBasics.label>
-  <ShipComputerCore.description>Build a reward-signal system to persuade an existing AI persona core into serving as a ship's AI captain. Since people sleep during interstellar travel, an AI core is necessary to handle the complex decisions of a years-long starflight.</ShipComputerCore.description>
+  <ShipComputerCore.description>Bangun sistem sinyal hadiah untuk membujuk inti persona yang sudah ada agar menjadi kapten mesin kapal. Karena orang-orang tidur selama perjalanan antarbintang, inti persona diperlukan untuk menangani keputusan kompleks dari penerbangan bintang bertahun-tahun.</ShipComputerCore.description>
   <ShipComputerCore.label>AI persuasion</ShipComputerCore.label>
   <ShipCryptosleep.description>Bangun kapsul tidur krio yang diperkuat agar tahan terpapar ruang hampa, untuk mengangkut orang dalam perjalanan antarbintang yang berlangsung bertahun-tahun.</ShipCryptosleep.description>
   <ShipCryptosleep.label>kapsul tidur krio tahan ruang hampa</ShipCryptosleep.label>
@@ -101,7 +101,7 @@
   <IEDs.label>IED</IEDs.label>
   <IEDs.description>Bangun jebakan improvisasi dari segala jenis peluru mortir.</IEDs.description>
   <Machining.label>permesinan</Machining.label>
-  <Machining.description>Build machining tables to craft guns, grenades, flak armor, and to disassemble dead mechanoids for resources.</Machining.description>
+  <Machining.description>Bangun meja permesinan untuk membuat senjata api, granat, rompi flak, dan menghancurkan mekanoid mati untuk diambil sumber dayanya.</Machining.description>
   <Mortars.label>mortir</Mortars.label>
   <Mortars.description>Bangun mortir yang dapat melontarkan peluru jarak jauh - bahkan melewati dinding.</Mortars.description>
   <NutrientPaste.label>pasta nutrisi</NutrientPaste.label>
@@ -111,7 +111,7 @@
   <Prosthetics.label>prostetik</Prosthetics.label>
   <Prosthetics.description>Bangun bagian tubuh prostetik yang murah untuk menggantikan anggota tubuh yang hilang. Memerlukan dokter terampil untuk memasangnya.</Prosthetics.description>
   <SmokepopBelt.label>smokepop belts</SmokepopBelt.label>
-  <SmokepopBelt.description>Build smokepop belts which generate an automatic defensive smokescreen when the user is shot.</SmokepopBelt.description>
+  <SmokepopBelt.description>Bangun paket smokepop yang memungkinkan pemakainya mengaktifkan layar asap defensif.</SmokepopBelt.description>
   <SolarPanels.label>panel surya</SolarPanels.label>
   <SolarPanels.description>Bangun panel surya untuk pembangkit listrik.</SolarPanels.description>
   <SterileMaterials.label>bahan steril</SterileMaterials.label>
@@ -129,7 +129,7 @@
   <ComplexClothing.label>pakaian rumit</ComplexClothing.label>
   <ComplexClothing.description>Jahit pakaian rumit seperti celana, duster, dan topi koboi.</ComplexClothing.description>
   <ComplexFurniture.label>perabot rumit</ComplexFurniture.label>
-  <ComplexFurniture.description>Build complex furniture like beds, end tables, dining chairs, armchairs, dressers, tool cabinets, billiard tables, and poker tables, vents, sarcophagi, and more.</ComplexFurniture.description>
+  <ComplexFurniture.description>Bangun furnitur kompleks seperti tempat tidur, meja samping, kursi makan, kursi berlengan, lemari, kabinet perkakas, meja biliar, dan meja poker, ventilasi, sarkofagus, dan lainnya.</ComplexFurniture.description>
   <Devilstrand.label>devilstrand</Devilstrand.label>
   <Devilstrand.description>Tanam devilstrand, jamur tumbuh lambat yang menghasilkan serat tanaman sangat tangguh dan tahan panas.</Devilstrand.description>
   <DrugProduction.label>produksi obat</DrugProduction.label>
@@ -145,7 +145,7 @@
   <Pemmican.label>pemikan</Pemmican.label>
   <Pemmican.description>Buat pemmican, campuran awetan daging dan bahan tanaman yang tidak cepat rusak untuk waktu lama. Cocok untuk perjalanan.</Pemmican.description>
   <PenoxycylineProduction.label>produksi penoxycyline</PenoxycylineProduction.label>
-  <PenoxycylineProduction.description>Produce penoxycline, a disease prevention drug which blocks plague, malaria, and more before they start.</PenoxycylineProduction.description>
+  <PenoxycylineProduction.description>Produksi penoxycyline, obat pencegah penyakit yang memblokir wabah, malaria, dan lainnya sebelum mulai.</PenoxycylineProduction.description>
   <PlateArmor.label>armor lempeng</PlateArmor.label>
   <PlateArmor.description>Tempa setelan armor lempeng dari logam atau kayu. Armor berat ini terasa memperlambat gerakan, tetapi melindungi dengan sangat efektif.</PlateArmor.description>
   <PsychiteRefining.label>pemurnian psychite</PsychiteRefining.label>

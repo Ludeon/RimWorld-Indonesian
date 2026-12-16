@@ -20,10 +20,10 @@
   <Cat.label>kucing</Cat.label>
   <Cat.lifeStages.0.label>anak kucing</Cat.lifeStages.0.label>
   <Chicken.label>ayam</Chicken.label>
-  <Chicken.labelFemale>hen</Chicken.labelFemale>
-  <Chicken.labelMale>rooster</Chicken.labelMale>
-  <Chicken.lifeStages.0.label>chick</Chicken.lifeStages.0.label>
-  <Chicken.lifeStages.1.labelMale>cockerel</Chicken.lifeStages.1.labelMale>
+  <Chicken.labelFemale>ayam betina</Chicken.labelFemale>
+  <Chicken.labelMale>ayam jantan</Chicken.labelMale>
+  <Chicken.lifeStages.0.label>anak ayam</Chicken.lifeStages.0.label>
+  <Chicken.lifeStages.1.labelMale>ayam jantan muda</Chicken.lifeStages.1.labelMale>
   <Cobra.label>kobra</Cobra.label>
   <Colonist.label>kolonis</Colonist.label>
   <Cougar.label>puma</Cougar.label>
@@ -69,23 +69,23 @@
   <LabradorRetriever.lifeStages.0.labelPlural>anak-anak anjing labrador</LabradorRetriever.lifeStages.0.labelPlural>
   <Lynx.label>lynx</Lynx.label>
   <Lynx.labelPlural>lynx</Lynx.labelPlural>
-  <Lynx.lifeStages.0.label>lynx kitten</Lynx.lifeStages.0.label>
+  <Lynx.lifeStages.0.label>anak lynx</Lynx.lifeStages.0.label>
   <Mech_CentipedeBlaster.label>kelabang blaster</Mech_CentipedeBlaster.label>
   <Mech_Pikeman.labelPlural>pikeman</Mech_Pikeman.labelPlural>
   <Mech_Termite_Breach.label>rayap</Mech_Termite_Breach.label>
   <Megascarab.label>megascarab</Megascarab.label>
   <Megaspider.label>megaspider</Megaspider.label>
-  <Mercenary_Elite.label>elite mercenary</Mercenary_Elite.label>
-  <Mercenary_Elite.labelPlural>elite mercenaries</Mercenary_Elite.labelPlural>
+  <Mercenary_Elite.label>tentara bayaran elit</Mercenary_Elite.label>
+  <Mercenary_Elite.labelPlural>tentara bayaran elit</Mercenary_Elite.labelPlural>
   <Mercenary_Elite_Acidifier.label>tentara bayaran elite</Mercenary_Elite_Acidifier.label>
   <Mercenary_Elite_Acidifier.labelPlural>para tentara bayaran elite</Mercenary_Elite_Acidifier.labelPlural>
-  <Mercenary_Gunner.label>mercenary gunner</Mercenary_Gunner.label>
+  <Mercenary_Gunner.label>penembak tentara bayaran</Mercenary_Gunner.label>
   <Mercenary_Gunner_Acidifier.label>penembak tentara bayaran</Mercenary_Gunner_Acidifier.label>
   <Mercenary_Heavy.label>tentara bayaran berat</Mercenary_Heavy.label>
   <Mercenary_Heavy.labelPlural>tentara bayaran berat</Mercenary_Heavy.labelPlural>
   <Mercenary_Slasher.label>petarung jarak dekat tentara bayaran</Mercenary_Slasher.label>
   <Mercenary_Slasher_Acidifier.label>petarung jarak dekat tentara bayaran</Mercenary_Slasher_Acidifier.label>
-  <Mercenary_Sniper.label>mercenary sniper</Mercenary_Sniper.label>
+  <Mercenary_Sniper.label>penembak jitu tentara bayaran</Mercenary_Sniper.label>
   <Mercenary_Sniper_Acidifier.label>penembak runduk tentara bayaran</Mercenary_Sniper_Acidifier.label>
   <Monkey.label>monyet</Monkey.label>
   <Muffalo.label>muffalo</Muffalo.label>
@@ -96,8 +96,8 @@
   <Ostrich.labelPlural>burung unta</Ostrich.labelPlural>
   <Panther.label>macan kumbang</Panther.label>
   <Pig.label>babi</Pig.label>
-  <Pig.labelFemale>sow</Pig.labelFemale>
-  <Pig.lifeStages.0.label>piglet</Pig.lifeStages.0.label>
+  <Pig.labelFemale>babi betina</Pig.labelFemale>
+  <Pig.lifeStages.0.label>anak babi</Pig.lifeStages.0.label>
   <Pirate.label>penembak bajak laut</Pirate.label>
   <PirateBoss.label>bos</PirateBoss.label>
   <PirateBoss.labelPlural>para bos</PirateBoss.labelPlural>
@@ -105,11 +105,11 @@
   <Rhinoceros.labelPlural>badak</Rhinoceros.labelPlural>
   <Scavenger.label>penembak pemulung</Scavenger.label>
   <Sheep.label>domba</Sheep.label>
-  <Sheep.labelFemale>ewe</Sheep.labelFemale>
-  <Sheep.labelMale>ram</Sheep.labelMale>
+  <Sheep.labelFemale>domba betina</Sheep.labelFemale>
+  <Sheep.labelMale>domba jantan</Sheep.labelMale>
   <Sheep.labelPlural>domba</Sheep.labelPlural>
-  <Sheep.lifeStages.0.label>lamb</Sheep.lifeStages.0.label>
-  <Sheep.lifeStages.0.labelPlural>lambs</Sheep.lifeStages.0.labelPlural>
+  <Sheep.lifeStages.0.label>anak domba</Sheep.lifeStages.0.label>
+  <Sheep.lifeStages.0.labelPlural>anak domba</Sheep.lifeStages.0.labelPlural>
   <Slave.label>budak</Slave.label>
   <Snowhare.label>kelinci salju</Snowhare.label>
   <SpaceRefugee.label>pengungsi antariksa</SpaceRefugee.label>
@@ -122,8 +122,8 @@
   <StrangerInBlack.labelPlural>orang-orang berpakaian hitam</StrangerInBlack.labelPlural>
   <Thrasher.label>pemukul pemulung</Thrasher.label>
   <Thrumbo.label>thrumbo</Thrumbo.label>
-  <Thrumbo.lifeStages.0.label>thrumbo calf</Thrumbo.lifeStages.0.label>
-  <Thrumbo.lifeStages.0.labelPlural>thrumbo calves</Thrumbo.lifeStages.0.labelPlural>
+  <Thrumbo.lifeStages.0.label>anak thrumbo</Thrumbo.lifeStages.0.label>
+  <Thrumbo.lifeStages.0.labelPlural>anak thrumbo</Thrumbo.lifeStages.0.labelPlural>
   <Tortoise.label>kura-kura darat</Tortoise.label>
   <Town_Councilman.label>anggota dewan kota</Town_Councilman.label>
   <Town_Councilman.labelPlural>anggota dewan kota</Town_Councilman.labelPlural>

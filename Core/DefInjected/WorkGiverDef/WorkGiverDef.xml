@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <BasicReleasePrisoner.gerund>releasing</BasicReleasePrisoner.gerund>
-  <BasicReleasePrisoner.label>release prisoners</BasicReleasePrisoner.label>
-  <BasicReleasePrisoner.verb>release</BasicReleasePrisoner.verb>
+  <BasicReleasePrisoner.gerund>melepaskan</BasicReleasePrisoner.gerund>
+  <BasicReleasePrisoner.label>lepaskan tahanan</BasicReleasePrisoner.label>
+  <BasicReleasePrisoner.verb>lepaskan</BasicReleasePrisoner.verb>
   <BuildRoofs.gerund>membangun atap</BuildRoofs.gerund>
   <BuildRoofs.label>bangun atap</BuildRoofs.label>
   <BuildRoofs.verb>membangun atap</BuildRoofs.verb>
@@ -183,9 +183,9 @@
   <Hack.gerund>meretas</Hack.gerund>
   <Hack.label>retas bangunan</Hack.label>
   <Hack.verb>meretas</Hack.verb>
-  <HandlingFeedPatientAnimals.gerund>feeding</HandlingFeedPatientAnimals.gerund>
-  <HandlingFeedPatientAnimals.label>feed animals</HandlingFeedPatientAnimals.label>
-  <HandlingFeedPatientAnimals.verb>feed</HandlingFeedPatientAnimals.verb>
+  <HandlingFeedPatientAnimals.gerund>memberi makan</HandlingFeedPatientAnimals.gerund>
+  <HandlingFeedPatientAnimals.label>beri makan hewan</HandlingFeedPatientAnimals.label>
+  <HandlingFeedPatientAnimals.verb>beri makan</HandlingFeedPatientAnimals.verb>
   <HaulCorpses.gerund>mengangkut</HaulCorpses.gerund>
   <HaulCorpses.label>angkut jenazah</HaulCorpses.label>
   <HaulCorpses.verb>mengangkut</HaulCorpses.verb>

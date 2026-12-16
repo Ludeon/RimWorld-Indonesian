@@ -20,13 +20,13 @@
   <Ability_Range.label>jangkauan</Ability_Range.label>
   <Ability_RequiredPsylink.description>Tingkat psylink minimum yang diperlukan untuk menggunakan kemampuan ini.</Ability_RequiredPsylink.description>
   <Ability_RequiredPsylink.label>tingkat psylink</Ability_RequiredPsylink.label>
-  <AccuracyLong.description>The weapon's accuracy at a distance of 40 cells or more. An actual shot's chance to hit will also be affected by other factors.</AccuracyLong.description>
+  <AccuracyLong.description>Akurasi senjata pada jarak 40 sel atau lebih.\n\nPeluang tembakan aktual untuk mengenai juga dipengaruhi faktor lain.</AccuracyLong.description>
   <AccuracyLong.label>Akurasi (jauh)</AccuracyLong.label>
-  <AccuracyMedium.description>The weapon's accuracy at a distance of 25 cells. An actual shot's chance to hit will also be affected by other factors.</AccuracyMedium.description>
+  <AccuracyMedium.description>Akurasi senjata pada jarak 25 sel.\n\nPeluang tembakan aktual untuk mengenai juga dipengaruhi faktor lain.</AccuracyMedium.description>
   <AccuracyMedium.label>Akurasi (menengah)</AccuracyMedium.label>
-  <AccuracyShort.description>The weapon's accuracy at a distance of 12 cells. An actual shot's chance to hit will also be affected by other factors.</AccuracyShort.description>
+  <AccuracyShort.description>Akurasi senjata pada jarak 12 sel.\n\nPeluang tembakan aktual untuk mengenai juga dipengaruhi faktor lain.</AccuracyShort.description>
   <AccuracyShort.label>Akurasi (dekat)</AccuracyShort.label>
-  <AccuracyTouch.description>The weapon's accuracy at a distance of 3 cells or less. An actual shot's chance to hit will also be affected by other factors.</AccuracyTouch.description>
+  <AccuracyTouch.description>Akurasi senjata pada jarak 3 sel atau kurang.\n\nPeluang tembakan aktual untuk mengenai juga dipengaruhi faktor lain.</AccuracyTouch.description>
   <AccuracyTouch.label>Akurasi (sangat dekat)</AccuracyTouch.label>
   <AimingDelayFactor.description>Waktu yang dibutuhkan untuk menembak setelah memilih sasaran.</AimingDelayFactor.description>
   <AimingDelayFactor.label>waktu membidik</AimingDelayFactor.label>
@@ -139,17 +139,17 @@
   <MeditationFocusStrength.description>Tambahan fokus psikis yang diperoleh seseorang saat bermeditasi dengan memusatkan perhatian pada benda ini, di luar laju dasar fokus psikisnya.\n\nNilai ini dapat berubah tergantung lingkungan dan orang yang bermeditasi.</MeditationFocusStrength.description>
   <MeditationFocusStrength.formatString>{0} / hari</MeditationFocusStrength.formatString>
   <MeditationFocusStrength.label>bonus fokus meditasi</MeditationFocusStrength.label>
-  <MeleeArmorPenetration.description>Average armor penetration of all attacks in melee combat. This stat includes currently used weapon.</MeleeArmorPenetration.description>
+  <MeleeArmorPenetration.description>Rata-rata penetrasi armor semua serangan dalam pertarungan jarak dekat.\n\nStat ini mencakup senjata yang sedang digunakan.</MeleeArmorPenetration.description>
   <MeleeArmorPenetration.label>penetrasi armor jarak dekat</MeleeArmorPenetration.label>
   <MeleeCooldownFactor.description>Pengali waktu pemulihan makhluk ini setelah melancarkan serangan jarak dekat.</MeleeCooldownFactor.description>
   <MeleeCooldownFactor.label>jeda serangan jarak dekat</MeleeCooldownFactor.label>
-  <MeleeDPS.description>Average damage per second in melee combat. This stat ignores target defenses like dodging and armor.</MeleeDPS.description>
+  <MeleeDPS.description>Rata-rata kerusakan per detik dalam pertarungan jarak dekat.\n\nStat ini mengabaikan pertahanan target seperti penghindaran dan armor.</MeleeDPS.description>
   <MeleeDPS.label>DPS jarak dekat</MeleeDPS.label>
   <MeleeDamageFactor.description>Pengali jumlah kerusakan jarak dekat yang ditimbulkan orang ini.</MeleeDamageFactor.description>
   <MeleeDamageFactor.label>pengali kerusakan jarak dekat</MeleeDamageFactor.label>
   <MeleeDodgeChance.description>Peluang menghindar dari serangan jarak dekat yang seharusnya mengenai sasaran.\n\nKarakter tidak akan menghindar saat membidik atau menembakkan senjata jarak jauh.</MeleeDodgeChance.description>
   <MeleeDodgeChance.label>peluang mengelak jarak dekat</MeleeDodgeChance.label>
-  <MeleeHitChance.description>Chance to hit a target in melee. The target can still dodge even if we would've hit.</MeleeHitChance.description>
+  <MeleeHitChance.description>Peluang mengenai target dalam pertarungan jarak dekat.\n\nTarget tetap dapat menghindar meski kita akan mengenainya.</MeleeHitChance.description>
   <MeleeHitChance.label>peluang mengenai sasaran jarak dekat</MeleeHitChance.label>
   <MeleeWeapon_AverageArmorPenetration.description>Rata-rata penetrasi armor dalam pertarungan jarak dekat.</MeleeWeapon_AverageArmorPenetration.description>
   <MeleeWeapon_AverageArmorPenetration.label>penetrasi armor jarak dekat</MeleeWeapon_AverageArmorPenetration.label>
@@ -203,14 +203,14 @@
   <RangedWeapon_Cooldown.description>Waktu pemulihan setelah menembakkan senjata ini.</RangedWeapon_Cooldown.description>
   <RangedWeapon_Cooldown.formatString>{0} dtk</RangedWeapon_Cooldown.formatString>
   <RangedWeapon_Cooldown.label>jeda senjata jarak jauh</RangedWeapon_Cooldown.label>
-  <RangedWeapon_DamageMultiplier.description>A damage multiplier applied to projectiles fired from this weapon.</RangedWeapon_DamageMultiplier.description>
+  <RangedWeapon_DamageMultiplier.description>Pengali yang diterapkan pada kerusakan senjata ini.</RangedWeapon_DamageMultiplier.description>
   <RangedWeapon_DamageMultiplier.label>pengali kerusakan</RangedWeapon_DamageMultiplier.label>
   <RangedWeapon_RangeMultiplier.description>Pengali yang diterapkan pada jangkauan senjata ini.</RangedWeapon_RangeMultiplier.description>
   <RangedWeapon_RangeMultiplier.label>pengali jangkauan</RangedWeapon_RangeMultiplier.label>
   <RangedWeapon_WarmupMultiplier.description>Pengali waktu persiapan bidik senjata ini.</RangedWeapon_WarmupMultiplier.description>
   <RangedWeapon_WarmupMultiplier.label>pengali waktu membidik</RangedWeapon_WarmupMultiplier.label>
   <ResearchSpeedFactor.parts.3.customLabel>kamar cleanliness</ResearchSpeedFactor.parts.3.customLabel>
-  <ResearchSpeedFactor.parts.4.customLabel>Reading bonus</ResearchSpeedFactor.parts.4.customLabel>
+  <ResearchSpeedFactor.parts.4.customLabel>bonus membaca</ResearchSpeedFactor.parts.4.customLabel>
   <RestFallRateFactor.description>Pengali laju berkurangnya kebutuhan tidur seseorang.</RestFallRateFactor.description>
   <RestFallRateFactor.label>laju berkurangnya tidur</RestFallRateFactor.label>
   <RestRateMultiplier.description>Pengali kecepatan makhluk ini memulihkan istirahat saat tidur.</RestRateMultiplier.description>
@@ -273,7 +273,7 @@
   <WorkSpeedGlobal.description>Pengali kecepatan karakter dalam melakukan semua jenis pekerjaan.</WorkSpeedGlobal.description>
   <WorkSpeedGlobal.label>kecepatan kerja global</WorkSpeedGlobal.label>
   <WorkSpeedGlobal.parts.2.label>Tambahan dari mechanitor</WorkSpeedGlobal.parts.2.label>
-  <WorkToBuild.description>The base amount of work it takes to build a structure, once all materials are gathered.</WorkToBuild.description>
+  <WorkToBuild.description>Jumlah dasar pekerjaan yang dibutuhkan untuk membangun struktur, setelah semua bahan terkumpul.\n\nPekerjaan yang dibutuhkan untuk membongkar struktur juga didasarkan pada ini.</WorkToBuild.description>
   <WorkToBuild.label>kerja untuk membangun</WorkToBuild.label>
   <WorkToMake.description>jumlah kerja yang harus dilakukan untuk membuat sebuah barang, ketika semua materi dikumpulkan.</WorkToMake.description>
   <WorkToMake.label>jumlah kerja untuk dibuat</WorkToMake.label>
@@ -370,7 +370,7 @@
   <HuntingStealth.label>kerahasiaan berburu</HuntingStealth.label>
   <HuntingStealth.description>Statistik ini mengurangi peluang hewan yang diburu menyerang pemburu.\n\nSkor 0% berarti tidak ada pengurangan.\nSkor 100% berarti hewan tidak pernah menyerang.</HuntingStealth.description>
   <MiningSpeed.label>kecepatan menambang</MiningSpeed.label>
-  <MiningSpeed.description>A speed at which this person digs at walls and drills for deep resources.</MiningSpeed.description>
+  <MiningSpeed.description>Kecepatan seseorang saat menggali dinding.</MiningSpeed.description>
   <MiningYield.label>hasil penambangan</MiningYield.label>
   <MiningYield.description>Persentase sumber daya yang ditambang yang akan dihasilkan oleh penambang.\n\nHal ini berlaku untuk penambangan dinding maupun penambangan dengan bor dalam.\nHal ini tidak memengaruhi laju produksi bongkahan batu dari bor dalam.</MiningYield.description>
   <PlantHarvestYield.label>hasil panen tanaman</PlantHarvestYield.label>

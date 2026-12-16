@@ -41,7 +41,7 @@
   <Burn.injuryProps.destroyedOutLabel>dihancurkan</Burn.injuryProps.destroyedOutLabel>
   <Carcinoma.stages.5.label>kanker stadium akhir</Carcinoma.stages.5.label>
   <CatatonicBreakdown.labelNoun>sebuah kolaps mental</CatatonicBreakdown.labelNoun>
-  <Crush.comps.2.permanentLabel>mangled scar</Crush.comps.2.permanentLabel>
+  <Crush.comps.2.permanentLabel>bekas luka parah</Crush.comps.2.permanentLabel>
   <CryptosleepSickness.descriptionShort>Efek setelah penggunaan cryptosleep pod termasuk pusing, mual, dan muntah</CryptosleepSickness.descriptionShort>
   <DEV_Unburnable.description>Tidak dapat terbakar.</DEV_Unburnable.description>
   <DEV_Unburnable.label>antiapi</DEV_Unburnable.label>
@@ -73,7 +73,7 @@
   <Misc.comps.0.labelSolidTendedWell>dipasang</Misc.comps.0.labelSolidTendedWell>
   <Misc.comps.0.labelTendedWell>dibalut</Misc.comps.0.labelTendedWell>
   <Misc.comps.0.labelTendedWellInner>disulam</Misc.comps.0.labelTendedWellInner>
-  <Misc.comps.1.permanentLabel>scar</Misc.comps.1.permanentLabel>
+  <Misc.comps.1.permanentLabel>bekas luka</Misc.comps.1.permanentLabel>
   <Misc.injuryProps.destroyedLabel>dihancurkan</Misc.injuryProps.destroyedLabel>
   <MissingBodyPart.description>Satu bagian tubuh hilang seluruhnya.</MissingBodyPart.description>
   <MissingBodyPart.label>bagian tubuh hilang</MissingBodyPart.label>
@@ -99,8 +99,8 @@
   <ResurrectionPsychosis.stages.5.label>total</ResurrectionPsychosis.stages.5.label>
   <ResurrectionPsychosis.stages.6.label>katatonik</ResurrectionPsychosis.stages.6.label>
   <Scaria.inspectString>Terinfeksi skaria.</Scaria.inspectString>
-  <Scaria.renderNodeProperties.0.debugLabel>Scaria sores</Scaria.renderNodeProperties.0.debugLabel>
-  <Scaria.renderNodeProperties.1.debugLabel>Scaria sores</Scaria.renderNodeProperties.1.debugLabel>
+  <Scaria.renderNodeProperties.0.debugLabel>luka skaria</Scaria.renderNodeProperties.0.debugLabel>
+  <Scaria.renderNodeProperties.1.debugLabel>luka skaria</Scaria.renderNodeProperties.1.debugLabel>
   <ScariaInfection.comps.3.letterLabel>Scaria: {PAWN_nameDef}</ScariaInfection.comps.3.letterLabel>
   <ScariaInfection.comps.3.letterText>{PAWN_nameDef} mengidap skaria akibat infeksi {PAWN_possessive}, membuat {PAWN_objective} mengamuk. Skaria dapat disembuhkan dengan operasi medis khusus, tetapi {PAWN_nameDef} harus ditumbangkan terlebih dahulu.</ScariaInfection.comps.3.letterText>
   <SimpleProstheticArm.comps.0.tools.0.label>tangan</SimpleProstheticArm.comps.0.tools.0.label>
