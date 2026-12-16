@@ -8,6 +8,19 @@ _(Dihitung dengan dibandingkan ke sumber EN 1.7.)_
 **Keyed vs EN:** hilang 0, asing 0 (8211 key EN)
 **Key DefInjected tak terindeks EN statis:** 4958 (umumnya field warisan ParentName; pemeriksaan otoritatif: TranslationReport dalam game)
 
+## Ringkasan per DLC
+
+| DLC | File selesai | Total file | % | Key EN | Key hilang | Key asing | Tak terindeks |
+|---|---|---|---|---|---|---|---|
+| Core | 153 | 153 | 100.00% | 4895 | 0 | 0 | 709 |
+| Royalty | 134 | 134 | 100.00% | 307 | 0 | 0 | 384 |
+| Ideology | 276 | 276 | 100.00% | 916 | 0 | 0 | 1398 |
+| Biotech | 192 | 192 | 100.00% | 975 | 0 | 0 | 693 |
+| Anomaly | 163 | 163 | 100.00% | 769 | 0 | 0 | 878 |
+| Odyssey | 182 | 182 | 100.00% | 360 | 0 | 0 | 896 |
+
+## Checklist file DefInjected
+
 - [x] Anomaly/DefInjected/AbilityDef/Abilities.xml
 - [x] Anomaly/DefInjected/AbilityDef/Weapons_Ranged.xml
 - [x] Anomaly/DefInjected/AnomalyPlaystyleDef/AnomalyPlaystyles.xml

@@ -219,6 +219,7 @@ def main():
     mode_note = "dibandingkan ke sumber EN 1.7"
     en_dotted = en_grammar = en_keyed = en_tkey = None
     unknown_keys = set()
+    unknown_by_dlc = defaultdict(set)
     if en_root:
         en_dotted, en_grammar, en_keyed, en_tkey = build_en_index(en_root)
     else:
@@ -243,10 +244,14 @@ def main():
                 done = True
                 for kind, key, val in leaves:
                     en_vals = en_dotted.get(key) if kind == "dot" else en_grammar.get(key)
+                    ukey = None
                     if kind == "dot" and key not in en_dotted and key not in en_tkey:
-                        unknown_keys.add(key)
+                        ukey = key
                     elif kind == "gram" and key not in en_grammar:
-                        unknown_keys.add(f"{key[0]}:{key[1]}")
+                        ukey = f"{key[0]}:{key[1]}"
+                    if ukey is not None:
+                        unknown_keys.add(ukey)
+                        unknown_by_dlc[fp.split(os.sep)[0]].add(ukey)
                     if not is_done_value(val, en_vals):
                         done = False
                         break
@@ -264,11 +269,24 @@ def main():
                         continue
             (translated if done else untranslated).append(fp)
 
-    # Cakupan Keyed terhadap EN (global lintas-DLC)
+    # Cakupan Keyed terhadap EN (global lintas-DLC + per DLC)
     keyed_missing = keyed_foreign = None
+    en_keyed_by_dlc = {}
+    id_keyed_by_dlc = {}
     if en_keyed is not None:
         id_keyed = set()
         for dlc in DLCS:
+            en_dlc = set()
+            for kf in glob.glob(os.path.join(en_root, dlc, "Languages", "English", "Keyed", "*.xml")):
+                try:
+                    kroot = ET.parse(kf).getroot()
+                except Exception:
+                    continue
+                for ch in kroot:
+                    if isinstance(ch.tag, str) and len(ch) == 0:
+                        en_dlc.add(ch.tag)
+            en_keyed_by_dlc[dlc] = en_dlc
+            id_dlc = set()
             for kf in glob.glob(os.path.join(dlc, "Keyed", "*.xml")):
                 try:
                     kroot = ET.parse(kf).getroot()
@@ -276,7 +294,9 @@ def main():
                     continue
                 for ch in kroot:
                     if isinstance(ch.tag, str) and len(ch) == 0:
-                        id_keyed.add(ch.tag)
+                        id_dlc.add(ch.tag)
+            id_keyed_by_dlc[dlc] = id_dlc
+            id_keyed |= id_dlc
         keyed_missing = sorted(en_keyed - id_keyed)
         keyed_foreign = sorted(id_keyed - en_keyed)
 
@@ -297,6 +317,19 @@ def main():
             f.write(f"**Key DefInjected tak terindeks EN statis:** {len(unknown_keys)} "
                     "(umumnya field warisan ParentName; pemeriksaan otoritatif: "
                     "TranslationReport dalam game)\n\n")
+            # Ringkasan per DLC (checklist di bawah tetap per file, terurut per path DLC)
+            f.write("## Ringkasan per DLC\n\n")
+            f.write("| DLC | File selesai | Total file | % | Key EN | Key hilang | Key asing | Tak terindeks |\n")
+            f.write("|---|---|---|---|---|---|---|---|\n")
+            for dlc in DLCS:
+                done_d = sum(1 for fp in translated if fp.split(os.sep)[0] == dlc)
+                tot_d = done_d + sum(1 for fp in untranslated if fp.split(os.sep)[0] == dlc)
+                pct_d = (done_d / tot_d * 100) if tot_d else 0
+                en_d = en_keyed_by_dlc.get(dlc, set())
+                id_d = id_keyed_by_dlc.get(dlc, set())
+                f.write(f"| {dlc} | {done_d} | {tot_d} | {pct_d:.2f}% | {len(en_d)} | "
+                        f"{len(en_d - id_d)} | {len(id_d - en_d)} | {len(unknown_by_dlc.get(dlc, set()))} |\n")
+            f.write("\n## Checklist file DefInjected\n\n")
         for fp in translated:
             f.write(f"- [x] {fp}\n")
         for fp in untranslated:
