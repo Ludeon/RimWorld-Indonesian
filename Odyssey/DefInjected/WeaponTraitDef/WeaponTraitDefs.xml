@@ -303,4 +303,12 @@
   <PrecisionScope.traitAdjectives.0>trackscope</PrecisionScope.traitAdjectives.0>
   <EMPPulser.traitAdjectives.1>EMP</EMPPulser.traitAdjectives.1>
   <EMPLauncher.traitAdjectives.0>EMP</EMPLauncher.traitAdjectives.0>
+  <BioferriteBurner.label>pembakar bioferrit</BioferriteBurner.label>
+  <BioferriteBurner.description>Senjata ini memiliki unit penyembur api bertenaga bioferrit. Pembakarnya menghasilkan semburan api dari muatan bioferrit bertekanan. Setelah digunakan, senjata harus dimuat ulang menggunakan bioferrit.</BioferriteBurner.description>
+  <BioferriteBurner.abilityProps.chargeNoun>muatan burner</BioferriteBurner.abilityProps.chargeNoun>
+  <BioferriteBurner.abilityProps.cooldownGerund>dalam pendinginan</BioferriteBurner.abilityProps.cooldownGerund>
+  <BioferriteBurner.traitAdjectives.0>menyala</BioferriteBurner.traitAdjectives.0>
+  <BioferriteBurner.traitAdjectives.1>api</BioferriteBurner.traitAdjectives.1>
+  <BioferriteBurner.traitAdjectives.2>berapi-api</BioferriteBurner.traitAdjectives.2>
+  <BioferriteBurner.traitAdjectives.3>terbakar</BioferriteBurner.traitAdjectives.3>
 </LanguageData>

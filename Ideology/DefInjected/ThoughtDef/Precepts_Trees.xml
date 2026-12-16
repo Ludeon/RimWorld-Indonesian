@@ -1,9 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <!-- EN: Gauranlen connection -->
-  <GauranlenConnectionDesired.stages.Gauranlen_connection.label>koneksi Gauranlen</GauranlenConnectionDesired.stages.Gauranlen_connection.label>
   <!-- EN: I am happily connected to a Gauranlen tree. -->
-  <GauranlenConnectionDesired.stages.Gauranlen_connection.description>Aku dengan senang hati terhubung dengan pohon Gauranlen.</GauranlenConnectionDesired.stages.Gauranlen_connection.description>
   <!-- EN: healthy trees -->
   <TreeDensityReduced.stages.healthy_trees.label>pohon sehat</TreeDensityReduced.stages.healthy_trees.label>
   <!-- EN: In the past quadrum, we didn't destroy many trees at all. Harmony with the trees is the basic foundation for a good life. -->
@@ -72,4 +70,26 @@
   <TreesDesired.stages.trees_sorely_missed.label>pohon sangat dirindukan</TreesDesired.stages.trees_sorely_missed.label>
   <!-- EN: It has been way too long since I've been near a tree! -->
   <TreesDesired.stages.trees_sorely_missed.description>Sudah terlalu lama sejak aku berada di dekat pohon!</TreesDesired.stages.trees_sorely_missed.description>
+  <TreesDesired.stages.amazing_tree-0.label>pohon menakjubkan</TreesDesired.stages.amazing_tree-0.label>
+  <TreesDesired.stages.amazing_tree-0.description>Aku baru saja bertemu pohon masif yang indah — tempat kedudukan moralitas secara fisik!</TreesDesired.stages.amazing_tree-0.description>
+  <TreesDesired.stages.amazing_tree-1.label>pohon menakjubkan</TreesDesired.stages.amazing_tree-1.label>
+  <TreesDesired.stages.amazing_tree-1.description>Aku baru-baru ini bertemu pohon masif yang indah.</TreesDesired.stages.amazing_tree-1.description>
+  <TreesDesired.stages.no_tree-0.label>tidak ada pohon</TreesDesired.stages.no_tree-0.label>
+  <TreesDesired.stages.no_tree-0.description>Aku sudah lama tidak berada di dekat pohon apa pun.</TreesDesired.stages.no_tree-0.description>
+  <TreesDesired.stages.no_tree-1.label>tidak ada pohon</TreesDesired.stages.no_tree-1.label>
+  <TreesDesired.stages.no_tree-1.description>Aku merindukan adanya pohon di sekitarku.</TreesDesired.stages.no_tree-1.description>
+  <TreesDesired.stages.trees_missed-0.label>pohon dirindukan</TreesDesired.stages.trees_missed-0.label>
+  <TreesDesired.stages.trees_missed-0.description>Sudah lama sejak aku berada di dekat pohon.</TreesDesired.stages.trees_missed-0.description>
+  <TreesDesired.stages.trees_missed-1.label>pohon dirindukan</TreesDesired.stages.trees_missed-1.label>
+  <TreesDesired.stages.trees_missed-1.description>Sudah terlalu lama sejak aku berada di dekat pohon.</TreesDesired.stages.trees_missed-1.description>
+  <GauranlenConnectionDesired.stages.want_Gauranlen_connection-0.label>ingin terhubung dengan Gauranlen</GauranlenConnectionDesired.stages.want_Gauranlen_connection-0.label>
+  <GauranlenConnectionDesired.stages.want_Gauranlen_connection-1.label>ingin terhubung dengan Gauranlen</GauranlenConnectionDesired.stages.want_Gauranlen_connection-1.label>
+  <GauranlenConnectionDesired.stages.want_Gauranlen_connection-2.label>ingin terhubung dengan Gauranlen</GauranlenConnectionDesired.stages.want_Gauranlen_connection-2.label>
+  <GauranlenConnectionDesired.stages.want_Gauranlen_connection-3.label>ingin terhubung dengan Gauranlen</GauranlenConnectionDesired.stages.want_Gauranlen_connection-3.label>
+  <GauranlenConnectionDesired.stages.want_Gauranlen_connection-4.label>ingin terhubung dengan Gauranlen</GauranlenConnectionDesired.stages.want_Gauranlen_connection-4.label>
+  <GauranlenConnectionDesired.stages.want_Gauranlen_connection-0.description>Tanpa hubungan dengan pohon Gauranlen, aku merasa terputus dari alam.</GauranlenConnectionDesired.stages.want_Gauranlen_connection-0.description>
+  <GauranlenConnectionDesired.stages.want_Gauranlen_connection-1.description>Tanpa hubungan dengan pohon Gauranlen, aku merasa terputus dari alam.</GauranlenConnectionDesired.stages.want_Gauranlen_connection-1.description>
+  <GauranlenConnectionDesired.stages.want_Gauranlen_connection-2.description>Tanpa hubungan dengan pohon Gauranlen, aku merasa terputus dari alam.</GauranlenConnectionDesired.stages.want_Gauranlen_connection-2.description>
+  <GauranlenConnectionDesired.stages.want_Gauranlen_connection-3.description>Tanpa hubungan dengan pohon Gauranlen, aku merasa terputus dari alam.</GauranlenConnectionDesired.stages.want_Gauranlen_connection-3.description>
+  <GauranlenConnectionDesired.stages.want_Gauranlen_connection-4.description>Tanpa hubungan dengan pohon Gauranlen, aku merasa terputus dari alam.</GauranlenConnectionDesired.stages.want_Gauranlen_connection-4.description>
 </LanguageData>
