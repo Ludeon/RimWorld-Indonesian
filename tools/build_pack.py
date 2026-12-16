@@ -100,7 +100,10 @@ def build(out_root: str) -> str:
     for name in ("README-ID.txt", "LICENSE"):
         shutil.copy2(os.path.join(ROOT, name), os.path.join(pack, name))
     for name in ("LanguageInfo.xml", "LangIcon.png"):
-        shutil.copy2(os.path.join(ROOT, name), os.path.join(lang, name))
+        src = os.path.join(ROOT, "Core", name)
+        if not os.path.exists(src):
+            src = os.path.join(ROOT, name)
+        shutil.copy2(src, os.path.join(lang, name))
 
     total = 0
     total_deduped = 0
