@@ -35,6 +35,8 @@ PR penggabungan 1.7 ([PR #6](https://github.com/Ludeon/RimWorld-Indonesian/pull/
 ![Status Terjemahan](https://img.shields.io/badge/terjemahan-100%25-green)  
 Lihat dokumen: [PROGRESS.md](PROGRESS.md)
 
+Terjemahan 1.7 lengkap untuk semua DLC (Core, Royalty, Ideology, Biotech, Anomaly, Odyssey) dengan struktur folder per-DLC. Sudah diuji dalam game: `TranslationReport.txt` bersih — 0 load errors, 0 missing keyed, 0 missing def-injected, 0 argument mismatches.
+
 **Target:**
 - [x] Terjemahan 1.7 lengkap (Core, Royalty, Ideology, Biotech, Anomaly, Odyssey)  
 - [x] Uji coba di dalam game dengan semua DLC aktif (TranslationReport bersih)  
