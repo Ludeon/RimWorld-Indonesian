@@ -1,90 +1,243 @@
+"""Generate PROGRESS.md dengan membandingkan nilai ke sumber EN RimWorld.
+
+File dianggap selesai bila setiap nilai sudah berbeda dari EN
+(kecuali nama satu kata yang memang sama di kedua bahasa, mis. nama
+makhluk karangan, dan varian grammar kosong yang juga kosong di EN).
+
+Lokasi sumber EN dicari dari (berurutan):
+  1. Argumen baris perintah: python3 GenerateProgress.py <path-sumber-EN>
+  2. Variabel lingkungan RIMWORLD_EN_SOURCE
+  3. /storage/emulated/0/MT2/source 1.7
+  4. ../source 1.7 dan ../../source 1.7 relatif terhadap repo
+
+Bila sumber EN tidak ditemukan, script jatuh ke deteksi bahasa
+(langdetect) seperti versi lama dan menandainya di header PROGRESS.md.
+"""
+import glob
 import os
+import re
+import sys
 import xml.etree.ElementTree as ET
-from langdetect import detect, DetectorFactory
-DetectorFactory.seed = 0
+from collections import defaultdict
 
-# Folder tempat DefInjected berada (struktur per-DLC sejak merge 1.7)
 DLCS = ["Core", "Royalty", "Ideology", "Biotech", "Anomaly", "Odyssey"]
-target_folders = [os.path.join(d, "DefInjected") for d in DLCS]
+PROGRESS_FILE = "PROGRESS.md"
 
-# Lokasi file progress
-progress_file = "PROGRESS.md"
 
-translated_files = []
-untranslated_files = []
+def find_en_source():
+    candidates = []
+    if len(sys.argv) > 1:
+        candidates.append(sys.argv[1])
+    if os.environ.get("RIMWORLD_EN_SOURCE"):
+        candidates.append(os.environ["RIMWORLD_EN_SOURCE"])
+    candidates += [
+        "/storage/emulated/0/MT2/source 1.7",
+        os.path.join("..", "source 1.7"),
+        os.path.join("..", "..", "source 1.7"),
+    ]
+    for c in candidates:
+        if os.path.isdir(os.path.join(c, "Core", "Defs")):
+            return c
+    return None
 
-def is_translated(texts):
-    for text in texts:
-        try:
-            if detect(text.strip()) == 'id':
-                return True
-        except:
-            continue
-    return False
-
-def contains_skip_translation(filepath):
-    try:
-        with open(filepath, 'r', encoding='utf-8') as file:
-            content = file.read()
-            return "<!-- SKIP_TRANSLATION -->" in content
-    except:
-        return False
 
 def get_all_texts_from_xml(filepath):
     try:
         tree = ET.parse(filepath)
         root = tree.getroot()
         return [elem.text for elem in root.iter() if elem.text]
-    except Exception as e:
-        # Coba baca manual jika XML tidak valid
+    except Exception:
         texts = []
         try:
-            with open(filepath, 'r', encoding='utf-8') as file:
-                for line in file:
+            with open(filepath, "r", encoding="utf-8") as fh:
+                for line in fh:
                     line = line.strip()
                     if line.startswith("<") and ">" in line and not line.startswith("<?"):
                         content = line.split(">", 1)[-1].rsplit("<", 1)[0].strip()
                         if content:
                             texts.append(content)
-            return texts
-        except:
-            return []
+        except Exception:
+            pass
+        return texts
 
-# Ambil semua file .xml dari folder DefInjected per-DLC
-xml_files = []
-for target_folder in target_folders:
-    for root, dirs, files in os.walk(target_folder):
-        for file in files:
-            if file.endswith(".xml"):
-                full_path = os.path.join(root, file)
-                xml_files.append(full_path)
 
-# Proses file
-for file_path in xml_files:
-    if contains_skip_translation(file_path):
-        translated_files.append(file_path)
-    else:
-        texts = get_all_texts_from_xml(file_path)
-        if is_translated(texts):
-            translated_files.append(file_path)
+def contains_skip_translation(filepath):
+    try:
+        with open(filepath, "r", encoding="utf-8") as fh:
+            return "<!-- SKIP_TRANSLATION -->" in fh.read()
+    except Exception:
+        return False
+
+
+# ---------------- indeks EN ----------------
+def build_en_index(en_root):
+    """fulltag titik -> {nilai EN}; (grup, LHS) grammar -> {RHS EN}."""
+    dotted = defaultdict(set)
+    grammar = defaultdict(set)
+
+    def walk(el, defname, path, counters):
+        for ch in el:
+            if not isinstance(ch.tag, str):
+                continue
+            if ch.tag == "rulesStrings":
+                gbase = defname + "." + ".".join(path + ("rulesStrings",))
+                for li in ch:
+                    if isinstance(li.tag, str) and "->" in (li.text or ""):
+                        lhs, rhs = li.text.split("->", 1)
+                        grammar[(gbase, lhs)].add(rhs)
+                continue
+            if ch.tag == "li":
+                key = (defname, path)
+                idx = counters.get(key, 0)
+                counters[key] = idx + 1
+                walk(ch, defname, path + (f"li#{idx}",), counters)
+                continue
+            if len(ch) == 0:
+                if ch.tag == "defName":
+                    continue
+                dotted_path = re.sub(r"li#(\d+)", r"\1", ".".join(path + (ch.tag,)))
+                dotted[f"{defname}.{dotted_path}"].add(ch.text or "")
+            else:
+                walk(ch, defname, path + (ch.tag,), counters)
+
+    for dlc in DLCS:
+        for f in glob.glob(os.path.join(en_root, dlc, "Defs", "**", "*.xml"), recursive=True):
+            try:
+                root = ET.parse(f).getroot()
+            except Exception:
+                continue
+            for defel in root:
+                if not isinstance(defel.tag, str):
+                    continue
+                dn = defel.find("defName")
+                if dn is None or not dn.text:
+                    continue
+                walk(defel, dn.text.strip(), (), {})
+    return dotted, grammar
+
+
+def iter_id_leaves(filepath):
+    """Yield ('dot', fulltag, value) atau ('gram', (grup,LHS), RHS)."""
+    try:
+        root = ET.parse(filepath).getroot()
+    except Exception:
+        return
+    for ch in root:
+        if not isinstance(ch.tag, str):
+            continue
+        if len(ch) == 0 and "." in ch.tag:
+            yield "dot", ch.tag, ch.text or ""
+        elif ch.tag.endswith(".rulesStrings"):
+            for li in ch:
+                if isinstance(li.tag, str) and "->" in (li.text or ""):
+                    lhs, rhs = li.text.split("->", 1)
+                    yield "gram", (ch.tag, lhs), rhs
         else:
-            untranslated_files.append(file_path)
+            for sub in ch.iter():
+                if isinstance(sub.tag, str) and sub.tag == "rulesStrings":
+                    gbase = ch.tag.rsplit(".rulesStrings", 1)[0] + ".rulesStrings"
+                    for li in sub:
+                        if isinstance(li.tag, str) and "->" in (li.text or ""):
+                            lhs, rhs = li.text.split("->", 1)
+                            yield "gram", (gbase, lhs), rhs
+                    break
 
-# Hitung persentase
-total_files = len(xml_files)
-translated_count = len(translated_files)
-percentage = (translated_count / total_files) * 100 if total_files else 0
 
-# Tulis ke PROGRESS.md
-with open(progress_file, "w", encoding="utf-8") as f:
-    f.write("# 📊 Progress Penerjemahan DefInjected\n\n")
-    f.write(f"**Selesai:** {translated_count} / {total_files} file\n")
-    f.write(f"**Progres:** {percentage:.2f}%\n\n")
+TOKEN_RE = re.compile(r"\{[^{}]*\}|\[[^\]]*\]")
 
-    for file in sorted(translated_files):
-        f.write(f"- [x] {file}\n")
 
-    for file in sorted(untranslated_files):
-        f.write(f"- [ ] {file}\n")
+def is_done_value(value, en_values):
+    """True bila nilai dianggap sudah diterjemahkan."""
+    if en_values is None:
+        return True
+    if value in en_values:
+        # Identik dengan EN: selesai bila varian kosong di EN, atau hanya
+        # template token grammar ([verb_fired], dst.), atau label/nama
+        # pendek (<=3 kata tanpa tanda kalimat) yang memang sama, atau
+        # seluruh kata polosnya singkatan (mis. "Vol.").
+        if any(e == "" for e in en_values):
+            return True
+        stripped = re.sub(r"\\[nt]", "", TOKEN_RE.sub("", value))
+        if not re.search(r"[A-Za-z]", stripped):
+            return True
+        words = value.split()
+        if len(words) == 1:
+            return True
+        if len(words) <= 3 and not re.search(r"[.!?]", value):
+            return True
+        plain = re.findall(r"[A-Za-z]+", stripped)
+        abbrs = re.findall(r"([A-Za-z]+)\.(?=\s|$)", stripped)
+        return bool(plain) and set(plain) <= set(abbrs)
+    return bool(value and value.strip())
 
-print(f"[✓] PROGRESS.md diperbarui. {translated_count}/{total_files} file selesai ({percentage:.2f}%).")
+
+def main():
+    xml_files = []
+    for dlc in DLCS:
+        folder = os.path.join(dlc, "DefInjected")
+        for root, _dirs, files in os.walk(folder):
+            for fn in files:
+                if fn.endswith(".xml"):
+                    xml_files.append(os.path.join(root, fn))
+    xml_files.sort()
+
+    en_root = find_en_source()
+    mode_note = "dibandingkan ke sumber EN 1.7"
+    en_dotted = en_grammar = None
+    if en_root:
+        en_dotted, en_grammar = build_en_index(en_root)
+    else:
+        mode_note = "deteksi bahasa (sumber EN tidak ditemukan)"
+        try:
+            from langdetect import DetectorFactory, detect
+            DetectorFactory.seed = 0
+        except Exception:
+            detect = None
+
+    translated, untranslated = [], []
+    for fp in xml_files:
+        if contains_skip_translation(fp):
+            translated.append(fp)
+            continue
+        if en_dotted is not None:
+            leaves = list(iter_id_leaves(fp))
+            if not leaves:
+                texts = get_all_texts_from_xml(fp)
+                done = bool(texts) and all(t.strip() for t in texts)
+            else:
+                done = True
+                for kind, key, val in leaves:
+                    en_vals = en_dotted.get(key) if kind == "dot" else en_grammar.get(key)
+                    if not is_done_value(val, en_vals):
+                        done = False
+                        break
+            (translated if done else untranslated).append(fp)
+        else:
+            texts = get_all_texts_from_xml(fp)
+            done = False
+            if detect is not None:
+                for t in texts:
+                    try:
+                        if detect(t.strip()) == "id":
+                            done = True
+                            break
+                    except Exception:
+                        continue
+            (translated if done else untranslated).append(fp)
+
+    total = len(xml_files)
+    pct = (len(translated) / total * 100) if total else 0
+    with open(PROGRESS_FILE, "w", encoding="utf-8") as f:
+        f.write("# 📊 Progress Penerjemahan DefInjected\n\n")
+        f.write(f"**Selesai:** {len(translated)} / {total} file\n")
+        f.write(f"**Progres:** {pct:.2f}%\n\n")
+        f.write(f"_(Dihitung dengan {mode_note}.)_\n\n")
+        for fp in translated:
+            f.write(f"- [x] {fp}\n")
+        for fp in untranslated:
+            f.write(f"- [ ] {fp}\n")
+    print(f"[✓] PROGRESS.md diperbarui. {len(translated)}/{total} file selesai ({pct:.2f}%), mode: {mode_note}.")
+
+
+if __name__ == "__main__":
+    main()

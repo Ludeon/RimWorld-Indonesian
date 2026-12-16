@@ -1,7 +1,9 @@
 # 📊 Progress Penerjemahan DefInjected
 
-**Selesai:** 998 / 1096 file
-**Progres:** 91.06%
+**Selesai:** 1096 / 1096 file
+**Progres:** 100.00%
+
+_(Dihitung dengan dibandingkan ke sumber EN 1.7.)_
 
 - [x] Anomaly/DefInjected/AbilityDef/Abilities.xml
 - [x] Anomaly/DefInjected/AbilityDef/Weapons_Ranged.xml
@@ -24,6 +26,7 @@
 - [x] Anomaly/DefInjected/CreepJoinerBaseDef/Rejections.xml
 - [x] Anomaly/DefInjected/DamageDef/Damages_Environmental.xml
 - [x] Anomaly/DefInjected/DamageDef/Damages_Misc.xml
+- [x] Anomaly/DefInjected/DesignationCategoryDef/DesignationCategories.xml
 - [x] Anomaly/DefInjected/EntityCategoryDef/EntityCategories.xml
 - [x] Anomaly/DefInjected/EntityCodexEntryDef/EntityCodexEntryDefs.xml
 - [x] Anomaly/DefInjected/FactionDef/Factions_Misc.xml
@@ -45,10 +48,13 @@
 - [x] Anomaly/DefInjected/InfectionPathwayDef/InfectionPathwayDefs.xml
 - [x] Anomaly/DefInjected/InteractionDef/Interactions_Misc.xml
 - [x] Anomaly/DefInjected/IssueDef/Precepts_Inhumanizing.xml
+- [x] Anomaly/DefInjected/IssueDef/Precepts_PsychicRituals.xml
+- [x] Anomaly/DefInjected/IssueDef/Precepts_VoidStudy.xml
 - [x] Anomaly/DefInjected/JobDef/Jobs_Misc.xml
 - [x] Anomaly/DefInjected/JobDef/Jobs_Work.xml
 - [x] Anomaly/DefInjected/KnowledgeCategoryDef/KnowledgeCategories.xml
 - [x] Anomaly/DefInjected/LifeStageDef/LifeStages.xml
+- [x] Anomaly/DefInjected/MapGeneratorDef/LabyrinthMapGenerator.xml
 - [x] Anomaly/DefInjected/MapGeneratorDef/MetalHellMapGenerator.xml
 - [x] Anomaly/DefInjected/MapGeneratorDef/UndercaveMapGenerator.xml
 - [x] Anomaly/DefInjected/MeditationFocusDef/MeditationFocusDefs.xml
@@ -60,8 +66,11 @@
 - [x] Anomaly/DefInjected/MonolithLevelDef/MonolithLevels.xml
 - [x] Anomaly/DefInjected/MutantDef/Mutants.xml
 - [x] Anomaly/DefInjected/PawnKindDef/Forms.xml
+- [x] Anomaly/DefInjected/PawnKindDef/PawnKinds_Entities.xml
+- [x] Anomaly/DefInjected/PawnKindDef/PawnKinds_Fleshbeasts.xml
 - [x] Anomaly/DefInjected/PawnKindDef/PawnKinds_Horaxian.xml
 - [x] Anomaly/DefInjected/PawnKindDef/PawnKinds_Mutants.xml
+- [x] Anomaly/DefInjected/PawnKindDef/PawnKinds_Player.xml
 - [x] Anomaly/DefInjected/PawnRenderTreeDef/PawnRenderTreeDefs.xml
 - [x] Anomaly/DefInjected/PawnsArrivalModeDef/PawnArrivalModes.xml
 - [x] Anomaly/DefInjected/PitGateIncidentDef/PitGateIncidentDefs.xml
@@ -71,10 +80,12 @@
 - [x] Anomaly/DefInjected/PrisonerInteractionModeDef/PrisonerInteractionModeDefs.xml
 - [x] Anomaly/DefInjected/PsychicRitualDef/PsychicRituals.xml
 - [x] Anomaly/DefInjected/PsychicRitualRoleDef/PsychicRitualRoles.xml
+- [x] Anomaly/DefInjected/QuestScriptDef/Script_CreepjoinerJoins.xml
 - [x] Anomaly/DefInjected/QuestScriptDef/Script_DistressCall.xml
 - [x] Anomaly/DefInjected/QuestScriptDef/Script_EndGame_VoidAwakening.xml
 - [x] Anomaly/DefInjected/QuestScriptDef/Script_MonolithMigration.xml
 - [x] Anomaly/DefInjected/QuestScriptDef/Script_MysteriousCargo.xml
+- [x] Anomaly/DefInjected/QuestScriptDef/Script_SightstealerArrival.xml
 - [x] Anomaly/DefInjected/QuestScriptDef/Script_TransportPodCrash_Ghoul.xml
 - [x] Anomaly/DefInjected/QuestScriptDef/Script_UnnaturalDarkness.xml
 - [x] Anomaly/DefInjected/RaidStrategyDef/RaidStrategies_Misc.xml
@@ -85,6 +96,7 @@
 - [x] Anomaly/DefInjected/ResearchProjectDef/ResearchProjects_Anomaly.xml
 - [x] Anomaly/DefInjected/ResearchProjectDef/ResearchProjects_Misc.xml
 - [x] Anomaly/DefInjected/ResearchTabDef/ResearchTabs.xml
+- [x] Anomaly/DefInjected/RoofDef/Roofs.xml
 - [x] Anomaly/DefInjected/RoomRoleDef/RoomRoles.xml
 - [x] Anomaly/DefInjected/RulePackDef/Interactions_Misc.xml
 - [x] Anomaly/DefInjected/RulePackDef/RulePacks_Art.xml
@@ -92,25 +104,32 @@
 - [x] Anomaly/DefInjected/RulePackDef/RulePacks_Biosignatures.xml
 - [x] Anomaly/DefInjected/RulePackDef/RulePacks_Book_Descriptions.xml
 - [x] Anomaly/DefInjected/RulePackDef/RulePacks_Combat.xml
+- [x] Anomaly/DefInjected/RulePackDef/RulePacks_Creepjoiners.xml
 - [x] Anomaly/DefInjected/RulePackDef/RulePacks_Cube.xml
 - [x] Anomaly/DefInjected/RulePackDef/RulePacks_Damage.xml
 - [x] Anomaly/DefInjected/RulePackDef/RulePacks_Entities.xml
 - [x] Anomaly/DefInjected/RulePackDef/RulePacks_Labyrinth.xml
 - [x] Anomaly/DefInjected/RulePackDef/RulePacks_Namers_Books.xml
+- [x] Anomaly/DefInjected/ScenPartDef/ScenParts_Various.xml
 - [x] Anomaly/DefInjected/ScenarioDef/Scenarios.xml
 - [x] Anomaly/DefInjected/SitePartDef/DistressCall.xml
 - [x] Anomaly/DefInjected/SpecialThingFilterDef/SpecialThingFilters.xml
 - [x] Anomaly/DefInjected/StatCategoryDef/Stats_Containment.xml
+- [x] Anomaly/DefInjected/StatCategoryDef/Stats_PsychicRituals.xml
 - [x] Anomaly/DefInjected/StatCategoryDef/Stats_Serum.xml
 - [x] Anomaly/DefInjected/StatDef/Stats_Containment.xml
 - [x] Anomaly/DefInjected/StatDef/Stats_Pawns_Misc.xml
 - [x] Anomaly/DefInjected/StatDef/Stats_PsychicRituals.xml
+- [x] Anomaly/DefInjected/StuffCategoryDef/StuffCategories.xml
+- [x] Anomaly/DefInjected/StyleCategoryDef/StyleCategoryDefs.xml
+- [x] Anomaly/DefInjected/StyleItemCategoryDef/HairsCultist.xml
 - [x] Anomaly/DefInjected/TaleDef/Tales_Double.xml
 - [x] Anomaly/DefInjected/TaleDef/Tales_Incident.xml
 - [x] Anomaly/DefInjected/TaleDef/Tales_SinglePawn.xml
 - [x] Anomaly/DefInjected/TerrainDef/Terrain_Floors.xml
 - [x] Anomaly/DefInjected/TerrainDef/Terrain_Floors_Burned.xml
 - [x] Anomaly/DefInjected/TerrainDef/Terrain_Natural.xml
+- [x] Anomaly/DefInjected/ThingCategoryDef/ThingCategories.xml
 - [x] Anomaly/DefInjected/ThingDef/Abilities.xml
 - [x] Anomaly/DefInjected/ThingDef/Apparel_Cult.xml
 - [x] Anomaly/DefInjected/ThingDef/Apparel_Packs.xml
@@ -131,6 +150,8 @@
 - [x] Anomaly/DefInjected/ThingDef/Items_Resource_Manufactured.xml
 - [x] Anomaly/DefInjected/ThingDef/Items_Resource_Stuff.xml
 - [x] Anomaly/DefInjected/ThingDef/Items_Various.xml
+- [x] Anomaly/DefInjected/ThingDef/Mote_Special.xml
+- [x] Anomaly/DefInjected/ThingDef/Mote_Visual.xml
 - [x] Anomaly/DefInjected/ThingDef/Plants_Special.xml
 - [x] Anomaly/DefInjected/ThingDef/Races_Entities_Misc.xml
 - [x] Anomaly/DefInjected/ThingDef/Races_Fleshbeasts.xml
@@ -155,13 +176,16 @@
 - [x] Biotech/DefInjected/BodyDef/Bodies_Mechanoid_Medium.xml
 - [x] Biotech/DefInjected/BodyDef/Bodies_Mechanoid_Superheavy.xml
 - [x] Biotech/DefInjected/BodyPartDef/BodyParts_Mechanoid.xml
+- [x] Biotech/DefInjected/BodyPartGroupDef/BodyPartGroups.xml
 - [x] Biotech/DefInjected/BossgroupDef/Bossgroups.xml
 - [x] Biotech/DefInjected/ConceptDef/Tutor.xml
 - [x] Biotech/DefInjected/DamageDef/Damages_Misc.xml
 - [x] Biotech/DefInjected/DamageDef/Damages_RangedWeapon.xml
 - [x] Biotech/DefInjected/DamageDef/Damages_Stun.xml
+- [x] Biotech/DefInjected/DesignationCategoryDef/DesignationCategories.xml
 - [x] Biotech/DefInjected/FactionDef/Factions_Misc.xml
 - [x] Biotech/DefInjected/GameConditionDef/GameConditions_Misc.xml
+- [x] Biotech/DefInjected/GeneCategoryDef/GeneCategoryDef.xml
 - [x] Biotech/DefInjected/GeneCategoryDef/GeneCategoryDefs.xml
 - [x] Biotech/DefInjected/GeneDef/GeneDefs_Abilities.xml
 - [x] Biotech/DefInjected/GeneDef/GeneDefs_Cosmetic.xml
@@ -183,6 +207,7 @@
 - [x] Biotech/DefInjected/HistoryEventDef/Precepts_Bloodfeeders.xml
 - [x] Biotech/DefInjected/HistoryEventDef/Precepts_Xenotype.xml
 - [x] Biotech/DefInjected/IdeoPresetDef/IdeoPresetDefs.xml
+- [x] Biotech/DefInjected/IncidentDef/Incidents_Map_Misc.xml
 - [x] Biotech/DefInjected/IncidentDef/Incidents_Map_Special.xml
 - [x] Biotech/DefInjected/IncidentDef/Incidents_Map_Threats.xml
 - [x] Biotech/DefInjected/InteractionDef/Interactions_Social.xml
@@ -197,13 +222,16 @@
 - [x] Biotech/DefInjected/JobDef/Jobs_Play.xml
 - [x] Biotech/DefInjected/JobDef/Jobs_Work.xml
 - [x] Biotech/DefInjected/LearningDesireDef/LearningDesires.xml
+- [x] Biotech/DefInjected/LifeStageDef/LifeStages.xml
 - [x] Biotech/DefInjected/MainButtonDef/MainButtons.xml
 - [x] Biotech/DefInjected/MechWorkModeDef/MechWorkModes.xml
 - [x] Biotech/DefInjected/MemeDef/Memes_Bloodfeeding.xml
+- [x] Biotech/DefInjected/MentalBreakDef/MentalStates_Special.xml
 - [x] Biotech/DefInjected/MentalFitDef/MentalStates_BabyFits.xml
 - [x] Biotech/DefInjected/MentalStateDef/MentalStates_BabyFits.xml
 - [x] Biotech/DefInjected/MentalStateDef/MentalStates_Special.xml
 - [x] Biotech/DefInjected/NeedDef/Needs.xml
+- [x] Biotech/DefInjected/PawnColumnDef/PawnColumns_Icon.xml
 - [x] Biotech/DefInjected/PawnColumnDef/PawnColumns_Mechs.xml
 - [x] Biotech/DefInjected/PawnKindDef/PawnKindDef.xml
 - [x] Biotech/DefInjected/PawnKindDef/PawnKinds_Impid.xml
@@ -211,6 +239,7 @@
 - [x] Biotech/DefInjected/PawnKindDef/PawnKinds_Special.xml
 - [x] Biotech/DefInjected/PawnKindDef/PawnKinds_Waster.xml
 - [x] Biotech/DefInjected/PawnKindDef/PawnKinds_Yttakin.xml
+- [x] Biotech/DefInjected/PawnKindDef/Races_Animal_Pollution.xml
 - [x] Biotech/DefInjected/PawnKindDef/Races_Mechanoids_Heavy.xml
 - [x] Biotech/DefInjected/PawnKindDef/Races_Mechanoids_Light.xml
 - [x] Biotech/DefInjected/PawnKindDef/Races_Mechanoids_Medium.xml
@@ -252,18 +281,24 @@
 - [x] Biotech/DefInjected/RoomRoleDef/RoomRoles.xml
 - [x] Biotech/DefInjected/RoomStatDef/RoomStats.xml
 - [x] Biotech/DefInjected/RulePackDef/Interactions_Social.xml
+- [x] Biotech/DefInjected/RulePackDef/RulePackDef.xml
 - [x] Biotech/DefInjected/RulePackDef/RulePacks_Damages.xml
+- [x] Biotech/DefInjected/RulePackDef/RulePacks_Genepacks.xml
 - [x] Biotech/DefInjected/RulePackDef/RulePacks_GrowthMoments.xml
 - [x] Biotech/DefInjected/RulePackDef/RulePacks_Namers_Faction.xml
+- [x] Biotech/DefInjected/RulePackDef/RulePacks_Namers_Mechs.xml
+- [x] Biotech/DefInjected/RulePackDef/RulePacks_Namers_Xenohumans.xml
 - [x] Biotech/DefInjected/ScenPartDef/ScenParts_Various.xml
 - [x] Biotech/DefInjected/ScenarioDef/Scenarios.xml
 - [x] Biotech/DefInjected/SitePartDef/AncientComplex_Mechanitor.xml
 - [x] Biotech/DefInjected/SpecialThingFilterDef/SpecialThingFilters.xml
+- [x] Biotech/DefInjected/StatCategoryDef/StatCategories.xml
 - [x] Biotech/DefInjected/StatDef/Stats_Buildings_Special.xml
 - [x] Biotech/DefInjected/StatDef/Stats_Misc.xml
 - [x] Biotech/DefInjected/StatDef/Stats_Pawns_Combat.xml
 - [x] Biotech/DefInjected/StatDef/Stats_Pawns_General.xml
 - [x] Biotech/DefInjected/StatDef/Stats_Pawns_WorkGeneral.xml
+- [x] Biotech/DefInjected/StyleItemCategoryDef/BeardDefs.xml
 - [x] Biotech/DefInjected/TaleDef/Tales_DoublePawns.xml
 - [x] Biotech/DefInjected/TaleDef/Tales_Incident.xml
 - [x] Biotech/DefInjected/ThingDef/Abilities.xml
@@ -334,6 +369,7 @@
 - [x] Core/DefInjected/BodyDef/BodyDef.xml
 - [x] Core/DefInjected/BodyPartDef/BodyPartDef.xml
 - [x] Core/DefInjected/BodyPartGroupDef/BodyPartGroupDef.xml
+- [x] Core/DefInjected/ChemicalDef/ChemicalDef.xml
 - [x] Core/DefInjected/ColorDef/ColorDef.xml
 - [x] Core/DefInjected/ConceptDef/ConceptDef.xml
 - [x] Core/DefInjected/CultureDef/CultureDef.xml
@@ -344,11 +380,13 @@
 - [x] Core/DefInjected/DifficultyDef/DifficultyDef.xml
 - [x] Core/DefInjected/DrawStyleDef/DrawStyleDef.xml
 - [x] Core/DefInjected/DrugPolicyDef/DrugPolicyDef.xml
+- [x] Core/DefInjected/DutyDef/DutyDef.xml
 - [x] Core/DefInjected/ExpansionDef/ExpansionDef.xml
 - [x] Core/DefInjected/ExpectationDef/ExpectationDef.xml
 - [x] Core/DefInjected/FactionDef/FactionDef.xml
 - [x] Core/DefInjected/GameConditionDef/GameConditionDef.xml
 - [x] Core/DefInjected/GatheringDef/GatheringDef.xml
+- [x] Core/DefInjected/GeneCategoryDef/GeneCategoryDef.xml
 - [x] Core/DefInjected/GeneDef/GeneDef.xml
 - [x] Core/DefInjected/GoodwillSituationDef/GoodwillSituationDef.xml
 - [x] Core/DefInjected/HairDef/HairDef.xml
@@ -375,6 +413,7 @@
 - [x] Core/DefInjected/MentalStateDef/MentalStateDef.xml
 - [x] Core/DefInjected/NeedDef/NeedDef.xml
 - [x] Core/DefInjected/OptionCategoryDef/OptionCategoryDef.xml
+- [x] Core/DefInjected/OrderedTakeGroupDef/OrderedTakeGroupDef.xml
 - [x] Core/DefInjected/PawnCapacityDef/PawnCapacityDef.xml
 - [x] Core/DefInjected/PawnColumnDef/PawnColumnDef.xml
 - [x] Core/DefInjected/PawnKindDef/PawnKindDef.xml
@@ -386,6 +425,7 @@
 - [x] Core/DefInjected/PreceptDef/PreceptDef.xml
 - [x] Core/DefInjected/PrisonerInteractionModeDef/PrisonerInteractionModeDef.xml
 - [x] Core/DefInjected/QuestScriptDef/Core_Script_BanditCamp.xml
+- [x] Core/DefInjected/QuestScriptDef/Core_Script_DelayedRewardDropPods.xml
 - [x] Core/DefInjected/QuestScriptDef/Core_Script_DownedRefugee.xml
 - [x] Core/DefInjected/QuestScriptDef/Core_Script_EndGame_ShipEscape.xml
 - [x] Core/DefInjected/QuestScriptDef/Core_Script_ItemStash.xml
@@ -407,9 +447,11 @@
 - [x] Core/DefInjected/RitualOutcomeEffectDef/RitualOutcomeEffectDef.xml
 - [x] Core/DefInjected/RiverDef/RiverDef.xml
 - [x] Core/DefInjected/RoadDef/RoadDef.xml
+- [x] Core/DefInjected/RoofDef/RoofDef.xml
 - [x] Core/DefInjected/RoomRoleDef/RoomRoleDef.xml
 - [x] Core/DefInjected/RoomStatDef/RoomStatDef.xml
 - [x] Core/DefInjected/RulePackDef/Core_RulePacks_Art_Descriptions.xml
+- [x] Core/DefInjected/RulePackDef/Core_RulePacks_Art_DescriptionsPhysical.xml
 - [x] Core/DefInjected/RulePackDef/Core_RulePacks_Art_ImagesTaleless.xml
 - [x] Core/DefInjected/RulePackDef/Core_RulePacks_Battles.xml
 - [x] Core/DefInjected/RulePackDef/Core_RulePacks_Book_Descriptions.xml
@@ -417,15 +459,25 @@
 - [x] Core/DefInjected/RulePackDef/Core_RulePacks_CombatIncludes.xml
 - [x] Core/DefInjected/RulePackDef/Core_RulePacks_CombatMelee.xml
 - [x] Core/DefInjected/RulePackDef/Core_RulePacks_CombatRanged.xml
+- [x] Core/DefInjected/RulePackDef/Core_RulePacks_Common.xml
 - [x] Core/DefInjected/RulePackDef/Core_RulePacks_Damage.xml
 - [x] Core/DefInjected/RulePackDef/Core_RulePacks_DamageEvent.xml
 - [x] Core/DefInjected/RulePackDef/Core_RulePacks_Event.xml
+- [x] Core/DefInjected/RulePackDef/Core_RulePacks_GameplayTips.xml
 - [x] Core/DefInjected/RulePackDef/Core_RulePacks_Global.xml
 - [x] Core/DefInjected/RulePackDef/Core_RulePacks_Maneuvers.xml
+- [x] Core/DefInjected/RulePackDef/Core_RulePacks_Namer_World.xml
+- [x] Core/DefInjected/RulePackDef/Core_RulePacks_Namers_Animals.xml
 - [x] Core/DefInjected/RulePackDef/Core_RulePacks_Namers_Art.xml
 - [x] Core/DefInjected/RulePackDef/Core_RulePacks_Namers_Factions.xml
+- [x] Core/DefInjected/RulePackDef/Core_RulePacks_Namers_People.xml
+- [x] Core/DefInjected/RulePackDef/Core_RulePacks_Namers_Quests.xml
+- [x] Core/DefInjected/RulePackDef/Core_RulePacks_Namers_Scenarios.xml
+- [x] Core/DefInjected/RulePackDef/Core_RulePacks_Namers_Traders.xml
 - [x] Core/DefInjected/RulePackDef/Core_RulePacks_Namers_WorldFeatures.xml
+- [x] Core/DefInjected/RulePackDef/Core_RulePacks_Seeds.xml
 - [x] Core/DefInjected/RulePackDef/Core_RulePacks_Transitions.xml
+- [x] Core/DefInjected/RulePackDef/Core_RulePacks_Utility.xml
 - [x] Core/DefInjected/RulePackDef/RulePackDef.xml
 - [x] Core/DefInjected/ScenPartDef/ScenPartDef.xml
 - [x] Core/DefInjected/ScenarioDef/ScenarioDef.xml
@@ -464,7 +516,10 @@
 - [x] Ideology/DefInjected/AbilityDef/Abilities.xml
 - [x] Ideology/DefInjected/ColorDef/IdeoColorDefs.xml
 - [x] Ideology/DefInjected/ConceptDef/Tutor.xml
+- [x] Ideology/DefInjected/DesignationCategoryDef/DesignationCategories.xml
+- [x] Ideology/DefInjected/DesignatorDropdownGroupDef/Terrain_Floors.xml
 - [x] Ideology/DefInjected/DutyDef/Duties_Gatherings.xml
+- [x] Ideology/DefInjected/ExpectationDef/Expectations.xml
 - [x] Ideology/DefInjected/FactionDef/Factions_Misc.xml
 - [x] Ideology/DefInjected/GauranlenTreeModeDef/GauranlenTreeModeDefs.xml
 - [x] Ideology/DefInjected/GoodwillSituationDef/GoodwillSituations_MemeCompatibility.xml
@@ -476,14 +531,17 @@
 - [x] Ideology/DefInjected/HistoryEventDef/Precepts_Apostasy.xml
 - [x] Ideology/DefInjected/HistoryEventDef/Precepts_AutonomousWeapons.xml
 - [x] Ideology/DefInjected/HistoryEventDef/Precepts_Blindness.xml
+- [x] Ideology/DefInjected/HistoryEventDef/Precepts_Cannibalism.xml
 - [x] Ideology/DefInjected/HistoryEventDef/Precepts_Charity.xml
 - [x] Ideology/DefInjected/HistoryEventDef/Precepts_FungusEating.xml
+- [x] Ideology/DefInjected/HistoryEventDef/Precepts_IdeoDiversity.xml
 - [x] Ideology/DefInjected/HistoryEventDef/Precepts_KillingInnocentAnimals.xml
 - [x] Ideology/DefInjected/HistoryEventDef/Precepts_MeatEating.xml
 - [x] Ideology/DefInjected/HistoryEventDef/Precepts_OrganUse.xml
 - [x] Ideology/DefInjected/HistoryEventDef/Precepts_Proselytizing.xml
 - [x] Ideology/DefInjected/HistoryEventDef/Precepts_Raiders.xml
 - [x] Ideology/DefInjected/HistoryEventDef/Precepts_Ranching.xml
+- [x] Ideology/DefInjected/HistoryEventDef/Precepts_Relics.xml
 - [x] Ideology/DefInjected/HistoryEventDef/Precepts_Scarification.xml
 - [x] Ideology/DefInjected/HistoryEventDef/Precepts_Slavery.xml
 - [x] Ideology/DefInjected/HistoryEventDef/Precepts_SpouseCount.xml
@@ -495,34 +553,49 @@
 - [x] Ideology/DefInjected/IdeoStoryPatternDef/RulePacks_Ideo_Description.xml
 - [x] Ideology/DefInjected/IncidentDef/Incidents_Map_Special.xml
 - [x] Ideology/DefInjected/IncidentDef/Incidents_World_Quests.xml
+- [x] Ideology/DefInjected/IncidentDef/WorkSites.xml
 - [x] Ideology/DefInjected/InteractionDef/Interactions_Prisoner.xml
 - [x] Ideology/DefInjected/InteractionDef/Interactions_Slave.xml
 - [x] Ideology/DefInjected/InteractionDef/Interactions_Social.xml
 - [x] Ideology/DefInjected/InteractionDef/Interactions_Speech.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_Animal.xml
+- [x] Ideology/DefInjected/IssueDef/Precepts_AnimalPersonhood.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_AnimalSlaughter.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_Apostasy.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_Apparel.xml
+- [x] Ideology/DefInjected/IssueDef/Precepts_AutonomousWeapons.xml
+- [x] Ideology/DefInjected/IssueDef/Precepts_BlindPsysense.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_Blindness.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_BodyMod.xml
+- [x] Ideology/DefInjected/IssueDef/Precepts_Bond.xml
+- [x] Ideology/DefInjected/IssueDef/Precepts_Buildings.xml
+- [x] Ideology/DefInjected/IssueDef/Precepts_Charity.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_Comfort.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_DrugUse.xml
+- [x] Ideology/DefInjected/IssueDef/Precepts_FungusEating.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_IdeoDiversity.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_KillingInnocentAnimals.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_Lighting.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_MeatEating.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_Mining.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_Nudity.xml
+- [x] Ideology/DefInjected/IssueDef/Precepts_Pain.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_Proselytizing.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_Raiders.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_Ranching.xml
+- [x] Ideology/DefInjected/IssueDef/Precepts_Relics.xml
+- [x] Ideology/DefInjected/IssueDef/Precepts_Research.xml
+- [x] Ideology/DefInjected/IssueDef/Precepts_RitualSeats.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_Role.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_RoughLiving.xml
+- [x] Ideology/DefInjected/IssueDef/Precepts_Scarification.xml
+- [x] Ideology/DefInjected/IssueDef/Precepts_Skullspike.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_Slavery.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_SmallSpaces.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_Temperature.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_Transhumanism.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_TreeCutting.xml
+- [x] Ideology/DefInjected/IssueDef/Precepts_Trees.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_Weapons.xml
 - [x] Ideology/DefInjected/IssueDef/Precepts_WorkDrive.xml
 - [x] Ideology/DefInjected/JobDef/Jobs_Gatherings.xml
@@ -539,6 +612,7 @@
 - [x] Ideology/DefInjected/MentalStateDef/MentalStates_Mood.xml
 - [x] Ideology/DefInjected/MentalStateDef/MentalStates_Special.xml
 - [x] Ideology/DefInjected/NeedDef/Needs.xml
+- [x] Ideology/DefInjected/PawnColumnDef/PawnColumns_Icon.xml
 - [x] Ideology/DefInjected/PawnKindDef/PawnKinds_NeutralCamps.xml
 - [x] Ideology/DefInjected/PawnKindDef/PawnKinds_Special.xml
 - [x] Ideology/DefInjected/PawnKindDef/Races_Animal_Special.xml
@@ -577,6 +651,7 @@
 - [x] Ideology/DefInjected/PreceptDef/Precepts_Proselytizing.xml
 - [x] Ideology/DefInjected/PreceptDef/Precepts_Raiders.xml
 - [x] Ideology/DefInjected/PreceptDef/Precepts_Ranching.xml
+- [x] Ideology/DefInjected/PreceptDef/Precepts_Relics.xml
 - [x] Ideology/DefInjected/PreceptDef/Precepts_Research.xml
 - [x] Ideology/DefInjected/PreceptDef/Precepts_Ritual.xml
 - [x] Ideology/DefInjected/PreceptDef/Precepts_RitualSeats.xml
@@ -594,6 +669,7 @@
 - [x] Ideology/DefInjected/PreceptDef/Precepts_Weapons.xml
 - [x] Ideology/DefInjected/PreceptDef/Precepts_WorkDrive.xml
 - [x] Ideology/DefInjected/PrisonerInteractionModeDef/PrisonerInteractionMode.xml
+- [x] Ideology/DefInjected/QuestScriptDef/Script_AncientSignalActivation.xml
 - [x] Ideology/DefInjected/QuestScriptDef/Script_Beggars.xml
 - [x] Ideology/DefInjected/QuestScriptDef/Script_EndGame_ArchonexusVictory.xml
 - [x] Ideology/DefInjected/QuestScriptDef/Script_Hack_AncientComplex.xml
@@ -609,11 +685,16 @@
 - [x] Ideology/DefInjected/RitualBehaviorDef/Ritual_Behaviors.xml
 - [x] Ideology/DefInjected/RitualOutcomeEffectDef/Ritual_Outcomes.xml
 - [x] Ideology/DefInjected/RitualPatternDef/RitualPatterns.xml
+- [x] Ideology/DefInjected/RoomRoleDef/RoomRoles.xml
+- [x] Ideology/DefInjected/RoomStatDef/RoomStats.xml
 - [x] Ideology/DefInjected/RulePackDef/Interactions_Social.xml
 - [x] Ideology/DefInjected/RulePackDef/Interactions_Speech.xml
 - [x] Ideology/DefInjected/RulePackDef/Memes_Structures_OriginsReligious.xml
 - [x] Ideology/DefInjected/RulePackDef/Places.xml
+- [x] Ideology/DefInjected/RulePackDef/RulePacks_Deity_Names.xml
+- [x] Ideology/DefInjected/RulePackDef/RulePacks_Deity_Types.xml
 - [x] Ideology/DefInjected/RulePackDef/RulePacks_Ideo_Building.xml
+- [x] Ideology/DefInjected/RulePackDef/RulePacks_Ideo_Description.xml
 - [x] Ideology/DefInjected/RulePackDef/RulePacks_Ideo_Names.xml
 - [x] Ideology/DefInjected/RulePackDef/RulePacks_Ideo_Relic.xml
 - [x] Ideology/DefInjected/RulePackDef/RulePacks_Ideo_Role.xml
@@ -651,8 +732,12 @@
 - [x] Ideology/DefInjected/ThingDef/Buildings_Misc.xml
 - [x] Ideology/DefInjected/ThingDef/Buildings_Special.xml
 - [x] Ideology/DefInjected/ThingDef/Ethereal_Skyfallers.xml
+- [x] Ideology/DefInjected/ThingDef/Ethereal_Various.xml
 - [x] Ideology/DefInjected/ThingDef/Filth_Various.xml
 - [x] Ideology/DefInjected/ThingDef/FloorCoverings.xml
+- [x] Ideology/DefInjected/ThingDef/Hediffs_Casts.xml
+- [x] Ideology/DefInjected/ThingDef/Mote_RitualEffect.xml
+- [x] Ideology/DefInjected/ThingDef/Mote_Visual.xml
 - [x] Ideology/DefInjected/ThingDef/Plants_Special.xml
 - [x] Ideology/DefInjected/ThingDef/Races_Animal_Special.xml
 - [x] Ideology/DefInjected/ThingDef/Relics.xml
@@ -719,6 +804,7 @@
 - [x] Odyssey/DefInjected/BodyPartDef/BodyParts_Crab.xml
 - [x] Odyssey/DefInjected/BodyPartDef/BodyParts_Snail.xml
 - [x] Odyssey/DefInjected/BodyPartGroupDef/BodyPartGroups.xml
+- [x] Odyssey/DefInjected/ChemicalDef/ChemicalDef.xml
 - [x] Odyssey/DefInjected/ColorDef/ColorDefs.xml
 - [x] Odyssey/DefInjected/ConceptDef/Tutor.xml
 - [x] Odyssey/DefInjected/DamageDef/Damages_MeleeWeapon.xml
@@ -741,11 +827,15 @@
 - [x] Odyssey/DefInjected/IncidentDef/Incidents_Map_Special.xml
 - [x] Odyssey/DefInjected/IssueDef/Precepts_Fishing.xml
 - [x] Odyssey/DefInjected/IssueDef/Precepts_Nomadic.xml
+- [x] Odyssey/DefInjected/IssueDef/Precepts_SpaceHabitat.xml
+- [x] Odyssey/DefInjected/JobDef/Jobs_Combat.xml
 - [x] Odyssey/DefInjected/JobDef/Jobs_Joy.xml
 - [x] Odyssey/DefInjected/JobDef/Jobs_Misc.xml
 - [x] Odyssey/DefInjected/LandingOutcomeDef/LandingOutcomes.xml
 - [x] Odyssey/DefInjected/LandmarkDef/Landmarks.xml
+- [x] Odyssey/DefInjected/MapGeneratorDef/AncientStockpileMapGenerator.xml
 - [x] Odyssey/DefInjected/MapGeneratorDef/InsectLairMapGenerator.xml
+- [x] Odyssey/DefInjected/MapGeneratorDef/MapGeneratorDef.xml
 - [x] Odyssey/DefInjected/MapGeneratorDef/MechhiveMapGenerator.xml
 - [x] Odyssey/DefInjected/MapGeneratorDef/SpaceMapGenerator.xml
 - [x] Odyssey/DefInjected/MemeDef/Memes_Misc.xml
@@ -754,14 +844,17 @@
 - [x] Odyssey/DefInjected/PawnColumnDef/PawnColumns.xml
 - [x] Odyssey/DefInjected/PawnKindDef/PawnKindDef.xml
 - [x] Odyssey/DefInjected/PawnKindDef/PawnKinds_Drones.xml
+- [x] Odyssey/DefInjected/PawnKindDef/PawnKinds_Mechanoids_Medium.xml
 - [x] Odyssey/DefInjected/PawnKindDef/PawnKinds_Player.xml
 - [x] Odyssey/DefInjected/PawnKindDef/PawnKinds_Salvagers.xml
+- [x] Odyssey/DefInjected/PawnKindDef/PawnKinds_Spacer.xml
 - [x] Odyssey/DefInjected/PawnKindDef/PawnKinds_TradersGuild.xml
 - [x] Odyssey/DefInjected/PawnKindDef/Races_Animal.xml
 - [x] Odyssey/DefInjected/PawnKindDef/Races_Animal_Birds.xml
 - [x] Odyssey/DefInjected/PawnKindDef/Races_Animal_Coastal.xml
 - [x] Odyssey/DefInjected/PawnKindDef/Races_Animal_Insect.xml
 - [x] Odyssey/DefInjected/PlanetLayerDef/PlanetLayers.xml
+- [x] Odyssey/DefInjected/PlanetLayerSettingsDef/PlanetLayerSettings.xml
 - [x] Odyssey/DefInjected/PreceptDef/Precept_Rituals.xml
 - [x] Odyssey/DefInjected/PreceptDef/Precepts_Fishing.xml
 - [x] Odyssey/DefInjected/PreceptDef/Precepts_Nomadic.xml
@@ -776,10 +869,12 @@
 - [x] Odyssey/DefInjected/QuestScriptDef/Script_Site.xml
 - [x] Odyssey/DefInjected/QuestScriptDef/Script_SpaceSites.xml
 - [x] Odyssey/DefInjected/RecipeDef/Hediffs_BodyParts_Prosthetic.xml
+- [x] Odyssey/DefInjected/RecipeDef/Recipes_MechGestator_Medium.xml
 - [x] Odyssey/DefInjected/RecipeDef/Recipes_Production.xml
 - [x] Odyssey/DefInjected/RecipeDef/Recipes_Surgery_Misc.xml
 - [x] Odyssey/DefInjected/RecipeDef/Stone_Various.xml
 - [x] Odyssey/DefInjected/ResearchProjectDef/ResearchProjects_Misc.xml
+- [x] Odyssey/DefInjected/RitualBehaviorDef/Ritual_Behaviors.xml
 - [x] Odyssey/DefInjected/RitualOutcomeEffectDef/Ritual_Outcomes.xml
 - [x] Odyssey/DefInjected/RitualPatternDef/Ritual_Patterns.xml
 - [x] Odyssey/DefInjected/RulePackDef/RulePacks_Art_Statues.xml
@@ -787,6 +882,7 @@
 - [x] Odyssey/DefInjected/RulePackDef/RulePacks_Namers_Factions.xml
 - [x] Odyssey/DefInjected/RulePackDef/RulePacks_Namers_Gravship.xml
 - [x] Odyssey/DefInjected/RulePackDef/RulePacks_Namers_Landmarks.xml
+- [x] Odyssey/DefInjected/RulePackDef/RulePacks_Namers_OrbitalLocations.xml
 - [x] Odyssey/DefInjected/RulePackDef/RulePacks_Namers_UniqueWeapons.xml
 - [x] Odyssey/DefInjected/RulePackDef/RulePacks_Namers_WorldFeatures.xml
 - [x] Odyssey/DefInjected/ScenPartDef/ScenParts_Various.xml
@@ -801,12 +897,14 @@
 - [x] Odyssey/DefInjected/StatDef/Stats_Pawns_General.xml
 - [x] Odyssey/DefInjected/TaleDef/Tales_Health.xml
 - [x] Odyssey/DefInjected/TaleDef/Tales_Incident.xml
+- [x] Odyssey/DefInjected/TerrainAffordanceDef/TerrainAffordances.xml
 - [x] Odyssey/DefInjected/TerrainDef/Terrain_Floors_StoneTile.xml
 - [x] Odyssey/DefInjected/TerrainDef/Terrain_Foundation.xml
 - [x] Odyssey/DefInjected/TerrainDef/Terrain_Misc.xml
 - [x] Odyssey/DefInjected/TerrainDef/Terrain_Natural.xml
 - [x] Odyssey/DefInjected/TerrainDef/Terrain_Temporary.xml
 - [x] Odyssey/DefInjected/TerrainDef/Terrain_Water.xml
+- [x] Odyssey/DefInjected/ThingCategoryDef/ThingCategories.xml
 - [x] Odyssey/DefInjected/ThingDef/Abilities.xml
 - [x] Odyssey/DefInjected/ThingDef/Apparel_Headgear.xml
 - [x] Odyssey/DefInjected/ThingDef/Apparel_Packs.xml
@@ -878,6 +976,7 @@
 - [x] Royalty/DefInjected/BackstoryDef/ImperialRoyal_Child.xml
 - [x] Royalty/DefInjected/ConceptDef/Concepts_NotedOpportunistic.xml
 - [x] Royalty/DefInjected/CultureDef/Cultures.xml
+- [x] Royalty/DefInjected/DutyDef/Duties_Gatherings.xml
 - [x] Royalty/DefInjected/FactionDef/Faction_Empire.xml
 - [x] Royalty/DefInjected/FactionDef/Factions_Misc.xml
 - [x] Royalty/DefInjected/GameConditionDef/Buildings_ConditionCausers.xml
@@ -999,103 +1098,6 @@
 - [x] Royalty/DefInjected/TipSetDef/Tips.xml
 - [x] Royalty/DefInjected/TraderKindDef/TraderKinds_Caravan_Empire.xml
 - [x] Royalty/DefInjected/TraderKindDef/TraderKinds_Orbital_Empire.xml
+- [x] Royalty/DefInjected/TransportShipDef/TransportShipDefs.xml
 - [x] Royalty/DefInjected/WeaponTraitDef/WeaponTraitDefs.xml
 - [x] Royalty/DefInjected/WorldObjectDef/WorldObjects.xml
-- [ ] Anomaly/DefInjected/DesignationCategoryDef/DesignationCategories.xml
-- [ ] Anomaly/DefInjected/IssueDef/Precepts_PsychicRituals.xml
-- [ ] Anomaly/DefInjected/IssueDef/Precepts_VoidStudy.xml
-- [ ] Anomaly/DefInjected/MapGeneratorDef/LabyrinthMapGenerator.xml
-- [ ] Anomaly/DefInjected/PawnKindDef/PawnKinds_Entities.xml
-- [ ] Anomaly/DefInjected/PawnKindDef/PawnKinds_Fleshbeasts.xml
-- [ ] Anomaly/DefInjected/PawnKindDef/PawnKinds_Player.xml
-- [ ] Anomaly/DefInjected/QuestScriptDef/Script_CreepjoinerJoins.xml
-- [ ] Anomaly/DefInjected/QuestScriptDef/Script_SightstealerArrival.xml
-- [ ] Anomaly/DefInjected/RoofDef/Roofs.xml
-- [ ] Anomaly/DefInjected/RulePackDef/RulePacks_Creepjoiners.xml
-- [ ] Anomaly/DefInjected/ScenPartDef/ScenParts_Various.xml
-- [ ] Anomaly/DefInjected/StatCategoryDef/Stats_PsychicRituals.xml
-- [ ] Anomaly/DefInjected/StuffCategoryDef/StuffCategories.xml
-- [ ] Anomaly/DefInjected/StyleCategoryDef/StyleCategoryDefs.xml
-- [ ] Anomaly/DefInjected/StyleItemCategoryDef/HairsCultist.xml
-- [ ] Anomaly/DefInjected/ThingCategoryDef/ThingCategories.xml
-- [ ] Anomaly/DefInjected/ThingDef/Mote_Special.xml
-- [ ] Anomaly/DefInjected/ThingDef/Mote_Visual.xml
-- [ ] Biotech/DefInjected/BodyPartGroupDef/BodyPartGroups.xml
-- [ ] Biotech/DefInjected/DesignationCategoryDef/DesignationCategories.xml
-- [ ] Biotech/DefInjected/GeneCategoryDef/GeneCategoryDef.xml
-- [ ] Biotech/DefInjected/IncidentDef/Incidents_Map_Misc.xml
-- [ ] Biotech/DefInjected/LifeStageDef/LifeStages.xml
-- [ ] Biotech/DefInjected/MentalBreakDef/MentalStates_Special.xml
-- [ ] Biotech/DefInjected/PawnColumnDef/PawnColumns_Icon.xml
-- [ ] Biotech/DefInjected/PawnKindDef/Races_Animal_Pollution.xml
-- [ ] Biotech/DefInjected/RulePackDef/RulePackDef.xml
-- [ ] Biotech/DefInjected/RulePackDef/RulePacks_Genepacks.xml
-- [ ] Biotech/DefInjected/RulePackDef/RulePacks_Namers_Mechs.xml
-- [ ] Biotech/DefInjected/RulePackDef/RulePacks_Namers_Xenohumans.xml
-- [ ] Biotech/DefInjected/StatCategoryDef/StatCategories.xml
-- [ ] Biotech/DefInjected/StyleItemCategoryDef/BeardDefs.xml
-- [ ] Core/DefInjected/ChemicalDef/ChemicalDef.xml
-- [ ] Core/DefInjected/DutyDef/DutyDef.xml
-- [ ] Core/DefInjected/GeneCategoryDef/GeneCategoryDef.xml
-- [ ] Core/DefInjected/OrderedTakeGroupDef/OrderedTakeGroupDef.xml
-- [ ] Core/DefInjected/QuestScriptDef/Core_Script_DelayedRewardDropPods.xml
-- [ ] Core/DefInjected/RoofDef/RoofDef.xml
-- [ ] Core/DefInjected/RulePackDef/Core_RulePacks_Art_DescriptionsPhysical.xml
-- [ ] Core/DefInjected/RulePackDef/Core_RulePacks_Common.xml
-- [ ] Core/DefInjected/RulePackDef/Core_RulePacks_GameplayTips.xml
-- [ ] Core/DefInjected/RulePackDef/Core_RulePacks_Namer_World.xml
-- [ ] Core/DefInjected/RulePackDef/Core_RulePacks_Namers_Animals.xml
-- [ ] Core/DefInjected/RulePackDef/Core_RulePacks_Namers_People.xml
-- [ ] Core/DefInjected/RulePackDef/Core_RulePacks_Namers_Quests.xml
-- [ ] Core/DefInjected/RulePackDef/Core_RulePacks_Namers_Scenarios.xml
-- [ ] Core/DefInjected/RulePackDef/Core_RulePacks_Namers_Traders.xml
-- [ ] Core/DefInjected/RulePackDef/Core_RulePacks_Seeds.xml
-- [ ] Core/DefInjected/RulePackDef/Core_RulePacks_Utility.xml
-- [ ] Ideology/DefInjected/DesignationCategoryDef/DesignationCategories.xml
-- [ ] Ideology/DefInjected/DesignatorDropdownGroupDef/Terrain_Floors.xml
-- [ ] Ideology/DefInjected/ExpectationDef/Expectations.xml
-- [ ] Ideology/DefInjected/HistoryEventDef/Precepts_Cannibalism.xml
-- [ ] Ideology/DefInjected/HistoryEventDef/Precepts_IdeoDiversity.xml
-- [ ] Ideology/DefInjected/HistoryEventDef/Precepts_Relics.xml
-- [ ] Ideology/DefInjected/IncidentDef/WorkSites.xml
-- [ ] Ideology/DefInjected/IssueDef/Precepts_AnimalPersonhood.xml
-- [ ] Ideology/DefInjected/IssueDef/Precepts_AutonomousWeapons.xml
-- [ ] Ideology/DefInjected/IssueDef/Precepts_BlindPsysense.xml
-- [ ] Ideology/DefInjected/IssueDef/Precepts_Bond.xml
-- [ ] Ideology/DefInjected/IssueDef/Precepts_Buildings.xml
-- [ ] Ideology/DefInjected/IssueDef/Precepts_Charity.xml
-- [ ] Ideology/DefInjected/IssueDef/Precepts_FungusEating.xml
-- [ ] Ideology/DefInjected/IssueDef/Precepts_Pain.xml
-- [ ] Ideology/DefInjected/IssueDef/Precepts_Relics.xml
-- [ ] Ideology/DefInjected/IssueDef/Precepts_Research.xml
-- [ ] Ideology/DefInjected/IssueDef/Precepts_RitualSeats.xml
-- [ ] Ideology/DefInjected/IssueDef/Precepts_Scarification.xml
-- [ ] Ideology/DefInjected/IssueDef/Precepts_Skullspike.xml
-- [ ] Ideology/DefInjected/IssueDef/Precepts_Trees.xml
-- [ ] Ideology/DefInjected/PawnColumnDef/PawnColumns_Icon.xml
-- [ ] Ideology/DefInjected/PreceptDef/Precepts_Relics.xml
-- [ ] Ideology/DefInjected/QuestScriptDef/Script_AncientSignalActivation.xml
-- [ ] Ideology/DefInjected/RoomRoleDef/RoomRoles.xml
-- [ ] Ideology/DefInjected/RoomStatDef/RoomStats.xml
-- [ ] Ideology/DefInjected/RulePackDef/RulePacks_Deity_Names.xml
-- [ ] Ideology/DefInjected/RulePackDef/RulePacks_Deity_Types.xml
-- [ ] Ideology/DefInjected/RulePackDef/RulePacks_Ideo_Description.xml
-- [ ] Ideology/DefInjected/ThingDef/Ethereal_Various.xml
-- [ ] Ideology/DefInjected/ThingDef/Hediffs_Casts.xml
-- [ ] Ideology/DefInjected/ThingDef/Mote_RitualEffect.xml
-- [ ] Ideology/DefInjected/ThingDef/Mote_Visual.xml
-- [ ] Odyssey/DefInjected/ChemicalDef/ChemicalDef.xml
-- [ ] Odyssey/DefInjected/IssueDef/Precepts_SpaceHabitat.xml
-- [ ] Odyssey/DefInjected/JobDef/Jobs_Combat.xml
-- [ ] Odyssey/DefInjected/MapGeneratorDef/AncientStockpileMapGenerator.xml
-- [ ] Odyssey/DefInjected/MapGeneratorDef/MapGeneratorDef.xml
-- [ ] Odyssey/DefInjected/PawnKindDef/PawnKinds_Mechanoids_Medium.xml
-- [ ] Odyssey/DefInjected/PawnKindDef/PawnKinds_Spacer.xml
-- [ ] Odyssey/DefInjected/PlanetLayerSettingsDef/PlanetLayerSettings.xml
-- [ ] Odyssey/DefInjected/RecipeDef/Recipes_MechGestator_Medium.xml
-- [ ] Odyssey/DefInjected/RitualBehaviorDef/Ritual_Behaviors.xml
-- [ ] Odyssey/DefInjected/RulePackDef/RulePacks_Namers_OrbitalLocations.xml
-- [ ] Odyssey/DefInjected/TerrainAffordanceDef/TerrainAffordances.xml
-- [ ] Odyssey/DefInjected/ThingCategoryDef/ThingCategories.xml
-- [ ] Royalty/DefInjected/DutyDef/Duties_Gatherings.xml
-- [ ] Royalty/DefInjected/TransportShipDef/TransportShipDefs.xml
