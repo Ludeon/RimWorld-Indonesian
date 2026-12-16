@@ -17,13 +17,15 @@
 ---
 
 ## 📌 Progress
-![Status Terjemahan](https://img.shields.io/badge/terjemahan-47,21%25-yellow)  
+![Status Terjemahan](https://img.shields.io/badge/terjemahan-100%25-green)  
 Lihat dokumen: [PROGRESS.md](PROGRESS.md)
 
+Terjemahan 1.7 lengkap untuk semua DLC (Core, Royalty, Ideology, Biotech, Anomaly, Odyssey) dengan struktur folder per-DLC. Sudah diuji dalam game: `TranslationReport.txt` bersih — 0 load errors, 0 missing keyed, 0 missing def-injected, 0 argument mismatches.
+
 **Target:**
-- [ ] Selesai: 30 Agustus 2025  
-- [ ] Uji coba di dalam game  
-- [ ] Submit ke Ludeon
+- [x] Terjemahan 1.7 lengkap (Core, Royalty, Ideology, Biotech, Anomaly, Odyssey)  
+- [x] Uji coba di dalam game  
+- [x] Submit ke Ludeon (PR #6 merged, 16 Desember 2026)
 
 ---
 
