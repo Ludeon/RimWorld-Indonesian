@@ -1,9 +1,13 @@
 # 📊 Progress Penerjemahan DefInjected
 
-**Selesai:** 1096 / 1096 file
+**Selesai:** 1100 / 1100 file
 **Progres:** 100.00%
 
 _(Dihitung dengan dibandingkan ke sumber EN 1.7.)_
+
+**Keyed vs EN:** hilang 0, asing 2 (8211 key EN)
+Asing: PreparingWorkshopUpload, WorkshopUploadStagingFailed
+**Key DefInjected tak terindeks EN statis:** 4853 (umumnya field warisan ParentName; pemeriksaan otoritatif: TranslationReport dalam game)
 
 - [x] Anomaly/DefInjected/AbilityDef/Abilities.xml
 - [x] Anomaly/DefInjected/AbilityDef/Weapons_Ranged.xml
@@ -754,6 +758,7 @@ _(Dihitung dengan dibandingkan ke sumber EN 1.7.)_
 - [x] Ideology/DefInjected/ThoughtDef/Precepts_Comfort.xml
 - [x] Ideology/DefInjected/ThoughtDef/Precepts_DrugUse.xml
 - [x] Ideology/DefInjected/ThoughtDef/Precepts_FungusEating.xml
+- [x] Ideology/DefInjected/ThoughtDef/Precepts_HighLife.xml
 - [x] Ideology/DefInjected/ThoughtDef/Precepts_IdeoDiversity.xml
 - [x] Ideology/DefInjected/ThoughtDef/Precepts_InsectMeat.xml
 - [x] Ideology/DefInjected/ThoughtDef/Precepts_KillingInnocentAnimals.xml
@@ -768,6 +773,7 @@ _(Dihitung dengan dibandingkan ke sumber EN 1.7.)_
 - [x] Ideology/DefInjected/ThoughtDef/Precepts_Ranching.xml
 - [x] Ideology/DefInjected/ThoughtDef/Precepts_Relics.xml
 - [x] Ideology/DefInjected/ThoughtDef/Precepts_Scarification.xml
+- [x] Ideology/DefInjected/ThoughtDef/Precepts_Skullspike.xml
 - [x] Ideology/DefInjected/ThoughtDef/Precepts_Slavery.xml
 - [x] Ideology/DefInjected/ThoughtDef/Precepts_Transhumanism.xml
 - [x] Ideology/DefInjected/ThoughtDef/Precepts_TreeCutting.xml
@@ -782,6 +788,7 @@ _(Dihitung dengan dibandingkan ke sumber EN 1.7.)_
 - [x] Ideology/DefInjected/ThoughtDef/Thoughts_Ritual.xml
 - [x] Ideology/DefInjected/ThoughtDef/Thoughts_Ritual_Quality.xml
 - [x] Ideology/DefInjected/ThoughtDef/Thoughts_Situation_Social.xml
+- [x] Ideology/DefInjected/ThoughtDef/Thoughts_Situation_Special.xml
 - [x] Ideology/DefInjected/ThoughtDef/Thoughts_Situational.xml
 - [x] Ideology/DefInjected/TipSetDef/Tips.xml
 - [x] Ideology/DefInjected/WorkGiverDef/WorkGivers.xml
@@ -860,6 +867,7 @@ _(Dihitung dengan dibandingkan ke sumber EN 1.7.)_
 - [x] Odyssey/DefInjected/PreceptDef/Precepts_Nomadic.xml
 - [x] Odyssey/DefInjected/PreceptDef/Precepts_SpaceHabitat.xml
 - [x] Odyssey/DefInjected/QuestScriptDef/Script_AlphaThrumboSighting.xml
+- [x] Odyssey/DefInjected/QuestScriptDef/Script_AncientComplex.xml
 - [x] Odyssey/DefInjected/QuestScriptDef/Script_AncientMercenaries.xml
 - [x] Odyssey/DefInjected/QuestScriptDef/Script_AncientStructures.xml
 - [x] Odyssey/DefInjected/QuestScriptDef/Script_BanditCamp.xml

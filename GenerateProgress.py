@@ -4,6 +4,15 @@ File dianggap selesai bila setiap nilai sudah berbeda dari EN
 (kecuali nama satu kata yang memang sama di kedua bahasa, mis. nama
 makhluk karangan, dan varian grammar kosong yang juga kosong di EN).
 
+Selain checklist file DefInjected, script juga melaporkan:
+- Cakupan Keyed terhadap EN: key yang hilang dan key asing (id yang
+  tidak ada di EN), dihitung global dari semua file Keyed.
+- Jumlah key DefInjected/grammar yang tidak terindeks dalam sumber EN
+  statis. Sebagian besar adalah field warisan (ParentName dari def
+  abstrak) yang tidak muncul sebagai elemen tersendiri di EN, jadi
+  status file tidak digagalkan karenanya; pemeriksaan otoritatif
+  untuk kejanggalan semacam itu adalah TranslationReport dalam game.
+
 Lokasi sumber EN dicari dari (berurutan):
   1. Argumen baris perintah: python3 GenerateProgress.py <path-sumber-EN>
   2. Variabel lingkungan RIMWORLD_EN_SOURCE
@@ -71,9 +80,27 @@ def contains_skip_translation(filepath):
 
 # ---------------- indeks EN ----------------
 def build_en_index(en_root):
-    """fulltag titik -> {nilai EN}; (grup, LHS) grammar -> {RHS EN}."""
+    """Kembalikan (dotted, grammar, keyed_keys, tkey_keys) dari sumber EN.
+
+    dotted: fulltag titik -> {nilai EN} (termasuk alias berdasarkan
+    atribut Class pada elemen li, mis. comps.CompProperties_X.field).
+    grammar: (grup, LHS) -> {RHS EN}.
+    keyed_keys: semua key Keyed EN.
+    tkey_keys: "DefName.TKey.value.slateRef" dari atribut TKey.
+    """
     dotted = defaultdict(set)
     grammar = defaultdict(set)
+    keyed_keys = set()
+    tkey_keys = set()
+    for dlc in DLCS:
+        for f in glob.glob(os.path.join(en_root, dlc, "Languages", "English", "Keyed", "*.xml")):
+            try:
+                kroot = ET.parse(f).getroot()
+            except Exception:
+                continue
+            for ch in kroot:
+                if isinstance(ch.tag, str) and len(ch) == 0:
+                    keyed_keys.add(ch.tag)
 
     def walk(el, defname, path, counters):
         for ch in el:
@@ -91,11 +118,18 @@ def build_en_index(en_root):
                 idx = counters.get(key, 0)
                 counters[key] = idx + 1
                 walk(ch, defname, path + (f"li#{idx}",), counters)
+                cls = ch.get("Class")
+                if cls:
+                    walk(ch, defname, path + (f"cls#{cls}",), counters)
                 continue
+            tkey = ch.get("TKey")
+            if tkey:
+                tkey_keys.add(f"{defname}.{tkey}.value.slateRef")
             if len(ch) == 0:
                 if ch.tag == "defName":
                     continue
                 dotted_path = re.sub(r"li#(\d+)", r"\1", ".".join(path + (ch.tag,)))
+                dotted_path = re.sub(r"cls#([^.]+)", r"\1", dotted_path)
                 dotted[f"{defname}.{dotted_path}"].add(ch.text or "")
             else:
                 walk(ch, defname, path + (ch.tag,), counters)
@@ -113,7 +147,7 @@ def build_en_index(en_root):
                 if dn is None or not dn.text:
                     continue
                 walk(defel, dn.text.strip(), (), {})
-    return dotted, grammar
+    return dotted, grammar, keyed_keys, tkey_keys
 
 
 def iter_id_leaves(filepath):
@@ -183,9 +217,10 @@ def main():
 
     en_root = find_en_source()
     mode_note = "dibandingkan ke sumber EN 1.7"
-    en_dotted = en_grammar = None
+    en_dotted = en_grammar = en_keyed = en_tkey = None
+    unknown_keys = set()
     if en_root:
-        en_dotted, en_grammar = build_en_index(en_root)
+        en_dotted, en_grammar, en_keyed, en_tkey = build_en_index(en_root)
     else:
         mode_note = "deteksi bahasa (sumber EN tidak ditemukan)"
         try:
@@ -208,6 +243,10 @@ def main():
                 done = True
                 for kind, key, val in leaves:
                     en_vals = en_dotted.get(key) if kind == "dot" else en_grammar.get(key)
+                    if kind == "dot" and key not in en_dotted and key not in en_tkey:
+                        unknown_keys.add(key)
+                    elif kind == "gram" and key not in en_grammar:
+                        unknown_keys.add(f"{key[0]}:{key[1]}")
                     if not is_done_value(val, en_vals):
                         done = False
                         break
@@ -225,6 +264,22 @@ def main():
                         continue
             (translated if done else untranslated).append(fp)
 
+    # Cakupan Keyed terhadap EN (global lintas-DLC)
+    keyed_missing = keyed_foreign = None
+    if en_keyed is not None:
+        id_keyed = set()
+        for dlc in DLCS:
+            for kf in glob.glob(os.path.join(dlc, "Keyed", "*.xml")):
+                try:
+                    kroot = ET.parse(kf).getroot()
+                except Exception:
+                    continue
+                for ch in kroot:
+                    if isinstance(ch.tag, str) and len(ch) == 0:
+                        id_keyed.add(ch.tag)
+        keyed_missing = sorted(en_keyed - id_keyed)
+        keyed_foreign = sorted(id_keyed - en_keyed)
+
     total = len(xml_files)
     pct = (len(translated) / total * 100) if total else 0
     with open(PROGRESS_FILE, "w", encoding="utf-8") as f:
@@ -232,11 +287,24 @@ def main():
         f.write(f"**Selesai:** {len(translated)} / {total} file\n")
         f.write(f"**Progres:** {pct:.2f}%\n\n")
         f.write(f"_(Dihitung dengan {mode_note}.)_\n\n")
+        if keyed_missing is not None:
+            f.write(f"**Keyed vs EN:** hilang {len(keyed_missing)}, asing {len(keyed_foreign)}"
+                    f" ({len(en_keyed)} key EN)\n")
+            if keyed_missing:
+                f.write("Hilang: " + ", ".join(keyed_missing[:20]) + "\n")
+            if keyed_foreign:
+                f.write("Asing: " + ", ".join(keyed_foreign[:20]) + "\n")
+            f.write(f"**Key DefInjected tak terindeks EN statis:** {len(unknown_keys)} "
+                    "(umumnya field warisan ParentName; pemeriksaan otoritatif: "
+                    "TranslationReport dalam game)\n\n")
         for fp in translated:
             f.write(f"- [x] {fp}\n")
         for fp in untranslated:
             f.write(f"- [ ] {fp}\n")
     print(f"[✓] PROGRESS.md diperbarui. {len(translated)}/{total} file selesai ({pct:.2f}%), mode: {mode_note}.")
+    if keyed_missing is not None:
+        print(f"    Keyed vs EN: hilang {len(keyed_missing)}, asing {len(keyed_foreign)}; "
+              f"key DefInjected tak terindeks: {len(unknown_keys)}")
 
 
 if __name__ == "__main__":
