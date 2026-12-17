@@ -3,7 +3,7 @@
   <!-- EN: Any mechanitor -->
   <AnyMechanitor>Mekanitor mana saja</AnyMechanitor>
   <!-- EN: Summoning the {LEADERKIND_label} threat will summon the following hostile mechanoids:\n\n{PAWNS}\n\nThe mechanoids will arrive in the next few hours or days. Are you ready to fight? -->
-  <BossgroupWarningDialog>Memanggil ancaman {LEADERKIND_label} akan memanggil mekanoid bermusuhan berikut:\n\n{PAWNS}\n\nMekanoid akan tiba dalam beberapa jam atau hari ke depan. Apakah Anda siap bertarung?</BossgroupWarningDialog>
+  <BossgroupWarningDialog>Memanggil ancaman {LEADERKIND_label} akan memanggil mekanoid bermusuhan berikut:\n\n{PAWNS}\n\nMekanoid akan tiba dalam beberapa jam atau hari ke depan. Apakah kamu siap bertarung?</BossgroupWarningDialog>
   <!-- EN: {PAWN_labelShort} is downed. -->
   <MechControllerDowned>{PAWN_labelShort} tumbang.</MechControllerDowned>
   <!-- EN: {PAWN_labelShort} is a prisoner. -->
@@ -15,15 +15,15 @@
   <!-- EN: {PAWN_labelShort} is in a '{MENTALSTATE_label}' mental state. -->
   <MechControllerMentalState>{PAWN_labelShort} berada dalam kondisi mental '{MENTALSTATE_label}'.</MechControllerMentalState>
   <!-- EN: Do you really want to permanently disassemble {0}?\n\nPermanently disassembling {0} will recover -->
-  <ConfirmDisassemblingMech>Apakah Anda benar-benar ingin membongkar permanen {0}?\n\nMembongkar permanen {0} akan mengembalikan</ConfirmDisassemblingMech>
+  <ConfirmDisassemblingMech>Apakah kamu benar-benar ingin membongkar permanen {0}?\n\nMembongkar permanen {0} akan mengembalikan</ConfirmDisassemblingMech>
   <!-- EN: A mechanitor must be capable of smithing to create mechanoids.\n\nAre you sure you want to continue? -->
-  <ConfirmInstallMechlink_Smithing>Seorang mekanitor harus mampu menempa untuk membuat mekanoid.\n\nApakah Anda yakin ingin melanjutkan?</ConfirmInstallMechlink_Smithing>
+  <ConfirmInstallMechlink_Smithing>Seorang mekanitor harus mampu menempa untuk membuat mekanoid.\n\nApakah kamu yakin ingin melanjutkan?</ConfirmInstallMechlink_Smithing>
   <!-- EN: A mechanitor must be capable of intellectual tasks to unlock mechanitor research.\n\nAre you sure you want to continue? -->
-  <ConfirmInstallMechlink_Intellectual>Seorang mekanitor harus mampu melakukan tugas intelektual untuk membuka penelitian mekanitor.\n\nApakah Anda yakin ingin melanjutkan?</ConfirmInstallMechlink_Intellectual>
+  <ConfirmInstallMechlink_Intellectual>Seorang mekanitor harus mampu melakukan tugas intelektual untuk membuka penelitian mekanitor.\n\nApakah kamu yakin ingin melanjutkan?</ConfirmInstallMechlink_Intellectual>
   <!-- EN: insufficient bandwidth -->
   <InsufficientBandwidth>bandwidth tidak cukup</InsufficientBandwidth>
   <!-- EN: The following mechs have been left behind by {PAWN_labelShort}:\n\n{MECHS}\n\nThe mechs will stay here until they are picked up.\n\nWould you like to set their work mode to escort so they follow {PAWN_labelShort} off the map? -->
-  <MechanitorLeftMapWithoutMechs>Mek berikut telah ditinggalkan oleh {PAWN_labelShort}:\n\n{MECHS}\n\nMek akan tetap di sini sampai dijemput.\n\nApakah Anda ingin mengatur mode kerja mereka menjadi mengawal agar mereka mengikuti {PAWN_labelShort} keluar dari peta?</MechanitorLeftMapWithoutMechs>
+  <MechanitorLeftMapWithoutMechs>Mek berikut telah ditinggalkan oleh {PAWN_labelShort}:\n\n{MECHS}\n\nMek akan tetap di sini sampai dijemput.\n\nApakah kamu ingin mengatur mode kerja mereka menjadi mengawal agar mereka mengikuti {PAWN_labelShort} keluar dari peta?</MechanitorLeftMapWithoutMechs>
   <!-- EN: Any mechlord apparel -->
   <ApparelRequirementAnyMechlordApparel>Pakaian mechlord apa saja</ApparelRequirementAnyMechlordApparel>
   <!-- EN: or any psycaster, prestige, or mechlord apparel -->
@@ -33,9 +33,9 @@
   <!-- EN: Gathered ingredients -->
   <FormerIngredients>Bahan yang dikumpulkan</FormerIngredients>
   <!-- EN: Ripscanning {PAWN_nameDef} will kill {PAWN_objective}. Are you sure you want to continue? -->
-  <ConfirmRipscanPawn>Memindai rip {PAWN_nameDef} akan membunuh {PAWN_objective}. Apakah Anda yakin ingin melanjutkan?</ConfirmRipscanPawn>
+  <ConfirmRipscanPawn>Memindai rip {PAWN_nameDef} akan membunuh {PAWN_objective}. Apakah kamu yakin ingin melanjutkan?</ConfirmRipscanPawn>
   <!-- EN: Cancelling a ripscan will still kill {PAWN_nameDef}. Are you sure you want to continue? -->
-  <ConfirmCancelRipscan>Membatalkan pemindaian rip tetap akan membunuh {PAWN_nameDef}. Apakah Anda yakin ingin melanjutkan?</ConfirmCancelRipscan>
+  <ConfirmCancelRipscan>Membatalkan pemindaian rip tetap akan membunuh {PAWN_nameDef}. Apakah kamu yakin ingin melanjutkan?</ConfirmCancelRipscan>
   <!-- EN: Assemble genes -->
   <AssembleGenes>Rakit gen</AssembleGenes>
   <!-- EN: Create xenotype -->
@@ -67,9 +67,9 @@
   <!-- EN: Select xenogerm -->
   <SelectXenogerm>Pilih xenogerm</SelectXenogerm>
   <!-- EN: Warning: {PAWN_nameDef}'s genes are currently regrowing. If {PAWN_pronoun} implants {PAWN_possessive} xenogerm before {PAWN_possessive} genes are fully regrown, it will kill {PAWN_objective}.\n\nAre you sure you wish to continue? -->
-  <WarningPawnWillDieFromReimplanting>Peringatan: gen {PAWN_nameDef} sedang tumbuh kembali. Jika {PAWN_pronoun} menanamkan xenogerm {PAWN_possessive} sebelum gen {PAWN_possessive} tumbuh sepenuhnya, hal ini akan membunuh {PAWN_objective}.\n\nApakah Anda yakin ingin melanjutkan?</WarningPawnWillDieFromReimplanting>
+  <WarningPawnWillDieFromReimplanting>Peringatan: gen {PAWN_nameDef} sedang tumbuh kembali. Jika {PAWN_pronoun} menanamkan xenogerm {PAWN_possessive} sebelum gen {PAWN_possessive} tumbuh sepenuhnya, hal ini akan membunuh {PAWN_objective}.\n\nApakah kamu yakin ingin melanjutkan?</WarningPawnWillDieFromReimplanting>
   <!-- EN: Not enough archite capsules. -->
-  <NotEnoughArchites>Kapsul arkit tidak cukup.</NotEnoughArchites>
+  <NotEnoughArchites>Kapsul arkite tidak cukup.</NotEnoughArchites>
   <!-- EN: Xenogenes are genes derived from an implanted xenogerm. If the xenogerm is removed or replaced, the xenogenes go with it. Since xenogenes are not part of the organism's own germline DNA, they are not passed to children. -->
   <XenogenesDesc>Xenogen adalah gen yang berasal dari xenogerm yang ditanamkan. Jika xenogerm dilepas atau diganti, xenogen ikut hilang. Karena xenogen bukan bagian dari DNA garis keturunan organisme itu sendiri, xenogen tidak diwariskan kepada anak-anak.</XenogenesDesc>
   <!-- EN: Germline genes are naturally-inherited genes which are in every cell in an organism's body and don't require any external support. They are passed from parent to child. -->
@@ -95,11 +95,11 @@
   <!-- EN: How long it would take for an average worker to combine the selected genes into a xenogerm. Recombination time increases with the total complexity of the genes in the xenogerm. -->
   <RecombineDurationDesc>Berapa lama yang dibutuhkan pekerja rata-rata untuk menggabungkan gen yang dipilih menjadi xenogerm. Waktu rekombinasi meningkat seiring total kompleksitas gen dalam xenogerm.</RecombineDurationDesc>
   <!-- EN: You must research {0_label} before you can assemble a xenogerm that requires archite capsules. -->
-  <MustResearchProject>Anda harus meneliti {0_label} sebelum dapat merakit xenogerm yang memerlukan kapsul arkit.</MustResearchProject>
+  <MustResearchProject>Kamu harus meneliti {0_label} sebelum dapat merakit xenogerm yang memerlukan kapsul arkite.</MustResearchProject>
   <!-- EN: Assembling xenogerms with archite genes requires {0_label} research. -->
-  <AssemblingRequiresResearch>Merakit xenogerm dengan gen arkit memerlukan penelitian {0_label}.</AssemblingRequiresResearch>
+  <AssemblingRequiresResearch>Merakit xenogerm dengan gen arkite memerlukan penelitian {0_label}.</AssemblingRequiresResearch>
   <!-- EN: You are currently combining a {XENOGERMNAME} xenogerm. If you start combining a new xenogerm, it will cancel your current xenogerm.\n\nAre you sure you want to continue? -->
-  <ConfirmStartNewXenogerm>Anda sedang menggabungkan xenogerm {XENOGERMNAME}. Jika Anda mulai menggabungkan xenogerm baru, xenogerm saat ini akan dibatalkan.\n\nApakah Anda yakin ingin melanjutkan?</ConfirmStartNewXenogerm>
+  <ConfirmStartNewXenogerm>Kamu sedang menggabungkan xenogerm {XENOGERMNAME}. Jika kamu mulai menggabungkan xenogerm baru, xenogerm saat ini akan dibatalkan.\n\nApakah kamu yakin ingin melanjutkan?</ConfirmStartNewXenogerm>
   <!-- EN: Select at least one gene to randomize a name for this xenotype. -->
   <SelectAGeneToRandomizeName>Pilih setidaknya satu gen agar nama xenotipe ini diacak.</SelectAGeneToRandomizeName>
   <!-- EN: Select at least one gene to choose a name for this xenotype. -->
@@ -127,7 +127,7 @@
   <!-- EN: Xenotype editor -->
   <XenotypeEditor>Editor xenotipe</XenotypeEditor>
   <!-- EN: Any (non-archite) -->
-  <AnyNonArchite>Apa saja (non-arkit)</AnyNonArchite>
+  <AnyNonArchite>Apa saja (non-arkite)</AnyNonArchite>
   <!-- EN: Selected genes -->
   <SelectedGenes>Gen terpilih</SelectedGenes>
   <!-- EN: custom -->
@@ -155,11 +155,11 @@
   <!-- EN: Ignore restrictions -->
   <IgnoreRestrictions>Abaikan batasan</IgnoreRestrictions>
   <!-- EN: Created xenotypes have no biostat limits. Genes requiring archite capsules can be added. -->
-  <IgnoreRestrictionsDesc>Xenotipe yang dibuat tidak memiliki batas biostat. Gen yang memerlukan kapsul arkit dapat ditambahkan.</IgnoreRestrictionsDesc>
+  <IgnoreRestrictionsDesc>Xenotipe yang dibuat tidak memiliki batas biostat. Gen yang memerlukan kapsul arkite dapat ditambahkan.</IgnoreRestrictionsDesc>
   <!-- EN: This xenotype breaks normal gameplay limits -->
   <XenotypeBreaksLimits>Xenotipe ini melampaui batas permainan normal</XenotypeBreaksLimits>
   <!-- EN: It contains archite genes and is inheritable, but archite genes are usually never inheritable. -->
-  <XenotypeBreaksLimits_Archites>Xenotipe ini mengandung gen arkit dan dapat diwariskan, padahal gen arkit biasanya tidak pernah dapat diwariskan.</XenotypeBreaksLimits_Archites>
+  <XenotypeBreaksLimits_Archites>Xenotipe ini mengandung gen arkite dan dapat diwariskan, padahal gen arkite biasanya tidak pernah dapat diwariskan.</XenotypeBreaksLimits_Archites>
   <!-- EN: {STAT} is {VALUE}, which exceeds the normal limit of {MAX}. -->
   <XenotypeBreaksLimits_Exceeds>{STAT} adalah {VALUE}, melebihi batas normal {MAX}.</XenotypeBreaksLimits_Exceeds>
   <!-- EN: {STAT} is {VALUE}, which is below the normal limit of {MIN}. -->
@@ -167,7 +167,7 @@
   <!-- EN: Save anyway? -->
   <SaveAnyway>Tetap simpan?</SaveAnyway>
   <!-- EN: Ignoring restrictions allows you to create impossible gene combinations by exceeding biostat limits. It also gives you access to powerful archite genes, which can make the game very easy.\n\nAre you sure you want to ignore restrictions? -->
-  <IgnoreRestrictionsConfirmation>Mengabaikan batasan memungkinkan Anda membuat kombinasi gen yang mustahil dengan melampaui batas biostat. Ini juga memberi Anda akses ke gen arkit yang kuat, yang dapat membuat permainan menjadi sangat mudah.\n\nApakah Anda yakin ingin mengabaikan batasan?</IgnoreRestrictionsConfirmation>
+  <IgnoreRestrictionsConfirmation>Mengabaikan batasan memungkinkanmu membuat kombinasi gen yang mustahil dengan melampaui batas biostat. Ini juga memberimu akses ke gen arkite yang kuat, yang dapat membuat permainan menjadi sangat mudah.\n\nApakah kamu yakin ingin mengabaikan batasan?</IgnoreRestrictionsConfirmation>
   <!-- EN: Colonists will always be within this developmental stage's age range when generated. -->
   <DevelopmentalAgeSelectionDesc>Kolonis akan selalu berada dalam rentang usia tahap perkembangan ini saat dihasilkan.</DevelopmentalAgeSelectionDesc>
   <!-- EN: Colonists will always carry the genes defined by this xenotype. -->
@@ -197,7 +197,7 @@
   <!-- EN: Select at least one child or adult. -->
   <ChooseChildOrAdult>Pilih setidaknya satu anak atau orang dewasa.</ChooseChildOrAdult>
   <!-- EN: Waking {PAWN_nameDef} before {MINDURATION} has passed will interrupt {PAWN_possessive} deathrest, leaving {PAWN_objective} sick for days while {PAWN_pronoun} recovers. Waking early means {PAWN_nameDef} will not benefit from any deathrest buildings. {PAWN_pronoun} has been deathresting for {CURDURATION}.\n\nAre you sure you wish to wake {PAWN_nameDef}? -->
-  <WarningWakingInterruptsDeathrest>Membangunkan {PAWN_nameDef} sebelum {MINDURATION} berlalu akan menghentikan deathrest {PAWN_possessive}, membuat {PAWN_objective} sakit selama beberapa hari saat {PAWN_pronoun} pulih. Bangun terlalu awal berarti {PAWN_nameDef} tidak akan mendapat manfaat dari bangunan deathrest apa pun. {PAWN_pronoun} telah melakukan deathrest selama {CURDURATION}.\n\nApakah Anda yakin ingin membangunkan {PAWN_nameDef}?</WarningWakingInterruptsDeathrest>
+  <WarningWakingInterruptsDeathrest>Membangunkan {PAWN_nameDef} sebelum {MINDURATION} berlalu akan menghentikan deathrest {PAWN_possessive}, membuat {PAWN_objective} sakit selama beberapa hari saat {PAWN_pronoun} pulih. Bangun terlalu awal berarti {PAWN_nameDef} tidak akan mendapat manfaat dari bangunan deathrest apa pun. {PAWN_pronoun} telah melakukan deathrest selama {CURDURATION}.\n\nApakah kamu yakin ingin membangunkan {PAWN_nameDef}?</WarningWakingInterruptsDeathrest>
   <!-- EN: {0} wounds tended -->
   <NumWoundsTended>{0} luka dirawat</NumWoundsTended>
   <!-- EN: Weight class -->
@@ -223,7 +223,7 @@
   <!-- EN: Any human -->
   <AnyNonMech>Manusia mana saja</AnyNonMech>
   <!-- EN: Your caravan contains a mechanoid but not their overseer. You will have limited control over the mechanoid when you reach your destination. -->
-  <CaravanLacksMechMechanitorWarning>Kafilah Anda berisi mekanoid tetapi bukan pengawasnya. Anda hanya akan memiliki kendali terbatas atas mekanoid itu saat tiba di tujuan.</CaravanLacksMechMechanitorWarning>
+  <CaravanLacksMechMechanitorWarning>Kafilahmu berisi mekanoid tetapi bukan pengawasnya. Kamu hanya akan memiliki kendali terbatas atas mekanoid itu saat tiba di tujuan.</CaravanLacksMechMechanitorWarning>
   <!-- EN: Mechanoids -->
   <MechsSection>Mekanoid</MechsSection>
   <!-- EN: Rename mech -->
@@ -231,9 +231,9 @@
   <!-- EN: The mech's name is now {0}. -->
   <MechGainsName>Nama mek sekarang {0}.</MechGainsName>
   <!-- EN: {FATHER_nameDef} is {MOTHER_nameDef}'s {RELATION}. There's a {CHANCE} chance that the resulting baby will have genetic abnormalities due to inbreeding.\n\nAre you sure you want to continue? -->
-  <FertilizeOvumInbredChance>{FATHER_nameDef} adalah {RELATION} {MOTHER_nameDef}. Ada peluang {CHANCE} bahwa bayi yang dihasilkan akan memiliki kelainan genetik akibat perkawinan sedarah.\n\nApakah Anda yakin ingin melanjutkan?</FertilizeOvumInbredChance>
+  <FertilizeOvumInbredChance>{FATHER_nameDef} adalah {RELATION} {MOTHER_nameDef}. Ada peluang {CHANCE} bahwa bayi yang dihasilkan akan memiliki kelainan genetik akibat perkawinan sedarah.\n\nApakah kamu yakin ingin melanjutkan?</FertilizeOvumInbredChance>
   <!-- EN: {PAWN_nameDef} is pregnant. Implanting an IUD while {PAWN_pronoun} is in {PAWN_possessive} first trimester of pregnancy will terminate the pregnancy.\n\nAre you sure you want to continue? -->
-  <ConfirmationPawnPregnancyTerminated>{PAWN_nameDef} sedang hamil. Menanamkan IUD saat {PAWN_pronoun} berada di trimester pertama kehamilan {PAWN_possessive} akan mengakhiri kehamilan.\n\nApakah Anda yakin ingin melanjutkan?</ConfirmationPawnPregnancyTerminated>
+  <ConfirmationPawnPregnancyTerminated>{PAWN_nameDef} sedang hamil. Menanamkan IUD saat {PAWN_pronoun} berada di trimester pertama kehamilan {PAWN_possessive} akan mengakhiri kehamilan.\n\nApakah kamu yakin ingin melanjutkan?</ConfirmationPawnPregnancyTerminated>
   <!-- EN: This tile is near polluted tiles, so there will be an acidic smog here roughly every {0} days. Acidic smog slows plant growth, deteriorates exposed items, and makes people unhappy. -->
   <ConfirmSettleNearPollution>Petak ini berada di dekat petak terpolusi, jadi akan ada kabut asap asam di sini kira-kira setiap {0} hari. Kabut asap asam memperlambat pertumbuhan tanaman, merusak barang yang terpapar, dan membuat orang tidak bahagia.</ConfirmSettleNearPollution>
   <!-- EN: {PAWN_nameDef} is away. -->
@@ -255,7 +255,7 @@
   <!-- EN: {PAWN_nameDef} is dead. -->
   <PawnIsDead>{PAWN_nameDef} sudah mati.</PawnIsDead>
   <!-- EN: Placing {PAWN_nameDef} into cryptosleep will strain {PAWN_possessive} psychic bond with {BOND_nameDef}, causing stress to both partners.\n\nAre you sure you want to continue? -->
-  <PsychicBondDistanceWillBeActive_Cryptosleep>Menempatkan {PAWN_nameDef} ke dalam kriptosleep akan membebani ikatan psikis {PAWN_possessive} dengan {BOND_nameDef}, menyebabkan stres pada kedua pasangan.\n\nApakah Anda yakin ingin melanjutkan?</PsychicBondDistanceWillBeActive_Cryptosleep>
+  <PsychicBondDistanceWillBeActive_Cryptosleep>Menempatkan {PAWN_nameDef} ke dalam kriptosleep akan membebani ikatan psikis {PAWN_possessive} dengan {BOND_nameDef}, menyebabkan stres pada kedua pasangan.\n\nApakah kamu yakin ingin melanjutkan?</PsychicBondDistanceWillBeActive_Cryptosleep>
   <!-- EN: Someone in this caravan is psychically bonded by their partner is not coming with them. These people will be stressed if separated from their bond-partners -->
   <PsychicBondDistanceWillBeActive_Caravan>Seseorang di karavan ini memiliki ikatan psikis, tetapi pasangannya tidak ikut. Orang-orang ini akan mengalami stres jika terpisah dari pasangan ikatan mereka</PsychicBondDistanceWillBeActive_Caravan>
   <!-- EN: partner {0_nameFull} -->
@@ -265,25 +265,25 @@
   <!-- EN: {0} squeals a string of curses into the microphone and disconnects. -->
   <PigFactionGreetingHostile>{0} memekikkan rangkaian makian ke mikrofon lalu memutus sambungan.</PigFactionGreetingHostile>
   <!-- EN: Oinking angrily, {0} demands that you make a gesture of unity, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed. Until then, {0_pronoun} is unwilling to talk.\n\nSnorting an insult, {0_pronoun} disconnects. -->
-  <PigFactionGreetingHostileAppreciative>Sambil mendengus marah, {0} menuntut Anda menunjukkan niat baik, misalnya membawa hadiah ke salah satu permukiman {0_possessive} atau membebaskan tahanan faksi {0_possessive} tanpa mencederai mereka. Sampai saat itu, {0_pronoun} tidak bersedia bicara.\n\nSambil menggumamkan hinaan, {0_pronoun} memutus sambungan.</PigFactionGreetingHostileAppreciative>
+  <PigFactionGreetingHostileAppreciative>Sambil mendengus marah, {0} menuntutmu menunjukkan niat baik, misalnya membawa hadiah ke salah satu permukiman {0_possessive} atau membebaskan tahanan faksi {0_possessive} tanpa mencederai mereka. Sampai saat itu, {0_pronoun} tidak bersedia bicara.\n\nSambil menggumamkan hinaan, {0_pronoun} memutus sambungan.</PigFactionGreetingHostileAppreciative>
   <!-- EN: {0} oinks a greeting and asks what business you need done. -->
   <PigFactionGreetingWary>{0} mendengus salam dan bertanya ada urusan apa.</PigFactionGreetingWary>
   <!-- EN: Oinking enthusiastically, {0} greets {NEGOTIATOR_labelShort} and asks what {LEADER_pronoun} can do to help you. -->
-  <PigFactionGreetingWarm>Sambil mendengus antusias, {0} menyapa {NEGOTIATOR_labelShort} dan bertanya apa yang bisa {LEADER_pronoun} lakukan untuk membantu Anda.</PigFactionGreetingWarm>
+  <PigFactionGreetingWarm>Sambil mendengus antusias, {0} menyapa {NEGOTIATOR_labelShort} dan bertanya apa yang bisa {LEADER_pronoun} lakukan untuk membantumu.</PigFactionGreetingWarm>
   <!-- EN: {0} agrees to send pigskin fighters to help you. -->
-  <PigMilitaryAidSent>{0} setuju mengirim pejuang manusia babi untuk membantu Anda.</PigMilitaryAidSent>
+  <PigMilitaryAidSent>{0} setuju mengirim pejuang manusia babi untuk membantumu.</PigMilitaryAidSent>
   <!-- EN: {0} roars into the microphone and disconnects. -->
   <YttakinFactionGreetingHostile>{0} mengaum ke mikrofon lalu memutus sambungan.</YttakinFactionGreetingHostile>
   <!-- EN: Growling under {0_possessive} breath, {0} demands that you make a gesture of friendship, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed. Until then, {0_pronoun} is unwilling to talk.\n\nSnarling an insult, {0_pronoun} disconnects. -->
-  <YttakinFactionGreetingHostileAppreciative>Dengan geraman di bawah napas {0_possessive}, {0} menuntut Anda menunjukkan tanda persahabatan, misalnya membawa hadiah ke salah satu permukiman {0_possessive} atau membebaskan tahanan faksi {0_possessive} tanpa mencederai mereka. Sampai saat itu, {0_pronoun} tidak bersedia bicara.\n\nSambil menyeringai menghina, {0_pronoun} memutus sambungan.</YttakinFactionGreetingHostileAppreciative>
+  <YttakinFactionGreetingHostileAppreciative>Dengan geraman di bawah napas {0_possessive}, {0} menuntutmu menunjukkan tanda persahabatan, misalnya membawa hadiah ke salah satu permukiman {0_possessive} atau membebaskan tahanan faksi {0_possessive} tanpa mencederai mereka. Sampai saat itu, {0_pronoun} tidak bersedia bicara.\n\nSambil menyeringai menghina, {0_pronoun} memutus sambungan.</YttakinFactionGreetingHostileAppreciative>
   <!-- EN: {0} grumbles a greeting to {NEGOTIATOR_labelShort} and asks why you are calling. -->
-  <YttakinFactionGreetingWary>{0} menggerutu salam kepada {NEGOTIATOR_labelShort} dan bertanya mengapa Anda menelepon.</YttakinFactionGreetingWary>
+  <YttakinFactionGreetingWary>{0} menggerutu salam kepada {NEGOTIATOR_labelShort} dan bertanya mengapa kamu menelepon.</YttakinFactionGreetingWary>
   <!-- EN: {0} bellows a friendly greeting and asks what {LEADER_pronoun} can do to help you. -->
-  <YttakinFactionGreetingWarm>{0} menyapa dengan hangat dan bertanya apa yang bisa {LEADER_pronoun} lakukan untuk membantu Anda.</YttakinFactionGreetingWarm>
+  <YttakinFactionGreetingWarm>{0} menyapa dengan hangat dan bertanya apa yang bisa {LEADER_pronoun} lakukan untuk membantumu.</YttakinFactionGreetingWarm>
   <!-- EN: {0} grunts angrily and disconnects. -->
   <NeanderthalFactionGreetingHostile>{0} mendengus marah lalu memutus sambungan.</NeanderthalFactionGreetingHostile>
   <!-- EN: {0} grunts aggressively. Until you make a gesture of goodwill, {0_pronoun} will not do business with you. You can improve relations through a number of activities, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed.\n\n{0_pronoun} disconnects abruptly. -->
-  <NeanderthalFactionGreetingHostileAppreciative>{0} mendengus agresif. Sampai Anda menunjukkan niat baik, {0_pronoun} tidak akan berbisnis dengan Anda. Anda dapat memperbaiki hubungan melalui berbagai kegiatan, seperti membawa hadiah ke salah satu permukiman {0_possessive} atau membebaskan tahanan faksi {0_possessive} tanpa mencederai mereka.\n\n{0_pronoun} memutus sambungan dengan tiba-tiba.</NeanderthalFactionGreetingHostileAppreciative>
+  <NeanderthalFactionGreetingHostileAppreciative>{0} mendengus agresif. Sampai kamu menunjukkan niat baik, {0_pronoun} tidak akan berbisnis denganmu. Kamu dapat memperbaiki hubungan melalui berbagai kegiatan, seperti membawa hadiah ke salah satu permukiman {0_possessive} atau membebaskan tahanan faksi {0_possessive} tanpa mencederai mereka.\n\n{0_pronoun} memutus sambungan dengan tiba-tiba.</NeanderthalFactionGreetingHostileAppreciative>
   <!-- EN: {0} grunts a greeting. -->
   <NeanderthalFactionGreetingWary>{0} mendengus salam.</NeanderthalFactionGreetingWary>
   <!-- EN: {0} grunts a warm greeting to {NEGOTIATOR_labelShort}. -->
@@ -307,12 +307,12 @@
   <!-- EN: no biotech buildings allowed -->
   <RoomRequirementNoBiotechBuildings>tidak boleh ada bangunan bioteknologi</RoomRequirementNoBiotechBuildings>
   <!-- EN: Bloodfeeding on {PAWN_nameDef} will result in serious blood loss, leaving {PAWN_objective} unconscious.\n\nAre you sure? -->
-  <WarningPawnWillHaveSeriousBloodlossFromBloodfeeding>Menghisap darah {PAWN_nameDef} akan menyebabkan kehilangan darah serius, membuat {PAWN_objective} tidak sadarkan diri.\n\nApakah Anda yakin?</WarningPawnWillHaveSeriousBloodlossFromBloodfeeding>
+  <WarningPawnWillHaveSeriousBloodlossFromBloodfeeding>Menghisap darah {PAWN_nameDef} akan menyebabkan kehilangan darah serius, membuat {PAWN_objective} tidak sadarkan diri.\n\nApakah kamu yakin?</WarningPawnWillHaveSeriousBloodlossFromBloodfeeding>
   <!-- EN: Bloodfeeding on {PAWN_nameDef} will kill {PAWN_objective}.\n\nAre you sure? -->
-  <WarningPawnWillDieFromBloodfeeding>Menghisap darah {PAWN_nameDef} akan membunuh {PAWN_objective}.\n\nApakah Anda yakin?</WarningPawnWillDieFromBloodfeeding>
+  <WarningPawnWillDieFromBloodfeeding>Menghisap darah {PAWN_nameDef} akan membunuh {PAWN_objective}.\n\nApakah kamu yakin?</WarningPawnWillDieFromBloodfeeding>
   <!-- EN: {0_labelShort} must have a tendable wound. -->
   <AbilityMustHaveTendableWound>{0_labelShort} harus memiliki luka yang dapat dirawat.</AbilityMustHaveTendableWound>
   <!-- EN: Some of your colonists, animals or mechanoids are in this area. Are you sure you want to abandon it?\n\nThe following people, animals and mechs will be left behind:\n\n{0} -->
-  <ConfirmAbandonHomeWithColonyPawnsIncMechs>Beberapa kolonis, hewan, atau mekanoid Anda berada di area ini. Apakah Anda yakin ingin meninggalkannya?\n\nOrang, hewan, dan mek berikut akan ditinggalkan:\n\n{0}</ConfirmAbandonHomeWithColonyPawnsIncMechs>
+  <ConfirmAbandonHomeWithColonyPawnsIncMechs>Beberapa kolonis, hewan, atau mekanoidmu berada di area ini. Apakah kamu yakin ingin meninggalkannya?\n\nOrang, hewan, dan mek berikut akan ditinggalkan:\n\n{0}</ConfirmAbandonHomeWithColonyPawnsIncMechs>
   <GenesConflictDesc>{FIRST_label}, {SECOND_label}</GenesConflictDesc>
 </LanguageData>

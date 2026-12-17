@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <!-- EN: The recipe {0} requires a mechanitor to work on it. None of your colonists are mechanitors, so nobody will do this bill. -->
-  <RecipeRequiresMechanitor>Resep {0} memerlukan mekanitor untuk mengerjakannya. Tidak ada kolonis Anda yang merupakan mekanitor, jadi tidak ada yang akan mengerjakan tagihan ini.</RecipeRequiresMechanitor>
+  <RecipeRequiresMechanitor>Resep {0} memerlukan mekanitor untuk mengerjakannya. Tidak ada kolonismu yang merupakan mekanitor, jadi tidak ada yang akan mengerjakan pesanan ini.</RecipeRequiresMechanitor>
   <!-- EN: genepacks -->
   <GenepackPlural>paket gen</GenepackPlural>
   <!-- EN: Traits develop later during childhood -->

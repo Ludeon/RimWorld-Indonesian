@@ -13,7 +13,7 @@
   <!-- EN: sightstealer attack -->
   <SightstealerAttack.label>serangan sightstealer</SightstealerAttack.label>
   <!-- EN: {PAWN_nameDef} has let out a twisted half-human scream.\n\nIn the distance, you can hear other screams answering the call.\n\nThey are coming... -->
-  <SightstealerAttack.letterDesc>{PAWN_nameDef} mengeluarkan jeritan setengah manusia yang bengkok.\n\nDi kejauhan, Anda dapat mendengar jeritan lain menjawab panggilan itu.\n\nMereka datang...</SightstealerAttack.letterDesc>
+  <SightstealerAttack.letterDesc>{PAWN_nameDef} mengeluarkan jeritan setengah manusia yang bengkok.\n\nDi kejauhan, kamu dapat mendengar jeritan lain menjawab panggilan itu.\n\nMereka datang...</SightstealerAttack.letterDesc>
   <!-- EN: {PAWN_nameDef}'s howl -->
   <SightstealerAttack.letterLabel>Lolongan {PAWN_nameDef}</SightstealerAttack.letterLabel>
 </LanguageData>

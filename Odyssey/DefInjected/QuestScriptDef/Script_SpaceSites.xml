@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <OpportunitySite_AbandonedPlatform.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[discoveryMethod] lokasi platform orbital yang ditinggalkan. Anda tidak mendeteksi tanda-tanda kehidupan.\n\nAnda dapat menerobos masuk untuk mendapatkan jarahan di dalamnya, tetapi platform tersebut mungkin memiliki sistem pertahanan.\n\nAnda dapat melakukan perjalanan ke lokasi orbit menggunakan kapal gravitasi, angkutan, atau pod transportasi.</li>
+    <li>questDescription-&gt;[discoveryMethod] lokasi platform orbital yang ditinggalkan. kamu tidak mendeteksi tanda-tanda kehidupan.\n\nkamu dapat menerobos masuk untuk mendapatkan jarahan di dalamnya, tetapi platform tersebut mungkin memiliki sistem pertahanan.\n\nkamu dapat melakukan perjalanan ke lokasi orbit menggunakan kapal gravitasi, angkutan, atau pod transportasi.</li>
   </OpportunitySite_AbandonedPlatform.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName(p=3)->[ancientPlatAdj] [platform]</li>
@@ -119,11 +119,11 @@
     <li>PlaceOutlander(p=3)-&gt;[SylE][place_end]</li>
     <li>PlaceOutlander-&gt;[SylE][SylE][place_end]</li>
   </OpportunitySite_AbandonedPlatform.questNameRules.rulesStrings>
-  <OpportunitySite_AbandonedPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>Anda telah menemukan</OpportunitySite_AbandonedPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+  <OpportunitySite_AbandonedPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>kamu telah menemukan</OpportunitySite_AbandonedPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
   <OpportunitySite_AbandonedPlatform.LetterLabelQuestExpired.slateRef>Quest kedaluwarsa: [resolvedQuestName]</OpportunitySite_AbandonedPlatform.LetterLabelQuestExpired.slateRef>
   <OpportunitySite_AbandonedPlatform.LetterTextQuestExpired.slateRef>Komunikasi yang disadap menunjukkan bahwa platform tersebut telah diklaim oleh orang lain. Pencarian [resolvedQuestName] telah kedaluwarsa.</OpportunitySite_AbandonedPlatform.LetterTextQuestExpired.slateRef>
   <OpportunitySite_Asteroid.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[discoveryMethod] lokasi asteroid yang mengorbit planet ini. Ini mengandung sejumlah besar [resource], dan mungkin juga sumber daya lainnya. \n\nPenambang orbital mengarahkan asteroid ke orbit sehingga mereka dapat ditambang dan bijihnya dijual ke pedagang orbital. Anda tidak mendeteksi tanda-tanda kehidupan apa pun dari asteroid ini.\n\nAnda dapat mencapai asteroid dengan transport pod, pesawat ulang-alik, atau gravship. Lengkapi kolonis Anda dengan pakaian orbital yang memadai sebelum berangkat.</li>
+    <li>questDescription-&gt;[discoveryMethod] lokasi asteroid yang mengorbit planet ini. Ini mengandung sejumlah besar [resource], dan mungkin juga sumber daya lainnya. \n\nPenambang orbital mengarahkan asteroid ke orbit sehingga mereka dapat ditambang dan bijihnya dijual ke pedagang orbital. kamu tidak mendeteksi tanda-tanda kehidupan apa pun dari asteroid ini.\n\nkamu dapat mencapai asteroid dengan transport pod, pesawat ulang-alik, atau gravship. Lengkapi kolonis kamu dengan pakaian orbital yang memadai sebelum berangkat.</li>
   </OpportunitySite_Asteroid.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName->Asteroid [resource]</li>
@@ -131,9 +131,9 @@
   <OpportunitySite_Asteroid.questNameRules.rulesStrings>
     <li>questName-&gt;Asteroid [resource]</li>
   </OpportunitySite_Asteroid.questNameRules.rulesStrings>
-  <OpportunitySite_Asteroid.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>Anda telah menemukan</OpportunitySite_Asteroid.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+  <OpportunitySite_Asteroid.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>kamu telah menemukan</OpportunitySite_Asteroid.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
   <OpportunitySite_MechanoidPlatform.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[discoveryMethod] lokasi platform orbital. Anda mendeteksi aktivitas mekanoid tingkat tinggi.\n\nAnda dapat mengais barang berharga dari platform.\n\nAnda dapat melakukan perjalanan ke lokasi orbit menggunakan kapal gravitasi, angkutan, atau pod transportasi.</li>
+    <li>questDescription-&gt;[discoveryMethod] lokasi platform orbital. kamu mendeteksi aktivitas mekanoid tingkat tinggi.\n\nkamu dapat mengais barang berharga dari platform.\n\nkamu dapat melakukan perjalanan ke lokasi orbit menggunakan kapal gravitasi, angkutan, atau pod transportasi.</li>
   </OpportunitySite_MechanoidPlatform.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName->[platAdj] [platform] [designation]</li>
@@ -173,11 +173,11 @@
     <li>mechanoid-&gt;lipan</li>
     <li>mechanoid-&gt;cyclops</li>
   </OpportunitySite_MechanoidPlatform.questNameRules.rulesStrings>
-  <OpportunitySite_MechanoidPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>Anda telah menemukan</OpportunitySite_MechanoidPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+  <OpportunitySite_MechanoidPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>kamu telah menemukan</OpportunitySite_MechanoidPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
   <OpportunitySite_MechanoidPlatform.LetterLabelQuestExpired.slateRef>Quest kedaluwarsa: [resolvedQuestName]</OpportunitySite_MechanoidPlatform.LetterLabelQuestExpired.slateRef>
   <OpportunitySite_MechanoidPlatform.LetterTextQuestExpired.slateRef>Komunikasi yang disadap menunjukkan bahwa platform tersebut telah diklaim oleh orang lain. Pencarian [resolvedQuestName] telah kedaluwarsa.</OpportunitySite_MechanoidPlatform.LetterTextQuestExpired.slateRef>
   <OpportunitySite_OrbitalItemStash.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[discoveryMethod] adalah asteroid tidak biasa yang mengorbit planet ini. Asteroid tersebut memiliki inti berongga yang berisi beberapa struktur.\n\nAnda dapat menerobos masuk untuk mendapatkan jarahan di dalamnya.\n\nBerhati-hatilah - bangunan tersebut mungkin berisi sistem pertahanan.</li>
+    <li>questDescription-&gt;[discoveryMethod] adalah asteroid tidak biasa yang mengorbit planet ini. Asteroid tersebut memiliki inti berongga yang berisi beberapa struktur.\n\nkamu dapat menerobos masuk untuk mendapatkan jarahan di dalamnya.\n\nBerhati-hatilah - bangunan tersebut mungkin berisi sistem pertahanan.</li>
   </OpportunitySite_OrbitalItemStash.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName->[adjective] [orbital] [stash_noun]</li>
@@ -199,9 +199,9 @@
     <li>stash_noun-&gt;Menyimpan</li>
     <li>stash_noun-&gt;Cache</li>
   </OpportunitySite_OrbitalItemStash.questNameRules.rulesStrings>
-  <OpportunitySite_OrbitalItemStash.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>Anda telah menemukan</OpportunitySite_OrbitalItemStash.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+  <OpportunitySite_OrbitalItemStash.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>kamu telah menemukan</OpportunitySite_OrbitalItemStash.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
   <OpportunitySite_OrbitalWreck.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[discoveryMethod] koordinat puing-puing besar di orbit. Ini bisa berisi sumber daya yang berharga. Bidang puing-puing orbital sering kali ditempati oleh pemulung yang bermusuhan.\n\nAnda dapat melakukan perjalanan ke lokasi orbit menggunakan gravship, pesawat ulang-alik, atau transport pod.</li>
+    <li>questDescription-&gt;[discoveryMethod] koordinat puing-puing besar di orbit. Ini bisa berisi sumber daya yang berharga. Bidang puing-puing orbital sering kali ditempati oleh pemulung yang bermusuhan.\n\nkamu dapat melakukan perjalanan ke lokasi orbit menggunakan gravship, pesawat ulang-alik, atau transport pod.</li>
   </OpportunitySite_OrbitalWreck.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName(p=2)->reruntuhan [platAdj] [platform]</li>
@@ -313,11 +313,11 @@
     <li>PlaceOutlander(p=3)-&gt;[SylE][place_end]</li>
     <li>PlaceOutlander-&gt;[SylE][SylE][place_end]</li>
   </OpportunitySite_OrbitalWreck.questNameRules.rulesStrings>
-  <OpportunitySite_OrbitalWreck.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>Anda telah menemukan</OpportunitySite_OrbitalWreck.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+  <OpportunitySite_OrbitalWreck.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>kamu telah menemukan</OpportunitySite_OrbitalWreck.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
   <OpportunitySite_OrbitalWreck.LetterLabelQuestExpired.slateRef>Quest kedaluwarsa: [resolvedQuestName]</OpportunitySite_OrbitalWreck.LetterLabelQuestExpired.slateRef>
   <OpportunitySite_OrbitalWreck.LetterTextQuestExpired.slateRef>Komunikasi yang disadap menunjukkan bahwa bangkai kapal orbital tersebut telah diklaim oleh orang lain. Pencarian [resolvedQuestName] telah kedaluwarsa.</OpportunitySite_OrbitalWreck.LetterTextQuestExpired.slateRef>
   <OpportunitySite_Satellite.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[discoveryMethod] lokasi satelit orbit. Satelit-satelit ini tidak berawak dan seringkali tidak mampu mendukung kehidupan. Satelit melayani berbagai tujuan, mulai dari pengumpulan tenaga hingga platform senjata.\n\nAnda dapat memperoleh teknologi berharga dari satelit namun berhati-hatilah, satelit dijaga ketat oleh sistem keamanan kuno.\n\nAnda dapat melakukan perjalanan ke lokasi orbit menggunakan kapal gravitasi, pesawat ulang-alik, atau pod transportasi.</li>
+    <li>questDescription-&gt;[discoveryMethod] lokasi satelit orbit. Satelit-satelit ini tidak berawak dan seringkali tidak mampu mendukung kehidupan. Satelit melayani berbagai tujuan, mulai dari pengumpulan tenaga hingga platform senjata.\n\nkamu dapat memperoleh teknologi berharga dari satelit namun berhati-hatilah, satelit dijaga ketat oleh sistem keamanan kuno.\n\nkamu dapat melakukan perjalanan ke lokasi orbit menggunakan kapal gravitasi, pesawat ulang-alik, atau pod transportasi.</li>
   </OpportunitySite_Satellite.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName->[PlaceOutlander] [platform]</li>
@@ -385,7 +385,7 @@
     <li>PlaceOutlander(p=3)-&gt;[SylE][place_end]</li>
     <li>PlaceOutlander-&gt;[SylE][SylE][place_end]</li>
   </OpportunitySite_Satellite.questNameRules.rulesStrings>
-  <OpportunitySite_Satellite.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>Anda telah menemukan</OpportunitySite_Satellite.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+  <OpportunitySite_Satellite.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>kamu telah menemukan</OpportunitySite_Satellite.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
   <OpportunitySite_Satellite.LetterLabelQuestExpired.slateRef>Quest kedaluwarsa: [resolvedQuestName]</OpportunitySite_Satellite.LetterLabelQuestExpired.slateRef>
   <OpportunitySite_Satellite.LetterTextQuestExpired.slateRef>Pembacaan pemindai menunjukkan bahwa satelit telah meluncur ke orbit yang lebih tinggi dan tidak terjangkau. Pencarian [resolvedQuestName] telah kedaluwarsa.</OpportunitySite_Satellite.LetterTextQuestExpired.slateRef>
 </LanguageData>

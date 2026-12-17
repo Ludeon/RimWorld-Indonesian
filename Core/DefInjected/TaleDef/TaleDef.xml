@@ -15,8 +15,8 @@
   <CaravanAmbushedByManhunter.label>karavan disergap pemburu manusia</CaravanAmbushedByManhunter.label>
   <CaravanAssaultSuccessful.label>serangan karavan berhasil</CaravanAssaultSuccessful.label>
   <CaravanDemand.label>tuntutan karavan</CaravanDemand.label>
-  <CaravanFled.label>karavan melarikan diri fled</CaravanFled.label>
-  <CaravanFormed.label>karavan terbuat</CaravanFormed.label>
+  <CaravanFled.label>karavan melarikan diri</CaravanFled.label>
+  <CaravanFormed.label>karavan dibentuk</CaravanFormed.label>
   <CaravanMeeting.label>pertemuan karavan</CaravanMeeting.label>
   <CaravanRemoteMining.label>penambangan jarak jauh oleh karavan</CaravanRemoteMining.label>
   <CollapseDodged.label>berhasil menghindari reruntuhan</CollapseDodged.label>
@@ -282,7 +282,7 @@
   </CaravanAmbushDefeated.rulePack.rulesStrings>
   <CaravanAmbushedByHumanlike.rulePack.rulesStrings>
     <li>tale_noun-&gt;Karavan [PAWN_nameDef] disergap</li>
-    <li>image-&gt;[PAWN_nameFull] grapping with an opponent [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] gemetar ketakutan [circumstance_group]</li>
     <li>image-&gt;[PAWN_nameFull] bergerak untuk melindungi sekutu [circumstance_group]</li>
     <li>image-&gt;[PAWN_nameFull] bergerak menyerang [circumstance_group]</li>
     <li>image-&gt;[PAWN_nameFull] menyerang [circumstance_group]</li>
@@ -373,7 +373,7 @@
     <li>image-&gt;[PAWN_nameFull] terselip di belakang [TerrainFeature], menyembunyikan [circumstance_group]</li>
     <li>image-&gt;[PAWN_nameFull] melakukan kemunduran pertempuran [circumstance_group]</li>
     <li>image-&gt;[PAWN_nameFull] dengan santai berjalan menjauh [circumstance_group]</li>
-    <li>circumstance_phrase-&gt;from a [huge] [Enemy]</li>
+    <li>circumstance_phrase-&gt;saat [Quantity_adjphrase] [Enemy] mengejar</li>
     <li>circumstance_phrase-&gt;sementara pencarian [Quantity_adjphrase] [Enemy]</li>
     <li>circumstance_phrase-&gt;dari [Quantity_adjphrase] [Enemy]</li>
     <li>circumstance_phrase-&gt;dari [Quantity_adjphrase] musuh [Animal]</li>
@@ -386,23 +386,23 @@
     <li>desc_sentence-&gt;[PAWN_nameDef] terengah-engah.</li>
   </CaravanFled.rulePack.rulesStrings>
   <CaravanFormed.rulePack.rulesStrings>
-    <li>tale_noun-&gt;[PAWN_nameDef] pergi untuk berpetualang</li>
-    <li>tale_noun-&gt;[PAWN_nameDef] membentuk sebuah karavan</li>
-    <li>image-&gt;[PAWN_nameFull] Berjalan dengan tujuan [circumstance_group]</li>
-    <li>image-&gt;[PAWN_nameFull] menatap kepada horizon [circumstance_group]</li>
-    <li>image-&gt;[PAWN_nameFull] mengepak persediaan untuk perjalanan [circumstance_group]</li>
-    <li>image-&gt;[PAWN_nameFull] merencanakan rute perjalanan [circumstance_group]</li>
-    <li>circumstance_phrase-&gt;dan siap untuk pertarungan</li>
-    <li>circumstance_phrase-&gt;dan siap untuk bertahan hidup</li>
-    <li>circumstance_phrase-&gt;dan siap untuk eksplorasi</li>
+    <li>tale_noun-&gt;[PAWN_nameDef] berangkat untuk berpetualang</li>
+    <li>tale_noun-&gt;[PAWN_nameDef] membentuk karavan</li>
+    <li>image-&gt;[PAWN_nameFull] melangkah maju dengan sengaja [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] melihat ke arah cakrawala [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] mengemas perlengkapan untuk perjalanan [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] merencanakan perjalanan [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;dan diperlengkapi untuk bertarung</li>
+    <li>circumstance_phrase-&gt;dan dilengkapi untuk bertahan hidup</li>
+    <li>circumstance_phrase-&gt;dan dilengkapi untuk eksplorasi</li>
     <li>circumstance_phrase-&gt;dengan tatapan penuh semangat di mata [PAWN_possessive]</li>
-    <li>circumstance_phrase-&gt;dengan tatapan yang [AdjectiveAny] di mata [PAWN_possessive]</li>
-    <li>desc_sentence-&gt;[Quantity_adjphrase] [ally] mengawasi persiapan.</li>
+    <li>circumstance_phrase-&gt;dengan tampilan [AdjectiveAny] di mata [PAWN_possessive]</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [ally] menyaksikan persiapannya.</li>
     <li>desc_sentence-&gt;[Quantity_adjphrase] [ally] membantu persiapan.</li>
-    <li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy] melarikan diri dari lokasi.</li>
-    <li>desc_sentence-&gt;Sebuah [TerrainFeature] terlihat di ujung.</li>
-    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] mengawasi dari jauh.</li>
-    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] mengembara dengan damai.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy] menjauh dari tempat kejadian.</li>
+    <li>desc_sentence-&gt;[TerrainFeature] terlihat di kejauhan.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] menonton dari kejauhan.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] berkeliaran dengan damai.</li>
   </CaravanFormed.rulePack.rulesStrings>
   <CaravanMeeting.rulePack.rulesStrings>
     <li>tale_noun-&gt;Karavan [PAWN_nameDef] ditemui oleh orang lain</li>
@@ -578,7 +578,7 @@
     <li>desc_sentence-&gt;[KILLER_nameDef] tampil penuh kemenangan.</li>
   </Downed.rulePack.rulesStrings>
   <Drunk.rulePack.rulesStrings>
-    <li>tale_noun-&gt;Kemabukan ekstrim [PAWN_nameDef]</li>
+    <li>tale_noun-&gt;Kemabukan ekstrem [PAWN_nameDef]</li>
     <li>tale_noun-&gt;[PAWN_nameDef] menjadi sangat mabuk</li>
     <li>image-&gt;[PAWN_nameFull] terhuyung-huyung di sekitar [circumstance_group] yang mabuk</li>
     <li>image-&gt;[PAWN_nameFull] memiringkan kepala [PAWN_possessive] ke belakang dan menenggak minuman keras [circumstance_group]</li>
@@ -673,7 +673,7 @@
     <li>desc_sentence-&gt;Peti mati cryptosleep berisi [Quantity_adjphrase] mengelilingi tempat kejadian.</li>
   </EnteredCryptosleep.rulePack.rulesStrings>
   <ExecutedPrisoner.rulePack.rulesStrings>
-    <li>tale_noun-&gt;[executioner] executing [PRISONER_nameDef]</li>
+    <li>tale_noun-&gt;[EXECUTIONER_nameDef] mengeksekusi [PRISONER_nameDef]</li>
     <li>tale_noun-&gt;[PRISONER_nameDef] dieksekusi oleh [EXECUTIONER_nameDef]</li>
     <li>tale_noun-&gt;eksekusi [PRISONER_nameDef]</li>
     <li>image-&gt;[EXECUTIONER_nameFull] mengeksekusi [PRISONER_nameFull] [circumstance_group]</li>
@@ -720,7 +720,7 @@
   </Exhausted.rulePack.rulesStrings>
   <FinishedResearchProject.rulePack.rulesStrings>
     <li>tale_noun-&gt;[PAWN_nameDef] menyelesaikan penelitian pada [PROJECT_label]</li>
-    <li>image-&gt;[PAWN_nameFull] working on [PROJECT_label] research project [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] mengerjakan proyek penelitian [PROJECT_label] [circumstance_group]</li>
     <li>image-&gt;[PAWN_nameFull] mempelajari rahasia [PROJECT_label] [circumstance_group]</li>
     <li>image-&gt;[PAWN_nameFull] meneliti [PROJECT_label] [circumstance_group]</li>
     <li>circumstance_phrase-&gt;dengan intensitas yang besar</li>
@@ -822,7 +822,7 @@
     <li>circumstance_phrase-&gt;dan dipenuhi keringat</li>
     <li>circumstance_phrase-&gt;dengan bibir kering pecah-pecah</li>
     <li>circumstance_phrase-&gt;sambil muntah</li>
-    <li>desc_sentence-&gt;[Quantity_adjphrase] dessicated [Animal] corpses surround the area.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] mayat [Animal] yang dikeringkan mengelilingi area tersebut.</li>
     <li>desc_sentence-&gt;Pakaian [PAWN_nameDef] compang-camping dan sobek.</li>
     <li>desc_sentence-&gt;Matahari yang terik tampak di latar belakang.</li>
     <li>desc_sentence-&gt;Adegan itu terjadi di dalam gurun yang menyala-nyala.</li>
@@ -845,7 +845,7 @@
     <li>desc_sentence-&gt;[PREY_nameDef] melihat sekeliling seolah-olah [PREY_pronoun] merasakan ada sesuatu yang salah.</li>
   </Hunted.rulePack.rulesStrings>
   <HypothermiaRevealed.rulePack.rulesStrings>
-    <li>tale_noun-&gt;[PAWN_nameDef] freezing to death</li>
+    <li>tale_noun-&gt;[PAWN_nameDef] mengalami hipotermia</li>
     <li>image-&gt;[PAWN_nameFull] berjalan dengan susah payah melewati salju [circumstance_group]</li>
     <li>image-&gt;[PAWN_nameFull] meringkuk di samping [TerrainFeature] [circumstance_group]</li>
     <li>image-&gt;[PAWN_nameFull] mencari [Apparel] [circumstance_group] yang hangat</li>
@@ -878,7 +878,7 @@
     <li>circumstance_phrase-&gt;sambil muntah</li>
     <li>circumstance_phrase-&gt;dengan ruam yang terlihat</li>
     <li>circumstance_phrase-&gt;selama dirawat oleh dokter</li>
-    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob]s are stricken with the same afflication.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] mayat [Animal] yang dipenuhi lalat mengelilingi area tersebut.</li>
     <li>desc_sentence-&gt;[Quantity_adjphrase] memutar [Color] [TerrainFeature] mengelilingi tempat kejadian.</li>
     <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] dilanda penderitaan yang sama.</li>
     <li>desc_sentence-&gt;Adegan terjadi di dalam hutan [TreeType].</li>
@@ -888,8 +888,8 @@
     <li>tale_noun(p=3)-&gt;[HUMAN_nameDef] merekrut hewan lain untuk [HUMAN_possessive] mengembangkan [AnimalGroup]</li>
     <li>tale_noun-&gt;[HUMAN_nameDef] diikuti oleh [AnimalGroup]</li>
     <li>tale_noun-&gt;Penjinakan [HUMAN_nameDef] atas [ANIMAL_nameDef]</li>
-    <li>image-&gt;[HUMAN_nameFull] whispering to a skittish [ANIMAL_nameFull] [circumstance_group]</li>
-    <li>image-&gt;[HUMAN_nameFull] calming a wild [ANIMAL_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[HUMAN_nameFull] menjinakkan [ANIMAL_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[HUMAN_nameFull] menawarkan sepotong makanan kepada [ANIMAL_nameFull] [circumstance_group]</li>
     <li>image-&gt;[HUMAN_nameFull] berbisik kepada [ANIMAL_label] [circumstance_group] yang gelisah</li>
     <li>image-&gt;[HUMAN_nameFull] menenangkan [ANIMAL_label] [circumstance_group] yang liar</li>
     <li>circumstance_phrase-&gt;dengan sangat hati-hati dan hati-hati</li>
@@ -1004,8 +1004,8 @@
     <li>desc_sentence-&gt;[KILLER_nameDef] tampil penuh kemenangan.</li>
   </KilledCapacity.rulePack.rulesStrings>
   <KilledLongRange.rulePack.rulesStrings>
-    <li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] pada jarak ekstrim</li>
-    <li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] pada jarak ekstrim dengan [WEAPON_label]</li>
+    <li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] pada jarak ekstrem</li>
+    <li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] pada jarak ekstrem dengan [WEAPON_label]</li>
     <li>tale_noun-&gt;[wound_name_present] jarak jauh dari [VICTIM_nameDef] oleh [KILLER_nameDef]</li>
     <li>tale_noun-&gt;[wound_name_present] jarak jauh dari [VICTIM_nameDef] oleh [KILLER_nameDef] dengan [WEAPON_label]</li>
     <li>image-&gt;[KILLER_nameFull] membidik [VICTIM_nameFull] [with_weapon_optional]</li>
@@ -1185,7 +1185,7 @@
   <ManhunterPack.rulePack.rulesStrings>
     <li>tale_noun-&gt;pemburuan binatang buas yang mengancam [Community] [PAWN_nameDef]</li>
     <li>tale_noun-&gt;[Community] [PAWN_nameDef] diserang oleh binatang gila</li>
-    <li>image-&gt;a [huge] [Animal] [circumstance_phrase]</li>
+    <li>image-&gt;kawanan [Animal] [circumstance_phrase]</li>
     <li>image-&gt;[Quantity_adjphrase] [Animal] [circumstance_phrase]</li>
     <li>image-&gt;sebuah [AdjectiveLarge] [Animal] [circumstance_phrase]</li>
     <li>image-&gt;[Quantity_adjphrase] sosok bayangan [circumstance_phrase]</li>
@@ -1236,7 +1236,7 @@
     <li>circumstance_phrase-&gt;dengan senyum [VerbFriendly]</li>
     <li>circumstance_phrase-&gt;bersinar lembut</li>
     <li>circumstance_phrase-&gt;dikelilingi oleh aura [Color]</li>
-    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob]s gaze upon [PAWN_pronoun].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] menatap [PAWN_objective].</li>
     <li>desc_sentence-&gt;[PAWN_pronoun] dikelilingi oleh [Quantity_adjphrase] [Animal].</li>
     <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] beristirahat dengan tenang.</li>
     <li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy] terpesona oleh pemandangan itu.</li>
@@ -1369,7 +1369,7 @@
     <li>circumstance_phrase-&gt;memasang ekspresi penuh harapan</li>
     <li>circumstance_phrase-&gt;bersinar lembut</li>
     <li>circumstance_phrase-&gt;dikelilingi oleh aura [Color]</li>
-    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob]s gaze upon [PAWN_pronoun].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] menatap [PAWN_objective].</li>
     <li>desc_sentence-&gt;[PAWN_pronoun] dikelilingi oleh [Quantity_adjphrase] [Animal].</li>
     <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] beristirahat dengan tenang.</li>
     <li>desc_sentence-&gt;[Quantity_adjphrase] [Enemy] terpesona oleh pemandangan itu.</li>
@@ -1457,7 +1457,7 @@
     <li>tale_noun-&gt;bagian kapal kuno jatuh di dekat [Community] [PAWN_nameDef]</li>
     <li>tale_noun-&gt;bagian kapal kuno mendarat di dekat [Community] [PAWN_nameDef]</li>
     <li>tale_noun-&gt;bagian kapal yang rusak mendarat di dekat [Community] [PAWN_nameDef]</li>
-    <li>image-&gt;a [huge] [Mechanoid] [circumstance_phrase]</li>
+    <li>image-&gt;segerombolan [Mechanoid] [circumstance_phrase]</li>
     <li>image-&gt;pasukan [Mechanoid] [circumstance_phrase]</li>
     <li>image-&gt;[Quantity_adjphrase] [Mechanoid] [circumstance_phrase]</li>
     <li>image-&gt;sebuah [AdjectiveLarge] [Mechanoid] [circumstance_phrase]</li>
@@ -1576,8 +1576,8 @@
   <TamedAnimal.rulePack.rulesStrings>
     <li>tale_noun-&gt;penjinakan [ANIMAL_nameDef] oleh [TAMER_nameDef]</li>
     <li>tale_noun-&gt;Penjinakan [TAMER_nameDef] atas [ANIMAL_nameDef]</li>
-    <li>image-&gt;[TAMER_nameFull] whispering to a skittish [ANIMAL_nameFull] [circumstance_group]</li>
-    <li>image-&gt;[TAMER_nameFull] calming a wild [ANIMAL_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[TAMER_nameFull] menjinakkan [ANIMAL_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[TAMER_nameFull] menawarkan sepotong makanan kepada [ANIMAL_nameFull] [circumstance_group]</li>
     <li>image-&gt;[TAMER_nameFull] berbisik kepada [ANIMAL_label] [circumstance_group] yang gelisah</li>
     <li>image-&gt;[TAMER_nameFull] menenangkan [ANIMAL_label] [circumstance_group] yang liar</li>
     <li>circumstance_phrase-&gt;dengan sangat hati-hati dan hati-hati</li>
@@ -1710,8 +1710,8 @@
     <li>circumstance_phrase-&gt;seperti yang dipikirkan [ANIMAL_nameDef] tentang hari-hari sederhana ketika [ANIMAL_pronoun] masih menjadi binatang buas</li>
     <li>circumstance_phrase-&gt;saat [TRAINER_nameDef] memikirkan menu makan siangnya apa</li>
     <li>circumstance_phrase-&gt;saat kolonis lainnya melakukan pekerjaan nyata</li>
-    <li>desc_sentence-&gt;[TRAINER_nameDef] is depicted with [quantity] arms.</li>
-    <li>desc_sentence-&gt;[TRAINER_nameDef] is morphing into [ANIMAL_ShortDefinite].</li>
+    <li>desc_sentence-&gt;[TRAINER_nameDef] menunjukkan kesenangan.</li>
+    <li>desc_sentence-&gt;[TRAINER_nameDef] tersenyum.</li>
     <li>desc_sentence-&gt;[TRAINER_nameDef] terlihat bosan.</li>
     <li>desc_sentence-&gt;[TRAINER_nameDef] mengancam mengacungkan tinju [TRAINER_possessive].</li>
     <li>desc_sentence-&gt;[TRAINER_nameDef] mengerutkan alis [TRAINER_possessive] dalam konsentrasi.</li>
@@ -1818,8 +1818,8 @@
     <li>circumstance_phrase-&gt;sementara yang lain melihat</li>
     <li>circumstance_phrase-&gt;sambil hampir telanjang</li>
     <li>circumstance_phrase-&gt;dengan niat terfokus</li>
-    <li>desc_sentence-&gt;The flames are about to envelope his head.</li>
-    <li>desc_sentence-&gt;A symbolic halo of fire surrounds his face.</li>
+    <li>desc_sentence-&gt;Daging [PAWN_possessive] tampak hangus.</li>
+    <li>desc_sentence-&gt;Mata [PAWN_possessive] melebar karena panik.</li>
     <li>desc_sentence-&gt;[PAWN_pronoun] tampaknya hampir tidak sadar; Mata [PAWN_possessive] tidak bernyawa.</li>
     <li>desc_sentence-&gt;Mulut [PAWN_possessive] terbuka saat [PAWN_pronoun] berteriak minta tolong.</li>
     <li>desc_sentence-&gt;Nyala api akan menyelimuti kepala [PAWN_possessive].</li>

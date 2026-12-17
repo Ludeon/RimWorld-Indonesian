@@ -6,7 +6,7 @@
     <li>discussion-&gt;[textbook] ini menyediakan [useful_information] tentang [subject][detail]</li>
     <li>discussion-&gt;[textbook] ini menetapkan otoritas penulis pada subjek [subject][detail]</li>
     <li>discussion-&gt;Bagi yang mencari [understanding_synonym] [subject], kunjungi [notable_adjective] [textbook][detail] ini</li>
-    <li>discussion-&gt;[textbook] standar pada [subject][detail]</li>
+    <li>discussion-&gt;[textbook] stkamur pada [subject][detail]</li>
     <li>discussion-&gt;Edisi awal [textbook] penulis di [subject][detail]</li>
     <li>detail-&gt;. [precis_synonym] berfokus pada aspek subjek yang lebih terampil</li>
     <li>detail-&gt;. Ini adalah [precis_synonym] singkat dari subjek yang kompleks</li>
@@ -15,7 +15,7 @@
     <li>students-&gt;siswa</li>
     <li>students-&gt;kekasih</li>
     <li>students-&gt;praktisi</li>
-    <li>detail-&gt;. Ini membawa Anda melalui subjek langkah demi langkah</li>
+    <li>detail-&gt;. Ini membawa kamu melalui subjek langkah demi langkah</li>
     <li>detail(quality[less_than]4)-&gt;, meskipun penulis terburu-buru membahas pokok bahasannya</li>
     <li>detail(quality[greater_than]3)-&gt;. Ini adalah pembahasan komprehensif terhadap subjek</li>
     <li>detail-&gt;. Penulis mengklaim di [ANYPAWN_possessive] [precis_synonym] bahwa salinan palsu dari buku ini ada tetapi ini bukan salah satunya</li>
@@ -27,7 +27,7 @@
     <li>production-&gt;Bagian berguna dari [textbook] ini tersembunyi di antara detail biografi</li>
     <li>production-&gt;[note] yang ditulis tangan pada [note_location] menyatakan bahwa percetakan [worldname] ditutup setelah Kerusuhan [worldname], jadi edisi selanjutnya ini jarang ditemukan</li>
     <li>production-&gt;[note] yang bertuliskan mengatakan bahwa sebagian besar salinan [textbook] ini hilang selama Insiden [worldname]</li>
-    <li>production-&gt;[precis_synonym] memperjelas bahwa pembaca yang memiliki pengetahuan tentang teknik penyebaran informasi archotech cenderung menghindari seri [textbook] ini - tetapi bukan alasannya</li>
+    <li>production-&gt;[precis_synonym] memperjelas bahwa pembaca yang memiliki pengetahuan tentang teknik penyebaran informasi arkotek cenderung menghindari seri [textbook] ini - tetapi bukan alasannya</li>
     <li>production-&gt;Dari [note_location], jelas bahwa para penganut [subject] dari [worldname] menghabiskan banyak uang untuk mencetak buku ini, dan kemudian menyebarkannya secara luas.</li>
     <li>production-&gt;[note_location] menjelaskan bahwa salinan awal buku ini ditulis tangan oleh [ANYPAWN_label] sendiri</li>
     <li>production-&gt;Adipatni dari [worldname] mensponsori [textbook] ini, dengan syarat tersedia secara gratis</li>
@@ -133,7 +133,7 @@
     <li>exterior_quality(quality[less_than]2)-&gt;Bagian depan buku ini tampak menarik tetapi</li>
     <li>exterior_quality(quality[less_than]2)-&gt;Seseorang telah merobek sepertiga pertama buku itu dan</li>
     <li>exterior_quality(quality[less_than]2)-&gt;Penutupnya direndam dalam cairan berbau tajam dan</li>
-    <li>exterior_quality(quality[less_than]2)-&gt;Pada pandangan pertama tidak ada yang salah dengan buku itu, tapi</li>
+    <li>exterior_quality(quality[less_than]2)-&gt;Pada pkamungan pertama tidak ada yang salah dengan buku itu, tapi</li>
     <li>page_quality-&gt;halaman [page_condition]</li>
     <li>page_condition(quality[greater_than]4)-&gt;[page_excellent]</li>
     <li>page_condition(quality[less_than]5,quality[greater_than]1)-&gt;[page_decent]</li>
@@ -517,7 +517,7 @@
     <li>written_when-&gt; di malam hari, pada saat terbangun dari tidur</li>
     <li>written_when-&gt; saat tidak mengasuh anak [ANYPAWN_possessive]</li>
     <li>written_when-&gt; terburu-buru, dalam perjalanan ke depan</li>
-    <li>written_when-&gt; di waktu senggang, sambil menyeruput minuman dingin di beranda [ANYPAWN_possessive]</li>
+    <li>written_when-&gt; di waktu senggang, sambil menyeruput minuman dingin di berkamu [ANYPAWN_possessive]</li>
     <li>written_when-&gt; di usia muda, bekerja sendiri sementara teman-teman [ANYPAWN_possessive] bermain</li>
     <li>subject_consequence(p=18)-&gt;[subject_primary_story]</li>
     <li>subject_consequence-&gt;[digression]</li>
@@ -593,7 +593,7 @@
     <li>negative_physical_statement-&gt;[negative_physical_statement1]</li>
     <li>negative_physical_statement-&gt;[negative_physical_statement2]</li>
     <li>negative_physical_statement1-&gt;air mata bergerigi merusak penutup kulit anak sapi</li>
-    <li>negative_physical_statement1-&gt;salah satu murid [author] menandatangani halaman depan</li>
+    <li>negative_physical_statement1-&gt;salah satu murid [author] menkamutangani halaman depan</li>
     <li>negative_physical_statement1-&gt;ichor yang rasanya asam melapisinya</li>
     <li>negative_physical_statement2-&gt;sampul yang sudah lapuk menempel di tangan pembaca</li>
     <li>negative_physical_statement2-&gt;belatung telah membuat rumah mereka di bawah penutup jendela dan lalat beterbangan saat buku dibuka</li>
@@ -618,7 +618,7 @@
     <li>technical_nonphys_desc-&gt;kabel melewati halaman skema, meskipun perangkat hampir mati</li>
     <li>technical_nonphys_desc-&gt;mekanisme yang sama dijelaskan oleh [author] dalam tiga bahasa berbeda</li>
     <li>academic_nonphys_desc-&gt;skema ini didedikasikan untuk tutor jin yang menginspirasi [author]</li>
-    <li>academic_nonphys_desc-&gt;dokumen ini ditandai dengan lambang lembaga yang mensponsori [author]</li>
+    <li>academic_nonphys_desc-&gt;dokumen ini ditkamui dengan lambang lembaga yang mensponsori [author]</li>
     <li>badsmells-&gt;sangat berbau</li>
     <li>badsmells-&gt;memiliki bau busuk</li>
     <li>badsmells-&gt;baunya lemah</li>
@@ -628,7 +628,7 @@
     <li>stink-&gt;belerang dan telur busuk</li>
     <li>stink-&gt;kematian yang lambat dan kuno</li>
     <li>stink-&gt;sesuatu yang mirip dengan keringat Yttakin</li>
-    <li>stink-&gt;Nafas yang sia-sia</li>
+    <li>stink-&gt;Napas yang sia-sia</li>
     <li>stink-&gt;ruang ganti prajurit berkuda</li>
     <li>smells-&gt;memiliki aroma yang memabukkan</li>
     <li>smells-&gt;memiliki bau</li>
@@ -996,7 +996,7 @@
     <li>follows-&gt;berikut</li>
     <li>follows-&gt;meliputi</li>
     <li>follows-&gt;menceritakan kisah tentang</li>
-    <li>follows-&gt;ditulis dari sudut pandang</li>
+    <li>follows-&gt;ditulis dari sudut pkamung</li>
     <li>protagHe-&gt;Dia</li>
     <li>protagHis-&gt;miliknya</li>
     <li>protagHim-&gt;dia</li>

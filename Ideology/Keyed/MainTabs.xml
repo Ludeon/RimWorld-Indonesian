@@ -11,7 +11,7 @@
   <!-- EN: Narrative -->
   <CoreNarrative>Naratif inti</CoreNarrative>
   <!-- EN: The core narrative of your ideoligion. This has no gameplay impact. -->
-  <CoreNarrativeDesc>Naratif inti ideologi Anda. Ini tidak berdampak pada gameplay.</CoreNarrativeDesc>
+  <CoreNarrativeDesc>Naratif inti ideologimu. Ini tidak berdampak pada gameplay.</CoreNarrativeDesc>
   <!-- EN: Edit narrative -->
   <EditNarrative>Edit naratif</EditNarrative>
   <!-- EN: Lock or unlock the ideoligion's narrative. When locked, the narrative text will not auto-regenerate if the ideoligion is changed. -->
@@ -113,7 +113,7 @@
   <!-- EN: Related to meme -->
   <RelatedToMeme>Terkait dengan meme</RelatedToMeme>
   <!-- EN: This is a charity quest. If you don't fulfill it, believers in {0} will be unhappy due to their charitable beliefs. If you do, believers in {0} will be happy ({1}). -->
-  <IdeoCharityQuestInfo>Ini adalah misi amal. Bila Anda tidak memenuhinya, penganut {0} akan tidak senang karena keyakinan amal mereka. Bila dipenuhi, penganut {0} akan senang ({1}).</IdeoCharityQuestInfo>
+  <IdeoCharityQuestInfo>Ini adalah misi amal. Bila kamu tidak memenuhinya, penganut {0} akan tidak senang karena keyakinan amal mereka. Bila dipenuhi, penganut {0} akan senang ({1}).</IdeoCharityQuestInfo>
   <!-- EN: Slaves will not do this work -->
   <WorkDisabledSlave>Budak tidak akan melakukan pekerjaan ini</WorkDisabledSlave>
   <!-- EN: Disabled by health condition -->
@@ -187,15 +187,15 @@
   <!-- EN: extreme -->
   <IdeoImpactLabel_9>ekstrem</IdeoImpactLabel_9>
   <!-- EN: This was your colony's starting ideoligion. -->
-  <InitialPlayerIdeo>Ini adalah ideologi awal koloni Anda.</InitialPlayerIdeo>
+  <InitialPlayerIdeo>Ini adalah ideologi awal kolonimu.</InitialPlayerIdeo>
   <!-- EN: Since this ideoligion is so new and has so few followers on this planet, it is fluid. This means that it can develop over time.\n\nDeveloping the ideoligion costs development points. You can earn development points by completing rituals and quests related to this ideoligion.\n\nWith enough development points, you can reform the ideoligion with new memes, precepts, styles, and more. -->
-  <FluidIdeoTip>Karena ideologi ini sangat baru dan pengikutnya di planet ini sangat sedikit, ia bersifat fluid. Artinya ia dapat berkembang seiring waktu.\n\nMengembangkan ideologi membutuhkan poin pengembangan. Anda dapat memperoleh poin pengembangan dengan menyelesaikan ritual dan misi terkait ideologi ini.\n\nDengan cukup poin pengembangan, Anda dapat mereformasi ideologi dengan meme, precept, gaya, dan lainnya yang baru.</FluidIdeoTip>
+  <FluidIdeoTip>Karena ideologi ini sangat baru dan pengikutnya di planet ini sangat sedikit, ia bersifat fluid. Artinya ia dapat berkembang seiring waktu.\n\nMengembangkan ideologi membutuhkan poin pengembangan. Kamu dapat memperoleh poin pengembangan dengan menyelesaikan ritual dan misi terkait ideologi ini.\n\nDengan cukup poin pengembangan, kamu dapat mereformasi ideologi dengan meme, precept, gaya, dan lainnya yang baru.</FluidIdeoTip>
   <!-- EN: How to get development points -->
   <FluidIdeoTipGetPoints>Cara mendapatkan poin pengembangan</FluidIdeoTipGetPoints>
   <!-- EN: Convert someone to your ideoligion -->
-  <FluidIdeoTipGetPoinsByConversion>Konversi seseorang ke ideologi Anda</FluidIdeoTipGetPoinsByConversion>
+  <FluidIdeoTipGetPoinsByConversion>Konversi seseorang ke ideologimu</FluidIdeoTipGetPoinsByConversion>
   <!-- EN: {0} unlocks things which you cannot build because they require memes that none of your people believe -->
-  <ResearchProjectHasDefsWithMissingMemes>{0} membuka hal-hal yang tidak dapat Anda bangun karena memerlukan meme yang tidak dipercaya siapa pun dari orang Anda</ResearchProjectHasDefsWithMissingMemes>
+  <ResearchProjectHasDefsWithMissingMemes>{0} membuka hal-hal yang tidak dapat kamu bangun karena memerlukan meme yang tidak dipercaya siapa pun dari orangmu</ResearchProjectHasDefsWithMissingMemes>
   <!-- EN: Warning: This kind of work is opposed by {0_possessive} ideoligion, so it may make this person unhappy. -->
   <SelectedWorkTypeOpposedByIdeo>Peringatan: Jenis pekerjaan ini ditentang ideologi {0_possessive}, jadi dapat membuat orang ini tidak senang.</SelectedWorkTypeOpposedByIdeo>
   <!-- EN: Development points -->

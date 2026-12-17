@@ -9,7 +9,7 @@
   <!-- EN: Slave -->
   <TabSlave>Budak</TabSlave>
   <!-- EN: The faction goodwill you will gain if you release a slave. This is affected by the slaves's physical and mental health. -->
-  <SlaveReleaseRelationGainsDesc>Goodwill faksi yang akan Anda peroleh bila membebaskan budak. Ini dipengaruhi kesehatan fisik dan mental budak.</SlaveReleaseRelationGainsDesc>
+  <SlaveReleaseRelationGainsDesc>Goodwill faksi yang akan kamu peroleh bila membebaskan budak. Ini dipengaruhi kesehatan fisik dan mental budak.</SlaveReleaseRelationGainsDesc>
   <!-- EN: Relations gain on release -->
   <SlaveReleasePotentialRelationGains>Kenaikan relasi saat dibebaskan</SlaveReleasePotentialRelationGains>
   <!-- EN: Slave rebellion interval -->
@@ -73,7 +73,7 @@
   <!-- EN: {PAWN_nameDef}'s certainty in {IDEO_name} -->
   <CertaintyInIdeo>Keyakinan {PAWN_nameDef} kepada {IDEO_name}</CertaintyInIdeo>
   <!-- EN: A special status this person holds in their ideoligion. If you change or take away this role, they will become unhappy. -->
-  <RoleDesc>Status khusus yang dimiliki orang ini dalam ideologinya. Bila Anda mengubah atau mencabut peran ini, mereka akan tidak senang.</RoleDesc>
+  <RoleDesc>Status khusus yang dimiliki orang ini dalam ideologinya. Bila kamu mengubah atau mencabut peran ini, mereka akan tidak senang.</RoleDesc>
   <!-- EN: Changing roles requires a role change ritual. Select any ritual spot or altar and press 'Begin role change'. -->
   <RoleAssignmentTip>Mengubah peran memerlukan ritual ganti peran. Pilih tempat ritual atau altar mana pun dan tekan 'Mulai ganti peran'.</RoleAssignmentTip>
   <!-- EN: Conversion attempts will be weaker because of trait/meme agreement -->

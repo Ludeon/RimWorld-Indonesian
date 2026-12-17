@@ -5,8 +5,8 @@
     <li>questDescription(siteFaction==Mechanoid)->A mechanoid cluster has landed not far from [map_definite]. [allSitePartsDescriptions]\n\nThe mech cluster will remain until you send a team there to attack and destroy it.</li>
   -->
   <ProblemCauser.questDescriptionRules.rulesStrings>
-    <li>questDescription(siteFaction==Pirate)-&gt;Bajak laut telah mendirikan pos terdepan di dekat [map_definite] untuk mengganggu Anda. [allSitePartsDescriptions]\n\nPos terdepan akan tetap ada sampai Anda mengirim tim ke sana untuk menyerang dan menghancurkannya.</li>
-    <li>questDescription(siteFaction==Mechanoid)-&gt;Cluster mekanoid telah mendarat tidak jauh dari [map_definite]. [allSitePartsDescriptions]\n\nCluster mech akan tetap ada sampai Anda mengirim tim ke sana untuk menyerang dan menghancurkannya.</li>
+    <li>questDescription(siteFaction==Pirate)-&gt;Bajak laut telah mendirikan pos terdepan di dekat [map_definite] untuk mengganggu kamu. [allSitePartsDescriptions]\n\nPos terdepan akan tetap ada sampai kamu mengirim tim ke sana untuk menyerang dan menghancurkannya.</li>
+    <li>questDescription(siteFaction==Mechanoid)-&gt;Cluster mekanoid telah mendarat tidak jauh dari [map_definite]. [allSitePartsDescriptions]\n\nCluster mech akan tetap ada sampai kamu mengirim tim ke sana untuk menyerang dan menghancurkannya.</li>
   </ProblemCauser.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName(siteFaction==Pirate)->Pirates with a [problemCauserLabel]</li>
@@ -19,5 +19,5 @@
   <!-- EN: [problemCauserLabel] destroyed -->
   <ProblemCauser.LetterLabelSuccess.slateRef>[problemCauserLabel] hancur</ProblemCauser.LetterLabelSuccess.slateRef>
   <!-- EN: You have destroyed the [problemCauserLabel] that was affecting [map_definite]! -->
-  <ProblemCauser.LetterTextSuccess.slateRef>Anda telah menghancurkan [problemCauserLabel] yang memengaruhi [map_definite]!</ProblemCauser.LetterTextSuccess.slateRef>
+  <ProblemCauser.LetterTextSuccess.slateRef>kamu telah menghancurkan [problemCauserLabel] yang memengaruhi [map_definite]!</ProblemCauser.LetterTextSuccess.slateRef>
 </LanguageData>

@@ -3,7 +3,7 @@
   <!-- EN: {0} max mental break chance -->
   <MaxMentalBreakChance>peluang gangguan mental maks {0}</MaxMentalBreakChance>
   <!-- EN: Tomes -->
-  <TomePolicy>Tomes</TomePolicy>
+  <TomePolicy>Kitab</TomePolicy>
   <!-- EN: Entities -->
   <EntitiesSection>Entitas</EntitiesSection>
   <!-- EN: Undiscovered -->
@@ -17,9 +17,9 @@
   <!-- EN: Ghouls -->
   <MedGroupGhouls>Ghoul</MedGroupGhouls>
   <!-- EN: Ghouls belonging to your colony. -->
-  <MedGroupGhoulsDesc>Ghoul milik koloni Anda.</MedGroupGhoulsDesc>
+  <MedGroupGhoulsDesc>Ghoul milik kolonimu.</MedGroupGhoulsDesc>
   <!-- EN: Turning {PAWN_nameDef} into a ghoul is irreversible. {PAWN_pronoun} will be left in a half-conscious stupor and be incapable of work.\n\nAre you sure you want to turn {PAWN_nameDef} into a ghoul? -->
-  <GhoulConfirmation>Mengubah {PAWN_nameDef} menjadi ghoul tidak dapat dibalikkan. {PAWN_pronoun} akan ditinggalkan dalam stupor setengah sadar dan tidak mampu bekerja.\n\nApakah Anda yakin ingin mengubah {PAWN_nameDef} menjadi ghoul?</GhoulConfirmation>
+  <GhoulConfirmation>Mengubah {PAWN_nameDef} menjadi ghoul tidak dapat dibalikkan. {PAWN_pronoun} akan ditinggalkan dalam stupor setengah sadar dan tidak mampu bekerja.\n\nApakah kamu yakin ingin mengubah {PAWN_nameDef} menjadi ghoul?</GhoulConfirmation>
   <!-- EN: no anomaly buildings allowed -->
   <RoomRequirementNoAnomalyBuildings>tidak ada bangunan anomali yang diizinkan</RoomRequirementNoAnomalyBuildings>
   <!-- EN: Entity codex -->
@@ -29,11 +29,11 @@
   <!-- EN: Research unlocks -->
   <ResearchUnlocks>Riset membuka</ResearchUnlocks>
   <!-- EN: This page lists all known entities which are related to the dark void. Discover new entities using the “void provocation” psychic ritual. Discovering new entities reveals new research projects, and allows you to advance the void monolith. -->
-  <EntityCodexDesc>Halaman ini mencantumkan semua entitas yang diketahui terkait dengan kehampaan gelap. Temukan entitas baru menggunakan ritual psikis “void provocation”. Menemukan entitas baru mengungkap proyek riset baru, dan memungkinkan Anda memajukan monolit kehampaan.</EntityCodexDesc>
+  <EntityCodexDesc>Halaman ini mencantumkan semua entitas yang diketahui terkait dengan kehampaan gelap. Temukan entitas baru menggunakan ritual psikis “void provocation”. Menemukan entitas baru mengungkap proyek riset baru, dan memungkinkanmu memajukan monolit kehampaan.</EntityCodexDesc>
   <!-- EN: Undiscovered entity -->
   <UndiscoveredEntity>Entitas belum ditemukan</UndiscoveredEntity>
   <!-- EN: You have not discovered this entity. -->
-  <UndiscoveredEntityDesc>Anda belum menemukan entitas ini.</UndiscoveredEntityDesc>
+  <UndiscoveredEntityDesc>Kamu belum menemukan entitas ini.</UndiscoveredEntityDesc>
   <!-- EN: View entity codex -->
   <ViewEntityCodex>Lihat kodeks entitas</ViewEntityCodex>
 </LanguageData>

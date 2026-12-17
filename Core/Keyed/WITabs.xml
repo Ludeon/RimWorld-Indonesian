@@ -13,20 +13,20 @@
   <AbandonTip>Tinggalkan</AbandonTip>
   <BanishTip>Usir</BanishTip>
   <AbandonSpecificCountTip>Tinggalkan jumlah tertentu</AbandonSpecificCountTip>
-  <AbandonAllTip>Tinggalkan (semua)</AbandonAllTip>
-  <AbandonItemTipExtraText>Barang yang ditinggalkan akan hilang dan tidak bisa diambil kembali.</AbandonItemTipExtraText>
+  <AbandonAllTip>Tinggalkan semua</AbandonAllTip>
+  <AbandonItemTipExtraText>Barang yang ditinggalkan akan lenyap dan tidak bisa diambil kembali.</AbandonItemTipExtraText>
   <BanishTipWillDie>{1_labelShort} kemungkinan besar akan mati.</BanishTipWillDie>
   <CaravanColonists>Kolonis</CaravanColonists>
   <CaravanPrisonersAndAnimals>Tahanan dan hewan</CaravanPrisonersAndAnimals>
   <CaravanItems>Inventaris</CaravanItems>
-  <OpenSpecificTabButtonTip>Klik untuk membuka tab dengan detail lebih lanjut.</OpenSpecificTabButtonTip>
+  <OpenSpecificTabButtonTip>Klik untuk membuka tab dengan detail selengkapnya.</OpenSpecificTabButtonTip>
   <CaravanPrisoners>Tahanan</CaravanPrisoners>
-  <CaravanWeaponsAndApparel>Inventaris</CaravanWeaponsAndApparel>
+  <CaravanWeaponsAndApparel>Perlengkapan</CaravanWeaponsAndApparel>
   <NoneCapable>Tidak ada yang mampu</NoneCapable>
   <GainingJoyBecauseCaravanNotMoving>Karavan tidak bergerak</GainingJoyBecauseCaravanNotMoving>
-  <DragToRearrange>Seret untuk mengatur ulang.</DragToRearrange>
-  <AssignDrugPolicies>Tetapkan kebijakan obat</AssignDrugPolicies>
-  <BeCarriedIfSickTip>Apakah orang atau hewan ini harus dibawa oleh anggota karavan lain saat sakit.\n\nAnggota karavan yang dibawa dapat beristirahat meskipun karavan sedang bergerak, tetapi akan memperlambat perjalanan.</BeCarriedIfSickTip>
+  <DragToRearrange>Seret untuk menyusun ulang.</DragToRearrange>
+  <AssignDrugPolicies>Tetapkan kebijakan obat-obatan.</AssignDrugPolicies>
+  <BeCarriedIfSickTip>Tentukan apakah orang atau hewan ini perlu digendong anggota karavan lain saat sakit.\n\nAnggota karavan yang digendong dapat beristirahat meskipun karavan bergerak, tetapi pergerakannya menjadi lebih lambat.</BeCarriedIfSickTip>
   <PlanetSeed>Benih</PlanetSeed>
   <PlanetCoverageShort>Cakupan</PlanetCoverageShort>
 </LanguageData>

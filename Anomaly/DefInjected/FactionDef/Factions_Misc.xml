@@ -7,7 +7,7 @@
   <!-- EN: leader -->
   <Entities.leaderTitle>pemimpin</Entities.leaderTitle>
   <!-- EN: {0} from {1} are attacking your {2}. -->
-  <Entities.messageDefendersAttacking>{0} dari {1} menyerang {2} milik Anda.</Entities.messageDefendersAttacking>
+  <Entities.messageDefendersAttacking>{0} dari {1} menyerang {2} milikmu.</Entities.messageDefendersAttacking>
   <!-- EN: entity -->
   <Entities.pawnSingular>entitas</Entities.pawnSingular>
   <!-- EN: entities -->
@@ -19,13 +19,13 @@
   <!-- EN: The Servants of Horax -->
   <HoraxCult.fixedName>Para Pelayan Horax</HoraxCult.fixedName>
   <!-- EN: You see space as a grid, pure and mathematical. We know it is only the glassy surface of a black ocean of nightmares buried under every place and every moment. We know the mind who reigns from the deep. Its thoughts reach up from the boiling darkness and reward those who serve its will. -->
-  <HoraxCult.ideoDescription>Anda melihat ruang sebagai grid, murni dan matematis. Kami tahu itu hanya permukaan kaca samudra hitam mimpi buruk terkubur di bawah setiap tempat dan setiap momen. Kami tahu pikiran yang berkuasa dari kedalaman. Pikirannya menjangkau naik dari kegelapan mendidih dan menghadiahi mereka yang melayani kehendaknya.</HoraxCult.ideoDescription>
+  <HoraxCult.ideoDescription>Kamu melihat ruang sebagai grid, murni dan matematis. Kami tahu itu hanya permukaan kaca samudra hitam mimpi buruk terkubur di bawah setiap tempat dan setiap momen. Kami tahu pikiran yang berkuasa dari kedalaman. Pikirannya menjangkau naik dari kegelapan mendidih dan menghadiahi mereka yang melayani kehendaknya.</HoraxCult.ideoDescription>
   <!-- EN: Nightmare Deep -->
   <HoraxCult.ideoName>Kedalaman Mimpi Buruk</HoraxCult.ideoName>
   <!-- EN: leader -->
   <HoraxCult.leaderTitle>pemimpin</HoraxCult.leaderTitle>
   <!-- EN: {0} from {1} are attacking your {2}. -->
-  <HoraxCult.messageDefendersAttacking>{0} dari {1} menyerang {2} milik Anda.</HoraxCult.messageDefendersAttacking>
+  <HoraxCult.messageDefendersAttacking>{0} dari {1} menyerang {2} milikmu.</HoraxCult.messageDefendersAttacking>
   <!-- EN: member -->
   <HoraxCult.pawnSingular>anggota</HoraxCult.pawnSingular>
   <!-- EN: cultists -->

@@ -9,7 +9,7 @@
   <!-- EN: departure -->
   <Departure.label>kepergian</Departure.label>
   <!-- EN: {PAWN_nameDef} is disappointed by the way that you have treated {PAWN_objective}. {PAWN_pronoun} has decided to leave. -->
-  <Departure.letterDesc>{PAWN_nameDef} kecewa dengan cara Anda memperlakukan {PAWN_objective}. {PAWN_pronoun} telah memutuskan untuk pergi.</Departure.letterDesc>
+  <Departure.letterDesc>{PAWN_nameDef} kecewa dengan cara kamu memperlakukan {PAWN_objective}. {PAWN_pronoun} telah memutuskan untuk pergi.</Departure.letterDesc>
   <!-- EN: {PAWN_nameDef} departure -->
   <Departure.letterLabel>kepergian {PAWN_nameDef}</Departure.letterLabel>
 </LanguageData>

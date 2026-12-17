@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <OpportunitySite_AncientMercenaries.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[discoveryMethod] lokasi perusahaan tentara bayaran yang terkenal. Para prajurit kuno ini berasal dari era yang telah lama terlupakan dalam sejarah planet ini. Mereka baru saja terbangun dari cryptosleep dan menyebabkan masalah di area tersebut. \n\nPerusahaan ini dipimpin oleh [LEADER_nameDef], yang memiliki senjata [WEAPON_quality] yang unik. Grup berisi:\n\n[mercenaryList]\n\nJika Anda dapat menangkap atau membunuh pemimpin, Anda dapat mengambil senjata unik.\n\n[location]</li>
+    <li>questDescription-&gt;[discoveryMethod] lokasi perusahaan tentara bayaran yang terkenal. Para prajurit kuno ini berasal dari era yang telah lama terlupakan dalam sejarah planet ini. Mereka baru saja terbangun dari cryptosleep dan menyebabkan masalah di area tersebut. \n\nPerusahaan ini dipimpin oleh [LEADER_nameDef], yang memiliki senjata [WEAPON_quality] yang unik. Grup berisi:\n\n[mercenaryList]\n\nJika kamu dapat menangkap atau membunuh pemimpin, kamu dapat mengambil senjata unik.\n\n[location]</li>
     <li>location(atLandmark==true)-&gt;Para prajurit bersembunyi di sebuah bangunan kuno di [landmarkName].</li>
     <li>location(atLandmark==false)-&gt;Para prajurit bersembunyi di sebuah bangunan kuno.</li>
   </OpportunitySite_AncientMercenaries.questDescriptionRules.rulesStrings>

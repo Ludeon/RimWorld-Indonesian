@@ -69,7 +69,7 @@
   <!-- EN: Confirm landing zone to continue -->
   <ConfirmLandingToContinue>Konfirmasikan zona pendaratan untuk melanjutkan</ConfirmLandingToContinue>
   <!-- EN: a valid pilot console -->
-  <RitualTargetPilotConsole>konsol percontohan yang valid</RitualTargetPilotConsole>
+  <RitualTargetPilotConsole>konsol pilot yang valid</RitualTargetPilotConsole>
   <!-- EN: Based on the gravship's launch, there was a {0_percentage} chance of a negative outcome. -->
   <GravshipOutcomeChanceLetterExtra>Berdasarkan peluncuran gravship, terdapat kemungkinan hasil negatif {0_percentage}.</GravshipOutcomeChanceLetterExtra>
   <!-- EN: The following thrusters were affected -->
@@ -77,7 +77,7 @@
   <!-- EN: No path to gravship -->
   <NoPathToGravship>Tidak ada jalan menuju gravitasi</NoPathToGravship>
   <!-- EN: No path to pilot console -->
-  <NoPathToPilotConsole>Tidak ada jalur ke konsol percontohan</NoPathToPilotConsole>
+  <NoPathToPilotConsole>Tidak ada jalur ke konsol pilot</NoPathToPilotConsole>
   <!-- EN: Pilot console is not accessible from gravship -->
   <PilotConsoleInaccessible>Konsol pilot tidak dapat diakses dari gravship</PilotConsoleInaccessible>
   <!-- EN: Launch date -->
@@ -143,7 +143,7 @@
   <!-- EN: Dying from vacuum exposure -->
   <DyingBecauseExposedToVacuum>Mati karena paparan vakum</DyingBecauseExposedToVacuum>
   <!-- EN: Vacstone with traces of {RESOURCE_label} -->
-  <TracesOfPreciousResource>Vacstone dengan jejak {RESOURCE_label}</TracesOfPreciousResource>
+  <TracesOfPreciousResource>Batu vakum dengan jejak {RESOURCE_label}</TracesOfPreciousResource>
   <!-- EN: Requires signal jammer -->
   <TransportPodDestinationRequiresSignalJammer>Memerlukan pengacau sinyal</TransportPodDestinationRequiresSignalJammer>
   <!-- EN: cannot function in vacuum. -->
@@ -221,7 +221,7 @@
   <!-- EN: Ancient grav engine -->
   <LetterAncientGravEngineDiscoveredLabel>Mesin gravitasi kuno</LetterAncientGravEngineDiscoveredLabel>
   <!-- EN: You've discovered an ancient grav engine. Destroy it to obtain a gravcore. -->
-  <LetterAncientGravEngineDiscovered>Anda telah menemukan mesin gravitasi kuno. Hancurkan untuk mendapatkan gravcore.</LetterAncientGravEngineDiscovered>
+  <LetterAncientGravEngineDiscovered>kamu telah menemukan mesin gravitasi kuno. Hancurkan untuk mendapatkan gravcore.</LetterAncientGravEngineDiscovered>
   <!-- EN: Gravship -->
   <PlayerPawnsArriveMethod_Gravship>Gravitasi</PlayerPawnsArriveMethod_Gravship>
   <!-- EN: Toggle displaying expanding icons for landmarks. -->
@@ -239,7 +239,7 @@
   <!-- EN: Gestating mechanoids. -->
   <ProducingMechanoids>mekanoid yang sedang hamil.</ProducingMechanoids>
   <!-- EN: {PAWN_nameDef} begins to tear apart the hair-thin cerebral mesh inside the cerebrex core. The mesh twists and groans, as if alive. Electricity arcs among the latticework frame - then in an instant, all goes dark and lifeless.\n\nThe mechanoid whirring stops. Here, and all across the planet, mechanoids begin to permanently deactivate, no longer under the control of the mechhive.\n\nThe mechanoid threat is over. But your story continues... -->
-  <OdysseyDestroyedCredits>{PAWN_nameDef} mulai merobek jaring otak setipis rambut di dalam inti otak kecil. Jaringnya berputar dan mengerang, seolah hidup. Listrik menyala di antara kerangka kisi-kisi - lalu dalam sekejap, semuanya menjadi gelap dan tak bernyawa. \n\nDesir mekanik berhenti. Di sini, dan di seluruh planet ini, mekanoid mulai dinonaktifkan secara permanen, tidak lagi berada di bawah kendali mechhive.\n\nAncaman mekanoid telah berakhir. Tapi cerita Anda berlanjut...</OdysseyDestroyedCredits>
+  <OdysseyDestroyedCredits>{PAWN_nameDef} mulai merobek jaring otak setipis rambut di dalam inti otak kecil. Jaringnya berputar dan mengerang, seolah hidup. Listrik menyala di antara kerangka kisi-kisi - lalu dalam sekejap, semuanya menjadi gelap dan tak bernyawa. \n\nDesir mekanik berhenti. Di sini, dan di seluruh planet ini, mekanoid mulai dinonaktifkan secara permanen, tidak lagi berada di bawah kendali mechhive.\n\nAncaman mekanoid telah berakhir. Tapi ceritamu berlanjut...</OdysseyDestroyedCredits>
   <!-- EN: {PAWN_nameDef} begins working to free a processing node buried within the core. The latticework frame convulses as if in agony. As {PAWN_nameDef} pulls the node free, the mesh begins to mend, repairing the damage. The core rebuilds its defences and closes.\n\nTurning the node over, {PAWN_nameDef} recoils as it sparks to life, pulsing in time with the core. In {PAWN_possessive} hand, {PAWN_nameDef} holds a weapon of untold power.\n\nThe story continues... -->
   <OdysseyScavengedCredits>{PAWN_nameDef} mulai bekerja untuk membebaskan node pemrosesan yang terkubur di dalam inti. Kerangka kisi-kisi itu mengejang seolah kesakitan. Saat {PAWN_nameDef} menarik simpul hingga bebas, jaring mulai membaik, memperbaiki kerusakan. Inti membangun kembali pertahanannya dan menutup.\n\nMembalikkan node, {PAWN_nameDef} mundur saat ia menyala, berdenyut seiring waktu dengan inti. Di tangan {PAWN_possessive}, {PAWN_nameDef} memegang senjata dengan kekuatan yang tak terhitung.\n\nCerita berlanjut...</OdysseyScavengedCredits>
   <!-- EN: {0} stabilizers remaining -->
@@ -257,15 +257,15 @@
   <!-- EN: Unique weapon -->
   <UniqueWeapon>Senjata unik</UniqueWeapon>
   <!-- EN: Reforming a caravan will abandon your gravship. Are you sure you want to continue?\n\nTo leave with your gravship, select the gravship's pilot console, then select 'launch'. -->
-  <ConfirmLoseGravship>Mereformasi karavan akan meninggalkan gravitasi Anda. Apakah Anda yakin ingin melanjutkan?\n\nUntuk keluar dengan gravship Anda, pilih konsol pilot gravship, lalu pilih 'launch'.</ConfirmLoseGravship>
+  <ConfirmLoseGravship>Mereformasi karavan akan meninggalkan gravitasi kamu. Apakah kamu yakin ingin melanjutkan?\n\nUntuk keluar dengan gravship kamu, pilih konsol pilot gravship, lalu pilih 'launch'.</ConfirmLoseGravship>
   <!-- EN: Reforming a caravan will abandon your shuttle. Are you sure you want to continue?\n\nTo leave with your shuttle, select the shuttle, then select 'launch'. -->
-  <ConfirmLoseShuttle>Mereformasi karavan akan meninggalkan pesawat ulang-alik Anda. Anda yakin ingin melanjutkan?\n\nUntuk berangkat dengan antar-jemput Anda, pilih antar-jemput, lalu pilih 'luncurkan'.</ConfirmLoseShuttle>
+  <ConfirmLoseShuttle>Mereformasi karavan akan meninggalkan pesawat ulang-alik kamu. kamu yakin ingin melanjutkan?\n\nUntuk berangkat dengan antar-jemput kamu, pilih antar-jemput, lalu pilih 'luncurkan'.</ConfirmLoseShuttle>
   <!-- EN: Discover a quest -->
   <BookHasQuest>Temukan sebuah pencarian</BookHasQuest>
   <!-- EN: discovered -->
   <DiscoveredQuest>telah menemukan</DiscoveredQuest>
   <!-- EN: Your orbital scanner has detected -->
-  <QuestDiscoveredFromOrbitalScanner>Pemindai orbital Anda telah mendeteksi</QuestDiscoveredFromOrbitalScanner>
+  <QuestDiscoveredFromOrbitalScanner>Pemindai orbital kamu telah mendeteksi</QuestDiscoveredFromOrbitalScanner>
   <!-- EN: {HACKER_nameDef} hacked an uplink and discovered -->
   <QuestDiscoveredFromUplink>{HACKER_nameDef} meretas uplink dan menemukannya</QuestDiscoveredFromUplink>
   <!-- EN: Attack -->

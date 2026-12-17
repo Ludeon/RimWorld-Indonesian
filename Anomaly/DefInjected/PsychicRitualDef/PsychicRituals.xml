@@ -15,13 +15,13 @@
   <!-- EN: chronophagy -->
   <Chronophagy.label>kronofagi</Chronophagy.label>
   <!-- EN: Induce a distant archotech to transfer entropy from one person to another. This causes the target to age rapidly while the invoker becomes younger, potentially healing scarring or age-related illnesses. The target will suffer brain damage, causing them to fall into a coma for several days. -->
-  <Chronophagy.description>Buat archotech yang jauh mentransfer entropi dari satu orang ke orang lain. Hal ini menyebabkan target menua dengan cepat sementara pemanggil menjadi lebih muda, berpotensi menyembuhkan jaringan parut atau penyakit terkait usia. Target akan menderita kerusakan otak, menyebabkan mereka jatuh koma selama beberapa hari.</Chronophagy.description>
+  <Chronophagy.description>Buat arkotek yang jauh mentransfer entropi dari satu orang ke orang lain. Hal ini menyebabkan target menua dengan cepat sementara pemanggil menjadi lebih muda, berpotensi menyembuhkan jaringan parut atau penyakit terkait usia. Target akan menderita kerusakan otak, menyebabkan mereka jatuh koma selama beberapa hari.</Chronophagy.description>
   <!-- EN: At the current ritual quality, the invoker will become {0} years younger and the target will become {1} years older.\n\nThe target will suffer brain damage and fall into a coma. -->
   <Chronophagy.outcomeDescription>Pada kualitas ritual saat ini, pemanggil akan menjadi {0} tahun lebih muda dan target akan menjadi {1} tahun lebih tua.\n\nTarget akan menderita kerusakan otak dan jatuh koma.</Chronophagy.outcomeDescription>
   <!-- EN: imbue death refusal -->
   <ImbueDeathRefusal.label>tanamkan penolakan kematian</ImbueDeathRefusal.label>
   <!-- EN: Link a target with a distant archotechnological engine that can bring them back from the dead in seconds. This process is not without side-effects. -->
-  <ImbueDeathRefusal.description>Hubungkan target dengan mesin arkhotechnologikal jauh yang dapat mengembalikannya dari kematian dalam hitungan detik. Proses ini bukan tanpa efek samping.</ImbueDeathRefusal.description>
+  <ImbueDeathRefusal.description>Hubungkan target dengan mesin arkoteknologis jauh yang dapat mengembalikannya dari kematian dalam hitungan detik. Proses ini bukan tanpa efek samping.</ImbueDeathRefusal.description>
   <!-- EN: The target will gain death refusal.\n\nWith the current quality, all the target's skills will also be reduced by {0}. -->
   <ImbueDeathRefusal.outcomeDescription>Target akan memperoleh penolakan kematian.\n\nDengan kualitas saat ini, semua keterampilan target juga akan berkurang sebesar {0}.</ImbueDeathRefusal.outcomeDescription>
   <!-- EN: neurosis pulse -->
@@ -33,7 +33,7 @@
   <!-- EN: philophagy -->
   <Philophagy.label>filofagi</Philophagy.label>
   <!-- EN: Psychically draw experiences from the victim's mind and transfer them to the invoker, targeting the victim's highest skill. The target will suffer brain damage, causing them to fall into a coma for several days. -->
-  <Philophagy.description>Secara psikis tarik pengalaman dari pikiran korban dan transfer ke pemanggil, menargetkan keterampilan tertinggi korban. Target akan menderita kerusakan otak, menyebabkan mereka jatuh koma selama beberapa hari.</Philophagy.description>
+  <Philophagy.description>Secara psikis, tarik pengalaman dari pikiran korban dan alihkan kepada pemanggil, menargetkan keterampilan tertinggi korban. Target akan menderita kerusakan otak, menyebabkan mereka jatuh koma selama beberapa hari.</Philophagy.description>
   <!-- EN: With the current ritual quality, the invoker will steal {0} of the target's XP in their best skill.\n\nThe target will suffer brain damage and fall into a coma. -->
   <Philophagy.outcomeDescription>Dengan kualitas ritual saat ini, pemanggil akan mencuri {0} XP target dalam keterampilan terbaiknya.\n\nTarget akan menderita kerusakan otak dan jatuh koma.</Philophagy.outcomeDescription>
   <!-- EN: pleasure pulse -->
@@ -63,21 +63,21 @@
   <!-- EN: skip abduction -->
   <SkipAbductionPlayer.label>penculikan skip</SkipAbductionPlayer.label>
   <!-- EN: Abduct a random hostile person from anywhere in the world, prioritizing those nearby. The ritual induces a dark archotech to warp space, teleporting a distant person to the center of the ritual circle. The process causes the target to fall into a short coma. -->
-  <SkipAbductionPlayer.description>Culik orang musuh acak dari mana saja di dunia, memprioritaskan yang terdekat. Ritual ini memicu archotech gelap untuk melengkungkan ruang, menteleportasikan orang yang jauh ke pusat lingkaran ritual. Proses ini menyebabkan target jatuh koma singkat.</SkipAbductionPlayer.description>
+  <SkipAbductionPlayer.description>Culik orang musuh acak dari mana saja di dunia, memprioritaskan yang terdekat. Ritual ini memicu arkotek gelap untuk melengkungkan ruang, menteleportasikan orang yang jauh ke pusat lingkaran ritual. Proses ini menyebabkan target jatuh koma singkat.</SkipAbductionPlayer.description>
   <!-- EN: At the current ritual quality, the target will remain in a coma for {0}. -->
   <SkipAbductionPlayer.outcomeDescription>Pada kualitas ritual saat ini, target akan tetap koma selama {0}.</SkipAbductionPlayer.outcomeDescription>
   <!-- EN: draw animals -->
   <SummonAnimals.label>tarik hewan</SummonAnimals.label>
   <!-- EN: Create a psychic pulse which will draw a distant herd of animals into the local area. You can then hunt or make use of them as you choose. If not done correctly, this may attract scaria-infected manhunters. -->
-  <SummonAnimals.description>Ciptakan denyut psikis yang akan menarik kawanan hewan yang jauh ke area lokal. Anda kemudian dapat berburu atau memanfaatkannya sesuka Anda. Jika tidak dilakukan dengan benar, hal ini dapat menarik pemburu-manhunter yang terinfeksi scaria.</SummonAnimals.description>
+  <SummonAnimals.description>Ciptakan denyut psikis yang akan menarik kawanan hewan yang jauh ke area lokal. Kamu kemudian dapat berburu atau memanfaatkannya sesukamu. Jika tidak dilakukan dengan benar, hal ini dapat menarik pemburu-manhunter yang terinfeksi scaria.</SummonAnimals.description>
   <!-- EN: With the current ritual quality, there is a {0} chance that the animals will arrive as manhunters. -->
   <SummonAnimals.outcomeDescription>Dengan kualitas ritual saat ini, ada peluang {0} bahwa hewan-hewan akan datang sebagai manhunter.</SummonAnimals.outcomeDescription>
   <!-- EN: draw fleshbeasts -->
   <SummonFleshbeasts.label>tarik fleshbeast</SummonFleshbeasts.label>
   <!-- EN: Create a psychic pulse which will draw fleshbeasts to dig upwards and emerge near your enemies. They will attack anyone they find, including your enemies and allies. The fleshbeasts can be captured and studied, or butchered for twisted meat. -->
-  <SummonFleshbeasts.description>Ciptakan denyut psikis yang akan menarik fleshbeast untuk menggali ke atas dan muncul di dekat musuh Anda. Mereka akan menyerang siapa pun yang mereka temukan, termasuk musuh dan sekutu Anda. Fleshbeast dapat ditangkap dan dipelajari, atau disembelih untuk daging bengkok.</SummonFleshbeasts.description>
+  <SummonFleshbeasts.description>Ciptakan denyut psikis yang akan menarik fleshbeast untuk menggali ke atas dan muncul di dekat musuhmu. Mereka akan menyerang siapa pun yang mereka temukan, termasuk musuh dan sekutumu. Fleshbeast dapat ditangkap dan dipelajari, atau disembelih untuk daging bengkok.</SummonFleshbeasts.description>
   <!-- EN: They intend to use a psychic ritual to summon hideous fleshbeasts to attack you. -->
-  <SummonFleshbeasts.letterAIArrivedText>Mereka bermaksud menggunakan ritual psikis untuk memanggil fleshbeast mengerikan untuk menyerang Anda.</SummonFleshbeasts.letterAIArrivedText>
+  <SummonFleshbeasts.letterAIArrivedText>Mereka bermaksud menggunakan ritual psikis untuk memanggil fleshbeast mengerikan untuk menyerangmu.</SummonFleshbeasts.letterAIArrivedText>
   <!-- EN: Fleshbeasts emerging -->
   <SummonFleshbeasts.letterAICompleteLabel>Fleshbeast muncul</SummonFleshbeasts.letterAICompleteLabel>
   <!-- EN: Fleshbeasts are clawing their way out of the ground. Prepare for their attack! -->
@@ -87,7 +87,7 @@
   <!-- EN: draw fleshbeasts -->
   <SummonFleshbeastsPlayer.label>tarik fleshbeast</SummonFleshbeastsPlayer.label>
   <!-- EN: Create a psychic pulse which will draw fleshbeasts to dig upwards and emerge near your enemies. They will attack anyone they find, including your enemies and allies. The fleshbeasts can be captured and studied, or butchered for twisted meat. -->
-  <SummonFleshbeastsPlayer.description>Ciptakan denyut psikis yang akan menarik fleshbeast untuk menggali ke atas dan muncul di dekat musuh Anda. Mereka akan menyerang siapa pun yang mereka temukan, termasuk musuh dan sekutu Anda. Fleshbeast dapat ditangkap dan dipelajari, atau disembelih untuk daging bengkok.</SummonFleshbeastsPlayer.description>
+  <SummonFleshbeastsPlayer.description>Ciptakan denyut psikis yang akan menarik fleshbeast untuk menggali ke atas dan muncul di dekat musuhmu. Mereka akan menyerang siapa pun yang mereka temukan, termasuk musuh dan sekutumu. Fleshbeast dapat ditangkap dan dipelajari, atau disembelih untuk daging bengkok.</SummonFleshbeastsPlayer.description>
   <!-- EN: A higher quality ritual will attract more fleshbeasts. -->
   <SummonFleshbeastsPlayer.outcomeDescription>Ritual berkualitas lebih tinggi akan menarik lebih banyak fleshbeast.</SummonFleshbeastsPlayer.outcomeDescription>
   <!-- EN: provoke pit gate -->
@@ -99,7 +99,7 @@
   <!-- EN: draw shamblers -->
   <SummonShamblers.label>tarik shambler</SummonShamblers.label>
   <!-- EN: Create a psychic pulse which will draw a distant horde of animated corpses towards your local area. While they attack any humans that they see, they won't attack your colony directly. You can capture them for study. -->
-  <SummonShamblers.description>Ciptakan denyut psikis yang akan menarik gerombolan mayat hidup yang jauh menuju area lokal Anda. Sementara mereka menyerang manusia mana pun yang mereka lihat, mereka tidak akan menyerang koloni Anda secara langsung. Anda dapat menangkap mereka untuk dipelajari.</SummonShamblers.description>
+  <SummonShamblers.description>Ciptakan denyut psikis yang akan menarik gerombolan mayat hidup yang jauh menuju area lokalmu. Sementara mereka menyerang manusia mana pun yang mereka lihat, mereka tidak akan menyerang kolonimu secara langsung. Kamu dapat menangkap mereka untuk dipelajari.</SummonShamblers.description>
   <!-- EN: The higher the ritual quality, the more shamblers that will be summoned. -->
   <SummonShamblers.outcomeDescription>Semakin tinggi kualitas ritual, semakin banyak shambler yang akan dipanggil.</SummonShamblers.outcomeDescription>
   <!-- EN: void provocation -->

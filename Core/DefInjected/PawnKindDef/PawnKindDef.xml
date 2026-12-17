@@ -2,7 +2,7 @@
 <LanguageData>
   <Alphabeaver.label>berang-berang alfa</Alphabeaver.label>
   <AncientSoldier.label>prajurit kuno</AncientSoldier.label>
-  <Bear_Grizzly.label>grizzly beruang</Bear_Grizzly.label>
+  <Bear_Grizzly.label>beruang grizzly</Bear_Grizzly.label>
   <Bear_Polar.label>beruang kutub</Bear_Polar.label>
   <Bison.label>bison</Bison.label>
   <Bison.labelPlural>bison</Bison.labelPlural>
@@ -70,13 +70,13 @@
   <Lynx.label>lynx</Lynx.label>
   <Lynx.labelPlural>lynx</Lynx.labelPlural>
   <Lynx.lifeStages.0.label>anak lynx</Lynx.lifeStages.0.label>
-  <Mech_CentipedeBlaster.label>kelabang blaster</Mech_CentipedeBlaster.label>
+  <Mech_CentipedeBlaster.label>centipede blaster</Mech_CentipedeBlaster.label>
   <Mech_Pikeman.labelPlural>pikeman</Mech_Pikeman.labelPlural>
-  <Mech_Termite_Breach.label>rayap</Mech_Termite_Breach.label>
+  <Mech_Termite_Breach.label>termite</Mech_Termite_Breach.label>
   <Megascarab.label>megascarab</Megascarab.label>
   <Megaspider.label>megaspider</Megaspider.label>
-  <Mercenary_Elite.label>tentara bayaran elit</Mercenary_Elite.label>
-  <Mercenary_Elite.labelPlural>tentara bayaran elit</Mercenary_Elite.labelPlural>
+  <Mercenary_Elite.label>tentara bayaran elite</Mercenary_Elite.label>
+  <Mercenary_Elite.labelPlural>para tentara bayaran elite</Mercenary_Elite.labelPlural>
   <Mercenary_Elite_Acidifier.label>tentara bayaran elite</Mercenary_Elite_Acidifier.label>
   <Mercenary_Elite_Acidifier.labelPlural>para tentara bayaran elite</Mercenary_Elite_Acidifier.labelPlural>
   <Mercenary_Gunner.label>penembak tentara bayaran</Mercenary_Gunner.label>
@@ -85,11 +85,11 @@
   <Mercenary_Heavy.labelPlural>tentara bayaran berat</Mercenary_Heavy.labelPlural>
   <Mercenary_Slasher.label>petarung jarak dekat tentara bayaran</Mercenary_Slasher.label>
   <Mercenary_Slasher_Acidifier.label>petarung jarak dekat tentara bayaran</Mercenary_Slasher_Acidifier.label>
-  <Mercenary_Sniper.label>penembak jitu tentara bayaran</Mercenary_Sniper.label>
+  <Mercenary_Sniper.label>penembak runduk tentara bayaran</Mercenary_Sniper.label>
   <Mercenary_Sniper_Acidifier.label>penembak runduk tentara bayaran</Mercenary_Sniper_Acidifier.label>
   <Monkey.label>monyet</Monkey.label>
   <Muffalo.label>muffalo</Muffalo.label>
-  <Muffalo.labelPlural>muffalos</Muffalo.labelPlural>
+  <Muffalo.labelPlural>muffalo</Muffalo.labelPlural>
   <Muffalo.lifeStages.0.label>anak muffalo</Muffalo.lifeStages.0.label>
   <Muffalo.lifeStages.0.labelPlural>anak muffalo</Muffalo.lifeStages.0.labelPlural>
   <Ostrich.label>burung unta</Ostrich.label>
@@ -148,7 +148,7 @@
   <WildMan.labelFemale>wanita liar</WildMan.labelFemale>
   <WildMan.labelFemalePlural>para wanita liar</WildMan.labelFemalePlural>
   <WildMan.labelPlural>para pria liar</WildMan.labelPlural>
-  <Wolf_Timber.label>timber serigala</Wolf_Timber.label>
+  <Wolf_Timber.label>serigala kayu</Wolf_Timber.label>
   <Wolf_Timber.labelPlural>serigala kayu</Wolf_Timber.labelPlural>
   <Wolf_Timber.lifeStages.0.label>anak serigala kayu</Wolf_Timber.lifeStages.0.label>
   <Wolf_Timber.lifeStages.0.labelPlural>anak-anak serigala kayu</Wolf_Timber.lifeStages.0.labelPlural>
@@ -195,8 +195,8 @@
   <Iguana.label>iguana</Iguana.label>
   <Raccoon.label>rakun</Raccoon.label>
   <Rat.label>tikus</Rat.label>
-  <Mech_CentipedeBurner.label>centipede pembakar</Mech_CentipedeBurner.label>
-  <Mech_CentipedeGunner.label>centipede penembak</Mech_CentipedeGunner.label>
+  <Mech_CentipedeBurner.label>centipede burner</Mech_CentipedeBurner.label>
+  <Mech_CentipedeGunner.label>centipede gunner</Mech_CentipedeGunner.label>
   <Mech_Lancer.label>lancer</Mech_Lancer.label>
   <Mech_Pikeman.label>pikeman</Mech_Pikeman.label>
   <Mech_Scyther.label>scyther</Mech_Scyther.label>

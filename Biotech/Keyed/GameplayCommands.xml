@@ -23,7 +23,7 @@
   <!-- EN: Summon mech threat... -->
   <CommandCallBossgroup>Panggil ancaman mek...</CommandCallBossgroup>
   <!-- EN: Summon an enemy leader mechanoid along with escorts.\n\nIf you defeat the leader mechanoid, it will drop a special chip which you can use to advance your own mechanoid technology.\n\nThere are three leader mechanoid types, each summoned a different way, each dropping a different type of chip. -->
-  <CommandCallBossgroupDesc>Panggil mekanoid pemimpin musuh beserta pengawalnya.\n\nJika Anda mengalahkan mekanoid pemimpin, ia akan menjatuhkan chip khusus yang dapat Anda gunakan untuk memajukan teknologi mekanoid Anda.\n\nAda tiga jenis mekanoid pemimpin, masing-masing dipanggil dengan cara berbeda dan menjatuhkan jenis chip yang berbeda.</CommandCallBossgroupDesc>
+  <CommandCallBossgroupDesc>Panggil mekanoid pemimpin musuh beserta pengawalnya.\n\nJika kamu mengalahkan mekanoid pemimpin, ia akan menjatuhkan chip khusus yang dapat kamu gunakan untuk memajukan teknologi mekanoidmu.\n\nAda tiga jenis mekanoid pemimpin, masing-masing dipanggil dengan cara berbeda dan menjatuhkan jenis chip yang berbeda.</CommandCallBossgroupDesc>
   <!-- EN: Toggle auto load {0} -->
   <CommandAutoLoad>Alihkan muat otomatis {0}</CommandAutoLoad>
   <!-- EN: If active, colonists will automatically load this with {0}. -->

@@ -37,7 +37,7 @@
     <li>subject-&gt;pemanas bioferrit</li>
     <li>subject_story-&gt;meningkatkan instalasi panas bumi kuno</li>
     <li>subject_story-&gt;mempelajari keluaran panas biometal</li>
-    <li>subject_story-&gt;meneliti kapasitas mustahil penyimpanan energi archotech</li>
+    <li>subject_story-&gt;meneliti kapasitas mustahil penyimpanan energi arkotek</li>
     <li>subject_story-&gt;memeriksa sistem hipokaust di dunia es berpenduduk padat</li>
     <li>subject_gerund-&gt;memanaskan dengan bioferrit</li>
     <li>subject_gerund-&gt;membangun pemanas berbahan bakar bioferrit</li>
@@ -63,7 +63,7 @@
     <li>subject_story-&gt;merekonstruksi altar primitif</li>
     <li>subject_story-&gt;menetapkan dasar komunikasi psikis</li>
     <li>subject_story-&gt;menyaksikan ritual provokasi kehampaan gagal di deathworld</li>
-    <li>subject_story-&gt;berkomunikasi dengan pecahan archotech di atas pilar gurun</li>
+    <li>subject_story-&gt;berkomunikasi dengan pecahan arkotek di atas pilar gurun</li>
     <li>subject_gerund-&gt;menyelenggarakan ritual psikis</li>
     <li>subject_gerund-&gt;menetapkan tempat ritual</li>
     <li>subject_gerund-&gt;memprovokasi entitas kehampaan</li>
@@ -84,7 +84,7 @@
     <li>subject-&gt;ekstraksi bioferrit</li>
     <li>subject_story-&gt;mengekstrak senyawa organik dari sampel daging yang bermutasi cepat</li>
     <li>subject_story-&gt;menguliti dan merebus daging pohon penjuru</li>
-    <li>subject_story-&gt;menyelidiki laporan fenomena archotech</li>
+    <li>subject_story-&gt;menyelidiki laporan fenomena arkotek</li>
     <li>subject_story-&gt;menemukan logam organik baru</li>
     <li>subject_gerund-&gt;mengekstrak bioferrit</li>
   </BioferriteExtraction.generalRules.rulesStrings>
@@ -147,10 +147,10 @@
   -->
   <BioferriteIgnition.generalRules.rulesStrings>
     <li>subject-&gt;pembakaran bioferrit</li>
-    <li>subject-&gt;bekerja untuk rig ekstraksi di asteroid archotech</li>
+    <li>subject-&gt;bekerja untuk rig ekstraksi di asteroid arkotek</li>
     <li>subject_story-&gt;meneliti titik bakar material eksotis</li>
     <li>subject_story-&gt;bergabung lengan riset corp senjata milworld</li>
-    <li>subject_story-&gt;membersihkan ranjau bio di gurun archotech</li>
+    <li>subject_story-&gt;membersihkan ranjau bio di gurun arkotek</li>
     <li>subject_story-&gt;membangun senjata berbasis bioferrit</li>
   </BioferriteIgnition.generalRules.rulesStrings>
   <!-- EN: bioferrite shaping -->
@@ -171,8 +171,8 @@
     <li>subject_story-&gt;mempelajari teknik unik mencetak dan membuat patung</li>
     <li>subject_story-&gt;terlatih dalam pembentukan panas</li>
     <li>subject_story-&gt;bekerja di pengecoran material eksotis</li>
-    <li>subject_story-&gt;membantu ilmuwan material archotech</li>
-    <li>subject_story-&gt;mempelajari pembentukan artefak archotech</li>
+    <li>subject_story-&gt;membantu ilmuwan material arkotek</li>
+    <li>subject_story-&gt;mempelajari pembentukan artefak arkotek</li>
     <li>subject_gerund-&gt;membentuk bioferrit</li>
   </BioferriteShaping.generalRules.rulesStrings>
   <!-- EN: bliss lobotomy -->
@@ -255,7 +255,7 @@
     <li>subject-&gt;kronofagi</li>
     <li>subject_story-&gt;mempelajari degenerasi terkait usia</li>
     <li>subject_story-&gt;secara destruktif mereplikasi struktur sehat dari satu organisme ke organisme lain</li>
-    <li>subject_story-&gt;berteori tentang berbagai ritual yang dapat diaktifkan archotech teresapi</li>
+    <li>subject_story-&gt;berteori tentang berbagai ritual yang dapat diaktifkan arkotek teresapi</li>
     <li>subject_story-&gt;mengamati perawatan umur panjang kaya di klinik glitterworld</li>
     <li>subject_gerund-&gt;mencuri masa muda</li>
     <li>subject_gerund-&gt;memanggil kronofagi</li>
@@ -264,7 +264,7 @@
   <!-- EN: deadlife dust -->
   <DeadlifeDust.label>debu deadlife</DeadlifeDust.label>
   <!-- EN: Craft devices that produce clouds of microscopic archites. The archites can reanimate corpses to produce deadly shamblers that will only attack your enemies. -->
-  <DeadlifeDust.description>Buat perangkat yang menghasilkan awan archite mikroskopis. Archite dapat menghidupkan kembali mayat untuk menghasilkan shambler mematikan yang hanya akan menyerang musuh Anda.</DeadlifeDust.description>
+  <DeadlifeDust.description>Buat perangkat yang menghasilkan awan arkite mikroskopis. Arkite dapat menghidupkan kembali mayat untuk menghasilkan shambler mematikan yang hanya akan menyerang musuhmu.</DeadlifeDust.description>
   <!-- EN:
     <li>subject-&gt;deadlife dust</li>
     <li>subject_story-&gt;synthesized an aerosol-dispersal system for nanobots</li>
@@ -277,11 +277,11 @@
   <DeadlifeDust.generalRules.rulesStrings>
     <li>subject-&gt;debu deadlife</li>
     <li>subject_story-&gt;mensintesis sistem dispersi aerosol untuk nanobot</li>
-    <li>subject_story-&gt;menggunakan centrifuge atomik memisahkan berbagai grade archite</li>
+    <li>subject_story-&gt;menggunakan centrifuge atomik memisahkan berbagai grade arkite</li>
     <li>subject_story-&gt;menonton serangan shambler mematikan dalam klip video Urbworld</li>
-    <li>subject_story-&gt;mengembangkan perangkat kontrol archite dengan sistem IFF autotune</li>
+    <li>subject_story-&gt;mengembangkan perangkat kontrol arkite dengan sistem IFF autotune</li>
     <li>subject_gerund-&gt;membuat debu deadlife</li>
-    <li>subject_gerund-&gt;mendistribusikan archite untuk menciptakan shambler</li>
+    <li>subject_gerund-&gt;mendistribusikan arkite untuk menciptakan shambler</li>
   </DeadlifeDust.generalRules.rulesStrings>
   <!-- EN: death refusal -->
   <DeathRefusal.label>penolakan kematian</DeathRefusal.label>
@@ -325,12 +325,12 @@
     <li>subject_story-&gt;mempelajari spektrum elektromagnetik non-visual</li>
     <li>subject_story-&gt;menonaktifkan pusat visual subjek uji</li>
     <li>subject_story-&gt;mempelajari teknik bioluminesensi fauna nightworld</li>
-    <li>subject_story-&gt;menyempitkan spektrum elektromagnetik pelepasan energi archite</li>
+    <li>subject_story-&gt;menyempitkan spektrum elektromagnetik pelepasan energi arkite</li>
     <li>subject_gerund-&gt;meningkatkan visibilitas sementara</li>
     <li>subject_gerund-&gt;membuat flare bioferrit</li>
   </DisruptorFlares.generalRules.rulesStrings>
   <!-- EN: electroharvester -->
-  <Electroharvester.label>electroharvester</Electroharvester.label>
+  <Electroharvester.label>elektropemanen</Electroharvester.label>
   <!-- EN: Build a generator that draws electricity from contained entities. This process aggravates entities, making them harder to contain. -->
   <Electroharvester.description>Bangun generator yang menarik listrik dari entitas tertampung. Proses ini membuat entitas kesal, membuat mereka lebih sulit ditahan.</Electroharvester.description>
   <!-- EN:
@@ -346,10 +346,10 @@
     <li>subject-&gt;generasi daya turunan entitas</li>
     <li>subject_story-&gt;meneliti pompa ion dalam membran sel</li>
     <li>subject_story-&gt;mempelajari hidup belut listrik Terran langka</li>
-    <li>subject_story-&gt;memprovokasi archite dan mempelajari keluaran termalnya</li>
-    <li>subject_story-&gt;berteori tentang potensi energi archotech</li>
+    <li>subject_story-&gt;memprovokasi arkite dan mempelajari keluaran termalnya</li>
+    <li>subject_story-&gt;berteori tentang potensi energi arkotek</li>
     <li>subject_gerund-&gt;memanen dari entitas</li>
-    <li>subject_gerund-&gt;membangun electroharvester</li>
+    <li>subject_gerund-&gt;membangun elektropemanen</li>
   </Electroharvester.generalRules.rulesStrings>
   <!-- EN: entity containment -->
   <EntityContainment.label>penahanan entitas</EntityContainment.label>
@@ -387,13 +387,13 @@
     <li>subject_gerund-&gt;constructing frenzy inducers from archotech</li>
   -->
   <FrenzyInducer.generalRules.rulesStrings>
-    <li>subject-&gt;pemicu kegilaan archotech</li>
+    <li>subject-&gt;pemicu kegilaan arkotek</li>
     <li>subject_story-&gt;bekerja sebagai terapis motivasional</li>
     <li>subject_story-&gt;memukul drum di galai feralworld</li>
     <li>subject_story-&gt;meneliti efek berbagai medan archao pada kesadaran manusia</li>
     <li>subject_story-&gt;mengelola stasiun trans di underclub urbworld</li>
     <li>subject_gerund-&gt;memicu kegilaan</li>
-    <li>subject_gerund-&gt;membangun pemicu kegilaan dari archotech</li>
+    <li>subject_gerund-&gt;membangun pemicu kegilaan dari arkotek</li>
   </FrenzyInducer.generalRules.rulesStrings>
   <!-- EN: ghoul enhancements -->
   <GhoulEnhancements.label>peningkatan ghoul</GhoulEnhancements.label>
@@ -416,7 +416,7 @@
   <!-- EN: ghoul infusion -->
   <GhoulInfusion.label>infusi ghoul</GhoulInfusion.label>
   <!-- EN: Perform a surgery that infuses a living person with an archotech shard, transforming them into a terrifying ghoul. Ghouls are strong melee combatants but are incapable of doing work. Ghouls will go mad if they are not fed enough raw meat. -->
-  <GhoulInfusion.description>Lakukan operasi yang meresapi orang hidup dengan pecahan archotech, mengubah mereka menjadi ghoul mengerikan. Ghoul adalah pejuang melee kuat tetapi tidak mampu melakukan kerja. Ghoul akan menjadi gila bila tidak cukup diberi daging mentah.</GhoulInfusion.description>
+  <GhoulInfusion.description>Lakukan operasi yang meresapi orang hidup dengan pecahan arkotek, mengubah mereka menjadi ghoul mengerikan. Ghoul adalah pejuang melee kuat tetapi tidak mampu melakukan kerja. Ghoul akan menjadi gila bila tidak cukup diberi daging mentah.</GhoulInfusion.description>
   <!-- EN:
     <li>subject-&gt;ghoul creation</li>
     <li>subject_story-&gt;supplied condemned prisonworld inhabitants for urbworld conflicts</li>
@@ -428,9 +428,9 @@
   <GhoulInfusion.generalRules.rulesStrings>
     <li>subject-&gt;penciptaan ghoul</li>
     <li>subject_story-&gt;memasok penghuni prisonworld terhukum untuk konflik urbworld</li>
-    <li>subject_story-&gt;militerisasi injeksi archite sebagai bagian program eksperimental</li>
+    <li>subject_story-&gt;militerisasi injeksi arkite sebagai bagian program eksperimental</li>
     <li>subject_story-&gt;mempelajari deadlife liar di reruntuhan deadworld</li>
-    <li>subject_gerund-&gt;meresapi pecahan archotech ke orang hidup</li>
+    <li>subject_gerund-&gt;meresapi pecahan arkotek ke orang hidup</li>
     <li>subject_gerund-&gt;menciptakan ghoul</li>
   </GhoulInfusion.generalRules.rulesStrings>
   <!-- EN: ghoul resurrection -->
@@ -449,8 +449,8 @@
   <GhoulResurrection.generalRules.rulesStrings>
     <li>subject-&gt;kebangkitan ghoul</li>
     <li>subject_story-&gt;mengembangkan metode baru menghidupkan kembali ghoul</li>
-    <li>subject_story-&gt;menyuntikkan berbagai senyawa archotech ke mayat</li>
-    <li>subject_story-&gt;meneliti efek konsentrasi archotech lebih tinggi pada ghoul</li>
+    <li>subject_story-&gt;menyuntikkan berbagai senyawa arkotek ke mayat</li>
+    <li>subject_story-&gt;meneliti efek konsentrasi arkotek lebih tinggi pada ghoul</li>
     <li>subject_story-&gt;menyaksikan kebangkitan berulang ghoul</li>
     <li>subject_gerund-&gt;menghidupkan kembali ghoul</li>
     <li>subject_gerund-&gt;mensintesis serum menghidupkan kembali ghoul</li>
@@ -458,7 +458,7 @@
   <!-- EN: insanity weaponry -->
   <InsanityWeaponry.label>persenjataan kegilaan</InsanityWeaponry.label>
   <!-- EN: Restructure archotech shards into limited-use weapons that shock, manipulate, and destroy enemies using archotechnology. -->
-  <InsanityWeaponry.description>Restrukturisasi pecahan archotech menjadi senjata penggunaan terbatas yang menyengat, memanipulasi, dan menghancurkan musuh menggunakan arkoteknologi.</InsanityWeaponry.description>
+  <InsanityWeaponry.description>Restrukturisasi pecahan arkotek menjadi senjata penggunaan terbatas yang menyengat, memanipulasi, dan menghancurkan musuh menggunakan arkoteknologi.</InsanityWeaponry.description>
   <!-- EN:
     <li>subject-&gt;archotech insanity weaponry</li>
     <li>subject_story-&gt;explored psychological warfare for [ANYPAWN_possessive] dissertation</li>
@@ -468,12 +468,12 @@
     <li>subject_gerund-&gt;restructuring archotech into insanity-inducing weaponry</li>
   -->
   <InsanityWeaponry.generalRules.rulesStrings>
-    <li>subject-&gt;persenjataan kegilaan archotech</li>
+    <li>subject-&gt;persenjataan kegilaan arkotek</li>
     <li>subject_story-&gt;menjelajahi perang psikologis untuk disertasi [ANYPAWN_possessive]</li>
     <li>subject_story-&gt;menonton batalion Imperial rout dan belajar nilai ketakutan</li>
-    <li>subject_story-&gt;bekerja di suaka korban archotech</li>
-    <li>subject_story-&gt;membelah satwa liar terinfeksi archite untuk memahami efek pada otak mamalia</li>
-    <li>subject_gerund-&gt;merestrukturisasi archotech menjadi senjata pemicu kegilaan</li>
+    <li>subject_story-&gt;bekerja di suaka korban arkotek</li>
+    <li>subject_story-&gt;membelah satwa liar terinfeksi arkite untuk memahami efek pada otak mamalia</li>
+    <li>subject_gerund-&gt;merestrukturisasi arkotek menjadi senjata pemicu kegilaan</li>
   </InsanityWeaponry.generalRules.rulesStrings>
   <!-- EN: juggernaut serum -->
   <JuggernautSerum.label>serum juggernaut</JuggernautSerum.label>
@@ -532,13 +532,13 @@
     <li>subject_story-&gt;mensabotase pertunjukan emosional dengan diam-diam membius penyanyi utama</li>
     <li>subject_story-&gt;menyaring serum pembius pikiran dosis rendah ke pasokan air suaka</li>
     <li>subject_story-&gt;mendistribusikan serum pembius pikiran kepada prajurit junior sebelum dan sesudah pertempuran</li>
-    <li>subject_story-&gt;menyelidiki penggunaan archotech membius rasa sakit</li>
+    <li>subject_story-&gt;menyelidiki penggunaan arkotek membius rasa sakit</li>
     <li>subject_gerund-&gt;mensintesis serum pembius pikiran</li>
   </MindNumbSerum.generalRules.rulesStrings>
   <!-- EN: mutation weaponry -->
   <MutationWeaponry.label>persenjataan mutasi</MutationWeaponry.label>
   <!-- EN: Restructure archotech shards into limited-use weapons that twist living targets into terrifying creatures. -->
-  <MutationWeaponry.description>Restrukturisasi pecahan archotech menjadi senjata penggunaan terbatas yang memelintir target hidup menjadi makhluk mengerikan.</MutationWeaponry.description>
+  <MutationWeaponry.description>Restrukturisasi pecahan arkotek menjadi senjata penggunaan terbatas yang memelintir target hidup menjadi makhluk mengerikan.</MutationWeaponry.description>
   <!-- EN:
     <li>subject-&gt;mutation induction</li>
     <li>subject-&gt;archotech mutation weaponry</li>
@@ -552,14 +552,14 @@
   -->
   <MutationWeaponry.generalRules.rulesStrings>
     <li>subject-&gt;induksi mutasi</li>
-    <li>subject-&gt;persenjataan mutasi archotech</li>
-    <li>subject_story-&gt;memimpikan kehidupan baru, teresapi archite</li>
-    <li>subject_story-&gt;menyaksikan archotech memelintir kehidupan tumbuhan</li>
+    <li>subject-&gt;persenjataan mutasi arkotek</li>
+    <li>subject_story-&gt;memimpikan kehidupan baru, teresapi arkite</li>
+    <li>subject_story-&gt;menyaksikan arkotek memelintir kehidupan tumbuhan</li>
     <li>subject_story-&gt;bereksperimen dengan senjata baru</li>
     <li>subject_story-&gt;mempelajari kehidupan baru di dunia transenden</li>
-    <li>subject_story-&gt;menumbuhkan kehidupan berbasis archite di laboratorium</li>
+    <li>subject_story-&gt;menumbuhkan kehidupan berbasis arkite di laboratorium</li>
     <li>subject_gerund-&gt;menginduksi mutasi</li>
-    <li>subject_gerund-&gt;merestrukturisasi archotech menjadi senjata pemicu mutasi</li>
+    <li>subject_gerund-&gt;merestrukturisasi arkotek menjadi senjata pemicu mutasi</li>
   </MutationWeaponry.generalRules.rulesStrings>
   <!-- EN: neurosis pulse -->
   <NeurosisPulse.label>pulsa neurosis</NeurosisPulse.label>
@@ -586,11 +586,11 @@
     <li>subject_gerund-&gt;melakukan ritual menaikkan produktivitas pekerja</li>
   </NeurosisPulse.generalRules.rulesStrings>
   <!-- EN: philophagy -->
-  <Philophagy.label>philophagy</Philophagy.label>
+  <Philophagy.label>filofagi</Philophagy.label>
   <!-- EN: Perform a psychic ritual that drains experience from a victim and gives it to the invoker. The process will dull the target's mind, weakening their skills and causing brain damage. -->
   <Philophagy.description>Lakukan ritual psikis yang menguras pengalaman dari korban dan memberikannya kepada pemanggil. Proses akan menumpulkan pikiran target, melemahkan keterampilan mereka dan menyebabkan kerusakan otak.</Philophagy.description>
   <!-- EN:
-    <li>subject-&gt;philophagy</li>
+    <li>subject-&gt;filofagi</li>
     <li>subject-&gt;skill transfer</li>
     <li>subject_story-&gt;followed a trail of victims left by a philophage</li>
     <li>subject_story-&gt;researched neural replication processes in a glitterworld's labs</li>
@@ -600,13 +600,13 @@
     <li>subject_gerund-&gt;performing a ritual to steal a victim's skills</li>
   -->
   <Philophagy.generalRules.rulesStrings>
-    <li>subject-&gt;philophagy</li>
-    <li>subject-&gt;transfer keterampilan</li>
-    <li>subject_story-&gt;mengikuti jejak korban ditinggalkan philophage</li>
+    <li>subject-&gt;filofagi</li>
+    <li>subject-&gt;pengalihan keterampilan</li>
+    <li>subject_story-&gt;mengikuti jejak korban yang ditinggalkan filofag</li>
     <li>subject_story-&gt;meneliti proses replikasi neural di lab glitterworld</li>
     <li>subject_story-&gt;menyelidiki pikiran rusak korban kultus</li>
     <li>subject_story-&gt;mendapati keterampilan [ANYPAWN_possessive] melemah setelah serangan psikis</li>
-    <li>subject_gerund-&gt;mentransfer pembelajaran subjek</li>
+    <li>subject_gerund-&gt;mengalihkan pembelajaran subjek</li>
     <li>subject_gerund-&gt;melakukan ritual mencuri keterampilan korban</li>
   </Philophagy.generalRules.rulesStrings>
   <!-- EN: pleasure pulse -->
@@ -627,7 +627,7 @@
     <li>subject_story-&gt;membaca kisah Bumi kuno yang membual tentang makanan ajaib bernama soma</li>
     <li>subject_story-&gt;meneliti mitos Pemakan Lotus</li>
     <li>subject_story-&gt;bekerja dengan filsuf sosial menciptakan ritual utilitarian</li>
-    <li>subject_story-&gt;bergabung kultus archotech langka didedikasikan untuk waktu luang dan kesenangan</li>
+    <li>subject_story-&gt;bergabung kultus arkotek langka didedikasikan untuk waktu luang dan kesenangan</li>
     <li>subject_gerund-&gt;menginduksi kesenangan secara psikis</li>
     <li>subject_gerund-&gt;melakukan ritual psikis menginduksi kesenangan</li>
   </PleasurePulse.generalRules.rulesStrings>
@@ -656,11 +656,11 @@
     <li>subject_gerund-&gt;mendeteksi makhluk tak terlihat</li>
   </ProximityDetector.generalRules.rulesStrings>
   <!-- EN: psychophagy -->
-  <Psychophagy.label>psychophagy</Psychophagy.label>
+  <Psychophagy.label>psikofagi</Psychophagy.label>
   <!-- EN: Perform a psychic ritual which deadens a target's psychic sensitivity and temporarily boosts the ritual invoker's psychic sensitivity. The target will suffer brain damage as a side-effect. -->
   <Psychophagy.description>Lakukan ritual psikis yang mematikan sensitivitas psikis target dan sementara meningkatkan sensitivitas psikis pemanggil ritual. Target akan menderita kerusakan otak sebagai efek samping.</Psychophagy.description>
   <!-- EN:
-    <li>subject-&gt;psychophagy</li>
+    <li>subject-&gt;psikofagi</li>
     <li>subject_story-&gt;studied managed desensitization to psychic effects</li>
     <li>subject_story-&gt;managed archite transfer from deceased subjects</li>
     <li>subject_story-&gt;collated rumours of psychic transference rituals</li>
@@ -669,13 +669,13 @@
     <li>subject_gerund-&gt;performing a psychophagy ritual</li>
   -->
   <Psychophagy.generalRules.rulesStrings>
-    <li>subject-&gt;psychophagy</li>
+    <li>subject-&gt;psikofagi</li>
     <li>subject_story-&gt;mempelajari desensitisasi terkelola terhadap efek psikis</li>
-    <li>subject_story-&gt;mengelola transfer archite dari subjek meninggal</li>
-    <li>subject_story-&gt;menyusun rumor ritual transfer psikis</li>
+    <li>subject_story-&gt;mengelola pengalihan arkite dari subjek meninggal</li>
+    <li>subject_story-&gt;menyusun rumor ritual pengalihan psikis</li>
     <li>subject_story-&gt;menyaksikan kultus Horax menguras kekuatan bangsawan Imperial</li>
     <li>subject_gerund-&gt;mencuri kemampuan psikis</li>
-    <li>subject_gerund-&gt;melakukan ritual psychophagy</li>
+    <li>subject_gerund-&gt;melakukan ritual psikofagi</li>
   </Psychophagy.generalRules.rulesStrings>
   <!-- EN: revenant invisibility -->
   <RevenantInvisibility.label>ketakterlihatan revenant</RevenantInvisibility.label>
@@ -713,7 +713,7 @@
   -->
   <SerumSynthesis.generalRules.rulesStrings>
     <li>subject-&gt;sintesis serum</li>
-    <li>subject_story-&gt;disuntik archite untuk memahami efeknya</li>
+    <li>subject_story-&gt;disuntik arkite untuk memahami efeknya</li>
     <li>subject_story-&gt;menemukan kolam cairan hitam berminyak di kuil deadworld</li>
     <li>subject_story-&gt;selamat dari jatuh berbahaya berkat serum</li>
     <li>subject_story-&gt;mengelola program pengujian serum untuk brigade coreworld</li>
@@ -739,7 +739,7 @@
     <li>subject_story-&gt;menyaksikan upaya penculikan bangsawan Imperial</li>
     <li>subject_story-&gt;ditebus pemulung dirtmole</li>
     <li>subject_story-&gt;mengamati ritual translokasi gagal dilakukan pemimpin kultus</li>
-    <li>subject_story-&gt;meneliti transfer trans-spasial dimediasi archotech</li>
+    <li>subject_story-&gt;meneliti transfer trans-spasial dimediasi arkotek</li>
     <li>subject_gerund-&gt;menculik musuh melalui ritual psikis</li>
     <li>subject_gerund-&gt;melakukan ritual penculikan lompat</li>
   </SkipAbductionPlayer.generalRules.rulesStrings>
@@ -764,8 +764,8 @@
     <li>subject_story-&gt;meneliti efek berbagai medan archao pada kesadaran manusia</li>
     <li>subject_story-&gt;bekerja di lab eversleep glitterworld, di mana orang kaya memimpikan hidup mereka pergi</li>
     <li>subject_story-&gt;mengelola reveille di kamp kerja prisonworld</li>
-    <li>subject_gerund-&gt;membangun penekan tidur dari archotech</li>
-    <li>subject_gerund-&gt;menekan tidur dengan archotech</li>
+    <li>subject_gerund-&gt;membangun penekan tidur dari arkotek</li>
+    <li>subject_gerund-&gt;menekan tidur dengan arkotek</li>
   </SleepSuppressor.generalRules.rulesStrings>
   <!-- EN: draw animals -->
   <SummonAnimals.label>tarik hewan</SummonAnimals.label>
@@ -783,7 +783,7 @@
     <li>subject-&gt;pemanggilan stampede</li>
     <li>subject_story-&gt;bekerja sebagai gembala di tengah pegunungan dunia primitif</li>
     <li>subject_story-&gt;belajar berkomunikasi dengan binatang ladang</li>
-    <li>subject_story-&gt;bereksperimen dengan efek archite pada berbagai breed hewan</li>
+    <li>subject_story-&gt;bereksperimen dengan efek arkite pada berbagai breed hewan</li>
     <li>subject_story-&gt;menonton kultus alam berkomunikasi dengan kawanan mereka</li>
     <li>subject_gerund-&gt;memanggil kawanan hewan</li>
   </SummonAnimals.generalRules.rulesStrings>
@@ -836,7 +836,7 @@
   <!-- EN: draw shamblers -->
   <SummonShamblers.label>tarik shambler</SummonShamblers.label>
   <!-- EN: Perform a psychic ritual which will draw a horde of animated corpses. While hostile, the corpses won't attack your colony directly. They can be captured for study. -->
-  <SummonShamblers.description>Lakukan ritual psikis yang akan menarik gerombolan mayat hidup. Meskipun bermusuhan, mayat-mayat tidak akan menyerang koloni Anda secara langsung. Mereka dapat ditangkap untuk dipelajari.</SummonShamblers.description>
+  <SummonShamblers.description>Lakukan ritual psikis yang akan menarik gerombolan mayat hidup. Meskipun bermusuhan, mayat-mayat tidak akan menyerang kolonimu secara langsung. Mereka dapat ditangkap untuk dipelajari.</SummonShamblers.description>
   <!-- EN:
     <li>subject-&gt;shambler summoning rituals</li>
     <li>subject_story-&gt;studied the necrocults of the deadworlds, from the safety of a university library</li>
@@ -850,7 +850,7 @@
     <li>subject-&gt;ritual pemanggilan shambler</li>
     <li>subject_story-&gt;mempelajari nekrokultus deadworld, dari keamanan perpustakaan universitas</li>
     <li>subject_story-&gt;mengumpulkan kisah serangan shambler</li>
-    <li>subject_story-&gt;mempelajari pembentukan utas archite dalam organisme meninggal</li>
+    <li>subject_story-&gt;mempelajari pembentukan utas arkite dalam organisme meninggal</li>
     <li>subject_story-&gt;melihat segala macam hal aneh sebagai kurator deathworld</li>
     <li>subject_gerund-&gt;memanggil shambler</li>
     <li>subject_gerund-&gt;memanggil shambler melalui ritual</li>
@@ -873,7 +873,7 @@
   <VoidSculptures.generalRules.rulesStrings>
     <li>subject-&gt;patung kehampaan</li>
     <li>subject-&gt;patung bioferrit</li>
-    <li>subject_story-&gt;memodelkan komputer ruang kemungkinan archotech</li>
+    <li>subject_story-&gt;memodelkan komputer ruang kemungkinan arkotek</li>
     <li>subject_story-&gt;dipekerjakan sibyl memahat mimpinya</li>
     <li>subject_story-&gt;ingin menghidupkan patung</li>
     <li>subject_story-&gt;memimpikan lautan tak berujung, dibentuk tangan manusia</li>

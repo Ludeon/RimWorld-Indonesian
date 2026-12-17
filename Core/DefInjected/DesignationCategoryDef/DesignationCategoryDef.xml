@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <Floors.label>Lantai</Floors.label>
-  <Furniture.label>Furnitur</Furniture.label>
-  <Joy.label>Rekreasi</Joy.label>
-  <Misc.label>Lain-lain</Misc.label>
-  <Orders.label>Perintah</Orders.label>
-  <Power.label>Daya</Power.label>
-  <Production.label>Produksi</Production.label>
-  <Security.label>Keamanan</Security.label>
-  <Ship.label>Kapal</Ship.label>
-  <Structure.label>Struktur</Structure.label>
-  <Temperature.label>Temperatur</Temperature.label>
-  <Zone.label>Zona</Zone.label>
+  <Floors.label>lantai</Floors.label>
+  <Furniture.label>furnitur</Furniture.label>
+  <Joy.label>rekreasi</Joy.label>
+  <Misc.label>lain-lain</Misc.label>
+  <Orders.label>perintah</Orders.label>
+  <Power.label>daya</Power.label>
+  <Production.label>produksi</Production.label>
+  <Security.label>keamanan</Security.label>
+  <Ship.label>kapal</Ship.label>
+  <Structure.label>struktur</Structure.label>
+  <Temperature.label>suhu</Temperature.label>
+  <Zone.label>zona</Zone.label>
 </LanguageData>

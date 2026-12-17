@@ -26,13 +26,13 @@
   <!-- EN: An ancient generator powered by a gravcore. Once capable of producing massive amounts of power, it has now fallen into disrepair. The reactor containment shield is leaking, causing toxic fallout to blanket the whole region.\n\nHack or destroy the reactor to obtain a gravcore. Be warned, it may explode if damaged. -->
   <AncientGravReactor.description>Generator kuno yang ditenagai oleh gravcore. Dulunya mampu menghasilkan listrik dalam jumlah besar, kini sudah rusak. Pelindung penahan reaktor bocor, menyebabkan dampak racun menyelimuti seluruh wilayah. \n\nRetas atau hancurkan reaktor untuk mendapatkan gravcore. Hati-hati, bisa meledak jika rusak.</AncientGravReactor.description>
   <AncientGravReactor.comps.CompHackable.destroyedLetterLabel>Gravcore diperoleh</AncientGravReactor.comps.CompHackable.destroyedLetterLabel>
-  <AncientGravReactor.comps.CompHackable.destroyedLetterText>Anda telah memperoleh gravcore dari reaktor kuno.\n\nReaktor sedang dimatikan dan dampak racun sudah mulai hilang.</AncientGravReactor.comps.CompHackable.destroyedLetterText>
+  <AncientGravReactor.comps.CompHackable.destroyedLetterText>kamu telah memperoleh gravcore dari reaktor kuno.\n\nReaktor sedang dimatikan dan dampak racun sudah mulai hilang.</AncientGravReactor.comps.CompHackable.destroyedLetterText>
   <AncientGravReactor.comps.CompHackable.hackedLetterLabel>Gravcore diperoleh</AncientGravReactor.comps.CompHackable.hackedLetterLabel>
-  <AncientGravReactor.comps.CompHackable.hackedLetterText>Anda telah memperoleh gravcore dari reaktor kuno.\n\nReaktor sedang dimatikan dan dampak racun sudah mulai hilang.</AncientGravReactor.comps.CompHackable.hackedLetterText>
+  <AncientGravReactor.comps.CompHackable.hackedLetterText>kamu telah memperoleh gravcore dari reaktor kuno.\n\nReaktor sedang dimatikan dan dampak racun sudah mulai hilang.</AncientGravReactor.comps.CompHackable.hackedLetterText>
   <AncientGravReactor.comps.CompHackable.hackedMessage>{HACKER_labelShort} telah selesai meretas {SUBJECT_definite}.</AncientGravReactor.comps.CompHackable.hackedMessage>
   <AncientGravReactor.comps.CompHackable.notHackedInspectString>Retas untuk mendapatkan gravcore.</AncientGravReactor.comps.CompHackable.notHackedInspectString>
   <AncientGravReactor.comps.CompLetterOnRevealed.label>reaktor kuno</AncientGravReactor.comps.CompLetterOnRevealed.label>
-  <AncientGravReactor.comps.CompLetterOnRevealed.text>Anda telah menemukan reaktor gravitasi kuno. Retas atau hancurkan untuk mendapatkan gravcore dan akhiri dampak beracun. \n\nBerhati-hatilah, ini dapat meledak jika rusak.</AncientGravReactor.comps.CompLetterOnRevealed.text>
+  <AncientGravReactor.comps.CompLetterOnRevealed.text>kamu telah menemukan reaktor gravitasi kuno. Retas atau hancurkan untuk mendapatkan gravcore dan akhiri dampak beracun. \n\nBerhati-hatilah, ini dapat meledak jika rusak.</AncientGravReactor.comps.CompLetterOnRevealed.text>
   <!-- EN: ancient stockpile entrance -->
   <AncientHatch.label>pintu masuk timbunan kuno</AncientHatch.label>
   <!-- EN: The entrance to a long-abandoned subterranean facility. Hack it to open the hatch. -->
@@ -41,7 +41,7 @@
   <AncientHatch.comps.CompHackable.notHackedInspectString>Retas untuk membuka.</AncientHatch.comps.CompHackable.notHackedInspectString>
   <AncientHatch.comps.CompSealable.cannotEnterLabel>Tertutup</AncientHatch.comps.CompSealable.cannotEnterLabel>
   <AncientHatch.comps.CompSealable.cannotSealLabel>Tidak bisa menyegel</AncientHatch.comps.CompSealable.cannotSealLabel>
-  <AncientHatch.comps.CompSealable.confirmSealText>Penyegelan pintu masuk timbunan kuno bersifat permanen. Apa pun atau siapa pun yang tertinggal di bawah akan hilang selamanya.{0}\n\nApakah Anda yakin ingin melanjutkan?</AncientHatch.comps.CompSealable.confirmSealText>
+  <AncientHatch.comps.CompSealable.confirmSealText>Penyegelan pintu masuk timbunan kuno bersifat permanen. Apa pun atau siapa pun yang tertinggal di bawah akan hilang selamanya.{0}\n\nApakah kamu yakin ingin melanjutkan?</AncientHatch.comps.CompSealable.confirmSealText>
   <AncientHatch.comps.CompSealable.sealCommandDesc>Pilih kolonis untuk menutup pintu masuk secara permanen. Apa pun atau siapa pun yang tertinggal di bawah akan hilang selamanya.</AncientHatch.comps.CompSealable.sealCommandDesc>
   <AncientHatch.comps.CompSealable.sealCommandLabel>Tutup pintu masuk</AncientHatch.comps.CompSealable.sealCommandLabel>
   <AncientHatch.comps.CompSealable.sealedInspectString>Disegel secara permanen.</AncientHatch.comps.CompSealable.sealedInspectString>
@@ -70,7 +70,7 @@
   <AncientTerraformer.description>Perangkat terraforming kuno yang ditenagai oleh gravcore. Ini mulai tidak berfungsi, menyebabkan suhu turun drastis.\n\nHancurkan terraformer untuk mendapatkan gravcore.</AncientTerraformer.description>
   <AncientTerraformer.comps.CompInspectString.inspectString>berisi: Gravcore</AncientTerraformer.comps.CompInspectString.inspectString>
   <AncientTerraformer.comps.CompLetterOnRevealed.label>terraformer kuno</AncientTerraformer.comps.CompLetterOnRevealed.label>
-  <AncientTerraformer.comps.CompLetterOnRevealed.text>Anda telah menemukan terraformer yang tidak berfungsi. Hancurkan untuk mendapatkan gravcore dan akhiri deep freeze.</AncientTerraformer.comps.CompLetterOnRevealed.text>
+  <AncientTerraformer.comps.CompLetterOnRevealed.text>kamu telah menemukan terraformer yang tidak berfungsi. Hancurkan untuk mendapatkan gravcore dan akhiri deep freeze.</AncientTerraformer.comps.CompLetterOnRevealed.text>
   <!-- EN: ancient transport pod -->
   <AncientTransportPod.label>pod transportasi kuno</AncientTransportPod.label>
   <!-- EN: An ancient cargo pod capable of carrying people, animals, and items. It's still in working condition. -->
@@ -89,7 +89,7 @@
   <!-- EN: cerebrex core -->
   <CerebrexCore.label>inti otak kecil</CerebrexCore.label>
   <!-- EN: The thinking mind of the mechanoid swarm. The cerebrex core commands mechanoids across the entire planet.\n\nAt its heart is an AI persona core that knows, thinks, and believes that it must kill every human on this planet. In one sense, this impulse is a command programmed by a human military leader aeons ago. In another sense, it is cold seething hatred. Either way, if you liberate the AI persona you can reset its desire and use it for other purposes.\n\nThe structure is protected by nearby stabilizers. Destroy all cerebrex stabilizers to access it. -->
-  <CerebrexCore.description>Pikiran berpikir dari gerombolan mekanoid. Inti cerebrex memerintahkan mekanoid di seluruh planet. \n\nPada intinya terdapat inti persona AI yang mengetahui, berpikir, dan percaya bahwa ia harus membunuh setiap manusia di planet ini. Di satu sisi, dorongan ini adalah perintah yang diprogram oleh seorang pemimpin militer manusia beribu-ribu tahun yang lalu. Dalam arti lain, itu adalah kebencian yang mendidih dan dingin. Apa pun yang terjadi, jika Anda membebaskan persona AI, Anda dapat mengatur ulang keinginannya dan menggunakannya untuk tujuan lain. \n\nStruktur dilindungi oleh stabilisator terdekat. Hancurkan semua stabilisator cerebrex untuk mengaksesnya.</CerebrexCore.description>
+  <CerebrexCore.description>Pikiran berpikir dari gerombolan mekanoid. Inti cerebrex memerintahkan mekanoid di seluruh planet. \n\nPada intinya terdapat inti persona AI yang mengetahui, berpikir, dan percaya bahwa ia harus membunuh setiap manusia di planet ini. Di satu sisi, dorongan ini adalah perintah yang diprogram oleh seorang pemimpin militer manusia beribu-ribu tahun yang lalu. Dalam arti lain, itu adalah kebencian yang mendidih dan dingin. Apa pun yang terjadi, jika kamu membebaskan persona AI, kamu dapat mengatur ulang keinginannya dan menggunakannya untuk tujuan lain. \n\nStruktur dilindungi oleh stabilisator terdekat. Hancurkan semua stabilisator cerebrex untuk mengaksesnya.</CerebrexCore.description>
   <CerebrexCore.comps.CompCerebrexCore.activateDescString>Periksa intinya.</CerebrexCore.comps.CompCerebrexCore.activateDescString>
   <CerebrexCore.comps.CompCerebrexCore.activateLabelString>Memeriksa...</CerebrexCore.comps.CompCerebrexCore.activateLabelString>
   <CerebrexCore.comps.CompCerebrexCore.activatingString>memeriksa inti: {1}s</CerebrexCore.comps.CompCerebrexCore.activatingString>

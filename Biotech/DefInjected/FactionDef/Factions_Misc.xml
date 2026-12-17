@@ -3,9 +3,9 @@
   <!-- EN: rough pig union -->
   <OutlanderRoughPig.label>uni kasar manusia babi</OutlanderRoughPig.label>
   <!-- EN: A loose union of hardy pigskin townships. They're willing to make friends, even with thinsnouts, but they're also ready to toss a bomb and gnaw human gristle when it suits them. Treat them with respect and they'll offer a trotter to an ally in need. Turn against them and the last thing you hear might be a triumphant battle squeal. -->
-  <OutlanderRoughPig.description>Gabungan longgar permukiman manusia babi yang tangguh. Mereka bersedia berteman, bahkan dengan si berhidung tipis, tetapi juga siap melempar bom dan mengunyah tulang rawan manusia bila menguntungkan. Perlakukan mereka dengan hormat dan mereka akan menawarkan kaki kepada sekutu yang membutuhkan. Berbalik melawan mereka dan hal terakhir yang Anda dengar mungkin adalah pekik kemenangan pertempuran.</OutlanderRoughPig.description>
+  <OutlanderRoughPig.description>Gabungan longgar permukiman manusia babi yang tangguh. Mereka bersedia berteman, bahkan dengan si berhidung tipis, tetapi juga siap melempar bom dan mengunyah tulang rawan manusia bila menguntungkan. Perlakukan mereka dengan hormat dan mereka akan menawarkan kaki kepada sekutu yang membutuhkan. Berbalik melawan mereka dan hal terakhir yang kamu dengar mungkin adalah pekik kemenangan pertempuran.</OutlanderRoughPig.description>
   <OutlanderRoughPig.leaderTitle>anggota dewan utama</OutlanderRoughPig.leaderTitle>
-  <OutlanderRoughPig.messageDefendersAttacking>{0} dari {1} menyerang {2} milik Anda.</OutlanderRoughPig.messageDefendersAttacking>
+  <OutlanderRoughPig.messageDefendersAttacking>{0} dari {1} menyerang {2} milikmu.</OutlanderRoughPig.messageDefendersAttacking>
   <!-- EN: pigskin -->
   <OutlanderRoughPig.pawnSingular>manusia babi</OutlanderRoughPig.pawnSingular>
   <!-- EN: pigskins -->
@@ -15,7 +15,7 @@
   <!-- EN: A loose collection of violent pirate bands made up primarily of wasters - xenohumans engineered to thrive around toxins and pollution. They have little interest in building, or farming, preferring to take their sustenance from others using violence.\n\nTheir technology level depends mostly on who they've managed to steal from recently. Mostly they carry gunpowder weapons, though some prefer to stab victims at close range. -->
   <PirateWaster.description>Kumpulan longgar kelompok bajak laut kejam yang sebagian besar terdiri dari manusia limbah - xenomanusia yang direkayasa untuk berkembang di sekitar racun dan polusi. Mereka tidak tertarik membangun atau bertani, lebih suka mengambil makanan dari orang lain dengan kekerasan.\n\nTingkat teknologi mereka sebagian besar bergantung pada siapa yang berhasil mereka rampok baru-baru ini. Sebagian besar mereka membawa senjata mesiu, meskipun beberapa lebih suka menusuk korban dari jarak dekat.</PirateWaster.description>
   <PirateWaster.leaderTitle>bos</PirateWaster.leaderTitle>
-  <PirateWaster.messageDefendersAttacking>{0} dari {1} menyerang {2} milik Anda.</PirateWaster.messageDefendersAttacking>
+  <PirateWaster.messageDefendersAttacking>{0} dari {1} menyerang {2} milikmu.</PirateWaster.messageDefendersAttacking>
   <!-- EN: waster -->
   <PirateWaster.pawnSingular>manusia limbah</PirateWaster.pawnSingular>
   <!-- EN: wasters -->
@@ -25,14 +25,14 @@
   <!-- EN: A close-knit band of hulking, fur-bodied pirates of the yttakin xenotype. They refuse to deal with outsiders and are quick to call their animal warriors against those who disrespect them - or whose wealth they intend to take.\n\nOriginally engineered to populate the icy planet Yttak, yttakin now pursue their traditional lifestyle on many worlds. -->
   <PirateYttakin.description>Kelompok bajak laut yttakin bertubuh besar dan berbulu yang erat. Mereka menolak berurusan dengan orang luar dan cepat memanggil pejuang hewan mereka untuk melawan siapa pun yang tidak menghormati mereka - atau yang kekayaannya ingin mereka ambil.\n\nAwalnya direkayasa untuk menghuni planet es Yttak, yttakin sekarang menjalani gaya hidup tradisional mereka di banyak dunia.</PirateYttakin.description>
   <PirateYttakin.leaderTitle>bos</PirateYttakin.leaderTitle>
-  <PirateYttakin.messageDefendersAttacking>{0} dari {1} menyerang {2} milik Anda.</PirateYttakin.messageDefendersAttacking>
+  <PirateYttakin.messageDefendersAttacking>{0} dari {1} menyerang {2} milikmu.</PirateYttakin.messageDefendersAttacking>
   <!-- EN: sanguophages -->
   <Sanguophages.label>sanguofag</Sanguophages.label>
   <!-- EN: A group of ancient sanguophages. -->
   <Sanguophages.description>Sekelompok sanguofag kuno.</Sanguophages.description>
   <!-- EN: leader -->
   <Sanguophages.leaderTitle>pemimpin</Sanguophages.leaderTitle>
-  <Sanguophages.messageDefendersAttacking>{0} dari {1} menyerang {2} milik Anda.</Sanguophages.messageDefendersAttacking>
+  <Sanguophages.messageDefendersAttacking>{0} dari {1} menyerang {2} milikmu.</Sanguophages.messageDefendersAttacking>
   <!-- EN: sanguophage -->
   <Sanguophages.pawnSingular>sanguofag</Sanguophages.pawnSingular>
   <!-- EN: sanguophages -->
@@ -42,7 +42,7 @@
   <!-- EN: An unfriendly, territorial tribe of neanderthals. They are open to peaceful trade, but are otherwise unfriendly and territorial. Warriors from their tribe won't hesitate to bash in the skulls of anyone they deem dangerous. Their numbers, and the extreme amounts of damage they absorb before falling make them serious foes despite their lack of technology and analytical ability.\n\nHaving been on this planet for countless generations, they have no memory of how they got here. They might be the descendants of a neanderthal service caste from a dead civilization, or even the leftovers from some ancient science experiment. -->
   <TribeRoughNeanderthal.description>Suku neanderthal yang tidak ramah dan sangat teritorial. Mereka terbuka untuk perdagangan damai, tetapi selain itu tidak ramah dan teritorial. Pejuang dari suku mereka tidak akan ragu menghancurkan tengkorak siapa pun yang mereka anggap berbahaya. Jumlah mereka dan kerusakan ekstrem yang mereka tahan sebelum jatuh membuat mereka lawan serius meskipun teknologi dan kemampuan analitis mereka rendah.\n\nSetelah berada di planet ini selama tak terhitung generasi, mereka tidak memiliki ingatan tentang bagaimana mereka sampai di sini. Mereka mungkin keturunan kasta pelayan neanderthal dari peradaban yang telah mati, atau bahkan sisa-sisa dari suatu eksperimen sains kuno.</TribeRoughNeanderthal.description>
   <TribeRoughNeanderthal.leaderTitle>kepala suku</TribeRoughNeanderthal.leaderTitle>
-  <TribeRoughNeanderthal.messageDefendersAttacking>{0} dari {1} menyerang {2} milik Anda.</TribeRoughNeanderthal.messageDefendersAttacking>
+  <TribeRoughNeanderthal.messageDefendersAttacking>{0} dari {1} menyerang {2} milikmu.</TribeRoughNeanderthal.messageDefendersAttacking>
   <!-- EN: neanderthals -->
   <TribeRoughNeanderthal.pawnsPlural>neanderthal</TribeRoughNeanderthal.pawnsPlural>
   <!-- EN: savage impid tribe -->
@@ -50,7 +50,7 @@
   <!-- EN: A vicious tribe of yellow-skinned, fire-spewing impids. This particular tribe has no intention of coexisting peacefully with anyone else. Their warriors are experts at using their natural speed and flame attacks to burn the towns and children of other peoples.\n\nHaving been here for thousands of years, the origins of this tribe are lost in myth. They might descend from a group of settlers who lost their technology, or an impid community in some long-ruined civilization. -->
   <TribeSavageImpid.description>Suku imp berkulit kuning yang kejam dan menyemburkan api. Suku ini tidak berniat hidup damai dengan siapa pun. Pejuang mereka ahli menggunakan kecepatan alami dan serangan api untuk membakar kota dan anak-anak bangsa lain.\n\nKarena telah berada di sini selama ribuan tahun, asal-usul suku ini hilang dalam mitos. Mereka mungkin keturunan sekelompok pemukim yang kehilangan teknologi, atau komunitas imp dalam peradaban yang telah lama runtuh.</TribeSavageImpid.description>
   <TribeSavageImpid.leaderTitle>kepala suku</TribeSavageImpid.leaderTitle>
-  <TribeSavageImpid.messageDefendersAttacking>{0} dari {1} menyerang {2} milik Anda.</TribeSavageImpid.messageDefendersAttacking>
+  <TribeSavageImpid.messageDefendersAttacking>{0} dari {1} menyerang {2} milikmu.</TribeSavageImpid.messageDefendersAttacking>
   <!-- EN: imps -->
   <TribeSavageImpid.pawnsPlural>imp</TribeSavageImpid.pawnsPlural>
   <TribeRoughNeanderthal.pawnSingular>neanderthal</TribeRoughNeanderthal.pawnSingular>

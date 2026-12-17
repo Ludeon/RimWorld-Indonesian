@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <Audiovisuals>Audio visual</Audiovisuals>
+  <Audiovisuals>Audio dan visual</Audiovisuals>
   <MasterVolume>Volume utama</MasterVolume>
   <GameVolume>Volume permainan</GameVolume>
   <MusicVolume>Volume musik</MusicVolume>
-  <AmbientVolume>Volume ambient</AmbientVolume>
+  <AmbientVolume>Volume suasana</AmbientVolume>
   <UIVolume>Volume antarmuka</UIVolume>
   <MasterVolumeTooltip>Memengaruhi semua suara.</MasterVolumeTooltip>
   <GameVolumeTooltip>Memengaruhi semua suara di dunia permainan, misalnya menebang pohon dan membangun tembok.</GameVolumeTooltip>
@@ -16,57 +16,57 @@
   <RememberDrawStyle_Tooltip>Jika diaktifkan, gaya gambar tidak akan diatur ulang ke gaya bawaan saat menempatkan bangunan atau zona baru.</RememberDrawStyle_Tooltip>
   <ZoomSwitchLayer>Perubahan lapisan peta dunia saat zoom</ZoomSwitchLayer>
   <ZoomSwitchLayer_Tooltip>Jika diaktifkan, memperkecil tampilan peta dunia akan beralih ke tampilan orbit. Memperbesar tampilan akan menampilkan planet kembali.</ZoomSwitchLayer_Tooltip>
-  <EdgeScreenScroll>Gulir mouse di tepi layar</EdgeScreenScroll>
+  <EdgeScreenScroll>Gulir dengan mouse di tepi layar</EdgeScreenScroll>
   <ZoomToMouse>Zoom ke posisi mouse</ZoomToMouse>
   <PauseOnLoad>Jeda saat memuat</PauseOnLoad>
-  <PauseOnUrgentLetter>Jeda saat surat penting</PauseOnUrgentLetter>
+  <PauseOnUrgentLetter>Jeda saat menerima surat mendesak</PauseOnUrgentLetter>
   <AutomaticPauseModeSetting>Jeda saat menerima surat</AutomaticPauseModeSetting>
-  <CustomCursor>Kursor khusus</CustomCursor>
-  <HatsShownOnlyOnMap>Topi hanya ditampilkan di peta permainan</HatsShownOnlyOnMap>
-  <UIScale>Skala UI</UIScale>
-  <KeyboardConfig>Konfigurasi keyboard</KeyboardConfig>
+  <CustomCursor>Nonaktifkan kursor khusus permainan</CustomCursor>
+  <HatsShownOnlyOnMap>Sembunyikan topi di antarmuka</HatsShownOnlyOnMap>
+  <UIScale>Skala antarmuka</UIScale>
+  <KeyboardConfig>Pengaturan keyboard</KeyboardConfig>
   <ControllerConfig>Pengaturan kontroler</ControllerConfig>
   <ModifyConfig>Ubah</ModifyConfig>
   <ChooseLanguage>Pilih bahasa</ChooseLanguage>
-  <ResetAdaptiveTutor>Reset pembantu belajar</ResetAdaptiveTutor>
-  <AdaptiveTutorIsReset>Pembantu belajar direset. Anda akan diajari ulang semua pelajaran dari awal.</AdaptiveTutorIsReset>
+  <ResetAdaptiveTutor>Atur ulang panduan belajar</ResetAdaptiveTutor>
+  <AdaptiveTutorIsReset>Panduan belajar telah diatur ulang. Semua pelajaran akan diajarkan kembali dari awal.</AdaptiveTutorIsReset>
   <SteamDeckKeyboardMode>Mode keyboard</SteamDeckKeyboardMode>
   <RunInBackground>Jalankan di latar belakang</RunInBackground>
   <DevelopmentMode>Mode pengembangan</DevelopmentMode>
-  <ResetModsConfigOnCrash>Reset otomatis konfigurasi mod saat crash</ResetModsConfigOnCrash>
+  <ResetModsConfigOnCrash>Atur ulang konfigurasi mod otomatis saat terjadi kerusakan</ResetModsConfigOnCrash>
   <DisableQuickStartCryptoSickness>Mulai cepat tanpa penyakit tidur krio</DisableQuickStartCryptoSickness>
   <StartDevPaletteOn>Mulai permainan dengan palet pengembang aktif</StartDevPaletteOn>
   <OpenLogOnWarnings>Buka log saat ada peringatan</OpenLogOnWarnings>
   <CloseLogWindowOnEscape>Tutup log dengan menekan batal</CloseLogWindowOnEscape>
-  <LogVerbose>Logging detail</LogVerbose>
+  <LogVerbose>Pencatatan terperinci</LogVerbose>
   <SaveGameDataFolder>Folder data simpanan</SaveGameDataFolder>
   <SaveGameDataLocation>Lokasi data simpanan</SaveGameDataLocation>
   <LogFileFolder>Folder berkas log</LogFileFolder>
   <LogFileLocation>Lokasi berkas log</LogFileLocation>
   <OpenFolder>Buka</OpenFolder>
   <ShowFolder>Tampilkan</ShowFolder>
-  <NamesYouWantToSee>Karakter buatan pemain yang diutamakan. Karakter ini lebih mungkin muncul secara acak saat bermain:</NamesYouWantToSee>
+  <NamesYouWantToSee>Karakter “Nama dalam Game” pilihan</NamesYouWantToSee>
   <NamesYouWantToSeeSubText>Karakter ini akan lebih sering muncul secara acak selama permainan.</NamesYouWantToSeeSubText>
   <AddName>Tambah nama</AddName>
   <TypeFirstNickOrLastName>Ketik nama depan, nama panggilan, atau nama belakang.</TypeFirstNickOrLastName>
-  <MessageAlreadyPreferredName>Nama ini sudah ada di daftar prioritas.</MessageAlreadyPreferredName>
-  <ChangeStoryteller>Pengaturan storyteller</ChangeStoryteller>
-  <AutosaveInterval>Interval simpan otomatis</AutosaveInterval>
+  <MessageAlreadyPreferredName>Nama ini sudah ada dalam daftar pilihan.</MessageAlreadyPreferredName>
+  <ChangeStoryteller>Pengaturan pencerita</ChangeStoryteller>
+  <AutosaveInterval>Jeda waktu simpan otomatis</AutosaveInterval>
   <AutosaveIntervalTooltip>Jumlah hari dalam permainan di antara setiap penyimpanan otomatis.</AutosaveIntervalTooltip>
-  <TemperatureMode>Mode suhu</TemperatureMode>
+  <TemperatureMode>Satuan suhu</TemperatureMode>
   <ShowRealtimeClock>Tampilkan jam waktu nyata</ShowRealtimeClock>
   <TwelveHourClockMode>Gunakan format 12 jam</TwelveHourClockMode>
   <DisableTinyText>Nonaktifkan teks berukuran kecil</DisableTinyText>
   <MaxNumberOfPlayerSettlements>Jumlah maksimum koloni: {0}</MaxNumberOfPlayerSettlements>
   <AutosavesCount>Jumlah simpanan otomatis: {0}</AutosavesCount>
   <MapDragSensitivity>Sensitivitas geser peta dengan mouse</MapDragSensitivity>
-  <PlantWindSway>Gerakan angin pada tanaman</PlantWindSway>
+  <PlantWindSway>Ayunan tanaman tertiup angin</PlantWindSway>
   <EnableTestMapSizes>Aktifkan ukuran peta uji</EnableTestMapSizes>
-  <MaxPermadeathAutosaveIntervalInfo>Interval simpan otomatis maksimum di mode permadeath adalah {0} hari.</MaxPermadeathAutosaveIntervalInfo>
-  <ModSettings>Pengaturan Mod</ModSettings>
+  <MaxPermadeathAutosaveIntervalInfo>Jeda waktu simpan otomatis maksimum dalam mode kematian permanen adalah {0} hari.</MaxPermadeathAutosaveIntervalInfo>
+  <ModSettings>Pengaturan mod</ModSettings>
   <PermanentlyDisableDevMode>Nonaktifkan mode pengembangan secara permanen</PermanentlyDisableDevMode>
   <TextureCompression>Kompresi tekstur</TextureCompression>
-  <TextureCompression_Tooltip>Menonaktifkan kompresi tekstur akan menggunakan jauh lebih banyak memori video, tetapi membuat tekstur sedikit lebih baik di area terperinci. Nonaktifkan hanya jika Anda yakin memiliki banyak memori video tersisa.\n\nPerlu diketahui, mod tertentu sering menggunakan jauh lebih banyak memori video. Anda mungkin perlu mengaktifkan kompresi ini jika memasang mod tertentu.</TextureCompression_Tooltip>
+  <TextureCompression_Tooltip>Menonaktifkan kompresi tekstur akan menggunakan jauh lebih banyak memori video, tetapi membuat tekstur sedikit lebih baik di area terperinci. Nonaktifkan hanya jika kamu yakin memiliki banyak memori video tersisa.\n\nPerlu diketahui, mod tertentu sering menggunakan jauh lebih banyak memori video. Kamu mungkin perlu mengaktifkan kompresi ini jika memasang mod tertentu.</TextureCompression_Tooltip>
   <SmoothCameraJumps>Pergerakan kamera halus</SmoothCameraJumps>
   <SmoothCameraJumpsDesc>Jika diaktifkan, kamera akan bergerak cepat ke lokasi baru. Jika dinonaktifkan, kamera akan langsung berpindah.</SmoothCameraJumpsDesc>
   <GravshipCutscenes>Adegan kapal grav</GravshipCutscenes>
@@ -76,10 +76,10 @@
   <BorderlessFullscreen>Layar penuh tanpa bingkai</BorderlessFullscreen>
   <BorderlessFullscreenInstructions>Untuk menjalankan RimWorld dalam mode layar penuh tanpa bingkai:\n\n1) Buka Steam\n2) Buka tab “Library” di bagian atas\n3) Cari RimWorld dalam daftar lalu klik kanan\n4) Pilih “Properties...”\n5) Tambahkan “-popupwindow” tanpa tanda kutip ke “Launch options” di tab “General”\n6) Mulai ulang permainan\n7) Jika berhasil, jendela ini tidak akan muncul\n\nPetunjuk: Gunakan tombol Windows + Shift + Panah Kiri/Kanan untuk memindahkan jendela antar-monitor.</BorderlessFullscreenInstructions>
   <SelectMod>Pilih mod...</SelectMod>
-  <NoConfigurableMods>Tidak ada mod yang bisa dikonfigurasi dimuat.</NoConfigurableMods>
+  <NoConfigurableMods>Tidak ada mod yang dapat dikonfigurasi.</NoConfigurableMods>
   <RestoreToDefaultSettingsLabel>Kembalikan semua pengaturan ke nilai bawaan</RestoreToDefaultSettingsLabel>
-  <RestoreToDefaultSettings>Kembalikan ke pengaturan awal</RestoreToDefaultSettings>
-  <ResetAndRestart>Opsi Anda telah direset. Permainan akan dimulai ulang secara otomatis.</ResetAndRestart>
+  <RestoreToDefaultSettings>Pulihkan nilai bawaan</RestoreToDefaultSettings>
+  <ResetAndRestart>Semua pengaturan telah diatur ulang. Permainan akan dimulai ulang secara otomatis.</ResetAndRestart>
   <ResetAndRestartConfirmationDialog>Semua pengaturan akan dikembalikan ke nilai bawaan dan permainan akan dimulai ulang. Progres yang belum disimpan akan hilang.\n\nLanjutkan?</ResetAndRestartConfirmationDialog>
   <ChangedTextureCompressionRestart>Perubahan pengaturan kompresi tekstur memerlukan mulai ulang. Progres yang belum disimpan akan hilang.\n\nLanjutkan?</ChangedTextureCompressionRestart>
   <SetBackgroundImage>Latar menu</SetBackgroundImage>

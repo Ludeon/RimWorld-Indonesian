@@ -1,34 +1,34 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <ScenarioTitle>Judul</ScenarioTitle>
-  <ScenPart_PlayerFaction>Faksi Anda akan menjadi {0}.</ScenPart_PlayerFaction>
+  <ScenPart_PlayerFaction>Fraksimu akan menjadi {0}.</ScenPart_PlayerFaction>
   <ScenPart_StartWithPawn>Mulai dengan 1 orang.</ScenPart_StartWithPawn>
   <ScenPart_StartWithPawns>Mulai dengan {0} orang.</ScenPart_StartWithPawns>
   <ScenPart_StartWithPawns_OutOf>dipilih dari</ScenPart_StartWithPawns_OutOf>
   <RandomPet>hewan peliharaan acak</RandomPet>
-  <ScenPart_StartingResearchFinished>Mulai dengan riset: {0}</ScenPart_StartingResearchFinished>
-  <ScenPart_ArriveInDropPods>Tiba dengan drop pod.</ScenPart_ArriveInDropPods>
-  <ScenPart_StatFactor>Statistik "{0}" akan dikalikan secara universal dengan {1}.</ScenPart_StatFactor>
+  <ScenPart_StartingResearchFinished>Mulai dengan penelitian: {0}</ScenPart_StartingResearchFinished>
+  <ScenPart_ArriveInDropPods>Tiba menggunakan kapsul pendarat.</ScenPart_ArriveInDropPods>
+  <ScenPart_StatFactor>Statistik "{0}" akan dikalikan dengan {1} secara global.</ScenPart_StatFactor>
   <ScenPart_SelectQuestDef>Pilih</ScenPart_SelectQuestDef>
   <ScenPart_PawnsHaveHediff>{0} memiliki peluang {1} untuk memulai dengan {2}.</ScenPart_PawnsHaveHediff>
   <ConfigurableSeverity>tingkat keparahan: {0}</ConfigurableSeverity>
-  <ScenPart_SetNeed>{0} memiliki peluang {1} untuk kebutuhan {2} diatur antara {3} dan {4}.</ScenPart_SetNeed>
+  <ScenPart_SetNeed>{0} berpeluang {1} memiliki tingkat kebutuhan {2} antara {3} dan {4}.</ScenPart_SetNeed>
   <ConfigurableLevel>tingkat: {0}</ConfigurableLevel>
   <ScenPart_PawnsHaveTrait>{0} memiliki peluang {1} untuk memulai dengan sifat: {2}</ScenPart_PawnsHaveTrait>
   <ScenPart_OnPawnDeathExplode>Karakter dan makhluk meledak saat mati ({0}, radius {1}).</ScenPart_OnPawnDeathExplode>
   <ScenPart_PawnsAreNaked>{0} memiliki peluang {1} untuk memulai tanpa pakaian.</ScenPart_PawnsAreNaked>
-  <ScenPart_StartingPawnAgeMin>Orang-orang Anda akan berusia minimal {0} tahun.</ScenPart_StartingPawnAgeMin>
-  <ScenPart_StartingPawnAgeMax>Orang-orang Anda akan berusia maksimal {0} tahun.</ScenPart_StartingPawnAgeMax>
-  <ScenPart_StartingPawnAgeRange>Orang-orang Anda akan berusia antara {0} dan {1} tahun.</ScenPart_StartingPawnAgeRange>
+  <ScenPart_StartingPawnAgeMin>Usia kolonis minimal {0} tahun.</ScenPart_StartingPawnAgeMin>
+  <ScenPart_StartingPawnAgeMax>Usia kolonis maksimal {0} tahun.</ScenPart_StartingPawnAgeMax>
+  <ScenPart_StartingPawnAgeRange>Usia kolonis antara {0} dan {1} tahun.</ScenPart_StartingPawnAgeRange>
   <ScenPart_StartWithSpecificColonists>Mulai dengan {0}.</ScenPart_StartWithSpecificColonists>
   <PawnCount>{COUNT} {KINDLABEL}</PawnCount>
   <ScenPart_Error>Satu atau beberapa bagian dalam skenario ini tidak dapat dimuat karena konten dari mod tidak tersedia.\n\nMuat skenario bersama semua mod yang dibutuhkan, atau tetap muat tanpa bagian skenario yang hilang.</ScenPart_Error>
   <ScenPart_StartWith>Mulai dengan</ScenPart_StartWith>
-  <ScenPart_MapScatteredWith>Peta tersebar dengan</ScenPart_MapScatteredWith>
+  <ScenPart_MapScatteredWith>Peta dipenuhi oleh</ScenPart_MapScatteredWith>
   <ScenPart_PermaGameCondition>Kondisi permainan permanen</ScenPart_PermaGameCondition>
   <ScenPart_DisableIncident>Insiden dinonaktifkan</ScenPart_DisableIncident>
   <ScenPart_CreateIncident>Insiden dibuat</ScenPart_CreateIncident>
-  <ScenPart_DisallowBuilding>Tidak pernah bisa membangun</ScenPart_DisallowBuilding>
+  <ScenPart_DisallowBuilding>Tidak boleh membangun sama sekali</ScenPart_DisallowBuilding>
   <ScenPart_PlanetLayerTag>Tag</ScenPart_PlanetLayerTag>
   <ScenPart_PlanetLayerTag_Error>Tag harus unik</ScenPart_PlanetLayerTag_Error>
   <ScenPart_PlanetLayerSettings>Pengaturan</ScenPart_PlanetLayerSettings>

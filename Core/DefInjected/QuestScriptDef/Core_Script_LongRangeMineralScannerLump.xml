@@ -22,6 +22,6 @@
     <li>discovered-&gt;terpindai</li>
   </LongRangeMineralScannerLump.questNameRules.rulesStrings>
   <LongRangeMineralScannerLump.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;Dengan menggunakan pemindai mineral jarak jauh Anda, [worker_definite] telah menemukan bongkahan [targetMineable_label] di dekat sini.\n\nSayangnya, bongkahan itu tidak akan bertahan lama - pihak lain akan menambangnya lebih dulu dalam [timeoutTicks_duration] jika kita tidak bergerak.[lumpThreatDescription]</li>
+    <li>questDescription-&gt;Dengan menggunakan pemindai mineral jarak jauh kamu, [worker_definite] telah menemukan bongkahan [targetMineable_label] di dekat sini.\n\nSayangnya, bongkahan itu tidak akan bertahan lama - pihak lain akan menambangnya lebih dulu dalam [timeoutTicks_duration] jika kita tidak bergerak.[lumpThreatDescription]</li>
   </LongRangeMineralScannerLump.questDescriptionRules.rulesStrings>
 </LanguageData>

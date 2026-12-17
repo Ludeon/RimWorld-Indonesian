@@ -12,7 +12,7 @@
     <li>dangersDescription-&gt;</li>
     <li>questDescription(asker_factionLeader==True)-&gt;[asker_nameDef], [asker_faction_leaderTitle] dari [asker_faction_name], sedang membuat permintaan. [commonMainPart]</li>
     <li>questDescription(asker_royalInCurrentFaction==True)-&gt;[asker_nameDef], [asker_royalTitleInCurrentFaction] dari [asker_faction_name], sedang membuat permintaan. [commonMainPart]</li>
-    <li>commonMainPart-&gt;Kawanan mekanoid telah menyerang permukiman [asker_possessive]. [asker_pronoun] ingin Anda memberi sinyal pada mekanoid untuk mengalihkan perhatian mereka sementara [asker_pronoun] membersihkan sarang. Jika Anda melakukannya, (*Threat)klaster mekanoid(/Threat) akan mendarat di [map_definite].[dangersDescription]\n\nKlaster mekanoid pada awalnya akan tidak aktif. Ia mungkin memiliki penggerak hitung mundur, atau mungkin tetap tidak aktif selamanya sampai diganggu.[helpersParagraph]</li>
+    <li>commonMainPart-&gt;Kawanan mekanoid telah menyerang permukiman [asker_possessive]. [asker_pronoun] ingin kamu memberi sinyal pada mekanoid untuk mengalihkan perhatian mereka sementara [asker_pronoun] membersihkan sarang. Jika kamu melakukannya, (*Threat)klaster mekanoid(/Threat) akan mendarat di [map_definite].[dangersDescription]\n\nKlaster mekanoid pada awalnya akan tidak aktif. Ia mungkin memiliki penggerak hitung mundur, atau mungkin tetap tidak aktif selamanya sampai diganggu.[helpersParagraph]</li>
   </ThreatReward_MechPods_MiscReward.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName->[menace] cluster</li>

@@ -15,7 +15,7 @@
   <!-- EN: No style variations available -->
   <NoStylesAvailable>Tidak ada variasi gaya tersedia</NoStylesAvailable>
   <!-- EN: Choose the symbolic structure of your ideoligion. This only affects symbols - it does not affect gameplay. -->
-  <ChooseStructureMemesInfo>Pilih struktur simbolis ideologi Anda. Ini hanya memengaruhi simbol — tidak memengaruhi gameplay.</ChooseStructureMemesInfo>
+  <ChooseStructureMemesInfo>Pilih struktur simbolis ideologimu. Ini hanya memengaruhi simbol — tidak memengaruhi gameplay.</ChooseStructureMemesInfo>
   <!-- EN: Choose {0}-{1} memes to form the foundational ideas of this ideoligion. -->
   <ChooseNormalMemesInfo>Pilih {0}-{1} meme untuk membentuk ide dasar ideologi ini.</ChooseNormalMemesInfo>
   <!-- EN: Choose at least {0} meme. -->
@@ -29,7 +29,7 @@
   <!-- EN: Some of these have much more gameplay impact than others. -->
   <SomeMemesHaveMoreImpact>Beberapa di antaranya memiliki dampak gameplay jauh lebih besar daripada yang lain.</SomeMemesHaveMoreImpact>
   <!-- EN: Choose one meme to form the initial idea of this ideoligion. You will add more memes as the ideoligion develops over time. -->
-  <ChooseNormalMemesFluidIdeoInfo>Pilih satu meme untuk membentuk ide awal ideologi ini. Anda akan menambah meme seiring ideologi berkembang dari waktu ke waktu.</ChooseNormalMemesFluidIdeoInfo>
+  <ChooseNormalMemesFluidIdeoInfo>Pilih satu meme untuk membentuk ide awal ideologi ini. Kamu akan menambah meme seiring ideologi berkembang dari waktu ke waktu.</ChooseNormalMemesFluidIdeoInfo>
   <!-- EN: Choose a meme or remove a meme. -->
   <ChooseOrRemoveMeme>Pilih meme atau hapus meme.</ChooseOrRemoveMeme>
   <!-- EN: Reset changes -->
@@ -37,17 +37,17 @@
   <!-- EN: Choose {0} meme. -->
   <NotEnoughMemesFluidIdeo>Pilih {0} meme.</NotEnoughMemesFluidIdeo>
   <!-- EN: {0} will re-randomize any precepts you have edited.\n\nDo you wish to continue? -->
-  <ChangesRandomizePrecepts>{0} akan mengacak ulang setiap precept yang telah Anda edit.\n\nApakah Anda ingin melanjutkan?</ChangesRandomizePrecepts>
+  <ChangesRandomizePrecepts>{0} akan mengacak ulang setiap precept yang telah kamu edit.\n\nApakah kamu ingin melanjutkan?</ChangesRandomizePrecepts>
   <!-- EN: The following precepts are incompatible with this new meme selection and will be removed:\n\n{0}\n\nDo you wish to continue? -->
-  <ChangesRemovePrecepts>Precept berikut tidak kompatibel dengan pilihan meme baru Anda dan akan dihapus:\n\n{0}\n\nApakah Anda ingin melanjutkan?</ChangesRemovePrecepts>
+  <ChangesRemovePrecepts>Precept berikut tidak kompatibel dengan pilihan meme barumu dan akan dihapus:\n\n{0}\n\nApakah kamu ingin melanjutkan?</ChangesRemovePrecepts>
   <!-- EN: Room requirements -->
   <RoomRequirements>Persyaratan ruangan</RoomRequirements>
   <!-- EN: The ideoligion you are loading has memes that are incompatible with a new fluid ideoligion and its memes will need to be chosen again (fluid ideoligions may only start with one low-impact meme). -->
-  <ConfirmChangeMemesForFluidIdeo>Ideologi yang Anda muat memiliki meme yang tidak kompatibel dengan ideologi fluid baru dan meme-nya harus dipilih ulang (ideologi fluid hanya boleh memulai dengan satu meme berdampak rendah).</ConfirmChangeMemesForFluidIdeo>
+  <ConfirmChangeMemesForFluidIdeo>Ideologi yang kamu muat memiliki meme yang tidak kompatibel dengan ideologi fluid baru dan meme-nya harus dipilih ulang (ideologi fluid hanya boleh memulai dengan satu meme berdampak rendah).</ConfirmChangeMemesForFluidIdeo>
   <!-- EN: The following memes are incompatible -->
   <ConfirmIncompatibleMemes>Meme berikut tidak kompatibel</ConfirmIncompatibleMemes>
   <!-- EN: Would you like to continue? -->
-  <ConfirmChangeMemesForFluidIdeoContinue>Apakah Anda ingin melanjutkan?</ConfirmChangeMemesForFluidIdeoContinue>
+  <ConfirmChangeMemesForFluidIdeoContinue>Apakah kamu ingin melanjutkan?</ConfirmChangeMemesForFluidIdeoContinue>
   <!-- EN: role -->
   <Role>peran</Role>
   <!-- EN: Assign role -->
@@ -61,17 +61,17 @@
   <!-- EN: Remove {0} role -->
   <RemoveRole>Hapus peran {0}</RemoveRole>
   <!-- EN: You're about to assign the role of {ROLE_labelDef} to {PAWN_labelShort}. -->
-  <ChooseRoleConfirmAssign>Anda akan menetapkan peran {ROLE_labelDef} kepada {PAWN_labelShort}.</ChooseRoleConfirmAssign>
+  <ChooseRoleConfirmAssign>Kamu akan menetapkan peran {ROLE_labelDef} kepada {PAWN_labelShort}.</ChooseRoleConfirmAssign>
   <!-- EN: Are you sure? -->
-  <ChooseRoleConfirmAssignPostfix>Apakah Anda yakin?</ChooseRoleConfirmAssignPostfix>
+  <ChooseRoleConfirmAssignPostfix>Apakah kamu yakin?</ChooseRoleConfirmAssignPostfix>
   <!-- EN: {PAWN_labelShort} currently holds this role and will be unhappy to lose it. -->
   <ChooseRoleConfirmAssignReplace>{PAWN_labelShort} saat ini memegang peran ini dan akan tidak senang kehilangannya.</ChooseRoleConfirmAssignReplace>
   <!-- EN: {PAWN_labelShort} currently holds the role of {ROLE_label} and will be unhappy to lose it. -->
   <ChooseRoleConfirmAssignHasOtherRole>{PAWN_labelShort} saat ini memegang peran {ROLE_label} dan akan tidak senang kehilangannya.</ChooseRoleConfirmAssignHasOtherRole>
   <!-- EN: There can be only one leader. This will dismiss {PAWN_labelShort} from their {OTHERROLE_labelDef} role, which will make {PAWN_objective} upset. -->
-  <ChooseRoleConfirmAssignReplaceLeader>Hanya boleh ada satu pemimpin. Ini akan memberhentikan {PAWN_labelShort} dari peran {OTHERROLE_labelDef}-nya, yang akan membuatnya kesal.</ChooseRoleConfirmAssignReplaceLeader>
+  <ChooseRoleConfirmAssignReplaceLeader>Hanya boleh ada satu pemimpin. Ini akan memberhentikan {PAWN_labelShort} dari peran {OTHERROLE_labelDef}, yang akan membuat {PAWN_objective} kesal.</ChooseRoleConfirmAssignReplaceLeader>
   <!-- EN: You're about to dismiss {PAWN_labelShort} from the role of {ROLE_labelIndef}. This will upset {PAWN_objective}. -->
-  <ChooseRoleConfirmUnassign>Anda akan memberhentikan {PAWN_labelShort} dari peran {ROLE_labelIndef}. Ini akan membuatnya kesal.</ChooseRoleConfirmUnassign>
+  <ChooseRoleConfirmUnassign>Kamu akan memberhentikan {PAWN_labelShort} dari peran {ROLE_labelIndef}. Ini akan membuat {PAWN_objective} kesal.</ChooseRoleConfirmUnassign>
   <!-- EN: {PAWN_labelShort} will gain the following abilities -->
   <ChooseRoleListAbilities>{PAWN_labelShort} akan mendapatkan kemampuan berikut</ChooseRoleListAbilities>
   <!-- EN: The {ROLE_label} role requires the following apparel -->
@@ -79,7 +79,7 @@
   <!-- EN: {PAWN_labelShort} will refuse to do these work types -->
   <ChooseRoleListWorkTypeRestrictions>{PAWN_labelShort} akan menolak melakukan jenis pekerjaan berikut</ChooseRoleListWorkTypeRestrictions>
   <!-- EN: It can sometimes be better to wait until your colony is more established before you assign roles. -->
-  <ChooseRoleHint>Kadang lebih baik menunggu sampai koloni Anda lebih mapan sebelum menetapkan peran.</ChooseRoleHint>
+  <ChooseRoleHint>Kadang lebih baik menunggu sampai kolonimu lebih mapan sebelum menetapkan peran.</ChooseRoleHint>
   <!-- EN: Unlocked by -->
   <UnlockedByMeme>Dibuka oleh</UnlockedByMeme>
   <!-- EN: Origin -->
@@ -89,7 +89,7 @@
   <!-- EN: Unlocked rituals -->
   <MemeUnlocksRituals>Ritual terbuka</MemeUnlocksRituals>
   <!-- EN: WARNING: {PAWN_nameDef} is unable to do work that is required for the role of {ROLE_label}. If you choose to give {PAWN_objective} this role, {PAWN_pronoun} may be unable to use the abilities associated with {ROLE_label}. The missing work types are -->
-  <ChooseRoleRequiredWorkTagsDisabled>PERINGATAN: {PAWN_nameDef} tidak mampu melakukan pekerjaan yang diperlukan untuk peran {ROLE_label}. Bila Anda memilih memberi {PAWN_objective} peran ini, {PAWN_pronoun} mungkin tidak dapat menggunakan kemampuan terkait {ROLE_label}. Jenis pekerjaan yang hilang adalah</ChooseRoleRequiredWorkTagsDisabled>
+  <ChooseRoleRequiredWorkTagsDisabled>PERINGATAN: {PAWN_nameDef} tidak mampu melakukan pekerjaan yang diperlukan untuk peran {ROLE_label}. Bila kamu memilih memberi {PAWN_objective} peran ini, {PAWN_pronoun} mungkin tidak dapat menggunakan kemampuan terkait {ROLE_label}. Jenis pekerjaan yang hilang adalah</ChooseRoleRequiredWorkTagsDisabled>
   <!-- EN: Leader bonus -->
   <YourLeaderTradeBonus>Bonus dagang pemimpin</YourLeaderTradeBonus>
   <!-- EN: The meme {MEME} prevents adding apparel requirements to roles. -->
@@ -107,7 +107,7 @@
   <!-- EN: {PAWN_labelShort} is {ROLE_labelDef} -->
   <AbilityIdeoConvertBreakdownRole>{PAWN_labelShort} adalah {ROLE_labelDef}</AbilityIdeoConvertBreakdownRole>
   <!-- EN: Trait {TRAIT} -->
-  <AbilityIdeoConvertBreakdownTrait>Trait {TRAIT}</AbilityIdeoConvertBreakdownTrait>
+  <AbilityIdeoConvertBreakdownTrait>Sifat {TRAIT}</AbilityIdeoConvertBreakdownTrait>
   <!-- EN: Precept {PRECEPT} -->
   <AbilityIdeoConvertBreakdownPercept>Precept {PRECEPT}</AbilityIdeoConvertBreakdownPercept>
   <!-- EN: {RELICCOUNT} installed relics on map -->
@@ -127,7 +127,7 @@
   <!-- EN: Reform ideoligion -->
   <ReformIdeoligion>Reformasi ideologi</ReformIdeoligion>
   <!-- EN: Reform your ideoligion by changing its structure, memes or style. -->
-  <ReformIdeoligionDesc>Reformasi ideologi Anda dengan mengubah struktur, meme, atau gayanya.</ReformIdeoligionDesc>
+  <ReformIdeoligionDesc>Reformasi ideologimu dengan mengubah struktur, meme, atau gayanya.</ReformIdeoligionDesc>
   <!-- EN: Change styles -->
   <ReformIdeoChangeStyles>Ubah gaya</ReformIdeoChangeStyles>
   <!-- EN: Add or remove a meme -->
@@ -141,11 +141,11 @@
   <!-- EN: Change any of the following -->
   <ReformIdeoChangeAny>Ubah salah satu berikut</ReformIdeoChangeAny>
   <!-- EN: The relic {0} will not be venerated by your colonists after reforming this ideoligion. Since the quest '{0}' is searching for this relic, it will be deactivated. -->
-  <ReformIdeoRelicHuntQuestEnd>Relik {0} tidak akan dimuliakan kolonista Anda setelah mereformasi ideologi ini. Karena misi '{0}' sedang mencari relik ini, misinya akan dinonaktifkan.</ReformIdeoRelicHuntQuestEnd>
+  <ReformIdeoRelicHuntQuestEnd>Relik {0} tidak akan dimuliakan kolonistamu setelah mereformasi ideologi ini. Karena misi '{0}' sedang mencari relik ini, misinya akan dinonaktifkan.</ReformIdeoRelicHuntQuestEnd>
   <!-- EN: The ritual {0} is in progress and will be cancelled. -->
   <ReformIdeoCancelRituals>Ritual {0} sedang berlangsung dan akan dibatalkan.</ReformIdeoCancelRituals>
   <!-- EN: Do you wish to continue? -->
-  <ReformIdeoContinue>Apakah Anda ingin melanjutkan?</ReformIdeoContinue>
+  <ReformIdeoContinue>Apakah kamu ingin melanjutkan?</ReformIdeoContinue>
   <!-- EN: Slave -->
   <CannotAssignBedToSlave>Budak</CannotAssignBedToSlave>
   <!-- EN: Colonist -->
@@ -163,9 +163,9 @@
   <!-- EN: Executing {PAWN_labelShort} will negatively affect relations with {FACTION_name}. -->
   <ExectueNeutralFactionSlave>Mengeksekusi {PAWN_labelShort} akan memengaruhi relasi dengan {FACTION_name} secara negatif.</ExectueNeutralFactionSlave>
   <!-- EN: You must assign at least one non-slave colonist who can walk. -->
-  <CaravanMustHaveAtLeastOneNonSlaveColonist>Anda harus menetapkan setidaknya satu kolonis non-budak yang dapat berjalan.</CaravanMustHaveAtLeastOneNonSlaveColonist>
+  <CaravanMustHaveAtLeastOneNonSlaveColonist>Kamu harus menetapkan setidaknya satu kolonis non-budak yang dapat berjalan.</CaravanMustHaveAtLeastOneNonSlaveColonist>
   <!-- EN: You must leave at least non-slave colonist who can walk. -->
-  <SourceCaravanMustHaveAtLeastOneNonSlaveColonist>Anda harus meninggalkan setidaknya satu kolonis non-budak yang dapat berjalan.</SourceCaravanMustHaveAtLeastOneNonSlaveColonist>
+  <SourceCaravanMustHaveAtLeastOneNonSlaveColonist>Kamu harus meninggalkan setidaknya satu kolonis non-budak yang dapat berjalan.</SourceCaravanMustHaveAtLeastOneNonSlaveColonist>
   <!-- EN: Style -->
   <StylePawn>Gaya</StylePawn>
   <!-- EN: hair -->
@@ -189,7 +189,7 @@
   <!-- EN: Style categories affect the appearance of some buildings, apparel and weapons made by {IDEO_memberNamePlural}. If more than one category affects the same thing, the left-most one applies. -->
   <StyleCategoryDescription>Kategori gaya memengaruhi penampilan beberapa bangunan, pakaian, dan senjata yang dibuat oleh {IDEO_memberNamePlural}. Bila lebih dari satu kategori memengaruhi hal yang sama, yang paling kiri berlaku.</StyleCategoryDescription>
   <!-- EN: Style categories affect the appearance of some buildings, apparel and weapons made by your colony. If more than one category affects the same thing, the left-most one applies. -->
-  <StyleCategoryDescriptionAbstract>Kategori gaya memengaruhi penampilan beberapa bangunan, pakaian, dan senjata yang dibuat koloni Anda. Bila lebih dari satu kategori memengaruhi hal yang sama, yang paling kiri berlaku.</StyleCategoryDescriptionAbstract>
+  <StyleCategoryDescriptionAbstract>Kategori gaya memengaruhi penampilan beberapa bangunan, pakaian, dan senjata yang dibuat kolonimu. Bila lebih dari satu kategori memengaruhi hal yang sama, yang paling kiri berlaku.</StyleCategoryDescriptionAbstract>
   <!-- EN: {IDEO_memberNamePlural} will be happy if they notice buildings, floors, and art matching this style. -->
   <StyleCategoryDescStyleDominance>{IDEO_memberNamePlural} akan senang bila melihat bangunan, lantai, dan karya seni yang cocok dengan gaya ini.</StyleCategoryDescStyleDominance>
   <!-- EN: Ideoligion members will be happy if they notice buildings, floors, and art matching this style. -->
@@ -235,7 +235,7 @@
   <!-- EN: Slaves -->
   <MedGroupSlaves>Budak</MedGroupSlaves>
   <!-- EN: Enslaved members of your colony. -->
-  <MedGroupSlavesDesc>Anggota koloni Anda yang diperbudak.</MedGroupSlavesDesc>
+  <MedGroupSlavesDesc>Anggota kolonimu yang diperbudak.</MedGroupSlavesDesc>
   <!-- EN: Choose dryad caste -->
   <ChangeMode>Pilih kasta dryad</ChangeMode>
   <!-- EN: Required memes -->
@@ -249,11 +249,11 @@
   <!-- EN: Already selected -->
   <AlreadySelected>Sudah dipilih</AlreadySelected>
   <!-- EN: Here you can choose which caste of dryads this {TREE_label} will create.\n\nDryads will emerge from pods that grow at the tree's base. The maximum number of dryads is based on the connection strength between {TREE_definite} and the connected person. -->
-  <ChooseProductionModeInitialDesc>Di sini Anda dapat memilih kasta dryad mana yang akan dibuat {TREE_label} ini.\n\nDryad akan muncul dari pod yang tumbuh di pangkal pohon. Jumlah maksimum dryad didasarkan pada kekuatan koneksi antara {TREE_definite} dan orang terhubung.</ChooseProductionModeInitialDesc>
+  <ChooseProductionModeInitialDesc>Di sini kamu dapat memilih kasta dryad mana yang akan dibuat {TREE_label} ini.\n\nDryad akan muncul dari pod yang tumbuh di pangkal pohon. Jumlah maksimum dryad didasarkan pada kekuatan koneksi antara {TREE_definite} dan orang terhubung.</ChooseProductionModeInitialDesc>
   <!-- EN: Choose who to convert to your ideoligion -->
-  <ChooseColonistsForIdeoTitle>Pilih siapa yang dikonversi ke ideologi Anda</ChooseColonistsForIdeoTitle>
+  <ChooseColonistsForIdeoTitle>Pilih siapa yang dikonversi ke ideologimu</ChooseColonistsForIdeoTitle>
   <!-- EN: You may convert people to your primary ideoligion when setting up a new colony. -->
-  <ChooseColonistsForIdeoDesc>Anda dapat mengonversi orang ke ideologi utama Anda saat menyiapkan koloni baru.</ChooseColonistsForIdeoDesc>
+  <ChooseColonistsForIdeoDesc>Kamu dapat mengonversi orang ke ideologi utamamu saat menyiapkan koloni baru.</ChooseColonistsForIdeoDesc>
   <!-- EN: New Colony -->
   <ChooseThingsForNewColonyTitle>Koloni Baru</ChooseThingsForNewColonyTitle>
   <!-- EN: Choose which colonists, animals and relics to bring to the new colony. -->
@@ -263,7 +263,7 @@
   <!-- EN: Choose up to {0} people. -->
   <ChoosePeopleDesc>Pilih hingga {0} orang.</ChoosePeopleDesc>
   <!-- EN: If you only select slaves, you will play them as colonists in the next colony. -->
-  <ChooseOnlySlavesInfo>Bila Anda hanya memilih budak, Anda akan memainkannya sebagai kolonis di koloni berikutnya.</ChooseOnlySlavesInfo>
+  <ChooseOnlySlavesInfo>Bila kamu hanya memilih budak, kamu akan memainkannya sebagai kolonis di koloni berikutnya.</ChooseOnlySlavesInfo>
   <!-- EN: Confirm decisions -->
   <ConfirmDecisionsTitle>Konfirmasi keputusan</ConfirmDecisionsTitle>
   <!-- EN: The hibernating starship reported by the AI (*Name)Charlon Whitestone(/Name) will fly away by the time the new colony is established. It will no longer be possible to escape the planet by traveling to this ship. -->
@@ -273,9 +273,9 @@
   <!-- EN: {0} out of a possible {1} items were selected to be brought to the new colony. -->
   <ArchonexusItemsNotChosen>{0} dari kemungkinan {1} item dipilih untuk dibawa ke koloni baru.</ArchonexusItemsNotChosen>
   <!-- EN: The colony's purchasers will only allow you to take one relic. Any other relics will be left behind (even if equipped by a colonist), including: -->
-  <RemoveEquippedRelicsDescription>Pembeli koloni hanya mengizinkan Anda membawa satu relik. Relik lain akan ditinggalkan (bahkan bila dipakai kolonis), termasuk:</RemoveEquippedRelicsDescription>
+  <RemoveEquippedRelicsDescription>Pembeli koloni hanya mengizinkanmu membawa satu relik. Relik lain akan ditinggalkan (bahkan bila dipakai kolonis), termasuk:</RemoveEquippedRelicsDescription>
   <!-- EN: Would you like to proceed? Past this point, there's no going back. -->
-  <WantToProceed>Apakah Anda ingin melanjutkan? Setelah titik ini, tidak ada jalan kembali.</WantToProceed>
+  <WantToProceed>Apakah kamu ingin melanjutkan? Setelah titik ini, tidak ada jalan kembali.</WantToProceed>
   <!-- EN: Convert -->
   <ConvertToPlayerIdeoligion>Konversi</ConvertToPlayerIdeoligion>
   <!-- EN: Revert -->
@@ -283,13 +283,13 @@
   <!-- EN: Existing follower -->
   <ExistingFollowerOfPlayerIdeoligion>Penganut yang ada</ExistingFollowerOfPlayerIdeoligion>
   <!-- EN: You are abandoning a site that contains archotech structures which you have not yet fully studied.\n\nYou will be able to resettle here later, but your colony will be wiped away. -->
-  <AbandonArchotechStructuresWarningDialog>Anda meninggalkan situs yang berisi struktur archotech yang belum sepenuhnya Anda pelajari.\n\nAnda akan dapat menetap di sini lagi nanti, tetapi koloni Anda akan terhapus.</AbandonArchotechStructuresWarningDialog>
+  <AbandonArchotechStructuresWarningDialog>Kamu meninggalkan situs yang berisi struktur arkotek yang belum sepenuhnya kamu pelajari.\n\nKamu akan dapat menetap di sini lagi nanti, tetapi kolonimu akan terhapus.</AbandonArchotechStructuresWarningDialog>
   <!-- EN: {0} quantity that can be brought to the new colony.\n\nThe maximum allowed quantity is: {1} -->
   <ItemQuantityTooltip>Jumlah {0} yang dapat dibawa ke koloni baru.\n\nJumlah maksimum yang diizinkan adalah: {1}</ItemQuantityTooltip>
   <!-- EN: Your colony was sold. Its purchasers are ready for you to choose where to land next. -->
-  <SoldColonyDescription>Koloni Anda telah dijual. Pembelinya siap untuk Anda memilih tempat mendarat berikutnya.</SoldColonyDescription>
+  <SoldColonyDescription>Kolonimu telah dijual. Pembelinya siap untukmu memilih tempat mendarat berikutnya.</SoldColonyDescription>
   <!-- EN: Hacking this {0} will alert enemies and cause them to attack. Do you really want to hack {0}? -->
-  <ConfirmHackEnemyTerminal>Meretas {0} ini akan memperingatkan musuh dan membuat mereka menyerang. Apakah Anda benar-benar ingin meretas {0}?</ConfirmHackEnemyTerminal>
+  <ConfirmHackEnemyTerminal>Meretas {0} ini akan memperingatkan musuh dan membuat mereka menyerang. Apakah kamu benar-benar ingin meretas {0}?</ConfirmHackEnemyTerminal>
   <!-- EN: Relics -->
   <RelicsSection>Relik</RelicsSection>
   <!-- EN: Vegetarian -->

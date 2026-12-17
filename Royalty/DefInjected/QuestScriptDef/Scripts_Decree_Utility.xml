@@ -5,8 +5,8 @@
     <li>decreeThreatInfo->If you fail to fulfill this decree within [decreeDays] days, [asker_nameDef] will start to become unhappy. [asker_possessive] anger will increase over time until the decree is satisfied.</li>
   -->
   <DecreeSetup.questDescriptionRules.rulesStrings>
-    <li>decreeIntro-&gt;[asker_nameDef], [asker_bestRoyalTitle] Anda, telah mengeluarkan dekrit kerajaan.</li>
-    <li>decreeThreatInfo-&gt;Jika Anda gagal memenuhi keputusan ini dalam waktu [decreeDays] hari, [asker_nameDef] akan mulai merasa tidak bahagia. [asker_possessive] kemarahan akan meningkat seiring berjalannya waktu hingga keputusan tersebut terpenuhi.</li>
+    <li>decreeIntro-&gt;[asker_nameDef], [asker_bestRoyalTitle] kamu, telah mengeluarkan dekrit kerajaan.</li>
+    <li>decreeThreatInfo-&gt;Jika kamu gagal memenuhi keputusan ini dalam waktu [decreeDays] hari, [asker_nameDef] akan mulai merasa tidak bahagia. [asker_possessive] kemarahan akan meningkat seiring berjalannya waktu hingga keputusan tersebut terpenuhi.</li>
   </DecreeSetup.questDescriptionRules.rulesStrings>
   <!-- EN: [asker_nameDef]'s decree forgotten -->
   <DecreeSetup.LetterLabelDecreeForgotten.slateRef>Keputusan [asker_nameDef] dilupakan</DecreeSetup.LetterLabelDecreeForgotten.slateRef>

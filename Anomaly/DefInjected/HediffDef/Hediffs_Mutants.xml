@@ -9,7 +9,7 @@
   <!-- EN: ghoul -->
   <Ghoul.label>ghoul</Ghoul.label>
   <!-- EN: This person has been implanted with an archotech shard, twisting them into a jittering murder machine. Its body is an amalgam of flesh and metal, while its mind cycles between half-conscious stupor and murderous intent.\n\nThey cannot work; they only fight. Ghouls must eat raw meat. If they go hungry, they can turn hostile.\n\nMany find ghouls' constant twitching to be disturbing, even when they aren't killing someone. -->
-  <Ghoul.description>Orang ini telah diimplantasikan pecahan archotech, memutarbalikkannya menjadi mesin pembunuh yang gelisah. Tubuhnya adalah gabungan daging dan logam, sementara pikirannya berputar antara stupor setengah sadar dan niat membunuh.\n\nMereka tidak dapat bekerja; mereka hanya bertarung. Ghoul harus memakan daging mentah. Jika kelaparan, mereka dapat menjadi bermusuhan.\n\nBanyak yang merasa kedutan konstan ghoul mengganggu, bahkan ketika mereka tidak membunuh seseorang.</Ghoul.description>
+  <Ghoul.description>Orang ini telah diimplantasikan pecahan arkotek, memutarbalikkannya menjadi mesin pembunuh yang gelisah. Tubuhnya adalah gabungan daging dan logam, sementara pikirannya berputar antara stupor setengah sadar dan niat membunuh.\n\nMereka tidak dapat bekerja; mereka hanya bertarung. Ghoul harus memakan daging mentah. Jika kelaparan, mereka dapat menjadi bermusuhan.\n\nBanyak yang merasa kedutan konstan ghoul mengganggu, bahkan ketika mereka tidak membunuh seseorang.</Ghoul.description>
   <!-- EN: ghoul frenzy -->
   <GhoulFrenzy.label>kegilaan ghoul</GhoulFrenzy.label>
   <!-- EN: This creature's blood is saturated with stress hormones and liquid energy, permitting it to move and attack at incredible speeds for a short time. -->
@@ -35,15 +35,15 @@
   <!-- EN: rising -->
   <Rising.label>bangkit</Rising.label>
   <!-- EN: Mysterious archotechnological influences are reanimating this creature's corpse. -->
-  <Rising.description>Pengaruh arkhotechnologikal misterius menghidupkan kembali mayat makhluk ini.</Rising.description>
+  <Rising.description>Pengaruh arkoteknologis misterius menghidupkan kembali mayat makhluk ini.</Rising.description>
   <!-- EN: shambler -->
   <Shambler.label>shambler</Shambler.label>
   <!-- EN: This dead creature has been re-animated by corrupted archites. Shamblers are slow and mindless, and will attack relentlessly. After a few days on their feet, shamblers die from metabolic exhaustion. Captured shamblers can't move and thus won't expire. -->
-  <Shambler.description>Makhluk mati ini telah dihidupkan kembali oleh archite yang terkontaminasi. Shambler lambat dan tanpa pikiran, dan akan menyerang tanpa henti. Setelah beberapa hari berdiri, shambler mati karena kelelahan metabolik. Shambler yang tertangkap tidak dapat bergerak sehingga tidak akan kedaluwarsa.</Shambler.description>
+  <Shambler.description>Makhluk mati ini telah dihidupkan kembali oleh arkite yang terkontaminasi. Shambler lambat dan tanpa pikiran, dan akan menyerang tanpa henti. Setelah beberapa hari berdiri, shambler mati karena kelelahan metabolik. Shambler yang tertangkap tidak dapat bergerak sehingga tidak akan kedaluwarsa.</Shambler.description>
   <!-- EN: shambler corpse -->
   <ShamblerCorpse.label>mayat shambler</ShamblerCorpse.label>
   <!-- EN: This creature had previously been re-animated by corrupted archites. -->
-  <ShamblerCorpse.description>Makhluk ini sebelumnya telah dihidupkan kembali oleh archite yang terkontaminasi.</ShamblerCorpse.description>
+  <ShamblerCorpse.description>Makhluk ini sebelumnya telah dihidupkan kembali oleh arkite yang terkontaminasi.</ShamblerCorpse.description>
   <!-- EN: Shambler wounds -->
   <ShamblerCorpse.renderNodeProperties.0.debugLabel>Luka shambler</ShamblerCorpse.renderNodeProperties.0.debugLabel>
   <!-- EN: Shambler wounds -->

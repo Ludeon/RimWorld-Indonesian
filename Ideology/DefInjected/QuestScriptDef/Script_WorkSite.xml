@@ -6,9 +6,9 @@
     <li>raidConsequences(faction_temporary==true)-&gt;Since [faction_name] is just a small, independent group, you can attack them without any broader diplomatic consequences.</li>
   -->
   <OpportunitySite_WorkSite.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;Anda telah mendeteksi [siteLabel] di dekatnya yang dikendalikan [faction_name].\n\nBila Anda mau, Anda dapat menyerbu kamp untuk mengumpulkan jarahan ([loot]). [raidConsequences]\n\nKamp akan berkemas dan pergi dalam [timeout_duration].</li>
-    <li>raidConsequences(faction_temporary==false)-&gt;Bila Anda melakukannya, [faction_name] akan menjadi bermusuhan bila belum.</li>
-    <li>raidConsequences(faction_temporary==true)-&gt;Karena [faction_name] hanyalah kelompok kecil independen, Anda dapat menyerang mereka tanpa konsekuensi diplomatik yang lebih luas.</li>
+    <li>questDescription-&gt;Kamu telah mendeteksi [siteLabel] di dekatnya yang dikendalikan [faction_name].\n\nBila kamu mau, kamu dapat menyerbu kamp untuk mengumpulkan jarahan ([loot]). [raidConsequences]\n\nKamp akan berkemas dan pergi dalam [timeout_duration].</li>
+    <li>raidConsequences(faction_temporary==false)-&gt;Bila kamu melakukannya, [faction_name] akan menjadi bermusuhan bila belum.</li>
+    <li>raidConsequences(faction_temporary==true)-&gt;Karena [faction_name] hanyalah kelompok kecil independen, kamu dapat menyerang mereka tanpa konsekuensi diplomatik yang lebih luas.</li>
   </OpportunitySite_WorkSite.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName-&gt;[site_label] [detected]</li>

@@ -3,7 +3,7 @@
   <Ability_CastingTime.description>Waktu yang dibutuhkan untuk menggunakan kemampuan ini.</Ability_CastingTime.description>
   <Ability_CastingTime.formatString>{0} dtk</Ability_CastingTime.formatString>
   <Ability_CastingTime.label>waktu penggunaan</Ability_CastingTime.label>
-  <Ability_DetectChancePerEntropy.description>Kemungkinan kekuatan psikis ini terdeteksi saat digunakan.\n\nBeberapa faksi berusaha menegakkan hukum yang membatasi kekuatan tertentu bagi pemegang gelar khusus. Saat Anda menggunakan kekuatan, ada kemungkinan jejak psikisnya terdeteksi dari jarak jauh dan menimbulkan konsekuensi diplomatik.</Ability_DetectChancePerEntropy.description>
+  <Ability_DetectChancePerEntropy.description>Kemungkinan kekuatan psikis ini terdeteksi saat digunakan.\n\nBeberapa faksi berusaha menegakkan hukum yang membatasi kekuatan tertentu bagi pemegang gelar khusus. Saat kamu menggunakan kekuatan, ada kemungkinan jejak psikisnya terdeteksi dari jarak jauh dan menimbulkan konsekuensi diplomatik.</Ability_DetectChancePerEntropy.description>
   <Ability_DetectChancePerEntropy.label>peluang terdeteksi</Ability_DetectChancePerEntropy.label>
   <Ability_Duration.description>Lama efek kemampuan ini bertahan.</Ability_Duration.description>
   <Ability_Duration.formatString>{0} dtk</Ability_Duration.formatString>
@@ -20,23 +20,23 @@
   <Ability_Range.label>jangkauan</Ability_Range.label>
   <Ability_RequiredPsylink.description>Tingkat psylink minimum yang diperlukan untuk menggunakan kemampuan ini.</Ability_RequiredPsylink.description>
   <Ability_RequiredPsylink.label>tingkat psylink</Ability_RequiredPsylink.label>
-  <AccuracyLong.description>Akurasi senjata pada jarak 40 sel atau lebih.\n\nPeluang tembakan aktual untuk mengenai juga dipengaruhi faktor lain.</AccuracyLong.description>
+  <AccuracyLong.description>Akurasi senjata pada jarak 40 sel atau lebih.\n\nPeluang tembakan mengenai sasaran juga dipengaruhi faktor lain.</AccuracyLong.description>
   <AccuracyLong.label>Akurasi (jauh)</AccuracyLong.label>
-  <AccuracyMedium.description>Akurasi senjata pada jarak 25 sel.\n\nPeluang tembakan aktual untuk mengenai juga dipengaruhi faktor lain.</AccuracyMedium.description>
+  <AccuracyMedium.description>Akurasi senjata pada jarak 25 sel.\n\nPeluang tembakan mengenai sasaran juga dipengaruhi faktor lain.</AccuracyMedium.description>
   <AccuracyMedium.label>Akurasi (menengah)</AccuracyMedium.label>
-  <AccuracyShort.description>Akurasi senjata pada jarak 12 sel.\n\nPeluang tembakan aktual untuk mengenai juga dipengaruhi faktor lain.</AccuracyShort.description>
+  <AccuracyShort.description>Akurasi senjata pada jarak 12 sel.\n\nPeluang tembakan mengenai sasaran juga dipengaruhi faktor lain.</AccuracyShort.description>
   <AccuracyShort.label>Akurasi (dekat)</AccuracyShort.label>
-  <AccuracyTouch.description>Akurasi senjata pada jarak 3 sel atau kurang.\n\nPeluang tembakan aktual untuk mengenai juga dipengaruhi faktor lain.</AccuracyTouch.description>
+  <AccuracyTouch.description>Akurasi senjata pada jarak 3 sel atau kurang.\n\nPeluang tembakan mengenai sasaran juga dipengaruhi faktor lain.</AccuracyTouch.description>
   <AccuracyTouch.label>Akurasi (sangat dekat)</AccuracyTouch.label>
   <AimingDelayFactor.description>Waktu yang dibutuhkan untuk menembak setelah memilih sasaran.</AimingDelayFactor.description>
   <AimingDelayFactor.label>waktu membidik</AimingDelayFactor.label>
   <AnimalsLearningFactor.description>Pengali laju belajar keterampilan hewan.</AnimalsLearningFactor.description>
   <AnimalsLearningFactor.label>faktor pembelajaran hewan</AnimalsLearningFactor.label>
-  <ArmorRating_Sharp.description>Perlindungan yang diberikan terhadap kerusakan tajam seperti peluru, tusukan pisau, ledakan, dan gigitan hewan.\n\nSaat menerima kerusakan, nilai armor ini pertama-tama dikurangi oleh nilai penetrasi armor serangan.\n\nNilai armor yang tersisa kemudian dibandingkan dengan angka acak dari 0 sampai 100.\n\n    - Jika angka acak kurang dari setengah nilai armor, kerusakan terpental tanpa bahaya.\n    - Jika angka acak lebih dari setengah nilai armor, tetapi tidak lebih tinggi dari nilai armor, kerusakan berkurang setengahnya dan berubah menjadi kerusakan tumpul.\n    - Jika angka acak lebih besar dari nilai armor, armor tidak berpengaruh.\n\nMisalnya, pada nilai armor 90% melawan serangan dengan penetrasi armor 10%, ada peluang 40% serangan terpental tanpa bahaya, dan peluang 40% kerusakan berkurang.\n\nSetiap lapisan armor diterapkan secara terpisah, dari luar ke dalam.</ArmorRating_Sharp.description>
+  <ArmorRating_Sharp.description>Perlindungan yang diberikan terhadap kerusakan tajam seperti peluru, tusukan pisau, ledakan, dan gigitan hewan.\n\nSaat menerima kerusakan, pertama peringkat armor ini dikurangi dengan nilai penetrasi armor serangan.\n\nPeringkat armor yang tersisa kemudian dibandingkan dengan nomor acak dari 0 hingga 100.\n\n - Jika nomor acak berada di bawah setengah rating armor, kerusakan akan dibelokkan tanpa membahayakan.\n - Jika nomor acak lebih dari setengah rating armor, namun tidak lebih tinggi dari rating armor, kerusakan akan berkurang setengahnya dan diubah menjadi tumpul.\n - Jika nomor acak lebih besar dari peringkat armor, armor tersebut tidak berpengaruh.\n\nMisalnya, pada rating armor 90% terhadap serangan dengan penetrasi armor 10%, terdapat 40% peluang untuk menangkis serangan tanpa membahayakan, dan 40% peluang untuk mengurangi kerusakan.\n\nsetiap lapisan pelindung diterapkan secara terpisah, dari luar ke dalam.</ArmorRating_Sharp.description>
   <ArmorRating_Sharp.labelForFullStatList>Pelindung - Tajam (stat pelindung)</ArmorRating_Sharp.labelForFullStatList>
   <ArrestSuccessChance.description>Kemampuan orang ini dalam menangkap orang lain. Ini memengaruhi peluangnya menangkap seseorang tanpa perlawanan.</ArrestSuccessChance.description>
   <ArrestSuccessChance.label>peluang keberhasilan penangkapan</ArrestSuccessChance.label>
-  <Beauty.description>Seberapa menyenangkan sebuah benda untuk dilihat. Barang indah memenuhi kebutuhan karakter akan keindahan.</Beauty.description>
+  <Beauty.description>Seberapa menyenangkan suatu benda dipandang.\n\nBenda yang indah memenuhi kebutuhan karakter akan keindahan.</Beauty.description>
   <Beauty.label>keindahan</Beauty.label>
   <BeautyOutdoors.description>Seberapa menyenangkan sesuatu dipandang saat berada di luar ruangan.\n\nBenda yang indah memenuhi kebutuhan orang akan keindahan.</BeautyOutdoors.description>
   <BeautyOutdoors.label>keindahan luar ruangan</BeautyOutdoors.label>
@@ -49,52 +49,52 @@
   <CaravanBonusSpeedFactor.label>faktor kecepatan karavan</CaravanBonusSpeedFactor.label>
   <CaravanRidingSpeedFactor.description>Pengali kecepatan gerak seseorang saat menunggangi hewan ini dalam karavan. Hewan hanya dapat ditunggangi dalam karavan.</CaravanRidingSpeedFactor.description>
   <CaravanRidingSpeedFactor.label>kecepatan tunggang karavan</CaravanRidingSpeedFactor.label>
-  <CarryingCapacity.description>Jumlah barang yang dapat dibawa makhluk ini di tangan, mulut, atau alat manipulasi lainnya.\n\nHal ini terpisah dari kemampuan membawa kargo dalam perjalanan panjang lintas dunia.</CarryingCapacity.description>
+  <CarryingCapacity.description>Jumlah barang yang dapat dibawa makhluk ini dengan tangan, mulut, atau alat gerak lainnya.\n\nIni berbeda dari kemampuan membawa muatan dalam perjalanan jauh antardunia.</CarryingCapacity.description>
   <CarryingCapacity.label>kapasitas angkut</CarryingCapacity.label>
   <CleaningTimeFactor.description>Pengali waktu yang diperlukan untuk membersihkan kotoran dari permukaan ini.</CleaningTimeFactor.description>
   <CleaningTimeFactor.label>pengali waktu pembersihan</CleaningTimeFactor.label>
-  <Cleanliness.description>Seberapa banyak sebuah benda mengkontribusi untuk niilai kebersihan suatu daerah.</Cleanliness.description>
+  <Cleanliness.description>Besarnya kontribusi suatu benda terhadap nilai kebersihan area.</Cleanliness.description>
   <Cleanliness.label>kebersihan</Cleanliness.label>
-  <Comfort.description>Seberapa nyaman suatu benda untuk diduduki atau ditiduri. Menggunakan benda nyaman memenuhi kebutuhan karatker akan kenyamanan.</Comfort.description>
+  <Comfort.description>Tingkat kenyamanan suatu benda untuk diduduki atau ditiduri.\n\nMenggunakan benda yang nyaman memenuhi kebutuhan karakter akan kenyamanan.</Comfort.description>
   <Comfort.label>kenyamanan</Comfort.label>
-  <ComfyTemperatureMax.description>Di atas suhu ini, karakter akan merasa tidak senang.\n\nJauh di atas suhu ini, mereka akan terkena sengatan panas dan akhirnya mati.</ComfyTemperatureMax.description>
-  <ComfyTemperatureMax.label>Maximum comfortable temperature</ComfyTemperatureMax.label>
-  <ComfyTemperatureMin.description>Di bawah suhu ini, karakter akan merasa tidak senang.\n\nJauh di bawah suhu ini, mereka akan mengalami hipotermia dan radang dingin serta akhirnya mati.</ComfyTemperatureMin.description>
-  <ComfyTemperatureMin.label>Minimum comfortable temperature</ComfyTemperatureMin.label>
-  <ConstructionSpeedFactor.description>Kecepatan untuk gedung yang dibuat oleh benda ini dibangun digandakan oleh nilai ini. Beberapa materi, sepertu batu, sulit untuk dipakai membangun. Sedangkan yang lain, seperti kayu, lebih cepat.</ConstructionSpeedFactor.description>
-  <ConstructionSpeedFactor.label>kesempatan konstruksi</ConstructionSpeedFactor.label>
+  <ComfyTemperatureMax.description>Di atas suhu ini, karakter akan merasa tidak nyaman.\n\nJika jauh lebih panas dari suhu ini, karakter akan terkena serangan panas dan akhirnya mati.</ComfyTemperatureMax.description>
+  <ComfyTemperatureMax.label>suhu nyaman maksimum</ComfyTemperatureMax.label>
+  <ComfyTemperatureMin.description>Di bawah suhu ini, karakter akan merasa tidak nyaman.\n\nJika jauh lebih dingin dari suhu ini, karakter akan mengalami hipotermia dan radang dingin, lalu akhirnya mati.</ComfyTemperatureMin.description>
+  <ComfyTemperatureMin.label>suhu nyaman minimum</ComfyTemperatureMin.label>
+  <ConstructionSpeedFactor.description>Kecepatan pembangunan gedung dari bahan ini dikalikan dengan nilai ini.\n\nBeberapa bahan, seperti batu, lambat digunakan untuk membangun; bahan lain, seperti kayu, lebih cepat.</ConstructionSpeedFactor.description>
+  <ConstructionSpeedFactor.label>kecepatan konstruksi</ConstructionSpeedFactor.label>
   <ConstructionSpeedFactor.labelForFullStatList>kecepatan konstruksi (faktor bahan)</ConstructionSpeedFactor.labelForFullStatList>
   <CrawlSpeed.description>Kecepatan merangkak dalam sel per detik.</CrawlSpeed.description>
   <CrawlSpeed.formatString>{0} sel/dtk</CrawlSpeed.formatString>
   <CrawlSpeed.label>kecepatan merangkak</CrawlSpeed.label>
-  <DeteriorationRate.description>tingkat kecepatan untuk pemburukan sebuah benda ketika ditinggalkan di tempat terbuka, in average hit points of damage per day. Deterioration rate is also affected by things like weather, roofs, toxic fallout, or being left in shallow water.</DeteriorationRate.description>
+  <DeteriorationRate.description>Laju kerusakan benda ini saat ditinggalkan di luar, dalam rata-rata poin daya tahan per hari.\n\nCuaca, atap, hujan beracun, atau genangan air dangkal juga memengaruhi laju kerusakan.</DeteriorationRate.description>
   <DeteriorationRate.formatString>{0} / hari</DeteriorationRate.formatString>
-  <DeteriorationRate.label>tingkat pemburukan</DeteriorationRate.label>
+  <DeteriorationRate.label>laju kerusakan</DeteriorationRate.label>
   <DrugSellPriceImprovement.description>Saat orang ini menjual obat nonmedis, harga jual meningkat sebesar persentase ini.</DrugSellPriceImprovement.description>
   <DrugSellPriceImprovement.label>peningkatan harga jual obat</DrugSellPriceImprovement.label>
   <EMPResistance.description>Mekanoid ini memiliki pelindung khusus dan filamen peredam kejut yang mengurangi dampak kerusakan EMP sebesar persentase ini. Ini mengurangi durasi kelumpuhan akibat EMP.</EMPResistance.description>
   <EMPResistance.label>ketahanan EMP</EMPResistance.label>
   <EatingSpeed.description>Pengali kecepatan makan.</EatingSpeed.description>
   <EatingSpeed.label>kecepatan makan</EatingSpeed.label>
-  <EnergyShieldRechargeRate.formatString>{0}/detik</EnergyShieldRechargeRate.formatString>
+  <EnergyShieldRechargeRate.formatString>{0}/s</EnergyShieldRechargeRate.formatString>
   <FilthMultiplier.description>Seberapa mudah permukaan ini menjadi kotor. Jika nilainya kurang dari 100%, sebagian kotoran yang menempel akan langsung hilang. Ini hanya berlaku untuk kotoran organik.</FilthMultiplier.description>
   <FilthMultiplier.label>pengali kotoran</FilthMultiplier.label>
   <FilthRate.description>Jumlah kotoran yang dihasilkan makhluk ini.\n\nSebaiknya pelihara hewan penghasil kotoran di luar ruangan atau di atas alas jerami agar kotorannya tidak mengganggu.</FilthRate.description>
   <FilthRate.label>jumlah kotoran</FilthRate.label>
   <Flammability.description>Seberapa mudah suatu benda terbakar dan seberapa cepat api membesar saat benda itu terbakar.</Flammability.description>
-  <Flammability.label>Faktor mudah terbakar</Flammability.label>
+  <Flammability.label>kemudahan terbakar</Flammability.label>
   <FlightCooldown.description>Waktu istirahat yang dibutuhkan sebelum makhluk ini dapat terbang lagi.</FlightCooldown.description>
   <FlightCooldown.formatString>{0} dtk</FlightCooldown.formatString>
   <FlightCooldown.label>waktu jeda terbang</FlightCooldown.label>
   <FoodPoisonChance.labelForFullStatList>peluang keracunan makanan (peluang meracuni makanan)</FoodPoisonChance.labelForFullStatList>
-  <FoodPoisonChanceFixedHuman.description>Kesempatan untuk sebuah makanan pangan untuk meracuni pemakannya.</FoodPoisonChanceFixedHuman.description>
-  <FoodPoisonChanceFixedHuman.label>kesempatan keracunan makanan</FoodPoisonChanceFixedHuman.label>
+  <FoodPoisonChanceFixedHuman.description>Peluang makanan ini menyebabkan keracunan makanan.</FoodPoisonChanceFixedHuman.description>
+  <FoodPoisonChanceFixedHuman.label>peluang keracunan makanan</FoodPoisonChanceFixedHuman.label>
   <FoodPoisonChanceFixedHuman.labelForFullStatList>peluang keracunan makanan (statistik makanan)</FoodPoisonChanceFixedHuman.labelForFullStatList>
   <ForagedNutritionPerDay.description>Jumlah nutrisi yang secara otomatis dikumpulkan orang ini per hari saat bepergian dengan karavan.</ForagedNutritionPerDay.description>
   <ForagedNutritionPerDay.label>makanan hasil meramu</ForagedNutritionPerDay.label>
   <GlobalLearningFactor.description>Pengali laju belajar untuk semua keterampilan.</GlobalLearningFactor.description>
   <GlobalLearningFactor.label>faktor pembelajaran umum</GlobalLearningFactor.label>
-  <ImmunityGainSpeed.description>Kecepatan karakter ini memperoleh kekebalan terhadap penyakit.\n\nJika terlalu lambat, karakter akan mati karena penyakit sebelum mengembangkan kekebalan.</ImmunityGainSpeed.description>
+  <ImmunityGainSpeed.description>Kecepatan karakter ini memperoleh kekebalan terhadap penyakit.\n\nJika terlalu lambat, karakter dapat mati karena penyakit sebelum kebal.</ImmunityGainSpeed.description>
   <ImmunityGainSpeed.label>kecepatan memperoleh kekebalan</ImmunityGainSpeed.label>
   <IncomingDamageFactor.description>Pengali untuk semua kerusakan yang diterima.</IncomingDamageFactor.description>
   <IncomingDamageFactor.label>pengali kerusakan masuk</IncomingDamageFactor.label>
@@ -102,34 +102,34 @@
   <InjuryHealingFactor.label>faktor penyembuhan luka</InjuryHealingFactor.label>
   <JoyFallRateFactor.description>Pengali laju berkurangnya kebutuhan rekreasi seseorang.</JoyFallRateFactor.description>
   <JoyFallRateFactor.label>laju berkurangnya rekreasi</JoyFallRateFactor.label>
-  <LeatherAmount.description>Jumlah kulit yang dihasilkan saat menyembelih makhluk ini. Nilai ini berkurang jika makhluk tidak disembelih dengan bersih, atau jika makhluk terluka saat dibunuh.</LeatherAmount.description>
+  <LeatherAmount.description>Jumlah kulit yang diperoleh saat menyembelih makhluk ini. Jumlahnya berkurang jika penyembelihan tidak dilakukan dengan baik atau makhluk ini terluka saat dibunuh.</LeatherAmount.description>
   <LeatherAmount.label>jumlah kulit</LeatherAmount.label>
   <LifespanFactor.description>Faktor umur mengubah masa hidup efektif makhluk dengan mempercepat atau menunda munculnya penyakit akibat penuaan. Nilai di atas 100% menunda penyakit dan memperpanjang masa hidup; nilai di bawah 100% mempercepat penyakit dan memperpendek masa hidup.</LifespanFactor.description>
   <LifespanFactor.label>faktor masa hidup</LifespanFactor.label>
-  <MarketValue.description>Harga pasar suatu benda. Harga transaksi akan disesuaikan berdasarkan kepandaian negosiasi, status hubungan, dan faktor kontekstual lain.</MarketValue.description>
-  <MarketValue.label>Harga pasar</MarketValue.label>
+  <MarketValue.description>Nilai pasar suatu benda.\n\nHarga jual sebenarnya disesuaikan dengan kemampuan negosiasi, status hubungan, dan keadaan lainnya.</MarketValue.description>
+  <MarketValue.label>nilai pasar</MarketValue.label>
   <MarketValueIgnoreHp.label>nilai pasar tanpa memperhitungkan daya tahan</MarketValueIgnoreHp.label>
-  <Mass.description>Berat fisik suatu benda.</Mass.description>
+  <Mass.description>Massa fisik suatu benda atau makhluk.</Mass.description>
   <Mass.formatString>{0} kg</Mass.formatString>
-  <Mass.label>berat</Mass.label>
+  <Mass.label>massa</Mass.label>
   <MaxFlightTime.description>Waktu maksimum makhluk ini dapat terus terbang sebelum mendarat.</MaxFlightTime.description>
   <MaxFlightTime.formatString>{0} dtk</MaxFlightTime.formatString>
   <MaxFlightTime.label>durasi terbang maksimum</MaxFlightTime.label>
-  <MaxHitPoints.description>poin kesehatan maksimum suatu benda. Ini menunjukan berapa banyak damage yang dapat diterima sebelum menjadi hancur.</MaxHitPoints.description>
-  <MaxHitPoints.label>poin kesehatan maksimum</MaxHitPoints.label>
+  <MaxHitPoints.description>Poin daya tahan maksimum suatu benda.\n\nNilai ini menunjukkan seberapa banyak kerusakan yang dapat ditahan sebelum benda itu hancur.</MaxHitPoints.description>
+  <MaxHitPoints.label>poin daya tahan maksimum</MaxHitPoints.label>
   <MaxNutrition.description>Jumlah nutrisi yang dibutuhkan untuk memenuhi perut makhluk ini sepenuhnya.</MaxNutrition.description>
   <MaxNutrition.label>nutrisi maksimum</MaxNutrition.label>
-  <MeatAmount.description>Jumlah daging yang dihasilkan saat menyembelih makhluk ini. Nilai ini berkurang jika makhluk tidak disembelih dengan bersih, atau jika makhluk terluka saat dibunuh.</MeatAmount.description>
+  <MeatAmount.description>Jumlah daging yang diperoleh saat menyembelih makhluk ini. Jumlahnya berkurang jika penyembelihan tidak dilakukan dengan baik atau makhluk ini terluka saat dibunuh.</MeatAmount.description>
   <MeatAmount.label>jumlah daging</MeatAmount.label>
   <MedicalOperationSpeed.description>Kecepatan karakter melakukan tindakan medis.</MedicalOperationSpeed.description>
   <MedicalOperationSpeed.label>kecepatan tindakan medis</MedicalOperationSpeed.label>
-  <MedicalPotency.description>Seberapa efektif benda ini untuk mengobati luka dan penyakit, atau melakukan pembedahan. Tingkat yang lebih tinggi menaikan kualitas pertolongan medis, dan berlaku sebagai sebuah pengandaan untuk kesuksesan pembedahan. Potensi medis hanyalah sebuah faktor dari hasil medis, diantara banyak faktor-faktor lain seperti, kemampuan dokter, peralatan, kebersihan, dan keberuntungan.</MedicalPotency.description>
+  <MedicalPotency.description>Efektivitas benda ini saat digunakan untuk merawat luka dan penyakit atau melakukan operasi.\n\nPotensi medis yang lebih tinggi meningkatkan mutu perawatan dan menjadi pengali peluang keberhasilan operasi.\nPotensi medis hanyalah salah satu faktor hasil perawatan, bersama kemampuan dokter, peralatan, kebersihan, dan keberuntungan.</MedicalPotency.description>
   <MedicalPotency.label>potensi medis</MedicalPotency.label>
-  <MedicalQualityMax.description>Kualitas maksimum untuk pertolongan medis yang dapat dicapai ketika menggunakan barang ini. Kualitas lebih tinggi memampukan dokter pandai untuk mengobati luka dengan lebih baik, dan juga dengan lebih handal dan konsisten.</MedicalQualityMax.description>
-  <MedicalQualityMax.label>kualitas maksimum pertolongan medis</MedicalQualityMax.label>
-  <MedicalSurgerySuccessChance.description>Peluang dasar karakter berhasil saat melakukan operasi medis.\n\nPeluang keberhasilan sebenarnya juga dipengaruhi oleh faktor seperti fasilitas, kebersihan ruangan, obat yang digunakan, kesulitan operasi, dan inspirasi.\n\nTidak peduli setinggi apa statistik ini, selalu ada peluang kecil kegagalan pada setiap operasi.</MedicalSurgerySuccessChance.description>
+  <MedicalQualityMax.description>Mutu maksimum perawatan medis yang dapat dicapai dengan benda ini.\n\nMutu perawatan yang lebih baik membantu dokter terampil menangani luka dengan lebih baik dan andal.</MedicalQualityMax.description>
+  <MedicalQualityMax.label>mutu perawatan medis maksimum</MedicalQualityMax.label>
+  <MedicalSurgerySuccessChance.description>Peluang dasar karakter berhasil melakukan tindakan medis.\n\nPeluang sebenarnya juga dipengaruhi fasilitas, kebersihan ruangan, obat yang digunakan, tingkat kesulitan operasi, dan inspirasi.\n\nSetinggi apa pun nilai statistik ini, setiap operasi tetap memiliki peluang kecil untuk gagal.</MedicalSurgerySuccessChance.description>
   <MedicalSurgerySuccessChance.label>peluang keberhasilan operasi medis</MedicalSurgerySuccessChance.label>
-  <MedicalTendQuality.description>Kualitas dasar perawatan yang diberikan saat merawat luka dan penyakit.\n\nKualitas perawatan sebenarnya juga akan dipengaruhi oleh faktor seperti obat yang digunakan, fasilitas, keberuntungan, dan sebagainya.</MedicalTendQuality.description>
+  <MedicalTendQuality.description>Mutu dasar perawatan saat menangani luka dan penyakit.\n\nMutu sebenarnya juga dipengaruhi obat yang digunakan, fasilitas, keberuntungan, dan faktor lainnya.</MedicalTendQuality.description>
   <MedicalTendQuality.label>mutu perawatan medis</MedicalTendQuality.label>
   <MedicalTendSpeed.description>Kecepatan karakter merawat luka dan penyakit.</MedicalTendSpeed.description>
   <MedicalTendSpeed.label>kecepatan perawatan medis</MedicalTendSpeed.label>
@@ -139,17 +139,17 @@
   <MeditationFocusStrength.description>Tambahan fokus psikis yang diperoleh seseorang saat bermeditasi dengan memusatkan perhatian pada benda ini, di luar laju dasar fokus psikisnya.\n\nNilai ini dapat berubah tergantung lingkungan dan orang yang bermeditasi.</MeditationFocusStrength.description>
   <MeditationFocusStrength.formatString>{0} / hari</MeditationFocusStrength.formatString>
   <MeditationFocusStrength.label>bonus fokus meditasi</MeditationFocusStrength.label>
-  <MeleeArmorPenetration.description>Rata-rata penetrasi armor semua serangan dalam pertarungan jarak dekat.\n\nStat ini mencakup senjata yang sedang digunakan.</MeleeArmorPenetration.description>
+  <MeleeArmorPenetration.description>Rata-rata penetrasi armor dari semua serangan jarak dekat.\n\nStatistik ini memperhitungkan senjata yang sedang digunakan.</MeleeArmorPenetration.description>
   <MeleeArmorPenetration.label>penetrasi armor jarak dekat</MeleeArmorPenetration.label>
   <MeleeCooldownFactor.description>Pengali waktu pemulihan makhluk ini setelah melancarkan serangan jarak dekat.</MeleeCooldownFactor.description>
   <MeleeCooldownFactor.label>jeda serangan jarak dekat</MeleeCooldownFactor.label>
-  <MeleeDPS.description>Rata-rata kerusakan per detik dalam pertarungan jarak dekat.\n\nStat ini mengabaikan pertahanan target seperti penghindaran dan armor.</MeleeDPS.description>
+  <MeleeDPS.description>Rata-rata kerusakan per detik dalam pertarungan jarak dekat.\n\nStatistik ini mengabaikan pertahanan sasaran seperti mengelak dan armor.</MeleeDPS.description>
   <MeleeDPS.label>DPS jarak dekat</MeleeDPS.label>
   <MeleeDamageFactor.description>Pengali jumlah kerusakan jarak dekat yang ditimbulkan orang ini.</MeleeDamageFactor.description>
   <MeleeDamageFactor.label>pengali kerusakan jarak dekat</MeleeDamageFactor.label>
-  <MeleeDodgeChance.description>Peluang menghindar dari serangan jarak dekat yang seharusnya mengenai sasaran.\n\nKarakter tidak akan menghindar saat membidik atau menembakkan senjata jarak jauh.</MeleeDodgeChance.description>
+  <MeleeDodgeChance.description>Peluang mengelak dari serangan jarak dekat yang seharusnya mengenai sasaran.\n\nKarakter tidak akan mengelak saat membidik atau menembakkan senjata jarak jauh.</MeleeDodgeChance.description>
   <MeleeDodgeChance.label>peluang mengelak jarak dekat</MeleeDodgeChance.label>
-  <MeleeHitChance.description>Peluang mengenai target dalam pertarungan jarak dekat.\n\nTarget tetap dapat menghindar meski kita akan mengenainya.</MeleeHitChance.description>
+  <MeleeHitChance.description>Peluang mengenai sasaran dalam pertarungan jarak dekat.\n\nSasaran masih dapat mengelak meskipun serangan kita seharusnya mengenai.</MeleeHitChance.description>
   <MeleeHitChance.label>peluang mengenai sasaran jarak dekat</MeleeHitChance.label>
   <MeleeWeapon_AverageArmorPenetration.description>Rata-rata penetrasi armor dalam pertarungan jarak dekat.</MeleeWeapon_AverageArmorPenetration.description>
   <MeleeWeapon_AverageArmorPenetration.label>penetrasi armor jarak dekat</MeleeWeapon_AverageArmorPenetration.label>
@@ -159,7 +159,7 @@
   <MeleeWeapon_CooldownMultiplier.label>jeda serangan jarak dekat</MeleeWeapon_CooldownMultiplier.label>
   <MeleeWeapon_DamageMultiplier.description>Pengali kerusakan yang diterapkan pada pertarungan jarak dekat.</MeleeWeapon_DamageMultiplier.description>
   <MeleeWeapon_DamageMultiplier.label>pengali kerusakan jarak dekat</MeleeWeapon_DamageMultiplier.label>
-  <MentalBreakThreshold.description>Selama suasana hati seseorang berada di bawah tingkat ini, mereka berisiko mengalami kerusakan mental.\n\nTingkat keparahan kerusakan mental akan bergantung pada seberapa jauh mereka berada di bawah ambang batas.</MentalBreakThreshold.description>
+  <MentalBreakThreshold.description>Selama suasana hati seseorang berada di bawah nilai ini, ia berisiko mengalami gangguan mental.\n\nTingkat keparahannya bergantung pada seberapa jauh suasana hati berada di bawah ambang ini.</MentalBreakThreshold.description>
   <MentalBreakThreshold.label>ambang gangguan mental</MentalBreakThreshold.label>
   <MinimumHandlingSkill.description>Makhluk ini tidak dapat dijinakkan, dilatih, atau diperintah oleh siapa pun yang keterampilan hewannya di bawah nilai ini.</MinimumHandlingSkill.description>
   <MinimumHandlingSkill.label>keterampilan menangani hewan minimum</MinimumHandlingSkill.label>
@@ -169,10 +169,10 @@
   <MoveSpeed.description>Kecepatan bergerak dalam sel per detik.</MoveSpeed.description>
   <MoveSpeed.formatString>{0} sel/dtk</MoveSpeed.formatString>
   <MoveSpeed.label>kecepatan gerak</MoveSpeed.label>
-  <NegotiationAbility.description>Seberapa efektif orang ini sebagai negosiator.\n\nHal ini memengaruhi kecepatan merekrut tahanan, dampak terhadap hubungan faksi saat memberikan hadiah, dan hasil perundingan damai.</NegotiationAbility.description>
+  <NegotiationAbility.description>Kemampuan orang ini bernegosiasi.\n\nIni memengaruhi kecepatan perekrutan tahanan, dampak pemberian hadiah terhadap hubungan antarfaksi, dan hasil perundingan damai.</NegotiationAbility.description>
   <NegotiationAbility.label>kemampuan negosiasi</NegotiationAbility.label>
-  <Nutrition.description>Seberapa bernutrisi pangan tersebut.</Nutrition.description>
-  <Nutrition.label>Nutrisi</Nutrition.label>
+  <Nutrition.description>Nilai nutrisi yang diberikan makanan ini.</Nutrition.description>
+  <Nutrition.label>nutrisi</Nutrition.label>
   <PainShockThreshold.description>Tingkat rasa sakit yang membuat makhluk ini tumbang.</PainShockThreshold.description>
   <PainShockThreshold.label>ambang tumbang akibat rasa sakit</PainShockThreshold.label>
   <PawnBeauty.description>Daya tarik fisik orang ini. Ini memengaruhi interaksi sosial.</PawnBeauty.description>
@@ -190,7 +190,7 @@
   <PsychicEntropyRecoveryRateOffset.description>Nilai penyesuaian pada laju pemulihan panas saraf pengguna.</PsychicEntropyRecoveryRateOffset.description>
   <PsychicEntropyRecoveryRateOffset.formatString>{0}/dtk</PsychicEntropyRecoveryRateOffset.formatString>
   <PsychicEntropyRecoveryRateOffset.label>penyesuaian laju pemulihan panas saraf</PsychicEntropyRecoveryRateOffset.label>
-  <PsychicSensitivity.description>Orang yang lebih sensitif lebih menderita akibat efek psikis negatif, dan lebih diuntungkan dari efek positif. Sensitivitas psikis yang lebih tinggi juga meningkatkan batas panas saraf.</PsychicSensitivity.description>
+  <PsychicSensitivity.description>Orang yang lebih sensitif lebih terdampak efek psikis negatif dan memperoleh manfaat lebih besar dari efek positif. Sensitivitas psikis yang lebih tinggi juga meningkatkan batas panas saraf.</PsychicSensitivity.description>
   <PsychicSensitivity.label>sensitivitas psikis</PsychicSensitivity.label>
   <PsychicSensitivityFactor.description>Faktor pengali sensitivitas psikis pengguna.</PsychicSensitivityFactor.description>
   <PsychicSensitivityFactor.label>faktor sensitivitas psikis</PsychicSensitivityFactor.label>
@@ -210,15 +210,15 @@
   <RangedWeapon_WarmupMultiplier.description>Pengali waktu persiapan bidik senjata ini.</RangedWeapon_WarmupMultiplier.description>
   <RangedWeapon_WarmupMultiplier.label>pengali waktu membidik</RangedWeapon_WarmupMultiplier.label>
   <ResearchSpeedFactor.parts.3.customLabel>kamar cleanliness</ResearchSpeedFactor.parts.3.customLabel>
-  <ResearchSpeedFactor.parts.4.customLabel>bonus membaca</ResearchSpeedFactor.parts.4.customLabel>
+  <ResearchSpeedFactor.parts.4.customLabel>Reading bonus</ResearchSpeedFactor.parts.4.customLabel>
   <RestFallRateFactor.description>Pengali laju berkurangnya kebutuhan tidur seseorang.</RestFallRateFactor.description>
   <RestFallRateFactor.label>laju berkurangnya tidur</RestFallRateFactor.label>
   <RestRateMultiplier.description>Pengali kecepatan makhluk ini memulihkan istirahat saat tidur.</RestRateMultiplier.description>
   <RestRateMultiplier.label>pengali laju istirahat</RestRateMultiplier.label>
-  <RoyalFavorValue.description>Jumlah kehormatan yang diperoleh pedagang Anda saat menyerahkan benda ini kepada penagih upeti.</RoyalFavorValue.description>
+  <RoyalFavorValue.description>Jumlah kehormatan yang diperoleh pedagangmu saat menyerahkan benda ini kepada penagih upeti.</RoyalFavorValue.description>
   <RoyalFavorValue.label>nilai kehormatan</RoyalFavorValue.label>
-  <SellPriceFactor.description>Faktor pengandaan di harga-harga barang yang Anda jual.</SellPriceFactor.description>
-  <SellPriceFactor.label>pengandaan harga jual</SellPriceFactor.label>
+  <SellPriceFactor.description>Pengali harga saat kamu menjual benda.</SellPriceFactor.description>
+  <SellPriceFactor.label>pengali harga jual</SellPriceFactor.label>
   <SharpDamageMultiplier.description>Pengali kerusakan dari serangan tajam untuk senjata yang dibuat dari bahan ini.</SharpDamageMultiplier.description>
   <SharpDamageMultiplier.label>kerusakan tajam</SharpDamageMultiplier.label>
   <ShootingAccuracyFactor_Long.description>Pengali akurasi pada jarak 40 sel atau lebih.</ShootingAccuracyFactor_Long.description>
@@ -229,11 +229,11 @@
   <ShootingAccuracyFactor_Short.label>faktor akurasi (dekat)</ShootingAccuracyFactor_Short.label>
   <ShootingAccuracyFactor_Touch.description>Pengali akurasi pada jarak 3 sel atau kurang.</ShootingAccuracyFactor_Touch.description>
   <ShootingAccuracyFactor_Touch.label>faktor akurasi (sangat dekat)</ShootingAccuracyFactor_Touch.label>
-  <ShootingAccuracyPawn.description>Peluang dasar untuk tidak meleset per sel jarak tembakan.\n\nPeluang mengenai sasaran juga dipengaruhi oleh banyak faktor lain.\n\nPenjelasan peluang mengenai sasaran untuk tembakan apa pun dapat dilihat dengan memilih penembak dan mengarahkan kursor mouse ke target.</ShootingAccuracyPawn.description>
+  <ShootingAccuracyPawn.description>Peluang dasar untuk tidak meleset per sel jarak tembak.\n\nPeluang mengenai sasaran juga dipengaruhi banyak faktor lain.\n\nUntuk melihat penjelasan peluang tembak, pilih penembak lalu arahkan kursor ke sasaran.</ShootingAccuracyPawn.description>
   <ShootingAccuracyPawn.label>akurasi menembak</ShootingAccuracyPawn.label>
   <ShootingAccuracyPawn.labelForFullStatList>akurasi menembak (kolonis)</ShootingAccuracyPawn.labelForFullStatList>
-  <ShootingAccuracyTurret.description>Kesempatan dasar untuk tidak meleset per jarak sel. Kesempatan menembak juga dipengaruhi oleh banyak faktor lain. Penjelasan kesempatan jitu untuk sebuah tembakan bisa dilihat dengan cara menyeleksi sebuah penembak dan mengkursor ke sebuah target.</ShootingAccuracyTurret.description>
-  <ShootingAccuracyTurret.label>keakuratan menembak</ShootingAccuracyTurret.label>
+  <ShootingAccuracyTurret.description>Peluang dasar untuk tidak meleset per sel jarak tembak.\n\nPeluang mengenai sasaran juga dipengaruhi banyak faktor lain. Untuk melihat penjelasan peluang tembak, pilih penembak lalu arahkan kursor ke sasaran.</ShootingAccuracyTurret.description>
+  <ShootingAccuracyTurret.label>akurasi menembak</ShootingAccuracyTurret.label>
   <ShootingAccuracyTurret.labelForFullStatList>akurasi menembak (turret)</ShootingAccuracyTurret.labelForFullStatList>
   <SmeltingSpeed.description>Kecepatan orang ini mencium sesuatu.\n\nKarena peleburan adalah pekerjaan bodoh, kecepatan peleburan tidak dipengaruhi oleh keterampilan apa saja.</SmeltingSpeed.description>
   <SmeltingSpeed.label>kecepatan peleburan</SmeltingSpeed.label>
@@ -258,7 +258,7 @@
   <StuffPower_Insulation_Heat.label>Insulasi - Panas</StuffPower_Insulation_Heat.label>
   <StuffPower_Insulation_Heat.labelForFullStatList>Insulasi - Panas (faktor bahan)</StuffPower_Insulation_Heat.labelForFullStatList>
   <SurgerySuccessChanceFactor.parts.0.customLabel>kebersihan kamar</SurgerySuccessChanceFactor.parts.0.customLabel>
-  <TameAnimalChance.description>Peluang dasar orang ini berhasil menjinakkan hewan pada setiap percobaan.\n\nPeluang sebenarnya juga dipengaruhi oleh sifat liar hewan.\nPercobaan menjinakkan yang gagal dapat memicu serangan hewan, terutama pada hewan yang lebih buas.</TameAnimalChance.description>
+  <TameAnimalChance.description>Peluang dasar orang ini berhasil menjinakkan hewan pada setiap percobaan.\n\nPeluang sebenarnya juga dipengaruhi keliaran hewan.\nPercobaan menjinakkan yang gagal dapat memicu serangan hewan, terutama hewan yang ganas.</TameAnimalChance.description>
   <TameAnimalChance.label>peluang menjinakkan hewan</TameAnimalChance.label>
   <ToxicEnvironmentResistance.description>Ketahanan makhluk ini terhadap racun lingkungan. Ini melindunginya dari hujan beracun dan paparan bau busuk, tetapi tidak dari serangan langsung dengan bisa atau racun suntik.</ToxicEnvironmentResistance.description>
   <ToxicEnvironmentResistance.label>ketahanan terhadap racun lingkungan</ToxicEnvironmentResistance.label>
@@ -266,65 +266,65 @@
   <ToxicResistance.label>ketahanan racun</ToxicResistance.label>
   <TradePriceImprovement.description>Saat orang ini menjadi negosiator dagang, harga beli dan jual meningkat sebesar persentase ini.</TradePriceImprovement.description>
   <TradePriceImprovement.label>peningkatan harga dagang</TradePriceImprovement.label>
-  <TrainAnimalChance.description>Peluang dasar orang ini membuat kemajuan dalam melatih hewan pada percobaan tertentu.\n\nPeluang sebenarnya untuk percobaan tertentu juga akan bergantung pada sifat liar hewan, apakah hewan memiliki ikatan dengan pelatihnya, dan sebagainya.</TrainAnimalChance.description>
+  <TrainAnimalChance.description>Peluang dasar orang ini membuat kemajuan dalam melatih hewan pada setiap percobaan.\n\nPeluang sebenarnya juga bergantung pada keliaran hewan, apakah hewan itu terikat dengan pelatih, dan faktor lainnya.</TrainAnimalChance.description>
   <TrainAnimalChance.label>peluang melatih hewan</TrainAnimalChance.label>
   <Wildness.description>Makhluk yang lebih liar secara alami lebih sulit dijinakkan, dilatih, dan ditangani.</Wildness.description>
   <Wildness.label>tingkat keliaran</Wildness.label>
   <WorkSpeedGlobal.description>Pengali kecepatan karakter dalam melakukan semua jenis pekerjaan.</WorkSpeedGlobal.description>
   <WorkSpeedGlobal.label>kecepatan kerja global</WorkSpeedGlobal.label>
-  <WorkSpeedGlobal.parts.2.label>Tambahan dari mechanitor</WorkSpeedGlobal.parts.2.label>
-  <WorkToBuild.description>Jumlah dasar pekerjaan yang dibutuhkan untuk membangun struktur, setelah semua bahan terkumpul.\n\nPekerjaan yang dibutuhkan untuk membongkar struktur juga didasarkan pada ini.</WorkToBuild.description>
+  <WorkSpeedGlobal.parts.1.label>Tambahan dari mechanitor</WorkSpeedGlobal.parts.1.label>
+  <WorkToBuild.description>Dasar jumlah kerja yang diperlukan untuk membangun sebuah struktur, setelah semua bahan dikumpulkan. \n\nKerja yang diperlukan untuk mendekonstruksi struktur juga didasarkan pada ini.</WorkToBuild.description>
   <WorkToBuild.label>kerja untuk membangun</WorkToBuild.label>
-  <WorkToMake.description>jumlah kerja yang harus dilakukan untuk membuat sebuah barang, ketika semua materi dikumpulkan.</WorkToMake.description>
-  <WorkToMake.label>jumlah kerja untuk dibuat</WorkToMake.label>
+  <WorkToMake.description>Jumlah pekerjaan dasar untuk membuat benda setelah semua bahan terkumpul.</WorkToMake.description>
+  <WorkToMake.label>waktu pembuatan</WorkToMake.label>
   <GeneralLaborSpeed.description>Kecepatan seseorang melakukan pekerjaan umum seperti membuat blok batu, membuat bahan bakar kimia di kilang, membakar barang, menjahit pakaian, membuat karya seni, menempa armor dan senjata, atau melebur terak. Stat ini berlaku baik untuk aktivitas yang tidak membutuhkan keahlian maupun aktivitas yang keahliannya memengaruhi kualitas produk, bukan kecepatan produksi.</GeneralLaborSpeed.description>
   <GeneralLaborSpeed.label>kecepatan pekerjaan umum</GeneralLaborSpeed.label>
   <DrugSynthesisSpeed.description>Seberapa cepat karakter ini menyintesis obat kimia kompleks.</DrugSynthesisSpeed.description>
   <DrugSynthesisSpeed.label>kecepatan sintesis obat</DrugSynthesisSpeed.label>
   <CookSpeed.description>Kecepatan seseorang memasak hidangan.</CookSpeed.description>
   <CookSpeed.label>kecepatan memasak</CookSpeed.label>
-  <FoodPoisonChance.description>Probabilitas karakter ini secara tidak sengaja meracuni hidangan yang dimasaknya.\n\nSiapa pun yang memakan hidangan yang menyebabkan keracunan makanan akan sementara melemah disertai rasa sakit, kelemahan, dan muntah.</FoodPoisonChance.description>
+  <FoodPoisonChance.description>Probabilitas karakter ini tidak sengaja meracuni hidangan yang mereka masak.\n\nSiapa yang makan hidangan beracun akan sementara lemah, rasa sakit, dan muntah.</FoodPoisonChance.description>
   <FoodPoisonChance.label>peluang racun makanan</FoodPoisonChance.label>
   <DrugCookingSpeed.description>Kecepatan seseorang membuat bir dan teh, atau membuat produk obat sederhana seperti rokok daun asap.</DrugCookingSpeed.description>
   <DrugCookingSpeed.label>kecepatan memasak obat</DrugCookingSpeed.label>
   <ButcheryFleshSpeed.description>Kecepatan seseorang menyembelih makhluk berdaging.</ButcheryFleshSpeed.description>
   <ButcheryFleshSpeed.label>kecepatan penyembelihan</ButcheryFleshSpeed.label>
-  <ButcheryMechanoidSpeed.description>Kecepatan orang ini dapat menghancurkan mekanoid untuk mendapatkan sumber daya.</ButcheryMechanoidSpeed.description>
-  <ButcheryMechanoidSpeed.label>mechanoid disassembly speed</ButcheryMechanoidSpeed.label>
-  <ButcheryFleshEfficiency.description>Jumlah daging yang dihasilkan saat menyembelih makhluk berdaging.\n\nJumlah sebenarnya juga berkaitan dengan ukuran makhluk tersebut.</ButcheryFleshEfficiency.description>
+  <ButcheryMechanoidSpeed.description>Kecepatan seseorang menghancurkan mekanoid untuk sumber daya.</ButcheryMechanoidSpeed.description>
+  <ButcheryMechanoidSpeed.label>kecepatan menghancurkan mekanoid</ButcheryMechanoidSpeed.label>
+  <ButcheryFleshEfficiency.description>Jumlah daging yang dihasilkan saat menyembelih makhluk berdaging.\n\nJumlah aktual juga terkait dengan ukuran makhluk.</ButcheryFleshEfficiency.description>
   <ButcheryFleshEfficiency.label>efisiensi penyembelihan</ButcheryFleshEfficiency.label>
-  <ButcheryMechanoidEfficiency.description>Jumlah bahan yang dihasilkan ketika orang ini menghancurkan mekanoid yang mati untuk mendapatkan sumber daya.\n\nJumlah sebenarnya juga berkaitan dengan ukuran mekanoid tersebut.</ButcheryMechanoidEfficiency.description>
-  <ButcheryMechanoidEfficiency.label>mechanoid disassembly efficiency</ButcheryMechanoidEfficiency.label>
-  <StuffEffectMultiplierInsulation_Cold.label>Isolasi - Dingin - Efek pengandaan materi</StuffEffectMultiplierInsulation_Cold.label>
-  <StuffEffectMultiplierInsulation_Heat.label>Isolasi - Panas - Efek pengandaan materi</StuffEffectMultiplierInsulation_Heat.label>
+  <ButcheryMechanoidEfficiency.description>Jumlah bahan yang dihasilkan saat seseorang menghancurkan mekanoid mati untuk sumber daya.\n\nJumlah aktual juga terkait dengan ukuran mekanoid.</ButcheryMechanoidEfficiency.description>
+  <ButcheryMechanoidEfficiency.label>efisiensi menghancurkan mekanoid</ButcheryMechanoidEfficiency.label>
+  <StuffEffectMultiplierInsulation_Cold.label>Pengali efek insulasi - Dingin - Material</StuffEffectMultiplierInsulation_Cold.label>
+  <StuffEffectMultiplierInsulation_Heat.label>Pengali efek insulasi - Panas - Material</StuffEffectMultiplierInsulation_Heat.label>
   <ArmorRating_Sharp.label>Armor - Tajam</ArmorRating_Sharp.label>
-  <ArmorRating_Blunt.description>Perlindungan yang diberikan terhadap kerusakan tumpul seperti pukulan, hantaman gada, dan jatuhan batu.\n\nSaat menerima kerusakan, nilai armor ini pertama-tama dikurangi oleh nilai penetrasi armor serangan.\n\nNilai armor yang tersisa kemudian dibandingkan dengan angka acak dari 0 sampai 100.\n\n    - Jika angka acak kurang dari setengah nilai armor, kerusakan terpental tanpa bahaya.\n    - Jika angka acak lebih dari setengah nilai armor, tetapi tidak lebih tinggi dari nilai armor, kerusakan berkurang setengahnya dan berubah menjadi kerusakan tumpul.\n    - Jika angka acak lebih besar dari nilai armor, armor tidak berpengaruh.\n\nMisalnya, pada nilai armor 90% melawan serangan dengan penetrasi armor 10%, ada peluang 40% serangan terpental tanpa bahaya, dan peluang 40% kerusakan berkurang.\n\nSetiap lapisan armor diterapkan secara terpisah, dari luar ke dalam.</ArmorRating_Blunt.description>
+  <ArmorRating_Blunt.description>Perlindungan yang diberikan terhadap kerusakan tumpul seperti pukulan tangan, benturan gada, dan runtuhan batu.\n\nSaat menerima kerusakan, nilai armor ini pertama-tama dikurangi oleh nilai penetrasi armor serangan.\n\nSisa nilai armor kemudian dibandingkan dengan angka acak dari 0 hingga 100.\n\n    - Jika angka acak di bawah setengah nilai armor, kerusakan dipantulkan tanpa efek.\n    - Jika angka acak di atas setengah nilai armor tetapi tidak lebih tinggi dari nilai armor, kerusakan dikurangi setengahnya dan diubah menjadi tumpul.\n    - Jika angka acak lebih besar dari nilai armor, armor tidak berpengaruh.\n\nSebagai contoh, pada nilai armor 90% terhadap serangan dengan penetrasi armor 10%, ada peluang 40% untuk memantulkan serangan tanpa efek, dan peluang 40% untuk mengurangi kerusakan.\n\nSetiap lapisan armor diterapkan secara terpisah, dari luar ke dalam.</ArmorRating_Blunt.description>
   <ArmorRating_Blunt.label>Armor - Tumpul</ArmorRating_Blunt.label>
   <ArmorRating_Blunt.labelForFullStatList>Pelindung - Tumpul (stat pelindung)</ArmorRating_Blunt.labelForFullStatList>
-  <ArmorRating_Heat.description>Perlindungan yang diberikan terhadap kerusakan terkait suhu seperti luka bakar.\n\nSaat menerima kerusakan, nilai armor ini pertama-tama dikurangi oleh nilai penetrasi armor serangan.\n\nNilai armor yang tersisa kemudian dibandingkan dengan angka acak dari 0 sampai 100.\n\n    - Jika angka acak kurang dari setengah nilai armor, kerusakan terpental tanpa bahaya.\n    - Jika angka acak lebih dari setengah nilai armor, tetapi tidak lebih tinggi dari nilai armor, kerusakan berkurang setengahnya dan berubah menjadi kerusakan tumpul.\n    - Jika angka acak lebih besar dari nilai armor, armor tidak berpengaruh.\n\nMisalnya, pada nilai armor 90% melawan serangan dengan penetrasi armor 10%, ada peluang 40% serangan terpental tanpa bahaya, dan peluang 40% kerusakan berkurang.\n\nSetiap lapisan armor diterapkan secara terpisah, dari luar ke dalam.</ArmorRating_Heat.description>
+  <ArmorRating_Heat.description>Perlindungan yang diberikan terhadap kerusakan terkait suhu seperti luka bakar.\n\nSaat menerima kerusakan, nilai armor ini pertama-tama dikurangi oleh nilai penetrasi armor serangan.\n\nSisa nilai armor kemudian dibandingkan dengan angka acak dari 0 hingga 100.\n\n    - Jika angka acak di bawah setengah nilai armor, kerusakan dipantulkan tanpa efek.\n    - Jika angka acak di atas setengah nilai armor tetapi tidak lebih tinggi dari nilai armor, kerusakan dikurangi setengahnya dan diubah menjadi tumpul.\n    - Jika angka acak lebih besar dari nilai armor, armor tidak berpengaruh.\n\nSebagai contoh, pada nilai armor 90% terhadap serangan dengan penetrasi armor 10%, ada peluang 40% untuk memantulkan serangan tanpa efek, dan peluang 40% untuk mengurangi kerusakan.\n\nSetiap lapisan armor diterapkan secara terpisah, dari luar ke dalam.</ArmorRating_Heat.description>
   <ArmorRating_Heat.label>Armor - Panas</ArmorRating_Heat.label>
   <ArmorRating_Heat.labelForFullStatList>Pelindung - Panas (stat pelindung)</ArmorRating_Heat.labelForFullStatList>
-  <Insulation_Cold.description>How much this apparel improves a wearer's minimum comfortable temperature. Greater values allow surviving in colder temperatures.</Insulation_Cold.description>
+  <Insulation_Cold.description>Seberapa banyak pakaian ini meningkatkan suhu minimum nyaman pemakainya.\n\nNilai lebih besar memungkinkan s</Insulation_Cold.description>
   <Insulation_Cold.label>Insulasi - Dingin</Insulation_Cold.label>
   <Insulation_Cold.labelForFullStatList>Insulasi - Dingin (stat insulasi)</Insulation_Cold.labelForFullStatList>
-  <Insulation_Heat.description>How much this apparel improves a wearer's maximum comfortable temperature. Greater values allow surviving in warmer temperatures.</Insulation_Heat.description>
+  <Insulation_Heat.description>Seberapa banyak pakaian ini meningkatkan suhu maksimum nyaman pemakainya.\n\nNilai lebih besar memungkinkan s</Insulation_Heat.description>
   <Insulation_Heat.label>Insulasi - Panas</Insulation_Heat.label>
   <Insulation_Heat.labelForFullStatList>Insulasi - Panas (stat insulasi)</Insulation_Heat.labelForFullStatList>
-  <EnergyShieldEnergyMax.description>Energi maksimum yang dapat dimiliki sabuk perisai. Semakin banyak energi semakin banyak damage terserap.</EnergyShieldEnergyMax.description>
-  <EnergyShieldEnergyMax.label>Energi max perisai</EnergyShieldEnergyMax.label>
+  <EnergyShieldEnergyMax.description>Energi maksimum yang dapat dimiliki perisai pada satu waktu.\n\nEnergi lebih banyak menyerap lebih banyak kerusakan.</EnergyShieldEnergyMax.description>
+  <EnergyShieldEnergyMax.label>energi maksimal perisai</EnergyShieldEnergyMax.label>
   <EnergyShieldRechargeRate.description>Laju di mana perisai mendapatkan energi selama tidak rusak.</EnergyShieldRechargeRate.description>
   <EnergyShieldRechargeRate.label>laju pengisian ulang perisai</EnergyShieldRechargeRate.label>
   <PackRadius.description>Area yang terpengaruh ketika paket ini meledak.</PackRadius.description>
   <PackRadius.formatString>{0} cm</PackRadius.formatString>
   <PackRadius.label>radius efek</PackRadius.label>
-  <EquipDelay.description>Waktu yang dibutuhkan untuk memakai dan melepas barang ini.</EquipDelay.description>
+  <EquipDelay.description>Waktu yang dibutuhkan untuk mengenakan dan melepas item ini.</EquipDelay.description>
   <EquipDelay.formatString>{0} detik</EquipDelay.formatString>
   <EquipDelay.label>penundaan pakaian</EquipDelay.label>
-  <DoorOpenSpeed.description>Kecepatan terbukanya pintu saat tidak dialiri daya.\n\nPintu yang lambat akan memperlambat semua orang yang menggunakannya.</DoorOpenSpeed.description>
+  <DoorOpenSpeed.description>Kecepatan pintu terbuka saat tidak diberi daya.\n\nPintu lambat akan melambat semua orang yang menggunakannya.</DoorOpenSpeed.description>
   <DoorOpenSpeed.label>kecepatan pembukaan pintu</DoorOpenSpeed.label>
   <BedRestEffectiveness.description>Seberapa cepat orang yang tidur di tempat tidur ini mendapat istirahat.</BedRestEffectiveness.description>
   <BedRestEffectiveness.label>efektivitas istirahat</BedRestEffectiveness.label>
-  <TrapMeleeDamage.description>Besar kerusakan rata-rata yang diberikan jebakan ini per serangan. Setiap jebakan dapat mengenai sasaran berkali-kali.\n\nKerusakan sebenarnya pada setiap kejadian akan bervariasi secara acak.</TrapMeleeDamage.description>
+  <TrapMeleeDamage.description>Berapa banyak kerusakan yang dilakukan perangkap ini secara rata-rata per pukulan. Setiap perangkap memukul banyak kali.\n\nKerusakan aktualnya</TrapMeleeDamage.description>
   <TrapMeleeDamage.label>kerusakan perangkap tempur</TrapMeleeDamage.label>
   <TrapSpringChance.description>Kemungkinan perangkap akan terbuka ketika makhluk yang tidak menyadari melewatinya.</TrapSpringChance.description>
   <TrapSpringChance.label>kemungkinan perangkap terbuka</TrapSpringChance.label>
@@ -342,7 +342,7 @@
   <WorkTableEfficiencyFactor.label>faktor efisiensi kerja</WorkTableEfficiencyFactor.label>
   <JoyGainFactor.description>Seberapa efektif barang ini menghibur orang dan memenuhi kebutuhan rekreasi.</JoyGainFactor.description>
   <JoyGainFactor.label>daya rekreasi</JoyGainFactor.label>
-  <SurgerySuccessChanceFactor.description>Pengali peluang operasi berhasil ketika dilakukan di sini.\n\nPeluang keberhasilan operasi juga dipengaruhi oleh banyak faktor lain, termasuk kemampuan ahli bedah dan obat yang digunakan.</SurgerySuccessChanceFactor.description>
+  <SurgerySuccessChanceFactor.description>Pengali peluang keberhasilan operasi saat dilakukan di sini.\n\nPeluang keberhasilan operasi juga dipengaruhi banyak faktor lain, termasuk kemampuan dokter bedah dan obat yang digunakan.</SurgerySuccessChanceFactor.description>
   <SurgerySuccessChanceFactor.label>faktor peluang keberhasilan operasi</SurgerySuccessChanceFactor.label>
   <RoomReadingBonus.description>Memberikan bonus pada kecepatan penelitian, XP yang didapat dari membaca, dan rekreasi yang didapat dari membaca di ruangan yang sama dengan lemari buku. Bonus ini meningkat dengan menempatkan lebih banyak buku berkualitas tinggi di lemari buku.</RoomReadingBonus.description>
   <RoomReadingBonus.label>bonus membaca</RoomReadingBonus.label>
@@ -350,11 +350,11 @@
   <AnimalGatherSpeed.label>kecepatan mengumpulkan dari hewan</AnimalGatherSpeed.label>
   <AnimalGatherSpeed.description>Kecepatan orang ini memerah, mencukur, dan mengumpulkan sumber daya dari hewan.</AnimalGatherSpeed.description>
   <AnimalGatherYield.label>hasil pengumpulan dari hewan</AnimalGatherYield.label>
-  <AnimalGatherYield.description>Persentase hasil yang diperoleh seseorang ketika mencukur, memerah susu, atau mengumpulkan sumber daya dari hewan yang masih hidup dengan cara lain.\n\nPersentase yang lebih tinggi mengurangi kemungkinan produk terbuang.</AnimalGatherYield.description>
+  <AnimalGatherYield.description>Persentase hasil yang diterima seseorang saat mencukur, memerah, atau mengumpulkan sumber daya dari hewan hidup.\n\nPersentase lebih tinggi mengurangi peluang membuang produk.</AnimalGatherYield.description>
   <CleaningSpeed.label>pengali kecepatan membersihkan</CleaningSpeed.label>
   <CleaningSpeed.description>Pengali seberapa cepat orang ini membersihkan kotoran dari tanah.</CleaningSpeed.description>
   <ConstructSuccessChance.label>peluang keberhasilan konstruksi</ConstructSuccessChance.label>
-  <ConstructSuccessChance.description>Peluang orang ini berhasil membangun sesuatu.\nKegagalan berarti membuang waktu dan sumber daya.</ConstructSuccessChance.description>
+  <ConstructSuccessChance.description>Peluang orang ini berhasil membangun sesuatu.\nGagal berarti membuang waktu dan sumber daya.</ConstructSuccessChance.description>
   <ConstructionSpeed.label>kecepatan konstruksi</ConstructionSpeed.label>
   <ConstructionSpeed.description>Kecepatan orang ini membangun dan memperbaiki bangunan.</ConstructionSpeed.description>
   <DeepDrillingSpeed.label>kecepatan pengeboran dalam</DeepDrillingSpeed.label>
@@ -362,19 +362,19 @@
   <DrugHarvestYield.label>hasil panen tanaman obat</DrugHarvestYield.label>
   <DrugHarvestYield.description>Hasil yang diperoleh orang ini saat memanen tanaman obat.\n\nHasil rendah memberi peluang orang ini tanpa sengaja membuang panen. Hasil tinggi meningkatkan hasil dari setiap tanaman.</DrugHarvestYield.description>
   <FixBrokenDownBuildingSuccessChance.label>peluang keberhasilan perbaikan</FixBrokenDownBuildingSuccessChance.label>
-  <FixBrokenDownBuildingSuccessChance.description>Peluang orang ini berhasil memperbaiki bangunan yang rusak menggunakan sebuah komponen.\n\nKegagalan berarti membuang waktu dan sumber daya.\nPerlu diperhatikan bahwa hal ini hanya berlaku untuk memperbaiki kerusakan mesin, yang berbeda dari memperbaiki kerusakan fisik.</FixBrokenDownBuildingSuccessChance.description>
+  <FixBrokenDownBuildingSuccessChance.description>Peluang orang ini berhasil memperbaiki bangunan rusak menggunakan komponen.\n\nGagal berarti membuang waktu dan sumber daya.\nPerhatikan bahwa ini hanya berlaku untuk memperbaiki kerusakan, yang berbeda dari memperbaiki kerusakan akibat pertempuran.</FixBrokenDownBuildingSuccessChance.description>
   <HackingSpeed.label>kecepatan meretas</HackingSpeed.label>
   <HackingSpeed.description>Seberapa cepat orang ini dapat meretas terminal komputer.</HackingSpeed.description>
   <HackingStealth.label>kerahasiaan meretas</HackingStealth.label>
   <HackingStealth.description>Seberapa banyak kemajuan peretasan yang dapat dicapai rata-rata sebelum orang ini sementara terkunci dari sistem komputer. Hanya sistem tertentu yang mampu mendeteksi peretasan.</HackingStealth.description>
   <HuntingStealth.label>kerahasiaan berburu</HuntingStealth.label>
-  <HuntingStealth.description>Statistik ini mengurangi peluang hewan yang diburu menyerang pemburu.\n\nSkor 0% berarti tidak ada pengurangan.\nSkor 100% berarti hewan tidak pernah menyerang.</HuntingStealth.description>
+  <HuntingStealth.description>Stat ini mengurangi peluang hewan buruan menyerang pemburu.\n\nSkor 0% berarti tidak ada pengurangan.\nSkor 100% berarti hewan tidak pernah menyerang.</HuntingStealth.description>
   <MiningSpeed.label>kecepatan menambang</MiningSpeed.label>
-  <MiningSpeed.description>Kecepatan seseorang saat menggali dinding.</MiningSpeed.description>
+  <MiningSpeed.description>Kecepatan orang ini menambang dinding.</MiningSpeed.description>
   <MiningYield.label>hasil penambangan</MiningYield.label>
-  <MiningYield.description>Persentase sumber daya yang ditambang yang akan dihasilkan oleh penambang.\n\nHal ini berlaku untuk penambangan dinding maupun penambangan dengan bor dalam.\nHal ini tidak memengaruhi laju produksi bongkahan batu dari bor dalam.</MiningYield.description>
+  <MiningYield.description>Persentase sumber daya yang ditambang yang akan dihasilkan penambang.\n\nIni berlaku untuk penambangan dinding dan pengeboran dalam.\nIni tidak memengaruhi laju produksi bongkahan batu dari bor dalam.</MiningYield.description>
   <PlantHarvestYield.label>hasil panen tanaman</PlantHarvestYield.label>
-  <PlantHarvestYield.description>Hasil yang diperoleh orang ini saat memanen tanaman.\n\nHasil yang rendah memberi peluang orang ini secara tidak sengaja membuang hasil panen.</PlantHarvestYield.description>
+  <PlantHarvestYield.description>Hasil yang diperoleh orang ini saat memanen tanaman.\n\nHasil rendah memberi peluang orang ini tanpa sengaja membuang panen.</PlantHarvestYield.description>
   <PlantWorkSpeed.label>kecepatan kerja tanaman</PlantWorkSpeed.label>
   <PlantWorkSpeed.description>Kecepatan orang ini menabur dan memanen tanaman.</PlantWorkSpeed.description>
   <ReadingSpeed.label>kecepatan membaca</ReadingSpeed.label>

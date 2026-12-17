@@ -1,21 +1,21 @@
 # 📊 Progress Penerjemahan DefInjected
 
-**Selesai:** 1100 / 1100 file
+**Selesai:** 1101 / 1101 file
 **Progres:** 100.00%
 
 _(Dihitung dengan dibandingkan ke sumber EN 1.7.)_
 
 **Keyed vs EN:** hilang 0, asing 0 (8211 key EN)
-**Key DefInjected tak terindeks EN statis:** 4958 (umumnya field warisan ParentName; pemeriksaan otoritatif: TranslationReport dalam game)
+**Key DefInjected tak terindeks EN statis:** 4856 (umumnya field warisan ParentName; pemeriksaan otoritatif: TranslationReport dalam game)
 
 ## Ringkasan per DLC
 
 | DLC | File selesai | Total file | % | Key EN | Key hilang | Key asing | Tak terindeks |
 |---|---|---|---|---|---|---|---|
-| Core | 153 | 153 | 100.00% | 4895 | 0 | 0 | 709 |
-| Royalty | 134 | 134 | 100.00% | 307 | 0 | 0 | 384 |
-| Ideology | 276 | 276 | 100.00% | 916 | 0 | 0 | 1398 |
-| Biotech | 192 | 192 | 100.00% | 975 | 0 | 0 | 693 |
+| Core | 154 | 154 | 100.00% | 4895 | 0 | 0 | 630 |
+| Royalty | 134 | 134 | 100.00% | 307 | 0 | 0 | 381 |
+| Ideology | 276 | 276 | 100.00% | 916 | 0 | 0 | 1377 |
+| Biotech | 192 | 192 | 100.00% | 975 | 0 | 0 | 694 |
 | Anomaly | 163 | 163 | 100.00% | 769 | 0 | 0 | 878 |
 | Odyssey | 182 | 182 | 100.00% | 360 | 0 | 0 | 896 |
 
@@ -435,6 +435,7 @@ _(Dihitung dengan dibandingkan ke sumber EN 1.7.)_
 - [x] Core/DefInjected/PawnKindDef/PawnKindDef.xml
 - [x] Core/DefInjected/PawnRelationDef/PawnRelationDef.xml
 - [x] Core/DefInjected/PawnRenderTreeDef/PawnRenderTreeDef.xml
+- [x] Core/DefInjected/PawnRenderTreeDef/PawnRenderTreeDef_Ideology.xml
 - [x] Core/DefInjected/PawnsArrivalModeDef/PawnsArrivalModeDef.xml
 - [x] Core/DefInjected/PlanetLayerDef/PlanetLayerDef.xml
 - [x] Core/DefInjected/PlanetLayerSettingsDef/PlanetLayerSettingsDef.xml

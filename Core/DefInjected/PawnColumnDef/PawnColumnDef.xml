@@ -5,20 +5,12 @@
   <AllowedAreaWide.label>area yang diizinkan</AllowedAreaWide.label>
   <Bond.headerTip>Ikatan</Bond.headerTip>
   <Carry.label>muatan</Carry.label>
-  <CopyPasteTimetable.label>salin-tempel jadwal</CopyPasteTimetable.label>
-  <CopyPasteWorkPriorities.label>salin-tempel prioritas kerja</CopyPasteWorkPriorities.label>
   <DrugPolicy.label>kebijakan obat</DrugPolicy.label>
-  <Faction.label>faksi</Faction.label>
   <FollowDrafted.headerTip>Ikuti pemilik saat pemilik bersiap tempur.</FollowDrafted.headerTip>
   <FollowFieldwork.headerTip>Ikuti pemilik saat melakukan pekerjaan lapangan (berburu atau menjinakkan hewan).</FollowFieldwork.headerTip>
   <FoodRestriction.label>kebijakan makanan</FoodRestriction.label>
-  <Gap.label>celah</Gap.label>
-  <GapSmall.label>celah kecil</GapSmall.label>
-  <GapTiny.label>celah sangat kecil</GapTiny.label>
-  <GapWide.label>celah lebar</GapWide.label>
-  <Gender.label>gender</Gender.label>
   <HostilityResponse.headerTip>Respons terhadap permusuhan</HostilityResponse.headerTip>
-  <Hunt.headerTip>Tandai hewan untuk diburu oleh para pemburu Anda.\n\nHanya pemburu dengan senjata jarak jauh yang sesuai yang akan berburu.</Hunt.headerTip>
+  <Hunt.headerTip>Tandai hewan untuk diburu oleh pemburumu.\n\nHanya pemburu dengan senjata jarak jauh yang sesuai yang akan berburu.</Hunt.headerTip>
   <Info.headerTip>Info</Info.headerTip>
   <Label.headerTip>Nama</Label.headerTip>
   <Label.label>nama</Label.label>
@@ -31,15 +23,10 @@
   <ManhunterOnTameFailChance.headerTip>Peluang makhluk ini menyerang saat penjinak mencoba menjinakkannya tetapi gagal.</ManhunterOnTameFailChance.headerTip>
   <Master.label>pemilik</Master.label>
   <MedicalCare.headerTip>Perawatan medis</MedicalCare.headerTip>
-  <MentalState.label>keadaan mental</MentalState.label>
   <Outfit.label>kebijakan pakaian</Outfit.label>
-  <Predator.label>predator</Predator.label>
-  <Pregnant.label>hamil</Pregnant.label>
   <Reading.label>kebijakan membaca</Reading.label>
   <ReleaseAnimalToWild.headerTip>Lepaskan ke alam liar</ReleaseAnimalToWild.headerTip>
-  <RemainingSpace.label>ruang tersisa</RemainingSpace.label>
   <Slaughter.headerTip>Sembelih</Slaughter.headerTip>
   <Sterile.headerTip>Sterilkan</Sterile.headerTip>
   <Tame.headerTip>Jinakkan hewan liar.</Tame.headerTip>
-  <Timetable.label>jadwal</Timetable.label>
 </LanguageData>

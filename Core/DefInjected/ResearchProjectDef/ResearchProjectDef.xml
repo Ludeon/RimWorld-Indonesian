@@ -1,26 +1,26 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <Electricity.description>Manfaatkan kuasa listrik untuk ratusan tugas berbeda.</Electricity.description>
-  <Electricity.discoveredLetterText>Koloni Anda telah memanfaatkan kuasa yang oleh pihak luar disebut "listrik". Ia memiliki potensi untuk mengubah setiap aspek cara hidup masyarakat Anda.\n\nSekarang Anda telah membuka tab kuasa di menu Arsitek yang dapat digunakan untuk membuat generator listrik, saluran kuasa, dan mekanisme lain untuk mengendalikan kekuatan baru ini. Tab kuasa juga menampilkan jaringan listrik yang menghubungkan generator dan peralatan listrik.</Electricity.discoveredLetterText>
+  <Electricity.discoveredLetterText>Koloni kamu telah memanfaatkan kuasa yang oleh pihak luar disebut "listrik". Ia memiliki potensi untuk mengubah setiap aspek cara hidup masyarakat kamu.\n\nSekarang kamu telah membuka tab kuasa di menu Arsitek yang dapat digunakan untuk membuat generator listrik, saluran kuasa, dan mekanisme lain untuk mengendalikan kekuatan baru ini. Tab kuasa juga menampilkan jaringan listrik yang menghubungkan generator dan peralatan listrik.</Electricity.discoveredLetterText>
   <Electricity.discoveredLetterTitle>Tentang: Listrik</Electricity.discoveredLetterTitle>
   <Electricity.label>listrik</Electricity.label>
-  <Fabrication.discoveredLetterText>Anda sekarang memiliki teknologi untuk membangun bangku fabrikasi - tetapi hal ini juga memerlukan beberapa komponen canggih untuk memulai. Anda dapat mengumpulkan komponen tingkat lanjut dengan beberapa cara:\n\n -semua permukiman pendatang menjual komponen tingkat lanjut. Kirim karavan untuk membeli beberapa.\n -beberapa pedagang yang berkunjung menjual komponen canggih. Undang atau tunggu mereka.\n -beberapa misi dihargai dengan komponen lanjutan.</Fabrication.discoveredLetterText>
+  <Fabrication.discoveredLetterText>kamu sekarang memiliki teknologi untuk membangun bangku fabrikasi - tetapi hal ini juga memerlukan beberapa komponen canggih untuk memulai. kamu dapat mengumpulkan komponen tingkat lanjut dengan beberapa cara:\n\n -semua permukiman pendatang menjual komponen tingkat lanjut. Kirim karavan untuk membeli beberapa.\n -beberapa pedagang yang berkunjung menjual komponen canggih. Undang atau tunggu mereka.\n -beberapa misi dihargai dengan komponen lanjutan.</Fabrication.discoveredLetterText>
   <Fabrication.discoveredLetterTitle>Tentang: Mendapatkan komponen tingkat lanjut</Fabrication.discoveredLetterTitle>
-  <MicroelectronicsBasics.description>Bekerja dengan mikroelektronika kompleks. Ini membuka bangku penelitian teknologi tinggi dan konsol komunikasi.</MicroelectronicsBasics.description>
+  <MicroelectronicsBasics.description>Bekerja dengan mikroelektronika kompleks. Ini membuka meja penelitian teknologi tinggi dan konsol komunikasi.</MicroelectronicsBasics.description>
   <MicroelectronicsBasics.label>mikroelektronika</MicroelectronicsBasics.label>
   <MultiAnalyzer.description>Membangun multi-analisis yang meningkatkan kecepatan penelitian dan memungkinkan proyek penelitian tingkat lebih tinggi.</MultiAnalyzer.description>
   <MultiAnalyzer.label>multi-analisistor</MultiAnalyzer.label>
   <PsychoidBrewing.description>Siapkan daun psikoid menjadi teh yang sedikit menimbulkan euforia dan membuat ketagihan di api unggun atau kompor memasak.</PsychoidBrewing.description>
   <PsychoidBrewing.label>seduhan psikoid</PsychoidBrewing.label>
   <ShipBasics.description>Bangun struktur dan komponen pendukung kapal antarbintang. Ini langkah pertama untuk membuat kapal yang dapat meninggalkan sistem bintang ini.</ShipBasics.description>
-  <ShipBasics.discoveredLetterText>Meninggalkan planet ini berarti akhirnya bebas, dan mungkin bisa pulang.\n\nNamun, itu juga sangat berbahaya.\n\nKategori Kapal baru tersedia di menu Arsitek. Di sana Anda dapat membangun bagian kapal setelah meneliti teknologi yang sesuai. Kapal memerlukan beberapa bagian berbeda agar dapat diluncurkan, termasuk reaktor kapal.\n\nReaktor kapal memerlukan 15 hari untuk mengisi daya, dan banyak jiwa putus asa ingin meninggalkan planet ini. Setelah proses itu dimulai, reaktor kapal akan memancarkan tanda energi yang dapat dideteksi dari jarak ribuan kilometer. Para penyerbu akan berbondong-bondong menyerang Anda dalam gelombang dengan intensitas yang belum pernah Anda lihat. Mekanoid juga diketahui tertarik pada tanda energi seperti itu.\n\nSemua itu belum dimulai sampai Anda mengaktifkan reaktor kapal, tetapi setelah aktif serangannya akan ganas. Anda perlu menimbun sumber daya, senjata, dan pertahanan untuk menghadapi gempuran itu jika ingin melarikan diri hidup-hidup.</ShipBasics.discoveredLetterText>
+  <ShipBasics.discoveredLetterText>Meninggalkan planet ini berarti akhirnya bebas, dan mungkin bisa pulang.\n\nNamun, itu juga sangat berbahaya.\n\nKategori Kapal baru tersedia di menu Arsitek. Di sana kamu dapat membangun bagian kapal setelah meneliti teknologi yang sesuai. Kapal memerlukan beberapa bagian berbeda agar dapat diluncurkan, termasuk reaktor kapal.\n\nReaktor kapal memerlukan 15 hari untuk mengisi daya, dan banyak jiwa putus asa ingin meninggalkan planet ini. Setelah proses itu dimulai, reaktor kapal akan memancarkan tanda energi yang dapat dideteksi dari jarak ribuan kilometer. Para penyerbu akan berbondong-bondong menyerangmu dalam gelombang dengan intensitas yang belum pernah kamu lihat. Mekanoid juga diketahui tertarik pada tanda energi seperti itu.\n\nSemua itu belum dimulai sampai kamu mengaktifkan reaktor kapal, tetapi setelah aktif serangannya akan ganas. Kamu perlu menimbun sumber daya, senjata, dan pertahanan untuk menghadapi gempuran itu jika ingin melarikan diri hidup-hidup.</ShipBasics.discoveredLetterText>
   <ShipBasics.discoveredLetterTitle>Tentang: Meluncurkan kapal</ShipBasics.discoveredLetterTitle>
   <ShipBasics.label>dasar penerbangan antarbintang</ShipBasics.label>
-  <ShipComputerCore.description>Bangun sistem sinyal hadiah untuk membujuk inti persona yang sudah ada agar menjadi kapten mesin kapal. Karena orang-orang tidur selama perjalanan antarbintang, inti persona diperlukan untuk menangani keputusan kompleks dari penerbangan bintang bertahun-tahun.</ShipComputerCore.description>
-  <ShipComputerCore.label>AI persuasion</ShipComputerCore.label>
+  <ShipComputerCore.description>Bangun sistem sinyal imbalan untuk membujuk inti persona yang sudah ada agar bersedia menjadi kapten mesin kapal. Karena orang-orang tidur selama perjalanan antarbintang, inti persona diperlukan untuk menangani keputusan rumit dalam penerbangan antarbintang yang berlangsung bertahun-tahun.</ShipComputerCore.description>
+  <ShipComputerCore.label>bujukan mesin</ShipComputerCore.label>
   <ShipCryptosleep.description>Bangun kapsul tidur krio yang diperkuat agar tahan terpapar ruang hampa, untuk mengangkut orang dalam perjalanan antarbintang yang berlangsung bertahun-tahun.</ShipCryptosleep.description>
   <ShipCryptosleep.label>kapsul tidur krio tahan ruang hampa</ShipCryptosleep.label>
-  <ShipEngine.description>Bangun penggerak Johnson-Tanaka untuk kapal. Penggerak JT dapat membawa Anda ke bintang lain dengan memanfaatkan efek skala kuantum untuk memancarkan momentum ke bintang yang jauh. Tentu saja, seperti semua kapal antarbintang, perjalanan tetap memakan waktu bertahun-tahun.</ShipEngine.description>
+  <ShipEngine.description>Bangun penggerak Johnson-Tanaka untuk kapal. Penggerak JT dapat membawamu ke bintang lain dengan memanfaatkan efek skala kuantum untuk memancarkan momentum ke bintang yang jauh. Tentu saja, seperti semua kapal antarbintang, perjalanan tetap memakan waktu bertahun-tahun.</ShipEngine.description>
   <ShipEngine.label>penggerak Johnson-Tanaka</ShipEngine.label>
   <ShipReactor.description>Bangun reaktor nuklir berdaya tahan lama untuk memasok daya bagi kapal antarbintang. Perhatikan bahwa proses penyalaan reaktor berlangsung lama dan akan menarik perhatian para penyerbu.</ShipReactor.description>
   <ShipReactor.label>reaktor kapal antarbintang</ShipReactor.label>
@@ -36,12 +36,12 @@
   <Cryptosleep.label>sarkofagus tidur krio</Cryptosleep.label>
   <ReconArmor.description>Buat armor mata-mata, baju armor listrik ringan yang digunakan oleh pasukan pengintai yang perlu perlindungan saat bergerak.</ReconArmor.description>
   <ReconArmor.label>armor mata-mata</ReconArmor.label>
-  <PoweredArmor.description>Bangun armor marinir, setelan armor bertenaga serba guna yang digunakan oleh pasukan kejut teknologi tinggi. Perlu diperhatikan bahwa armor ini juga memerlukan komponen canggih.</PoweredArmor.description>
-  <PoweredArmor.label>powered armor</PoweredArmor.label>
+  <PoweredArmor.description>Buat armor marine, baju armor listrik umum yang digunakan oleh pasukan shock high-tech. Perhatikan bahwa ini memerlukan sumber daya canggih.</PoweredArmor.description>
+  <PoweredArmor.label>armor marine</PoweredArmor.label>
   <ChargedShot.description>Buat senjata yang menembakan munisi berkunci pulsa untuk kerusakan tambahan. Perhatikan bahwa ini juga membutuhkan komponen canggih.</ChargedShot.description>
   <ChargedShot.label>munisi berkunci pulsa</ChargedShot.label>
   <Bionics.description>Buat bagian tubuh bionik high-tech untuk mengganti anggota badan dan mata yang hilang. Membutuhkan dokter terampil untuk memasangnya.</Bionics.description>
-  <Bionics.label>bionics</Bionics.label>
+  <Bionics.label>ganti bionik</Bionics.label>
   <SniperTurret.description>Hasilkan turret slug uranium yang menembus armor. Ini menembakkan slug uranium yang merobek plastik dan logam.</SniperTurret.description>
   <SniperTurret.label>turret peluru uranium</SniperTurret.label>
   <RocketswarmLauncher.description>Hasilkan peluncur roket swarm, turret satu-ledakan yang dapat merusak area luas pada momen kunci.</RocketswarmLauncher.description>
@@ -52,21 +52,21 @@
   <MoisturePump.label>pompa kelembaban</MoisturePump.label>
   <HospitalBed.description>Buat ranjang rumah sakit yang meningkatkan hasil medis.</HospitalBed.description>
   <HospitalBed.label>ranjang rumah sakit</HospitalBed.label>
-  <DeepDrilling.description>Borin dalam untuk mengekstraksi sumber daya dari bawah tanah. Anda perlu pemindai tanah yang menembus.</DeepDrilling.description>
+  <DeepDrilling.description>Borin dalam untuk mengekstraksi sumber daya dari bawah tanah. Kamu perlu pemindai tanah yang menembus.</DeepDrilling.description>
   <DeepDrilling.label>boring dalam</DeepDrilling.label>
-  <GroundPenetratingScanner.description>Bangun pemindai penembus tanah yang dapat mendeteksi sumber daya yang dapat dibor di bawah permukaan. Memerlukan satu komponen canggih untuk dibangun.</GroundPenetratingScanner.description>
+  <GroundPenetratingScanner.description>Unit sensor yang digunakan peneliti untuk mencari sumber daya yang terkubur. Peluang menemukan sumber daya bergantung pada kemampuan penelitian operator. Sensor ini mengonsumsi banyak listrik. Jika kamu menemukan sumber daya terkubur, kamu harus menggunakan bor dalam untuk mengekstraknya. Sensor ini tidak berfungsi di bawah atap.</GroundPenetratingScanner.description>
   <GroundPenetratingScanner.label>pemindai tanah yang menembus</GroundPenetratingScanner.label>
-  <TransportPod.description>Buat kapsul transportasi yang dapat diluncurkan yang dapat Anda gunakan untuk mengirim orang dan barang ke jarak jauh.</TransportPod.description>
+  <TransportPod.description>Buat kapsul transportasi yang dapat diluncurkan yang dapat kamu gunakan untuk mengirim orang dan barang ke jarak jauh.</TransportPod.description>
   <TransportPod.label>kapsul transportasi</TransportPod.label>
   <MedicineProduction.description>Produseri obat standar industrial-tech dengan menggabungkan obat herbal, neutroamine, dan kain.</MedicineProduction.description>
   <MedicineProduction.label>produksi obat</MedicineProduction.label>
-  <LongRangeMineralScanner.description>Unit sensor lateral yang digunakan peneliti untuk mendeteksi jenis mineral tertentu di seluruh planet. Peluang menemukan sumber daya bergantung pada kemampuan penelitian operator. Sensor ini dapat disetel untuk membidik jenis sumber daya tertentu. Sensor ini mengonsumsi banyak listrik. Jika Anda menemukan sumber daya, Anda harus melakukan perjalanan untuk mengambilnya.</LongRangeMineralScanner.description>
+  <LongRangeMineralScanner.description>Unit sensor lateral yang digunakan peneliti untuk mendeteksi jenis mineral tertentu di seluruh planet. Peluang menemukan sumber daya bergantung pada kemampuan penelitian operator. Sensor ini dapat disetel untuk membidik jenis sumber daya tertentu. Sensor ini mengonsumsi banyak listrik. Jika kamu menemukan sumber daya, kamu harus melakukan perjalanan untuk mengambilnya.</LongRangeMineralScanner.description>
   <LongRangeMineralScanner.label>pemindai mineral jarak jauh</LongRangeMineralScanner.label>
-  <ShieldBelt.description>Build shield belts, which use momentun-repulsion technology to block ranged attacks coming in or going out.</ShieldBelt.description>
-  <ShieldBelt.label>shield belt</ShieldBelt.label>
+  <ShieldBelt.description>Buat gear perisai yang dapat dikenakan. Perisai menggunakan teknologi repulsi momentum untuk mencegah proyektil dari.</ShieldBelt.description>
+  <ShieldBelt.label>perisai</ShieldBelt.label>
   <PrecisionRifling.description>Buat senjata presisi seperti senapan assault dan senapan sofis.</PrecisionRifling.description>
   <PrecisionRifling.label>rifling presisi</PrecisionRifling.label>
-  <HeavyTurrets.description>Produce the heavy, long-ranged autocannon turret.</HeavyTurrets.description>
+  <HeavyTurrets.description>Produksi turret meriam otomatis berat.</HeavyTurrets.description>
   <HeavyTurrets.label>turret autocannon</HeavyTurrets.label>
   <MultibarrelWeapons.description>Susun minigun.</MultibarrelWeapons.description>
   <MultibarrelWeapons.label>senjata multibarrel</MultibarrelWeapons.label>
@@ -80,8 +80,8 @@
   <BiofuelRefining.description>Bangun kilang biofuel untuk membuat bahan bakar kimia dari bahan biologis seperti kayu atau bahan makanan.</BiofuelRefining.description>
   <BlowbackOperation.label>operasi blok-belakang</BlowbackOperation.label>
   <BlowbackOperation.description>Buat senjata blok-belakang berdaya rendah seperti pistol otomatis dan pistol mesin.</BlowbackOperation.description>
-  <ColoredLights.label>colored lights</ColoredLights.label>
-  <ColoredLights.description>Construct colored lights for decorative purposes. Cosmetic only.</ColoredLights.description>
+  <ColoredLights.label>lampu canggih</ColoredLights.label>
+  <ColoredLights.description>Bangun lampu luar ruangan yang kuat. Selain itu, sesuaikan warna lampu listrik dan kurangi konsumsi dayanya hingga setengah. Ini tidak memengaruhi lampu matahari.</ColoredLights.description>
   <Firefoam.label>busa pemadam</Firefoam.label>
   <Firefoam.description>Bangun pelempar busa pemadam, perangkat keselamatan kebakaran otomatis yang menyebarkan busa tahan api sebagai respons terhadap api yang mendekat.</Firefoam.description>
   <FlakArmor.label>armor flak</FlakArmor.label>
@@ -101,7 +101,7 @@
   <IEDs.label>IED</IEDs.label>
   <IEDs.description>Bangun jebakan improvisasi dari segala jenis peluru mortir.</IEDs.description>
   <Machining.label>permesinan</Machining.label>
-  <Machining.description>Bangun meja permesinan untuk membuat senjata api, granat, rompi flak, dan menghancurkan mekanoid mati untuk diambil sumber dayanya.</Machining.description>
+  <Machining.description>Bangun meja permesinan untuk membuat senjata, granat, armor flak, dan mencacah mekanoid mati untuk mendapatkan sumber daya.</Machining.description>
   <Mortars.label>mortir</Mortars.label>
   <Mortars.description>Bangun mortir yang dapat melontarkan peluru jarak jauh - bahkan melewati dinding.</Mortars.description>
   <NutrientPaste.label>pasta nutrisi</NutrientPaste.label>
@@ -110,8 +110,8 @@
   <PackagedSurvivalMeal.description>Produksi hidangan bertahan hidup kemasan yang tidak pernah basi. Cocok untuk perjalanan.</PackagedSurvivalMeal.description>
   <Prosthetics.label>prostetik</Prosthetics.label>
   <Prosthetics.description>Bangun bagian tubuh prostetik yang murah untuk menggantikan anggota tubuh yang hilang. Memerlukan dokter terampil untuk memasangnya.</Prosthetics.description>
-  <SmokepopBelt.label>smokepop belts</SmokepopBelt.label>
-  <SmokepopBelt.description>Bangun paket smokepop yang memungkinkan pemakainya mengaktifkan layar asap defensif.</SmokepopBelt.description>
+  <SmokepopBelt.label>paket asap</SmokepopBelt.label>
+  <SmokepopBelt.description>Bangun paket asap yang memungkinkan pemakainya menyebarkan tabir asap defensif.</SmokepopBelt.description>
   <SolarPanels.label>panel surya</SolarPanels.label>
   <SolarPanels.description>Bangun panel surya untuk pembangkit listrik.</SolarPanels.description>
   <SterileMaterials.label>bahan steril</SterileMaterials.label>
@@ -122,14 +122,14 @@
   <WatermillGenerator.description>Bangun generator kincir air di sungai untuk menghasilkan pasokan listrik yang stabil.</WatermillGenerator.description>
   <Brewing.label>pembuatan bir</Brewing.label>
   <Brewing.description>Bangun tempat pembuatan bir dan tong fermentasi untuk mengubah hop menjadi bir yang lezat.</Brewing.description>
-  <CarpetMaking.label>carpet making</CarpetMaking.label>
+  <CarpetMaking.label>pembuatan karpet</CarpetMaking.label>
   <CarpetMaking.description>Tenun karpet indah dari kain.</CarpetMaking.description>
   <Cocoa.label>kakao</Cocoa.label>
-  <Cocoa.description>Tanam pohon kakao untuk membuat cokelat lezat buatan Anda sendiri. Makan cokelat memenuhi kebutuhan rekreasi dan cokelat juga merupakan barang dagang yang berharga.</Cocoa.description>
+  <Cocoa.description>Tabur pohon kakao untuk membuat cokelat lezat kamu sendiri. Makan cokelat memenuhi kebutuhan rekreasi dan juga barang dagangan yang berharga.</Cocoa.description>
   <ComplexClothing.label>pakaian rumit</ComplexClothing.label>
   <ComplexClothing.description>Jahit pakaian rumit seperti celana, duster, dan topi koboi.</ComplexClothing.description>
   <ComplexFurniture.label>perabot rumit</ComplexFurniture.label>
-  <ComplexFurniture.description>Bangun furnitur kompleks seperti tempat tidur, meja samping, kursi makan, kursi berlengan, lemari, kabinet perkakas, meja biliar, dan meja poker, ventilasi, sarkofagus, dan lainnya.</ComplexFurniture.description>
+  <ComplexFurniture.description>Bangun perabot rumit seperti tempat tidur, meja samping, kursi makan, kursi lengan, lemari laci, lemari perkakas, meja biliar, dan meja poker, ventilasi, sarkofagus, dan banyak lagi.</ComplexFurniture.description>
   <Devilstrand.label>devilstrand</Devilstrand.label>
   <Devilstrand.description>Tanam devilstrand, jamur tumbuh lambat yang menghasilkan serat tanaman sangat tangguh dan tahan panas.</Devilstrand.description>
   <DrugProduction.label>produksi obat</DrugProduction.label>
@@ -145,11 +145,11 @@
   <Pemmican.label>pemikan</Pemmican.label>
   <Pemmican.description>Buat pemmican, campuran awetan daging dan bahan tanaman yang tidak cepat rusak untuk waktu lama. Cocok untuk perjalanan.</Pemmican.description>
   <PenoxycylineProduction.label>produksi penoxycyline</PenoxycylineProduction.label>
-  <PenoxycylineProduction.description>Produksi penoxycyline, obat pencegah penyakit yang memblokir wabah, malaria, dan lainnya sebelum mulai.</PenoxycylineProduction.description>
+  <PenoxycylineProduction.description>Produksi penoxycyline, obat pencegah penyakit yang memblokir wabah, malaria, dan lainnya sebelum dimulai.</PenoxycylineProduction.description>
   <PlateArmor.label>armor lempeng</PlateArmor.label>
   <PlateArmor.description>Tempa setelan armor lempeng dari logam atau kayu. Armor berat ini terasa memperlambat gerakan, tetapi melindungi dengan sangat efektif.</PlateArmor.description>
-  <PsychiteRefining.label>pemurnian psychite</PsychiteRefining.label>
-  <PsychiteRefining.description>Murnikan daun psychoid menjadi flake dan yayo, bentuk berbeda dari obat psychite yang memabukkan.</PsychiteRefining.description>
+  <PsychiteRefining.label>pemurnian psikite</PsychiteRefining.label>
+  <PsychiteRefining.description>Murnikan daun psikoid menjadi flake dan yayo, bentuk berbeda dari obat psikite yang memabukkan.</PsychiteRefining.description>
   <RecurveBow.label>busur recurve</RecurveBow.label>
   <RecurveBow.description>Bangun busur recurve, senjata jarak jauh yang efektif dan murah.</RecurveBow.description>
   <Smithing.label>pandai besi</Smithing.label>
@@ -157,14 +157,14 @@
   <Stonecutting.label>pemotongan batu</Stonecutting.label>
   <Stonecutting.description>Potong bongkahan batu menjadi blok batu untuk konstruksi. Bangun lantai ubin batu yang indah atau jalan beton yang buruk.</Stonecutting.description>
   <TreeSowing.label>penaburan pohon</TreeSowing.label>
-  <TreeSowing.description>Tabur pohon alami bioma lokal di ladang Anda.</TreeSowing.description>
+  <TreeSowing.description>Tabur pohon alami bioma lokal di ladang kamu.</TreeSowing.description>
   <WakeUpProduction.label>produksi wake-up</WakeUpProduction.label>
   <WakeUpProduction.description>Sintesis wake-up, obat peningkat performa kerja yang menggantikan kebutuhan tidur.</WakeUpProduction.description>
   <AdvancedFabrication.generalRules.rulesStrings>
     <li>subject-&gt;fabrikasi komponen tingkat lanjut</li>
     <li>subject_story-&gt;memperdagangkan komponen-komponen canggih kepada para rimworlder yang putus asa</li>
     <li>subject_story-&gt;mempelajari rahasia pembuatan komponen canggih dan mati tanpa mengungkapkannya</li>
-    <li>subject_story-&gt;menolak keras biaya ekstrim untuk membuat komponen canggih dan memilih gaya hidup yang lebih sederhana</li>
+    <li>subject_story-&gt;menolak keras biaya ekstrem untuk membuat komponen canggih dan memilih gaya hidup yang lebih sederhana</li>
     <li>subject_gerund-&gt;membuat komponen canggih</li>
   </AdvancedFabrication.generalRules.rulesStrings>
   <AirConditioning.generalRules.rulesStrings>

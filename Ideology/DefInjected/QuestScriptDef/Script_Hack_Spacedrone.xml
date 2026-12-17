@@ -8,8 +8,8 @@
     <li>droneDetectionMethod(enemyFactionNeolithic==false)-&gt;detect the drone's energy signature</li>
   -->
   <Hack_Spacedrone.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;Anda telah mendeteksi spacedrone mengorbit yang mungkin berisi informasi tentang [relic_name]. Anda memiliki kode yang akan memaksanya mendarat di [map_definite].\n\nUntuk mendapatkan informasi, retas komputer drone. Peretasan memakan waktu, tetapi mereka yang kuat dalam keterampilan intelektual dapat mempercepat proses.[raidsDescription]\n\nSetelah mendarat, spacedrone akan menghancurkan diri dalam [destroyDelayTicks_duration].</li>
-    <li>raidsDescription(allowViolence==true)-&gt;\n\n[enemyFaction_pawnsPlural] dari [enemyFaction_name] akan [droneDetectionMethod]. Selama masih ada, mereka akan mengirim penyerang kira-kira setiap [raidIntervalAvg_duration] untuk menghancurkannya dan mencuri kekayaan yang mereka kira dikandungnya. Anda akan punya waktu mempersiapkan pertahanan di sekitarnya sebelum mereka tiba.</li>
+    <li>questDescription-&gt;Kamu telah mendeteksi spacedrone mengorbit yang mungkin berisi informasi tentang [relic_name]. Kamu memiliki kode yang akan memaksanya mendarat di [map_definite].\n\nUntuk mendapatkan informasi, retas komputer drone. Peretasan memakan waktu, tetapi mereka yang kuat dalam keterampilan intelektual dapat mempercepat proses.[raidsDescription]\n\nSetelah mendarat, spacedrone akan menghancurkan diri dalam [destroyDelayTicks_duration].</li>
+    <li>raidsDescription(allowViolence==true)-&gt;\n\n[enemyFaction_pawnsPlural] dari [enemyFaction_name] akan [droneDetectionMethod]. Selama masih ada, mereka akan mengirim penyerang kira-kira setiap [raidIntervalAvg_duration] untuk menghancurkannya dan mencuri kekayaan yang mereka kira dikandungnya. Kamu akan punya waktu mempersiapkan pertahanan di sekitarnya sebelum mereka tiba.</li>
     <li>raidsDescription(allowViolence==false)-&gt;</li>
     <li>droneDetectionMethod(enemyFactionNeolithic==true)-&gt;melihat drone saat turun</li>
     <li>droneDetectionMethod(enemyFactionNeolithic==false)-&gt;mendeteksi tanda energi drone</li>

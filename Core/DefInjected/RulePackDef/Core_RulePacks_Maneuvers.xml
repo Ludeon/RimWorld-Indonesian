@@ -72,26 +72,26 @@
     <li>destroyed_suffix(target_part_destroyed_count==1)-&gt;membiarkannya bocor cairan yang tidak dapat dikenali</li>
   </Maneuver_Stab.rulePack.rulesStrings>
   <Maneuver_Smash_Damage.rulePack.rulesStrings>
-    <li>damaged_inf-&gt;clobber</li>
+    <li>damaged_inf-&gt;memukul</li>
     <li>damaged_inf-&gt;menghancurkan</li>
     <li>damaged_inf-&gt;pesta</li>
     <li>damaged_inf-&gt;membanting</li>
     <li>damaged_inf-&gt;memukul</li>
     <li>damaged_inf-&gt;mengalahkan</li>
-    <li>damaged_past-&gt;clobbered</li>
+    <li>damaged_past-&gt;memukul</li>
     <li>damaged_past-&gt;hancur</li>
     <li>damaged_past-&gt;dihancurkan</li>
     <li>damaged_past-&gt;terbanting</li>
     <li>damaged_past-&gt;dihantam</li>
     <li>damaged_past-&gt;mengalahkan</li>
-    <li>damaged_present-&gt;clobbering</li>
+    <li>damaged_present-&gt;menghancurkan</li>
     <li>damaged_present-&gt;memukul</li>
-    <li>damaged_present(deflected!=True)-&gt;lacerating</li>
-    <li>destroyed_past-&gt;obliterated</li>
-    <li>destroyed_past-&gt;annihilated</li>
+    <li>damaged_present(deflected!=True)-&gt;memar</li>
+    <li>destroyed_past-&gt;hancur</li>
+    <li>destroyed_past-&gt;hancur</li>
     <li>destroyed_past-&gt;bangkrut</li>
-    <li>destroyed_present-&gt;obliterating</li>
-    <li>destroyed_present-&gt;annihilating</li>
+    <li>destroyed_present-&gt;nyaring</li>
+    <li>destroyed_present-&gt;penumpasan</li>
     <li>destroyed_present-&gt;pemecahan</li>
   </Maneuver_Smash_Damage.rulePack.rulesStrings>
   <Maneuver_Smash.rulePack.rulesStrings>
@@ -117,12 +117,12 @@
     <li>damaged_present(deflected!=True)-&gt;mengoyak</li>
     <li>damaged_present(deflected!=True)-&gt;robek</li>
     <li>damaged_present-&gt;pemotongan</li>
-    <li>destroyed_past-&gt;tore off</li>
+    <li>destroyed_past-&gt;dianiaya</li>
     <li>destroyed_past-&gt;robek</li>
     <li>destroyed_past-&gt;merobek</li>
     <li>destroyed_past-&gt;diparut</li>
     <li>destroyed_past-&gt;robek</li>
-    <li>destroyed_present-&gt;tearing off</li>
+    <li>destroyed_present-&gt;penganiayaan</li>
     <li>destroyed_present-&gt;mengoyak</li>
     <li>destroyed_present-&gt;robek</li>
     <li>destroyed_present-&gt;merobek-robek</li>
@@ -194,14 +194,14 @@
     <li>flavortext_consequence(RECIPIENT_flesh==Mechanoid)-&gt;memperlihatkan mesin di bawahnya</li>
     <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)-&gt;meninggalkan air mata mengerikan di kulit</li>
     <li>flavortext_consequence(RECIPIENT_flesh==Mechanoid)-&gt;meninggalkan air mata mengerikan di logam</li>
-    <li>destroyed_past-&gt;devoured</li>
-    <li>destroyed_past-&gt;separated</li>
-    <li>destroyed_past-&gt;ripped</li>
-    <li>destroyed_present-&gt;devouring</li>
-    <li>destroyed_present-&gt;separating</li>
-    <li>destroyed_present-&gt;ripping</li>
-    <li>destroyed_suffix-&gt;[to] shreds</li>
-    <li>destroyed_suffix-&gt;[to] strips</li>
+    <li>destroyed_past-&gt;merobek</li>
+    <li>destroyed_past-&gt;dirobek</li>
+    <li>destroyed_past-&gt;menggigit</li>
+    <li>destroyed_present-&gt;merobek</li>
+    <li>destroyed_present-&gt;merobek</li>
+    <li>destroyed_present-&gt;menggigit</li>
+    <li>destroyed_suffix-&gt;potongan [to]</li>
+    <li>destroyed_suffix-&gt;[to] bit</li>
     <li>destroyed_suffix-&gt;Potongan [to]</li>
     <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)-&gt;[to] tercabik-cabik</li>
     <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)-&gt;Strip [to]</li>

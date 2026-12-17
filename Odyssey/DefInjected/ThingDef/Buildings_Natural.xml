@@ -35,7 +35,7 @@
   <!-- EN: The entrance to a cave network. It is possible to climb down into the caves below. -->
   <InsectLairEntrance.description>Pintu masuk ke jaringan gua. Dimungkinkan untuk turun ke gua-gua di bawah.</InsectLairEntrance.description>
   <InsectLairEntrance.comps.CompSealable.cannotSealLabel>Tidak bisa runtuh</InsectLairEntrance.comps.CompSealable.cannotSealLabel>
-  <InsectLairEntrance.comps.CompSealable.confirmSealText>Runtuhnya pintu masuk gua bersifat permanen. Apa pun atau siapa pun yang tertinggal di bawah akan hilang selamanya.{0}\n\nApakah Anda yakin ingin melanjutkan?</InsectLairEntrance.comps.CompSealable.confirmSealText>
+  <InsectLairEntrance.comps.CompSealable.confirmSealText>Runtuhnya pintu masuk gua bersifat permanen. Apa pun atau siapa pun yang tertinggal di bawah akan hilang selamanya.{0}\n\nApakah kamu yakin ingin melanjutkan?</InsectLairEntrance.comps.CompSealable.confirmSealText>
   <InsectLairEntrance.comps.CompSealable.sealCommandDesc>Pilih kolonis untuk menutup pintu masuk secara permanen. Apa pun atau siapa pun yang tertinggal di bawah akan hilang selamanya.</InsectLairEntrance.comps.CompSealable.sealCommandDesc>
   <InsectLairEntrance.comps.CompSealable.sealCommandLabel>Runtuhnya pintu masuk gua</InsectLairEntrance.comps.CompSealable.sealCommandLabel>
   <!-- EN: life support unit -->

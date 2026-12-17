@@ -16,7 +16,7 @@
     <li>runnerIndef(childCount==1,priority=1)-&gt;seorang anak</li>
   </ThreatReward_Raid_Joiner.questNameRules.rulesStrings>
   <ThreatReward_Raid_Joiner.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[introduction] bernama [joiner_nameDef] menelepon dari dekat. [joiner_pronoun] sedang dikejar oleh [enemyFaction_pawnsPlural] dari [enemyFaction_name]!\n\n[joiner_pronoun] memohon perlindungan dan menawarkan untuk bergabung dengan Anda di [map_definite].[joiner_relationInfo]\n\nJika Anda menerima, Anda harus melawan [enemyFaction_pawnsPluralDef] yang mengejar [joiner_possessive]. Kelompok [enemyFaction_pawnsPlural] itu terdiri dari: \n\n[raid/raidPawnKinds]\n\n[joiner_nameDef] terlalu panik untuk memberi informasi lebih lanjut.</li>
+    <li>questDescription-&gt;[introduction] bernama [joiner_nameDef] menelepon dari dekat. [joiner_pronoun] sedang dikejar oleh [enemyFaction_pawnsPlural] dari [enemyFaction_name]!\n\n[joiner_pronoun] memohon perlindungan dan menawarkan untuk bergabung dengan kamu di [map_definite].[joiner_relationInfo]\n\nJika kamu menerima, kamu harus melawan [enemyFaction_pawnsPluralDef] yang mengejar [joiner_possessive]. Kelompok [enemyFaction_pawnsPlural] itu terdiri dari: \n\n[raid/raidPawnKinds]\n\n[joiner_nameDef] terlalu panik untuk memberi informasi lebih lanjut.</li>
     <li>introduction(childCount==1,priority=1)-&gt;Seorang anak berusia [joiner_age] tahun</li>
     <li>introduction-&gt;Seorang [joiner_title] berusia [joiner_age] tahun</li>
   </ThreatReward_Raid_Joiner.questDescriptionRules.rulesStrings>

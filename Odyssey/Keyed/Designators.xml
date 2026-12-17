@@ -5,19 +5,19 @@
   <!-- EN: fishing -->
   <FishingGroup>penangkapan ikan</FishingGroup>
   <!-- EN: Create an area where your hunters will fish. Must be placed over water containing fish. Larger bodies of water are generally better for fishing. -->
-  <DesignatorFishingZoneDesc>Ciptakan area tempat pemburu Anda akan memancing. Harus ditempatkan di atas air yang mengandung ikan. Perairan yang lebih besar umumnya lebih baik untuk memancing.</DesignatorFishingZoneDesc>
+  <DesignatorFishingZoneDesc>Ciptakan area tempat kolonis kamu akan memancing. Harus ditempatkan di atas air yang mengandung ikan. Perairan yang lebih besar umumnya lebih baik untuk memancing.</DesignatorFishingZoneDesc>
   <!-- EN: Snow and sand removal area -->
   <DesignatorAreaSnowOrSandClearExpand>Area penghilangan salju dan pasir</DesignatorAreaSnowOrSandClearExpand>
   <!-- EN: Create an area which colonists will try to keep clear of snow and sand. -->
-  <DesignatorAreaSnowOrSandClearExpandDesc>Ciptakan area di mana kolonis akan berusaha menghindari salju dan pasir.</DesignatorAreaSnowOrSandClearExpandDesc>
+  <DesignatorAreaSnowOrSandClearExpandDesc>Buat area yang akan dijaga kolonis agar tetap bebas salju dan pasir.</DesignatorAreaSnowOrSandClearExpandDesc>
   <!-- EN: Clear snow and sand removal area -->
-  <DesignatorAreaSnowOrSandClearClear>Bersihkan area penghilangan salju dan pasir</DesignatorAreaSnowOrSandClearClear>
+  <DesignatorAreaSnowOrSandClearClear>Hapus area penghilangan salju dan pasir</DesignatorAreaSnowOrSandClearClear>
   <!-- EN: Removes a snow and sand removal area. Colonists will no longer try to keep this area clear of snow and sand. -->
-  <DesignatorAreaSnowOrSandClearClearDesc>Menghapus area penghilangan salju dan pasir. Penjajah tidak akan lagi berusaha menjaga kawasan ini bersih dari salju dan pasir.</DesignatorAreaSnowOrSandClearClearDesc>
+  <DesignatorAreaSnowOrSandClearClearDesc>Hapus area penghilangan salju dan pasir. Kolonis tidak akan lagi berusaha menjaga kawasan ini bersih dari salju dan pasir.</DesignatorAreaSnowOrSandClearClearDesc>
   <!-- EN: Remove foundation -->
   <DesignatorRemoveFoundation>Hapus fondasi</DesignatorRemoveFoundation>
   <!-- EN: Remove bridges or gravship substructure to reveal the terrain underneath. -->
-  <DesignatorRemoveFoundationDesc>Hapus jembatan atau substruktur gravitasi untuk memperlihatkan medan di bawahnya.</DesignatorRemoveFoundationDesc>
+  <DesignatorRemoveFoundationDesc>Hapus jembatan atau substruktur gravship untuk memperlihatkan medan di bawahnya.</DesignatorRemoveFoundationDesc>
   <!-- EN: Move landing zone -->
   <DesignatorMoveGravship>Pindahkan zona pendaratan</DesignatorMoveGravship>
   <!-- EN: Reposition the gravship's landing spot. -->

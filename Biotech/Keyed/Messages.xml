@@ -33,7 +33,7 @@
   <!-- EN: Auto-removing {MECH_nameDef} from the caravan, since it is escorting {OVERSEER_nameDef} -->
   <MessageCaravanRemovingEscortingMech>Otomatis mengeluarkan {MECH_nameDef} dari karavan, karena ia mengawal {OVERSEER_nameDef}</MessageCaravanRemovingEscortingMech>
   <!-- EN: {0} was a mechanitor. You can remove {0_possessive} {1_label} and use it on a colonist. -->
-  <MessageMechanitorCasketOpened>{0} adalah seorang mekanitor. Anda dapat melepas {1_label} {0_possessive} dan menggunakannya pada seorang kolonis.</MessageMechanitorCasketOpened>
+  <MessageMechanitorCasketOpened>{0} adalah seorang mekanitor. Kamu dapat melepas {1_label} {0_possessive} dan menggunakannya pada seorang kolonis.</MessageMechanitorCasketOpened>
   <!-- EN: Some prisoners' interaction mode required a bloodfeeder. Since the last bloodfeeder is gone, their interaction modes have reset to "No interaction". -->
   <MessageNoBloodfeedersPrisonerInteractionReset>Mode interaksi beberapa tahanan memerlukan pemakan darah. Karena pemakan darah terakhir telah pergi, mode interaksi mereka diatur ulang ke "Tidak ada interaksi".</MessageNoBloodfeedersPrisonerInteractionReset>
   <!-- EN: {PAWN_nameDef}'s pregnancy was successfully terminated. -->
@@ -57,7 +57,7 @@
   <!-- EN: {0} has rotted due to polluted terrain. -->
   <MessagePlantDiedOfRot_PollutedTerrain>{0} membusuk karena tanah terpolusi.</MessagePlantDiedOfRot_PollutedTerrain>
   <!-- EN: {PAWN_nameDef} must be downed before you can force {PAWN_objective} to reimplant {PAWN_possessive} xenogerm. -->
-  <MessageTargetMustBeDownedToForceReimplant>{PAWN_nameDef} harus tumbang sebelum Anda dapat memaksa {PAWN_objective} menanamkan kembali xenogerm {PAWN_possessive}.</MessageTargetMustBeDownedToForceReimplant>
+  <MessageTargetMustBeDownedToForceReimplant>{PAWN_nameDef} harus tumbang sebelum kamu dapat memaksa {PAWN_objective} menanamkan kembali xenogerm {PAWN_possessive}.</MessageTargetMustBeDownedToForceReimplant>
   <!-- EN: {0_nameDef} is only {1} years old. {2} work can only be done from age {3}. -->
   <MessageWorkTypeDisabledAge>{0_nameDef} baru berusia {1} tahun. Pekerjaan {2} hanya dapat dilakukan mulai usia {3}.</MessageWorkTypeDisabledAge>
   <!-- EN: {PAWN_nameDef} can now wake from deathrest safely. -->
@@ -107,7 +107,7 @@
   <!-- EN: {FEEDER_labelShort} is not assigned to do childcare tasks. -->
   <MessageChildcareNotAssigned>{FEEDER_labelShort} tidak ditugaskan untuk melakukan tugas pengasuhan anak.</MessageChildcareNotAssigned>
   <!-- EN: You already have the maximum number of custom xenotypes. You must delete some if you wish to create more. -->
-  <MessageTooManyCustomXenotypes>Anda sudah mencapai jumlah maksimum xenotipe kustom. Anda harus menghapus beberapa jika ingin membuat lebih banyak.</MessageTooManyCustomXenotypes>
+  <MessageTooManyCustomXenotypes>Kamu sudah mencapai jumlah maksimum xenotipe kustom. Kamu harus menghapus beberapa jika ingin membuat lebih banyak.</MessageTooManyCustomXenotypes>
   <!-- EN: Cannot save xenotype with multiple conflicting genes. -->
   <MessageConflictingGenesPresent>Tidak dapat menyimpan xenotipe dengan beberapa gen yang saling bertentangan.</MessageConflictingGenesPresent>
   <!-- EN: {BUILDING_labelShort} has been bound to {PAWN_nameDef} ({CUR}/{MAX} deathrest capacity). -->
@@ -119,7 +119,7 @@
   <!-- EN: {PAWN_nameDef} doesn't have enough blood to produce a hemogen pack. -->
   <MessageCannotStartHemogenExtraction>{PAWN_nameDef} tidak memiliki cukup darah untuk memproduksi paket hemogen.</MessageCannotStartHemogenExtraction>
   <!-- EN: You must choose how {PAWN_nameDef} will grow now. -->
-  <MessageCannotPostponeGrowthMoment>Anda harus memilih bagaimana {PAWN_nameDef} akan tumbuh sekarang.</MessageCannotPostponeGrowthMoment>
+  <MessageCannotPostponeGrowthMoment>Kamu harus memilih bagaimana {PAWN_nameDef} akan tumbuh sekarang.</MessageCannotPostponeGrowthMoment>
   <!-- EN: Warning: {0_labelShort} is carrying a baby while drafted. -->
   <MessageDraftedPawnCarryingBaby>Peringatan: {0_labelShort} sedang menggendong bayi saat diperintah bertempur.</MessageDraftedPawnCarryingBaby>
   <!-- EN: {ADULT_nameDef} is moving {BABY_nameDef} somewhere with a safer temperature. -->

@@ -4,71 +4,71 @@
   <DamageLower>kerusakan</DamageLower>
   <SecondsPerAttackLower>detik per serangan</SecondsPerAttackLower>
   <StatsReport_BaseValue>Nilai dasar</StatsReport_BaseValue>
-  <StatsReport_RelevantTraits>Sifat yang relevan</StatsReport_RelevantTraits>
-  <StatsReport_RelevantGear>Perlengkapan yang relevan</StatsReport_RelevantGear>
-  <StatsReport_RelevantHediffs>Kondisi kesehatan yang relevan</StatsReport_RelevantHediffs>
-  <StatsReport_LifeStage>Tahap kehidupan</StatsReport_LifeStage>
+  <StatsReport_RelevantTraits>Sifat terkait</StatsReport_RelevantTraits>
+  <StatsReport_RelevantGear>Perlengkapan terkait</StatsReport_RelevantGear>
+  <StatsReport_RelevantHediffs>Kondisi kesehatan terkait</StatsReport_RelevantHediffs>
+  <StatsReport_LifeStage>Tahap hidup</StatsReport_LifeStage>
   <StatsReport_ShamblerCrawling>Shambler merangkak</StatsReport_ShamblerCrawling>
   <StatsReport_Material>Bahan</StatsReport_Material>
   <StatsReport_CharacterQuality>Kualitas karakter</StatsReport_CharacterQuality>
   <StatsReport_Skills>Keterampilan</StatsReport_Skills>
-  <StatsReport_OtherStats>Statistik lainnya</StatsReport_OtherStats>
+  <StatsReport_OtherStats>Pasca-pemrosesan - statistik lain</StatsReport_OtherStats>
   <StatsReport_Health>Kesehatan</StatsReport_Health>
-  <HealthFactorPercentImpact>{0} pentingnya</HealthFactorPercentImpact>
-  <HealthOffsetScale>{0} dampak</HealthOffsetScale>
-  <HealthFactorMaxImpact>{0} maksimum</HealthFactorMaxImpact>
+  <HealthFactorPercentImpact>Tingkat kepentingan {0}</HealthFactorPercentImpact>
+  <HealthOffsetScale>Dampak {0}</HealthOffsetScale>
+  <HealthFactorMaxImpact>Maksimum {0}</HealthFactorMaxImpact>
   <HealthFactorAllowedDefect>jika di bawah {0}</HealthFactorAllowedDefect>
-  <StatsReport_PostProcessed>Kurva pasca-proses</StatsReport_PostProcessed>
+  <StatsReport_PostProcessed>Kurva pasca-pemrosesan</StatsReport_PostProcessed>
   <StatsReport_ShootingExampleDistances>Peluang mengenai sasaran pada jarak yang semakin jauh adalah</StatsReport_ShootingExampleDistances>
   <StatsReport_FinalValue>Nilai akhir</StatsReport_FinalValue>
   <StatsReport_MaxValue>Nilai maksimum</StatsReport_MaxValue>
   <StatsReport_MultiplierFor>Pengali untuk {0}</StatsReport_MultiplierFor>
-  <StatsReport_MarketValueFromStuffsAndWork>Material dan tenaga kerja</StatsReport_MarketValueFromStuffsAndWork>
-  <StatsReport_QualityMultiplier>Pengganda kualitas</StatsReport_QualityMultiplier>
+  <StatsReport_MarketValueFromStuffsAndWork>Bahan dan tenaga kerja</StatsReport_MarketValueFromStuffsAndWork>
+  <StatsReport_QualityMultiplier>Pengali kualitas</StatsReport_QualityMultiplier>
   <StatsReport_QualityOffset>Penyesuaian kualitas</StatsReport_QualityOffset>
-  <StatsReport_MaxGain>Maksimum keuntungan</StatsReport_MaxGain>
-  <StatsReport_AgeMultiplier>Pengganda untuk usia {0}</StatsReport_AgeMultiplier>
+  <StatsReport_MaxGain>Peningkatan maksimum</StatsReport_MaxGain>
+  <StatsReport_AgeMultiplier>Pengali usia {0}</StatsReport_AgeMultiplier>
   <StatsReport_AgeOffset>Penyesuaian usia {0}</StatsReport_AgeOffset>
-  <StatsReport_HealthMultiplier>Pengganda untuk kesehatan {0}</StatsReport_HealthMultiplier>
+  <StatsReport_HealthMultiplier>Pengali kesehatan {0}</StatsReport_HealthMultiplier>
   <StatsReport_ReloadMarketValue>Biaya isi ulang ({COUNT} {AMMO_label})</StatsReport_ReloadMarketValue>
   <StatsReport_ReloadRemainingChargesMultipler>Pengali untuk {CHARGENOUN_plural} tersisa ({0})</StatsReport_ReloadRemainingChargesMultipler>
-  <StatsReport_MoodMultiplier>Pengganda untuk suasana hati {0}</StatsReport_MoodMultiplier>
-  <StatsReport_LightMultiplier>Pengganda untuk cahaya {0}</StatsReport_LightMultiplier>
-  <StatsReport_DifficultyMultiplier>Pengganda untuk kesulitan {0}</StatsReport_DifficultyMultiplier>
+  <StatsReport_MoodMultiplier>Pengali suasana hati {0}</StatsReport_MoodMultiplier>
+  <StatsReport_LightMultiplier>Pengali cahaya {0}</StatsReport_LightMultiplier>
+  <StatsReport_DifficultyMultiplier>Pengali kesulitan {0}</StatsReport_DifficultyMultiplier>
   <StatsReport_InBed>Di tempat tidur</StatsReport_InBed>
   <StatsReport_Facilities>Fasilitas</StatsReport_Facilities>
-  <StatsReport_BodySize>Pengganda untuk ukuran tubuh {0}</StatsReport_BodySize>
+  <StatsReport_BodySize>Pengali ukuran tubuh {0}</StatsReport_BodySize>
   <StatsReport_HasHediffExplanation>Rusak</StatsReport_HasHediffExplanation>
-  <StatsReport_MeleeDPSExplanation>DPS = Kerusakan jarak dekat * Peluang hit jarak dekat / Waktu cooldown dalam detik</StatsReport_MeleeDPSExplanation>
+  <StatsReport_MeleeDPSExplanation>DPS = Kerusakan jarak dekat × peluang serangan jarak dekat mengenai sasaran / jeda serangan (detik)</StatsReport_MeleeDPSExplanation>
   <StatsReport_MeleeDamage>Kerusakan jarak dekat</StatsReport_MeleeDamage>
-  <StatsReport_Cooldown>Waktu cooldown</StatsReport_Cooldown>
-  <StatsReport_MeleeHitChance>Peluang hit jarak dekat</StatsReport_MeleeHitChance>
-  <StatsReport_CooldownFormat>{0} d</StatsReport_CooldownFormat>
+  <StatsReport_Cooldown>Jeda serangan</StatsReport_Cooldown>
+  <StatsReport_MeleeHitChance>Peluang serangan jarak dekat mengenai sasaran</StatsReport_MeleeHitChance>
+  <StatsReport_CooldownFormat>{0} dtk</StatsReport_CooldownFormat>
   <StatsReport_BlockedByFences>Terhalang pagar</StatsReport_BlockedByFences>
   <StatsReport_RoamInterval>Jeda waktu berkeliaran</StatsReport_RoamInterval>
   <StatsReport_CaravanRideableAge>Usia untuk ditunggangi karavan</StatsReport_CaravanRideableAge>
   <StatsReport_LifeExpectancy>Harapan hidup</StatsReport_LifeExpectancy>
-  <StatsReport_MissingBodyParts>Pengganda untuk bagian tubuh yang hilang</StatsReport_MissingBodyParts>
-  <StatsReport_GearAndInventoryMass>Berat perlengkapan dan inventaris</StatsReport_GearAndInventoryMass>
-  <StatsReport_WornByCorpse>Pengganda untuk dikenakan oleh mayat</StatsReport_WornByCorpse>
-  <AverageOfAllAttacks>rata-rata dari semua serangan</AverageOfAllAttacks>
-  <StatsReport_ScenarioFactor>Skema</StatsReport_ScenarioFactor>
-  <StatsReport_IngredientsMass>Berat bahan</StatsReport_IngredientsMass>
+  <StatsReport_MissingBodyParts>Pengali bagian tubuh yang hilang</StatsReport_MissingBodyParts>
+  <StatsReport_GearAndInventoryMass>Perlengkapan dan inventaris</StatsReport_GearAndInventoryMass>
+  <StatsReport_WornByCorpse>Pengali saat dikenakan mayat</StatsReport_WornByCorpse>
+  <AverageOfAllAttacks>rata-rata semua serangan</AverageOfAllAttacks>
+  <StatsReport_ScenarioFactor>Skenario</StatsReport_ScenarioFactor>
+  <StatsReport_IngredientsMass>Bahan-bahan</StatsReport_IngredientsMass>
   <StatsReport_PermanentlyDisabled>Dinonaktifkan secara permanen.</StatsReport_PermanentlyDisabled>
   <StatsReport_Inspiration>{0}</StatsReport_Inspiration>
-  <StatsReport_AddedBodyPartsMass>Berat bagian tubuh yang ditambahkan</StatsReport_AddedBodyPartsMass>
-  <StatsReport_StuffEffectMultiplier>Pengganda efek material</StatsReport_StuffEffectMultiplier>
-  <StatsReport_Resting>Istirahat</StatsReport_Resting>
+  <StatsReport_AddedBodyPartsMass>Bagian tubuh tambahan</StatsReport_AddedBodyPartsMass>
+  <StatsReport_StuffEffectMultiplier>Pengali efek bahan</StatsReport_StuffEffectMultiplier>
+  <StatsReport_Resting>Beristirahat</StatsReport_Resting>
   <StatsReport_JoyKind>jenis rekreasi</StatsReport_JoyKind>
-  <StatsReport_WorkToUninstall>kerja untuk mencopot</StatsReport_WorkToUninstall>
+  <StatsReport_WorkToUninstall>waktu kerja untuk melepas</StatsReport_WorkToUninstall>
   <StatsReport_Fence>Pagar</StatsReport_Fence>
-  <StatsReport_PlantGrowth>Pengganda untuk pertumbuhan {0}</StatsReport_PlantGrowth>
-  <StatsReport_PlantGrowth_Wild>diskalakan karena liar</StatsReport_PlantGrowth_Wild>
-  <StatsReport_NotFlesh>Tidak daging</StatsReport_NotFlesh>
+  <StatsReport_PlantGrowth>Pengali pertumbuhan {0}</StatsReport_PlantGrowth>
+  <StatsReport_PlantGrowth_Wild>diskalakan karena tumbuh liar</StatsReport_PlantGrowth_Wild>
+  <StatsReport_NotFlesh>Bukan daging</StatsReport_NotFlesh>
   <StatsReport_NotFresh>Tidak segar</StatsReport_NotFresh>
   <StatsReport_WildMan>Manusia liar</StatsReport_WildMan>
   <StatsReport_NonToolAttack>Serangan</StatsReport_NonToolAttack>
-  <StatsReport_Ideoligion>Ideoligion</StatsReport_Ideoligion>
+  <StatsReport_Ideoligion>Ideologi</StatsReport_Ideoligion>
   <StatsReport_Malnutrition>Pengali malnutrisi {0}</StatsReport_Malnutrition>
   <StatsReport_OptimalRoom>Ruangan optimal</StatsReport_OptimalRoom>
   <StatReport_PossibleOffsets>Penyesuaian yang mungkin</StatReport_PossibleOffsets>
@@ -273,7 +273,7 @@
   <Stat_Animal_WoolValueDesc>Nilai pasar satu unit wol dari makhluk ini.</Stat_Animal_WoolValueDesc>
   <Stat_Animal_WoolValuePerYear>Nilai wol per tahun</Stat_Animal_WoolValuePerYear>
   <Stat_Animal_WoolValuePerYearDesc>Nilai pasar wol yang dihasilkan makhluk ini selama setahun.\n\nNilai ini dihitung dari jumlah wol per tahun dan nilai pasar wol.</Stat_Animal_WoolValuePerYearDesc>
-  <Stat_Studiable_Desc>Seberapa banyak penelitian yang telah Anda lakukan terhadap benda ini dibandingkan dengan total yang mungkin.</Stat_Studiable_Desc>
+  <Stat_Studiable_Desc>Seberapa banyak penelitian yang telah kamu lakukan terhadap benda ini dibandingkan dengan total yang mungkin.</Stat_Studiable_Desc>
   <Stat_Source_Label>Sumber</Stat_Source_Label>
   <Stat_Source_OfficialExpansionReport>Konten ini berasal dari ekspansi resmi</Stat_Source_OfficialExpansionReport>
   <Stat_Source_ModReport>Konten ini berasal dari mod</Stat_Source_ModReport>

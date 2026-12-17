@@ -1,44 +1,44 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <LeftHand.labelShort>kepalan tangan</LeftHand.labelShort>
-  <Torso.label>dada</Torso.label>
+  <LeftHand.labelShort>kepalan</LeftHand.labelShort>
+  <Torso.label>torso</Torso.label>
   <Arms.label>lengan</Arms.label>
   <Beak.label>paruh</Beak.label>
   <Eyes.label>mata</Eyes.label>
-  <Feet.label>telapak kaki</Feet.label>
+  <Feet.label>kaki</Feet.label>
   <FrontLeftClaws.label>cakar depan kiri</FrontLeftClaws.label>
   <FrontLeftClaws.labelShort>cakar</FrontLeftClaws.labelShort>
   <FrontLeftLeg.label>kaki depan kiri</FrontLeftLeg.label>
   <FrontLeftLeg.labelShort>kaki</FrontLeftLeg.labelShort>
-  <FrontLeftPaw.label>cakar depan kiri</FrontLeftPaw.label>
-  <FrontLeftPaw.labelShort>cakar</FrontLeftPaw.labelShort>
+  <FrontLeftPaw.label>telapak depan kiri</FrontLeftPaw.label>
+  <FrontLeftPaw.labelShort>telapak</FrontLeftPaw.labelShort>
   <FrontRightClaws.label>cakar depan kanan</FrontRightClaws.label>
   <FrontRightClaws.labelShort>cakar</FrontRightClaws.labelShort>
   <FrontRightLeg.label>kaki depan kanan</FrontRightLeg.label>
   <FrontRightLeg.labelShort>kaki</FrontRightLeg.labelShort>
-  <FrontRightPaw.label>cakar depan kanan</FrontRightPaw.label>
-  <FrontRightPaw.labelShort>cakar</FrontRightPaw.labelShort>
-  <FullHead.label>seluruh kepala</FullHead.label>
+  <FrontRightPaw.label>telapak depan kanan</FrontRightPaw.label>
+  <FrontRightPaw.labelShort>telapak</FrontRightPaw.labelShort>
+  <FullHead.label>kepala penuh</FullHead.label>
   <Hands.label>tangan</Hands.label>
   <HeadAttackTool.label>kepala</HeadAttackTool.label>
   <HeadClaw.label>cakar</HeadClaw.label>
   <HornAttackTool.label>tanduk</HornAttackTool.label>
-  <LeftBlade.label>pedang kiri</LeftBlade.label>
-  <LeftBlade.labelShort>pedang</LeftBlade.labelShort>
-  <LeftHand.label>kepalan tangan kiri</LeftHand.label>
+  <LeftBlade.label>bilah kiri</LeftBlade.label>
+  <LeftBlade.labelShort>bilah</LeftBlade.labelShort>
+  <LeftHand.label>kepalan kiri</LeftHand.label>
   <Legs.label>kaki</Legs.label>
   <MiddleFingers.label>jari tengah</MiddleFingers.label>
   <MiddleFingers.labelShort>jari</MiddleFingers.labelShort>
   <Mouth.label>mulut</Mouth.label>
   <Neck.label>leher</Neck.label>
-  <RightBlade.label>pedang kanan</RightBlade.label>
-  <RightBlade.labelShort>pedang</RightBlade.labelShort>
-  <RightHand.label>kepalan tangan kanan</RightHand.label>
-  <RightHand.labelShort>kepalan tangan</RightHand.labelShort>
+  <RightBlade.label>bilah kanan</RightBlade.label>
+  <RightBlade.labelShort>bilah</RightBlade.labelShort>
+  <RightHand.label>kepalan kanan</RightHand.label>
+  <RightHand.labelShort>kepalan</RightHand.labelShort>
   <Shoulders.label>bahu</Shoulders.label>
   <Teeth.label>gigi</Teeth.label>
   <TurtleBeakAttackTool.label>paruh</TurtleBeakAttackTool.label>
   <TuskAttackTool.label>gading</TuskAttackTool.label>
   <UpperHead.label>kepala atas</UpperHead.label>
-  <Waist.label>pinggang</Waist.label>
+  <Waist.label>slot utilitas</Waist.label>
 </LanguageData>

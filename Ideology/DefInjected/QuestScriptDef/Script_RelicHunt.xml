@@ -6,9 +6,9 @@
     <li>questDescriptionPartBeforeDiscovery-&gt;First, you need to find the [relic_name]. Watch for opportunities to gather information about it.</li>
   -->
   <RelicHunt.questDescriptionRules.rulesStrings>
-    <li>questDescription(classicMode==True)-&gt;Anda telah mengetahui relik berharga berada di dekatnya.\n\n[relic_name] adalah salah satu dari [relicGlobalCount] objek kuno yang dimuliakan banyak orang. Bila Anda dapat mengumpulkannya, Anda dapat membangun reliquary untuk membuat kolonista Anda senang dan menarik peziarah kaya.</li>
-    <li>questDescription(classicMode==False)-&gt;Anda telah mengetahui relik milik [ideo_name] berada di dekatnya.\n\n[relic_name] adalah objek kuno yang dimuliakan semua [ideo_memberNamePlural]. Bila Anda dapat mengumpulkannya, Anda dapat membangun reliquary agung untuk membuat [ideo_memberNamePlural] senang, menarik peziarah kaya, dan membawa lebih banyak orang ke [ideo_name].</li>
-    <li>questDescriptionPartBeforeDiscovery-&gt;Pertama, Anda perlu menemukan [relic_name]. Waspadai peluang mengumpulkan informasi tentangnya.</li>
+    <li>questDescription(classicMode==True)-&gt;Kamu telah mengetahui relik berharga berada di dekatnya.\n\n[relic_name] adalah salah satu dari [relicGlobalCount] objek kuno yang dimuliakan banyak orang. Bila kamu dapat mengumpulkannya, kamu dapat membangun reliquary untuk membuat kolonistamu senang dan menarik peziarah kaya.</li>
+    <li>questDescription(classicMode==False)-&gt;Kamu telah mengetahui relik milik [ideo_name] berada di dekatnya.\n\n[relic_name] adalah objek kuno yang dimuliakan semua [ideo_memberNamePlural]. Bila kamu dapat mengumpulkannya, kamu dapat membangun reliquary agung untuk membuat [ideo_memberNamePlural] senang, menarik peziarah kaya, dan membawa lebih banyak orang ke [ideo_name].</li>
+    <li>questDescriptionPartBeforeDiscovery-&gt;Pertama, kamu perlu menemukan [relic_name]. Waspadai peluang mengumpulkan informasi tentangnya.</li>
   </RelicHunt.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName-&gt;The [hunt] for the [item]</li>

@@ -3,15 +3,15 @@
   <!-- EN: alchemist -->
   <Alchemist.label>alkemis</Alchemist.label>
   <!-- EN: {PAWN_nameDef} claims an extensive knowledge of alchemical practice. {PAWN_pronoun} can, using unknown archotechnological influence, transmute steel into various valuable resources. -->
-  <Alchemist.letterExtra>{PAWN_nameDef} mengaku memiliki pengetahuan luas tentang praktik alkimia. {PAWN_pronoun} dapat, menggunakan pengaruh arkhotechnologikal tak dikenal, mentransmutasikan baja menjadi berbagai sumber daya berharga.</Alchemist.letterExtra>
+  <Alchemist.letterExtra>{PAWN_nameDef} mengaku memiliki pengetahuan luas tentang praktik alkimia. {PAWN_pronoun} dapat, menggunakan pengaruh arkoteknologis tak dikenal, mentransmutasikan baja menjadi berbagai sumber daya berharga.</Alchemist.letterExtra>
   <!-- EN: body mastery -->
   <BodyMastery.label>penguasaan tubuh</BodyMastery.label>
   <!-- EN: {PAWN_nameDef}'s eyes are pure white. Using local folk knowledge, {PAWN_pronoun} has mastered {PAWN_possessive} metabolic and circadian rhythms. At least, that's what {PAWN_pronoun} claims. {PAWN_nameDef} never sleeps and doesn't need to eat, though in {PAWN_possessive} eyes you see a primal hunger. -->
-  <BodyMastery.letterExtra>Mata {PAWN_nameDef} putih murni. Menggunakan pengetahuan rakyat lokal, {PAWN_pronoun} telah menguasai ritme metabolik dan sirkadian {PAWN_possessive}. Setidaknya, itu klaim {PAWN_pronoun}. {PAWN_nameDef} tidak pernah tidur dan tidak perlu makan, meskipun dalam mata {PAWN_possessive} Anda melihat kelaparan purba.</BodyMastery.letterExtra>
+  <BodyMastery.letterExtra>Mata {PAWN_nameDef} putih murni. Menggunakan pengetahuan rakyat lokal, {PAWN_pronoun} telah menguasai ritme metabolik dan sirkadian {PAWN_possessive}. Setidaknya, itu klaim {PAWN_pronoun}. {PAWN_nameDef} tidak pernah tidur dan tidak perlu makan, meskipun dalam mata {PAWN_possessive} kamu melihat kelaparan purba.</BodyMastery.letterExtra>
   <!-- EN: death refusal -->
   <DeathRefusal.label>penolakan kematian</DeathRefusal.label>
   <!-- EN: As the former subject of a cultist ritual, {PAWN_nameDef} has the ability to defy death. Black archotechnology courses throughout {PAWN_possessive} body, allowing {PAWN_objective} to self-resurrect. When {PAWN_pronoun} does, {PAWN_possessive} flesh rapidly reforms, replacing missing organs and healing wounds. The process is, however, imperfect. -->
-  <DeathRefusal.letterExtra>Sebagai subjek ritual kultus sebelumnya, {PAWN_nameDef} memiliki kemampuan menentang kematian. Arkhotechnologi hitam mengalir di seluruh tubuh {PAWN_possessive}, memungkinkan {PAWN_objective} membangkitkan diri sendiri. Ketika {PAWN_pronoun} melakukannya, daging {PAWN_possessive} dengan cepat terbentuk kembali, mengganti organ hilang dan menyembuhkan luka. Prosesnya, bagaimanapun, tidak sempurna.</DeathRefusal.letterExtra>
+  <DeathRefusal.letterExtra>Sebagai subjek ritual kultus sebelumnya, {PAWN_nameDef} memiliki kemampuan menentang kematian. Arkoteknologi hitam mengalir di seluruh tubuh {PAWN_possessive}, memungkinkan {PAWN_objective} membangkitkan diri sendiri. Ketika {PAWN_pronoun} melakukannya, daging {PAWN_possessive} dengan cepat terbentuk kembali, mengganti organ hilang dan menyembuhkan luka. Prosesnya, bagaimanapun, tidak sempurna.</DeathRefusal.letterExtra>
   <!-- EN: fleshcrafter -->
   <Fleshcrafter.label>perajin daging</Fleshcrafter.label>
   <!-- EN: {PAWN_nameDef} claims to be gifted with the dark art of animating dead flesh. {PAWN_pronoun} can turn corpses into hideous fleshbeasts. -->
@@ -35,9 +35,9 @@
   <!-- EN: shambler overlord -->
   <ShamblerOverlord.label>penguasa shambler</ShamblerOverlord.label>
   <!-- EN: {PAWN_nameDef}'s body is riddled with corrupt archites. {PAWN_pronoun} can release them at will, creating a cloud of deadlife dust which can reanimate nearby corpses. -->
-  <ShamblerOverlord.letterExtra>Tubuh {PAWN_nameDef} dipenuhi archite korup. {PAWN_pronoun} dapat melepaskannya sesuka hati, menciptakan awan debu deadlife yang dapat menghidupkan kembali mayat di dekatnya.</ShamblerOverlord.letterExtra>
+  <ShamblerOverlord.letterExtra>Tubuh {PAWN_nameDef} dipenuhi arkite korup. {PAWN_pronoun} dapat melepaskannya sesuka hati, menciptakan awan debu deadlife yang dapat menghidupkan kembali mayat di dekatnya.</ShamblerOverlord.letterExtra>
   <!-- EN: unnatural healing -->
   <UnnaturalHealing.label>penyembuhan gaib</UnnaturalHealing.label>
   <!-- EN: {PAWN_pronoun} offers to use {PAWN_possessive} healing power to help you. -->
-  <UnnaturalHealing.letterExtra>{PAWN_pronoun} menawarkan menggunakan kekuatan penyembuhan {PAWN_possessive} untuk membantu Anda.</UnnaturalHealing.letterExtra>
+  <UnnaturalHealing.letterExtra>{PAWN_pronoun} menawarkan menggunakan kekuatan penyembuhan {PAWN_possessive} untuk membantumu.</UnnaturalHealing.letterExtra>
 </LanguageData>

@@ -3,23 +3,23 @@
   <!-- EN: Need throneroom -->
   <NeedThroneAssigned>Ruang takhta belum ditetapkan</NeedThroneAssigned>
   <!-- EN: One of your people has a royal title that requires a throneroom, but no throneroom is assigned.\n\nEnsure the title holder is assigned a throne inside a throneroom.\n\nThe throneroom should be appropriately sized and decorated to satisfy the title's specific requirements.\n\nMultiple thrones may be placed in one throneroom. -->
-  <NeedThroneAssignedDesc>Salah satu orang Anda memiliki gelar kerajaan yang mensyaratkan ruang takhta, tetapi belum ada ruang takhta yang ditetapkan.\n\nPastikan pemegang gelar memiliki takhta di dalam ruang takhta.\n\nRuang takhta harus berukuran dan didekorasi sesuai untuk memenuhi syarat khusus gelar tersebut.\n\nBeberapa takhta dapat ditempatkan dalam satu ruang takhta.</NeedThroneAssignedDesc>
+  <NeedThroneAssignedDesc>Salah satu orangmu memiliki gelar kerajaan yang mensyaratkan ruang takhta, tetapi belum ada ruang takhta yang ditetapkan.\n\nPastikan pemegang gelar memiliki takhta di dalam ruang takhta.\n\nRuang takhta harus berukuran dan didekorasi sesuai untuk memenuhi syarat khusus gelar tersebut.\n\nBeberapa takhta dapat ditempatkan dalam satu ruang takhta.</NeedThroneAssignedDesc>
   <!-- EN: Undignified bedroom -->
   <UndignifiedBedroom>Kamar tidur tak bermartabat</UndignifiedBedroom>
   <!-- EN: One of your people has a royal title that requires a bedroom with specific features. Either no bedroom is assigned, or the assigned bedroom doesn't satisfy the requirements. -->
-  <UndignifiedBedroomDesc>Salah satu orang Anda memiliki gelar kerajaan yang mensyaratkan kamar tidur dengan fitur tertentu. Entah belum ada kamar tidur yang ditetapkan, atau kamar tidur yang ditetapkan tidak memenuhi syaratnya.</UndignifiedBedroomDesc>
+  <UndignifiedBedroomDesc>Salah satu orangmu memiliki gelar kerajaan yang mensyaratkan kamar tidur dengan fitur tertentu. Entah belum ada kamar tidur yang ditetapkan, atau kamar tidur yang ditetapkan tidak memenuhi syaratnya.</UndignifiedBedroomDesc>
   <!-- EN: Title requires bedroom -->
   <NeedBedroomAssigned>Gelar mensyaratkan kamar tidur</NeedBedroomAssigned>
   <!-- EN: One of your people has a royal title that requires a personal bedroom, but no bedroom is assigned.\n\nAssign them a personal bedroom. The bedroom should be appropriately sized and decorated to satisfy the title's specific requirements. -->
-  <NeedBedroomAssignedDesc>Salah satu orang Anda memiliki gelar kerajaan yang mensyaratkan kamar tidur pribadi, tetapi belum ada kamar tidur yang ditetapkan.\n\nTetapkan kamar tidur pribadi untuknya. Kamar tidur harus berukuran dan didekorasi sesuai untuk memenuhi syarat khusus gelar tersebut.</NeedBedroomAssignedDesc>
+  <NeedBedroomAssignedDesc>Salah satu orangmu memiliki gelar kerajaan yang mensyaratkan kamar tidur pribadi, tetapi belum ada kamar tidur yang ditetapkan.\n\nTetapkan kamar tidur pribadi untuknya. Kamar tidur harus berukuran dan didekorasi sesuai untuk memenuhi syarat khusus gelar tersebut.</NeedBedroomAssignedDesc>
   <!-- EN: Undignified throneroom -->
   <UndignifiedThroneroom>Ruang takhta tak bermartabat</UndignifiedThroneroom>
   <!-- EN: One of your people has a royal title and a throne, but the throne room does not satisfy the title's requirements. -->
-  <UndignifiedThroneroomDesc>Salah satu orang Anda memiliki gelar kerajaan dan takhta, tetapi ruang takhta tidak memenuhi syarat gelar tersebut.</UndignifiedThroneroomDesc>
+  <UndignifiedThroneroomDesc>Salah satu orangmu memiliki gelar kerajaan dan takhta, tetapi ruang takhta tidak memenuhi syarat gelar tersebut.</UndignifiedThroneroomDesc>
   <!-- EN: No acceptable food -->
   <RoyalNoAcceptableFood>Tidak ada makanan yang sesuai</RoyalNoAcceptableFood>
   <!-- EN: One of your people has a royal title with specific food requirements. But there's no food available that satisfies these requirements. -->
-  <RoyalNoAcceptableFoodDesc>Salah satu orang Anda memiliki gelar kerajaan dengan syarat makanan tertentu. Namun tidak ada makanan yang tersedia dan memenuhi syarat itu.</RoyalNoAcceptableFoodDesc>
+  <RoyalNoAcceptableFoodDesc>Salah satu orangmu memiliki gelar kerajaan dengan syarat makanan tertentu. Namun tidak ada makanan yang tersedia dan memenuhi syarat itu.</RoyalNoAcceptableFoodDesc>
   <!-- EN: {0} days until requirement begins -->
   <RoomRequirementGracePeriodDesc>{0} hari sebelum syarat mulai berlaku</RoomRequirementGracePeriodDesc>
   <!-- EN: Throne not usable -->
@@ -27,9 +27,9 @@
   <!-- EN: A throne is not usable because of how it is set up: -->
   <ThroneroomInvalidConfigurationDesc>Sebuah takhta tidak dapat digunakan karena cara pemasangannya:</ThroneroomInvalidConfigurationDesc>
   <!-- EN: Monument missing blueprints -->
-  <MonumentMarkerMissingBlueprints>Monumen kekurangan gambar kerja</MonumentMarkerMissingBlueprints>
+  <MonumentMarkerMissingBlueprints>Monumen kekurangan cetak biru</MonumentMarkerMissingBlueprints>
   <!-- EN: The monument won't be completed because blueprints have not been placed for all its parts.\n\nSelect the monument marker and click "Place blueprints", or place the blueprints manually. -->
-  <MonumentMarkerMissingBlueprintsDesc>Monumen tidak akan selesai karena gambar kerja belum ditempatkan untuk semua bagiannya.\n\nPilih penanda monumen lalu klik "Tempatkan gambar kerja", atau tempatkan gambar kerja secara manual.</MonumentMarkerMissingBlueprintsDesc>
+  <MonumentMarkerMissingBlueprintsDesc>Monumen tidak akan selesai karena cetak biru belum ditempatkan untuk semua bagiannya.\n\nPilih penanda monumen lalu klik "Tempatkan cetak biru", atau tempatkan cetak biru secara manual.</MonumentMarkerMissingBlueprintsDesc>
   <!-- EN: Beacon unusable -->
   <ShipLandingBeaconUnusable>Beacon tidak dapat digunakan</ShipLandingBeaconUnusable>
   <!-- EN: A ship landing beacon is powered but can't be used. To be usable, four of these must be placed on the corners of a square at least 9 tiles wide, and the entire square area must be clear of obstructions including buildings, people, and animals. -->
@@ -55,5 +55,5 @@
   <!-- EN: An anima tree has enough anima grass to carry out the linking ceremony and level up psylink for these colonists -->
   <AnimaLinkingReadyDesc>Sebuah pohon anima memiliki cukup rumput anima untuk melaksanakan upacara penghubungan dan menaikkan level psilink bagi kolonis-kolonis ini</AnimaLinkingReadyDesc>
   <!-- EN: In order to start the ceremony, select a colonist, click the 'begin anima tree linking' button and select the anima tree you want to use. -->
-  <AnimaLinkingReadyDescExtra>Untuk memulai upacara, pilih seorang kolonis, klik tombol 'mulai penghubungan pohon anima' lalu pilih pohon anima yang ingin Anda gunakan.</AnimaLinkingReadyDescExtra>
+  <AnimaLinkingReadyDescExtra>Untuk memulai upacara, pilih seorang kolonis, klik tombol 'mulai penghubungan pohon anima' lalu pilih pohon anima yang ingin kamu gunakan.</AnimaLinkingReadyDescExtra>
 </LanguageData>

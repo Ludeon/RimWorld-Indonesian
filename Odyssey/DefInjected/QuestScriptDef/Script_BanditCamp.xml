@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <OpportunitySite_BanditCamp_Giver.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[discoveryMethod] lokasi kamp yang dikendalikan oleh [siteFaction_name]. Kamp tersebut berisi [siteFaction_pawnsPlural] yang bermusuhan, tetapi Anda tidak tahu pertahanan apa yang mereka miliki.</li>
+    <li>questDescription-&gt;[discoveryMethod] lokasi kamp yang dikendalikan oleh [siteFaction_name]. Kamp tersebut berisi [siteFaction_pawnsPlural] yang bermusuhan, tetapi kamu tidak tahu pertahanan apa yang mereka miliki.</li>
   </OpportunitySite_BanditCamp_Giver.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName->[bandit] [camp]</li>

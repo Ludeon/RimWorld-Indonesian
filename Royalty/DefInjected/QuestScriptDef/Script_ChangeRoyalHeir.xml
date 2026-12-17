@@ -4,7 +4,7 @@
     <li>questDescription->\nIn order to consecrate making [titleHeir_nameFull] the heir of [titleHolder_nameFull]'s title, you must build a monument.\n\nThe monument will be [monumentSize] in size and will require these resources (total value [monumentRequiredResourcesMarketValue_money]):\n\n[monumentRequiredResources]\n\nFailing to finish the monument within 20 days is considered to profane the ritual. Your relations with [asker_factionName] will fall by 25, and the heir will not be changed.\n\nIf the monument is destroyed within [keepMonumentTicks_duration] days after completion, your relations with [asker_factionName] will fall by [goodwillChangeIfMonumentDestroyed].</li>
   -->
   <ChangeRoyalHeir.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;\nUntuk menguduskan pembuatan [titleHeir_nameFull] pewaris gelar [titleHolder_nameFull], Anda harus membangun sebuah monumen.\n\nMonumen tersebut akan berukuran [monumentSize] dan akan membutuhkan sumber daya ini (nilai total [monumentRequiredResourcesMarketValue_money]):\n\n[monumentRequiredResources]\n\nGagal menyelesaikan monumen dalam waktu 20 hari dianggap mencemarkan ritual tersebut. Hubungan Anda dengan [asker_factionName] akan berkurang 25, dan ahli warisnya tidak akan diubah. \n\nJika monumen dihancurkan dalam waktu [keepMonumentTicks_duration] hari setelah selesai, hubungan Anda dengan [asker_factionName] akan berkurang sebesar [goodwillChangeIfMonumentDestroyed].</li>
+    <li>questDescription-&gt;\nUntuk menguduskan pembuatan [titleHeir_nameFull] pewaris gelar [titleHolder_nameFull], kamu harus membangun sebuah monumen.\n\nMonumen tersebut akan berukuran [monumentSize] dan akan membutuhkan sumber daya ini (nilai total [monumentRequiredResourcesMarketValue_money]):\n\n[monumentRequiredResources]\n\nGagal menyelesaikan monumen dalam waktu 20 hari dianggap mencemarkan ritual tersebut. Hubungan kamu dengan [asker_factionName] akan berkurang 25, dan ahli warisnya tidak akan diubah. \n\nJika monumen dihancurkan dalam waktu [keepMonumentTicks_duration] hari setelah selesai, hubungan kamu dengan [asker_factionName] akan berkurang sebesar [goodwillChangeIfMonumentDestroyed].</li>
   </ChangeRoyalHeir.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName->[titleHeir_nameDef]'s inheritance</li>
@@ -17,7 +17,7 @@
   <!-- EN: [titleHolder_nameDef]'s heir change failed -->
   <ChangeRoyalHeir.LetterTextAskerOffended.slateRef>Perubahan pewaris [titleHolder_nameDef] gagal</ChangeRoyalHeir.LetterTextAskerOffended.slateRef>
   <!-- EN: [asker_nameDef] is offended that you promised to consecrate the new inheritance, but did not build the monument within the prescribed time.\n\nYou lost 25 goodwill with [asker_faction_name]. -->
-  <ChangeRoyalHeir.LetterLabelAskerOffended.slateRef>[asker_nameDef] tersinggung karena Anda berjanji untuk menguduskan warisan baru, tetapi tidak membangun monumen dalam waktu yang ditentukan.\n\nAnda kehilangan 25 niat baik dengan [asker_faction_name].</ChangeRoyalHeir.LetterLabelAskerOffended.slateRef>
+  <ChangeRoyalHeir.LetterLabelAskerOffended.slateRef>[asker_nameDef] tersinggung karena kamu berjanji untuk menguduskan warisan baru, tetapi tidak membangun monumen dalam waktu yang ditentukan.\n\nkamu kehilangan 25 niat baik dengan [asker_faction_name].</ChangeRoyalHeir.LetterLabelAskerOffended.slateRef>
   <!-- EN: Title holder died: {SUBJECT_definite} -->
   <ChangeRoyalHeir.LetterLabelTitleHolderDied.slateRef>Pemegang gelar meninggal: {SUBJECT_definite}</ChangeRoyalHeir.LetterLabelTitleHolderDied.slateRef>
   <!-- EN: {SUBJECT_definite}, whose heir was in the process of being changed, has died. -->
@@ -29,7 +29,7 @@
   <!-- EN: Monument destroyed -->
   <ChangeRoyalHeir.LetterLabelMonumentDestroyed.slateRef>Monumen hancur</ChangeRoyalHeir.LetterLabelMonumentDestroyed.slateRef>
   <!-- EN: [asker_nameDef] is offended that you promised to consecrate the new inheritance, but allowed the monument to be ruined soon after completion.\n\nYour relations with [asker_faction_name] have fallen by [goodwillChangeIfMonumentDestroyed]. -->
-  <ChangeRoyalHeir.LetterTextMonumentDestroyed.slateRef>[asker_nameDef] tersinggung karena Anda berjanji untuk menguduskan warisan baru, tetapi membiarkan monumen itu dirusak segera setelah selesai. \n\nHubungan Anda dengan [asker_faction_name] telah putus karena [goodwillChangeIfMonumentDestroyed].</ChangeRoyalHeir.LetterTextMonumentDestroyed.slateRef>
+  <ChangeRoyalHeir.LetterTextMonumentDestroyed.slateRef>[asker_nameDef] tersinggung karena kamu berjanji untuk menguduskan warisan baru, tetapi membiarkan monumen itu dirusak segera setelah selesai. \n\nHubungan kamu dengan [asker_faction_name] telah putus karena [goodwillChangeIfMonumentDestroyed].</ChangeRoyalHeir.LetterTextMonumentDestroyed.slateRef>
   <!-- EN: New heir: [titleHeir_nameDef] -->
   <ChangeRoyalHeir.LetterLabelNewHeir.slateRef>Pewaris baru: [titleHeir_nameDef]</ChangeRoyalHeir.LetterLabelNewHeir.slateRef>
   <!-- EN: [titleHeir_nameDef] is the new heir of [titleHolder_nameDef]. -->

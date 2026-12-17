@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <BasicReleasePrisoner.gerund>melepaskan</BasicReleasePrisoner.gerund>
-  <BasicReleasePrisoner.label>lepaskan tahanan</BasicReleasePrisoner.label>
-  <BasicReleasePrisoner.verb>lepaskan</BasicReleasePrisoner.verb>
+  <BasicReleasePrisoner.gerund>membebaskan</BasicReleasePrisoner.gerund>
+  <BasicReleasePrisoner.label>bebaskan tahanan</BasicReleasePrisoner.label>
+  <BasicReleasePrisoner.verb>membebaskan</BasicReleasePrisoner.verb>
   <BuildRoofs.gerund>membangun atap</BuildRoofs.gerund>
   <BuildRoofs.label>bangun atap</BuildRoofs.label>
   <BuildRoofs.verb>membangun atap</BuildRoofs.verb>
@@ -16,7 +16,7 @@
   <CleanFilth.label>bersihkan kotoran</CleanFilth.label>
   <CleanFilth.verb>membersihkan</CleanFilth.verb>
   <ConstructDeliverResourcesToBlueprints.gerund>mengerjakan</ConstructDeliverResourcesToBlueprints.gerund>
-  <ConstructDeliverResourcesToBlueprints.label>antarkan bahan ke rancangan</ConstructDeliverResourcesToBlueprints.label>
+  <ConstructDeliverResourcesToBlueprints.label>antarkan bahan ke cetak biru</ConstructDeliverResourcesToBlueprints.label>
   <ConstructDeliverResourcesToBlueprints.verb>mengerjakan</ConstructDeliverResourcesToBlueprints.verb>
   <ConstructDeliverResourcesToFrames.gerund>mengerjakan</ConstructDeliverResourcesToFrames.gerund>
   <ConstructDeliverResourcesToFrames.label>antarkan bahan ke rangka</ConstructDeliverResourcesToFrames.label>
@@ -43,47 +43,47 @@
   <Deconstruct.label>bongkar bangunan</Deconstruct.label>
   <Deconstruct.verb>membongkar</Deconstruct.verb>
   <DeconstructForBlueprint.gerund>membongkar</DeconstructForBlueprint.gerund>
-  <DeconstructForBlueprint.label>bongkar bangunan untuk rancangan</DeconstructForBlueprint.label>
+  <DeconstructForBlueprint.label>bongkar bangunan untuk cetak biru</DeconstructForBlueprint.label>
   <DeconstructForBlueprint.verb>membongkar</DeconstructForBlueprint.verb>
   <DeliverFoodToPrisoner.gerund>mengantarkan makanan untuk</DeliverFoodToPrisoner.gerund>
   <DeliverFoodToPrisoner.label>antarkan makanan untuk tahanan</DeliverFoodToPrisoner.label>
   <DeliverFoodToPrisoner.verb>mengantarkan makanan untuk</DeliverFoodToPrisoner.verb>
   <DeliverResourcesToBlueprints.gerund>mengantarkan ke</DeliverResourcesToBlueprints.gerund>
-  <DeliverResourcesToBlueprints.label>antarkan bahan ke rancangan</DeliverResourcesToBlueprints.label>
+  <DeliverResourcesToBlueprints.label>antarkan bahan ke cetak biru</DeliverResourcesToBlueprints.label>
   <DeliverResourcesToBlueprints.verb>mengantarkan ke</DeliverResourcesToBlueprints.verb>
   <DeliverResourcesToFrames.gerund>mengantarkan ke</DeliverResourcesToFrames.gerund>
   <DeliverResourcesToFrames.label>antarkan bahan ke rangka</DeliverResourcesToFrames.label>
   <DeliverResourcesToFrames.verb>mengantarkan ke</DeliverResourcesToFrames.verb>
   <DoBillsBrew.gerund>meracik di</DoBillsBrew.gerund>
   <DoBillsBrew.label>buat minuman beralkohol</DoBillsBrew.label>
-  <DoBillsBrew.verb>brew</DoBillsBrew.verb>
+  <DoBillsBrew.verb>meracik di</DoBillsBrew.verb>
   <DoBillsButcherFlesh.gerund>menyembelih di</DoBillsButcherFlesh.gerund>
   <DoBillsButcherFlesh.label>sembelih makhluk</DoBillsButcherFlesh.label>
-  <DoBillsButcherFlesh.verb>butcher</DoBillsButcherFlesh.verb>
+  <DoBillsButcherFlesh.verb>menyembelih di</DoBillsButcherFlesh.verb>
   <DoBillsCook.gerund>memasak di</DoBillsCook.gerund>
   <DoBillsCook.label>masak makanan di kompor</DoBillsCook.label>
-  <DoBillsCook.verb>cook</DoBillsCook.verb>
+  <DoBillsCook.verb>memasak di</DoBillsCook.verb>
   <DoBillsCookCampfire.gerund>memasak di</DoBillsCookCampfire.gerund>
   <DoBillsCookCampfire.label>masak makanan di api unggun</DoBillsCookCampfire.label>
-  <DoBillsCookCampfire.verb>cook</DoBillsCookCampfire.verb>
+  <DoBillsCookCampfire.verb>memasak di</DoBillsCookCampfire.verb>
   <DoBillsCremate.gerund>mengkremasi di</DoBillsCremate.gerund>
   <DoBillsCremate.label>lakukan kremasi</DoBillsCremate.label>
-  <DoBillsCremate.verb>cremate</DoBillsCremate.verb>
+  <DoBillsCremate.verb>mengkremasi di</DoBillsCremate.verb>
   <DoBillsFabricationBench.gerund>memfabrikasi barang di</DoBillsFabricationBench.gerund>
   <DoBillsFabricationBench.label>fabrikasi barang</DoBillsFabricationBench.label>
-  <DoBillsFabricationBench.verb>fabricating things</DoBillsFabricationBench.verb>
+  <DoBillsFabricationBench.verb>memfabrikasi barang di</DoBillsFabricationBench.verb>
   <DoBillsHaulCampfire.gerund>bekerja di</DoBillsHaulCampfire.gerund>
   <DoBillsHaulCampfire.label>kerjakan pesanan produksi di api unggun</DoBillsHaulCampfire.label>
   <DoBillsHaulCampfire.verb>bekerja di</DoBillsHaulCampfire.verb>
   <DoBillsMachiningTable.gerund>bekerja di</DoBillsMachiningTable.gerund>
   <DoBillsMachiningTable.label>buat barang di meja pemesinan</DoBillsMachiningTable.label>
-  <DoBillsMachiningTable.verb>work</DoBillsMachiningTable.verb>
+  <DoBillsMachiningTable.verb>bekerja di</DoBillsMachiningTable.verb>
   <DoBillsMakeApparel.gerund>menjahit di</DoBillsMakeApparel.gerund>
   <DoBillsMakeApparel.label>buat pakaian</DoBillsMakeApparel.label>
-  <DoBillsMakeApparel.verb>tailor</DoBillsMakeApparel.verb>
+  <DoBillsMakeApparel.verb>menjahit di</DoBillsMakeApparel.verb>
   <DoBillsMakeWeapons.gerund>menempa di</DoBillsMakeWeapons.gerund>
   <DoBillsMakeWeapons.label>buat senjata</DoBillsMakeWeapons.label>
-  <DoBillsMakeWeapons.verb>smith</DoBillsMakeWeapons.verb>
+  <DoBillsMakeWeapons.verb>menempa di</DoBillsMakeWeapons.verb>
   <DoBillsMedicalAnimalOperation.gerund>mengoperasi</DoBillsMedicalAnimalOperation.gerund>
   <DoBillsMedicalAnimalOperation.label>operasi pada hewan</DoBillsMedicalAnimalOperation.label>
   <DoBillsMedicalAnimalOperation.verb>mengoperasi</DoBillsMedicalAnimalOperation.verb>
@@ -92,25 +92,25 @@
   <DoBillsMedicalHumanOperation.verb>mengoperasi</DoBillsMedicalHumanOperation.verb>
   <DoBillsProduceDrugs.gerund>memproduksi obat di</DoBillsProduceDrugs.gerund>
   <DoBillsProduceDrugs.label>sintesis obat</DoBillsProduceDrugs.label>
-  <DoBillsProduceDrugs.verb>produce drugs</DoBillsProduceDrugs.verb>
+  <DoBillsProduceDrugs.verb>memproduksi obat di</DoBillsProduceDrugs.verb>
   <DoBillsRefinery.gerund>memurnikan bahan kimia di</DoBillsRefinery.gerund>
   <DoBillsRefinery.label>bekerja di kilang</DoBillsRefinery.label>
-  <DoBillsRefinery.verb>refine chemicals</DoBillsRefinery.verb>
+  <DoBillsRefinery.verb>memurnikan bahan kimia di</DoBillsRefinery.verb>
   <DoBillsSculpt.gerund>memahat di</DoBillsSculpt.gerund>
-  <DoBillsSculpt.label>make sculptures</DoBillsSculpt.label>
-  <DoBillsSculpt.verb>sculpt</DoBillsSculpt.verb>
+  <DoBillsSculpt.label>buat barang di meja seni</DoBillsSculpt.label>
+  <DoBillsSculpt.verb>memahat di</DoBillsSculpt.verb>
   <DoBillsSmelter.gerund>melebur di</DoBillsSmelter.gerund>
   <DoBillsSmelter.label>lebur barang</DoBillsSmelter.label>
-  <DoBillsSmelter.verb>refine</DoBillsSmelter.verb>
+  <DoBillsSmelter.verb>melebur di</DoBillsSmelter.verb>
   <DoBillsStonecut.gerund>memotong blok batu di</DoBillsStonecut.gerund>
   <DoBillsStonecut.label>buat blok batu</DoBillsStonecut.label>
-  <DoBillsStonecut.verb>stonecut</DoBillsStonecut.verb>
+  <DoBillsStonecut.verb>memotong blok batu di</DoBillsStonecut.verb>
   <DoBillsUseCraftingSpot.gerund>membuat di</DoBillsUseCraftingSpot.gerund>
   <DoBillsUseCraftingSpot.label>buat barang di area kerajinan</DoBillsUseCraftingSpot.label>
-  <DoBillsUseCraftingSpot.verb>craft</DoBillsUseCraftingSpot.verb>
-  <DoExecution.gerund>doing execution on</DoExecution.gerund>
+  <DoBillsUseCraftingSpot.verb>membuat di</DoBillsUseCraftingSpot.verb>
+  <DoExecution.gerund>mengeksekusi</DoExecution.gerund>
   <DoExecution.label>eksekusi tahanan</DoExecution.label>
-  <DoExecution.verb>do execution on</DoExecution.verb>
+  <DoExecution.verb>mengeksekusi</DoExecution.verb>
   <DoctorFeedAnimals.gerund>memberi makan</DoctorFeedAnimals.gerund>
   <DoctorFeedAnimals.label>beri makan hewan</DoctorFeedAnimals.label>
   <DoctorFeedAnimals.verb>memberi makan</DoctorFeedAnimals.verb>
@@ -157,8 +157,8 @@
   <FeedPrisoner.label>beri makan tahanan</FeedPrisoner.label>
   <FeedPrisoner.verb>memberi makan</FeedPrisoner.verb>
   <FightFires.gerund>memadamkan</FightFires.gerund>
-  <FightFires.label>lawan api</FightFires.label>
-  <FightFires.verb>padamkan</FightFires.verb>
+  <FightFires.label>padamkan api</FightFires.label>
+  <FightFires.verb>memadamkan</FightFires.verb>
   <FillFermentingBarrel.gerund>mengisi</FillFermentingBarrel.gerund>
   <FillFermentingBarrel.label>isi tong fermentasi</FillFermentingBarrel.label>
   <FillFermentingBarrel.verb>mengisi</FillFermentingBarrel.verb>
@@ -185,9 +185,9 @@
   <Hack.verb>meretas</Hack.verb>
   <HandlingFeedPatientAnimals.gerund>memberi makan</HandlingFeedPatientAnimals.gerund>
   <HandlingFeedPatientAnimals.label>beri makan hewan</HandlingFeedPatientAnimals.label>
-  <HandlingFeedPatientAnimals.verb>beri makan</HandlingFeedPatientAnimals.verb>
+  <HandlingFeedPatientAnimals.verb>memberi makan</HandlingFeedPatientAnimals.verb>
   <HaulCorpses.gerund>mengangkut</HaulCorpses.gerund>
-  <HaulCorpses.label>angkut jenazah</HaulCorpses.label>
+  <HaulCorpses.label>angkut mayat</HaulCorpses.label>
   <HaulCorpses.verb>mengangkut</HaulCorpses.verb>
   <HaulGeneral.gerund>mengangkut</HaulGeneral.gerund>
   <HaulGeneral.label>angkut barang umum</HaulGeneral.label>
@@ -247,7 +247,7 @@
   <RebalanceAnimalsInPens.label>atur kembali hewan di kandang</RebalanceAnimalsInPens.label>
   <RebalanceAnimalsInPens.verb>menggiring dengan tali</RebalanceAnimalsInPens.verb>
   <Refuel.gerund>mengisi bahan bakar</Refuel.gerund>
-  <Refuel.label>refuel fuelable buildings</Refuel.label>
+  <Refuel.label>isi bahan bakar bangunan</Refuel.label>
   <Refuel.verb>mengisi bahan bakar</Refuel.verb>
   <ReleasePrisoner.gerund>membebaskan</ReleasePrisoner.gerund>
   <ReleasePrisoner.label>bebaskan tahanan</ReleasePrisoner.label>
@@ -272,7 +272,7 @@
   <Replant.verb>menanam kembali</Replant.verb>
   <Research.gerund>meneliti di</Research.gerund>
   <Research.label>lakukan penelitian</Research.label>
-  <Research.verb>research</Research.verb>
+  <Research.verb>meneliti di</Research.verb>
   <Shear.gerund>mencukur</Shear.gerund>
   <Shear.label>cukur bulu hewan</Shear.label>
   <Shear.verb>mencukur</Shear.verb>
@@ -280,7 +280,7 @@
   <Slaughter.label>sembelih hewan</Slaughter.label>
   <Slaughter.verb>menyembelih</Slaughter.verb>
   <Strip.gerund>melepaskan pakaian</Strip.gerund>
-  <Strip.label>lepaskan pakaian dari jenazah</Strip.label>
+  <Strip.label>lepaskan pakaian dari mayat</Strip.label>
   <Strip.verb>melepaskan pakaian</Strip.verb>
   <StudyArchotechStructures.gerund>mempelajari</StudyArchotechStructures.gerund>
   <StudyArchotechStructures.label>pelajari struktur arkotek</StudyArchotechStructures.label>
@@ -306,9 +306,9 @@
   <Train.gerund>melatih</Train.gerund>
   <Train.label>latih hewan</Train.label>
   <Train.verb>melatih</Train.verb>
-  <Uninstall.gerund>mencopot</Uninstall.gerund>
-  <Uninstall.label>copot bangunan</Uninstall.label>
-  <Uninstall.verb>mencopot</Uninstall.verb>
+  <Uninstall.gerund>melepas</Uninstall.gerund>
+  <Uninstall.label>lepas bangunan</Uninstall.label>
+  <Uninstall.verb>melepas</Uninstall.verb>
   <UnloadCarriers.gerund>mengosongkan</UnloadCarriers.gerund>
   <UnloadCarriers.label>kosongkan alat pengangkut</UnloadCarriers.label>
   <UnloadCarriers.verb>mengosongkan</UnloadCarriers.verb>

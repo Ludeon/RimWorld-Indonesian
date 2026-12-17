@@ -1,49 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <!-- EN: accept role -->
-  <AcceptRole.label>menerima peran</AcceptRole.label>
-  <!-- EN: blind -->
-  <Blind.label>membutakan</Blind.label>
-  <!-- EN: deliver pawn to altar -->
-  <DeliverPawnToAltar.label>mengantar pawn ke altar</DeliverPawnToAltar.label>
-  <!-- EN: deliver pawn to bed if alive then idle -->
-  <DeliverPawnToBedIfAliveThenIdle.label>mengantar pawn ke tempat tidur bila hidup, lalu menganggur</DeliverPawnToBedIfAliveThenIdle.label>
-  <!-- EN: deliver pawn to cell if alive then idle -->
-  <DeliverPawnToCellIfAliveThenIdle.label>mengantar pawn ke sel bila hidup, lalu menganggur</DeliverPawnToCellIfAliveThenIdle.label>
-  <!-- EN: drop weapon -->
-  <DropWeapon.label>menjatuhkan senjata</DropWeapon.label>
-  <!-- EN: duel -->
-  <Duel.label>duel</Duel.label>
-  <!-- EN: eat at cannibal platter -->
-  <EatAtCannibalPlatter.label>makan di piring kanibal</EatAtCannibalPlatter.label>
   <!-- EN: party -->
   <PartyCloseWander.label>pesta</PartyCloseWander.label>
   <!-- EN: dance party -->
   <PartyDance.label>pesta dansa</PartyDance.label>
-  <!-- EN: pilgrims spectate -->
-  <Pilgrims_Spectate.label>peziarah menonton</Pilgrims_Spectate.label>
   <!-- EN: playing music -->
   <PlayTargetInstrument.label>memainkan musik</PlayTargetInstrument.label>
-  <!-- EN: prepare sky lanterns -->
-  <PrepareSkyLanterns.label>menyiapkan lampion langit</PrepareSkyLanterns.label>
-  <!-- EN: sacrifice -->
-  <Sacrifice.label>mengorbankan</Sacrifice.label>
-  <!-- EN: scarify -->
-  <Scarify.label>menorehkan bekas luka</Scarify.label>
-  <!-- EN: speak on cell -->
-  <SpeakOnCell.label>berbicara di sel</SpeakOnCell.label>
-  <!-- EN: speak on cell facing spectators -->
-  <SpeakOnCellFacingSpectators.label>berbicara di sel menghadap penonton</SpeakOnCellFacingSpectators.label>
-  <!-- EN: speak on cell funeral -->
-  <SpeakOnCellFuneral.label>berbicara di sel untuk pemakaman</SpeakOnCellFuneral.label>
-  <!-- EN: speak on cell no speech bubbles -->
-  <SpeakOnCellNoSpeechBubbles.label>berbicara di sel tanpa gelembung bicara</SpeakOnCellNoSpeechBubbles.label>
-  <!-- EN: speak on cell leader -->
-  <SpeakOnCell_Leader.label>pemimpin berbicara di sel</SpeakOnCell_Leader.label>
-  <!-- EN: spectate direction socially active -->
-  <SpectateDirectionSociallyActive.label>menonton secara sosial</SpectateDirectionSociallyActive.label>
-  <!-- EN: spectate smoke circle -->
-  <SpectateSmokeCircle.label>menonton lingkaran asap</SpectateSmokeCircle.label>
-  <!-- EN: stand on cell -->
-  <StandOnCell.label>berdiri di sel</StandOnCell.label>
 </LanguageData>

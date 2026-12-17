@@ -10,7 +10,7 @@
   <AncientComplex_Mission.questContentRules.rulesStrings>
     <li>terminalHackedMessage-&gt;Terminal diretas. {COUNT} / [terminalCount] selesai.</li>
     <li>passengersIncapableOfHackingDialogLabel-&gt;[passengersSingularOrPlural] tidak mampu meretas.</li>
-    <li>passengersIncapableOfHackingDialogText-&gt;Shuttle untuk misi '[resolvedQuestName]' tidak memiliki penumpang yang mampu meretas. Anda harus mengirim setidaknya satu orang yang mampu meretas untuk menyelidiki kompleks kuno.</li>
+    <li>passengersIncapableOfHackingDialogText-&gt;Shuttle untuk misi '[resolvedQuestName]' tidak memiliki penumpang yang mampu meretas. Kamu harus mengirim setidaknya satu orang yang mampu meretas untuk menyelidiki kompleks kuno.</li>
     <li>passengersSingularOrPlural(colonistCount==1)-&gt;penumpang</li>
     <li>passengersSingularOrPlural(colonistCount&gt;=2)-&gt;para penumpang</li>
   </AncientComplex_Mission.questContentRules.rulesStrings>
@@ -44,7 +44,7 @@
     <li>colonistsSingularOrPlural(colonistCount&gt;=2)-&gt;colonists</li>
   -->
   <AncientComplex_Mission.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[asker_nameDef], [asker_faction_leaderTitle] dari [asker_faction_name], telah menemukan kompleks kuno pada jarak jauh. [asker_pronoun] percaya kompleks itu berisi informasi tentang relik yang dikenal sebagai [relic_name].\n\n[asker_nameDef] tidak dapat menyisihkan orang untuk menyelidikinya, tetapi berharap Anda dapat membantu dengan memasok tepat [colonistCount] [colonistsSingularOrPlural] untuk melaksanakan investigasi.\n\nKompleks berisi ancaman tak dikenal dan juga dicari musuh [asker_nameDef], [enemyFaction_name].\n\n[asker_pronoun] akan mengirim shuttle untuk menjemput kolonista Anda, membawa mereka ke kompleks, dan membawa mereka pulang setelahnya. Mereka akan diberi makan dan dirawat dalam perjalanan.\n\nSetelah Anda mendarat, Anda harus meretas semua terminal di kompleks dalam [timeoutTicks_duration].</li>
+    <li>questDescription-&gt;[asker_nameDef], [asker_faction_leaderTitle] dari [asker_faction_name], telah menemukan kompleks kuno pada jarak jauh. [asker_pronoun] percaya kompleks itu berisi informasi tentang relik yang dikenal sebagai [relic_name].\n\n[asker_nameDef] tidak dapat menyisihkan orang untuk menyelidikinya, tetapi berharap kamu dapat membantu dengan memasok tepat [colonistCount] [colonistsSingularOrPlural] untuk melaksanakan investigasi.\n\nKompleks berisi ancaman tak dikenal dan juga dicari musuh [asker_nameDef], [enemyFaction_name].\n\n[asker_pronoun] akan mengirim shuttle untuk menjemput kolonistamu, membawa mereka ke kompleks, dan membawa mereka pulang setelahnya. Mereka akan diberi makan dan dirawat dalam perjalanan.\n\nSetelah kamu mendarat, kamu harus meretas semua terminal di kompleks dalam [timeoutTicks_duration].</li>
     <li>colonistsSingularOrPlural(colonistCount==1)-&gt;kolonis</li>
     <li>colonistsSingularOrPlural(colonistCount&gt;=2)-&gt;kolonis</li>
   </AncientComplex_Mission.questDescriptionRules.rulesStrings>

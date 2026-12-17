@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <!-- EN: {FACTION_name} distress signal -->
-  <DistressCall_Fleshbeasts.label>sinyal distress {FACTION_name}</DistressCall_Fleshbeasts.label>
+  <DistressCall_Fleshbeasts.label>sinyal darurat {FACTION_name}</DistressCall_Fleshbeasts.label>
   <!-- EN: You've intercepted a distress signal from this outpost. The threat is unknown, but the caller offered everything in the camp as a reward for help. -->
-  <DistressCall_Fleshbeasts.description>Anda telah mencegat sinyal distress dari pos terdepan ini. Ancamannya tidak diketahui, tetapi penelepon menawarkan segalanya di kamp sebagai imbalan bantuan.</DistressCall_Fleshbeasts.description>
+  <DistressCall_Fleshbeasts.description>Kamu telah mencegat sinyal darurat dari pos terdepan ini. Ancamannya tidak diketahui, tetapi pemanggil menawarkan segala yang ada di kamp sebagai imbalan bantuan.</DistressCall_Fleshbeasts.description>
   <!-- EN: Investigating {0}. -->
   <DistressCall_Fleshbeasts.approachingReportString>Menyelidiki {0}.</DistressCall_Fleshbeasts.approachingReportString>
   <!-- EN: Investigate {0} -->

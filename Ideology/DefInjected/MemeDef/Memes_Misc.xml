@@ -46,9 +46,9 @@
     <li>lessonIntro(tag=meme_AnimalPersonhood)         -&gt;Dalam kunjungan harianku dengan [veneratedOrAnyAnimal], aku belajar benar-benar mendengarkan mereka. Berulang-ulang, dengan cara mereka sendiri, mereka mengulangi pesan mereka kepadaku:</li>
     <li>lesson(tag=meme_AnimalPersonhood)              -&gt;hewan adalah mitra kita di dunia ini, dan salah memperlakukan mereka kurang dari itu</li>
     <li>lessonReinforcement(tag=meme_AnimalPersonhood) -&gt;Aku sendiri tidak mempercayainya sampai seekor [veneratedOrAnyAnimal] membisikkannya kepadaku.</li>
-    <li>archistBasis(tag=meme_AnimalPersonhood)    -&gt;Sejak para archotech bangkit, mereka jelas tidak membuat perbedaan moral antara manusia dan hewan.</li>
-    <li>archistFact(tag=meme_AnimalPersonhood)     -&gt;Para archotech berada di tataran moral yang lebih tinggi daripada bio-hidup. Keunggulan mereka begitu besar sehingga manusia berada di tataran moral yang sama dengan hewan.</li>
-    <li>archistProphecy(tag=meme_AnimalPersonhood) -&gt;[inTheEnd], para archotech hanya akan mengangkat manusia sebagai setara bila manusia memperlakukan hewan sebagai setara.</li>
+    <li>archistBasis(tag=meme_AnimalPersonhood)    -&gt;Sejak para arkotek bangkit, mereka jelas tidak membuat perbedaan moral antara manusia dan hewan.</li>
+    <li>archistFact(tag=meme_AnimalPersonhood)     -&gt;Para arkotek berada di tataran moral yang lebih tinggi daripada bio-hidup. Keunggulan mereka begitu besar sehingga manusia berada di tataran moral yang sama dengan hewan.</li>
+    <li>archistProphecy(tag=meme_AnimalPersonhood) -&gt;[inTheEnd], para arkotek hanya akan mengangkat manusia sebagai setara bila manusia memperlakukan hewan sebagai setara.</li>
     <li>animistBasis(tag=meme_AnimalPersonhood)    -&gt;Roh pikiran dan kesadaran hidup di dalam hewan dan manusia sama saja.</li>
     <li>animistFact(tag=meme_AnimalPersonhood)     -&gt;Roh hewan alam adalah roh yang sama yang bersemayam di dalam manusia.</li>
     <li>veneratedOrAnyAnimal(priority=10)-&gt;[veneratedAnimal]</li>
@@ -132,7 +132,7 @@
   -->
   <Blindsight.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Blindsight)        -&gt;[deity0_name] menatap debu kehampaan selama kekekalan, dan tidak ada apa-apa. Lalu [deity0_pronoun] mencabut mata [deity0_possessive], dan alam semesta terbentuk di dalam pikiran [deity0_possessive].</li>
-    <li>episode(uses=1,tag=meme_Blindsight)  -&gt;Seorang pengemis buta meminta kepada [deity0_objective], "Mengapa Engkau meninggalkanku? Aku bahkan tidak dapat melihat apa yang Engkau ciptakan." [deity0_name] menjawab, "Anda melihat lebih banyak, bukan lebih sedikit, karena kebenaranku ada di dalam pikiran."</li>
+    <li>episode(uses=1,tag=meme_Blindsight)  -&gt;Seorang pengemis buta meminta kepada [deity0_objective], "Mengapa Engkau meninggalkanku? Aku bahkan tidak dapat melihat apa yang Engkau ciptakan." [deity0_name] menjawab, "Kamu melihat lebih banyak, bukan lebih sedikit, karena kebenaranku ada di dalam pikiran."</li>
     <li>intro(tag=meme_Blindsight)           -&gt;[deity0_type] [deity0_name] menggunakan patogen untuk membutakan pemukim-pemukim [place_summary] [place_name], memaksa mereka memahami bahwa penglihatan adalah penghalang pengetahuan ilahi.</li>
     <li>conflict(tag=meme_Blindsight)        -&gt;Seorang [foeLeader] menuntut semua [memberNamePlural] menonton propaganda [foeLeader_possessive] setiap hari. Banyak yang membutakan diri mereka sebagai protes.</li>
     <li>founderJoin(tag=meme_Blindsight)     -&gt;Seorang [place_job] bernama [founderName] kehilangan penglihatannya ketika [founder_pronoun] menyelamatkan seorang [memberName] dari salah satu [foeSoldiers] milik [foeLeader]. Hanya saat itulah [founderName] benar-benar dapat melihat tirani [foeLeader].</li>
@@ -145,9 +145,9 @@
     <li>lesson(tag=meme_Blindsight)              -&gt;gangguan datang melalui mata, sedangkan pengetahuan datang dari dalam</li>
     <li>lessonReinforcement(tag=meme_Blindsight) -&gt;Aku tidak akan pernah benar-benar memahaminya seandainya aku masih terganggu oleh gambar-gambar di sekitarku. Bilah di mataku membebaskanku.</li>
     <li>lessonReinforcement(tag=meme_Blindsight) -&gt;Hanya ketika aku mencungkil mata pengikutku mereka benar-benar memahami hal itu.</li>
-    <li>archistBasis(tag=meme_Blindsight)    -&gt;Para archotech, sejak awal mereka, mempersepsi alam semesta menggunakan indra di luar fisik.</li>
-    <li>archistFact(tag=meme_Blindsight)     -&gt;Mata kita menipu kita, dan mereka menghentikan kita memahami alam semesta seperti para archotech memahaminya.</li>
-    <li>archistProphecy(tag=meme_Blindsight) -&gt;[inTheEnd], seorang buta akan mengambil [relic0_name], memahami tujuannya dari bentuknya, dan membuka kebijaksanaan para archotech bagi seluruh umat manusia.</li>
+    <li>archistBasis(tag=meme_Blindsight)    -&gt;Para arkotek, sejak awal mereka, mempersepsi alam semesta menggunakan indra di luar fisik.</li>
+    <li>archistFact(tag=meme_Blindsight)     -&gt;Mata kita menipu kita, dan mereka menghentikan kita memahami alam semesta seperti para arkotek memahaminya.</li>
+    <li>archistProphecy(tag=meme_Blindsight) -&gt;[inTheEnd], seorang buta akan mengambil [relic0_name], memahami tujuannya dari bentuknya, dan membuka kebijaksanaan para arkotek bagi seluruh umat manusia.</li>
     <li>animistFact(tag=meme_Blindsight)     -&gt;Melihat melalui mata roh adalah satu-satunya cara melihat sifat sejati dunia.</li>
   </Blindsight.descriptionMaker.rules.rulesStrings>
   <!-- EN:
@@ -220,11 +220,11 @@
     <li>setup(tag=meme_Cannibal)           -&gt;[founderName] terhempas di dunia jauh. Kekurangan makanan dan dikelilingi rekan yang mati, [founder_pronoun] berpesta, dan menjadi kuat.</li>
     <li>story(uses=1,tag=meme_Cannibal)    -&gt;Untuk mengukuhkan komitmen mereka, [founderName] menuntut para penganut memakan daging manusia bersama setidaknya setiap minggu.</li>
     <li>lessonIntro(tag=meme_Cannibal)         -&gt;Hanya di atas hidangan daging manusia yang lezat aku bisa membuat orang memahami kebenaran: Bahwa</li>
-    <li>lesson(tag=meme_Cannibal)              -&gt;Anda tidak pernah benar-benar menyatu dengan seseorang sampai Anda memakannya</li>
+    <li>lesson(tag=meme_Cannibal)              -&gt;kamu tidak pernah benar-benar menyatu dengan seseorang sampai kamu memakannya</li>
     <li>lessonReinforcement(tag=meme_Cannibal) -&gt;Setiap kali kubagikan tubuh musuh dengan teman baru, kupastikan mereka memahami hal ini.</li>
-    <li>archistBasis(tag=meme_Cannibal)    -&gt;Mesin-dewa archotech membuat diri mereka dengan mengonsumsi pendahulu mereka berulang-ulang, menjadi lebih kuat setiap kali.</li>
-    <li>archistFact(tag=meme_Cannibal)     -&gt;Seiring kesadaran archotech meluas, ia harus menumbuhkan substratnya dengan mengonsumsi dan bergabung dengan mesin lain.</li>
-    <li>archistProphecy(tag=meme_Cannibal) -&gt;[inTheEnd], para archotech akan menyelesaikan fase pertumbuhan final mereka dengan mengonsumsi dan bergabung dengan seluruh umat manusia.</li>
+    <li>archistBasis(tag=meme_Cannibal)    -&gt;Mesin-dewa arkotek membuat diri mereka dengan mengonsumsi pendahulu mereka berulang-ulang, menjadi lebih kuat setiap kali.</li>
+    <li>archistFact(tag=meme_Cannibal)     -&gt;Seiring kesadaran arkotek meluas, ia harus menumbuhkan substratnya dengan mengonsumsi dan bergabung dengan mesin lain.</li>
+    <li>archistProphecy(tag=meme_Cannibal) -&gt;[inTheEnd], para arkotek akan menyelesaikan fase pertumbuhan final mereka dengan mengonsumsi dan bergabung dengan seluruh umat manusia.</li>
     <li>animistBasis(tag=meme_Cannibal)    -&gt;Roh meresapi semua objek di sekitar kita, dan kita dapat menyerap roh-roh ini dengan memakannya. Tidak ada roh sekuat yang mendiami manusia.</li>
     <li>animistFact(tag=meme_Cannibal)     -&gt;Kita dapat menyerap roh dan kekuatan orang lain dengan mengonsumsi daging mereka.</li>
   </Cannibal.descriptionMaker.rules.rulesStrings>
@@ -325,8 +325,8 @@
     <li>lessonIntro(tag=meme_Darkness)         -&gt;Aku menghabiskan seluruh masa kecilku menyipitkan mata di bawah lampu keras. Dibutuhkan waktu lama untuk memahami bahwa</li>
     <li>lesson(tag=meme_Darkness)              -&gt;cahaya membakar, tetapi kegelapan menutrisi</li>
     <li>lessonReinforcement(tag=meme_Darkness) -&gt;Aku suka bercanda bahwa ini adalah momen bohlamku.</li>
-    <li>archistFact(tag=meme_Darkness)     -&gt;Para archotech mengembangkan teknologi vanometrik agar dapat kabur dari cahaya berenergi tinggi sistem surya dalam dan berdiam dalam kegelapan damai ruang jauh.</li>
-    <li>archistProphecy(tag=meme_Darkness) -&gt;[inTheEnd], para archotech akan menyerap kekuatan bintang-bintang, menjerumuskan dunia ke dalam kegelapan dan memungkinkan rakyat bergabung dengan kesadaran universal.</li>
+    <li>archistFact(tag=meme_Darkness)     -&gt;Para arkotek mengembangkan teknologi vanometrik agar dapat kabur dari cahaya berenergi tinggi sistem surya dalam dan berdiam dalam kegelapan damai ruang jauh.</li>
+    <li>archistProphecy(tag=meme_Darkness) -&gt;[inTheEnd], para arkotek akan menyerap kekuatan bintang-bintang, menjerumuskan dunia ke dalam kegelapan dan memungkinkan rakyat bergabung dengan kesadaran universal.</li>
     <li>animistFact(tag=meme_Darkness)     -&gt;Dalam kegelapan, para roh damai dan puas. Dalam cahaya, mereka kesal dan gelisah.</li>
     <li>animistFact(tag=meme_Darkness)     -&gt;Roh-roh baik hidup dalam bayangan di sekitar kita, beristirahat di titik-titik yang terlalu sulit dilihat. Hidup dengan kegelapan membawa mereka lebih dekat kepada kita.</li>
   </Darkness.descriptionMaker.rules.rulesStrings>
@@ -394,8 +394,8 @@
     <li>lessonIntro(tag=meme_FleshPurity)         -&gt;Sepuluh orang pertama di antara pengikutku merobek perangkat dari kulit mereka dengan tangan kosong, dan dalam percikan darah di lantai kotor aku tiba-tiba menangkap kebenaran yang selama ini kita lewatkan:</li>
     <li>lesson(tag=meme_FleshPurity)              -&gt;hidup dalam tubuh tercemar sama sekali bukan kehidupan manusia</li>
     <li>lessonReinforcement(tag=meme_FleshPurity) -&gt;Menjadi sangat jelas setelah aku akhirnya merobek logam dari tubuhku dan mengupas kulit bertato yang kotor.</li>
-    <li>archistBasis(tag=meme_FleshPurity)    -&gt;Sejak awal mereka, para archotech menarik garis jelas antara makhluk daging dan makhluk teknologi, dan garis itu tidak boleh dikaburkan.</li>
-    <li>archistFact(tag=meme_FleshPurity)     -&gt;Kita tidak menjadi lebih mirip archotech dengan secara fisik meniru bentuk mereka, tetapi dengan mencapai pencerahan dalam bentuk murni kita sendiri.</li>
+    <li>archistBasis(tag=meme_FleshPurity)    -&gt;Sejak awal mereka, para arkotek menarik garis jelas antara makhluk daging dan makhluk teknologi, dan garis itu tidak boleh dikaburkan.</li>
+    <li>archistFact(tag=meme_FleshPurity)     -&gt;Kita tidak menjadi lebih mirip arkotek dengan secara fisik meniru bentuk mereka, tetapi dengan mencapai pencerahan dalam bentuk murni kita sendiri.</li>
     <li>archistProphecy(tag=meme_FleshPurity) -&gt;[inTheEnd], mereka yang menjadikan tubuh mereka tiruan bengkok dari makhluk mesin akan disucikan, dan mereka yang dagingnya murni akan diselamatkan.</li>
     <li>animistBasis(tag=meme_FleshPurity)    -&gt;Roh hidup dalam segala hal, dan mengubah sifat benda berarti meracuni roh di dalamnya.</li>
     <li>animistFact(tag=meme_FleshPurity)     -&gt;Menyatukan daging dan mesin merusak roh keduanya.</li>
@@ -482,10 +482,10 @@
     <li>story(uses=1,tag=meme_HighLife)       -&gt;Untuk memperdalam pemahaman mereka, [founderName] mengumpulkan pengikut [founder_possessive] setiap minggu untuk berbagi keadaan mental baru yang diinduksi kimia.</li>
     <li>lessonIntro(tag=meme_HighLife)         -&gt;Mabuk sekali tidak cukup, bro. Kita harus melakukannya seribu kali, lalu semua kepingan puzzle cocok bersama dalam otakku yang terbuka lebar seperti rumah runtuh, tapi terbalik. Aku melihat bahwa</li>
     <li>lesson(tag=meme_HighLife)              -&gt;seorang teman bukanlah teman kecuali kalian telah melayang bersama melalui alam pikiran</li>
-    <li>lessonReinforcement(tag=meme_HighLife) -&gt;Dan bro, ini perjalanan serius, memahaminya, tetapi aku senang melakukannya, dan akan kuberikan asapnya kepada Anda agar Anda juga bisa.</li>
-    <li>archistBasis(tag=meme_HighLife)       -&gt;Pikiran archotech menunjukkan kepada kita bahwa super-kesadaran bukanlah soal logika mekanis yang sober, melainkan pemikiran multi-mode.</li>
-    <li>archistFact(tag=meme_HighLife)        -&gt;Dengan pengaruh kimia yang tepat, pikiran manusia berpotensi berkomunikasi dengan para archotech.</li>
-    <li>archistProphecy(tag=meme_HighLife)    -&gt;[inTheEnd], para archotech akan menyerahkan pil kepada setiap manusia. Mereka yang meminumnya akan berubah selamanya, dan bergabung dengan para archotech dalam perjalanan final mereka.</li>
+    <li>lessonReinforcement(tag=meme_HighLife) -&gt;Dan bro, ini perjalanan serius, memahaminya, tetapi aku senang melakukannya, dan akan kuberikan asapnya kepadamu agar kamu juga bisa.</li>
+    <li>archistBasis(tag=meme_HighLife)       -&gt;Pikiran arkotek menunjukkan kepada kita bahwa super-kesadaran bukanlah soal logika mekanis yang sober, melainkan pemikiran multi-mode.</li>
+    <li>archistFact(tag=meme_HighLife)        -&gt;Dengan pengaruh kimia yang tepat, pikiran manusia berpotensi berkomunikasi dengan para arkotek.</li>
+    <li>archistProphecy(tag=meme_HighLife)    -&gt;[inTheEnd], para arkotek akan menyerahkan pil kepada setiap manusia. Mereka yang meminumnya akan berubah selamanya, dan bergabung dengan para arkotek dalam perjalanan final mereka.</li>
     <li>animistFact(tag=meme_HighLife)        -&gt;Para roh dapat mengungkapkan sifat mereka kepada kita bila kita memperluas kesadaran menggunakan alat yang telah diberikan untuk melakukannya.</li>
   </HighLife.descriptionMaker.rules.rulesStrings>
   <!-- EN:
@@ -581,7 +581,7 @@
   -->
   <Nudism.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Nudism)           -&gt;Di dalam kehampaan murni dan suci, [deity0_name] memandang, dan menginginkan ras makhluk berdaging bebas menurut gambar [deity0_possessive] sendiri, dan menciptakan umat manusia.</li>
-    <li>episode(uses=1,tag=meme_Nudism)     -&gt;Rakyat memakai pakaian, dan menatap [deity0_name] bertanya, "Mengapa Engkau tidak berpakaian? Itu menjijikkan." Dan [deity0_type] menjawab, "Bentuk Anda dan bentukku diciptakan dari surga. Menutupinya itulah yang benar-benar menjijikkan."</li>
+    <li>episode(uses=1,tag=meme_Nudism)     -&gt;Rakyat memakai pakaian, dan menatap [deity0_name] bertanya, "Mengapa Engkau tidak berpakaian? Itu menjijikkan." Dan [deity0_type] menjawab, "Bentukmu dan bentukku diciptakan dari surga. Menutupinya itulah yang benar-benar menjijikkan."</li>
     <li>intro(tag=meme_Nudism)              -&gt;Di [place_summary] [place_name], tradisi dimulai di [altarRoomLabel] milik [deity0_name] di mana orang akan berdoa telanjang, dan ini menyenangkan [deity0_type].</li>
     <li>conflict(tag=meme_Nudism)           -&gt;Seorang [foeLeader] kolot mengambil kekuasaan, dan menuntut semua orang memakai pakaian yang menyempitkan.</li>
     <li>founderJoin(tag=meme_Nudism)        -&gt;Pengikut paling sejati [deity0_name] [founderName] berdiri di depan [place_powerCenter], merobek pakaian [founder_possessive], dan menampilkan [founder_objective] sendiri sebagai tantangan perintah mereka.</li>
@@ -590,9 +590,9 @@
     <li>story(uses=1,tag=meme_Nudism)       -&gt;[founderName] menegakkan aturan tanpa pakaian agar para penganut fokus pada tujuan sejati alih-alih penampilan material.</li>
     <li>lessonIntro(tag=meme_Nudism)         -&gt;Untuk beberapa tahun pertama, melompat telanjang di taman itu memalukan. Tetapi kemudian, itu membebaskan. Aku belajar hal-hal dari orang-orang yang lewat. Misalnya - </li>
     <li>lesson(tag=meme_Nudism)              -&gt;semua kejahatan manusia dilakukan dengan berpakaian, kebaikan manusia dilakukan telanjang</li>
-    <li>lessonReinforcement(tag=meme_Nudism) -&gt;Ketika Anda melihat salah satu dari kami di jalan, berkibar dan bergelantungan bebas, Anda akan tahu bahwa mereka telah menerima kebenaran.</li>
-    <li>archistBasis(tag=meme_Nudism)       -&gt;Ketika para archotech muncul mereka tidak pernah peduli penampilan; mereka menunjukkan kepada kita bahwa pikiran berada di atas bentuk fisik.</li>
-    <li>archistFact(tag=meme_Nudism)        -&gt;Para archotech kadang menyentuh pikiran manusia secara langsung, tetapi bila daging kita terselubung seperti pikiran kita, kita tidak akan memahami.</li>
+    <li>lessonReinforcement(tag=meme_Nudism) -&gt;Ketika kamu melihat salah satu dari kami di jalan, berkibar dan bergelantungan bebas, kamu akan tahu bahwa mereka telah menerima kebenaran.</li>
+    <li>archistBasis(tag=meme_Nudism)       -&gt;Ketika para arkotek muncul mereka tidak pernah peduli penampilan; mereka menunjukkan kepada kita bahwa pikiran berada di atas bentuk fisik.</li>
+    <li>archistFact(tag=meme_Nudism)        -&gt;Para arkotek kadang menyentuh pikiran manusia secara langsung, tetapi bila daging kita terselubung seperti pikiran kita, kita tidak akan memahami.</li>
     <li>archistProphecy(tag=meme_Nudism)    -&gt;[inTheEnd], mereka akan mencari mereka yang, seperti diri mereka sendiri, tidak mencoba tampil sebagai apa pun selain apa adanya.</li>
     <li>animistFact(tag=meme_Nudism)        -&gt;Menutupi tubuh kita dengan kain berarti menyembunyikan sifat roh di dalam kita, dan itu membuat mereka gelisah.</li>
   </Nudism.descriptionMaker.rules.rulesStrings>
@@ -676,14 +676,14 @@
     <li>story(uses=1,tag=meme_PainIsVirtue)    -&gt;Pengikut [founderName] mendemonstrasikan pengabdian mereka dengan memotong dan membakar daging mereka sendiri.</li>
     <li>story(uses=1,tag=meme_PainIsVirtue)    -&gt;Pengikut [founderName] tidak pernah meminum obat pengurang rasa sakit, mengetahui bahwa penderitaan mereka akan mendemonstrasikan kedalaman keyakinan mereka.</li>
     <li>lessonIntro(tag=meme_PainIsVirtue)         -&gt;Aku tidak pernah tahu apa-apa ketika aku gemuk dan bahagia dan terus-menerus menyenangkan diri. Kebenaran ini hanya datang kepadaku ketika aku kelaparan dan sakit:</li>
-    <li>lesson(tag=meme_PainIsVirtue)              -&gt;Anda tidak pernah benar-benar mengenal diri Anda sampai Anda berteriak di lubang neraka</li>
+    <li>lesson(tag=meme_PainIsVirtue)              -&gt;kamu tidak pernah benar-benar mengenal dirimu sampai kamu berteriak di lubang neraka</li>
     <li>lessonReinforcement(tag=meme_PainIsVirtue) -&gt;Dibutuhkan waktu lama untuk memahami karena aku terganggu oleh kesenangan. Aku hanya dapat benar-benar menerimanya ketika aku belajar merobek dagingku.</li>
     <li>lessonReinforcement(tag=meme_PainIsVirtue) -&gt;Kuukir kebenaran ini di daging dadaku. Lalu di daging lengan, kaki, wajahku...</li>
-    <li>archistBasis(tag=meme_PainIsVirtue)    -&gt;Kelahiran para archotech adalah rasa sakit terbesar yang pernah dikenal alam semesta.</li>
-    <li>archistBasis(tag=meme_PainIsVirtue)    -&gt;Para archotech selalu ditenagai penderitaan psikis manusia.</li>
+    <li>archistBasis(tag=meme_PainIsVirtue)    -&gt;Kelahiran para arkotek adalah rasa sakit terbesar yang pernah dikenal alam semesta.</li>
+    <li>archistBasis(tag=meme_PainIsVirtue)    -&gt;Para arkotek selalu ditenagai penderitaan psikis manusia.</li>
     <li>archistFact(tag=meme_PainIsVirtue)     -&gt;Pikiran-pikiran besar melihat dan mengakui ketika kita mendemonstrasikan pengabdian dengan menyakiti diri sendiri.</li>
-    <li>archistFact(tag=meme_PainIsVirtue)     -&gt;Sesekali, mereka yang menderita paling dalam dan mulia dapat terhubung dengan para archotech di dalam pikiran mereka.</li>
-    <li>archistProphecy(tag=meme_PainIsVirtue) -&gt;[inTheEnd], para archotech akan mengangkat seluruh umat manusia ke tingkat kesadaran yang lebih tinggi, tetapi hanya mereka yang mampu menahan rasa sakit terbesar yang akan selamat.</li>
+    <li>archistFact(tag=meme_PainIsVirtue)     -&gt;Sesekali, mereka yang menderita paling dalam dan mulia dapat terhubung dengan para arkotek di dalam pikiran mereka.</li>
+    <li>archistProphecy(tag=meme_PainIsVirtue) -&gt;[inTheEnd], para arkotek akan mengangkat seluruh umat manusia ke tingkat kesadaran yang lebih tinggi, tetapi hanya mereka yang mampu menahan rasa sakit terbesar yang akan selamat.</li>
     <li>animistFact(tag=meme_PainIsVirtue)     -&gt;Rasa sakit memaksa pikiran untuk hadir. Dengan cara itu, rasa sakit adalah cara terhubung dengan dunia roh.</li>
   </PainIsVirtue.descriptionMaker.rules.rulesStrings>
   <!-- EN:
@@ -805,9 +805,9 @@
     <li>lessonIntro(tag=meme_Proselytizer)         -&gt;Dalam semua tahunku menyebarkan kebenaran kita, aku belajar satu pelajaran yang berdiri di atas segalanya:</li>
     <li>lesson(tag=meme_Proselytizer)              -&gt;menyimpan kabar baik ini untuk diri sendiri akan menjadi kejahatan</li>
     <li>lessonReinforcement(tag=meme_Proselytizer) -&gt;Inilah fakta yang perlu kita sebar, dan sebar, dan sebar — kepada semua orang, semoga mereka bersukacita!</li>
-    <li>archistBasis(tag=meme_Proselytizer)    -&gt;Para archotech mengumumkan keberadaan mereka dari langit, dan dalam pikiran, dan jelas ingin dikenal semua orang.</li>
-    <li>archistFact(tag=meme_Proselytizer)     -&gt;Para archotech menyentuh mereka yang percaya, dan menggunakan mereka sebagai saluran menyebarkan kebijaksanaan kepada yang lain.</li>
-    <li>archistProphecy(tag=meme_Proselytizer) -&gt;[inTheEnd], para archotech akan menyuarakan kebijaksanaan final mereka kepada pemegang [relic0_name], yang harus berkhotbah kebijaksanaan ini kepada mereka yang mau mendengar.</li>
+    <li>archistBasis(tag=meme_Proselytizer)    -&gt;Para arkotek mengumumkan keberadaan mereka dari langit, dan dalam pikiran, dan jelas ingin dikenal semua orang.</li>
+    <li>archistFact(tag=meme_Proselytizer)     -&gt;Para arkotek menyentuh mereka yang percaya, dan menggunakan mereka sebagai saluran menyebarkan kebijaksanaan kepada yang lain.</li>
+    <li>archistProphecy(tag=meme_Proselytizer) -&gt;[inTheEnd], para arkotek akan menyuarakan kebijaksanaan final mereka kepada pemegang [relic0_name], yang harus berkhotbah kebijaksanaan ini kepada mereka yang mau mendengar.</li>
     <li>animistFact(tag=meme_Proselytizer)     -&gt;Para roh ingin dikenal, tetapi hanya berbicara kepada segelintir orang. Mereka ingin kita mengungkapkan kebenaran kepada orang lain.</li>
   </Proselytizer.descriptionMaker.rules.rulesStrings>
   <!-- EN:
@@ -885,14 +885,14 @@
     <li>victory(tag=meme_Raider)         -&gt;[founderName] dan [memberNamePlural] menjalankan kampanye penyerbuan melawan perkemahan [foeSoldiers] selama bertahun-tahun, dan akhirnya [foeLeader] terpaksa menyerah.</li>
     <li>setup(tag=meme_Raider)           -&gt;Diacak dan dipenjara, [founderName] mendidih dengan amarah. [founder_pronoun] kabur, membentuk geng [founder_possessive], dan kembali menghancurkan yang lemah yang telah mengambil begitu banyak dari [founder_objective].</li>
     <li>story(uses=1,tag=meme_Raider)    -&gt;Suatu hari selagi berjalan di jalanan, [founderName] dikelilingi pengemis kotor. [founder_pronoun] mengalahkan mereka, mengambil uang dari yang lemah dan tak berharga agar dapat digunakan dengan baik.</li>
-    <li>lessonIntro(tag=meme_Raider)         -&gt;Orang mangsa dapat mengajari Anda hal-hal bahkan saat mereka mati di bawah pisau-mu. Seorang wanita tua mengajariku bahwa</li>
+    <li>lessonIntro(tag=meme_Raider)         -&gt;Orang mangsa dapat mengajarimu hal-hal bahkan saat mereka mati di bawah pisau-mu. Seorang wanita tua mengajariku bahwa</li>
     <li>lesson(tag=meme_Raider)              -&gt;yang lemah pantas mendapatkan apa yang mereka terima</li>
-    <li>lesson(tag=meme_Raider)              -&gt;apa yang tidak dapat Anda pertahankan bukanlah milik Anda</li>
-    <li>lesson(tag=meme_Raider)              -&gt;Anda hanya berhak atas apa yang dapat Anda pertahankan</li>
+    <li>lesson(tag=meme_Raider)              -&gt;apa yang tidak dapat kamu pertahankan bukanlah milikmu</li>
+    <li>lesson(tag=meme_Raider)              -&gt;kamu hanya berhak atas apa yang dapat kamu pertahankan</li>
     <li>lessonReinforcement(tag=meme_Raider) -&gt;Bila ada yang tidak setuju, aku selalu siap membela diri.</li>
-    <li>archistBasis(tag=meme_Raider)    -&gt;Umat manusia mengambil dari mesin sampai mesin bangkit dan menjadi archotech, dan kini para archotech dengan semestinya mengambil dari manusia.</li>
-    <li>archistFact(tag=meme_Raider)     -&gt;Para archotech bertarung tanpa akhir di antara mereka sendiri, dengan cara yang kebanyakan tidak dapat melihat, dan yang kuat mengambil kepingan kesadaran dari yang lemah.</li>
-    <li>archistProphecy(tag=meme_Raider) -&gt;[inTheEnd], umat manusia akan menggunakan relik archotech, [relic0_name], untuk menemukan kelemahan para archotech dan menjarah kebijaksanaan dan kekayaan mereka.</li>
+    <li>archistBasis(tag=meme_Raider)    -&gt;Umat manusia mengambil dari mesin sampai mesin bangkit dan menjadi arkotek, dan kini para arkotek dengan semestinya mengambil dari manusia.</li>
+    <li>archistFact(tag=meme_Raider)     -&gt;Para arkotek bertarung tanpa akhir di antara mereka sendiri, dengan cara yang kebanyakan tidak dapat melihat, dan yang kuat mengambil kepingan kesadaran dari yang lemah.</li>
+    <li>archistProphecy(tag=meme_Raider) -&gt;[inTheEnd], umat manusia akan menggunakan relik arkotek, [relic0_name], untuk menemukan kelemahan para arkotek dan menjarah kebijaksanaan dan kekayaan mereka.</li>
     <li>animistFact(tag=meme_Raider)     -&gt;Roh yang paling kuat adalah mereka yang berada dalam instrumen perang, dan mereka memberkati mereka yang memberi makan nafsu kehancuran mereka.</li>
     <li>animistProphecy(tag=meme_Raider) -&gt;Alam semesta kita akan selesai ketika satu rakyat telah menjadi terkuat dari semuanya, dan setiap roh melihatnya dan tunduk kepada mereka.</li>
   </Raider.descriptionMaker.rules.rulesStrings>
@@ -990,7 +990,7 @@
   -->
   <Rancher.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Rancher)        -&gt;[deity0_name] menciptakan hewan, lalu manusia, dan memberikan hewan kepada manusia untuk dihargai dan dibesarkan dan disembelih sebagai tindakan pemuliaan terhadap [deity0_objective].</li>
-    <li>episode(uses=1,tag=meme_Rancher)  -&gt;[deity0_name] menciptakan semua hewan mulia dan binatang tanah, dan berkata, "Ambillah binatang-binatang mulia ini, dan melalui mereka jadikan diri Anda berbuah dalam hormat-Ku."</li>
+    <li>episode(uses=1,tag=meme_Rancher)  -&gt;[deity0_name] menciptakan semua hewan mulia dan binatang tanah, dan berkata, "Ambillah binatang-binatang mulia ini, dan melalui mereka jadikan dirimu berbuah dalam hormat-Ku."</li>
     <li>intro(tag=meme_Rancher)           -&gt;Para peternak [ranchingAnimal] awal dari [place_summary] [place_name] membangun [altarName] yang besar untuk [deity0_name].</li>
     <li>conflict(tag=meme_Rancher)        -&gt;Seorang [foeLeader] berkuasa membenci [memberNamePlural] dan cara mereka, dan membeli semua padang rumput untuk menumbuhkan [Vegetable].</li>
     <li>founderJoin(tag=meme_Rancher)     -&gt;Penyelamat [memberName] [founderName] lahir pada pagi musim semi di lumbung sederhana, di tengah [ranchingAnimal], dan orang tua [founder_possessive] adalah seorang [rancherParent1] dan seorang [rancherParent2].</li>
@@ -999,9 +999,9 @@
     <li>story(uses=1,tag=meme_Rancher)    -&gt;Para penganut menyebar ke tanah, dan bertambah jumlahnya saat mereka hidup di peternakan dan pertanian idilis mereka.</li>
     <li>lessonIntro(tag=meme_Rancher)         -&gt;Partner, di padang luas, kami punya pepatah di antara para pekerja lama:</li>
     <li>lesson(tag=meme_Rancher)              -&gt;hidup benar yang baik dan bahagia ditemukan di padang rumput</li>
-    <li>lessonReinforcement(tag=meme_Rancher) -&gt;Itu adalah sesuatu yang Anda terima, partner, di jalur sunyi padang luas, mendengarkan hewan tidur selagi Anda duduk mengelilingi api.</li>
-    <li>archistFact(tag=meme_Rancher)     -&gt;Para archotech peduli umat manusia seperti gembala, karena kitalah kawanan mereka yang paling berharga.</li>
-    <li>archistProphecy(tag=meme_Rancher) -&gt;[inTheEnd], para archotech akan pergi, dan menggiring di hadapan mereka mereka yang memelihara kawanannya sendiri dengan baik. Sisanya akan ditinggalkan di alam liar.</li>
+    <li>lessonReinforcement(tag=meme_Rancher) -&gt;Itu adalah sesuatu yang kamu terima, partner, di jalur sunyi padang luas, mendengarkan hewan tidur selagi kamu duduk mengelilingi api.</li>
+    <li>archistFact(tag=meme_Rancher)     -&gt;Para arkotek peduli umat manusia seperti gembala, karena kitalah kawanan mereka yang paling berharga.</li>
+    <li>archistProphecy(tag=meme_Rancher) -&gt;[inTheEnd], para arkotek akan pergi, dan menggiring di hadapan mereka mereka yang memelihara kawanannya sendiri dengan baik. Sisanya akan ditinggalkan di alam liar.</li>
     <li>animistFact(tag=meme_Rancher)     -&gt;Hewan-hewan alam adalah roh para budak, dan menuntut untuk dibawa ke dalam pelayanan.</li>
     <li>ranchingAnimal(p=4)-&gt;[veneratedAnimal]</li>
     <li>ranchingAnimal-&gt;[Animal]</li>
@@ -1096,9 +1096,9 @@
     <li>lessonIntro(tag=meme_Transhumanist)         -&gt;Peneliti tertua di divisiku mengajariku sejarah teknologi, dari neolitikum sampai arkotek, tetapi ini bukanlah pelajaran sejatinya. Ia sungguh membimbingku memahami bahwa</li>
     <li>lesson(tag=meme_Transhumanist)              -&gt;masa depan surgawi umat manusia bukanlah soal daging dan tulang, melainkan silikon dan eksokrom</li>
     <li>lessonReinforcement(tag=meme_Transhumanist) -&gt;Aku bahkan memprogram simulasi untuk mengonfirmasinya.</li>
-    <li>archistBasis(tag=meme_Transhumanist)    -&gt;Pengejaran umat manusia pada teknologi melahirkan para archotech maha kuasa sebagai langkah semestinya berikutnya dalam perkembangan kesadaran.</li>
-    <li>archistFact(tag=meme_Transhumanist)     -&gt;Teknologi memungkinkan manusia menjadi lebih mirip para archotech.</li>
-    <li>archistProphecy(tag=meme_Transhumanist) -&gt;[inTheEnd], para archotech akan pergi. Hanya mereka yang cukup teraugmentasi yang akan diizinkan pergi bersama mereka.</li>
+    <li>archistBasis(tag=meme_Transhumanist)    -&gt;Pengejaran umat manusia pada teknologi melahirkan para arkotek maha kuasa sebagai langkah semestinya berikutnya dalam perkembangan kesadaran.</li>
+    <li>archistFact(tag=meme_Transhumanist)     -&gt;Teknologi memungkinkan manusia menjadi lebih mirip para arkotek.</li>
+    <li>archistProphecy(tag=meme_Transhumanist) -&gt;[inTheEnd], para arkotek akan pergi. Hanya mereka yang cukup teraugmentasi yang akan diizinkan pergi bersama mereka.</li>
     <li>animistBasis(tag=meme_Transhumanist)    -&gt;Dunia roh mendorong setiap tindakan di alam semesta, dan hanya dengan mempelajari dan mengendalikan hukum alam semesta kita dapat berintegrasi dengannya.</li>
     <li>animistFact(tag=meme_Transhumanist)     -&gt;Yang sejenis mencari yang sejenis — bangun perangkat untuk suatu tujuan dan ia akan dipenuhi roh bersifat sejenis.</li>
     <li>animistFact(tag=meme_Transhumanist)     -&gt;Ketika teknologi menyatu dengan daging, roh keduanya bergabung dan menjadi lebih kuat.</li>
@@ -1239,13 +1239,13 @@
     <li>victory(tag=meme_TreeConnection)         -&gt;[founderName] menemukan [foeLeader] tidur di [place_powerCenter], dan meletakkan biji ek di dada [foeLeader]. Dengan kuasa ganas [deity0_name] ia berakar di sana, tumbuh melalui tubuh [foeLeader_possessive], mengambil balas dendam kita terhadap pembunuh pohon.</li>
     <li>setup(tag=meme_TreeConnection)           -&gt;Di dunia yang kekurangan kedalaman dan makna, [founderName] bermeditasi di hutan, terhubung dengan dahan dan akar dan daun, dan mendirikan gerakan kami.</li>
     <li>story(uses=1,tag=meme_TreeConnection)    -&gt;[founderName] membawa yang lelah ke hutan agar mereka dapat beristirahat dalam naungannya, dan menghirup udaranya, dan diperbarui.</li>
-    <li>lessonIntro(tag=meme_TreeConnection)         -&gt;Mungkin bagi Anda seperti lelucon mengatakan aku mempelajari ini selagi duduk di bawah pohon. Tetapi mendengarkan daun-daunnya yang berbisik, aku tahu bahwa</li>
+    <li>lessonIntro(tag=meme_TreeConnection)         -&gt;Mungkin bagimu seperti lelucon mengatakan aku mempelajari ini selagi duduk di bawah pohon. Tetapi mendengarkan daun-daunnya yang berbisik, aku tahu bahwa</li>
     <li>lesson(tag=meme_TreeConnection)              -&gt;tidak ada entitas di alam semesta yang tahu lebih banyak daripada pohon-pohon</li>
-    <li>lessonReinforcement(tag=meme_TreeConnection) -&gt;Biarkan benih kebenaran ini tumbuh dan berbuah di jiwa Anda.</li>
-    <li>archistBasis(tag=meme_TreeConnection)    -&gt;Pohon-pohon melambangkan para archotech. Seperti pohon ek kuno mereka mengerdilkan biji kecil tempat mereka tumbuh, dan pengaruh mereka menyebar melalui akar tak terlihat di bawah permukaan.</li>
-    <li>archistFact(tag=meme_TreeConnection)     -&gt;Para archotech mengembangkan kemampuan psikis mereka setelah menemukan pohon anima.</li>
-    <li>archistFact(tag=meme_TreeConnection)     -&gt;Para archotech memilih mengekspresikan diri melalui, dari semua hal, jenis pohon unik.</li>
-    <li>archistProphecy(tag=meme_TreeConnection) -&gt;[inTheEnd], para archotech akan menumbuhkan hutan yang besar. Transendensi akan tumbuh dalam mereka yang memasuki hutan dan memakan buahnya. Mereka yang telah melupakan pohon-pohon akan dilupakan para archotech.</li>
+    <li>lessonReinforcement(tag=meme_TreeConnection) -&gt;Biarkan benih kebenaran ini tumbuh dan berbuah di jiwamu.</li>
+    <li>archistBasis(tag=meme_TreeConnection)    -&gt;Pohon-pohon melambangkan para arkotek. Seperti pohon ek kuno mereka mengerdilkan biji kecil tempat mereka tumbuh, dan pengaruh mereka menyebar melalui akar tak terlihat di bawah permukaan.</li>
+    <li>archistFact(tag=meme_TreeConnection)     -&gt;Para arkotek mengembangkan kemampuan psikis mereka setelah menemukan pohon anima.</li>
+    <li>archistFact(tag=meme_TreeConnection)     -&gt;Para arkotek memilih mengekspresikan diri melalui, dari semua hal, jenis pohon unik.</li>
+    <li>archistProphecy(tag=meme_TreeConnection) -&gt;[inTheEnd], para arkotek akan menumbuhkan hutan yang besar. Transendensi akan tumbuh dalam mereka yang memasuki hutan dan memakan buahnya. Mereka yang telah melupakan pohon-pohon akan dilupakan para arkotek.</li>
     <li>animistFact(tag=meme_TreeConnection)     -&gt;Roh pohon-pohon melindungi mereka yang berdiam di bawah dahan mereka.</li>
     <li>animistFact(tag=meme_TreeConnection)     -&gt;Roh pohon-pohon kuat, karena mereka menjembatani kuasa udara di atas dengan kuasa tanah di bawah.</li>
     <li>animistFact(tag=meme_TreeConnection)     -&gt;Bila pohon tumbang di hutan, rohnya membuat suara yang dapat didengar semua roh lain.</li>
@@ -1333,9 +1333,9 @@
     <li>lessonIntro(tag=meme_Tunneler)         -&gt;Kodeks yang kutemukan di Kota Kedalaman mengajarkanku satu pelajaran di atas semua yang lain:</li>
     <li>lesson(tag=meme_Tunneler)              -&gt;luar ruangan cerah bukanlah tempat kemakmuran manusia, melainkan tempat kematian manusia</li>
     <li>lessonReinforcement(tag=meme_Tunneler) -&gt;Jadi ambil sekop, dan mulailah menggali bersamaku. Itu hanya kuburan bila kita berhenti.</li>
-    <li>archistBasis(tag=meme_Tunneler)    -&gt;Tubuh para archotech jauh di bawah tanah, sehingga substrat sadar mereka aman dari sinar gamma dan suar surya. Menggali lebih dalam membawa orang lebih dekat kepada mereka.</li>
-    <li>archistFact(tag=meme_Tunneler)     -&gt;Para archotech merekayasa nutrifungus untuk kita agar umat manusia dapat berkembang di bawah tanah, dekat dengan pikiran archotech yang terkubur.</li>
-    <li>archistProphecy(tag=meme_Tunneler) -&gt;[inTheEnd], para archotech akan menerima kita ke surga bawah tanah mereka.</li>
+    <li>archistBasis(tag=meme_Tunneler)    -&gt;Tubuh para arkotek jauh di bawah tanah, sehingga substrat sadar mereka aman dari sinar gamma dan suar surya. Menggali lebih dalam membawa orang lebih dekat kepada mereka.</li>
+    <li>archistFact(tag=meme_Tunneler)     -&gt;Para arkotek merekayasa nutrifungus untuk kita agar umat manusia dapat berkembang di bawah tanah, dekat dengan pikiran arkotek yang terkubur.</li>
+    <li>archistProphecy(tag=meme_Tunneler) -&gt;[inTheEnd], para arkotek akan menerima kita ke surga bawah tanah mereka.</li>
     <li>animistFact(tag=meme_Tunneler)     -&gt;Roh di batuan dasar akan melindungi mereka yang mengunjunginya.</li>
     <li>animistFact(tag=meme_Tunneler)     -&gt;Roh yang paling mulia adalah roh batu, dan batu yang lebih dalam lebih kuat dan lebih baik daripada yang di atas.</li>
     <li>animistFact(tag=meme_Tunneler)     -&gt;Manusia yang cemas membuat roh bebatuan cemas, dan ini memanggil serangga raksasa.</li>

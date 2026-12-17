@@ -15,3 +15,5 @@ jobs:
           python-version: "3.12"
       - name: Validasi statis XML
         run: python3 tools/validate.py
+      - name: Uji build paket mod
+        run: python3 tools/build_pack.py --zip
