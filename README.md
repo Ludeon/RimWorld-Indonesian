@@ -6,21 +6,6 @@
 
 ---
 
-## 📌 Status: repo ini sekarang rumah utama pengembangan
-
-Mulai **16 Desember 2026**, fork ini menjadi rumah utama pengembangan aktif terjemahan Bahasa Indonesia RimWorld 1.7.
-
-PR penggabungan 1.7 ([PR #6](https://github.com/Ludeon/RimWorld-Indonesian/pull/6)) sudah digabung ke `master` repo resmi [Ludeon/RimWorld-Indonesian](https://github.com/Ludeon/RimWorld-Indonesian) pada 16 Desember 2026, termasuk terjemahan kontributor lama yang dipertahankan. Fork ini tetap diteruskan sebagai titik pengembangan aktif dan rilis paket terbaru.
-
-- **Unduh paket jadi:** lihat [Releases](https://github.com/Alkirhmdni/RimWorld-Indonesian/releases) (ekstrak/memuat sebagai language pack, lalu pilih Bahasa Indonesia di opsi bahasa game).
-- **Bangun sendiri dari sumber:** `python3 tools/build_pack.py --zip`
-- **Validasi:** `python3 tools/validate.py` dan `python3 GenerateProgress.py`
-- Paket pribadi lama tetap tersedia di [Rimworld-indonesian-translation](https://github.com/Alkirhmdni/Rimworld-indonesian-translation).
-
-> Isi kedua repo diselaraskan secara berkala; rilis paket terbaru selalu pertama kali tersedia dari repo ini.
-
----
-
 ## 📝 Cara Berkontribusi | How to Contribute  
 1. Fork repositori ini  
 2. Lakukan perubahan terjemahan di repositori Anda  
