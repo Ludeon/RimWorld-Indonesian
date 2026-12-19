@@ -1,7 +1,84 @@
 # Changelog
 
 Semua perubahan penting paket bahasa ini dicatat di sini.
-Versi mengikuti pola `v<versi game>.<revisi>` (rilis terakhir sebelum ini: v1.7.3).
+Versi mengikuti pola `v<versi game>.<revisi>` (rilis terakhir sebelum ini: v1.7.9).
+
+## v1.7.10 — 19 Desember 2026
+
+Rilis untuk RimWorld 1.6 dan 1.7. Basis: **v1.7.9**. Fokus rilis ini
+adalah naturalisasi kalimat tempur, interaksi sosial, transisi, dan teks
+UI yang sebelumnya terasa kaku atau merupakan terjemahan literal.
+
+### Interaksi sosial dan hewan
+
+- Label `AnimalChat` menjadi “mengobrol dengan hewan” dan `KindWords`
+  menjadi “kata-kata baik”.
+- Seluruh `r_logentry` dan `rulesStrings` pada InteractionDef disusun
+  ulang agar subjek, objek, dan posesif mengikuti urutan Indonesia.
+  Bentuk pasif yang janggal diubah menjadi aktif.
+- Frasa literal seperti “uang muka”, “membalikkan [RECIPIENT_possessive]”,
+  “respon minim”, “menjadi terangsang”, dan “bercakap” diganti dengan
+  padanan natural: “pendekatan itu”, “membalikkan badan”, “tanggapan
+  seadanya”, “merasa tergoda”, dan “mengobrol”.
+- Interaksi hewan: “mencium/meringkuk” menjadi “menggosokkan hidung/
+  merapat manja”; bagian tubuh dan tindakan pelatihan diselaraskan.
+
+### RulePack tempur dan pertempuran
+
+- Menyusun ulang template pada `Combat_MeleeIncludes`,
+  `Combat_MeleeDamageIncludes`, `Combat_WoundIncludes`,
+  `Combat_SkillIncludes`, `Combat_FailIncludes`, `Combat_DeflectIncludes`,
+  `Combat_Hit`, `Combat_Deflect`, `Combat_Miss`, `Combat_Dodge`,
+  `Combat_RangedBase`, `Combat_RangedFire`, `Combat_RangedFire_Thrown`,
+  `Combat_RangedDamage`, `Combat_RangedDeflect`, `Combat_RangedMiss`,
+  `Combat_ExplosionImpact`, `Damage_*`, `DamageEvent_*`, `Maneuver_*`,
+  dan `Transitions_*`.
+- `damaged_past`/`destroyed_past` yang berupa kata sifat atau pasif
+  diubah menjadi verba aktif transitif agar cocok dengan subjek
+  `[INITIATOR_definite]`.
+- `damaged_inf` pada manuver menjadi nomina aksi (“tebasan”, “tusukan”,
+  “pukulan”, “cakaran”, “colekan”, “gigitan”) sehingga natural dalam
+  “melancarkan ... terhadap ...” dan “menghindari ...”.
+- Urutan posesif dan arah ditata ulang, misalnya
+  `[WEAPON_label] [INITIATOR_possessive]`,
+  `[destroyed_targets] milik [RECIPIENT_definite]`, dan
+  `ke arah [RECIPIENT_definite]`.
+- `[to]` dan `destroyed_suffix` disusun agar menghasilkan “menjadi
+  kepingan”, “menjadi serpihan”, dan sejenisnya. Kata rusak seperti
+  “tkamus”, “penggembalaan”, “karoming”, “dirindukan”, “nyaring”,
+  “penumpasan”, dan “pemecahan” diperbaiki.
+- Nama rule, kondisi, `p=`, urutan `<li>`, serta token `[...]`/`{...}`
+  dipertahankan sesuai EN; hanya teks RHS yang dilokalkan.
+
+### Transisi, kematian, dan efek
+
+- Menghapus “menjadi” yang janggal sebelum `[collapsemeta]`/`[die]`.
+- `collapse`/`collapsed`/`die`/`died` diganti kata natural (“ambruk”,
+  “terkulai”, “meninggal”, “tewas”).
+- Ledakan: “meledakkan diri”, “meletus”, urutan `[fireball]` dengan
+  warna/bahan kimia, serta “serpihan/kepingan” dan “ke mana-mana”
+  diperbaiki.
+
+### Teks UI dan status
+
+- `MainButtonDef`: memperbaiki deskripsi `Assign` yang terpotong, serta
+  `Animals`, `Wildlife`, `Research`, `Quests`, dan `World`.
+- `Misc_Gameplay`: `DeterioratingBecauseOf` menjadi “Sedang memburuk”,
+  status pendinginan memakai “membusuk dalam {0}”, dan
+  `DeterioratingDueToLackOfMaintenance` memakai “kurangnya perawatan”.
+
+### Validasi
+
+- `python3 tools/validate.py`: 1.193 file XML, 0 masalah.
+- `python3 tools/check_en.py`: OK (tidak ada key hilang/asing;
+  placeholder numerik cocok).
+- Komparasi ketat EN vs ID untuk kluster RulePack yang diubah: urutan
+  defName, jumlah `<li>`, LHS/kondisi/`p=`, dan multiset token sesuai.
+- Build 6 DLC: 1.271 file, 1.194 XML, 0 XML rusak.
+- Diuji di game dengan Core, Royalty, Biotech, dan Odyssey:
+  TranslationReport menunjukkan General load errors 0 dan Def-injected
+  load errors 0. Entri missing yang tersisa berasal dari mod pihak
+  ketiga yang belum diterjemahkan.
 
 ## v1.7.9 — 17 Desember 2026
 

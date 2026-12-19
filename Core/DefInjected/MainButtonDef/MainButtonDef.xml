@@ -7,17 +7,17 @@
   <Work.label>pekerjaan</Work.label>
   <Schedule.description>Jadwalkan aktivitas kolonis ke waktu tertentu dalam hari, dan tetapkan area yang diizinkan mereka.</Schedule.description>
   <Schedule.label>jadwal</Schedule.label>
-  <Assign.description>Tetapkan perilaku pada kolonis seperti apa yang harus mereka pakai, obat apa yang harus mereka konsumsi, atau bagaimana merespons e</Assign.description>
+  <Assign.description>Tetapkan perilaku kolonis, seperti pakaian yang harus mereka kenakan, obat yang harus mereka konsumsi, atau cara mereka merespons musuh.</Assign.description>
   <Assign.label>tugaskan</Assign.label>
-  <Animals.description>Konfigurasikan bagaimana hewan ternak koloni harus diperlakukan.</Animals.description>
+  <Animals.description>Atur bagaimana hewan jinak koloni harus diperlakukan.</Animals.description>
   <Animals.label>hewan</Animals.label>
-  <Wildlife.description>Daftar buar liar di area dan tetapkan mereka untuk berburu atau diperlihatkan.</Wildlife.description>
+  <Wildlife.description>Daftar hewan liar di area dan tetapkan untuk diburu atau dijinakkan.</Wildlife.description>
   <Wildlife.label>liar</Wildlife.label>
-  <Research.description>Periksa dan keputusan proyek penelitian.</Research.description>
+  <Research.description>Periksa dan tentukan proyek penelitian.</Research.description>
   <Research.label>penelitian</Research.label>
-  <Quests.description>Lihat quest yang tersedia, aktif, dan historis.</Quests.description>
+  <Quests.description>Lihat misi yang tersedia, aktif, dan historis.</Quests.description>
   <Quests.label>misi</Quests.label>
-  <World.description>Periksa peta dunia, bentuk, dan kelola karavan.</World.description>
+  <World.description>Periksa peta dunia, bentuk dan kelola karavan.</World.description>
   <World.label>dunia</World.label>
   <History.description>Tinjau catatan historis.</History.description>
   <History.label>sejarah</History.label>

@@ -133,7 +133,7 @@
   <DeterioratingOutdoors>di luar ruangan</DeterioratingOutdoors>
   <DeterioratingRaining>hujan</DeterioratingRaining>
   <Protected>terlindungi</Protected>
-  <DeterioratingBecauseOf>Memburuk</DeterioratingBecauseOf>
+  <DeterioratingBecauseOf>Sedang memburuk</DeterioratingBecauseOf>
   <DeteriorateInDuration>Akan memburuk dalam {0}.</DeteriorateInDuration>
   <Map>Peta</Map>
   <CaravanDetectedRaidCountdown>{0} hingga musuh tiba</CaravanDetectedRaidCountdown>
@@ -537,8 +537,8 @@
   <RotStateRotting>Membusuk</RotStateRotting>
   <RotStateDessicated>Mengering</RotStateDessicated>
   <CurrentlyFrozen>Beku</CurrentlyFrozen>
-  <CurrentlyRefrigerated>Didinginkan, basi dalam {0}</CurrentlyRefrigerated>
-  <NotRefrigerated>Tidak didinginkan, basi dalam {0}</NotRefrigerated>
+  <CurrentlyRefrigerated>Didinginkan, membusuk dalam {0}</CurrentlyRefrigerated>
+  <NotRefrigerated>Tidak didinginkan, membusuk dalam {0}</NotRefrigerated>
   <OverADecade>lebih dari satu dekade</OverADecade>
   <LessThanADay>kurang dari sehari</LessThanADay>
   <ShotBy>Ditembak oleh {1_labelShort}</ShotBy>
@@ -721,7 +721,7 @@
   <ActivityIconBurning>Terbakar</ActivityIconBurning>
   <ActivityIconFormingCaravan>Membentuk karavan</ActivityIconFormingCaravan>
   <DueForMaintenance>Perlu dirawat.</DueForMaintenance>
-  <DeterioratingDueToLackOfMaintenance>Memburuk karena kurang perawatan.</DeterioratingDueToLackOfMaintenance>
+  <DeterioratingDueToLackOfMaintenance>Memburuk karena kurangnya perawatan.</DeterioratingDueToLackOfMaintenance>
   <ProgressToNextLump>Progres menuju bongkahan berikutnya</ProgressToNextLump>
   <ResourceBelow>Sumber daya di bawah</ResourceBelow>
   <ProgressToNextPortion>Progres menuju bagian berikutnya</ProgressToNextPortion>
