@@ -24,8 +24,8 @@
   </Combat_Hit.rulePack.rulesStrings>
   <Combat_Deflect.rulePack.rulesStrings>
     <li>r_logentry(p=0.5)-&gt;[INITIATOR_definite] [damaged_past] [atMaybe] [RECIPIENT_definite] di dalam [recipient_part0_label] [deflected_result].</li>
-    <li>r_logentry(p=0.3)-&gt;[INITIATOR_definite], wielding [INITIATOR_possessive] [WEAPON_label] [expertly], [damaged_past] [RECIPIENT_definite] in the [recipient_part0_label] [deflected_result].</li>
-    <li>r_logentry(p=0.3)-&gt;[INITIATOR_definite] hit [RECIPIENT_definite] with a [damaged_inf] from [implement] [deflected_result].</li>
+    <li>r_logentry(p=0.3)-&gt;[INITIATOR_definite] [skillAdvMaybe] [damaged_past] [atMaybe] [RECIPIENT_definite] dengan [implement] [deflected_result].</li>
+    <li>r_logentry(p=0.3)-&gt;[INITIATOR_definite] [skillAdvMaybe] [damaged_past] [atMaybe] [RECIPIENT_definite] [deflected_result].</li>
     <li>r_logentry(p=0.1)-&gt;[INITIATOR_definite], [skillDescMelee], [damaged_past] [RECIPIENT_definite] di dalam [recipient_part0_label] [deflected_result].</li>
     <li>r_logentry(p=0.1)-&gt;[INITIATOR_definite] memukul [RECIPIENT_definite] dengan [damaged_inf] dari [implement] [deflected_result].</li>
     <li>r_logentry(p=0.1)-&gt;[INITIATOR_definite] [skillAdvMaybe] menggunakan [implement] hingga [damaged_inf] [RECIPIENT_definite] [deflected_result].</li>
@@ -33,8 +33,8 @@
     <li>skillAdvMaybe-&gt;[skillAdv]</li>
     <li>atMaybe-&gt;</li>
     <li>atMaybe-&gt;pada</li>
-    <li>deflected_result-&gt; [adverb_deflected]</li>
-    <li>deflected_result-&gt;, [deflected_consequence]</li>
+    <li>deflected_result-&gt;, tetapi [TOOL_label] [deflected] mati [harmlessly_opt]</li>
+    <li>deflected_result-&gt;, [deflecting] mati [RECIPIENT_possessive] pelindung [harmlessly_opt]</li>
     <li>harmlessly_opt(p=4)-&gt;</li>
     <li>harmlessly_opt-&gt;[harmlessly]</li>
     <li>harmlessly-&gt;tidak berbahaya</li>
@@ -61,12 +61,12 @@
     <li>skillAdvMaybe-&gt;</li>
     <li>skillAdvMaybe-&gt;[skillAdv]</li>
     <li>failtype(p=5)-&gt;dirindukan</li>
-    <li>failtype-&gt;missed</li>
+    <li>failtype-&gt;tersandung</li>
     <li>failtype-&gt;tersandung</li>
     <li>failtype-&gt;gagal</li>
     <li>failtype-&gt;gagal</li>
     <li>result(p=4)-&gt;tapi meleset</li>
-    <li>result-&gt;but missed</li>
+    <li>result-&gt;tapi hanya mengenai udara</li>
     <li>result-&gt;tapi ayunannya melebar</li>
     <li>result-&gt;tapi tersandung pada detik terakhir</li>
     <li>result(INITIATOR_flesh!=Mechanoid)-&gt;tapi ragu-ragu pada detik terakhir</li>

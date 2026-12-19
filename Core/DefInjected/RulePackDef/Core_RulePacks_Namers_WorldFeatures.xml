@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <WorldFeatureNamerCommon.rulePack.rulesStrings>
-    <li>r_name-&gt;[metaprefix] [standardname]</li>
+    <li>r_name-&gt;[narrative_name] [terrain_word]</li>
     <li>r_name(p=0.05)-&gt;[storyname] [terrain_word]</li>
     <li>narrative_name(p=12)-&gt;[WordTribal]</li>
     <li>narrative_name(p=12)-&gt;[PlaceOutlander]</li>
@@ -15,7 +15,7 @@
     <li>narrative_name-&gt;[Color] [Animal]</li>
     <li>narrative_name-&gt;[AdjectiveNatural] [Animal]</li>
     <li>narrative_name-&gt;[Animal] [BodyPart]</li>
-    <li>storyname(p=50)-&gt;[subject]'s [maybe_basic_adjective] [story_result]</li>
+    <li>storyname(p=50)-&gt;[story_result] [subject]</li>
     <li>storyname(p=2)-&gt;[BodyPart] [subject]</li>
     <li>storyname-&gt;[Gore] [subject]</li>
     <li>subject(p=5)-&gt;[NamePerson]</li>
@@ -111,15 +111,15 @@
   <NamerLake.rulePack.rulesStrings>
     <li>r_name-&gt;danau [narrative_name]</li>
     <li>terrain_word(p=6)-&gt;danau</li>
-    <li>terrain_word-&gt;sea</li>
+    <li>terrain_word-&gt;kolam</li>
     <li>terrain_word-&gt;baskom</li>
     <li>terrain_word-&gt;waduk</li>
-    <li>terrain_word(p=0.3)-&gt;lagoon</li>
+    <li>terrain_word(p=0.3)-&gt;genangan air</li>
     <li>terrain_word(p=0.3)-&gt;danau</li>
   </NamerLake.rulePack.rulesStrings>
   <NamerSea.rulePack.rulesStrings>
     <li>terrain_word(p=6)-&gt;laut</li>
-    <li>terrain_word-&gt;lake</li>
+    <li>terrain_word-&gt;laguna</li>
     <li>terrain_word-&gt;laut</li>
   </NamerSea.rulePack.rulesStrings>
   <NamerOcean.rulePack.rulesStrings>

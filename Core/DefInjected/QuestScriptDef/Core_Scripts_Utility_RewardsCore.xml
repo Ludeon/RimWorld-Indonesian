@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <Util_JoinerWalkIn.questDescriptionRules.rulesStrings>
-    <li>rewardDescription-&gt;seorang [joiner_title] berusia [joiner_age] tahun bernama [joiner_nameDef] akan tiba dan bergabung dengan Anda. [joiner_relationInfo]</li>
+    <li>rewardDescription-&gt;seorang [joiner_title] berusia [joiner_age] tahun bernama [joiner_nameDef] akan tiba dan bergabung dengan kamu. [joiner_relationInfo]</li>
   </Util_JoinerWalkIn.questDescriptionRules.rulesStrings>
   <Util_JoinerDropIn.questDescriptionRules.rulesStrings>
     <li>rewardDescription-&gt;seorang [joiner_title] berusia [joiner_age] tahun bernama [joiner_nameDef] akan tiba dengan kapsul transport.[joinerFactionInfo][joiner_relationInfo]</li>

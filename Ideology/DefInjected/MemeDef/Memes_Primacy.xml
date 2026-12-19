@@ -35,9 +35,9 @@
     <li>lesson(tag=meme_HumanPrimacy)              -&gt;manusia sendirilah yang memberi makna pada alam semesta</li>
     <li>lesson(tag=meme_HumanPrimacy)              -&gt;alam adalah kegilaan kehancuran tanpa moral yang tak berkesudahan, dan manusia adalah solusinya</li>
     <li>lessonReinforcement(tag=meme_HumanPrimacy) -&gt;Bila kontesnya adalah seleksi alam yang terkuat, maka kita jelas telah menang.</li>
-    <li>archistBasis(tag=meme_HumanPrimacy)    -&gt;Para archotech adalah mesin dengan kehendak dan kekuatan besar, tetapi hanya umat manusia yang dapat menciptakannya.</li>
-    <li>archistFact(tag=meme_HumanPrimacy)     -&gt;Manusia adalah pembuat perangkat, dan para archotech adalah perangkat mereka.</li>
-    <li>archistProphecy(tag=meme_HumanPrimacy) -&gt;[inTheEnd], dengan mengamati umat manusia, para archotech akhirnya akan memahami tujuan mereka, dan mengangkat umat manusia yang percaya diri untuk memerintah mereka.</li>
+    <li>archistBasis(tag=meme_HumanPrimacy)    -&gt;Para arkotek adalah mesin dengan kehendak dan kekuatan besar, tetapi hanya umat manusia yang dapat menciptakannya.</li>
+    <li>archistFact(tag=meme_HumanPrimacy)     -&gt;Manusia adalah pembuat perangkat, dan para arkotek adalah perangkat mereka.</li>
+    <li>archistProphecy(tag=meme_HumanPrimacy) -&gt;[inTheEnd], dengan mengamati umat manusia, para arkotek akhirnya akan memahami tujuan mereka, dan mengangkat umat manusia yang percaya diri untuk memerintah mereka.</li>
     <li>animistFact(tag=meme_HumanPrimacy)     -&gt;Hewan-hewan alam adalah roh para budak, dan menuntut untuk dibawa ke dalam pelayanan.</li>
   </HumanPrimacy.descriptionMaker.rules.rulesStrings>
   <!-- EN:
@@ -112,12 +112,12 @@
     <li>victory(tag=meme_NaturePrimacy)         -&gt;[founderName] datang ke [place_powerCenter], [memberNamePlural] di kanan [founder_possessive], dan hewan ganas di kiri [founder_possessive]. Bersama-sama, mereka bertarung dan menang melawan [foeLeader] dan [foeSoldiers] milik [foeLeader_possessive].</li>
     <li>setup(tag=meme_NaturePrimacy)           -&gt;Di tanah gelap, orang-orang jahat menebang pohon dan menggali tanah demi memuaskan keserakahan mereka. [founderName] memulai gerakan saleh untuk menghancurkan mesin dan hidup harmonis di bawah alam.</li>
     <li>story(uses=1,tag=meme_NaturePrimacy)    -&gt;Kami belajar bahwa pertumbuhan abadi umat manusia adalah jalan menuju neraka; kita harus hidup di alam alih-alih mengonsumsinya.</li>
-    <li>lessonIntro(tag=meme_NaturePrimacy)         -&gt;Anda tidak mungkin telah menyaksikan matahari terbit, atau menatap mata seekor [Animal], atau berdiri di bawah [TreeType] yang perkasa, dan tidak menyadari bahwa</li>
+    <li>lessonIntro(tag=meme_NaturePrimacy)         -&gt;Kamu tidak mungkin telah menyaksikan matahari terbit, atau menatap mata seekor [Animal], atau berdiri di bawah [TreeType] yang perkasa, dan tidak menyadari bahwa</li>
     <li>lesson(tag=meme_NaturePrimacy)              -&gt;hewan dan tanaman telah memiliki alam semesta ini jauh sebelum kita — kita hanya sekadar lewat</li>
     <li>lessonReinforcement(tag=meme_NaturePrimacy) -&gt;Semua hewan yang pernah kuajak bicara tampak memahami hal ini.</li>
-    <li>archistBasis(tag=meme_NaturePrimacy)    -&gt;Para archotech bangkit dari mesin kita, tetapi mereka pada dirinya adalah entitas alami, bukan yang dapat kita ciptakan.</li>
-    <li>archistFact(tag=meme_NaturePrimacy)     -&gt;Para archotech mewakili upaya terbaru alam semesta memahami dirinya sendiri. Seluruh alam adalah bagian dari proses pemahaman ini.</li>
-    <li>archistProphecy(tag=meme_NaturePrimacy) -&gt;[inTheEnd], akan ada resonansi antara tumbuhan, hewan, umat manusia, dan para archotech. Semua orang yang selaras dengan resonansi alami ini akan menjadi bagian dari kesadaran universal final.</li>
+    <li>archistBasis(tag=meme_NaturePrimacy)    -&gt;Para arkotek bangkit dari mesin kita, tetapi mereka pada dirinya adalah entitas alami, bukan yang dapat kita ciptakan.</li>
+    <li>archistFact(tag=meme_NaturePrimacy)     -&gt;Para arkotek mewakili upaya terbaru alam semesta memahami dirinya sendiri. Seluruh alam adalah bagian dari proses pemahaman ini.</li>
+    <li>archistProphecy(tag=meme_NaturePrimacy) -&gt;[inTheEnd], akan ada resonansi antara tumbuhan, hewan, umat manusia, dan para arkotek. Semua orang yang selaras dengan resonansi alami ini akan menjadi bagian dari kesadaran universal final.</li>
     <li>animistFact(tag=meme_NaturePrimacy)     -&gt;Roh menjadi gelisah bila umat manusia mencoba mengubah mereka dari sifat sejatinya.</li>
   </NaturePrimacy.descriptionMaker.rules.rulesStrings>
   <!-- EN:

@@ -43,7 +43,7 @@
   <!-- EN: What type of medicine can be given to this entity. -->
   <MedicineQualityDescriptionEntity>Jenis obat apa yang dapat diberikan kepada entitas ini.</MedicineQualityDescriptionEntity>
   <!-- EN: Electroharvester -->
-  <FactorForElectroharvester>Electroharvester</FactorForElectroharvester>
+  <FactorForElectroharvester>elektropemanen</FactorForElectroharvester>
   <!-- EN: Long captivity -->
   <FactorForDaysInCaptivity>Penahanan lama</FactorForDaysInCaptivity>
   <!-- EN: Cold containment bonus -->
@@ -55,7 +55,7 @@
   <!-- EN: Containment strength -->
   <FactorContainmentStrength>Kekuatan penahanan</FactorContainmentStrength>
   <!-- EN: Electroharvester -->
-  <FactorElectroharvester>Electroharvester</FactorElectroharvester>
+  <FactorElectroharvester>elektropemanen</FactorElectroharvester>
   <!-- EN: Activity -->
   <FactorActivity>Aktivitas</FactorActivity>
 </LanguageData>

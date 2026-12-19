@@ -25,7 +25,7 @@
   <!-- EN: frenzied animals -->
   <FrenziedAnimals.label>hewan mengamuk</FrenziedAnimals.label>
   <!-- EN: Ghoul attacking -->
-  <GhoulAttack.label>Ghoul menyerang</GhoulAttack.label>
+  <GhoulAttack.label>serangan ghoul</GhoulAttack.label>
   <!-- EN: Ghoul attacking -->
   <GhoulAttack.letterLabel>Ghoul menyerang</GhoulAttack.letterLabel>
   <!-- EN: A vicious humanoid ghoul is attacking!\n\nIt is intent on inhuman savagery and it cannot feel pain. Prepare to defend. -->
@@ -55,11 +55,11 @@
   <!-- EN: Distant shriek -->
   <SightstealerSwarm.letterLabel>Jeritan jauh</SightstealerSwarm.letterLabel>
   <!-- EN: Your colonists hear inhuman shrieks in the distance.\n\nSomething is out there. -->
-  <SightstealerSwarm.letterText>Pemukim Anda mendengar jeritan tak manusiawi di kejauhan.\n\nSesuatu ada di luar sana.</SightstealerSwarm.letterText>
+  <SightstealerSwarm.letterText>Pemukimmu mendengar jeritan tak manusiawi di kejauhan.\n\nSesuatu ada di luar sana.</SightstealerSwarm.letterText>
   <!-- EN: shambler swarm -->
   <SmallShamblerSwarm.label>kawanan shambler</SmallShamblerSwarm.label>
   <!-- EN: Shamblers approach -->
   <SmallShamblerSwarm.letterLabel>Shambler mendekat</SmallShamblerSwarm.letterLabel>
   <!-- EN: A small group of {0} shambling corpses is approaching. The inhuman force that animates them is fading, so they will collapse within a day.\n\nIf you can capture one, you can study it for anomaly knowledge. Otherwise, they might not notice you if you leave them alone. -->
-  <SmallShamblerSwarm.letterText>Kelompok kecil berisi {0} mayat berjalan mendekat. Kekuatan tak manusiawi yang menghidupkan mereka memudar, jadi mereka akan runtuh dalam sehari.\n\nJika Anda dapat menangkap satu, Anda dapat mempelajarinya untuk pengetahuan anomali. Jika tidak, mereka mungkin tidak memperhatikan Anda jika Anda membiarkan mereka sendiri.</SmallShamblerSwarm.letterText>
+  <SmallShamblerSwarm.letterText>Kelompok kecil berisi {0} mayat berjalan mendekat. Kekuatan tak manusiawi yang menghidupkan mereka memudar, jadi mereka akan runtuh dalam sehari.\n\nJika kamu dapat menangkap satu, kamu dapat mempelajarinya untuk pengetahuan anomali. Jika tidak, mereka mungkin tidak memperhatikanmu jika kamu membiarkan mereka sendiri.</SmallShamblerSwarm.letterText>
 </LanguageData>

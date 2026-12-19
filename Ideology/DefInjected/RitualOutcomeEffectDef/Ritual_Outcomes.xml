@@ -535,7 +535,7 @@
   <!-- EN: convicted -->
   <Trial.outcomeChances.1.label>tervonis</Trial.outcomeChances.1.label>
   <!-- EN: The prosecution convinced everyone of {PAWN_labelShort}'s guilt. {PAWN_labelShort} was convicted and can now be punished. You may execute or banish {PAWN_objective} and nobody will mind. -->
-  <Trial.outcomeChances.1.description>Penuntutan meyakinkan semua orang tentang kesalahan {PAWN_labelShort}. {PAWN_labelShort} divonis dan kini dapat dihukum. Anda dapat mengeksekusi atau mengasingkan {PAWN_objective} dan tidak ada yang keberatan.</Trial.outcomeChances.1.description>
+  <Trial.outcomeChances.1.description>Penuntutan meyakinkan semua orang tentang kesalahan {PAWN_labelShort}. {PAWN_labelShort} divonis dan kini dapat dihukum. Kamu dapat mengeksekusi atau mengasingkan {PAWN_objective} dan tidak ada yang keberatan.</Trial.outcomeChances.1.description>
   <!-- EN: The trial quality determines the chance that the defendant will be convicted. -->
   <TrialMentalState.description>Kualitas sidang menentukan peluang terdakwa divonis bersalah.</TrialMentalState.description>
   <!-- EN: participant count -->
@@ -551,5 +551,5 @@
   <!-- EN: convicted -->
   <TrialMentalState.outcomeChances.1.label>tervonis</TrialMentalState.outcomeChances.1.label>
   <!-- EN: The prosecution convinced everyone of {PAWN_labelShort}'s guilt. {PAWN_labelShort} was convicted and can now be punished. You may execute or banish {PAWN_objective} and nobody will mind. -->
-  <TrialMentalState.outcomeChances.1.description>Penuntutan meyakinkan semua orang tentang kesalahan {PAWN_labelShort}. {PAWN_labelShort} divonis dan kini dapat dihukum. Anda dapat mengeksekusi atau mengasingkan {PAWN_objective} dan tidak ada yang keberatan.</TrialMentalState.outcomeChances.1.description>
+  <TrialMentalState.outcomeChances.1.description>Penuntutan meyakinkan semua orang tentang kesalahan {PAWN_labelShort}. {PAWN_labelShort} divonis dan kini dapat dihukum. Kamu dapat mengeksekusi atau mengasingkan {PAWN_objective} dan tidak ada yang keberatan.</TrialMentalState.outcomeChances.1.description>
 </LanguageData>

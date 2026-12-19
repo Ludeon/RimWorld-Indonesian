@@ -6,13 +6,13 @@
   -->
   <AncientComplex_Standard.questContentRules.rulesStrings>
     <li>terminalHackedMessage-&gt;Terminal diretas. {COUNT} / [terminalCount] selesai.</li>
-    <li>allTerminalsHackedMessage-&gt;Anda telah meretas semua terminal dan menemukan informasi rahasia tentang [relic_name]! Anda kini dapat pergi.</li>
+    <li>allTerminalsHackedMessage-&gt;Kamu telah meretas semua terminal dan menemukan informasi rahasia tentang [relic_name]! Kamu kini dapat pergi.</li>
   </AncientComplex_Standard.questContentRules.rulesStrings>
   <!-- EN:
     <li>questDescription-&gt;You've learned of an ancient complex nearby. It is said to contain information about [relic_name].\n\nIf you can break into the structure and hack the computers inside, you can collect the information.\n\nWatch out - there may be all manner of dangers inside, and other enemies may also be attracted by activity at the structure.</li>
   -->
   <AncientComplex_Standard.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;Anda telah mengetahui kompleks kuno di dekatnya. Dikatakan berisi informasi tentang [relic_name].\n\nBila Anda dapat membobol struktur dan meretas komputer di dalamnya, Anda dapat mengumpulkan informasi.\n\nHati-hati - mungkin ada segala macam bahaya di dalamnya, dan musuh lain juga mungkin tertarik oleh aktivitas di struktur.</li>
+    <li>questDescription-&gt;Kamu telah mengetahui kompleks kuno di dekatnya. Dikatakan berisi informasi tentang [relic_name].\n\nBila kamu dapat membobol struktur dan meretas komputer di dalamnya, kamu dapat mengumpulkan informasi.\n\nHati-hati - mungkin ada segala macam bahaya di dalamnya, dan musuh lain juga mungkin tertarik oleh aktivitas di struktur.</li>
   </AncientComplex_Standard.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName(p=6)-&gt;The [complexAdj] [complex]</li>

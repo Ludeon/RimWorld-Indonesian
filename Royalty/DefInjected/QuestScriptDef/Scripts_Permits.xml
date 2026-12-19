@@ -21,9 +21,9 @@
   <!-- EN: Laborer died: {SUBJECT_definite} -->
   <Permit_CallLaborers.LetterLabelLaborerDied.slateRef>Buruh meninggal: {SUBJECT_definite}</Permit_CallLaborers.LetterLabelLaborerDied.slateRef>
   <!-- EN: A laborer sent to you by [permitFaction_name] has died. Your goodwill with [permitFaction_name] has fallen by [goodwillPenaltyPawn]. -->
-  <Permit_CallLaborers.LetterTextLaborerDied.slateRef>Seorang pekerja yang dikirimkan kepada Anda oleh [permitFaction_name] telah meninggal. Niat baik Anda dengan [permitFaction_name] telah menurun sebesar [goodwillPenaltyPawn].</Permit_CallLaborers.LetterTextLaborerDied.slateRef>
+  <Permit_CallLaborers.LetterTextLaborerDied.slateRef>Seorang pekerja yang dikirimkan kepada kamu oleh [permitFaction_name] telah meninggal. Niat baik kamu dengan [permitFaction_name] telah menurun sebesar [goodwillPenaltyPawn].</Permit_CallLaborers.LetterTextLaborerDied.slateRef>
   <!-- EN: Laborer abandoned: {SUBJECT_definite} -->
   <Permit_CallLaborers.LetterLabelLaborerLeftBehind.slateRef>Buruh yang ditinggalkan: {SUBJECT_definite}</Permit_CallLaborers.LetterLabelLaborerLeftBehind.slateRef>
   <!-- EN: A laborer sent to you by [permitFaction_name] has been left behind. Any remaining laborers will now leave. -->
-  <Permit_CallLaborers.LetterTextLaborerLeftBehind.slateRef>Seorang pekerja yang dikirimkan kepada Anda oleh [permitFaction_name] telah ditinggalkan. Pekerja yang tersisa sekarang akan pergi.</Permit_CallLaborers.LetterTextLaborerLeftBehind.slateRef>
+  <Permit_CallLaborers.LetterTextLaborerLeftBehind.slateRef>Seorang pekerja yang dikirimkan kepada kamu oleh [permitFaction_name] telah ditinggalkan. Pekerja yang tersisa sekarang akan pergi.</Permit_CallLaborers.LetterTextLaborerLeftBehind.slateRef>
 </LanguageData>

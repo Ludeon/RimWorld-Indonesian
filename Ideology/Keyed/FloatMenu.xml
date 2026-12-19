@@ -13,9 +13,9 @@
   <!-- EN: {0} is already participating in a ritual. -->
   <CantStartRitualTargetIsAlreadyInRitual>{0} sudah ikut serta dalam sebuah ritual.</CantStartRitualTargetIsAlreadyInRitual>
   <!-- EN: You must assign the role of {0} in order to start this ritual. -->
-  <CantStartRitualRoleNotAssigned>Anda harus menetapkan peran {0} untuk memulai ritual ini.</CantStartRitualRoleNotAssigned>
+  <CantStartRitualRoleNotAssigned>Kamu harus menetapkan peran {0} untuk memulai ritual ini.</CantStartRitualRoleNotAssigned>
   <!-- EN: There is nobody to convert to {0}. You need a colonist, prisoner, or slave of a different ideoligion. -->
-  <CantStartRitualNoConvertee>Tidak ada orang yang dapat dikonversi ke {0}. Anda membutuhkan kolonis, tahanan, atau budak dengan ideologi berbeda.</CantStartRitualNoConvertee>
+  <CantStartRitualNoConvertee>Tidak ada orang yang dapat dikonversi ke {0}. Kamu membutuhkan kolonis, tahanan, atau budak dengan ideologi berbeda.</CantStartRitualNoConvertee>
   <!-- EN: {PAWN_nameDef} cannot be {ROLE}. -->
   <CantStartRitualSelectedPawnCannotBeRole>{PAWN_nameDef} tidak dapat menjadi {ROLE}.</CantStartRitualSelectedPawnCannotBeRole>
   <!-- EN: {PAWN_nameDef} must be a {IDEO_memberName}. -->
@@ -65,9 +65,9 @@
   <!-- EN: must be {0} faction -->
   <RoleApparelRequirementIncompatibleFaction>harus faksi {0}</RoleApparelRequirementIncompatibleFaction>
   <!-- EN: tribal -->
-  <RoleApparelRequirementIncompatibleFaction_Allowed_Tribal>tribal</RoleApparelRequirementIncompatibleFaction_Allowed_Tribal>
+  <RoleApparelRequirementIncompatibleFaction_Allowed_Tribal>suku</RoleApparelRequirementIncompatibleFaction_Allowed_Tribal>
   <!-- EN: non-tribal -->
-  <RoleApparelRequirementIncompatibleFaction_Disallowed_Tribal>non-tribal</RoleApparelRequirementIncompatibleFaction_Disallowed_Tribal>
+  <RoleApparelRequirementIncompatibleFaction_Disallowed_Tribal>non-suku</RoleApparelRequirementIncompatibleFaction_Disallowed_Tribal>
   <!-- EN: requires any of these memes -->
   <RoleApparelRequirementIncompatibleAnyMemeRequired>memerlukan salah satu meme berikut</RoleApparelRequirementIncompatibleAnyMemeRequired>
   <!-- EN: cannot be worn with assigned apparel -->

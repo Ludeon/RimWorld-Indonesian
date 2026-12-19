@@ -9,7 +9,7 @@
   <!-- EN: Cultist hate chanters -->
   <HateChantersLabel>Penyanyi nyanyian kebencian kultis</HateChantersLabel>
   <!-- EN: Cultist hate chanters have arrived. They intend to perform a hate chant ritual to force psychic rage into your colonists and drive them mad. The chant will grow louder and louder until the cultists are stopped. -->
-  <HateChantersText>Penyanyi nyanyian kebencian kultis telah tiba. Mereka bermaksud melakukan ritual nyanyian kebencian untuk memaksa amarah psikis ke dalam kolonista Anda dan membuat mereka gila. Nyanyian akan semakin keras sampai para kultis dihentikan.</HateChantersText>
+  <HateChantersText>Penyanyi nyanyian kebencian kultis telah tiba. Mereka bermaksud melakukan ritual nyanyian kebencian untuk memaksa amarah psikis ke dalam kolonistamu dan membuat mereka gila. Nyanyian akan semakin keras sampai para kultis dihentikan.</HateChantersText>
   <!-- EN: Cultists attacking -->
   <HateChantersAttackingLabel>Kultis menyerang</HateChantersAttackingLabel>
   <!-- EN: The cultists have ended their hate chant and have begun to come out of their ritual trance.\n\nPrepare to defend. -->
@@ -21,7 +21,7 @@
   <!-- EN: Prepare for what comes next. -->
   <VoidProvocationSucceeded>Bersiaplah untuk apa yang akan datang.</VoidProvocationSucceeded>
   <!-- EN: Unfortunately, your call has been left unanswered. -->
-  <VoidProvocationFailed>Sayangnya, panggilan Anda tidak dijawab.</VoidProvocationFailed>
+  <VoidProvocationFailed>Sayangnya, panggilanmu tidak dijawab.</VoidProvocationFailed>
   <!-- EN: In the process, {INVOKER_nameDef} glimpsed something horrifying beyond human understanding. The psychic darkness shocked {INVOKER_objective} into a short-term coma. -->
   <VoidProvocationDarkPsychicShock>Dalam prosesnya, {INVOKER_nameDef} mengintip sesuatu yang mengerikan melampaui pemahaman manusia. Kegelapan psikis menyengat {INVOKER_objective} ke dalam koma jangka pendek.</VoidProvocationDarkPsychicShock>
   <!-- EN: {INVOKER_nameDef} has completed {RITUAL_definite} ritual, absorbing skills and memories of {TARGET_nameDef}. -->
@@ -87,7 +87,7 @@
   <!-- EN: {INVOKER_nameDef} has finished infusing {TARGET_nameDef} with bioferrite. The ritual has twisted {TARGET_nameDef}'s mind and mutated {TARGET_possessive} body, creating a terrifying creature known as a ghoul. {INVOKER_nameDef} shares a psychic link with {TARGET_nameDef}, allowing {INVOKER_objective} to control {TARGET_nameDef}.\n\nGhouls eat raw meat to survive. If they go hungry, they can turn hostile. -->
   <GhoulInfusionCompleteText>{INVOKER_nameDef} telah selesai meresapi {TARGET_nameDef} dengan bioferrit. Ritual ini telah memelintir pikiran {TARGET_nameDef} dan memutasi tubuh {TARGET_possessive}, menciptakan makhluk mengerikan yang dikenal sebagai ghoul. {INVOKER_nameDef} berbagi tautan psikis dengan {TARGET_nameDef}, memungkinkan {INVOKER_objective} mengendalikan {TARGET_nameDef}.\n\nGhoul memakan daging mentah untuk bertahan hidup. Bila mereka lapar, mereka dapat menjadi bermusuhan.</GhoulInfusionCompleteText>
   <!-- EN: They might perform the ritual multiple times. You need to go stop them. -->
-  <AttackersMayCastRitualMultipleTimes>Mereka mungkin melakukan ritual beberapa kali. Anda harus pergi menghentikan mereka.</AttackersMayCastRitualMultipleTimes>
+  <AttackersMayCastRitualMultipleTimes>Mereka mungkin melakukan ritual beberapa kali. Kamu harus pergi menghentikan mereka.</AttackersMayCastRitualMultipleTimes>
   <!-- EN: {INVOKER_nameDef} has finished performing {RITUAL_definite} ritual. By manipulating space and time, {INVOKER_nameDef} has abducted {TARGET_nameDef} of the {FACTION_name} faction. The terrifying nature of the ritual has put {TARGET_nameDef} into a short-term coma. -->
   <SkipAbductionPlayerCompleteText>{INVOKER_nameDef} telah selesai melakukan ritual {RITUAL_definite}. Dengan memanipulasi ruang dan waktu, {INVOKER_nameDef} telah menculik {TARGET_nameDef} dari faksi {FACTION_name}. Sifat mengerikan ritual ini telah menempatkan {TARGET_nameDef} dalam koma jangka pendek.</SkipAbductionPlayerCompleteText>
   <!-- EN: Fleshmass response -->
@@ -99,7 +99,7 @@
   <!-- EN: Structures activated -->
   <VoidAwakeningStageTwoStructuresActivatedLabel>Struktur aktif</VoidAwakeningStageTwoStructuresActivatedLabel>
   <!-- EN: As the second structure is activated, the darkness begins to intensify. An unnatural darkness will soon descend. Make sure your colony is prepared. Stockpile resources, build lights, craft disruptor flares, and reinforce defenses. Only those in the light will be safe.\n\nMore twisted structures will appear soon. -->
-  <VoidAwakeningStageOneStructuresActivatedText>Saat struktur kedua diaktifkan, kegelapan mulai mengintensif. Kegelapan tak alami akan segera turun. Pastikan koloni Anda siap. Stok sumber daya, bangun lampu, buat flare pengganggu, dan perkuat pertahanan. Hanya mereka yang di cahaya akan aman.\n\nLebih banyak struktur bengkok akan muncul sebentar lagi.</VoidAwakeningStageOneStructuresActivatedText>
+  <VoidAwakeningStageOneStructuresActivatedText>Saat struktur kedua diaktifkan, kegelapan mulai mengintensif. Kegelapan tak alami akan segera turun. Pastikan kolonimu siap. Stok sumber daya, bangun lampu, buat flare pengganggu, dan perkuat pertahanan. Hanya mereka yang di cahaya akan aman.\n\nLebih banyak struktur bengkok akan muncul sebentar lagi.</VoidAwakeningStageOneStructuresActivatedText>
   <!-- EN: All void structures have been activated. The space around the void monolith has begun to shimmer. Get ready. -->
   <VoidAwakeningStageTwoStructuresActivatedText>Semua struktur kehampaan telah diaktifkan. Ruang di sekitar monolit kehampaan telah mulai beriak. Bersiaplah.</VoidAwakeningStageTwoStructuresActivatedText>
   <!-- EN: {STUDIER_nameDef} teleported -->
@@ -113,7 +113,7 @@
   <!-- EN: Fleshbeast tunneling -->
   <VoidAwakeningFleshbeastBurrowLabel>Fleshbeast menggali</VoidAwakeningFleshbeastBurrowLabel>
   <!-- EN: The monolith has generated a powerful psychic pulse, attracting nearby entities.\n\nBeneath the ground, you can hear meaty shrieks and scratching claws. Fleshbeasts are tunneling towards you. Get ready! -->
-  <VoidAwakeningFleshbeastBurrowText>Monolit telah menghasilkan pulsa psikis kuat, menarik entitas di dekatnya.\n\nDi bawah tanah, Anda dapat mendengar jeritan berdaging dan cakar menggores. Fleshbeast menggali menuju Anda. Bersiaplah!</VoidAwakeningFleshbeastBurrowText>
+  <VoidAwakeningFleshbeastBurrowText>Monolit telah menghasilkan pulsa psikis kuat, menarik entitas di dekatnya.\n\nDi bawah tanah, kamu dapat mendengar jeritan berdaging dan cakar menggores. Fleshbeast menggali menuju kamu. Bersiaplah!</VoidAwakeningFleshbeastBurrowText>
   <!-- EN: Metalhorror attack -->
   <VoidAwakeningMetalhorrorArrivalLabel>Serangan metalhorror</VoidAwakeningMetalhorrorArrivalLabel>
   <!-- EN: Metalhorrors are appearing near the void monolith. Get ready! -->
@@ -125,7 +125,7 @@
   <!-- EN: Embrace the void -->
   <VoidAwakeningBreadcrumbLetterLabel>Peluk kehampaan</VoidAwakeningBreadcrumbLetterLabel>
   <!-- EN: While interacting with the void structure, {PAWN_nameDef} saw a vision of the void. For a moment {PAWN_pronoun} swam the black ocean of infinite depth and felt its endless inhuman power.\n\n{PAWN_nameDef} thinks there may be a way to control that power by embracing the void. If you were to permanently open the conduit to the void, rather than shutting it down, it could offer untold possibilities. -->
-  <VoidAwakeningBreadcrumbLetterText>Selagi berinteraksi dengan struktur kehampaan, {PAWN_nameDef} melihat visi kehampaan. Sesaat {PAWN_pronoun} berenang di lautan hitam kedalaman tak terbatas dan merasakan kekuatannya yang tak manusiawi tak berujung.\n\n{PAWN_nameDef} berpikir mungkin ada cara mengendalikan kekuatan itu dengan memeluk kehampaan. Bila Anda secara permanen membuka saluran ke kehampaan, alih-alih mematikannya, ia dapat menawarkan kemungkinan tak terbilang.</VoidAwakeningBreadcrumbLetterText>
+  <VoidAwakeningBreadcrumbLetterText>Selagi berinteraksi dengan struktur kehampaan, {PAWN_nameDef} melihat visi kehampaan. Sesaat {PAWN_pronoun} berenang di lautan hitam kedalaman tak terbatas dan merasakan kekuatannya yang tak manusiawi tak berujung.\n\n{PAWN_nameDef} berpikir mungkin ada cara mengendalikan kekuatan itu dengan memeluk kehampaan. Bila kamu secara permanen membuka saluran ke kehampaan, alih-alih mematikannya, ia dapat menawarkan kemungkinan tak terbilang.</VoidAwakeningBreadcrumbLetterText>
   <!-- EN: {PAWN_nameDef} returns -->
   <VoidNodeReturnedLabel>{PAWN_nameDef} kembali</VoidNodeReturnedLabel>
   <!-- EN: {PAWN_nameDef} has reappeared. -->
@@ -135,7 +135,7 @@
   <!-- EN: {PAWN_nameDef} has reappeared. {PAWN_pronoun} is weary from {PAWN_possessive} efforts, but otherwise healthy.\n\nBy closing the channel to the void, {PAWN_nameDef} has stopped any more unnatural phenomena from entering our world. Hostile entities in the area have all fallen to the ground, lifeless.\n\nTales of {PAWN_possessive} heroism are sure to spread far and wide. -->
   <DisruptedLinkText>{PAWN_nameDef} telah muncul kembali. {PAWN_pronoun} lelah dari upaya {PAWN_possessive}, tetapi selain itu sehat.\n\nDengan menutup saluran ke kehampaan, {PAWN_nameDef} telah menghentikan fenomena tak alami lainnya memasuki dunia kita. Entitas bermusuhan di area semuanya telah jatuh ke tanah, tak bernyawa.\n\nKisah kepahlawanan {PAWN_possessive} pasti akan menyebar jauh dan luas.</DisruptedLinkText>
   <!-- EN: fleshcrafting -->
-  <RewardFleshcraftingAbility>fleshcrafting</RewardFleshcraftingAbility>
+  <RewardFleshcraftingAbility>pembentukan daging</RewardFleshcraftingAbility>
   <!-- EN: slaughter -->
   <RewardSlaughterAbility>pembantaian</RewardSlaughterAbility>
   <!-- EN: shambler control -->
@@ -147,7 +147,7 @@
   <!-- EN: Frenzied animals -->
   <FrenziedAnimalsLabel>Hewan mengamuk</FrenziedAnimalsLabel>
   <!-- EN: A pack of man-hunting {0} have entered the area! They've been attracted by your ritual. They will roam the region hunting for humanoid flesh.\n\nThey won't attack doors unless they see someone go through the door. Hide inside and you'll be safe. They also won't attack powered-off turrets, so turn your turrets off to save them.\n\nThe {0} will leave the area in one or two days. You can hide and wait them out or fight them. -->
-  <FrenziedAnimalsText>Sekawanan {0} pemburu manusia telah memasuki area! Mereka telah tertarik oleh ritual Anda. Mereka akan berkeliaran di wilayah memburu daging humanoid.\n\nMereka tidak akan menyerang pintu kecuali mereka melihat seseorang melewati pintu. Bersembunyi di dalam dan Anda akan aman. Mereka juga tidak akan menyerang turret mati daya, jadi matikan turret Anda untuk menyelamatkannya.\n\n{0} akan meninggalkan area dalam satu atau dua hari. Anda dapat bersembunyi dan menunggu mereka pergi atau bertarung melawan mereka.</FrenziedAnimalsText>
+  <FrenziedAnimalsText>Sekawanan {0} pemburu manusia telah memasuki area! Mereka telah tertarik oleh ritualmu. Mereka akan berkeliaran di wilayah memburu daging humanoid.\n\nMereka tidak akan menyerang pintu kecuali mereka melihat seseorang melewati pintu. Bersembunyi di dalam dan kamu akan aman. Mereka juga tidak akan menyerang turret mati daya, jadi matikan turretmu untuk menyelamatkannya.\n\n{0} akan meninggalkan area dalam satu atau dua hari. Kamu dapat bersembunyi dan menunggu mereka pergi atau bertarung melawan mereka.</FrenziedAnimalsText>
   <!-- EN: Ghoul betrayal -->
   <GhoulBetrayalLabel>Pengkhianatan ghoul</GhoulBetrayalLabel>
   <!-- EN: {PAWN_nameDef} has been driven mad by {PAWN_possessive} ravenous hunger for raw meat! -->
@@ -155,7 +155,7 @@
   <!-- EN: Distress signal -->
   <DistressSignalLabel>Sinyal darurat</DistressSignalLabel>
   <!-- EN: You've intercepted a distress signal from a nearby camp of {FACTION_name}.\n\nThe frantic voice begs for immediate assistance defending against a threat. They offer everything at their camp in return for help, including shards of powerful archotechnology.\n\nAs the voice tries to explain the nature of the threat, the signal goes dead. -->
-  <DistressSignalText>Anda telah mencegat sinyal darurat dari kamp terdekat {FACTION_name}.\n\nSuara panik memohon bantuan segera mempertahankan diri melawan ancaman. Mereka menawarkan semua di kamp mereka sebagai imbalan bantuan, termasuk pecahan arkoteknologi kuat.\n\nSaat suara mencoba menjelaskan sifat ancaman, sinyal mati.</DistressSignalText>
+  <DistressSignalText>Kamu telah mencegat sinyal darurat dari kamp terdekat {FACTION_name}.\n\nSuara panik memohon bantuan segera mempertahankan diri melawan ancaman. Mereka menawarkan semua di kamp mereka sebagai imbalan bantuan, termasuk pecahan arkoteknologi kuat.\n\nSaat suara mencoba menjelaskan sifat ancaman, sinyal mati.</DistressSignalText>
   <!-- EN: Ambush -->
   <DistressSignalAmbushLabel>Penyergapan</DistressSignalAmbushLabel>
   <!-- EN: Fleshbeasts are emerging from a nearby pit burrow! -->
@@ -163,7 +163,7 @@
   <!-- EN: Chimeras approach -->
   <ChimeraAssaultLabel>Chimera mendekat</ChimeraAssaultLabel>
   <!-- EN: A group of twisted animal-like chimera monsters have appeared nearby.\n\nThe misshapen beasts will watch your colony, waiting for an opportunity to attack. They are skittish and may retaliate if provoked. -->
-  <ChimeraAssaultText>Sekelompok monster chimera mirip hewan bengkok telah muncul di dekatnya.\n\nBinatang cacat akan mengamati koloni Anda, menunggu peluang menyerang. Mereka penakut dan mungkin membalas bila diprovokasi.</ChimeraAssaultText>
+  <ChimeraAssaultText>Sekelompok monster chimera mirip hewan bengkok telah muncul di dekatnya.\n\nBinatang cacat akan mengamati kolonimu, menunggu peluang menyerang. Mereka penakut dan mungkin membalas bila diprovokasi.</ChimeraAssaultText>
   <!-- EN: Darkness lifting -->
   <DarknessLiftingEarlyLetterLabel>Kegelapan terangkat</DarknessLiftingEarlyLetterLabel>
   <!-- EN: The last of the nightmarish pillars has collapsed. The unnatural darkness has begun to dissipate. Colonists breathe a sigh of relief in the clear air. -->
@@ -179,7 +179,7 @@
   <!-- EN: Darkness soon -->
   <DarknessWarningLetterLabel>Kegelapan segera tiba</DarknessWarningLetterLabel>
   <!-- EN: The darkness is almost here. Only those in direct light from lamps, torches, or flares will be safe.\n\nTo keep colonists in the light, you can restrict their movement in the SCHEDULE tab by assigning allowed areas. -->
-  <DarknessWarningLetterText>Kegelapan hampir tiba. Hanya mereka yang dalam cahaya langsung dari lampu, obor, atau flare akan aman.\n\nUntuk menjaga kolonis tetap dalam cahaya, Anda dapat membatasi gerakan mereka di tab JADWAL dengan menetapkan area izin.</DarknessWarningLetterText>
+  <DarknessWarningLetterText>Kegelapan hampir tiba. Hanya mereka yang dalam cahaya langsung dari lampu, obor, atau flare akan aman.\n\nUntuk menjaga kolonis tetap dalam cahaya, kamu dapat membatasi gerakan mereka di tab JADWAL dengan menetapkan area izin.</DarknessWarningLetterText>
   <!-- EN: Darkness wavering -->
   <DarknessWaveringLetterLabel>Kegelapan bergetar</DarknessWaveringLetterLabel>
   <!-- EN: With the destruction of the noctolith, a faint crack appears in the darkness, before being filled with more of the sooty black.\n\nDestroy the remaining noctoliths to end the unnatural darkness. -->
@@ -189,23 +189,23 @@
   <!-- EN: Shambler approaches -->
   <LetterLabelShamblerArrived>Shambler mendekat</LetterLabelShamblerArrived>
   <!-- EN: A group of {0} shambling, rotting corpses is approaching. Some inhuman force has reanimated these lifeless bodies and set them to murder.\n\nThey will now wander through the area. If they see a human, they will attack. If not, they will leave in a few days.\n\nIf you can capture one, you can study it for anomaly knowledge. -->
-  <LetterShamblerSwarmArrived>Sekelompok {0} mayat berjalan goyah dan membusuk mendekat. Kekuatan tak manusiawi tertentu telah menghidupkan kembali tubuh tak bernyawa ini dan menyuruh mereka membunuh.\n\nMereka kini akan berkeliaran di area. Bila mereka melihat manusia, mereka akan menyerang. Bila tidak, mereka akan pergi dalam beberapa hari.\n\nBila Anda dapat menangkap salah satu, Anda dapat mempelajarinya untuk pengetahuan anomali.</LetterShamblerSwarmArrived>
+  <LetterShamblerSwarmArrived>Sekelompok {0} mayat berjalan goyah dan membusuk mendekat. Kekuatan tak manusiawi tertentu telah menghidupkan kembali tubuh tak bernyawa ini dan menyuruh mereka membunuh.\n\nMereka kini akan berkeliaran di area. Bila mereka melihat manusia, mereka akan menyerang. Bila tidak, mereka akan pergi dalam beberapa hari.\n\nBila kamu dapat menangkap salah satu, kamu dapat mempelajarinya untuk pengetahuan anomali.</LetterShamblerSwarmArrived>
   <!-- EN: A shambling, rotting corpse is approaching. Some inhuman force has reanimated this lifeless body and set it to murder.\n\nIt will now wander through the area. If it sees a human, it will attack. If not, it will leave in a few days.\n\nIf you can capture it, you can study it for anomaly knowledge. -->
-  <LetterShamblerArrived>Mayat berjalan goyah dan membusuk mendekat. Kekuatan tak manusiawi tertentu telah menghidupkan kembali tubuh tak bernyawa ini dan menyuruhnya membunuh.\n\nIa kini akan berkeliaran di area. Bila ia melihat manusia, ia akan menyerang. Bila tidak, ia akan pergi dalam beberapa hari.\n\nBila Anda dapat menangkapnya, Anda dapat mempelajarinya untuk pengetahuan anomali.</LetterShamblerArrived>
+  <LetterShamblerArrived>Mayat berjalan goyah dan membusuk mendekat. Kekuatan tak manusiawi tertentu telah menghidupkan kembali tubuh tak bernyawa ini dan menyuruhnya membunuh.\n\nIa kini akan berkeliaran di area. Bila ia melihat manusia, ia akan menyerang. Bila tidak, ia akan pergi dalam beberapa hari.\n\nBila kamu dapat menangkapnya, kamu dapat mempelajarinya untuk pengetahuan anomali.</LetterShamblerArrived>
   <!-- EN: {ANIMALKIND_label} shamblers -->
   <LetterLabelShamblerAnimalsArrived>{ANIMALKIND_label} shambler</LetterLabelShamblerAnimalsArrived>
   <!-- EN: A group of shambling, rotting {ANIMALKIND_label} corpses is approaching. Some inhuman force has reanimated these lifeless bodies and set them to murder.\n\nThey will now wander through the area. If they see a human, they will attack. If not, they will leave in a few days.\n\nIf you can capture one, you can study it for anomaly knowledge. -->
-  <LetterShamblerAnimalsArrived>Sekelompok mayat {ANIMALKIND_label} berjalan goyah dan membusuk mendekat. Kekuatan tak manusiawi tertentu telah menghidupkan kembali tubuh tak bernyawa ini dan menyuruh mereka membunuh.\n\nMereka kini akan berkeliaran di area. Bila mereka melihat manusia, mereka akan menyerang. Bila tidak, mereka akan pergi dalam beberapa hari.\n\nBila Anda dapat menangkap salah satu, Anda dapat mempelajarinya untuk pengetahuan anomali.</LetterShamblerAnimalsArrived>
+  <LetterShamblerAnimalsArrived>Sekelompok mayat {ANIMALKIND_label} berjalan goyah dan membusuk mendekat. Kekuatan tak manusiawi tertentu telah menghidupkan kembali tubuh tak bernyawa ini dan menyuruh mereka membunuh.\n\nMereka kini akan berkeliaran di area. Bila mereka melihat manusia, mereka akan menyerang. Bila tidak, mereka akan pergi dalam beberapa hari.\n\nBila kamu dapat menangkap salah satu, kamu dapat mempelajarinya untuk pengetahuan anomali.</LetterShamblerAnimalsArrived>
   <!-- EN: Transport pod crash -->
   <GhoulPodCrashLabel>Crash pod angkutan</GhoulPodCrashLabel>
   <!-- EN: A transport pod carrying a ravenous hostile ghoul has landed nearby.\n\nThe ghoul is currently in shock, but it will soon recover and attack anyone it sees. It can be captured to a holding platform for further study.\n\nCapture or kill it before it wakes. -->
   <GhoulPodCrashText>Pod angkutan membawa ghoul bermusuhan rakus telah mendarat di dekatnya.\n\nGhoul saat ini dalam syok, tetapi ia akan segera pulih dan menyerang siapa pun yang dilihatnya. Ia dapat ditangkap ke platform penahanan untuk studi lebih lanjut.\n\nTangkap atau bunuh sebelum ia bangun.</GhoulPodCrashText>
   <!-- EN: A transport pod carrying a ravenous hostile ghoul has landed nearby. On closer inspection, it appears to be {PAWN_nameDef}, a previous member of your crew.\n\nThe ghoul is currently in shock, but it will soon recover and attack anyone it sees. It can be captured to a holding platform for further study.\n\nCapture or kill it before it wakes. -->
-  <GhoulPodCrashStartingPawnText>Pod angkutan membawa ghoul bermusuhan rakus telah mendarat di dekatnya. Setelah pemeriksaan lebih dekat, tampaknya itu adalah {PAWN_nameDef}, mantan anggota koloni Anda.\n\nGhoul saat ini dalam syok, tetapi ia akan segera pulih dan menyerang siapa pun yang dilihatnya. Ia dapat ditangkap ke platform penahanan untuk studi lebih lanjut.\n\nTangkap atau bunuh sebelum ia bangun.</GhoulPodCrashStartingPawnText>
+  <GhoulPodCrashStartingPawnText>Pod angkutan membawa ghoul bermusuhan rakus telah mendarat di dekatnya. Setelah pemeriksaan lebih dekat, tampaknya itu adalah {PAWN_nameDef}, mantan anggota kolonimu.\n\nGhoul saat ini dalam syok, tetapi ia akan segera pulih dan menyerang siapa pun yang dilihatnya. Ia dapat ditangkap ke platform penahanan untuk studi lebih lanjut.\n\nTangkap atau bunuh sebelum ia bangun.</GhoulPodCrashStartingPawnText>
   <!-- EN: New research available -->
   <LetterLabelEntityDiscovery>Riset baru tersedia</LetterLabelEntityDiscovery>
   <!-- EN: Your discovery of {ENTITY_definite} has yielded new insights. You can now research the following Anomaly projects -->
-  <LetterTextEntityDiscoveryResearch>Penemuan Anda tentang {ENTITY_definite} telah menghasilkan wawasan baru. Anda kini dapat meneliti proyek Anomaly berikut</LetterTextEntityDiscoveryResearch>
+  <LetterTextEntityDiscoveryResearch>Penemuanmu tentang {ENTITY_definite} telah menghasilkan wawasan baru. Kamu kini dapat meneliti proyek Anomaly berikut</LetterTextEntityDiscoveryResearch>
   <!-- EN: Nociosphere defeated -->
   <NociosphereDefeatedLabel>Nociosphere dikalahkan</NociosphereDefeatedLabel>
   <!-- EN: The nociosphere has been destroyed, leaving behind a number of valuable resources. -->

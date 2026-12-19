@@ -3,7 +3,7 @@
   <!-- EN: biomutation lance -->
   <Apparel_BiomutationLance.label>lance biomutasi</Apparel_BiomutationLance.label>
   <!-- EN: A limited-use psychic effector. It twists and reshapes the musculature of the target, causing them to transform into a terrifying creature.\n\nThis biomutation lance was crafted from a broken shard of dark archotechnology. -->
-  <Apparel_BiomutationLance.description>Efektor psikis penggunaan terbatas. Ia memutarbalikkan dan membentuk ulang otot target, menyebabkan mereka berubah menjadi makhluk mengerikan.\n\nLance biomutasi ini dibuat dari pecahan arkhotechnologi gelap yang patah.</Apparel_BiomutationLance.description>
+  <Apparel_BiomutationLance.description>Efektor psikis penggunaan terbatas. Ia memutarbalikkan dan membentuk ulang otot target, menyebabkan mereka berubah menjadi makhluk mengerikan.\n\nLance biomutasi ini dibuat dari pecahan arkoteknologi gelap yang patah.</Apparel_BiomutationLance.description>
   <!-- EN: charge -->
   <Apparel_BiomutationLance.comps.CompApparelReloadable.chargeNoun>muatan</Apparel_BiomutationLance.comps.CompApparelReloadable.chargeNoun>
   <!-- EN: on cooldown -->
@@ -13,7 +13,7 @@
   <!-- EN: shard insanity lance -->
   <Apparel_ShardPsychicInsanityLance.label>lance kegilaan psikis pecahan</Apparel_ShardPsychicInsanityLance.label>
   <!-- EN: A limited-use psychic effector. It overwhelms the target's mind with terrifying perceptual distortions, driving them into a berserk state. There is a risk of brain damage.\n\nThis insanity lance was crafted from a broken shard of dark archotechnology. It has a shorter range than its non-shard based counterpart and it requires line of sight. -->
-  <Apparel_ShardPsychicInsanityLance.description>Efektor psikis penggunaan terbatas. Ia membanjiri pikiran target dengan distorsi persepsi mengerikan, mendorong mereka ke keadaan mengamuk. Ada risiko kerusakan otak.\n\nLance kegilaan ini dibuat dari pecahan arkhotechnologi gelap yang patah. Jangkauannya lebih pendek daripada padanannya yang bukan berbasis pecahan dan memerlukan garis pandang.</Apparel_ShardPsychicInsanityLance.description>
+  <Apparel_ShardPsychicInsanityLance.description>Efektor psikis penggunaan terbatas. Ia membanjiri pikiran target dengan distorsi persepsi mengerikan, mendorong mereka ke keadaan mengamuk. Ada risiko kerusakan otak.\n\nLance kegilaan ini dibuat dari pecahan arkoteknologi gelap yang patah. Jangkauannya lebih pendek daripada padanannya yang bukan berbasis pecahan dan memerlukan garis pandang.</Apparel_ShardPsychicInsanityLance.description>
   <!-- EN: charge -->
   <Apparel_ShardPsychicInsanityLance.comps.CompApparelReloadable.chargeNoun>muatan</Apparel_ShardPsychicInsanityLance.comps.CompApparelReloadable.chargeNoun>
   <!-- EN: on cooldown -->
@@ -25,7 +25,7 @@
   <!-- EN: shard shock lance -->
   <Apparel_ShardPsychicShockLance.label>lance kejut pecahan</Apparel_ShardPsychicShockLance.label>
   <!-- EN: A limited-use psychic effector. It shocks the target's mind with chaotic images, blocking coherent perception and dropping them into a state of psychic shock. There is a risk of brain damage.\n\nThis shock lance was crafted from a broken shard of dark archotechnology. It has a shorter range than its non-shard based counterpart and it requires line of sight. -->
-  <Apparel_ShardPsychicShockLance.description>Efektor psikis penggunaan terbatas. Ia mengejutkan pikiran target dengan gambar kacau, memblokir persepsi koheren dan menjatuhkan mereka ke keadaan kejut psikis. Ada risiko kerusakan otak.\n\nLance kejut ini dibuat dari pecahan arkhotechnologi gelap yang patah. Jangkauannya lebih pendek daripada padanannya yang bukan berbasis pecahan dan memerlukan garis pandang.</Apparel_ShardPsychicShockLance.description>
+  <Apparel_ShardPsychicShockLance.description>Efektor psikis penggunaan terbatas. Ia mengejutkan pikiran target dengan gambar kacau, memblokir persepsi koheren dan menjatuhkan mereka ke keadaan kejut psikis. Ada risiko kerusakan otak.\n\nLance kejut ini dibuat dari pecahan arkoteknologi gelap yang patah. Jangkauannya lebih pendek daripada padanannya yang bukan berbasis pecahan dan memerlukan garis pandang.</Apparel_ShardPsychicShockLance.description>
   <!-- EN: charge -->
   <Apparel_ShardPsychicShockLance.comps.CompApparelReloadable.chargeNoun>muatan</Apparel_ShardPsychicShockLance.comps.CompApparelReloadable.chargeNoun>
   <!-- EN: on cooldown -->

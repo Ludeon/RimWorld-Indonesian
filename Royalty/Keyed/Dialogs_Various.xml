@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <!-- EN: The amount of {FACTION_royalFavorLabel} that your negotiator will personally receive as a result of this deal. -->
-  <RoyalFavorDescription>Jumlah {FACTION_royalFavorLabel} yang akan diterima langsung oleh negosiator Anda sebagai hasil kesepakatan ini.</RoyalFavorDescription>
+  <RoyalFavorDescription>Jumlah {FACTION_royalFavorLabel} yang akan diterima langsung oleh negosiatormu sebagai hasil kesepakatan ini.</RoyalFavorDescription>
   <!-- EN: Required apparel -->
   <RoyalTitleTooltipRequiredApparel>Pakaian yang disyaratkan</RoyalTitleTooltipRequiredApparel>
   <!-- EN: Minimum apparel quality -->
@@ -59,7 +59,7 @@
   <!-- EN: {PAWN_labelShort}'s psylink is not at a high enough level to use {ABILITY}.\n\nGain this power anyways? -->
   <PsylinkTooLowForGainAbility>Psilink {PAWN_labelShort} belum cukup tinggi untuk menggunakan {ABILITY}.\n\nTetap peroleh kekuatan ini?</PsylinkTooLowForGainAbility>
   <!-- EN: This shuttle is empty. If you send it away, you won't be able to use it again.\n\nSend it anyways? -->
-  <SendShuttleWithNoContents>Pesawat ulang alik ini kosong. Jika Anda mengirimnya pergi, Anda tidak akan dapat menggunakannya lagi.\n\nTetap kirim?</SendShuttleWithNoContents>
+  <SendShuttleWithNoContents>Pesawat ulang alik ini kosong. Jika kamu mengirimnya pergi, kamu tidak akan dapat menggunakannya lagi.\n\nTetap kirim?</SendShuttleWithNoContents>
   <!-- EN: These resources would weigh the caravan down and make it unable to move.\n\nCall for them anyways? -->
   <DropResourcesOverweightConfirm>Sumber daya ini akan membebani karavan dan membuatnya tidak dapat bergerak.\n\nTetap minta mereka?</DropResourcesOverweightConfirm>
 </LanguageData>

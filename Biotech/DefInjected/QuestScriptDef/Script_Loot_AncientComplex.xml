@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <OpportunitySite_AncientComplex_Mechanitor.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;Anda [discoveryDesc] sebuah kompleks kuno di dekat sini yang menyimpan jasad mekanitor yang telah lama meninggal.\n\nMekanitor dapat membuat, mengendalikan, dan memanipulasi mekanoid untuk bekerja dan bertempur. Jika Anda bisa menerobos kompleks itu dan mengambil jasad mekanitor, Anda dapat mengekstrak mechlink-nya dan menjadikan salah satu kolonis sebagai mekanitor.\n\nWaspada—bangunan seperti ini dapat menyimpan berbagai ancaman, dan kegiatan Anda di kompleks itu mungkin menarik perhatian yang tidak diinginkan.</li>
+    <li>questDescription-&gt;Kamu [discoveryDesc] sebuah kompleks kuno di dekat sini yang menyimpan jasad mekanitor yang telah lama meninggal.\n\nMekanitor dapat membuat, mengendalikan, dan memanipulasi mekanoid untuk bekerja dan bertempur. Jika kamu bisa menerobos kompleks itu dan mengambil jasad mekanitor, kamu dapat mengekstrak mechlink-nya dan menjadikan salah satu kolonis sebagai mekanitor.\n\nWaspada—bangunan seperti ini dapat menyimpan berbagai ancaman, dan kegiatanmu di kompleks itu mungkin menarik perhatian yang tidak diinginkan.</li>
     <li>discoveryDesc(discovered==false)-&gt;mengetahui</li>
     <li>discoveryDesc(discovered==true)-&gt;menentukan lokasi</li>
   </OpportunitySite_AncientComplex_Mechanitor.questDescriptionRules.rulesStrings>

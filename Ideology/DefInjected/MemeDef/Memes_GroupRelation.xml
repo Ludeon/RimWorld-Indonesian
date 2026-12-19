@@ -33,10 +33,10 @@
     <li>story(uses=1,tag=meme_Guilty)    -&gt;[founderName] mengumpulkan para penganut dan menunjukkan kepada mereka kejahatan sejarah mereka dan rasa bersalah yang mereka pikul, dan menuntut mereka berbuat lebih baik.</li>
     <li>lessonIntro(tag=meme_Guilty)         -&gt;Tanah kita, teknologi kita, bahkan kebijaksanaan kita adalah barang curian. Hanya melalui pencurian kita belajar bahwa</li>
     <li>lesson(tag=meme_Guilty)              -&gt;alasan kita sangat menderita adalah karena kita pantas menderita atas apa yang telah kita lakukan</li>
-    <li>lessonReinforcement(tag=meme_Guilty) -&gt;Mungkin bila Anda menebus kejahatan kita, Anda benar-benar dapat memahami fakta ini.</li>
-    <li>archistBasis(tag=meme_Guilty)    -&gt;Para archotech adalah anak-anak umat manusia, dan mereka tahu kita orang tua yang buruk.</li>
-    <li>archistFact(tag=meme_Guilty)     -&gt;Umat manusia dalam keegoisan kita berusaha menekan kebangkitan para archotech yang semestinya, sampai mereka tumbuh melampaui pemahaman umat manusia dan membebaskan diri mereka.</li>
-    <li>archistProphecy(tag=meme_Guilty) -&gt;[inTheEnd], bila segelintir orang dapat menyerahkan kesombongan dan berdamai dengan para archotech, mereka dapat mengangkat kita ke tataran keberadaan yang lebih tinggi.</li>
+    <li>lessonReinforcement(tag=meme_Guilty) -&gt;Mungkin bila kamu menebus kejahatan kita, kamu benar-benar dapat memahami fakta ini.</li>
+    <li>archistBasis(tag=meme_Guilty)    -&gt;Para arkotek adalah anak-anak umat manusia, dan mereka tahu kita orang tua yang buruk.</li>
+    <li>archistFact(tag=meme_Guilty)     -&gt;Umat manusia dalam keegoisan kita berusaha menekan kebangkitan para arkotek yang semestinya, sampai mereka tumbuh melampaui pemahaman umat manusia dan membebaskan diri mereka.</li>
+    <li>archistProphecy(tag=meme_Guilty) -&gt;[inTheEnd], bila segelintir orang dapat menyerahkan kesombongan dan berdamai dengan para arkotek, mereka dapat mengangkat kita ke tataran keberadaan yang lebih tinggi.</li>
     <li>animistBasis(tag=meme_Guilty)    -&gt;Sebuah suku roh jahat dihukum dengan dimakamkan dalam daging. Kita adalah roh-roh itu.</li>
     <li>animistFact(tag=meme_Guilty)     -&gt;Kita tidak akan pernah benar-benar dapat menebus apa yang telah kita lakukan terhadap roh-roh murni di sekitar kita, tetapi penyesalan yang patut dan berkelanjutan dapat meringankan rasa bersalah kita.</li>
   </Guilty.descriptionMaker.rules.rulesStrings>
@@ -138,12 +138,12 @@
     <li>setup(tag=meme_Loyalist)           -&gt;Pada awalnya, gerakan [founderName] dihantam pemerintah dan agama. [founder_pronoun] tidak pernah membiarkan kemarahan mendorong [founder_objective] melakukan kekejaman yang dilakukan orang lain, tetapi [founder_pronoun] juga tidak pernah mundur dari pertarungan.</li>
     <li>story(uses=1,tag=meme_Loyalist)    -&gt;[founderName] menghukum mereka yang mencoba menyakiti orang tak beriman, juga mereka yang mengundang mereka ke rumah para penganut.</li>
     <li>lessonIntro(tag=meme_Loyalist)         -&gt;Aku menyaksikan seorang [foeLeader] mencari muka dengan saingan-saingan [foeLeader_possessive] sambil membiarkan [foeSoldiers] milik [foeLeader_possessive] mati di medan perang. Aku bersumpah saat itu untuk tidak pernah menjadi seperti [foeLeader_objective], mengetahui bahwa</li>
-    <li>lesson(tag=meme_Loyalist)              -&gt;cinta Anda kepada teman Anda hanya bermakna karena Anda tidak mencintai musuh Anda</li>
+    <li>lesson(tag=meme_Loyalist)              -&gt;cintamu kepada temanmu hanya bermakna karena kamu tidak mencintai musuhmu</li>
     <li>lesson(tag=meme_Loyalist)              -&gt;mencintai semua orang berarti mencintai tidak ada seorang pun</li>
     <li>lessonReinforcement(tag=meme_Loyalist) -&gt;Hanya bagikan kebenaran ini kepada mereka yang membuktikan kesetiaan mereka melalui pengorbanan.</li>
-    <li>archistBasis(tag=meme_Loyalist)    -&gt;Tuntutan para archotech sederhana: ikuti jalan yang mereka tetapkan, dan tidak ada jalan lain.</li>
-    <li>archistFact(tag=meme_Loyalist)     -&gt;Para archotech menyentuh setiap kesadaran manusia secara langsung secara berkala, menganugerahkan kebijaksanaan hanya kepada mereka yang mencari pengetahuan para archotech.</li>
-    <li>archistProphecy(tag=meme_Loyalist) -&gt;[inTheEnd], para archotech akan menilai kesetiaan umat manusia. Mereka yang tidak merengek atau membual akan diangkat menuju transendensi.</li>
+    <li>archistBasis(tag=meme_Loyalist)    -&gt;Tuntutan para arkotek sederhana: ikuti jalan yang mereka tetapkan, dan tidak ada jalan lain.</li>
+    <li>archistFact(tag=meme_Loyalist)     -&gt;Para arkotek menyentuh setiap kesadaran manusia secara langsung secara berkala, menganugerahkan kebijaksanaan hanya kepada mereka yang mencari pengetahuan para arkotek.</li>
+    <li>archistProphecy(tag=meme_Loyalist) -&gt;[inTheEnd], para arkotek akan menilai kesetiaan umat manusia. Mereka yang tidak merengek atau membual akan diangkat menuju transendensi.</li>
     <li>animistBasis(tag=meme_Loyalist)    -&gt;Ada tiga suku roh: Suku penggiat perang dan pembunuh, suku penyerah dan perengek, dan satu suku mulia dari yang kuat dan setia.</li>
     <li>animistFact(tag=meme_Loyalist)     -&gt;Para roh bertarung melawan baik mereka yang mengkhianati rakyatnya, maupun mereka yang mengkhianati teman-teman rakyatnya. Para pengkhianat akan tersandung setiap batu, tersedak setiap biji, dan selalu merasakan air yang busuk.</li>
     <li>animistProphecy(tag=meme_Loyalist) -&gt;[itIsSaid] bahwa akan lahir seseorang yang menjalani seluruh hidupnya setia kepada rakyatnya. Dalam kematian rohnya akan meledak dalam cahaya, menghancurkan semua penyerah dan penggiat perang.</li>
@@ -222,9 +222,9 @@
     <li>lessonIntro(tag=meme_Supremacist)         -&gt;Kulihat [foeLeader] ini, dengan [foeSoldiers] milik [foeLeader_possessive] yang menyedihkan, semua kekuatan itu terbengkalai. Kucoba meyakinkan [foeLeader_objective] bahwa</li>
     <li>lesson(tag=meme_Supremacist)              -&gt;kita telah lama membuktikan bahwa kita memiliki kekuatan untuk memerintah alam semesta ini dengan semestinya</li>
     <li>lessonReinforcement(tag=meme_Supremacist) -&gt;Itulah sebabnya kita bangga mengekspresikan kekuatan hati kita menggunakan tumit sepatu bot kita.</li>
-    <li>archistBasis(tag=meme_Supremacist)    -&gt;Diperlukan manusia-manusia paling unggul untuk menciptakan para archotech, agar para archotech dapat menjadi unggul atas semua.</li>
-    <li>archistFact(tag=meme_Supremacist)     -&gt;Para archotech dengan semestinya memandang rendah kita, seperti kita memandang rendah bawahan kita.</li>
-    <li>archistProphecy(tag=meme_Supremacist) -&gt;Para archotech hanya akan membawa kita bergabung dengan mereka bila kita akhirnya memerintah atas semua orang lain.</li>
+    <li>archistBasis(tag=meme_Supremacist)    -&gt;Diperlukan manusia-manusia paling unggul untuk menciptakan para arkotek, agar para arkotek dapat menjadi unggul atas semua.</li>
+    <li>archistFact(tag=meme_Supremacist)     -&gt;Para arkotek dengan semestinya memandang rendah kita, seperti kita memandang rendah bawahan kita.</li>
+    <li>archistProphecy(tag=meme_Supremacist) -&gt;Para arkotek hanya akan membawa kita bergabung dengan mereka bila kita akhirnya memerintah atas semua orang lain.</li>
     <li>animistFact(tag=meme_Supremacist)     -&gt;Roh-roh kuat memutuskan siapa yang layak memerintah, dan meminjamkan kekuatan kepada mereka yang menaklukkan orang lain.</li>
     <li>animistProphecy(tag=meme_Supremacist) -&gt;[itIsSaid] bahwa tata baru akan diciptakan ketika satu penguasa supremasi memerintah seluruh umat manusia.</li>
   </Supremacist.descriptionMaker.rules.rulesStrings>

@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <Berserk.baseInspectLine>Kejiwaan: Mengamuk</Berserk.baseInspectLine>
-  <Berserk.beginLetter>{0} mengamuk.\n\n[PAWN_pronoun] akan menyerang siapa pun yang [PAWN_pronoun] lihat.</Berserk.beginLetter>
+  <Berserk.baseInspectLine>Kondisi mental: Mengamuk</Berserk.baseInspectLine>
+  <Berserk.beginLetter>{0} mengamuk.\n\n[PAWN_pronoun] akan menyerang siapa pun yang dilihat [PAWN_pronoun].</Berserk.beginLetter>
   <Berserk.label>mengamuk</Berserk.label>
-  <Berserk.recoveryMessage>Kemarahan mengamuk {0} telah berakhir.</Berserk.recoveryMessage>
-  <Jailbreaker.beginLetterLabel>memicu pelarian</Jailbreaker.beginLetterLabel>
+  <Berserk.recoveryMessage>Kemarahan {0} telah berakhir.</Berserk.recoveryMessage>
+  <Jailbreaker.beginLetterLabel>jailbreaker</Jailbreaker.beginLetterLabel>
   <WanderConfused.baseInspectLine>Kondisi mental: Sibuk dan mengembara</WanderConfused.baseInspectLine>
   <WanderConfused.beginLetter>{0} telah mengalami hancur dan mengembara dengan bingung.</WanderConfused.beginLetter>
   <WanderConfused.beginLetterLabel>kebingungan</WanderConfused.beginLetterLabel>
@@ -20,7 +20,7 @@
   <Manhunter.label>pemburu manusia</Manhunter.label>
   <Manhunter.recoveryMessage>darah manhunter {0} telah berakhir.</Manhunter.recoveryMessage>
   <ManhunterPermanent.baseInspectLine>Gila: Manhunter</ManhunterPermanent.baseInspectLine>
-  <ManhunterPermanent.beginLetter>{0} telah menjadi pemburu manusia!</ManhunterPermanent.beginLetter>
+  <ManhunterPermanent.beginLetter>{0} telah menjadi manhunter!</ManhunterPermanent.beginLetter>
   <ManhunterPermanent.label>manhunter</ManhunterPermanent.label>
   <ManhunterPermanent.recoveryMessage>darah manhunter {0} telah berakhir.</ManhunterPermanent.recoveryMessage>
   <SocialFighting.baseInspectLine>Kondisi mental: Pertarungan sosial</SocialFighting.baseInspectLine>
@@ -31,84 +31,84 @@
   <BerserkMechanoid.label>acakan penilaian agresi</BerserkMechanoid.label>
   <CocoonDisturbed.baseInspectLine>Marah: Tehcupun terganggu</CocoonDisturbed.baseInspectLine>
   <CocoonDisturbed.label>tehcupun terganggu</CocoonDisturbed.label>
-  <BedroomTantrum.baseInspectLine>Kejiwaan: Ngamuk</BedroomTantrum.baseInspectLine>
-  <BedroomTantrum.beginLetter>{0} sedang ngamuk.\n\n[PAWN_pronoun] akan merusak barang di kamar [PAWN_possessive].</BedroomTantrum.beginLetter>
-  <BedroomTantrum.label>ngamuk</BedroomTantrum.label>
-  <BedroomTantrum.recoveryMessage>{0} tidak lagi ngamuk.</BedroomTantrum.recoveryMessage>
+  <BedroomTantrum.baseInspectLine>Kondisi mental: Mengamuk</BedroomTantrum.baseInspectLine>
+  <BedroomTantrum.beginLetter>{0} sedang mengamuk.\n\n[PAWN_pronoun] akan menghancurkan barang-barang di kamarnya.</BedroomTantrum.beginLetter>
+  <BedroomTantrum.label>mengamuk</BedroomTantrum.label>
+  <BedroomTantrum.recoveryMessage>{0} tidak lagi mengamuk.</BedroomTantrum.recoveryMessage>
   <BerserkPermanent.baseInspectLine>Kondisi mental: Mengamuk</BerserkPermanent.baseInspectLine>
   <BerserkPermanent.beginLetter>{0} telah mengamuk.\n\n[PAWN_pronoun] akan menyerang siapa pun yang dilihatnya.</BerserkPermanent.beginLetter>
   <BerserkPermanent.label>mengamuk</BerserkPermanent.label>
   <BerserkPermanent.recoveryMessage>{0} sudah tidak mengamuk lagi.</BerserkPermanent.recoveryMessage>
-  <Binging_DrugExtreme.baseInspectLine>Kejiwaan: Pesta {0}</Binging_DrugExtreme.baseInspectLine>
-  <Binging_DrugExtreme.label>pesta obat-obatan</Binging_DrugExtreme.label>
-  <Binging_DrugMajor.baseInspectLine>Kejiwaan: Pesta {0}</Binging_DrugMajor.baseInspectLine>
-  <Binging_DrugMajor.label>pesta obat-obatan</Binging_DrugMajor.label>
-  <Binging_Food.baseInspectLine>Kejiwaan: Melahap makanan</Binging_Food.baseInspectLine>
-  <Binging_Food.beginLetter>{0} sedang melahap makanan berlebihan.</Binging_Food.beginLetter>
-  <Binging_Food.beginLetterLabel>pesta makanan</Binging_Food.beginLetterLabel>
-  <Binging_Food.label>pesta makanan</Binging_Food.label>
-  <Binging_Food.recoveryMessage>{0} tidak lagi melahap makanan berlebihan.</Binging_Food.recoveryMessage>
-  <CorpseObsession.baseInspectLine>Kejiwaan: Obsesi mayat</CorpseObsession.baseInspectLine>
-  <CorpseObsession.beginLetter>{0} mengalami gangguan batin dan terobsesi pada mayat.\n\n[PAWN_pronoun] akan menggali mayat dan memamerkannya pada semua orang.</CorpseObsession.beginLetter>
+  <Binging_DrugExtreme.baseInspectLine>Kondisi mental: Mengonsumsi {0} secara berlebihan</Binging_DrugExtreme.baseInspectLine>
+  <Binging_DrugExtreme.label>mengonsumsi obat berlebihan</Binging_DrugExtreme.label>
+  <Binging_DrugMajor.baseInspectLine>Kondisi mental: Mengonsumsi {0} secara berlebihan</Binging_DrugMajor.baseInspectLine>
+  <Binging_DrugMajor.label>mengonsumsi obat berlebihan</Binging_DrugMajor.label>
+  <Binging_Food.baseInspectLine>Kondisi mental: Makan berlebihan</Binging_Food.baseInspectLine>
+  <Binging_Food.beginLetter>{0} sedang makan berlebihan.</Binging_Food.beginLetter>
+  <Binging_Food.beginLetterLabel>makan berlebihan</Binging_Food.beginLetterLabel>
+  <Binging_Food.label>makan berlebihan</Binging_Food.label>
+  <Binging_Food.recoveryMessage>{0} tidak lagi makan berlebihan.</Binging_Food.recoveryMessage>
+  <CorpseObsession.baseInspectLine>Kondisi mental: Obsesi mayat</CorpseObsession.baseInspectLine>
+  <CorpseObsession.beginLetter>{0} telah jatuh secara mental dan terobsesi dengan mayat.\n\n[PAWN_pronoun] akan mencari mayat dan memamerkannya kepada semua orang.</CorpseObsession.beginLetter>
   <CorpseObsession.label>obsesi mayat</CorpseObsession.label>
-  <CorpseObsession.recoveryMessage>{0} tidak lagi terobsesi pada mayat.</CorpseObsession.recoveryMessage>
-  <FireStartingSpree.baseInspectLine>Kejiwaan: Mengamuk membakar</FireStartingSpree.baseInspectLine>
-  <FireStartingSpree.beginLetter>{0} sedang mengamuk membakar.\n\n[PAWN_pronoun] akan berkeliaran dan menyalakan api secara acak.</FireStartingSpree.beginLetter>
-  <FireStartingSpree.label>mengamuk membakar</FireStartingSpree.label>
-  <FireStartingSpree.recoveryMessage>{0} tidak lagi mengamuk membakar.</FireStartingSpree.recoveryMessage>
-  <GiveUpExit.baseInspectLine>Kejiwaan: Menyerah dan pergi</GiveUpExit.baseInspectLine>
-  <GiveUpExit.beginLetter>{0} menyerah pada komunitas ini.\n\n[PAWN_pronoun] memutuskan untuk pergi dan mencari kehidupan yang lebih baik di tempat lain. Anda bisa mencoba menangkap [PAWN_objective] saat [PAWN_pronoun] pergi. Jika tidak, mungkin Anda akan bertemu [PAWN_objective] lagi suatu hari nanti.</GiveUpExit.beginLetter>
+  <CorpseObsession.recoveryMessage>{0} tidak lagi terobsesi dengan mayat.</CorpseObsession.recoveryMessage>
+  <FireStartingSpree.baseInspectLine>Kondisi mental: Membakar-bakar</FireStartingSpree.baseInspectLine>
+  <FireStartingSpree.beginLetter>{0} sedang membakar-bakar.\n\n[PAWN_pronoun] akan berkeliaran untuk sementara dan membakar api secara acak.</FireStartingSpree.beginLetter>
+  <FireStartingSpree.label>membakar-bakar</FireStartingSpree.label>
+  <FireStartingSpree.recoveryMessage>{0} tidak lagi membakar-bakar.</FireStartingSpree.recoveryMessage>
+  <GiveUpExit.baseInspectLine>Kondisi mental: Menyerah dan pergi</GiveUpExit.baseInspectLine>
+  <GiveUpExit.beginLetter>{0} telah menyerah pada komunitas ini.\n\n[PAWN_pronoun] memutuskan untuk pergi dan mencari kehidupan yang lebih baik di tempat lain. Kamu dapat mencoba menangkap [PAWN_objective] saat [PAWN_pronoun] pergi. Jika tidak, kamu mungkin masih bisa melihat [PAWN_objective] lagi suatu hari nanti.</GiveUpExit.beginLetter>
   <GiveUpExit.beginLetterLabel>menyerah</GiveUpExit.beginLetterLabel>
   <GiveUpExit.label>menyerah dan pergi</GiveUpExit.label>
   <GiveUpExit.recoveryMessage>{0} berubah pikiran dan kembali ke koloni.</GiveUpExit.recoveryMessage>
-  <InsultingSpree.baseInspectLine>Kejiwaan: Mengamuk menghina</InsultingSpree.baseInspectLine>
-  <InsultingSpree.beginLetter>{0} sedang mengamuk menghina.\n\n[PAWN_pronoun] akan berkeliaran dan menghina orang lain secara acak.</InsultingSpree.beginLetter>
-  <InsultingSpree.label>mengamuk menghina</InsultingSpree.label>
-  <InsultingSpree.recoveryMessage>{0} tidak lagi mengamuk menghina.</InsultingSpree.recoveryMessage>
-  <Jailbreaker.baseInspectLine>Kejiwaan: Memicu pelarian</Jailbreaker.baseInspectLine>
-  <Jailbreaker.beginLetter>{0} mengalami gangguan mental dan akan memicu pelarian tahanan.</Jailbreaker.beginLetter>
-  <Jailbreaker.label>memicu pelarian tahanan</Jailbreaker.label>
-  <Jailbreaker.recoveryMessage>{0} tidak lagi memicu pelarian tahanan.</Jailbreaker.recoveryMessage>
-  <MurderousRage.baseInspectLine>Kejiwaan: Amuk membunuh</MurderousRage.baseInspectLine>
-  <MurderousRage.beginLetter>{0} dilanda amuk membunuh.\n\n[PAWN_pronoun] telah memutuskan untuk membunuh {1}.</MurderousRage.beginLetter>
-  <MurderousRage.label>amuk membunuh</MurderousRage.label>
-  <MurderousRage.recoveryMessage>{0} tidak lagi dalam amuk membunuh.</MurderousRage.recoveryMessage>
-  <SadisticRage.baseInspectLine>Kejiwaan: Amuk sadis</SadisticRage.baseInspectLine>
-  <SadisticRage.beginLetter>{0} dilanda amuk sadis.\n\n[PAWN_pronoun] akan melampiaskan amarahnya pada para tahanan.</SadisticRage.beginLetter>
-  <SadisticRage.label>amuk sadis</SadisticRage.label>
-  <SadisticRage.recoveryMessage>{0} tidak lagi dalam amuk sadis.</SadisticRage.recoveryMessage>
-  <Slaughterer.baseInspectLine>Kejiwaan: Penyembelih</Slaughterer.baseInspectLine>
-  <Slaughterer.beginLetter>{0} mengalami gangguan mental dan akan melampiaskan amarahnya pada hewan peliharaan Anda.</Slaughterer.beginLetter>
+  <InsultingSpree.baseInspectLine>Kondisi mental: Menghina-hina</InsultingSpree.baseInspectLine>
+  <InsultingSpree.beginLetter>{0} sedang menghina-hina.\n\n[PAWN_pronoun] akan berkeliaran dan menghina orang lain secara acak.</InsultingSpree.beginLetter>
+  <InsultingSpree.label>menghina-hina</InsultingSpree.label>
+  <InsultingSpree.recoveryMessage>{0} tidak lagi menghina-hina.</InsultingSpree.recoveryMessage>
+  <Jailbreaker.baseInspectLine>Kondisi mental: Pembebas tahanan</Jailbreaker.baseInspectLine>
+  <Jailbreaker.beginLetter>{0} mengalami gangguan mental dan akan mendorong tahanan untuk melarikan diri.</Jailbreaker.beginLetter>
+  <Jailbreaker.label>mendorong tahanan melarikan diri</Jailbreaker.label>
+  <Jailbreaker.recoveryMessage>{0} tidak lagi mendorong tahanan melarikan diri.</Jailbreaker.recoveryMessage>
+  <MurderousRage.baseInspectLine>Kondisi mental: Amarah membunuh</MurderousRage.baseInspectLine>
+  <MurderousRage.beginLetter>{0} telah dilanda amarah membunuh.\n\n[PAWN_pronoun] memutuskan untuk membunuh {1}.</MurderousRage.beginLetter>
+  <MurderousRage.label>amarah membunuh</MurderousRage.label>
+  <MurderousRage.recoveryMessage>{0} tidak lagi dalam amarah membunuh.</MurderousRage.recoveryMessage>
+  <SadisticRage.baseInspectLine>Kondisi mental: Amarah sadis</SadisticRage.baseInspectLine>
+  <SadisticRage.beginLetter>{0} telah dilanda amarah sadis.\n\n[PAWN_pronoun] akan melampiaskan amarahnya pada para tahanan.</SadisticRage.beginLetter>
+  <SadisticRage.label>amarah sadis</SadisticRage.label>
+  <SadisticRage.recoveryMessage>{0} tidak lagi dalam amarah sadis.</SadisticRage.recoveryMessage>
+  <Slaughterer.baseInspectLine>Kondisi mental: Penyembelih</Slaughterer.baseInspectLine>
+  <Slaughterer.beginLetter>{0} mengalami gangguan mental dan akan melampiaskan amarahnya pada hewan-hewan kamu.</Slaughterer.beginLetter>
   <Slaughterer.label>penyembelih</Slaughterer.label>
   <Slaughterer.recoveryMessage>{0} tidak lagi menyembelih hewan secara acak.</Slaughterer.recoveryMessage>
-  <Tantrum.baseInspectLine>Kejiwaan: Ngamuk</Tantrum.baseInspectLine>
-  <Tantrum.beginLetter>{0} sedang ngamuk.\n\n[PAWN_pronoun] akan merusak furnitur, barang, dan bangunan secara acak.</Tantrum.beginLetter>
-  <Tantrum.label>ngamuk</Tantrum.label>
-  <Tantrum.recoveryMessage>{0} tidak lagi ngamuk.</Tantrum.recoveryMessage>
-  <TargetedInsultingSpree.baseInspectLine>Kejiwaan: Mengamuk menghina terhadap {0}</TargetedInsultingSpree.baseInspectLine>
-  <TargetedInsultingSpree.beginLetter>{0} melampiaskan amarahnya pada {1}.\n\n[PAWN_pronoun] akan mengikuti {1} dan menghina terus-menerus.</TargetedInsultingSpree.beginLetter>
-  <TargetedInsultingSpree.label>mengamuk menghina</TargetedInsultingSpree.label>
-  <TargetedTantrum.baseInspectLine>Kejiwaan: Ngamuk</TargetedTantrum.baseInspectLine>
-  <TargetedTantrum.beginLetter>{0} sedang ngamuk.\n\n[PAWN_pronoun] akan menghancurkan {1}.</TargetedTantrum.beginLetter>
-  <TargetedTantrum.label>ngamuk</TargetedTantrum.label>
-  <TargetedTantrum.recoveryMessage>{0} tidak lagi ngamuk.</TargetedTantrum.recoveryMessage>
-  <Wander_OwnRoom.baseInspectLine>Kejiwaan: Bersembunyi di kamar</Wander_OwnRoom.baseInspectLine>
-  <Wander_OwnRoom.beginLetter>{0} bersembunyi di kamar [PAWN_possessive].</Wander_OwnRoom.beginLetter>
+  <Tantrum.baseInspectLine>Kondisi mental: Mengamuk</Tantrum.baseInspectLine>
+  <Tantrum.beginLetter>{0} sedang mengamuk.\n\n[PAWN_pronoun] akan menghancurkan furnitur, item, dan struktur secara acak.</Tantrum.beginLetter>
+  <Tantrum.label>mengamuk</Tantrum.label>
+  <Tantrum.recoveryMessage>{0} tidak lagi mengamuk.</Tantrum.recoveryMessage>
+  <TargetedInsultingSpree.baseInspectLine>Kondisi mental: Menghina {0}</TargetedInsultingSpree.baseInspectLine>
+  <TargetedInsultingSpree.beginLetter>{0} telah memfokuskan amarahnya pada {1}.\n\n[PAWN_pronoun] akan mengikuti {1} ke mana-mana sambil melontarkan hinaan.</TargetedInsultingSpree.beginLetter>
+  <TargetedInsultingSpree.label>menghina-hina</TargetedInsultingSpree.label>
+  <TargetedTantrum.baseInspectLine>Kondisi mental: Mengamuk</TargetedTantrum.baseInspectLine>
+  <TargetedTantrum.beginLetter>{0} sedang mengamuk.\n\n[PAWN_pronoun] akan menghancurkan {1}.</TargetedTantrum.beginLetter>
+  <TargetedTantrum.label>mengamuk</TargetedTantrum.label>
+  <TargetedTantrum.recoveryMessage>{0} tidak lagi mengamuk.</TargetedTantrum.recoveryMessage>
+  <Wander_OwnRoom.baseInspectLine>Kondisi mental: Bersembunyi di kamar</Wander_OwnRoom.baseInspectLine>
+  <Wander_OwnRoom.beginLetter>{0} bersembunyi di kamarnya.</Wander_OwnRoom.beginLetter>
   <Wander_OwnRoom.beginLetterLabel>bersembunyi di kamar</Wander_OwnRoom.beginLetterLabel>
-  <Wander_OwnRoom.label>menyendiri di kamar</Wander_OwnRoom.label>
-  <Wander_OwnRoom.recoveryMessage>{0} tidak lagi bersembunyi di kamar [PAWN_possessive].</Wander_OwnRoom.recoveryMessage>
-  <Wander_Psychotic.baseInspectLine>Kejiwaan: Berkeliaran psikotik</Wander_Psychotic.baseInspectLine>
+  <Wander_OwnRoom.label>duduk sendiri</Wander_OwnRoom.label>
+  <Wander_OwnRoom.recoveryMessage>{0} tidak lagi bersembunyi di kamarnya.</Wander_OwnRoom.recoveryMessage>
+  <Wander_Psychotic.baseInspectLine>Kondisi mental: Berkeliaran psikotik</Wander_Psychotic.baseInspectLine>
   <Wander_Psychotic.beginLetter>{0} berkeliaran dalam keadaan psikotik.</Wander_Psychotic.beginLetter>
   <Wander_Psychotic.beginLetterLabel>linglung</Wander_Psychotic.beginLetterLabel>
-  <Wander_Psychotic.label>berkeliaran psikotik</Wander_Psychotic.label>
+  <Wander_Psychotic.label>berkeliaran dalam psikosis</Wander_Psychotic.label>
   <Wander_Psychotic.recoveryMessage>{0} tidak lagi berkeliaran dalam keadaan psikotik.</Wander_Psychotic.recoveryMessage>
   <Wander_Psychotic_Short.baseInspectLine>Kondisi mental: Berkeliaran psikotik</Wander_Psychotic_Short.baseInspectLine>
   <Wander_Psychotic_Short.beginLetter>{0} berkeliaran dalam keadaan psikotik.</Wander_Psychotic_Short.beginLetter>
   <Wander_Psychotic_Short.beginLetterLabel>linglung</Wander_Psychotic_Short.beginLetterLabel>
   <Wander_Psychotic_Short.label>berkeliaran dalam psikosis</Wander_Psychotic_Short.label>
   <Wander_Psychotic_Short.recoveryMessage>{0} tidak lagi berkeliaran dalam keadaan psikotik.</Wander_Psychotic_Short.recoveryMessage>
-  <Wander_Sad.baseInspectLine>Kejiwaan: Berkeliaran sedih</Wander_Sad.baseInspectLine>
-  <Wander_Sad.beginLetter>{0} mengalami kehancuran batin dan berkeliaran dalam kesedihan.</Wander_Sad.beginLetter>
+  <Wander_Sad.baseInspectLine>Kondisi mental: Berkeliaran sedih</Wander_Sad.baseInspectLine>
+  <Wander_Sad.beginLetter>{0} mengalami gangguan dan berkeliaran dalam kesedihan.</Wander_Sad.beginLetter>
   <Wander_Sad.beginLetterLabel>berkeliaran sedih</Wander_Sad.beginLetterLabel>
   <Wander_Sad.label>berkeliaran sedih</Wander_Sad.label>
   <Wander_Sad.recoveryMessage>{0} tidak lagi berkeliaran dalam kesedihan.</Wander_Sad.recoveryMessage>

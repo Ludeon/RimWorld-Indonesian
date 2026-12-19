@@ -31,7 +31,7 @@
   <!-- EN: Caused by psychic ritual -->
   <CausedByPsychicRitual>Disebabkan ritual psikis</CausedByPsychicRitual>
   <!-- EN: Cooldown -->
-  <PsychicRitualCooldownLabel>Cooldown</PsychicRitualCooldownLabel>
+  <PsychicRitualCooldownLabel>Jeda</PsychicRitualCooldownLabel>
   <!-- EN: Psychic ritual area obstructed. -->
   <PsychicRitualSpotObstructed>Area ritual psikis terhalang.</PsychicRitualSpotObstructed>
   <!-- EN: psychic ritual on cooldown. It will be available in {0}. -->
@@ -71,9 +71,9 @@
   <!-- EN: cancel the {0} psychic ritual -->
   <CommandCancelPsychicRitual>batalkan ritual psikis {0}</CommandCancelPsychicRitual>
   <!-- EN: end the {0} psychic ritual immediately. You can restart the psychic ritual later. -->
-  <CommandCancelPsychicRitualDesc>akhiri ritual psikis {0} segera. Anda dapat memulai ulang ritual psikis nanti.</CommandCancelPsychicRitualDesc>
+  <CommandCancelPsychicRitualDesc>akhiri ritual psikis {0} segera. Kamu dapat memulai ulang ritual psikis nanti.</CommandCancelPsychicRitualDesc>
   <!-- EN: Are you sure you want to cancel the {0} psychic ritual? -->
-  <CommandCancelPsychicRitualConfirm>Apakah Anda yakin ingin membatalkan ritual psikis {0}?</CommandCancelPsychicRitualConfirm>
+  <CommandCancelPsychicRitualConfirm>Apakah kamu yakin ingin membatalkan ritual psikis {0}?</CommandCancelPsychicRitualConfirm>
   <!-- EN: {PAWN_labelShort} vanished -->
   <PsychicRitualLeaveReason_Vanished>{PAWN_labelShort} menghilang</PsychicRitualLeaveReason_Vanished>
   <!-- EN: {PAWN_labelShort} is incapacitated -->

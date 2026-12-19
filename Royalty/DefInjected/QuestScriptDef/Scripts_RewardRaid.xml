@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <ThreatReward_Raid_MiscReward.questDescriptionRules.rulesStrings>
-    <li>questDescription(asker_factionLeader==True)-&gt;[asker_nameFull], [asker_faction_leaderTitle] dari [asker_faction_name], ingin Anda membantu menyelamatkan salah satu karavan [asker_possessive]. Karavan sedang diburu di dekat [map_definite] oleh (*Threat)[numGroupsOf] [enemyFaction_pawnsPlural](/Threat) dari [enemyFaction_name]. [asker_nameDef] ingin Anda memberi sinyal kepada [enemyFaction_pawnsPlural] untuk menarik mereka menjauh dari karavan - dan ke arah Anda.[endingCommon]</li>
-    <li>questDescription(asker_royalInCurrentFaction==True)-&gt;[asker_nameFull], [asker_royalTitleInCurrentFaction] dari [asker_faction_name], mengajukan permintaan kepada Anda. \n\n(*Threat)[groupsOf](/Threat) dari [enemyFaction_name] telah mengganggu karavan [asker_possessive] di area tersebut. [asker_nameDef] meminta Anda mengirimi mereka pesan tantangan, menarik mereka untuk menyerang dan menghilangkan ancaman itu sendiri.[endingCommon]</li>
+    <li>questDescription(asker_factionLeader==True)-&gt;[asker_nameFull], [asker_faction_leaderTitle] dari [asker_faction_name], ingin kamu membantu menyelamatkan salah satu karavan [asker_possessive]. Karavan sedang diburu di dekat [map_definite] oleh (*Threat)[numGroupsOf] [enemyFaction_pawnsPlural](/Threat) dari [enemyFaction_name]. [asker_nameDef] ingin kamu memberi sinyal kepada [enemyFaction_pawnsPlural] untuk menarik mereka menjauh dari karavan - dan ke arah kamu.[endingCommon]</li>
+    <li>questDescription(asker_royalInCurrentFaction==True)-&gt;[asker_nameFull], [asker_royalTitleInCurrentFaction] dari [asker_faction_name], mengajukan permintaan kepada kamu. \n\n(*Threat)[groupsOf](/Threat) dari [enemyFaction_name] telah mengganggu karavan [asker_possessive] di area tersebut. [asker_nameDef] meminta kamu mengirimi mereka pesan tantangan, menarik mereka untuk menyerang dan menghilangkan ancaman itu sendiri.[endingCommon]</li>
     <li>groupsOf(raidCount==1,priority=1)-&gt;[enemyFaction_pawnsPlural]</li>
     <li>groupsOf-&gt;[numGroupsOf] [enemyFaction_pawnsPlural]</li>
-    <li>endingCommon(helpersCount==0)-&gt;\n\n[pawnKindsParagraph]\n\nJika Anda menerimanya, [enemyFaction_pawnsPlural] akan tiba di [firstRaidDelayTicks_duration].</li>
-    <li>endingCommon(helpersCount&gt;=1)-&gt;\n\n[pawnKindsParagraph][helpersParagraph] Jika Anda menerimanya, [enemyFaction_pawnsPlural] akan tiba di [firstRaidDelayTicks_duration].</li>
+    <li>endingCommon(helpersCount==0)-&gt;\n\n[pawnKindsParagraph]\n\nJika kamu menerimanya, [enemyFaction_pawnsPlural] akan tiba di [firstRaidDelayTicks_duration].</li>
+    <li>endingCommon(helpersCount&gt;=1)-&gt;\n\n[pawnKindsParagraph][helpersParagraph] Jika kamu menerimanya, [enemyFaction_pawnsPlural] akan tiba di [firstRaidDelayTicks_duration].</li>
   </ThreatReward_Raid_MiscReward.questDescriptionRules.rulesStrings>
   <ThreatReward_Raid_MiscReward.questNameRules.rulesStrings>
     <li>questName-&gt;[enemyFaction_pawnsPlural] Keberuntungan</li>

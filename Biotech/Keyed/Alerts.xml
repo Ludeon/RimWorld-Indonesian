@@ -3,7 +3,7 @@
   <!-- EN: Uncontrolled mechs -->
   <AlertMechLacksOverseer>Mekanoid tak terkendali</AlertMechLacksOverseer>
   <!-- EN: One or more of your mechanoids is not controlled. Connect your mechanoids to a mechanitor with sufficient bandwidth to control them.\n\nIf left uncontrolled for more than a day, a mechanoid could go feral. When this happens they will join {0} and become hostile to you. If one mechanoid goes feral, it will bring other nearby mechanoids with it.\n\nFeral mechanoids cannot be resurrected at a gestator when killed. -->
-  <AlertMechLacksOverseerDesc>Satu atau lebih mekanoid Anda tidak terkendali. Hubungkan mekanoid Anda ke seorang mekanitor dengan bandwidth yang cukup untuk mengendalikan mereka.\n\nJika dibiarkan tidak terkendali lebih dari satu hari, seekor mekanoid bisa menjadi liar. Jika itu terjadi, mereka akan bergabung dengan {0} dan menjadi bermusuhan dengan Anda. Jika satu mekanoid menjadi liar, ia akan membawa mekanoid lain di sekitarnya.\n\nMekanoid liar tidak dapat dihidupkan kembali di gestator setelah mati.</AlertMechLacksOverseerDesc>
+  <AlertMechLacksOverseerDesc>Satu atau lebih mekanoidmu tidak terkendali. Hubungkan mekanoidmu ke seorang mekanitor dengan bandwidth yang cukup untuk mengendalikan mereka.\n\nJika dibiarkan tidak terkendali lebih dari satu hari, seekor mekanoid bisa menjadi liar. Jika itu terjadi, mereka akan bergabung dengan {0} dan menjadi bermusuhan denganmu. Jika satu mekanoid menjadi liar, ia akan membawa mekanoid lain di sekitarnya.\n\nMekanoid liar tidak dapat dihidupkan kembali di gestator setelah mati.</AlertMechLacksOverseerDesc>
   <!-- EN: The following mechanoids are uncontrolled -->
   <AlertMechLacksOverseerUncontrolled>Mekanoid berikut tidak terkendali</AlertMechLacksOverseerUncontrolled>
   <!-- EN: The following mechanoids are uncontrolled and could go feral at any moment -->
@@ -21,7 +21,7 @@
   <!-- EN: Low hemogen -->
   <AlertLowHemogen>Hemogen rendah</AlertLowHemogen>
   <!-- EN: A colonist has low hemogen. At zero hemogen, they will develop a painful hemogen craving.\n\nFeed them hemogen packs to prevent this. You can obtain hemogen packs using the 'extract hemogen pack' medical operation on a non-hemogenic human.\n\nThe following colonists have low hemogen -->
-  <AlertLowHemogenDesc>Seorang kolonis memiliki hemogen rendah. Pada hemogen nol, mereka akan mengalami keinginan hemogen yang menyakitkan.\n\nBeri mereka paket hemogen untuk mencegahnya. Anda bisa mendapatkan paket hemogen melalui operasi medis 'ekstrak paket hemogen' pada manusia non-hemogenik.\n\nKolonis berikut memiliki hemogen rendah</AlertLowHemogenDesc>
+  <AlertLowHemogenDesc>Seorang kolonis memiliki hemogen rendah. Pada hemogen nol, mereka akan mengalami keinginan hemogen yang menyakitkan.\n\nBeri mereka paket hemogen untuk mencegahnya. Kamu bisa mendapatkan paket hemogen melalui operasi medis 'ekstrak paket hemogen' pada manusia non-hemogenik.\n\nKolonis berikut memiliki hemogen rendah</AlertLowHemogenDesc>
   <!-- EN: Recharger full -->
   <AlertRechargerFull>Pengisi ulang penuh</AlertRechargerFull>
   <!-- EN: Some mech recharger(s) are storing their maximum number of toxic wastepacks. Mechs can't use these chargers until the toxic wastepacks are hauled away.\n\nSelect a colonist and right-click a recharger to unload it. -->
@@ -29,17 +29,17 @@
   <!-- EN: Need mech rechargers -->
   <AlertNeedMechChargers>Butuh pengisi ulang mek</AlertNeedMechChargers>
   <!-- EN: You don't have rechargers for all your mechanoids. If a mech runs out of energy, it will fall into a dormant self-charging state and will recharge very slowly.\n\nBuild more of the following chargers:\n{0}\n\nNote: Only light mechanoids can use regular mech rechargers. Medium or heavier mechanoids require large mech rechargers. -->
-  <AlertNeedMechChargersDesc>Anda belum memiliki pengisi ulang untuk semua mekanoid Anda. Jika energi seekor mek habis, ia akan memasuki keadaan dorman yang mengisi daya sendiri dan mengisi daya dengan sangat lambat.\n\nBangun lebih banyak pengisi ulang berikut:\n{0}\n\nCatatan: Hanya mekanoid ringan yang dapat menggunakan pengisi ulang mek biasa. Mekanoid sedang atau lebih berat membutuhkan pengisi ulang mek besar.</AlertNeedMechChargersDesc>
+  <AlertNeedMechChargersDesc>Kamu belum memiliki pengisi ulang untuk semua mekanoidmu. Jika energi seekor mek habis, ia akan memasuki keadaan dorman yang mengisi daya sendiri dan mengisi daya dengan sangat lambat.\n\nBangun lebih banyak pengisi ulang berikut:\n{0}\n\nCatatan: Hanya mekanoid ringan yang dapat menggunakan pengisi ulang mek biasa. Mekanoid sedang atau lebih berat membutuhkan pengisi ulang mek besar.</AlertNeedMechChargersDesc>
   <!-- EN: Research basic mechtech or higher to build rechargers. -->
   <AlertNeedMechChargerBasicMechtech>Teliti mechtech dasar atau lebih tinggi untuk membangun pengisi ulang.</AlertNeedMechChargerBasicMechtech>
   <!-- EN: Reimplantation available -->
   <AlertReimplantationAvailable>Reimplantasi tersedia</AlertReimplantationAvailable>
   <!-- EN: {0_nameDef} is waiting to reimplant {0_possessive} xenogerm into one of your colonists. -->
-  <AlertReimplantationAvailableDesc>{0_nameDef} sedang menunggu untuk menanam kembali xenogerm {0_possessive} ke salah satu kolonis Anda.</AlertReimplantationAvailableDesc>
+  <AlertReimplantationAvailableDesc>{0_nameDef} sedang menunggu untuk menanam kembali xenogerm {0_possessive} ke salah satu kolonismu.</AlertReimplantationAvailableDesc>
   <!-- EN: Low baby food -->
   <AlertLowBabyFood>Makanan bayi menipis</AlertLowBabyFood>
   <!-- EN: You are dangerously low on baby food.\n\n    Babies needing food: {0}\n    Days worth of baby food in storage: {1}\n\nBuy, find or make some baby-edible food. This includes {2}. -->
-  <AlertLowBabyFoodDesc>Persediaan makanan bayi Anda sangat rendah.\n\n    Bayi yang perlu makan: {0}\n    Persediaan makanan bayi (hari): {1}\n\nBeli, cari, atau buat makanan yang bisa dimakan bayi. Ini termasuk {2}.</AlertLowBabyFoodDesc>
+  <AlertLowBabyFoodDesc>Persediaan makanan bayi kamu sangat rendah.\n\n    Bayi yang perlu makan: {0}\n    Persediaan makanan bayi (hari): {1}\n\nBeli, cari, atau buat makanan yang bisa dimakan bayi. Ini termasuk {2}.</AlertLowBabyFoodDesc>
   <!-- EN: No baby feeders -->
   <AlertNoBabyFeeder>Tidak ada pemberi makan bayi</AlertNoBabyFeeder>
   <!-- EN: No {FACTION_pawnsPlural} are assigned to feed these babies, or they're all downed.\n\nAssign one of your {FACTION_pawnsPlural} to childcare or assign a lactating {FACTION_pawnSingular} to feed these babies with Urgent priority in the babies' feeding tab, and ensure at least one of them is not downed. -->
@@ -47,7 +47,7 @@
   <!-- EN: Abandoned baby -->
   <AlertAbandonedBaby>Bayi terlantar</AlertAbandonedBaby>
   <!-- EN: There are abandoned babies nearby with no closeby caregivers.  If you don't adopt the babies, they'll probably starve to death.\n\nTo adopt a baby, select it and then select "{0}". -->
-  <AlertAbandonedBabyDesc>Ada bayi terlantar di dekat sini tanpa pengasuh. Jika Anda tidak mengadopsi bayi-bayi itu, kemungkinan besar mereka akan mati kelaparan.\n\nUntuk mengadopsi bayi, pilih bayi itu lalu pilih "{0}".</AlertAbandonedBabyDesc>
+  <AlertAbandonedBabyDesc>Ada bayi terlantar di dekat sini tanpa pengasuh. Jika kamu tidak mengadopsi bayi-bayi itu, kemungkinan besar mereka akan mati kelaparan.\n\nUntuk mengadopsi bayi, pilih bayi itu lalu pilih "{0}".</AlertAbandonedBabyDesc>
   <!-- EN: No baby food in caravan -->
   <AlertNoBabyFoodCaravan>Tidak ada makanan bayi di karavan</AlertNoBabyFoodCaravan>
   <!-- EN: Babies on this caravan have no baby food and no lactating {FACTION_pawnsPlural} are set to feed them. -->
@@ -59,11 +59,11 @@
   <!-- EN: Need baby cribs -->
   <AlertNeedBabyCribs>Butuh tempat tidur bayi</AlertNeedBabyCribs>
   <!-- EN: You have more babies than cribs.\n\nMake more cribs or, if you have no resources to spare, place some baby sleeping spots for free. -->
-  <AlertNeedBabyCribsDesc>Jumlah bayi Anda lebih banyak daripada tempat tidur bayi.\n\nBuat lebih banyak tempat tidur bayi, atau jika tidak ada sumber daya, letakkan tempat tidur bayi sederhana secara gratis.</AlertNeedBabyCribsDesc>
+  <AlertNeedBabyCribsDesc>Jumlah bayimu lebih banyak daripada tempat tidur bayi.\n\nBuat lebih banyak tempat tidur bayi, atau jika tidak ada sumber daya, letakkan tempat tidur bayi sederhana secara gratis.</AlertNeedBabyCribsDesc>
   <!-- EN: Need slave cribs -->
   <AlertNeedSlaveCribs>Butuh tempat tidur budak</AlertNeedSlaveCribs>
   <!-- EN: You have more slave babies than you have cribs marked for slave use.\n\nEither make more cribs or change a colonist crib to a slave crib.\n\nIf you have no resources, baby sleeping spots are free and can be placed instantly. -->
-  <AlertNeedSlaveCribsDesc>Jumlah bayi budak Anda lebih banyak daripada tempat tidur yang ditandai untuk budak.\n\nBuat lebih banyak tempat tidur, atau ubah tempat tidur kolonis menjadi tempat tidur budak.\n\nJika tidak ada sumber daya, tempat tidur bayi sederhana gratis dan bisa langsung dipasang.</AlertNeedSlaveCribsDesc>
+  <AlertNeedSlaveCribsDesc>Jumlah bayi budakmu lebih banyak daripada tempat tidur yang ditandai untuk budak.\n\nBuat lebih banyak tempat tidur, atau ubah tempat tidur kolonis menjadi tempat tidur budak.\n\nJika tidak ada sumber daya, tempat tidur bayi sederhana gratis dan bisa langsung dipasang.</AlertNeedSlaveCribsDesc>
   <!-- EN: Polluted terrain -->
   <AlertPollutedTerrain>Tanah terpolusi</AlertPollutedTerrain>
   <!-- EN: A person or animal is suffering toxic buildup and is on polluted terrain. Any time someone is on polluted terrain, their toxic buildup will increase over time until they die.\n\nThese people or animals are affected:\n\n{0}\n\nKeep people off polluted terrain, or find a way to protect them from its effects. Certain apparel, implants and gene modifications can protect from toxic buildup. Polluted terrain cannot be covered using a floor, but it can be cleaned by hand and other methods. -->
@@ -73,7 +73,7 @@
   <!-- EN: Mechanoids missing parts -->
   <AlertMechsMissingBodyPart>Beberapa mekanoid kehilangan bagian tubuh</AlertMechsMissingBodyPart>
   <!-- EN: One or more of your mechanoids are missing a body part. A mechanitor can repair lost parts.\n\nThe mechanoids with lost body parts are -->
-  <AlertMechMissingBodyPartDesc>Satu atau lebih mekanoid Anda kehilangan bagian tubuh. Seorang mekanitor dapat memperbaiki bagian yang hilang.\n\nMekanoid yang kehilangan bagian tubuh adalah</AlertMechMissingBodyPartDesc>
+  <AlertMechMissingBodyPartDesc>Satu atau lebih mekanoidmu kehilangan bagian tubuh. Seorang mekanitor dapat memperbaiki bagian yang hilang.\n\nMekanoid yang kehilangan bagian tubuh adalah</AlertMechMissingBodyPartDesc>
   <!-- EN: Mechanoid repair needed -->
   <AlertMechNeedsRepair>Mekanoid perlu diperbaiki</AlertMechNeedsRepair>
   <!-- EN: These mechanoids are damaged and need repair -->
@@ -83,7 +83,7 @@
   <!-- EN: {0} stopped -->
   <AlertToxifierGeneratorStopped>{0} berhenti</AlertToxifierGeneratorStopped>
   <!-- EN: Your {0} is not producing power because it has no nearby fertile terrain to convert.\n\nClean polluted terrain with pollution pumps, or by assigning a pollution removal area. -->
-  <AlertToxifierGeneratorStoppedDesc>{0} milik Anda tidak menghasilkan daya karena tidak ada tanah subur di dekatnya untuk dikonversi.\n\nBersihkan tanah terpolusi dengan pompa polusi, atau dengan menetapkan area pembersihan polusi.</AlertToxifierGeneratorStoppedDesc>
+  <AlertToxifierGeneratorStoppedDesc>{0} milikmu tidak menghasilkan daya karena tidak ada tanah subur di dekatnya untuk dikonversi.\n\nBersihkan tanah terpolusi dengan pompa polusi, atau dengan menetapkan area pembersihan polusi.</AlertToxifierGeneratorStoppedDesc>
   <!-- EN: Psychic bond distance -->
   <AlertPsychicBondedPawnsSeparated>Jarak ikatan psikis</AlertPsychicBondedPawnsSeparated>
   <!-- EN: Some colonists with psychic bonds have been separated and are feeling negative effects from the distance. To avoid this, people with a psychic bond must be in the same world tile, caravan, or vehicle. Additionally, they must not be in cryptosleep or similar suspended animation.\n\nThe following people are affected -->
@@ -95,7 +95,7 @@
   <!-- EN: {0} incoming -->
   <AlertBossgroupIncoming>{0} mendekat</AlertBossgroupIncoming>
   <!-- EN: Signaled by your mechanitor, a hostile {0} is approaching with its combat escort. Be prepared, this won't be an easy fight. The hostile mechanoids will arrive in a few hours or days. -->
-  <AlertBossgroupIncomingDesc>Setelah dipanggil oleh mekanitor Anda, {0} yang bermusuhan mendekat bersama pengawal tempurnya. Bersiaplah, ini bukan pertarungan yang mudah. Mekanoid bermusuhan akan tiba dalam beberapa jam atau hari.</AlertBossgroupIncomingDesc>
+  <AlertBossgroupIncomingDesc>Setelah dipanggil oleh mekanitormu, {0} yang bermusuhan mendekat bersama pengawal tempurnya. Bersiaplah, ini bukan pertarungan yang mudah. Mekanoid bermusuhan akan tiba dalam beberapa jam atau hari.</AlertBossgroupIncomingDesc>
   <!-- EN: Deathrest complete -->
   <AlertDeathrestComplete>Deathrest selesai</AlertDeathrestComplete>
   <!-- EN: The following people have completed their deathrest and can wake up safely -->

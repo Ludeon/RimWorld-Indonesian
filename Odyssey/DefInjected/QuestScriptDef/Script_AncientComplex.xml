@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <OpportunitySite_AncientComplex_Giver.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[discoveryMethod] kompleks kuno di dekat sini yang dikatakan berisi harta karun.\n\nAnda bisa masuk untuk mengambil jarahan di dalamnya.\n\nWaspadalah — struktur seperti ini bisa mengandung berbagai ancaman. Selain itu, aktivitas Anda di kompleks itu bisa menarik perhatian yang tidak diinginkan.</li>
+    <li>questDescription-&gt;[discoveryMethod] kompleks kuno di dekat sini yang dikatakan berisi harta karun.\n\nKamu bisa masuk untuk mengambil jarahan di dalamnya.\n\nWaspadalah — struktur seperti ini bisa mengandung berbagai ancaman. Selain itu, aktivitasmu di kompleks itu bisa menarik perhatian yang tidak diinginkan.</li>
   </OpportunitySite_AncientComplex_Giver.questDescriptionRules.rulesStrings>
   <OpportunitySite_AncientComplex_Giver.questNameRules.rulesStrings>
     <li>questName(p=3)-&gt;[complexAdj] [complex] [finalWord]</li>

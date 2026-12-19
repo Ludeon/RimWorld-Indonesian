@@ -68,9 +68,9 @@
     <li>townend-&gt;well</li>
   </NamerSettlementOutlander.rulePack.rulesStrings>
   <NamerFactionTribal.rulePack.rulesStrings>
-    <li>r_name-&gt;[tribalworld] [political_union_tribal]</li>
-    <li>r_name-&gt;[tribalworld] [political_union_tribal]</li>
-    <li>r_name-&gt;[WordTribal] dari [TerrainFeature]</li>
+    <li>r_name-&gt;[WordTribal] [political_union_tribal]</li>
+    <li>r_name-&gt;[WordTribal] [political_union_tribal]</li>
+    <li>r_name-&gt;[Color] [TerrainFeature] [political_union_tribal]</li>
     <li>r_name-&gt;[political_union_tribal] dari [WordTribal]</li>
     <li>r_name-&gt;[Color] [Animal] [WordTribal]</li>
     <li>r_name-&gt;[political_union_tribal] dari [TerrainFeature]</li>
@@ -113,7 +113,7 @@
   <NamerSettlementPirate.rulePack.rulesStrings>
     <li>r_name(p=4)-&gt;[townname_combo]</li>
     <li>r_name-&gt;[townname_wordgen]</li>
-    <li>townname_combo-&gt;[ConceptBadass]'s' [geography]</li>
+    <li>townname_combo-&gt;[AnimalBadass] [geography]</li>
     <li>townname_combo-&gt;[geography] [AnimalBadass]</li>
     <li>townname_combo-&gt;[ConceptBadass] [geography]</li>
     <li>townname_combo-&gt;[geography] [ConceptBadass]</li>

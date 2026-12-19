@@ -6,7 +6,7 @@
     <li>soldiers(requiredPawnCount==1)->[requiredPawnCount] soldier</li>
   -->
   <Mission_BanditCamp.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[enemiesLabel] telah mendirikan kamp dan mengganggu karavan [asker_faction_name]. [asker_nameDef] merencanakan serangan udara ke kamp yang dijaga oleh [enemiesCount] [enemiesLabel]. [asker_pronoun] ingin Anda menyediakan [soldiers] untuk melakukan serangan. \n\n[asker_pronoun] akan mengirimkan pesawat ulang-alik untuk menjemput petarung Anda, membawa mereka ke lokasi penyerangan, dan membawanya pulang sesudahnya. Mereka akan diberi makan dan dirawat secara medis dalam perjalanan.\n\nSetelah serangan dimulai, Anda harus mengalahkan semua musuh dan menara di dalam [timeoutTicks_duration].</li>
+    <li>questDescription-&gt;[enemiesLabel] telah mendirikan kamp dan mengganggu karavan [asker_faction_name]. [asker_nameDef] merencanakan serangan udara ke kamp yang dijaga oleh [enemiesCount] [enemiesLabel]. [asker_pronoun] ingin kamu menyediakan [soldiers] untuk melakukan serangan. \n\n[asker_pronoun] akan mengirimkan pesawat ulang-alik untuk menjemput petarung kamu, membawa mereka ke lokasi penyerangan, dan membawanya pulang sesudahnya. Mereka akan diberi makan dan dirawat secara medis dalam perjalanan.\n\nSetelah serangan dimulai, kamu harus mengalahkan semua musuh dan menara di dalam [timeoutTicks_duration].</li>
     <li>soldiers(requiredPawnCount&gt;1)-&gt;Prajurit [requiredPawnCount]</li>
     <li>soldiers(requiredPawnCount==1)-&gt;Prajurit [requiredPawnCount]</li>
   </Mission_BanditCamp.questDescriptionRules.rulesStrings>

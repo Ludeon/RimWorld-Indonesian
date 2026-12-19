@@ -5,15 +5,15 @@
   <!-- EN: These entities are at dangerously high activity levels -->
   <ActivityDangerousDesc>Entitas-entitas ini berada pada level aktivitas yang sangat berbahaya</ActivityDangerousDesc>
   <!-- EN: When an entity reaches 100% activity, it will become dangerous.\n\nSend your warden to suppress these entities, or enable automatic suppression using the entity's activity panel. -->
-  <ActivityDangerousDescAppended>Ketika entitas mencapai aktivitas 100%, ia akan menjadi berbahaya.\n\nKirim sipir Anda untuk menekan entitas ini, atau aktifkan penekanan otomatis menggunakan panel aktivitas entitas.</ActivityDangerousDescAppended>
+  <ActivityDangerousDescAppended>Ketika entitas mencapai aktivitas 100%, ia akan menjadi berbahaya.\n\nKirim sipirmu untuk menekan entitas ini, atau aktifkan penekanan otomatis menggunakan panel aktivitas entitas.</ActivityDangerousDescAppended>
   <!-- EN: Need anomaly project -->
   <NeedAnomalyProject>Butuh proyek anomali</NeedAnomalyProject>
   <!-- EN: You have an entity marked for study but don't have a matching anomaly research project selected: -->
-  <NeedAnomalyProjectDesc>Anda memiliki entitas yang ditandai untuk dipelajari tetapi belum memiliki proyek riset anomali yang cocok dipilih:</NeedAnomalyProjectDesc>
+  <NeedAnomalyProjectDesc>Kamu memiliki entitas yang ditandai untuk dipelajari tetapi belum memiliki proyek riset anomali yang cocok dipilih:</NeedAnomalyProjectDesc>
   <!-- EN: Need {NAME} anomaly research project -->
   <NeedAnomalyProjectDescLine>Butuh proyek riset anomali {NAME}</NeedAnomalyProjectDescLine>
   <!-- EN: Open the research menu and select a project on the anomaly tab.\n\nYou can have a basic and an advanced research project selected at the same time.\n\n(Click to open the research menu.) -->
-  <NeedAnomalyProjectDescAppended>Buka menu riset dan pilih proyek di tab anomali.\n\nAnda dapat memilih proyek riset dasar dan lanjutan pada waktu yang sama.\n\n(Klik untuk membuka menu riset.)</NeedAnomalyProjectDescAppended>
+  <NeedAnomalyProjectDescAppended>Buka menu riset dan pilih proyek di tab anomali.\n\nKamu dapat memilih proyek riset dasar dan lanjutan pada waktu yang sama.\n\n(Klik untuk membuka menu riset.)</NeedAnomalyProjectDescAppended>
   <!-- EN: Visitor ignored -->
   <CreepJoinerTimeout>Pengunjung diabaikan</CreepJoinerTimeout>
   <!-- EN: The following visitors feel ignored and are becoming increasingly upset -->
@@ -23,11 +23,11 @@
   <!-- EN: Undercave unstable -->
   <Alert_UndercaveUnstable>Undercave tidak stabil</Alert_UndercaveUnstable>
   <!-- EN: The undercave has become unstable and will collapse soon.\n\nGet your colonists out before it's too late. -->
-  <Alert_UndercaveUnstableDesc>Undercave telah menjadi tidak stabil dan akan segera runtuh.\n\nKeluarkan kolonista Anda sebelum terlambat.</Alert_UndercaveUnstableDesc>
+  <Alert_UndercaveUnstableDesc>Undercave telah menjadi tidak stabil dan akan segera runtuh.\n\nKeluarkan kolonistamu sebelum terlambat.</Alert_UndercaveUnstableDesc>
   <!-- EN: Cultist psychic ritual -->
   <Alert_CultistPsychicRitual>Ritual psikis kultis</Alert_CultistPsychicRitual>
   <!-- EN: {INVOKER_kindDef} {INVOKER_nameDef} has started to perform {RITUAL_definite} ritual. If you don't interrupt {INVOKER_objective}, the consequences could be dire. -->
-  <Alert_CultistPsychicRitualDesc>{INVOKER_kindDef} {INVOKER_nameDef} telah memulai melakukan ritual {RITUAL_definite}. Bila Anda tidak mengganggu {INVOKER_objective}, konsekuensinya bisa parah.</Alert_CultistPsychicRitualDesc>
+  <Alert_CultistPsychicRitualDesc>{INVOKER_kindDef} {INVOKER_nameDef} telah memulai melakukan ritual {RITUAL_definite}. Bila kamu tidak mengganggu {INVOKER_objective}, konsekuensinya bisa parah.</Alert_CultistPsychicRitualDesc>
   <!-- EN: Ghoul starvation -->
   <AlertMeatHunger>Ghoul kelaparan</AlertMeatHunger>
   <!-- EN: These ghouls hunger for raw meat -->
@@ -63,7 +63,7 @@
   <!-- EN: Inhibitor blocked -->
   <AlertInhibitorBlocked>Inhibitor terhalang</AlertInhibitorBlocked>
   <!-- EN: One of your electric inhibitors is not functional because it's blocked by another building.\n\nClear the space in front of the electric inhibitor. -->
-  <AlertInhibitorBlockedDesc>Salah satu inhibitor listrik Anda tidak berfungsi karena terhalang bangunan lain.\n\nBersihkan ruang di depan inhibitor listrik.</AlertInhibitorBlockedDesc>
+  <AlertInhibitorBlockedDesc>Salah satu inhibitor listrikmu tidak berfungsi karena terhalang bangunan lain.\n\nBersihkan ruang di depan inhibitor listrik.</AlertInhibitorBlockedDesc>
   <!-- EN: Entity treatment needed -->
   <EntityNeedsTreatment>Perawatan entitas dibutuhkan</EntityNeedsTreatment>
   <!-- EN: These entities need medical treatment. Without it, they may die in captivity.\n{0}\n\nSend a doctor to treat them. -->
@@ -75,7 +75,7 @@
   <!-- EN: Gray flesh -->
   <AlertGrayFleshSample>Daging abu-abu</AlertGrayFleshSample>
   <!-- EN: You've discovered a strip of fleshy tissue. Analyze it to learn more about the biosignature. -->
-  <AlertGrayFleshSampleDesc>Anda telah menemukan strip jaringan berdaging. Analisis untuk mempelajari lebih lanjut tentang biosignature.</AlertGrayFleshSampleDesc>
+  <AlertGrayFleshSampleDesc>Kamu telah menemukan strip jaringan berdaging. Analisis untuk mempelajari lebih lanjut tentang biosignature.</AlertGrayFleshSampleDesc>
   <!-- EN: Neural lump -->
   <AlertNeuralLump>Gumpalan neural</AlertNeuralLump>
   <!-- EN: A fleshmass nerve bundle has dropped a neural lump. Analyze it to learn how to kill the fleshmass heart. -->

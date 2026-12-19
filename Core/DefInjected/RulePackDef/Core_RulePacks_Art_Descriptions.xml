@@ -27,11 +27,11 @@
     <li>artconjunction-&gt;luar biasa untuk pekerjaan semacam ini,</li>
     <li>artconjunction-&gt;meski hanya sedikit orang yang mengharapkannya,</li>
     <li>artconjunction-&gt;selain itu,</li>
-    <li>artextra_clause-&gt;a [PAWN_adj] [Character] [idles] [side_position]</li>
-    <li>artextra_clause-&gt;[Quantity_adjphrase] [PAWN_adj] [Character]s appear [side_position]</li>
-    <li>artextra_clause-&gt;the [emotional_expression] head of a [PAWN_adj] [PersonJob] watches over all</li>
-    <li>artextra_clause-&gt;a [PAWN_adj] [PersonJob] watches over all while [emotional_expression]</li>
-    <li>artextra_clause-&gt;the head of a [PAWN_adj] [PersonJob] watches over all</li>
+    <li>artextra_clause-&gt;gambar dibatasi oleh [subimageplural]</li>
+    <li>artextra_clause-&gt;di tepi gambar adalah [subimageplural]</li>
+    <li>artextra_clause-&gt;ada [subimagesingle] [side_position]</li>
+    <li>artextra_clause-&gt;subjek berada di depan [subimageany]</li>
+    <li>artextra_clause-&gt;bagian bawah gambar didominasi oleh [subimageany]</li>
     <li>artextra_clause-&gt;adegan tersebut terjadi di tengah-tengah [Community]</li>
     <li>artextra_clause-&gt;adegan tersebut terjadi di pinggiran [Community]</li>
     <li>artextra_clause-&gt;adegan tersebut terjadi di dalam [Community] yang dibangun di dekat [TerrainFeature]</li>
@@ -40,7 +40,7 @@
     <li>artextra_clause-&gt;[Quantity_adjphrase] [Character] muncul [side_position]</li>
     <li>artextra_clause-&gt;[Quantity_adjphrase] [pawn_adj] [Character] muncul [side_position]</li>
     <li>artextra_clause-&gt;sebuah [Animal] [idles] [side_position]</li>
-    <li>artextra_clause-&gt;jika Anda menyipitkan mata, komposisi gambar [composition] memperlihatkan garis luar [subimageany]</li>
+    <li>artextra_clause-&gt;jika kamu menyipitkan mata, komposisi gambar [composition] memperlihatkan garis luar [subimageany]</li>
     <li>artextra_clause-&gt;kepala [emotional_expression] dari [pawn_adj] [PersonJob] mengawasi semuanya</li>
     <li>artextra_clause-&gt;a [pawn_adj] [PersonJob] mengawasi semuanya sementara [emotional_expression]</li>
     <li>artextra_clause-&gt;kepala [pawn_adj] [PersonJob] mengawasi semuanya</li>

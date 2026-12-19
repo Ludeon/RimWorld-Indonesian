@@ -1,17 +1,17 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <Custom.description>Pengaturan ini memungkinkan Anda menentukan gaya bermain Anda sendiri secara terperinci.\n\n(*SectionTitle)Direkomendasikan untuk:(/SectionTitle)\n\n- Pemain yang menyukai salah satu gaya bermain standar, tetapi ingin mengubah beberapa hal.\n- Pemain yang ingin mencoba sesuatu yang berbeda.</Custom.description>
+  <Custom.description>Pengaturan ini memungkinkanmu menentukan gaya bermainmu sendiri secara terperinci.\n\n(*SectionTitle)Direkomendasikan untuk:(/SectionTitle)\n\n- Pemain yang menyukai salah satu gaya bermain standar, tetapi ingin mengubah beberapa hal.\n- Pemain yang ingin mencoba sesuatu yang berbeda.</Custom.description>
   <Custom.label>Kustom</Custom.label>
-  <Easy.description>Membangun koloni, sambil tetap merasakan sedikit bahaya.\n\nDisarankan untuk: Pemain yang baru memulai jenis permainan ini, dan pemain yang ingin membangun koloni yang sempurna.\n\nAncaman besar muncul, tetapi lebih lemah dibandingkan mode lain. Beberapa peristiwa yang sangat berbahaya dinonaktifkan.</Easy.description>
-  <Easy.label>Santai</Easy.label>
-  <Extreme.description>Gunakan penguasaan setiap keterampilan RimWorld hanya untuk kesempatan bertahan hidup dalam ujian yang mengerikan melawan dunia yang kejam dan tidak adil.\n\nDisarankan untuk: Pemain berpengalaman yang ingin menghadapi tantangan yang brutal dan tidak adil di mana bahkan keterampilan hebat pun tidak dapat mencegah kematian.\n\nLevel ini tentang menghadapi kehilangan, karena mencegahnya adalah hal yang mustahil. Anda akan menghabiskan banyak waktu berjuang dengan luka dan pemulihan, dan Anda akan perlu mengorbankan orang dan hal-hal yang Anda cintai. Tantangan yang tidak adil dan kematian yang tidak terduga bisa datang kapan saja.</Extreme.description>
-  <Extreme.label>Neraka</Extreme.label>
-  <Hard.description>Hadapi tantangan bertahan hidup yang brutal. Harga untuk bertahan hidup adalah darah.\n\nDisarankan untuk: Pemain berpengalaman yang ingin merasakan ujian besar dan pengorbanan.\n\nSukses di level ini membutuhkan strategi yang beragam, persiapan yang disiplin, dan keberuntungan. Ancaman bisa meningkat dan bergabung dengan cara yang sangat kejam. Bahkan jika Anda bermain dengan baik, beberapa tantangan akan mustahil untuk diatasi tanpa kehilangan.</Hard.description>
-  <Hard.label>Brutal</Hard.label>
-  <Medium.description>Membangun komunitas sambil menghadapi ancaman berbahaya.\n\nDisarankan untuk: Pemain berpengalaman dalam permainan strategi yang baru pertama kali bermain RimWorld, atau pemain RimWorld terampil yang ingin memiliki ruang untuk mengejar tujuan yang lucu atau aneh.\n\nAda ruang untuk tumbuh dan berkembang, tetapi ini masih planet yang berbahaya.</Medium.description>
-  <Medium.label>Seimbang</Medium.label>
-  <Peaceful.description>Membangun komunitas di lingkungan yang aman.\n\nDisarankan untuk: Pemain yang ingin fokus pada aspek pembangunan komunitas di RimWorld.\n\nMode ini menonaktifkan peristiwa ancaman besar, tetapi tantangan seperti penyakit, gangguan mental, dan hewan gila masih dapat terjadi.</Peaceful.description>
-  <Peaceful.label>Damai</Peaceful.label>
-  <Rough.description>Berjuang untuk bertahan hidup di planet yang kasar dan sulit.\n\nDisarankan untuk: Pemain yang berpengalaman dengan RimWorld, yang ingin bermain dalam cerita yang penuh tantangan yang memerlukan keterampilan untuk bertahan hidup.\n\nAkan ada saat-saat baik dan buruk; kemenangan dan tragedi. Semua ini untuk drama.</Rough.description>
-  <Rough.label>Tangguh</Rough.label>
+  <Easy.description>Bangun komunitas dengan sedikit bahaya. Ancaman akan muncul, tetapi kekuatannya dikurangi.\n\n(*SectionTitle)Direkomendasikan untuk:(/SectionTitle)\n\n- Pemain yang baru mengenal jenis permainan ini.\n- Pemain yang ingin membangun koloni sempurna.\n- Pemain yang ingin bersantai.</Easy.description>
+  <Easy.label>pembangun koloni</Easy.label>
+  <Extreme.description>Pengaturan ini dirancang agar tidak adil. Ancaman besar akan menghantam tanpa ampun sampai kolonimu binasa. Pilih pengaturan ini hanya jika kamu menyukai drama perjuangan dan kematian.\n\n(*SectionTitle)Direkomendasikan untuk:(/SectionTitle)\n\n- Pemain berpengalaman yang ingin menghadapi tantangan brutal dan tidak adil, saat keterampilan hebat sekalipun mungkin tak dapat mencegah kematian.\n- Penggemar tragedi.\n- Masokis digital.</Extreme.description>
+  <Extreme.label>kalah itu menyenangkan</Extreme.label>
+  <Hard.description>Hadapi tantangan bertahan hidup yang brutal. Meski bermain dengan baik, beberapa orang akan mati. Kamu perlu mengantisipasi ancaman sebelum datang dan mencari setiap keuntungan yang bisa didapat.\n\n(*SectionTitle)Direkomendasikan untuk:(/SectionTitle)\n\n- Pemain berpengalaman yang ingin berjuang untuk bertahan hidup.</Hard.description>
+  <Hard.label>darah dan debu</Hard.label>
+  <Medium.description>Ada ruang untuk tumbuh dan berkembang, tetapi planet ini tetap berbahaya.\n\n(*SectionTitle)Direkomendasikan untuk:(/SectionTitle)\n\n- Pemain strategi berpengalaman yang baru pertama kali bermain RimWorld.\n- Pemain RimWorld berpengalaman yang ingin sedikit kelonggaran untuk mengejar tujuan lucu atau aneh.</Medium.description>
+  <Medium.label>kisah petualangan</Medium.label>
+  <Peaceful.description>Bangun komunitas dalam lingkungan bebas. Ancaman langsung yang besar dinonaktifkan, tetapi tantangan seperti penyakit, gangguan mental, dan hewan mengamuk masih dapat terjadi.\n\n(*SectionTitle)Direkomendasikan untuk:(/SectionTitle)\n\n- Pemain yang ingin mempelajari mekanisme permainan dengan tekanan seminimal mungkin.\n- Pemain yang hanya ingin membangun.\n- Pemain yang hanya ingin bersantai.</Peaceful.description>
+  <Peaceful.label>damai</Peaceful.label>
+  <Rough.description>Berjuanglah untuk bertahan hidup di planet yang keras dan ganas. Akan ada kemenangan dan tragedi.\n\n(*SectionTitle)Direkomendasikan untuk:(/SectionTitle)\n\n- Pemain berpengalaman yang menginginkan kisah berat dan membutuhkan keterampilan untuk bertahan hidup.</Rough.description>
+  <Rough.label>berjuang untuk bertahan hidup</Rough.label>
 </LanguageData>

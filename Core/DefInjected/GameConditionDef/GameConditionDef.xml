@@ -3,53 +3,53 @@
   <PsychicDrone.descriptionFuture>drone psikis [psychicDroneLevel] akan mendengung di area sekitar [map_definite] untuk [gameConditionDuration_duration], mendorong semua orang dari gender [psychicDroneGender] menuju kegilaan</PsychicDrone.descriptionFuture>
   <PsychicDroner.description>Drone psikis yang disesuaikan dengan gender {0} membuat {0} gila.</PsychicDroner.description>
   <PsychicDroner.label>pemancar drone psikis</PsychicDroner.label>
-  <PsychicDroner.letterText>Mesin droner psikis telah mulai mempengaruhi wilayah ini.</PsychicDroner.letterText>
-  <SolarFlare.description>Badai matahari telah menghantam planet ini. Itu membuat sebagian besar perangkat listrik tidak bekerja dikarenakan interferensi elektromagnetik.</SolarFlare.description>
-  <SolarFlare.endMessage>Badai Matahari Telah Berakhir.</SolarFlare.endMessage>
-  <SolarFlare.label>Badai Matahari</SolarFlare.label>
+  <PsychicDroner.letterText>Mesin droner psikis telah mulai memengaruhi wilayah ini.</PsychicDroner.letterText>
+  <SolarFlare.description>Suar matahari sedang meledakkan planet ini. Interferensi elektromagnetik akan menghalangi sebagian besar perangkat listrik untuk berfungsi.</SolarFlare.description>
+  <SolarFlare.endMessage>Suar matahari telah berakhir.</SolarFlare.endMessage>
+  <SolarFlare.label>flare matahari</SolarFlare.label>
   <SolarFlare.letterText>Semburan api matahari telah dimulai.\n\nRadiasi yang kuat akan mematikan semua perangkat listrik.\n\nIni akan berlalu dalam waktu sekitar satu hari.</SolarFlare.letterText>
-  <Aurora.description>Sebuah aurora menerangi langit. Tampilan yang memukau ini akan meningkatkan suasana hati siapa pun yang berada di luar untuk melihatnya.</Aurora.description>
-  <Aurora.endMessage>"Pertunjukkan" aurora telah berakhir.</Aurora.endMessage>
-  <Aurora.label>Aurora</Aurora.label>
+  <Aurora.description>Aurora menerangi langit. Pertunjukan yang memukau ini akan meningkatkan suasana hati siapa pun yang berada di luar untuk melihatnya.</Aurora.description>
+  <Aurora.endMessage>Aurora akan berakhir.</Aurora.endMessage>
+  <Aurora.label>aurora</Aurora.label>
   <Aurora.letterText>Aurora yang indah menerangi langit.\n\nWarna-warna yang bergelombang akan meningkatkan suasana hati siapa pun yang berada di luar untuk melihatnya, dan membuat malam lebih terang.</Aurora.letterText>
   <ClimateCycle.description>Siklus iklim multi-tahun akibat orbit elips.</ClimateCycle.description>
-  <ClimateCycle.label>Siklus Iklim</ClimateCycle.label>
-  <ColdSnap.description>Sebuah gelombang dingin sedang "membekukan" daerah ini.</ColdSnap.description>
+  <ClimateCycle.label>siklus iklim</ClimateCycle.label>
+  <ColdSnap.description>Cuaca dingin yang tidak biasa sedang membekukan wilayah ini.</ColdSnap.description>
   <ColdSnap.descriptionFuture>depan udara dingin akan mendinginkan area di sekitar [map_definite] selama [gameConditionDuration_duration], merusak tanaman dan setiap orang atau hewan tanpa perlindungan yang memadai</ColdSnap.descriptionFuture>
-  <ColdSnap.endMessage>Gelombang Dingin Sudah Berakhir.</ColdSnap.endMessage>
-  <ColdSnap.label>Gelombang Dingin</ColdSnap.label>
-  <ColdSnap.letterText>Cuaca dingin yang tidak biasa telah tiba.\n\nCuaca dingin dapat dengan cepat membunuh melalui hipotermia. Pastikan Anda membangun ruang berpemanas untuk bertahan hidup, mengenakan pakaian yang sesuai, dan mencoba memanen tanaman sebelum membeku dan mati.</ColdSnap.letterText>
-  <Eclipse.description>Gerhana akan membuat permukaan planet ditutupi dengan kegelapan, bahkan pada saat siang hari.</Eclipse.description>
-  <Eclipse.endMessage>Gerhana Telah Berakhir.</Eclipse.endMessage>
-  <Eclipse.label>Gerhana</Eclipse.label>
+  <ColdSnap.endMessage>Cuaca dingin telah berakhir.</ColdSnap.endMessage>
+  <ColdSnap.label>cuaca dingin</ColdSnap.label>
+  <ColdSnap.letterText>Cuaca dingin yang tidak biasa telah tiba.\n\nCuaca dingin dapat dengan cepat membunuh melalui hipotermia. Pastikan kamu membangun ruang berpemanas untuk bertahan hidup, mengenakan pakaian yang sesuai, dan mencoba memanen tanaman sebelum membeku dan mati.</ColdSnap.letterText>
+  <Eclipse.description>Gerhana membayangi permukaan. Akan gelap, bahkan di siang hari.</Eclipse.description>
+  <Eclipse.endMessage>Gerhana akan berakhir.</Eclipse.endMessage>
+  <Eclipse.label>gerhana</Eclipse.label>
   <Eclipse.letterText>Salah satu bulan di planet ini telah bergerak di depan matahari. Gerhana telah dimulai.</Eclipse.letterText>
-  <Flashstorm.description>Sebuah badai lokal yang aneh sedang menghantam area kecil dengan serangan petir berulang.</Flashstorm.description>
-  <Flashstorm.endMessage>Badai petir telah berakhir.</Flashstorm.endMessage>
-  <Flashstorm.label>Badai Petir</Flashstorm.label>
+  <Flashstorm.description>Badai lokal yang aneh menghantam area kecil dengan sambaran petir berulang.</Flashstorm.description>
+  <Flashstorm.endMessage>Badai kilat telah berakhir.</Flashstorm.endMessage>
+  <Flashstorm.label>badai kilat</Flashstorm.label>
   <Flashstorm.letterText>Badai kilat lokal yang aneh menghantam area kecil dengan petir. Ini dapat menyebabkan kebakaran besar.</Flashstorm.letterText>
-  <HeatWave.description>Sebuah gelombang panas yang ekstrem sedang "memanggang" daerah ini.</HeatWave.description>
+  <HeatWave.description>Gelombang panas ekstrem sedang memanggang wilayah ini.</HeatWave.description>
   <HeatWave.descriptionFuture>gelombang panas akan memanggang area di sekitar [map_definite] selama [gameConditionDuration_duration], merusak tanaman dan mungkin membunuh orang atau hewan di area yang tidak didinginkan</HeatWave.descriptionFuture>
-  <HeatWave.endMessage>Gelombang Panas Sudah Berakhir.</HeatWave.endMessage>
-  <HeatWave.label>Gelombang Panas</HeatWave.label>
+  <HeatWave.endMessage>Gelombang panas telah berakhir.</HeatWave.endMessage>
+  <HeatWave.label>gelombang panas</HeatWave.label>
   <HeatWave.letterText>Gelombang panas yang tidak biasa telah dimulai.\n\nGelombang panas dapat menyebabkan sengatan panas yang mematikan. Tetap sejuk dengan membangun pendingin pasif atau listrik, atau dengan pergi jauh ke bawah tanah di mana batuan secara alami sejuk.</HeatWave.letterText>
-  <Planetkiller.description>Planetkiller: Senjata pembunuh planet antarbintang mendekati planet ini. Senjata ini akan menghancurkan planet seperti peluru senapan yang mengenai telur, memusnahkan seluruh kehidupan.</Planetkiller.description>
-  <Planetkiller.label>Planetkiller</Planetkiller.label>
-  <PsychicDrone.description>Sebuah AI yang jauh dan kuat mengeluarkan gelombang kekuatan psikis yang mendorong orang menuju kegilaan.</PsychicDrone.description>
-  <PsychicDrone.endMessage>Drone Psikis Telah Berakhir.</PsychicDrone.endMessage>
-  <PsychicDrone.label>Drone Psikis</PsychicDrone.label>
+  <Planetkiller.description>Senjata pembunuh planet antarbintang mendekati planet ini. Senjata ini akan menghancurkan planet seperti peluru senapan menghantam telur, memusnahkan semua kehidupan.</Planetkiller.description>
+  <Planetkiller.label>pembunuh planet</Planetkiller.label>
+  <PsychicDrone.description>Arkotek jauh memancarkan sinyal psikis melalui penguat orbital, mendorong orang menuju kegilaan.</PsychicDrone.description>
+  <PsychicDrone.endMessage>Drone psikis akan berakhir.</PsychicDrone.endMessage>
+  <PsychicDrone.label>drone psikis</PsychicDrone.label>
   <PsychicDrone.letterText>Setiap kolonis {0} merasakan gelombang kecemasan dan kemarahan!\n\nSemacam mesin kebencian yang jauh sedang bergerak. Ia memancarkan drone psikis ke lokasi ini melalui penguat orbital, yang disetel hanya untuk memengaruhi {0}. Selama beberapa hari, suasana hati sebagian orang akan jauh lebih buruk.\n\nTingkat drone adalah {1}.</PsychicDrone.letterText>
-  <PsychicSoothe.description>Sebuah AI yang jauh dan kuat mengeluarkan gelombang kekuatan psikis yang menenangkan orang dan menstabilkan pikiran mereka.</PsychicSoothe.description>
-  <PsychicSoothe.endMessage>Ketenangan Psikis Telah Berakhir.</PsychicSoothe.endMessage>
-  <PsychicSoothe.label>Ketenangan Psikis</PsychicSoothe.label>
+  <PsychicSoothe.description>Arkotek jauh memancarkan sinyal psikis melalui penguat orbital, menenangkan orang dan menstabilkan pikiran mereka.</PsychicSoothe.description>
+  <PsychicSoothe.endMessage>Penenteraman psikis akan berakhir.</PsychicSoothe.endMessage>
+  <PsychicSoothe.label>penenteraman psikis</PsychicSoothe.label>
   <PsychicSoothe.letterText>Setiap kolonis {0} tersenyum penuh kepuasan!\n\nSemacam mesin kebahagiaan yang jauh sedang bergerak. Ia memancarkan drone psikis ke lokasi ini melalui penguat orbital, yang disetel hanya untuk memengaruhi {0}. Selama beberapa hari, suasana hati sebagian orang akan jauh lebih baik.</PsychicSoothe.letterText>
-  <ToxicFallout.description>Sebuah plume debu beracun dari sumber yang jauh sedang perlahan-lahan mengendap di seluruh wilayah ini. Setiap makhluk hidup yang tidak berada di bawah atap akan perlahan-lahan terpapar racun, dan barang-barang yang ditinggalkan di luar akan mengalami korosi</ToxicFallout.description>
+  <ToxicFallout.description>Gumpalan debu beracun perlahan mengendap di seluruh wilayah ini. Setiap makhluk hidup yang tidak berada di bawah atap akan perlahan diracuni, dan barang yang tertinggal di luar akan berkarat.</ToxicFallout.description>
   <ToxicFallout.descriptionFuture>awan jatuhan beracun akan menyelimuti area di sekitar [map_definite] selama [gameConditionDuration_duration], membunuh kehidupan tumbuhan dan hewan di luar ruangan</ToxicFallout.descriptionFuture>
-  <ToxicFallout.endMessage>Hujan Debu Beracun Telah Mereda.</ToxicFallout.endMessage>
-  <ToxicFallout.label>Hujan Debu Beracun</ToxicFallout.label>
+  <ToxicFallout.endMessage>Bagian terburuk dari jatuhan beracun telah mengendap.</ToxicFallout.endMessage>
+  <ToxicFallout.label>jatuhan beracun</ToxicFallout.label>
   <ToxicFallout.letterText>Kebakaran kimia yang jauh telah melepaskan gumpalan racun ke seluruh wilayah ini.\n\nSetiap orang atau makhluk yang tidak berada di bawah atap akan perlahan sakit akibat debu beracun yang mengendap dari atmosfer.\n\nIni akan berlangsung antara beberapa hari hingga hampir satu quadrum.</ToxicFallout.letterText>
-  <VolcanicWinter.description>Sebuah gunung berapi yang jauh telah menghambat atmosfer dengan partikel vulkanik, secara signifikan mengurangi jumlah cahaya yang mencapai permukaan. Suhu akan lebih dingin dan tanaman akan tumbuh lebih lambat.</VolcanicWinter.description>
+  <VolcanicWinter.description>Entah gunung berapi atau kebakaran jauh menyumbat atmosfer dengan abu, sangat mengurangi jumlah cahaya yang mencapai permukaan. Suhu akan lebih dingin dan tanaman akan tumbuh lebih lambat.</VolcanicWinter.description>
   <VolcanicWinter.descriptionFuture>lapisan abu akan mengendap di atmosfer atas, mengurangi sinar matahari di sekitar [map_definite] selama [gameConditionDuration_duration], sangat merusak ekosistem lokal</VolcanicWinter.descriptionFuture>
-  <VolcanicWinter.endMessage>Sebagian besar abu vulkanik telah mengendap.</VolcanicWinter.endMessage>
-  <VolcanicWinter.label>Musim Dingin Vulkanik</VolcanicWinter.label>
+  <VolcanicWinter.endMessage>Sebagian besar abu telah mengendap.</VolcanicWinter.endMessage>
+  <VolcanicWinter.label>musim dingin vulkanik</VolcanicWinter.label>
   <VolcanicWinter.letterText>Entah gunung berapi atau kebakaran jauh telah mulai menyemburkan abu dalam jumlah besar ke atmosfer.\n\nAbu di atmosfer akan menutupi matahari. Suhu akan turun dan tanaman akan menderita karena kurang sinar matahari. Ini bisa berlalu dalam beberapa minggu, atau bertahan selama banyak quadrum.</VolcanicWinter.letterText>
 </LanguageData>

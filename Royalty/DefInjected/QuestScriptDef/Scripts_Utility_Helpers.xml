@@ -15,10 +15,10 @@
   -->
   <Util_MaybeGenerateHelpers.questDescriptionRules.rulesStrings>
     <li>helpersParagraph(helpersCount==0)-&gt;</li>
-    <li>helpersParagraph(helpersCount==1)-&gt;\n\nA [helperKind_label] akan ditempatkan di bawah kendali Anda. Anda harus memberi makan dan menampung [helpers0_objective], tetapi [helpers0_pronoun] bisa mati dalam pertempuran tanpa konsekuensi.\n\n</li>
-    <li>helpersParagraph(helpersCount&gt;=2)-&gt;\n\n[helpersCount] [helperKind_labelPlural] akan ditempatkan di bawah kendali Anda. Anda harus memberi makan dan menampung mereka, tetapi mereka mungkin mati dalam pertempuran tanpa konsekuensi.\n\n</li>
+    <li>helpersParagraph(helpersCount==1)-&gt;\n\nA [helperKind_label] akan ditempatkan di bawah kendali kamu. kamu harus memberi makan dan menampung [helpers0_objective], tetapi [helpers0_pronoun] bisa mati dalam pertempuran tanpa konsekuensi.\n\n</li>
+    <li>helpersParagraph(helpersCount&gt;=2)-&gt;\n\n[helpersCount] [helperKind_labelPlural] akan ditempatkan di bawah kendali kamu. kamu harus memberi makan dan menampung mereka, tetapi mereka mungkin mati dalam pertempuran tanpa konsekuensi.\n\n</li>
     <li>helpersArrivalLetterEnd(helpersCount==0)-&gt;</li>
-    <li>helpersArrivalLetterEnd(helpersCount&gt;=1)-&gt;\n\n[helpersCount] [helpersLabelSingOrPlural] [helpersHasHave] telah dikirim untuk membantu Anda.</li>
+    <li>helpersArrivalLetterEnd(helpersCount&gt;=1)-&gt;\n\n[helpersCount] [helpersLabelSingOrPlural] [helpersHasHave] telah dikirim untuk membantu kamu.</li>
     <li>helpersLabelSingOrPlural(helpersCount==1)-&gt;[helperKind_label]</li>
     <li>helpersLabelSingOrPlural(helpersCount&gt;=2)-&gt;[helperKind_labelPlural]</li>
     <li>helpersHasHave(helpersCount==1)-&gt;memiliki</li>
@@ -29,11 +29,11 @@
   <!-- EN: [helpersLabelSingOrPlural] arrived -->
   <Util_MaybeGenerateHelpers.LetterLabelHelpersArrived.value.slateRef>[helpersLabelSingOrPlural] tiba</Util_MaybeGenerateHelpers.LetterLabelHelpersArrived.value.slateRef>
   <!-- EN: The [helpersLabelSingOrPlural] sent by [asker_nameDef] [helpersHasHave] arrived to aid you with the quest '[resolvedQuestName]'. -->
-  <Util_MaybeGenerateHelpers.LetterTextHelpersArrived.value.slateRef>[helpersLabelSingOrPlural] yang dikirim oleh [asker_nameDef] [helpersHasHave] tiba untuk membantu Anda dalam misi '[resolvedQuestName]'.</Util_MaybeGenerateHelpers.LetterTextHelpersArrived.value.slateRef>
+  <Util_MaybeGenerateHelpers.LetterTextHelpersArrived.value.slateRef>[helpersLabelSingOrPlural] yang dikirim oleh [asker_nameDef] [helpersHasHave] tiba untuk membantu kamu dalam misi '[resolvedQuestName]'.</Util_MaybeGenerateHelpers.LetterTextHelpersArrived.value.slateRef>
   <!-- EN: the [helpersLabelSingOrPlural] -->
   <Util_MaybeGenerateHelpers.ArrivingPawnsLabelDefinite.value.slateRef>[helpersLabelSingOrPlural]</Util_MaybeGenerateHelpers.ArrivingPawnsLabelDefinite.value.slateRef>
   <!-- EN: [helpersLabelSingOrPlural] leaving -->
   <Util_MaybeGenerateHelpers.LetterLabelHelpersLeaving.slateRef>[helpersLabelSingOrPlural] berangkat</Util_MaybeGenerateHelpers.LetterLabelHelpersLeaving.slateRef>
   <!-- EN: The [helpersLabelSingOrPlural] sent by [asker_nameDef] to aid you [helpersHasHave] spent too much time with you, and [helpersIsAre] now leaving. -->
-  <Util_MaybeGenerateHelpers.LetterTextHelpersLeaving.slateRef>[helpersLabelSingOrPlural] dikirim oleh [asker_nameDef] untuk membantu Anda. [helpersHasHave] menghabiskan terlalu banyak waktu bersama Anda, dan [helpersIsAre] sekarang pergi.</Util_MaybeGenerateHelpers.LetterTextHelpersLeaving.slateRef>
+  <Util_MaybeGenerateHelpers.LetterTextHelpersLeaving.slateRef>[helpersLabelSingOrPlural] dikirim oleh [asker_nameDef] untuk membantu kamu. [helpersHasHave] menghabiskan terlalu banyak waktu bersama kamu, dan [helpersIsAre] sekarang pergi.</Util_MaybeGenerateHelpers.LetterTextHelpersLeaving.slateRef>
 </LanguageData>

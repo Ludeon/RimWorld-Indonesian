@@ -14,7 +14,6 @@
   <ContainedThings>{0_labelPlural} yang tersimpan</ContainedThings>
   <!-- EN: Time until next atomization -->
   <DurationUntilNextAtomization>Waktu hingga atomisasi berikutnya</DurationUntilNextAtomization>
-  <FinishesIn>Selesai dalam</FinishesIn>
   <!-- EN: with -->
   <WithLower>dengan</WithLower>
   <!-- EN: tiles -->
@@ -134,7 +133,7 @@
   <!-- EN: Auto-wake -->
   <AutoWake>Bangun otomatis</AutoWake>
   <!-- EN: When on, {PAWN_nameDef} will automatically wake once {PAWN_possessive} deathrest is complete.\n\nWhile off, {PAWN_pronoun} will continue deathresting until you wake {PAWN_objective} manually. -->
-  <AutoWakeDesc>Jika aktif, {PAWN_nameDef} akan otomatis bangun setelah deathrest {PAWN_possessive} selesai.\n\nJika nonaktif, {PAWN_pronoun} akan terus deathrest sampai Anda membangunkan {PAWN_objective} secara manual.</AutoWakeDesc>
+  <AutoWakeDesc>Jika aktif, {PAWN_nameDef} akan otomatis bangun setelah deathrest {PAWN_possessive} selesai.\n\nJika nonaktif, {PAWN_pronoun} akan terus deathrest sampai kamu membangunkan {PAWN_objective} secara manual.</AutoWakeDesc>
   <!-- EN: {PAWN_nameDef} is deathresting. -->
   <IsDeathresting>{PAWN_nameDef} sedang deathrest.</IsDeathresting>
   <!-- EN: cannot deathrest -->
@@ -142,7 +141,7 @@
   <!-- EN: Start deathrest -->
   <StartDeathrest>Mulai deathrest</StartDeathrest>
   <!-- EN: Safely completing deathrest takes {MINDURATION}, but {PAWN_nameDef} has only been deathresting for {CURDURATION}.\n\nWaking {PAWN_nameDef} now would interrupt {PAWN_possessive} deathrest, throwing {PAWN_possessive} metabolism out of balance and making {PAWN_objective} sick for days to come.\n\nAre you sure you wish to wake {PAWN_objective}? -->
-  <ConfirmExitDeathrestUnderMinDays>Menyelesaikan deathrest dengan aman membutuhkan {MINDURATION}, tetapi {PAWN_nameDef} baru deathrest selama {CURDURATION}.\n\nMembangunkan {PAWN_nameDef} sekarang akan menghentikan deathrest {PAWN_possessive}, mengacaukan metabolisme {PAWN_possessive}, dan membuat {PAWN_objective} sakit selama beberapa hari ke depan.\n\nApakah Anda yakin ingin membangunkan {PAWN_objective}?</ConfirmExitDeathrestUnderMinDays>
+  <ConfirmExitDeathrestUnderMinDays>Menyelesaikan deathrest dengan aman membutuhkan {MINDURATION}, tetapi {PAWN_nameDef} baru deathrest selama {CURDURATION}.\n\nMembangunkan {PAWN_nameDef} sekarang akan menghentikan deathrest {PAWN_possessive}, mengacaukan metabolisme {PAWN_possessive}, dan membuat {PAWN_objective} sakit selama beberapa hari ke depan.\n\nApakah kamu yakin ingin membangunkan {PAWN_objective}?</ConfirmExitDeathrestUnderMinDays>
   <!-- EN: deathresting -->
   <Deathresting>deathrest</Deathresting>
   <!-- EN: can wake safely now. -->
@@ -284,11 +283,11 @@
   <!-- EN: any -->
   <AnyLower>apa saja</AnyLower>
   <!-- EN: Archite total -->
-  <ArchitesTotal>Total arkit</ArchitesTotal>
+  <ArchitesTotal>Total arkite</ArchitesTotal>
   <!-- EN: Archite capsules -->
-  <ArchitesRequired>Kapsul arkit</ArchitesRequired>
+  <ArchitesRequired>Kapsul arkite</ArchitesRequired>
   <!-- EN: Archites are archotech mechanites - microscopic devices which can operate directly on cells and molecules, created by superintelligent archotechs. They are capable of unexplainable feats, and some genes only function when supported by the otherworldly machinery of the archotechs. Humans cannot create archites - only find them when an archotech happens to produce some for its own unknowable reason. -->
-  <ArchitesRequiredDesc>Arkit adalah mechanite archotech - perangkat mikroskopis yang dapat beroperasi langsung pada sel dan molekul, diciptakan oleh archotech supercerdas. Mereka mampu melakukan prestasi yang tidak dapat dijelaskan, dan beberapa gen hanya berfungsi bila didukung oleh mesin dari dunia lain milik archotech. Manusia tidak dapat membuat arkit - hanya menemukannya ketika archotech kebetulan memproduksinya untuk alasan yang tidak dapat diketahui.</ArchitesRequiredDesc>
+  <ArchitesRequiredDesc>Arkite adalah mechanite arkotek - perangkat mikroskopis yang dapat beroperasi langsung pada sel dan molekul, diciptakan oleh arkotek supercerdas. Mereka mampu melakukan prestasi yang tidak dapat dijelaskan, dan beberapa gen hanya berfungsi bila didukung oleh mesin dari dunia lain milik arkotek. Manusia tidak dapat membuat arkite - hanya menemukannya ketika arkotek kebetulan memproduksinya untuk alasan yang tidak dapat diketahui.</ArchitesRequiredDesc>
   <!-- EN: Cancel xenogerm -->
   <CancelXenogerm>Batalkan xenogerm</CancelXenogerm>
   <!-- EN: Stop all work on the current xenogerm. -->
@@ -296,7 +295,7 @@
   <!-- EN: Allow all genepacks -->
   <AllowAllGenepacks>Izinkan semua paket gen</AllowAllGenepacks>
   <!-- EN: Whether or not colonists are allowed to automatically store any genepack into this container. Turn this off if you want to specify which specific genepacks should be stored here. -->
-  <AllowAllGenepacksDesc>Apakah kolonis diizinkan menyimpan paket gen apa pun secara otomatis ke wadah ini. Matikan ini jika Anda ingin menentukan paket gen tertentu yang harus disimpan di sini.</AllowAllGenepacksDesc>
+  <AllowAllGenepacksDesc>Apakah kolonis diizinkan menyimpan paket gen apa pun secara otomatis ke wadah ini. Matikan ini jika kamu ingin menentukan paket gen tertentu yang harus disimpan di sini.</AllowAllGenepacksDesc>
   <!-- EN: The genepacks currently inside this container. -->
   <ContainedGenepacksDesc>Paket gen yang saat ini berada di dalam wadah ini.</ContainedGenepacksDesc>
   <!-- EN: The genepacks designated to be loaded into this container. -->
@@ -310,7 +309,7 @@
   <!-- EN: Eject this genepack from the container. -->
   <EjectGenepackDesc>Keluarkan paket gen ini dari wadah.</EjectGenepackDesc>
   <!-- EN: Do you really want to eject {0}? It will be immediately ejected onto the ground nearby. -->
-  <ConfirmRemoveGenepack>Apakah Anda benar-benar ingin mengeluarkan {0}? Paket gen akan langsung dikeluarkan ke tanah di dekat sini.</ConfirmRemoveGenepack>
+  <ConfirmRemoveGenepack>Apakah kamu benar-benar ingin mengeluarkan {0}? Paket gen akan langsung dikeluarkan ke tanah di dekat sini.</ConfirmRemoveGenepack>
   <!-- EN: Missing required research -->
   <MissingRequiredResearch>Penelitian yang dibutuhkan belum ada</MissingRequiredResearch>
   <!-- EN: No genepacks available in nearby gene banks. -->
@@ -322,7 +321,7 @@
   <!-- EN: Recombine -->
   <Recombine>Rekombinasi</Recombine>
   <!-- EN: Create a new implantable xenogerm using data from genepacks in your gene library. -->
-  <RecombineDesc>Buat xenogerm baru yang dapat ditanamkan menggunakan data dari paket gen di perpustakaan gen Anda.</RecombineDesc>
+  <RecombineDesc>Buat xenogerm baru yang dapat ditanamkan menggunakan data dari paket gen di perpustakaan genmu.</RecombineDesc>
   <!-- EN: Genes -->
   <ContainedGenesDesc>Gen</ContainedGenesDesc>
   <!-- EN: Order implantation -->
@@ -330,13 +329,13 @@
   <!-- EN: Implant this into a person to partially override their genetic code.\n\nThis is a surgical operation, so it requires a doctor, medical bed and {MEDICINEAMOUNT} medicine. -->
   <ImplantXenogermDesc>Tanamkan ini ke seseorang untuk menimpa sebagian kode genetiknya.\n\nIni adalah operasi bedah, jadi memerlukan dokter, tempat tidur medis, dan {MEDICINEAMOUNT} obat.</ImplantXenogermDesc>
   <!-- EN: Implanting a xenogerm will put {PAWN_nameDef} in a coma as the xenogerm integrates itself. On average, this lasts for {COMADURATION}. The length of the coma is dependent on the doctor's medical skill and the quality of your medical facilities. -->
-  <ImplantXenogermWarningDesc>Menanamkan xenogerm akan membuat {PAWN_nameDef} koma saat xenogerm berintegrasi. Rata-rata, ini berlangsung selama {COMADURATION}. Lama koma bergantung pada keterampilan medis dokter dan kualitas fasilitas medis Anda.</ImplantXenogermWarningDesc>
+  <ImplantXenogermWarningDesc>Menanamkan xenogerm akan membuat {PAWN_nameDef} koma saat xenogerm berintegrasi. Rata-rata, ini berlangsung selama {COMADURATION}. Lama koma bergantung pada keterampilan medis dokter dan kualitas fasilitas medismu.</ImplantXenogermWarningDesc>
   <!-- EN: Additionally, implanting a xenogerm will overwrite existing xenogenes. {PAWN_nameDef}'s current xenotype is '{XENOTYPE}'. {PAWN_pronoun} has the following xenogenes:\n{XENOGENES} -->
   <ImplantXenogermWarningOverwriteXenogenes>Selain itu, menanamkan xenogerm akan menimpa xenogen yang sudah ada. Xenotipe {PAWN_nameDef} saat ini adalah '{XENOTYPE}'. {PAWN_pronoun} memiliki xenogen berikut:\n{XENOGENES}</ImplantXenogermWarningOverwriteXenogenes>
   <!-- EN: After implantation, {PAWN_nameDef} will have a metabolism value of {MET} and a food consumption multiplier of {CONSUMPTION}. -->
   <ImplantXenogermWarningNewMetabolism>Setelah penanaman, {PAWN_nameDef} akan memiliki nilai metabolisme {MET} dan pengali konsumsi makanan {CONSUMPTION}.</ImplantXenogermWarningNewMetabolism>
   <!-- EN: Would you like to continue? -->
-  <WouldYouLikeToContinue>Apakah Anda ingin melanjutkan?</WouldYouLikeToContinue>
+  <WouldYouLikeToContinue>Apakah kamu ingin melanjutkan?</WouldYouLikeToContinue>
   <!-- EN: Cancel implanting -->
   <CancelImplanting>Batalkan penanaman</CancelImplanting>
   <!-- EN: Cancel implanting this xenogerm into {PAWN_nameDef}. -->
@@ -360,7 +359,7 @@
   <!-- EN: Insert a person into the gene extractor. Their genetic material will be extracted and used to create a genepack containing a random selection of their genes.\n\nGene extraction is painful and will leave the subject weak and drowsy for a number of days. The process is lethal for those whose genes are currently regrowing. -->
   <InsertPersonGeneExtractorDesc>Masukkan seseorang ke ekstraktor gen. Materi genetiknya akan diekstrak dan digunakan untuk membuat paket gen yang berisi pilihan gennya secara acak.\n\nEkstraksi gen menyakitkan dan akan membuat subjek lemah serta mengantuk selama beberapa hari. Proses ini mematikan bagi mereka yang gennya sedang tumbuh kembali.</InsertPersonGeneExtractorDesc>
   <!-- EN: Warning: {PAWN_nameDef}'s genes are regrowing. Extracting {PAWN_possessive} genes before they are regrown will kill {PAWN_objective}.\n\nAre you sure you wish to continue? -->
-  <ConfirmExtractXenogermWillKill>Peringatan: gen {PAWN_nameDef} sedang tumbuh kembali. Mengekstrak gen {PAWN_possessive} sebelum tumbuh kembali akan membunuh {PAWN_objective}.\n\nApakah Anda yakin ingin melanjutkan?</ConfirmExtractXenogermWillKill>
+  <ConfirmExtractXenogermWillKill>Peringatan: gen {PAWN_nameDef} sedang tumbuh kembali. Mengekstrak gen {PAWN_possessive} sebelum tumbuh kembali akan membunuh {PAWN_objective}.\n\nApakah kamu yakin ingin melanjutkan?</ConfirmExtractXenogermWillKill>
   <!-- EN: Gene extraction complete for {PAWN_nameDef}. Extracted -->
   <GeneExtractionComplete>Ekstraksi gen selesai untuk {PAWN_nameDef}. Diekstrak</GeneExtractionComplete>
   <!-- EN: Insert xenogerm -->
@@ -462,7 +461,7 @@
   <!-- EN: Click to set the desired autofill amount. -->
   <MechCarrierClickToSetAutofillAmount>Klik untuk mengatur jumlah isi otomatis yang diinginkan.</MechCarrierClickToSetAutofillAmount>
   <!-- EN: This autofill amount determines the maximum amount of resources your colonists will automatically place in this {0}. Resources can be used to create {1}. -->
-  <MechCarrierAutofillDesc>Jumlah isi otomatis ini menentukan jumlah maksimum sumber daya yang akan ditempatkan kolonis Anda secara otomatis ke dalam {0} ini. Sumber daya dapat digunakan untuk membuat {1}.</MechCarrierAutofillDesc>
+  <MechCarrierAutofillDesc>Jumlah isi otomatis ini menentukan jumlah maksimum sumber daya yang akan ditempatkan kolonismu secara otomatis ke dalam {0} ini. Sumber daya dapat digunakan untuk membuat {1}.</MechCarrierAutofillDesc>
   <!-- EN: Power cell -->
   <MechPowerCell>Sel daya</MechPowerCell>
   <!-- EN: War urchins have a one-time power source. When the power cell runs out, the mechanoid dies. -->
@@ -576,7 +575,7 @@
   <!-- EN: Xenogerm implantation -->
   <Reward_ReimplantXenogerm_Label>Penanaman xenogerm</Reward_ReimplantXenogerm_Label>
   <!-- EN: One member of the group will reimplant their xenogerm into a colonist of your choice, thus turning your colonist into one of them. Your colonist will remain part of your faction and under your control. -->
-  <Reward_ReimplantXenogerm_Desc>Salah satu anggota kelompok akan menanamkan kembali xenogerm mereka ke kolonis pilihan Anda, sehingga mengubah kolonis Anda menjadi salah satu dari mereka. Kolonis Anda akan tetap menjadi bagian dari faksi Anda dan dalam kendali Anda.</Reward_ReimplantXenogerm_Desc>
+  <Reward_ReimplantXenogerm_Desc>Salah satu anggota kelompok akan menanamkan kembali xenogerm mereka ke kolonis pilihanmu, sehingga mengubah kolonismu menjadi salah satu dari mereka. Kolonismu akan tetap menjadi bagian dari faksimu dan dalam kendalimu.</Reward_ReimplantXenogerm_Desc>
   <!-- EN: Mech resurrection charges -->
   <MechResurrectionCharges>Isi kebangkitan mek</MechResurrectionCharges>
   <!-- EN: Mech stun pulse on death -->
@@ -660,7 +659,7 @@
   <!-- EN: The implantation success chance for the {0} in {1} is {2}.\n\nThe implantation success chance is dependent on the fertility of the surrogate mother. It will be lower if the mother is too old or too young. -->
   <ImplantSurgeryConfirm>Peluang keberhasilan penanaman {0} di {1} adalah {2}.\n\nPeluang keberhasilan penanaman bergantung pada kesuburan ibu pengganti. Peluangnya lebih rendah jika ibu terlalu tua atau terlalu muda.</ImplantSurgeryConfirm>
   <!-- EN: Ejecting the {0} from the growth vat right now will destroy it before a baby is formed.\n\nWould you like to continue? -->
-  <ImplantEmbryoCancelVat>Mengeluarkan {0} dari tabung pertumbuhan sekarang akan menghancurkannya sebelum bayi terbentuk.\n\nApakah Anda ingin melanjutkan?</ImplantEmbryoCancelVat>
+  <ImplantEmbryoCancelVat>Mengeluarkan {0} dari tabung pertumbuhan sekarang akan menghancurkannya sebelum bayi terbentuk.\n\nApakah kamu ingin melanjutkan?</ImplantEmbryoCancelVat>
   <!-- EN: Implanting the {0} in {1} was unsuccessful. -->
   <ImplantFailedMessage>Penanaman {0} di {1} tidak berhasil.</ImplantFailedMessage>
   <!-- EN: Cancel embryo insertion -->
@@ -691,4 +690,6 @@
   <Xenogerm>Xenogerm</Xenogerm>
   <Deathrest>deathrest</Deathrest>
   <DisabledOption>{0} ({1})</DisabledOption>
+  <!-- EN: Finishes in -->
+  <FinishesIn>Selesai dalam</FinishesIn>
 </LanguageData>

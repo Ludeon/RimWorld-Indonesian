@@ -18,7 +18,7 @@
     <li>damaged_present(deflected!=True)-&gt;melukai</li>
     <li>damaged_present(deflected!=True)-&gt;melukai</li>
     <li>destroyed(p=0.5)-&gt;hancur</li>
-    <li>destroyed(p=0.5)-&gt;musnah</li>
+    <li>destroyed(p=0.5)-&gt;tkamus</li>
     <li>destroyed(p=0.5)-&gt;hancur</li>
     <li>destroyed(p=0.5)-&gt;hancur</li>
     <li>wince(RECIPIENT_flesh==Normal)-&gt;menggerenyet</li>
@@ -43,7 +43,7 @@
   <Combat_MeleeDamageIncludes.rulePack.rulesStrings>
     <li>result(p=1)-&gt;[damaged_present] [RECIPIENT_possessive] [targetlist]</li>
     <li>result(p=0.2)-&gt;[damaged_present] [RECIPIENT_possessive] [targetlist] dan [flavortext_consequence]</li>
-    <li>result(p=0.1)-&gt;[damaged_present] [RECIPIENT_possessive] [targetlist] [adverb_flavortext]</li>
+    <li>result(p=0.1)-&gt;[damaged_present] [RECIPIENT_possessive] [targetlist] [strikeAdv]</li>
     <li>strikeAdv-&gt;menyakitkan</li>
     <li>strikeAdv-&gt;sangat buruk</li>
     <li>strikeAdv-&gt;dengan kejam</li>

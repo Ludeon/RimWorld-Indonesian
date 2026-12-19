@@ -3,11 +3,11 @@
   <!-- EN: Customize ideoligion -->
   <CustomizeIdeoligion>Sesuaikan ideologi</CustomizeIdeoligion>
   <!-- EN: Choose your ideoligion -->
-  <ChooseYourIdeoligion>Pilih ideologi Anda</ChooseYourIdeoligion>
+  <ChooseYourIdeoligion>Pilih ideologimu</ChooseYourIdeoligion>
   <!-- EN: A random structure will be used for your ideoligion. -->
-  <RandomStructureTip>Struktur acak akan digunakan untuk ideologi Anda.</RandomStructureTip>
+  <RandomStructureTip>Struktur acak akan digunakan untuk ideologimu.</RandomStructureTip>
   <!-- EN: A random style will be used for your ideoligion. -->
-  <RandomStyleTip>Gaya acak akan digunakan untuk ideologi Anda.</RandomStyleTip>
+  <RandomStyleTip>Gaya acak akan digunakan untuk ideologimu.</RandomStyleTip>
   <!-- EN: Ideology system inactive -->
   <PlayClassic>Sistem Ideology tidak aktif</PlayClassic>
   <!-- EN: Create custom\n(fluid) -->
@@ -21,7 +21,7 @@
   <!-- EN: Structure -->
   <Structure>Struktur</Structure>
   <!-- EN: What should your starting colonists believe? These beliefs affect gameplay and visuals. You'll be able to recruit others to your beliefs, or take on their beliefs. -->
-  <ChooseYourIdeoligionDesc>Apa yang harus dipercayai kolonis awal Anda? Keyakinan ini memengaruhi gameplay dan visual. Anda akan dapat merekrut orang lain ke keyakinan Anda, atau mengambil keyakinan mereka.</ChooseYourIdeoligionDesc>
+  <ChooseYourIdeoligionDesc>Apa yang harus dipercayai kolonis awalmu? Keyakinan ini memengaruhi gameplay dan visual. Kamu akan dapat merekrut orang lain ke keyakinanmu, atau mengambil keyakinan mereka.</ChooseYourIdeoligionDesc>
   <!-- EN: Create custom -->
   <CreateCustom>Buat khusus</CreateCustom>
   <!-- EN: Delete custom -->
@@ -41,7 +41,7 @@
   <!-- EN: Load saved ideoligion -->
   <LoadExistingIdeoligion>Muat ideologi tersimpan</LoadExistingIdeoligion>
   <!-- EN: Select an ideoligion for your faction on the left, or -->
-  <SelectAnIdeo>Pilih ideologi untuk faksi Anda di sebelah kiri, atau</SelectAnIdeo>
+  <SelectAnIdeo>Pilih ideologi untuk faksimu di sebelah kiri, atau</SelectAnIdeo>
   <!-- EN: ideoligion -->
   <Ideo>ideologi</Ideo>
   <!-- EN: Randomize all -->
@@ -91,7 +91,7 @@
   <!-- EN: Chance to have precept -->
   <ChanceToHavePrecept>Peluang memiliki precept</ChanceToHavePrecept>
   <!-- EN: {PAWN_labelShort}'s favorite color: {COLOR}\nHaving more than {PERCENTAGE} of {PAWN_possessive} apparel in this color{ORIDEO} will make {PAWN_objective} slightly happier.\n\nYou can alter apparel colors at the styling station using tinctoria dye. -->
-  <FavoriteColorTooltip>Warna favorit {PAWN_labelShort}: {COLOR}\nMemiliki lebih dari {PERCENTAGE} pakaian {PAWN_possessive} dengan warna ini{ORIDEO} akan membuat {PAWN_objective} sedikit lebih senang.\n\nAnda dapat mengubah warna pakaian di stasiun penataan menggunakan pewarna tinctoria.</FavoriteColorTooltip>
+  <FavoriteColorTooltip>Warna favorit {PAWN_labelShort}: {COLOR}\nMemiliki lebih dari {PERCENTAGE} pakaian {PAWN_possessive} dengan warna ini{ORIDEO} akan membuat {PAWN_objective} sedikit lebih senang.\n\nKamu dapat mengubah warna pakaian di stasiun penataan menggunakan pewarna tinctoria.</FavoriteColorTooltip>
   <!-- EN: , or the color of {PAWN_possessive} ideoligion, -->
   <OrIdeoColor>, atau warna ideologi {PAWN_possessive},</OrIdeoColor>
   <!-- EN: Set ideo color -->
@@ -103,11 +103,11 @@
   <!-- EN: {PAWN_nameDef}'s ideoligion color. Having more than 60% of {PAWN_possessive} apparel in this color, or {PAWN_possessive} favorite color, will make {PAWN_objective} slightly happier. -->
   <IdeoColorPickerTip>Warna ideologi {PAWN_nameDef}. Memiliki lebih dari 60% pakaian {PAWN_possessive} dengan warna ini, atau warna favorit {PAWN_possessive}, akan membuat {PAWN_objective} sedikit lebih senang.</IdeoColorPickerTip>
   <!-- EN: Configure your faction's ideoligion -->
-  <ConfigureIdeoligion>Konfigurasi ideologi faksi Anda</ConfigureIdeoligion>
+  <ConfigureIdeoligion>Konfigurasi ideologi faksimu</ConfigureIdeoligion>
   <!-- EN: Not enough dye. -->
   <NotEnoughDye>Pewarna tidak cukup.</NotEnoughDye>
   <!-- EN: {PAWN_nameDef} is unwilling to recolor {PAWN_possessive} {APPAREL_labelShort}. -->
-  <ApparelLockedCannotRecolor>{PAWN_nameDef} tidak mau mewarnai ulang {APPAREL_labelShort} miliknya.</ApparelLockedCannotRecolor>
+  <ApparelLockedCannotRecolor>{PAWN_nameDef} tidak mau mewarnai ulang {APPAREL_labelShort} {PAWN_possessive}.</ApparelLockedCannotRecolor>
   <!-- EN: The colonist will recolor the apparel when dye becomes available. -->
   <NotEnoughDyeWillRecolorApparel>Kolonis akan mewarnai ulang pakaian bila pewarna tersedia.</NotEnoughDyeWillRecolorApparel>
   <!-- EN: The colonist will recolor their hair when dye becomes available. -->
@@ -135,7 +135,7 @@
   <!-- EN: Development points -->
   <Reward_DevelopmentPointsLabel>Poin pengembangan</Reward_DevelopmentPointsLabel>
   <!-- EN: Your development points for {0} will increase by {1}.\n\nYou currently have {2} development points. Once you have {3} development points you can reform the ideoligion.\n\nEarn additional development points by completing other quests and rituals. -->
-  <Reward_DevelopmentPoints>Poin pengembangan Anda untuk {0} akan bertambah {1}.\n\nAnda saat ini memiliki {2} poin pengembangan. Bila telah memiliki {3} poin pengembangan, Anda dapat mereformasi ideologi.\n\nPeroleh poin pengembangan tambahan dengan menyelesaikan misi dan ritual lain.</Reward_DevelopmentPoints>
+  <Reward_DevelopmentPoints>Poin pengembanganmu untuk {0} akan bertambah {1}.\n\nKamu saat ini memiliki {2} poin pengembangan. Bila telah memiliki {3} poin pengembangan, kamu dapat mereformasi ideologi.\n\nPeroleh poin pengembangan tambahan dengan menyelesaikan misi dan ritual lain.</Reward_DevelopmentPoints>
   <!-- EN: Current points -->
   <CurrentDevelopmentPoints>Poin saat ini</CurrentDevelopmentPoints>
   <!-- EN: Points needed to reform -->
@@ -199,7 +199,7 @@
   <!-- EN: {TREE_definite} has had its connection torn recently. It can connect again in {1}. -->
   <RitualTargetConnectionTornGauranlenTree>Koneksi {TREE_definite} baru-baru ini terputus. Ia dapat terhubung lagi dalam {1}.</RitualTargetConnectionTornGauranlenTree>
   <!-- EN: You need {0} wood for each participant ({1} total). -->
-  <RitualTargetWoodInfo>Anda membutuhkan {0} kayu untuk tiap peserta ({1} total).</RitualTargetWoodInfo>
+  <RitualTargetWoodInfo>Kamu membutuhkan {0} kayu untuk tiap peserta ({1} total).</RitualTargetWoodInfo>
   <!-- EN: A participant cannot reach enough wood. -->
   <RitualTargetWoodInfoAppend>Peserta tidak dapat menjangkau cukup kayu.</RitualTargetWoodInfoAppend>
   <!-- EN: {0} participants cannot reach enough wood. -->
@@ -229,11 +229,11 @@
   <!-- EN: Thanks to a satisfying {RITUAL}, {PAWN_labelShort} gained {INSPIRATION}! -->
   <RitualOutcomeExtraDesc_ConsumableInspiration>Berkat {RITUAL} yang memuaskan, {PAWN_labelShort} mendapatkan {INSPIRATION}!</RitualOutcomeExtraDesc_ConsumableInspiration>
   <!-- EN: Your skylanterns have attracted some friendly travelers. They will visit and leave a gift. -->
-  <RitualOutcomeExtraDesc_SkylanternWanderers>Lentera langit Anda telah menarik beberapa pelancong ramah. Mereka akan berkunjung dan meninggalkan hadiah.</RitualOutcomeExtraDesc_SkylanternWanderers>
+  <RitualOutcomeExtraDesc_SkylanternWanderers>Lentera langitmu telah menarik beberapa pelancong ramah. Mereka akan berkunjung dan meninggalkan hadiah.</RitualOutcomeExtraDesc_SkylanternWanderers>
   <!-- EN: All participating slaves were shaken by the sight of death. Their suppression has been raised to its maximum level. -->
   <RitualOutcomeExtraDesc_Execution>Semua budak peserta terguncang oleh pemandangan kematian. Penekanan mereka telah dinaikkan ke tingkat maksimum.</RitualOutcomeExtraDesc_Execution>
   <!-- EN: Due to the quality of the ritual, your development points have increased by {2} (from {0} to {1}). -->
-  <RitualOutcomeExtraDesc_DevelopmentPointsAwarded>Karena kualitas ritual, poin pengembangan Anda bertambah {2} (dari {0} menjadi {1}).</RitualOutcomeExtraDesc_DevelopmentPointsAwarded>
+  <RitualOutcomeExtraDesc_DevelopmentPointsAwarded>Karena kualitas ritual, poin pengembanganmu bertambah {2} (dari {0} menjadi {1}).</RitualOutcomeExtraDesc_DevelopmentPointsAwarded>
   <!-- EN: Can't award development points beyond {0}. -->
   <RitualOutcomeExtraDesc_DevelopmentPointsAwardedCapped>Tidak dapat memberikan poin pengembangan melebihi {0}.</RitualOutcomeExtraDesc_DevelopmentPointsAwardedCapped>
   <!-- EN: Due to the poor quality of the ritual, no development points were gained. -->
@@ -295,9 +295,9 @@
   <!-- EN: For slave use -->
   <ForSlaveUse>Untuk penggunaan budak</ForSlaveUse>
   <!-- EN: If you sell someone to any faction besides their own, they become slaves. -->
-  <SellingAsSlave>Bila Anda menjual seseorang ke faksi mana pun selain faksinya sendiri, mereka menjadi budak.</SellingAsSlave>
+  <SellingAsSlave>Bila kamu menjual seseorang ke faksi mana pun selain faksinya sendiri, mereka menjadi budak.</SellingAsSlave>
   <!-- EN: If you sell someone to their own faction, they are ransomed and not enslaved. -->
-  <SellingAsRansom>Bila Anda menjual seseorang ke faksinya sendiri, mereka ditebus dan tidak diperbudak.</SellingAsRansom>
+  <SellingAsRansom>Bila kamu menjual seseorang ke faksinya sendiri, mereka ditebus dan tidak diperbudak.</SellingAsRansom>
   <!-- EN: We are {0} -->
   <MemeGoodwillImpact_Player>Kami adalah {0}</MemeGoodwillImpact_Player>
   <!-- EN: They are {0} -->
@@ -321,7 +321,7 @@
   <!-- EN: Has role in rituals -->
   <RoleRitualsLabel>Berperan dalam ritual</RoleRitualsLabel>
   <!-- EN: This role becomes active when your faction has {1} {0}. It becomes inactive when your faction has only {3} {2}. -->
-  <RoleBelieverCountDesc>Peran ini menjadi aktif bila faksi Anda memiliki {1} {0}. Ia menjadi tidak aktif bila faksi Anda hanya memiliki {3} {2}.</RoleBelieverCountDesc>
+  <RoleBelieverCountDesc>Peran ini menjadi aktif bila faksimu memiliki {1} {0}. Ia menjadi tidak aktif bila faksimu hanya memiliki {3} {2}.</RoleBelieverCountDesc>
   <!-- EN: Raised by {0} levels. -->
   <RoleExpectationOffset>Naik {0} tingkat.</RoleExpectationOffset>
   <!-- EN: The {0} has higher expectations. -->
@@ -341,7 +341,7 @@
   <!-- EN: Will\n{0} to {1} -->
   <TextMote_WillReduced>Kemauan\n{0} menjadi {1}</TextMote_WillReduced>
   <!-- EN: Accepting this join offer is an act of charity. If you refuse, the following people will be unhappy due to their pro-charity beliefs:\n{0}\n\nAre you sure you want to reject this join offer? -->
-  <ConfirmationCharityJoiner>Menerima tawaran bergabung ini adalah tindakan amal. Bila Anda menolak, orang-orang berikut akan tidak senang karena keyakinan pro-amal mereka:\n{0}\n\nApakah Anda yakin ingin menolak tawaran bergabung ini?</ConfirmationCharityJoiner>
+  <ConfirmationCharityJoiner>Menerima tawaran bergabung ini adalah tindakan amal. Bila kamu menolak, orang-orang berikut akan tidak senang karena keyakinan pro-amal mereka:\n{0}\n\nApakah kamu yakin ingin menolak tawaran bergabung ini?</ConfirmationCharityJoiner>
   <!-- EN: Believers in {0} ({1}) -->
   <BelieversIn>Penganut {0} ({1})</BelieversIn>
   <!-- EN: add {0} -->
@@ -373,11 +373,11 @@
   <!-- EN: The slave will return to being a colonist. -->
   <EmancipateCololonistTooltip>Budak akan kembali menjadi kolonis.</EmancipateCololonistTooltip>
   <!-- EN: You've stayed in the village too long. The people of {FACTION_name} are attacking! -->
-  <WorshippedTerminalFactionBecameHostileTimed>Anda terlalu lama tinggal di desa. Orang-orang {FACTION_name} menyerang!</WorshippedTerminalFactionBecameHostileTimed>
+  <WorshippedTerminalFactionBecameHostileTimed>Kamu terlalu lama tinggal di desa. Orang-orang {FACTION_name} menyerang!</WorshippedTerminalFactionBecameHostileTimed>
   <!-- EN: Villagers are returning from nearby to protect the venerated terminal! -->
   <WorshippedTerminalRaidIncoming>Para penduduk desa kembali dari dekat untuk melindungi terminal yang dimuliakan!</WorshippedTerminalRaidIncoming>
   <!-- EN: The relic is housed in an ancient structure protected by a multi-unit security system.\n\nYou can defeat the security forces one unit at a time, or grab the relic and try to flee before they get you. -->
-  <RelicHuntFoundRelicSite>Relik itu disimpan dalam struktur kuno yang dilindungi sistem keamanan multi-unit.\n\nAnda dapat mengalahkan pasukan keamanan satu unit pada satu waktu, atau menyambar relik dan mencoba kabur sebelum mereka menangkap Anda.</RelicHuntFoundRelicSite>
+  <RelicHuntFoundRelicSite>Relik itu disimpan dalam struktur kuno yang dilindungi sistem keamanan multi-unit.\n\nKamu dapat mengalahkan pasukan keamanan satu unit pada satu waktu, atau menyambar relik dan mencoba kabur sebelum mereka menangkapmu.</RelicHuntFoundRelicSite>
   <!-- EN: The relic rests in an ancient structure nearby. -->
   <RelicHuntFoundRelicSitePeaceful>Relik itu berada dalam struktur kuno di dekatnya.</RelicHuntFoundRelicSitePeaceful>
   <!-- EN: relic -->
@@ -405,7 +405,7 @@
   <!-- EN: Connected to -->
   <ConnectedPawn>Terhubung ke</ConnectedPawn>
   <!-- EN: Nobody -->
-  <Nobody>Tidak Ada</Nobody>
+  <Nobody>Tidak ada</Nobody>
   <!-- EN: The person this {TREE_label} is connected to. If the connected person dies, this {TREE_label} will be unable to connect to another for {DURATION}. -->
   <ConnectedPawnDesc>Orang yang terhubung dengan {TREE_label} ini. Bila orang terhubung mati, {TREE_label} ini tidak akan dapat terhubung ke yang lain selama {DURATION}.</ConnectedPawnDesc>
   <!-- EN: Connection torn. Can connect in {0}. -->
@@ -413,7 +413,7 @@
   <!-- EN: {PAWN_nameDef} is too far away -->
   <ConnectedPawnAway>{PAWN_nameDef} terlalu jauh</ConnectedPawnAway>
   <!-- EN: Planting {PLANT_definite} near artificial buildings will cause its connection strength to decay over time. Connection strength determines the maximum number of dryads {PLANT_definite} can support at once.\n\nAre you sure you wish to plant here? -->
-  <TreeBlockedByNearbyBuildingsDesc>Menanam {PLANT_definite} di dekat bangunan buatan akan menyebabkan kekuatan koneksinya menurun seiring waktu. Kekuatan koneksi menentukan jumlah maksimum dryad yang dapat ditopang {PLANT_definite} sekaligus.\n\nApakah Anda yakin ingin menanam di sini?</TreeBlockedByNearbyBuildingsDesc>
+  <TreeBlockedByNearbyBuildingsDesc>Menanam {PLANT_definite} di dekat bangunan buatan akan menyebabkan kekuatan koneksinya menurun seiring waktu. Kekuatan koneksi menentukan jumlah maksimum dryad yang dapat ditopang {PLANT_definite} sekaligus.\n\nApakah kamu yakin ingin menanam di sini?</TreeBlockedByNearbyBuildingsDesc>
   <!-- EN: Changing {TREE_definite}'s dryad caste takes time and energy.\n\nAfter the connected person interacts with the tree, all dryads will spend {DURATION} days inside cocoons while they morph to the selected caste.\n\nExisting cocoons will cancel their transformation so they can morph to the current caste. -->
   <GauranlenModeChangeDescFull>Mengubah kasta dryad {TREE_definite} membutuhkan waktu dan energi.\n\nSetelah orang terhubung berinteraksi dengan pohon, semua dryad akan menghabiskan {DURATION} hari di dalam kepompong selagi bermetamorfosis ke kasta yang dipilih.\n\nKepompong yang ada akan membatalkan transformasinya agar dapat bermetamorfosis ke kasta saat ini.</GauranlenModeChangeDescFull>
   <!-- EN: Change the type of dryads created by {TREE_definite}. -->
@@ -439,7 +439,7 @@
   <!-- EN: Desired -->
   <DesiredConnectionStrength>Yang diinginkan</DesiredConnectionStrength>
   <!-- EN: {CONNECTEDPAWN_nameDef} will prune {TREE_definite} often enough to keep connection strength above this level.\n\nHigher connection strength allows supporting more dryads, but also falls faster and thus takes more frequent pruning to maintain.\n\nYou can click on the bar to adjust the desired target connection strength.\n\nConnection strength fall per day: {FALL}\n\nConnection strength is affected by nearby buildings. -->
-  <DesiredConnectionStrengthDesc>{CONNECTEDPAWN_nameDef} akan memangkas {TREE_definite} cukup sering untuk menjaga kekuatan koneksi di atas tingkat ini.\n\nKekuatan koneksi yang lebih tinggi memungkinkan menopang lebih banyak dryad, tetapi juga menurun lebih cepat sehingga memerlukan pemangkasan lebih sering untuk dipelihara.\n\nAnda dapat klik bilahnya untuk menyesuaikan target kekuatan koneksi yang diinginkan.\n\nPenurunan kekuatan koneksi per hari: {FALL}\n\nKekuatan koneksi dipengaruhi bangunan di dekatnya.</DesiredConnectionStrengthDesc>
+  <DesiredConnectionStrengthDesc>{CONNECTEDPAWN_nameDef} akan memangkas {TREE_definite} cukup sering untuk menjaga kekuatan koneksi di atas tingkat ini.\n\nKekuatan koneksi yang lebih tinggi memungkinkan menopang lebih banyak dryad, tetapi juga menurun lebih cepat sehingga memerlukan pemangkasan lebih sering untuk dipelihara.\n\nKamu dapat klik bilahnya untuk menyesuaikan target kekuatan koneksi yang diinginkan.\n\nPenurunan kekuatan koneksi per hari: {FALL}\n\nKekuatan koneksi dipengaruhi bangunan di dekatnya.</DesiredConnectionStrengthDesc>
   <!-- EN: Waiting for {CONNECTEDPAWN_nameDef} to change dryad caste. -->
   <WaitingForConnectorToChangeCaste>Menunggu {CONNECTEDPAWN_nameDef} mengubah kasta dryad.</WaitingForConnectorToChangeCaste>
   <!-- EN: Dryad caste -->
@@ -501,15 +501,15 @@
   <!-- EN: Give thought -->
   <RoleEffectGiveThoughtOnTended>Memberi thought</RoleEffectGiveThoughtOnTended>
   <!-- EN: Assign colonists to your ideoligion -->
-  <AssignColonists>Tetapkan kolonis ke ideologi Anda</AssignColonists>
+  <AssignColonists>Tetapkan kolonis ke ideologimu</AssignColonists>
   <!-- EN: Remove new ideoligion -->
   <RemoveNewIdeoligion>Hapus ideologi baru</RemoveNewIdeoligion>
   <!-- EN: Make this your primary ideoligion -->
-  <MakeIdeoligionPrimary>Jadikan ini ideologi utama Anda</MakeIdeoligionPrimary>
+  <MakeIdeoligionPrimary>Jadikan ini ideologi utamamu</MakeIdeoligionPrimary>
   <!-- EN: You've invoked the archonexus core. The world fills with a blinding light and time seems to slow...\n\n -->
-  <GameOverArchotechInvokedIntro>Anda telah memanggil inti archonexus. Dunia dipenuhi cahaya menyilaukan dan waktu terasa melambat...\n\n</GameOverArchotechInvokedIntro>
+  <GameOverArchotechInvokedIntro>Kamu telah memanggil inti archonexus. Dunia dipenuhi cahaya menyilaukan dan waktu terasa melambat...\n\n</GameOverArchotechInvokedIntro>
   <!-- EN: The machine god has noticed you. Nobody can predict what happens next. It may destroy you, or communicate with you directly, or transport your consciousness to another plane of reality.\n\nYou sense a vast, inhuman structure of infinite fractal complexity flowing into your mind. Time and scale begin to dissolve. It's terrifying. It's beautiful... -->
-  <GameOverArchotechInvokedEnding>Dewa mesin telah memperhatikan Anda. Tidak ada yang dapat memprediksi apa yang terjadi selanjutnya. Ia mungkin menghancurkan Anda, atau berkomunikasi langsung dengan Anda, atau memindahkan kesadaran Anda ke dimensi realitas lain.\n\nAnda merasakan struktur  tak manusiawi dengan kompleksitas fraktal tak terbatas mengalir ke pikiran Anda. Waktu dan skala mulai larut. Ini menakutkan. Ini indah...</GameOverArchotechInvokedEnding>
+  <GameOverArchotechInvokedEnding>Dewa mesin telah memperhatikamu. Tidak ada yang dapat memprediksi apa yang terjadi selanjutnya. Ia mungkin menghancurkanmu, atau berkomunikasi langsung denganmu, atau memindahkan kesadaranmu ke dimensi realitas lain.\n\nKamu merasakan struktur  tak manusiawi dengan kompleksitas fraktal tak terbatas mengalir ke pikiranmu. Waktu dan skala mulai larut. Ini menakutkan. Ini indah...</GameOverArchotechInvokedEnding>
   <!-- EN: These colonists have transcended:\n\n{0} -->
   <GameOverColonistsTranscended>Kolonis-kolonis berikut telah transenden:\n\n{0}</GameOverColonistsTranscended>
   <!-- EN: An archonexus map part -->
@@ -597,7 +597,7 @@
   <!-- EN: On completion of the {CYCLE} cycle, the following will occur -->
   <OnCompletionOfCycle>Setelah siklus {CYCLE} selesai, hal berikut akan terjadi</OnCompletionOfCycle>
   <!-- EN: {PAWN_nameDef} does not have any conditions that can be healed by a {CYCLE} cycle.\n\nDo you want to continue? -->
-  <BiosculpterNoCoditionsToHeal>{PAWN_nameDef} tidak memiliki kondisi apa pun yang dapat disembuhkan siklus {CYCLE}.\n\nApakah Anda ingin melanjutkan?</BiosculpterNoCoditionsToHeal>
+  <BiosculpterNoCoditionsToHeal>{PAWN_nameDef} tidak memiliki kondisi apa pun yang dapat disembuhkan siklus {CYCLE}.\n\nApakah kamu ingin melanjutkan?</BiosculpterNoCoditionsToHeal>
   <!-- EN: basic -->
   <Basic>dasar</Basic>
   <!-- EN: Change the style this will be built in. This is purely visual and has no gameplay impact. -->

@@ -15,7 +15,7 @@
   <!-- EN: Launch -->
   <CommandLaunchGravship>Meluncurkan</CommandLaunchGravship>
   <!-- EN: Choose a colonist to pilot the gravship. Anything on gravship substructure will be transported to a new map. Your current map will be abandoned if you don't have a grav anchor. -->
-  <CommandLaunchGravshipDesc>Pilih kolonis untuk mengemudikan gravitasi. Apa pun yang ada di substruktur gravitasi akan dipindahkan ke peta baru. Peta Anda saat ini akan ditinggalkan jika Anda tidak memiliki grav jangkar.</CommandLaunchGravshipDesc>
+  <CommandLaunchGravshipDesc>Pilih kolonis untuk mengemudikan gravitasi. Apa pun yang ada di substruktur gravitasi akan dipindahkan ke peta baru. Peta kamu saat ini akan ditinggalkan jika kamu tidak memiliki grav jangkar.</CommandLaunchGravshipDesc>
   <!-- EN: Allow fishing -->
   <CommandAllowFish>Izinkan memancing</CommandAllowFish>
   <!-- EN: When disabled, colonists will never fish in this zone. -->
@@ -29,17 +29,17 @@
   <!-- EN: Confirm landing zone -->
   <ConfirmLandGravship>Konfirmasikan zona pendaratan</ConfirmLandGravship>
   <!-- EN: Land your gravship in the landing zone. -->
-  <ConfirmLandGravshipDesc>Mendaratkan gravship Anda di zona pendaratan.</ConfirmLandGravshipDesc>
+  <ConfirmLandGravshipDesc>Mendaratkan gravship kamu di zona pendaratan.</ConfirmLandGravshipDesc>
   <!-- EN: Abort landing -->
   <AbortLandGravship>Batalkan pendaratan</AbortLandGravship>
   <!-- EN: Cancel landing on this map, and force the gravship to land nearby on the world map. Useful if you can't find a landing spot.\n\nWarning: This increases the chance of a mishap when landing. -->
-  <AbortLandGravshipDesc>Batalkan pendaratan di peta ini, dan paksakan gravship untuk mendarat di dekat peta dunia. Berguna jika Anda tidak dapat menemukan tempat pendaratan.\n\nPeringatan: Ini meningkatkan kemungkinan kecelakaan saat mendarat.</AbortLandGravshipDesc>
+  <AbortLandGravshipDesc>Batalkan pendaratan di peta ini, dan paksakan gravship untuk mendarat di dekat peta dunia. Berguna jika kamu tidak dapat menemukan tempat pendaratan.\n\nPeringatan: Ini meningkatkan kemungkinan kecelakaan saat mendarat.</AbortLandGravshipDesc>
   <!-- EN: Aborting the landing will force your gravship to land in a random nearby location on the world map. This increases the chance of a mishap when landing.\n\nAre you sure you want to continue? -->
-  <AbortLandConfirmation>Membatalkan pendaratan akan memaksa gravship Anda mendarat di lokasi terdekat secara acak di peta dunia. Hal ini meningkatkan kemungkinan terjadinya kecelakaan saat mendarat.\n\nApakah Anda yakin ingin melanjutkan?</AbortLandConfirmation>
+  <AbortLandConfirmation>Membatalkan pendaratan akan memaksa gravship kamu mendarat di lokasi terdekat secara acak di peta dunia. Hal ini meningkatkan kemungkinan terjadinya kecelakaan saat mendarat.\n\nApakah kamu yakin ingin melanjutkan?</AbortLandConfirmation>
   <!-- EN: Failed to find crash site. -->
   <FailedToFindCrashSite>Gagal menemukan lokasi kerusakan.</FailedToFindCrashSite>
   <!-- EN: You must designate a landing area for your gravship. -->
-  <GravshipLandingMarkerNotPlaced>Anda harus menentukan area pendaratan untuk gravship Anda.</GravshipLandingMarkerNotPlaced>
+  <GravshipLandingMarkerNotPlaced>kamu harus menentukan area pendaratan untuk gravship kamu.</GravshipLandingMarkerNotPlaced>
   <!-- EN: Refuel from cargo -->
   <CommandRefuelShuttleFromCargo>Mengisi bahan bakar dari kargo</CommandRefuelShuttleFromCargo>
   <!-- EN: Refuel the passenger shuttle using chemfuel stored within. -->
@@ -59,5 +59,5 @@
   <!-- EN: Order a pawn to deactivate the gravship shield generator. -->
   <GravshipShieldOrderDeactivationDesc>Perintahkan pion untuk menonaktifkan generator perisai gravitasi.</GravshipShieldOrderDeactivationDesc>
   <!-- EN: Merging these caravans will cause the following to be lost:\n{0}\n\nAre you sure you want to continue? -->
-  <ConfirmMergeShuttles>Penggabungan karavan ini akan menyebabkan hilangnya karavan berikut:\n{0}\n\nApakah Anda yakin ingin melanjutkan?</ConfirmMergeShuttles>
+  <ConfirmMergeShuttles>Penggabungan karavan ini akan menyebabkan hilangnya karavan berikut:\n{0}\n\nApakah kamu yakin ingin melanjutkan?</ConfirmMergeShuttles>
 </LanguageData>

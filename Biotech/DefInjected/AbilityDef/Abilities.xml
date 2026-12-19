@@ -7,7 +7,7 @@
   <!-- EN: animal warcall -->
   <AnimalWarcall.label>panggilan hewan</AnimalWarcall.label>
   <!-- EN: With a powerful bellow and psychic connection, call an animal to fight your enemies for a few hours. -->
-  <AnimalWarcall.description>Dengan raungan kuat dan hubungan psikis, panggil seekor hewan untuk bertarung melawan musuh Anda selama beberapa jam.</AnimalWarcall.description>
+  <AnimalWarcall.description>Dengan raungan kuat dan hubungan psikis, panggil seekor hewan untuk bertarung melawan musuhmu selama beberapa jam.</AnimalWarcall.description>
   <AnimalWarcall.verbProperties.label>panggilan perang</AnimalWarcall.verbProperties.label>
   <AnimalWarcall.verbProperties.mouseTargetingText>Pilih hewan untuk dipanggil</AnimalWarcall.verbProperties.mouseTargetingText>
   <!-- EN: bloodfeed -->
@@ -60,7 +60,7 @@
   <!-- EN: resurrect -->
   <Resurrect.label>kebangkitan</Resurrect.label>
   <!-- EN: Use archites in the bloodstream to infuse a corpse's body with new life, repairing degenerated cell structures and kickstarting vital functions. The older and worse-preserved the corpse is, the more likely it is that they will come back with memory loss or health conditions. This ability seems to exhaust the archites somehow, so it can only be used very rarely. -->
-  <Resurrect.description>Gunakan arkit dalam aliran darah untuk mengisi mayat dengan kehidupan baru, memperbaiki struktur sel yang rusak dan memulai kembali fungsi vital. Semakin tua dan semakin buruk kondisi mayat, semakin besar kemungkinan mereka kembali dengan kehilangan ingatan atau masalah kesehatan. Kemampuan ini tampaknya menguras arkit entah bagaimana, jadi hanya dapat digunakan sangat jarang.</Resurrect.description>
+  <Resurrect.description>Gunakan arkite dalam aliran darah untuk mengisi mayat dengan kehidupan baru, memperbaiki struktur sel yang rusak dan memulai kembali fungsi vital. Semakin tua dan semakin buruk kondisi mayat, semakin besar kemungkinan mereka kembali dengan kehilangan ingatan atau masalah kesehatan. Kemampuan ini tampaknya menguras arkite entah bagaimana, jadi hanya dapat digunakan sangat jarang.</Resurrect.description>
   <!-- EN: resurrect mech -->
   <ResurrectionMech.label>kebangkitan mek</ResurrectionMech.label>
   <!-- EN: Resurrect a recently-killed mechanoid by externally supercharging its self-repair processes. The mechanoid will come back with some but not all of its wounds healed. -->

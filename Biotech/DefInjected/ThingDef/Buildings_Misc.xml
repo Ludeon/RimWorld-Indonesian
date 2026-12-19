@@ -7,8 +7,8 @@
   <!-- EN: mechband antenna -->
   <BurnoutMechlinkBooster.label>antena pita mek</BurnoutMechlinkBooster.label>
   <!-- EN: A mech-band signaling device. When activated, it puts out a powerful mech signal pulse, which will attract an ultra-heavy feral mechanoid to attack with its escorts. If you can defeat it, you can collect special technologies from its corpse. The signal pulse burns out the transmitter, so this building can only be used once. -->
-  <BurnoutMechlinkBooster.description>Perangkat pensinyalan pita mek. Saat diaktifkan, perangkat ini mengirim pulsa sinyal mek yang kuat dan memancing mekanoid liar ultra berat beserta pengawalnya untuk menyerang. Jika berhasil mengalahkannya, Anda dapat mengambil teknologi khusus dari jasadnya. Pulsa sinyal membakar pemancar ini, sehingga gedung ini hanya dapat digunakan sekali.</BurnoutMechlinkBooster.description>
-  <BurnoutMechlinkBooster.comps.CompUsable.useLabel>panggil ancaman ratu perang</BurnoutMechlinkBooster.comps.CompUsable.useLabel>
+  <BurnoutMechlinkBooster.description>Perangkat pensinyalan pita mek. Saat diaktifkan, perangkat ini mengirim pulsa sinyal mek yang kuat dan memancing mekanoid liar ultra berat beserta pengawalnya untuk menyerang. Jika berhasil mengalahkannya, kamu dapat mengambil teknologi khusus dari jasadnya. Pulsa sinyal membakar pemancar ini, sehingga gedung ini hanya dapat digunakan sekali.</BurnoutMechlinkBooster.description>
+  <BurnoutMechlinkBooster.comps.CompUsable.useLabel>panggil ancaman war queen</BurnoutMechlinkBooster.comps.CompUsable.useLabel>
   <!-- EN: gene assembler -->
   <GeneAssembler.label>perakit gen</GeneAssembler.label>
   <!-- EN: A workbench for creating implantable xenogerms from genepacks stored in nearby gene banks. Genepacks are not consumed in this process and can be reused. -->
@@ -20,11 +20,11 @@
   <!-- EN: gene extractor -->
   <GeneExtractor.label>ekstraktor gen</GeneExtractor.label>
   <!-- EN: An automated surgery machine that can extract a person's genes and create a genepack from them. The extracted genes will be randomly selected from the person's xenogenes and germline genes. You can force someone into the machine, but they won't like it.\n\nExtracting a person's genes while their genes are currently regrowing will kill them. Otherwise, gene extraction causes no lasting harm.\n\nGenes that require archite capsules are too complex to be extracted. -->
-  <GeneExtractor.description>Mesin operasi otomatis yang dapat mengekstrak gen seseorang dan membuat paket gen darinya. Gen yang diekstrak akan dipilih secara acak dari xenogen dan gen garis keturunannya. Anda dapat memaksa seseorang masuk ke mesin, tetapi ia tidak akan menyukainya.\n\nMengekstrak gen seseorang saat gennya sedang tumbuh kembali akan membunuhnya. Selain itu, ekstraksi gen tidak menyebabkan bahaya berkepanjangan.\n\nGen yang membutuhkan kapsul arkite terlalu kompleks untuk diekstrak.</GeneExtractor.description>
+  <GeneExtractor.description>Mesin operasi otomatis yang dapat mengekstrak gen seseorang dan membuat paket gen darinya. Gen yang diekstrak akan dipilih secara acak dari xenogen dan gen garis keturunannya. Kamu dapat memaksa seseorang masuk ke mesin, tetapi ia tidak akan menyukainya.\n\nMengekstrak gen seseorang saat gennya sedang tumbuh kembali akan membunuhnya. Selain itu, ekstraksi gen tidak menyebabkan bahaya berkepanjangan.\n\nGen yang membutuhkan kapsul arkite terlalu kompleks untuk diekstrak.</GeneExtractor.description>
   <!-- EN: gene processor -->
   <GeneProcessor.label>pemroses gen</GeneProcessor.label>
   <!-- EN: A genetic analysis and processing system. Placed near a gene assembler, it increases the maximum genetic complexity of the xenogerms you can assemble. Building multiple gene processors will increase the genetic complexity limit further. -->
-  <GeneProcessor.description>Sistem analisis dan pemrosesan genetik. Jika ditempatkan dekat perakit gen, alat ini meningkatkan batas kompleksitas genetik xenogerm yang dapat Anda rakit. Membangun beberapa pemroses gen akan menaikkan batas kompleksitas genetik lebih jauh.</GeneProcessor.description>
+  <GeneProcessor.description>Sistem analisis dan pemrosesan genetik. Jika ditempatkan dekat perakit gen, alat ini meningkatkan batas kompleksitas genetik xenogerm yang dapat kamu rakit. Membangun beberapa pemroses gen akan menaikkan batas kompleksitas genetik lebih jauh.</GeneProcessor.description>
   <GeneProcessor.comps.CompInspectStringGeneProcessor.inspectString>Peningkatan kompleksitas genetik</GeneProcessor.comps.CompInspectStringGeneProcessor.inspectString>
   <!-- EN: growth vat -->
   <GrowthVat.label>tabung pertumbuhan</GrowthVat.label>
@@ -33,8 +33,8 @@
   <!-- EN: mechband dish -->
   <MechbandDish.label>antena piringan pita mek</MechbandDish.label>
   <!-- EN: A mech-band signaling device more powerful than the normal mechband antenna. When activated, it puts out an ultra-powerful mech signal pulse, which will attract a mechanoid commander to attack with its escorts. If you can defeat it, you can collect special technologies from its corpse. The signal pulse burns out the dish, so this building can only be used once. -->
-  <MechbandDish.description>Perangkat pensinyalan pita mek yang lebih kuat daripada antena pita mek biasa. Saat diaktifkan, perangkat ini mengirim pulsa sinyal mek yang sangat kuat dan memancing komandan mekanoid beserta pengawalnya untuk menyerang. Jika berhasil mengalahkannya, Anda dapat mengambil teknologi khusus dari jasadnya. Pulsa sinyal membakar antena ini, sehingga gedung ini hanya dapat digunakan sekali.</MechbandDish.description>
-  <MechbandDish.comps.CompUsable.useLabel>panggil ancaman apokriton</MechbandDish.comps.CompUsable.useLabel>
+  <MechbandDish.description>Perangkat pensinyalan pita mek yang lebih kuat daripada antena pita mek biasa. Saat diaktifkan, perangkat ini mengirim pulsa sinyal mek yang sangat kuat dan memancing komandan mekanoid beserta pengawalnya untuk menyerang. Jika berhasil mengalahkannya, kamu dapat mengambil teknologi khusus dari jasadnya. Pulsa sinyal membakar antena ini, sehingga gedung ini hanya dapat digunakan sekali.</MechbandDish.description>
+  <MechbandDish.comps.CompUsable.useLabel>panggil ancaman apocriton</MechbandDish.comps.CompUsable.useLabel>
   <!-- EN: mech booster -->
   <MechBooster.label>penguat mek</MechBooster.label>
   <!-- EN: A remote energy and computation enhancement device. Any friendly mechanoids in its effect radius will move and work faster. -->

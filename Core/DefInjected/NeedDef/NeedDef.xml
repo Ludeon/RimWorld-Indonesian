@@ -1,36 +1,36 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <Chemical_Alcohol.description>Karena kecanduan alkohol, orang ini perlu mengonsumsi alkohol secara teratur untuk menghindari gejala penarikan.</Chemical_Alcohol.description>
-  <Chemical_Alcohol.label>alkohol</Chemical_Alcohol.label>
-  <Chemical_Ambrosia.description>Karena kecanduan ambrosia, orang ini perlu mengonsumsi ambrosia secara teratur untuk menghindari gejala penarikan.</Chemical_Ambrosia.description>
+  <Chemical_Alcohol.description>Karena kecanduan alkohol, orang ini perlu rutin mengonsumsi alkohol untuk menghindari gejala putus obat.</Chemical_Alcohol.description>
+  <Chemical_Alcohol.label>alcohol</Chemical_Alcohol.label>
+  <Chemical_Ambrosia.description>Karena kecanduan ambrosia, orang ini perlu mengonsumsi ambrosia secara teratur untuk menghindari gejala putus zat.</Chemical_Ambrosia.description>
   <Chemical_Ambrosia.label>ambrosia</Chemical_Ambrosia.label>
-  <Chemical_Luciferium.description>Tubuh orang ini ditingkatkan oleh mekanit luciferium.\n\nTanpa dosis reguler luciferium, mekanit akan kehilangan kohesi. Jika ini terjadi, pengguna akan menjadi terus-menerus, sangat gila dan akhirnya mati.\n\nKecanduan ini tidak akan hilang.</Chemical_Luciferium.description>
+  <Chemical_Luciferium.description>Tubuh orang ini ditingkatkan oleh mekanit luciferium.\n\nTanpa dosis luciferium yang rutin, kohesi mekanit akan hilang. Jika ini terjadi, penggunanya akan terus-menerus mengamuk hebat dan akhirnya meninggal.\n\nKecanduan ini tidak pernah hilang.</Chemical_Luciferium.description>
   <Chemical_Luciferium.label>luciferium</Chemical_Luciferium.label>
-  <Chemical_WakeUp.description>Karena kecanduan wake-up, orang ini perlu mengonsumsi obat ini secara teratur untuk menghindari gejala penarikan.</Chemical_WakeUp.description>
+  <Chemical_WakeUp.description>Karena kecanduan wake-up, orang ini perlu mengonsumsi obat ini secara teratur untuk menghindari gejala putus zat.</Chemical_WakeUp.description>
   <Chemical_WakeUp.label>wake-up</Chemical_WakeUp.label>
-  <Mood.description>Suasana hati menggambarkan seberapa bahagia atau stres seseorang. Jika suasana hati terlalu rendah, orang tersebut dapat mengalami gangguan mental. Bergantung pada seberapa rendah suasana hatinya, seseorang yang mengalami gangguan mental dapat mengalami gangguan ringan seperti bersembunyi di kamarnya selama sehari, atau gangguan besar seperti mengamuk membunuh.</Mood.description>
+  <Mood.description>Suasana hati mewakili seberapa bahagia atau stres seseorang. Jika suasana hati terlalu rendah, orang tersebut dapat mengalami gangguan mental. Tergantung seberapa rendah suasana hatinya, gangguan mental dapat berupa gangguan ringan seperti bersembunyi di kamar selama sehari, atau gangguan berat seperti mengamuk dan membunuh.</Mood.description>
   <Mood.label>suasana hati</Mood.label>
-  <Food.description>Makanan adalah jumlah nutrisi yang telah dikonsumsi makhluk baru-baru ini. Jika berada di nol, makhluk akan menjadi semakin kekurangan gizi dan akhirnya mati.</Food.description>
+  <Food.description>Makanan adalah jumlah nutrisi yang dikonsumsi makhluk secara terakhir. Jika berada pada nol, makhluk akan kelaparan.</Food.description>
   <Food.label>makanan</Food.label>
-  <Rest.description>Istirahat adalah seberapa banyak tidur yang telah didapatkan makhluk baru-baru ini. Jika berada di nol, makhluk akan akhirnya tertidur di tempat.</Rest.description>
-  <Rest.label>istirahat</Rest.label>
+  <Rest.description>Tidur adalah berapa waktu yang dihabiskan makhluk untuk tidur secara terakhir. Jika berada pada nol, makhluk akan kelelahan.</Rest.description>
+  <Rest.label>tidur</Rest.label>
   <Joy.description>Rekreasi adalah kebutuhan untuk bersenang-senang. Mengulangi jenis aktivitas yang sama membuatnya kurang menyenangkan, jadi variasi diperlukan.</Joy.description>
   <Joy.label>rekreasi</Joy.label>
-  <Beauty.description>Keindahan mencerminkan seberapa menyenangkan secara visual seseorang menemukan lingkungan mereka baru-baru ini. Hal-hal yang indah seperti seni meningkatkan keindahan saat dilihat, sementara hal-hal yang jelek seperti kotoran dan permukaan batu kasar menguranginya.</Beauty.description>
+  <Beauty.description>Kecantikan mencerminkan seberapa memuaskan secara visual seseorang telah menemukan lingkungan mereka secara terakhir.</Beauty.description>
   <Beauty.label>keindahan</Beauty.label>
-  <Comfort.description>Kenyamanan diperoleh dengan duduk atau tidur di furnitur yang nyaman. Ini diperoleh saat berbaring di tempat tidur, duduk di kursi saat bekerja, atau waktu lainnya.</Comfort.description>
+  <Comfort.description>Kenyamanan diperoleh dengan duduk atau tidur di mebel yang nyaman. Didapat saat berbaring di mebel.</Comfort.description>
   <Comfort.label>kenyamanan</Comfort.label>
-  <Outdoors.description>Keberadaan di luar ruangan mengekspresikan kebutuhan untuk tidak terkurung di dalam. Ini terganggu oleh periode lama di dalam ruangan, terutama di bawah tanah. Ini meningkat ketika seseorang menghabiskan waktu di bawah langit, terutama di luar ruangan. Ini bukan tentang ukuran ruangan, tetapi kebutuhan untuk berada di luar dari waktu ke waktu. Kurangnya waktu di luar ruangan adalah tantangan signifikan bagi orang-orang yang tinggal di basis bawah tanah.</Outdoors.description>
-  <Outdoors.label>luar ruangan</Outdoors.label>
+  <Outdoors.description>Outdoors merupakan kebutuhan untuk tidak terus-menerus berada di dalam ruangan. Kebutuhan ini berkurang akibat waktu lama di dalam, terutama di bawah tanah, dan meningkat saat seseorang menghabiskan waktu di bawah langit, terutama di luar ruangan. Ini bukan soal ukuran ruangan, melainkan kebutuhan untuk sesekali berada di luar. Kurangnya waktu di luar ruangan menjadi tantangan besar bagi orang yang tinggal di markas bawah tanah.</Outdoors.description>
+  <Outdoors.label>di luar</Outdoors.label>
   <Indoors.description>Indoors mengekspresikan kebutuhan untuk merasa aman di dalam dinding dan di bawah atap.</Indoors.description>
   <Indoors.label>di dalam</Indoors.label>
   <DrugDesire.description>Kimia mengekspresikan keinginan untuk mengonsumsi obat. Ketika di atas tingkat tertentu, itu akan menciptakan suasana hati yang baik.</DrugDesire.description>
   <DrugDesire.label>kimia</DrugDesire.label>
   <RoomSize.label>ukuran ruangan</RoomSize.label>
-  <Chemical_GoJuice.description>Karena kecanduan go-juice, orang ini perlu mengonsumsi go-juice secara teratur untuk menghindari gejala penarikan.</Chemical_GoJuice.description>
+  <Chemical_GoJuice.description>Karena kecanduan go-juice, orang ini perlu secara teratur mengonsumsi obat untuk menghindari gejala penarikan.</Chemical_GoJuice.description>
   <Chemical_GoJuice.label>go-juice</Chemical_GoJuice.label>
-  <Chemical_Psychite.description>Karena kecanduan psikite, orang ini perlu mengonsumsi obat ini secara teratur untuk menghindari gejala penarikan.</Chemical_Psychite.description>
+  <Chemical_Psychite.description>Karena kecanduan psikite, orang ini perlu secara teratur mengonsumsi obat untuk menghindari gejala penarikan.</Chemical_Psychite.description>
   <Chemical_Psychite.label>psikite</Chemical_Psychite.label>
-  <Chemical_Smokeleaf.description>Karena kecanduan smokeleaf, orang ini perlu mengonsumsi obat ini secara teratur untuk menghindari gejala penarikan.</Chemical_Smokeleaf.description>
+  <Chemical_Smokeleaf.description>Karena ketergantungan smokeleaf, orang ini perlu secara teratur mengonsumsi obat untuk menghindari gejala penarikan.</Chemical_Smokeleaf.description>
   <Chemical_Smokeleaf.label>smokeleaf</Chemical_Smokeleaf.label>
 </LanguageData>

@@ -13,13 +13,13 @@
     <li>r_logentry-&gt;[SUBJECT_definite] [collapsedmeta] [duetoa] [CULPRITHEDIFF_labelNoun].</li>
     <li>r_logentry-&gt;[SUBJECT_definite] [collapsedmeta] [duetoa] [CULPRITHEDIFF_labelNounPretty].</li>
     <li>r_logentry(p=0.1)-&gt;[SUBJECT_definite] [collapsedmeta].</li>
-    <li>collapse-&gt;crumple</li>
+    <li>collapse-&gt;runtuh</li>
     <li>collapse-&gt;menjatuhkan</li>
     <li>collapse(SUBJECT_flesh!=Mechanoid)-&gt;roboh</li>
     <li>collapse(SUBJECT_flesh==Mechanoid)-&gt;menabrak</li>
     <li>collapse(SUBJECT_flesh==Mechanoid)-&gt;mengunci</li>
     <li>collapse(SUBJECT_flesh==Mechanoid)-&gt;kehilangan kekuatan utama</li>
-    <li>collapsed-&gt;crumpled</li>
+    <li>collapsed-&gt;runtuh</li>
     <li>collapsed-&gt;terjatuh</li>
     <li>collapsed(SUBJECT_flesh!=Mechanoid)-&gt;kusut</li>
     <li>collapsed(SUBJECT_flesh==Mechanoid)-&gt;jatuh</li>

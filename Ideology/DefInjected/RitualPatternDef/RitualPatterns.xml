@@ -41,13 +41,13 @@
   <!-- EN: cannibal feast -->
   <FeastCannibal.shortDescOverride>pesta kanibal</FeastCannibal.shortDescOverride>
   <!-- EN: You can hold a {IDEOLIGION_adjective} funeral for {PAWN_nameDef} even though the body was lost. -->
-  <FuneralNoCorpse.ritualExpectedDesc>Anda dapat mengadakan pemakaman {IDEOLIGION_adjective} untuk {PAWN_nameDef} meskipun tubuh hilang.</FuneralNoCorpse.ritualExpectedDesc>
+  <FuneralNoCorpse.ritualExpectedDesc>Kamu dapat mengadakan pemakaman {IDEOLIGION_adjective} untuk {PAWN_nameDef} meskipun tubuh hilang.</FuneralNoCorpse.ritualExpectedDesc>
   <!-- EN: You can hold a funeral for {PAWN_nameDef} even though the body was lost. -->
-  <FuneralNoCorpse.ritualExpectedDescNoAdjective>Anda dapat mengadakan pemakaman untuk {PAWN_nameDef} meskipun tubuh hilang.</FuneralNoCorpse.ritualExpectedDescNoAdjective>
+  <FuneralNoCorpse.ritualExpectedDescNoAdjective>Kamu dapat mengadakan pemakaman untuk {PAWN_nameDef} meskipun tubuh hilang.</FuneralNoCorpse.ritualExpectedDescNoAdjective>
   <!-- EN: You can hold a {IDEOLIGION_adjective} funeral for {PAWN_nameDef}. -->
-  <FuneralStandard.ritualExpectedDesc>Anda dapat mengadakan pemakaman {IDEOLIGION_adjective} untuk {PAWN_nameDef}.</FuneralStandard.ritualExpectedDesc>
+  <FuneralStandard.ritualExpectedDesc>Kamu dapat mengadakan pemakaman {IDEOLIGION_adjective} untuk {PAWN_nameDef}.</FuneralStandard.ritualExpectedDesc>
   <!-- EN: You can hold a funeral for {PAWN_nameDef}. -->
-  <FuneralStandard.ritualExpectedDescNoAdjective>Anda dapat mengadakan pemakaman untuk {PAWN_nameDef}.</FuneralStandard.ritualExpectedDescNoAdjective>
+  <FuneralStandard.ritualExpectedDescNoAdjective>Kamu dapat mengadakan pemakaman untuk {PAWN_nameDef}.</FuneralStandard.ritualExpectedDescNoAdjective>
   <!-- EN: A ritualistic animal sacrifice. The organizer will give a speech to excite the crowd, then cut the animal's throat. Once the animal is dead, the organizer will speak some finishing words. -->
   <SacrificeAnimal.descOverride>Pengorbanan hewan ritualistik. Penyelenggara akan memberi pidato untuk menggairahkan penonton, lalu memotong leher hewan. Setelah hewan mati, penyelenggara akan berbicara kata penutup.</SacrificeAnimal.descOverride>
   <!-- EN: Every year on {DATE}, {MEMBERS} can have a special celebration. -->

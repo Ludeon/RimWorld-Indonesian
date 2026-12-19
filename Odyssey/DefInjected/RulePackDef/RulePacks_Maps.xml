@@ -103,7 +103,7 @@
     <li>questInfo-&gt;[mapSymbol] besar digambar di dekat [mapFeature]. Itu diberi label '[mapText].'</li>
     <li>questInfo-&gt;Mawar kompas [Color] terukir di peta. Anehnya, utara dan selatan diberi label yang salah. Di tengah kompas terdapat tulisan: '[mapText].'</li>
     <li>questInfo-&gt;Pemilik peta sebelumnya jelas sedang mencari sesuatu. Sebuah area dilingkari di sebelah tulisan: '[mapText].'</li>
-    <li>questInfo-&gt;Sambil memegang peta menghadap cahaya, Anda dapat melihat tulisan '[mapText].'</li>
+    <li>questInfo-&gt;Sambil memegang peta menghadap cahaya, kamu dapat melihat tulisan '[mapText].'</li>
     <li>questInfo-&gt;[noteLocation], [Color] [mapSymbol] diberi label '[mapText]!'</li>
     <li>questInfo-&gt;[noteLocation], [mapSymbol] diberi label '[mapText]?'</li>
     <li>questInfo-&gt;[noteLocation], beberapa catatan tercoreng. Satu-satunya hal yang terbaca adalah: 'dikonfirmasi - [mapText].'</li>
@@ -183,7 +183,7 @@
     <li>mapSymbol-&gt;[Animal]</li>
     <li>mapText(p=10)-&gt;[questMapText]</li>
     <li>mapText(p=2)-&gt;[subject]</li>
-    <li>mapText-&gt;bahaya ekstrim</li>
+    <li>mapText-&gt;bahaya ekstrem</li>
     <li>mapText-&gt;waspadalah terhadap [Enemy]</li>
     <li>mapText-&gt;kelaparan ada di depan</li>
     <li>mapText-&gt;tidak meninggalkan jejak</li>
@@ -395,7 +395,7 @@
     <li>CapSylE-&gt;Wa</li>
     <li>CapSylE-&gt;Dulu</li>
     <li>CapSylE-&gt;Akal</li>
-    <li>CapSylE-&gt;Anda</li>
+    <li>CapSylE-&gt;kamu</li>
   </MapUtility.rulePack.rulesStrings>
   <Namer_Map.rulePack.rulesStrings>
     <li>title(p=2)-&gt;[mapType] [mapNoun] dari [subject]</li>

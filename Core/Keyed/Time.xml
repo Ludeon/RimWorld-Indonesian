@@ -14,8 +14,8 @@
   <SeasonSummer>musim panas</SeasonSummer>
   <SeasonFall>musim gugur</SeasonFall>
   <SeasonWinter>musim dingin</SeasonWinter>
-  <SeasonPermanentSummer>musim panas permanen</SeasonPermanentSummer>
-  <SeasonPermanentWinter>musim dingin permanen</SeasonPermanentWinter>
+  <SeasonPermanentSummer>musim panas abadi</SeasonPermanentSummer>
+  <SeasonPermanentWinter>musim dingin abadi</SeasonPermanentWinter>
   <QuadrumAprimay>Aprimay</QuadrumAprimay>
   <QuadrumJugust>Jugust</QuadrumJugust>
   <QuadrumSeptober>Septober</QuadrumSeptober>
@@ -38,7 +38,7 @@
   <Period1Second>1 detik</Period1Second>
   <PeriodSeconds>{0} detik</PeriodSeconds>
   <Started>Dimulai</Started>
-  <Lasted>Bertahan</Lasted>
+  <Lasted>Berlangsung</Lasted>
   <OccurredTimeAgo>terjadi {0} yang lalu</OccurredTimeAgo>
   <TimeAgo>{0} yang lalu</TimeAgo>
 </LanguageData>

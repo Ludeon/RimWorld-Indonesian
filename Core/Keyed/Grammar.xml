@@ -1,26 +1,26 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <IndefiniteArticle>sebuah</IndefiniteArticle>
-  <DefiniteArticle>yang</DefiniteArticle>
+  <DefiniteArticle>itu</DefiniteArticle>
   <IndefiniteForm>sebuah {0}</IndefiniteForm>
-  <DefiniteForm>yang {0}</DefiniteForm>
-  <Proits>itu</Proits>
-  <Prohis>dia (laki-laki)</Prohis>
-  <Proher>dia (perempuan)</Proher>
-  <ProitsCap>Itu</ProitsCap>
-  <ProhisCap>Dia (laki-laki)</ProhisCap>
-  <ProherCap>Dia (perempuan)</ProherCap>
+  <DefiniteForm>{0} itu</DefiniteForm>
+  <Proits>miliknya</Proits>
+  <Prohis>miliknya</Prohis>
+  <Proher>miliknya</Proher>
+  <ProitsCap>Miliknya</ProitsCap>
+  <ProhisCap>Miliknya</ProhisCap>
+  <ProherCap>Miliknya</ProherCap>
   <ProitObj>itu</ProitObj>
-  <ProhimObj>dia (laki-laki)</ProhimObj>
-  <ProherObj>dia (perempuan)</ProherObj>
+  <ProhimObj>dia</ProhimObj>
+  <ProherObj>dia</ProherObj>
   <ProitObjCap>Itu</ProitObjCap>
-  <ProhimObjCap>Dia (laki-laki)</ProhimObjCap>
-  <ProherObjCap>Dia (perempuan)</ProherObjCap>
-  <Prohe>dia (laki-laki)</Prohe>
-  <Proshe>dia (perempuan)</Proshe>
+  <ProhimObjCap>Dia</ProhimObjCap>
+  <ProherObjCap>Dia</ProherObjCap>
+  <Prohe>dia</Prohe>
+  <Proshe>dia</Proshe>
   <Proit>itu</Proit>
-  <ProheCap>Dia (laki-laki)</ProheCap>
-  <ProsheCap>Dia (perempuan)</ProsheCap>
+  <ProheCap>Dia</ProheCap>
+  <ProsheCap>Dia</ProsheCap>
   <ProitCap>Itu</ProitCap>
   <ProHeNoun>laki-laki</ProHeNoun>
   <ProSheNoun>perempuan</ProSheNoun>

@@ -7,8 +7,8 @@
   <PriceTypeCheap>murah</PriceTypeCheap>
   <PriceTypeNormal>normal</PriceTypeNormal>
   <PriceTypeExpensive>mahal</PriceTypeExpensive>
-  <PriceTypeExorbitant>berlebihan</PriceTypeExorbitant>
-  <StoragePriorityUnstored>tidak disimpan</StoragePriorityUnstored>
+  <PriceTypeExorbitant>sangat mahal</PriceTypeExorbitant>
+  <StoragePriorityUnstored>tanpa penyimpanan</StoragePriorityUnstored>
   <StoragePriorityLow>rendah</StoragePriorityLow>
   <StoragePriorityNormal>normal</StoragePriorityNormal>
   <StoragePriorityPreferred>diutamakan</StoragePriorityPreferred>
@@ -21,74 +21,74 @@
   <FoodTypeFlags_AnimalProduct>produk hewan</FoodTypeFlags_AnimalProduct>
   <FoodTypeFlags_Plant>tanaman hidup</FoodTypeFlags_Plant>
   <FoodTypeFlags_Tree>pohon hidup</FoodTypeFlags_Tree>
-  <FoodTypeFlags_Meal>makanan</FoodTypeFlags_Meal>
+  <FoodTypeFlags_Meal>hidangan</FoodTypeFlags_Meal>
   <FoodTypeFlags_Processed>makanan olahan</FoodTypeFlags_Processed>
-  <FoodTypeFlags_Liquor>minuman keras</FoodTypeFlags_Liquor>
-  <FoodTypeFlags_Kibble>makanan hewan</FoodTypeFlags_Kibble>
-  <QualityCategory_Awful>buruk sekali</QualityCategory_Awful>
+  <FoodTypeFlags_Liquor>minuman beralkohol</FoodTypeFlags_Liquor>
+  <FoodTypeFlags_Kibble>pakan hewan</FoodTypeFlags_Kibble>
+  <QualityCategory_Awful>sangat buruk</QualityCategory_Awful>
   <QualityCategory_Poor>buruk</QualityCategory_Poor>
   <QualityCategory_Normal>normal</QualityCategory_Normal>
-  <QualityCategory_Good>baik</QualityCategory_Good>
-  <QualityCategory_Excellent>sangat baik</QualityCategory_Excellent>
+  <QualityCategory_Good>bagus</QualityCategory_Good>
+  <QualityCategory_Excellent>sangat bagus</QualityCategory_Excellent>
   <QualityCategory_Masterwork>karya agung</QualityCategory_Masterwork>
   <QualityCategory_Legendary>legendaris</QualityCategory_Legendary>
-  <QualityCategoryShort_Awful>burk</QualityCategoryShort_Awful>
-  <QualityCategoryShort_Poor>burk</QualityCategoryShort_Poor>
+  <QualityCategoryShort_Awful>sbrk</QualityCategoryShort_Awful>
+  <QualityCategoryShort_Poor>buruk</QualityCategoryShort_Poor>
   <QualityCategoryShort_Normal>norm</QualityCategoryShort_Normal>
-  <QualityCategoryShort_Good>baik</QualityCategoryShort_Good>
-  <QualityCategoryShort_Excellent>sbk</QualityCategoryShort_Excellent>
-  <QualityCategoryShort_Masterwork>kag</QualityCategoryShort_Masterwork>
+  <QualityCategoryShort_Good>bgus</QualityCategoryShort_Good>
+  <QualityCategoryShort_Excellent>ungg</QualityCategoryShort_Excellent>
+  <QualityCategoryShort_Masterwork>agung</QualityCategoryShort_Masterwork>
   <QualityCategoryShort_Legendary>leg</QualityCategoryShort_Legendary>
   <HungerLevel_Starving>Kelaparan</HungerLevel_Starving>
-  <HungerLevel_UrgentlyHungry>Kelaparan mendesak</HungerLevel_UrgentlyHungry>
-  <HungerLevel_Hungry>Kelaparan</HungerLevel_Hungry>
-  <HungerLevel_Fed>Terpenuhi</HungerLevel_Fed>
-  <HungerLevel_Exhausted>Keletihan</HungerLevel_Exhausted>
+  <HungerLevel_UrgentlyHungry>Sangat lapar</HungerLevel_UrgentlyHungry>
+  <HungerLevel_Hungry>Lapar</HungerLevel_Hungry>
+  <HungerLevel_Fed>Kenyang</HungerLevel_Fed>
+  <HungerLevel_Exhausted>Kelelahan</HungerLevel_Exhausted>
   <HungerLevel_VeryTired>Sangat lelah</HungerLevel_VeryTired>
   <HungerLevel_Tired>Lelah</HungerLevel_Tired>
-  <HungerLevel_Rested>Istirahat</HungerLevel_Rested>
+  <HungerLevel_Rested>Beristirahat</HungerLevel_Rested>
   <Hilliness_Flat>datar</Hilliness_Flat>
-  <Hilliness_SmallHills>bukit kecil</Hilliness_SmallHills>
-  <Hilliness_LargeHills>bukit besar</Hilliness_LargeHills>
-  <Hilliness_Mountainous>pegunungan</Hilliness_Mountainous>
+  <Hilliness_SmallHills>perbukitan kecil</Hilliness_SmallHills>
+  <Hilliness_LargeHills>perbukitan besar</Hilliness_LargeHills>
+  <Hilliness_Mountainous>bergunung-gunung</Hilliness_Mountainous>
   <Hilliness_Impassable>tidak dapat dilalui</Hilliness_Impassable>
   <WorkshopInteractStage_CreatingItem>Membuat</WorkshopInteractStage_CreatingItem>
   <WorkshopInteractStage_SubmittingItem>Mengirim</WorkshopInteractStage_SubmittingItem>
   <EItemUpdateStatus_k_EItemUpdateStatusInvalid>Tidak valid</EItemUpdateStatus_k_EItemUpdateStatusInvalid>
-  <EItemUpdateStatus_k_EItemUpdateStatusPreparingConfig>Mempersiapkan data konfigurasi</EItemUpdateStatus_k_EItemUpdateStatusPreparingConfig>
-  <EItemUpdateStatus_k_EItemUpdateStatusPreparingContent>Mempersiapkan file konten</EItemUpdateStatus_k_EItemUpdateStatusPreparingContent>
+  <EItemUpdateStatus_k_EItemUpdateStatusPreparingConfig>Menyiapkan data konfigurasi</EItemUpdateStatus_k_EItemUpdateStatusPreparingConfig>
+  <EItemUpdateStatus_k_EItemUpdateStatusPreparingContent>Menyiapkan berkas konten</EItemUpdateStatus_k_EItemUpdateStatusPreparingContent>
   <EItemUpdateStatus_k_EItemUpdateStatusUploadingContent>Mengunggah konten</EItemUpdateStatus_k_EItemUpdateStatusUploadingContent>
-  <EItemUpdateStatus_k_EItemUpdateStatusUploadingPreviewFile>Mengunggah file pratinjau</EItemUpdateStatus_k_EItemUpdateStatusUploadingPreviewFile>
-  <EItemUpdateStatus_k_EItemUpdateStatusCommittingChanges>Menyimpan perubahan</EItemUpdateStatus_k_EItemUpdateStatusCommittingChanges>
+  <EItemUpdateStatus_k_EItemUpdateStatusUploadingPreviewFile>Mengunggah gambar pratinjau</EItemUpdateStatus_k_EItemUpdateStatusUploadingPreviewFile>
+  <EItemUpdateStatus_k_EItemUpdateStatusCommittingChanges>Menerapkan perubahan</EItemUpdateStatus_k_EItemUpdateStatusCommittingChanges>
   <ContentSource_OfficialModsFolder>Konten resmi</ContentSource_OfficialModsFolder>
   <ContentSource_ModsFolder>Folder lokal</ContentSource_ModsFolder>
   <ContentSource_SteamWorkshop>Steam Workshop</ContentSource_SteamWorkshop>
-  <MedicalCareCategory_NoCare>Tidak ada perawatan medis</MedicalCareCategory_NoCare>
-  <MedicalCareCategory_NoMeds>Perawatan dokter, tetapi tidak ada obat</MedicalCareCategory_NoMeds>
-  <MedicalCareCategory_HerbalOrWorse>Obat herbal atau lebih buruk</MedicalCareCategory_HerbalOrWorse>
-  <MedicalCareCategory_NormalOrWorse>Obat teknologi industri atau lebih buruk</MedicalCareCategory_NormalOrWorse>
-  <MedicalCareCategory_Best>Obat berkualitas terbaik</MedicalCareCategory_Best>
-  <HostilityResponseMode_Ignore>Diamkan</HostilityResponseMode_Ignore>
+  <MedicalCareCategory_NoCare>tanpa perawatan medis</MedicalCareCategory_NoCare>
+  <MedicalCareCategory_NoMeds>perawatan dokter, tanpa obat</MedicalCareCategory_NoMeds>
+  <MedicalCareCategory_HerbalOrWorse>obat herbal atau lebih buruk</MedicalCareCategory_HerbalOrWorse>
+  <MedicalCareCategory_NormalOrWorse>obat teknologi industri atau lebih buruk</MedicalCareCategory_NormalOrWorse>
+  <MedicalCareCategory_Best>obat dengan kualitas terbaik</MedicalCareCategory_Best>
+  <HostilityResponseMode_Ignore>Abaikan</HostilityResponseMode_Ignore>
   <HostilityResponseMode_Attack>Serang</HostilityResponseMode_Attack>
-  <HostilityResponseMode_Flee>Melarikan diri</HostilityResponseMode_Flee>
-  <HediffGrowthMode_Growing>tumbuh</HediffGrowthMode_Growing>
+  <HostilityResponseMode_Flee>Lari</HostilityResponseMode_Flee>
+  <HediffGrowthMode_Growing>berkembang</HediffGrowthMode_Growing>
   <HediffGrowthMode_Stable>stabil</HediffGrowthMode_Stable>
-  <HediffGrowthMode_Remission>remisi</HediffGrowthMode_Remission>
+  <HediffGrowthMode_Remission>mereda</HediffGrowthMode_Remission>
   <TechLevel_Animal>hewan</TechLevel_Animal>
   <TechLevel_Neolithic>neolitik</TechLevel_Neolithic>
   <TechLevel_Medieval>abad pertengahan</TechLevel_Medieval>
   <TechLevel_Industrial>industri</TechLevel_Industrial>
-  <TechLevel_Spacer>spasi</TechLevel_Spacer>
+  <TechLevel_Spacer>antariksa</TechLevel_Spacer>
   <TechLevel_Ultra>ultra</TechLevel_Ultra>
   <TechLevel_Archotech>arkotek</TechLevel_Archotech>
-  <PlayerPawnsArriveMethod_Standing>Berdiri</PlayerPawnsArriveMethod_Standing>
-  <PlayerPawnsArriveMethod_DropPods>Pod jatuh</PlayerPawnsArriveMethod_DropPods>
+  <PlayerPawnsArriveMethod_Standing>Berjalan kaki</PlayerPawnsArriveMethod_Standing>
+  <PlayerPawnsArriveMethod_DropPods>Kapsul pendarat</PlayerPawnsArriveMethod_DropPods>
   <PawnGenerationContext_All>semua karakter</PawnGenerationContext_All>
   <PawnGenerationContext_PlayerStarter>karakter awal pemain</PawnGenerationContext_PlayerStarter>
-  <PawnGenerationContext_NonPlayer>karakter non-pemain</PawnGenerationContext_NonPlayer>
+  <PawnGenerationContext_NonPlayer>karakter nonpemain</PawnGenerationContext_NonPlayer>
   <ScreenShakeIntensity>Intensitas getaran layar</ScreenShakeIntensity>
   <ShowAnimalNames>Tampilkan nama hewan</ShowAnimalNames>
-  <AnimalNameDisplayMode_TameNamed>Jinak (hanya yang bernama)</AnimalNameDisplayMode_TameNamed>
+  <AnimalNameDisplayMode_TameNamed>Jinak (yang bernama saja)</AnimalNameDisplayMode_TameNamed>
   <AnimalNameDisplayMode_TameAll>Jinak (semua)</AnimalNameDisplayMode_TameAll>
   <DotHighlightDisplayMode>Sorotan karakter</DotHighlightDisplayMode>
   <DotHighlightDisplayMode_HighlightHostiles>Sorot musuh</DotHighlightDisplayMode_HighlightHostiles>
@@ -109,13 +109,13 @@
   <Fahrenheit>Fahrenheit</Fahrenheit>
   <Kelvin>Kelvin</Kelvin>
   <Direction8Way_North_Short>U</Direction8Way_North_Short>
-  <Direction8Way_NorthEast_Short>UT</Direction8Way_NorthEast_Short>
+  <Direction8Way_NorthEast_Short>TL</Direction8Way_NorthEast_Short>
   <Direction8Way_East_Short>T</Direction8Way_East_Short>
-  <Direction8Way_SouthEast_Short>ST</Direction8Way_SouthEast_Short>
+  <Direction8Way_SouthEast_Short>TG</Direction8Way_SouthEast_Short>
   <Direction8Way_South_Short>S</Direction8Way_South_Short>
-  <Direction8Way_SouthWest_Short>SB</Direction8Way_SouthWest_Short>
+  <Direction8Way_SouthWest_Short>BD</Direction8Way_SouthWest_Short>
   <Direction8Way_West_Short>B</Direction8Way_West_Short>
-  <Direction8Way_NorthWest_Short>UB</Direction8Way_NorthWest_Short>
+  <Direction8Way_NorthWest_Short>BL</Direction8Way_NorthWest_Short>
   <DietCategory_NeverEats>Tidak pernah makan</DietCategory_NeverEats>
   <DietCategory_Herbivorous>Herbivora</DietCategory_Herbivorous>
   <DietCategory_Dendrovorous>Dendrovora</DietCategory_Dendrovorous>
@@ -128,8 +128,8 @@
   <DietCategory_Ovivorous_Short>Ov</DietCategory_Ovivorous_Short>
   <DietCategory_Omnivorous_Short>O</DietCategory_Omnivorous_Short>
   <DietCategory_Carnivorous_Short>K</DietCategory_Carnivorous_Short>
-  <FoodPoisonCause_IncompetentCook>juru masak yang tidak kompeten</FoodPoisonCause_IncompetentCook>
-  <FoodPoisonCause_FilthyKitchen>area memasak yang kotor</FoodPoisonCause_FilthyKitchen>
+  <FoodPoisonCause_IncompetentCook>juru masak tidak cakap</FoodPoisonCause_IncompetentCook>
+  <FoodPoisonCause_FilthyKitchen>area memasak kotor</FoodPoisonCause_FilthyKitchen>
   <FoodPoisonCause_Rotten>makanan busuk</FoodPoisonCause_Rotten>
   <FoodPoisonCause_DangerousFoodType>jenis makanan berbahaya</FoodPoisonCause_DangerousFoodType>
   <PsychicDroneLevel_None>tidak ada</PsychicDroneLevel_None>

@@ -3,13 +3,13 @@
   <!-- EN: heavy bridge -->
   <HeavyBridge.label>jembatan berat</HeavyBridge.label>
   <!-- EN: A stronger version of the basic bridge which supports heavy structures on top. You can build a whole colony on water with this. -->
-  <HeavyBridge.description>Versi jembatan dasar yang lebih kuat yang menopang struktur berat di atasnya. Anda dapat membangun seluruh koloni di atas air dengan ini.</HeavyBridge.description>
+  <HeavyBridge.description>Versi jembatan dasar yang lebih kuat yang menopang struktur berat di atasnya. kamu dapat membangun seluruh koloni di atas air dengan ini.</HeavyBridge.description>
   <!-- EN: gravship substructure -->
   <Substructure.label>substruktur gravitasi</Substructure.label>
   <!-- EN: A lightweight truss structure with flooring on top that forms the deck of a gravship. Only things on top of this substructure can be lifted by the grav engine's levitation field. This floor must be constructed within range of a grav engine.\n\nGravship substructure can be removed using the 'remove foundation' designator. -->
   <Substructure.description>Struktur rangka ringan dengan lantai di atasnya yang membentuk dek kapal gravship. Hanya benda yang berada di atas substruktur ini yang dapat diangkat oleh medan levitasi mesin gravitasi. Lantai ini harus dibangun dalam jangkauan mesin grav. \n\nSubstruktur gravitasi dapat dihilangkan dengan menggunakan penanda 'lepaskan pondasi'.</Substructure.description>
   <AncientBridge.label>jembatan kuno</AncientBridge.label>
-  <AncientBridge.description>Sebuah jembatan kuno yang terbuat dari kayu. Anda dapat membangun struktur ringan di jembatan, tapi hati-hati - jembatan itu rapuh. Jika sebuah jembatan roboh, maka bangunan yang berada di atasnya pun ikut roboh.</AncientBridge.description>
+  <AncientBridge.description>Sebuah jembatan kuno yang terbuat dari kayu. Kamu dapat membangun struktur ringan di jembatan, tapi hati-hati - jembatan itu rapuh. Jika sebuah jembatan roboh, maka bangunan yang berada di atasnya pun ikut roboh.</AncientBridge.description>
   <AncientHeavyBridge.label>jembatan berat kuno</AncientHeavyBridge.label>
-  <AncientHeavyBridge.description>Sebuah jembatan kuno yang menopang struktur berat di atasnya. Anda dapat membangun seluruh koloni di atas air dengan ini.</AncientHeavyBridge.description>
+  <AncientHeavyBridge.description>Sebuah jembatan kuno yang menopang struktur berat di atasnya. Kamu dapat membangun seluruh koloni di atas air dengan ini.</AncientHeavyBridge.description>
 </LanguageData>

@@ -31,11 +31,11 @@
     <li>mapRemovedLetterText->The map was left behind before the crashed [asker_faction_pawnsPlural] could be collected. The [asker_faction_pawnsPlural] will now leave on foot.\n\n[failLetterEndingCommon]</li>
   -->
   <ShuttleCrash_Rescue.questContentRules.rulesStrings>
-    <li>failLetterEndingCommon-&gt;Anda telah gagal dalam misi '[resolvedQuestName]'.</li>
-    <li>successLetterEndingCommon-&gt;Anda telah berhasil menyelesaikan misi '[resolvedQuestName]'.</li>
+    <li>failLetterEndingCommon-&gt;kamu telah gagal dalam misi '[resolvedQuestName]'.</li>
+    <li>successLetterEndingCommon-&gt;kamu telah berhasil menyelesaikan misi '[resolvedQuestName]'.</li>
     <li>goodwillSomeCiviliansLost-&gt;Tidak semua [asker_faction_pawnSingular] [pawnLabel] dapat diselamatkan. [goodwillNegativelyAffected]</li>
     <li>goodwillAllCiviliansLost-&gt;Tak satu pun dari [asker_faction_pawnSingular] [pawnLabelPlural] dapat diselamatkan. [goodwillNegativelyAffected]</li>
-    <li>goodwillNegativelyAffected-&gt;Niat baik Anda dengan [asker_faction_name] telah terkena dampak negatif untuk setiap [pawnLabel] yang tersisa.</li>
+    <li>goodwillNegativelyAffected-&gt;Niat baik kamu dengan [asker_faction_name] telah terkena dampak negatif untuk setiap [pawnLabel] yang tersisa.</li>
     <li>commanderLandingDesc-&gt;[asker_nameDef], komandan yang meminta untuk mendaratkan pesawat ulang-alik [asker_possessive] di [map_definite]</li>
     <li>raidArrivedLetterLabel-&gt;Serangan: [enemyFaction_name]</li>
     <li>raidArrivedLetterText-&gt;[enemyFaction_pawnsPlural] dari [enemyFaction_name] telah tiba. Mereka akan menyerang [asker_faction_pawnsPlural] yang jatuh di [map_definite].\n\nPertahankan [asker_faction_pawnsPlural] hingga pesawat penyelamat mereka tiba di [rescueShuttleAfterRaidDelay_duration].</li>
@@ -84,7 +84,7 @@
   <ShuttleCrash_Rescue.questDescriptionRules.rulesStrings>
     <li>pawnLabelSingleOrPlural(civilians_count==1)-&gt;[pawnLabel]</li>
     <li>pawnLabelSingleOrPlural(civilians_count&gt;=2)-&gt;[pawnLabelPlural]</li>
-    <li>questDescription-&gt;Pesawat ulang-alik [asker_faction_name] mengalami kerusakan dan sedang mencari tempat untuk mendarat. Komandannya [asker_nameDef] ingin mendarat di [map_definite].\n\n[enemyFaction_pawnsPlural] dari [enemyFaction_name] akan menyerang lokasi pesawat ulang-alik yang jatuh dalam upaya untuk membunuh penumpangnya. Anda harus mempertahankannya.\n\nPesawat ulang-alik berisi [asker_nameDef][andOtherCivilians] dan [soldierCountKinds]. Komandan [andCivilians] harus diselamatkan, tetapi [soldiers0_kindPlural] boleh dikorbankan.\n\nSetelah [rescueDelay_duration], pesawat penyelamat akan datang untuk menjemput para korban. Anda harus memasukkan semuanya ke dalam [leaveDelay_duration].</li>
+    <li>questDescription-&gt;Pesawat ulang-alik [asker_faction_name] mengalami kerusakan dan sedang mencari tempat untuk mendarat. Komandannya [asker_nameDef] ingin mendarat di [map_definite].\n\n[enemyFaction_pawnsPlural] dari [enemyFaction_name] akan menyerang lokasi pesawat ulang-alik yang jatuh dalam upaya untuk membunuh penumpangnya. kamu harus mempertahankannya.\n\nPesawat ulang-alik berisi [asker_nameDef][andOtherCivilians] dan [soldierCountKinds]. Komandan [andCivilians] harus diselamatkan, tetapi [soldiers0_kindPlural] boleh dikorbankan.\n\nSetelah [rescueDelay_duration], pesawat penyelamat akan datang untuk menjemput para korban. kamu harus memasukkan semuanya ke dalam [leaveDelay_duration].</li>
     <li>andOtherCivilians(civilians_count==1)-&gt;</li>
     <li>andOtherCivilians(civilians_count==2)-&gt;, [pawnLabel] lainnya,</li>
     <li>andOtherCivilians(civilians_count&gt;=3)-&gt;, [civilianCountMinusOne] [pawnLabelSingleOrPlural] lainnya,</li>

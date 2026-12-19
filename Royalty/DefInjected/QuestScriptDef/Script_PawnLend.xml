@@ -18,12 +18,12 @@
     <li>pawnListHaveConjugation(colonistsToLendCount>1)->have</li>
   -->
   <PawnLend.questDescriptionRules.rulesStrings>
-    <li>questDescription(asker_factionLeader==True)-&gt;[asker_faction_leaderTitle] [asker_nameFull] dari [asker_faction_name] membutuhkan bantuan ekstra [dutyDescription].\n\n[asker_pronoun] meminta Anda untuk meminjamkan [asker_objective] [colonistCountToLend] untuk [lendForDays] hari.\n\n[willSendShuttle]</li>
+    <li>questDescription(asker_factionLeader==True)-&gt;[asker_faction_leaderTitle] [asker_nameFull] dari [asker_faction_name] membutuhkan bantuan ekstra [dutyDescription].\n\n[asker_pronoun] meminta kamu untuk meminjamkan [asker_objective] [colonistCountToLend] untuk [lendForDays] hari.\n\n[willSendShuttle]</li>
     <li>disease-&gt;flu</li>
     <li>disease-&gt;wabah</li>
     <li>disease-&gt;malaria</li>
     <li>disease-&gt;infeksi</li>
-    <li>questDescription(asker_royalInCurrentFaction==True)-&gt;[asker_royalTitleInCurrentFaction] [asker_nameFull] dari [asker_faction_name] membutuhkan orang untuk membantu [dutyRoyalDescription].\n\n[asker_pronoun] meminta Anda untuk meminjamkan [colonistCountToLend] untuk melayani [asker_objective] untuk [lendForDays] hari.\n\n[willSendShuttle]</li>
+    <li>questDescription(asker_royalInCurrentFaction==True)-&gt;[asker_royalTitleInCurrentFaction] [asker_nameFull] dari [asker_faction_name] membutuhkan orang untuk membantu [dutyRoyalDescription].\n\n[asker_pronoun] meminta kamu untuk meminjamkan [colonistCountToLend] untuk melayani [asker_objective] untuk [lendForDays] hari.\n\n[willSendShuttle]</li>
     <li>colonistCountToLend(colonistsToLendCount==1)-&gt;1 kolonis[minAgeOrOlder]</li>
     <li>colonistCountToLend(colonistsToLendCount&gt;1)-&gt;[colonistsToLendCount] kolonis[minAgeOrOlder]</li>
     <li>willSendShuttle-&gt;[asker_pronoun] akan mengirimkan pesawat ulang-alik untuk mengambil [colonists].</li>
@@ -71,7 +71,7 @@
   <!-- EN: Shuttle arrived -->
   <PawnLend.LetterLabelShuttleArrived.slateRef>Pesawat ulang-alik tiba</PawnLend.LetterLabelShuttleArrived.slateRef>
   <!-- EN: The shuttle has arrived to collect [colonistsToLendCount] of your colonists. -->
-  <PawnLend.LetterTextShuttleArrived.slateRef>Pesawat ulang-alik telah tiba untuk mengumpulkan [colonistsToLendCount] kolonis Anda.</PawnLend.LetterTextShuttleArrived.slateRef>
+  <PawnLend.LetterTextShuttleArrived.slateRef>Pesawat ulang-alik telah tiba untuk mengumpulkan [colonistsToLendCount] kolonis kamu.</PawnLend.LetterTextShuttleArrived.slateRef>
   <!-- EN: Shuttle destroyed -->
   <PawnLend.LetterLabelShuttleDestroyed.slateRef>Pesawat ulang-alik hancur</PawnLend.LetterLabelShuttleDestroyed.slateRef>
   <!-- EN: The shuttle sent to collect colonists has been destroyed. -->

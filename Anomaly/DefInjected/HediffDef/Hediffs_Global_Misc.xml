@@ -135,11 +135,11 @@
   <!-- EN: death refusal -->
   <DeathRefusal.label>penolakan kematian</DeathRefusal.label>
   <!-- EN: This person is infused with a seed of nanoscale archotech machines that can recreate life. After they die, the archites will sustain their mind and, when they choose, rebuild their body. The flesh will rapidly reform, replacing missing organs and healing wounds. The process is not perfect and may cause scarring or other health complications. This can only be done a certain number of times. -->
-  <DeathRefusal.description>Orang ini diinfuskan benih mesin archotech berskala nano yang dapat menciptakan ulang kehidupan. Setelah ia mati, para archite akan menopang pikirannya dan, ketika mereka memilih, membangun kembali tubuhnya. Daging akan dengan cepat terbentuk kembali, mengganti organ yang hilang dan menyembuhkan luka. Prosesnya tidak sempurna dan dapat menyebabkan jaringan parut atau komplikasi kesehatan lainnya. Hal ini hanya dapat dilakukan sejumlah kali tertentu.</DeathRefusal.description>
+  <DeathRefusal.description>Orang ini diinfuskan benih mesin arkotek berskala nano yang dapat menciptakan ulang kehidupan. Setelah ia mati, para arkite akan menopang pikirannya dan, ketika mereka memilih, membangun kembali tubuhnya. Daging akan dengan cepat terbentuk kembali, mengganti organ yang hilang dan menyembuhkan luka. Prosesnya tidak sempurna dan dapat menyebabkan jaringan parut atau komplikasi kesehatan lainnya. Hal ini hanya dapat dilakukan sejumlah kali tertentu.</DeathRefusal.description>
   <!-- EN: death refusal -->
   <DeathRefusalCreepJoiner.label>penolakan kematian</DeathRefusalCreepJoiner.label>
   <!-- EN: This person is infused with a seed of nanoscale archotech machines that can recreate life. After they die, the archites will sustain their mind and, when they choose, rebuild their body. The flesh will rapidly reform, replacing missing organs and healing wounds. The process is not perfect and may cause scarring or other health complications. This can only be done a certain number of times. -->
-  <DeathRefusalCreepJoiner.description>Orang ini diinfuskan benih mesin archotech berskala nano yang dapat menciptakan ulang kehidupan. Setelah ia mati, para archite akan menopang pikirannya dan, ketika mereka memilih, membangun kembali tubuhnya. Daging akan dengan cepat terbentuk kembali, mengganti organ yang hilang dan menyembuhkan luka. Prosesnya tidak sempurna dan dapat menyebabkan jaringan parut atau komplikasi kesehatan lainnya. Hal ini hanya dapat dilakukan sejumlah kali tertentu.</DeathRefusalCreepJoiner.description>
+  <DeathRefusalCreepJoiner.description>Orang ini diinfuskan benih mesin arkotek berskala nano yang dapat menciptakan ulang kehidupan. Setelah ia mati, para arkite akan menopang pikirannya dan, ketika mereka memilih, membangun kembali tubuhnya. Daging akan dengan cepat terbentuk kembali, mengganti organ yang hilang dan menyembuhkan luka. Prosesnya tidak sempurna dan dapat menyebabkan jaringan parut atau komplikasi kesehatan lainnya. Hal ini hanya dapat dilakukan sejumlah kali tertentu.</DeathRefusalCreepJoiner.description>
   <!-- EN: death refusal sickness -->
   <DeathRefusalSickness.label>penyakit penolakan kematian</DeathRefusalSickness.label>
   <!-- EN: After-effects of death refusal. This person has returned from the dead. -->
@@ -175,7 +175,7 @@
   <!-- EN: extreme -->
   <FrenzyField.stages.extreme.label>ekstrem</FrenzyField.stages.extreme.label>
   <!-- EN: dark psychic invisibility -->
-  <HoraxianInvisibility.label>ketidakmindangan psikis gelap</HoraxianInvisibility.label>
+  <HoraxianInvisibility.label>ketakterlihatan psikis gelap</HoraxianInvisibility.label>
   <!-- EN: This creature is psychically twisting the perceptions of humans, animals, and machines in the vicinity in such a way as to seem invisible. The eye receives their image as normal but the mind cannot perceive it. -->
   <HoraxianInvisibility.description>Makhluk ini secara psikis memutarbalikkan persepsi manusia, hewan, dan mesin di sekitarnya sehingga tampak tidak terlihat. Mata menerima gambarnya secara normal tetapi pikiran tidak dapat mempersepsikannya.</HoraxianInvisibility.description>
   <!-- EN: inhumanization -->
@@ -205,9 +205,9 @@
   <!-- EN: metalhorror implantation -->
   <MetalhorrorImplant.label>implantasi metalhorror</MetalhorrorImplant.label>
   <!-- EN: A gestating creature of metallic horror. Starting from a tiny archometallic seed, it will quickly take control of the nervous system, grow, and extend throughout the host's body until it is ready to reveal itself. Once discovered, you can use the surgical inspection operation to cause a metalhorror to emerge from its host. Be prepared for a fight. -->
-  <MetalhorrorImplant.description>Makhluk kengerian logam yang sedang berkembang. Dimulai dari benih arkhometalik kecil, ia akan dengan cepat mengambil alih sistem saraf, tumbuh, dan menyebar ke seluruh tubuh inang sampai siap menunjukkan dirinya. Setelah ditemukan, Anda dapat menggunakan operasi inspeksi bedah untuk menyebabkan metalhorror muncul dari inangnya. Bersiaplah untuk bertarung.</MetalhorrorImplant.description>
+  <MetalhorrorImplant.description>Makhluk kengerian logam yang sedang berkembang. Dimulai dari benih arkhometalik kecil, ia akan dengan cepat mengambil alih sistem saraf, tumbuh, dan menyebar ke seluruh tubuh inang sampai siap menunjukkan dirinya. Setelah ditemukan, kamu dapat menggunakan operasi inspeksi bedah untuk menyebabkan metalhorror muncul dari inangnya. Bersiaplah untuk bertarung.</MetalhorrorImplant.description>
   <!-- EN: Implanted before arrival at your colony -->
-  <MetalhorrorImplant.possiblePathways.0.explanation>Diimplantasikan sebelum tiba di koloni Anda</MetalhorrorImplant.possiblePathways.0.explanation>
+  <MetalhorrorImplant.possiblePathways.0.explanation>Diimplantasikan sebelum tiba di kolonimu</MetalhorrorImplant.possiblePathways.0.explanation>
   <!-- EN: Implanted through {SOURCEKIND_label} attack -->
   <MetalhorrorImplant.possiblePathways.1.explanation>Diimplantasikan melalui serangan {SOURCEKIND_label}</MetalhorrorImplant.possiblePathways.1.explanation>
   <!-- EN: Implanted by revenant during hypnosis -->
@@ -215,7 +215,7 @@
   <!-- EN: machine speed -->
   <MetalhorrorSpeedBoost.label>kecepatan mesin</MetalhorrorSpeedBoost.label>
   <!-- EN: Rapid movement driven by a surge of unnatural archotechnological strength. This burst of speed cannot last long. -->
-  <MetalhorrorSpeedBoost.description>Gerakan cepat yang didorong oleh lonjakan kekuatan arkhotechnologikal gaib. Semburan kecepatan ini tidak dapat bertahan lama.</MetalhorrorSpeedBoost.description>
+  <MetalhorrorSpeedBoost.description>Gerakan cepat yang didorong oleh lonjakan kekuatan arkoteknologis gaib. Semburan kecepatan ini tidak dapat bertahan lama.</MetalhorrorSpeedBoost.description>
   <!-- EN: mind-numb serum -->
   <MindNumbSerum.label>serum mati rasa</MindNumbSerum.label>
   <!-- EN: This person's neural patterns are being moderated by an exotic serum. They're unaffected by the highs and lows of human emotion. They will never have a mental break but they will also never feel inspired. -->
@@ -239,9 +239,9 @@
   <!-- EN: psychic trance -->
   <PsychicTrance.label>trans psikis</PsychicTrance.label>
   <!-- EN: This person's mind is linked with an ambient psychic field from a distant archotech. They have been placed in a trance-like state. The unnatural influence sustains them - they have almost no need for food or rest. -->
-  <PsychicTrance.description>Pikiran orang ini terhubung dengan medan psikis ambien dari archotech yang jauh. Ia telah ditempatkan dalam keadaan seperti trans. Pengaruh gaib itu menopangnya - ia hampir tidak membutuhkan makanan atau istirahat.</PsychicTrance.description>
+  <PsychicTrance.description>Pikiran orang ini terhubung dengan medan psikis ambien dari arkotek yang jauh. Ia telah ditempatkan dalam keadaan seperti trans. Pengaruh gaib itu menopangnya - ia hampir tidak membutuhkan makanan atau istirahat.</PsychicTrance.description>
   <!-- EN: psychophage -->
-  <Psychophage.label>psychophage</Psychophage.label>
+  <Psychophage.label>psikofag</Psychophage.label>
   <!-- EN: This person has devoured the psychic presence of another, making them more psychically sensitive for a period of time. -->
   <Psychophage.description>Orang ini telah melahap kehadiran psikis orang lain, membuatnya lebih sensitif secara psikis untuk sementara waktu.</Psychophage.description>
   <!-- EN: rage speed -->
@@ -251,7 +251,7 @@
   <!-- EN: regeneration -->
   <Regeneration.label>regenerasi</Regeneration.label>
   <!-- EN: This creature is experiencing an impossibly fast rate of regeneration supported by a distant archotechnological engine. They will heal nearly any wound in a short time. -->
-  <Regeneration.description>Makhluk ini mengalami laju regenerasi yang mustahil cepat didukung oleh mesin arkhotechnologikal yang jauh. Ia akan menyembuhkan hampir semua luka dalam waktu singkat.</Regeneration.description>
+  <Regeneration.description>Makhluk ini mengalami laju regenerasi yang mustahil cepat didukung oleh mesin arkoteknologis yang jauh. Ia akan menyembuhkan hampir semua luka dalam waktu singkat.</Regeneration.description>
   <!-- EN: unnatural -->
   <Regeneration.stages.unnatural.label>gaib</Regeneration.stages.unnatural.label>
   <!-- EN: impossible -->

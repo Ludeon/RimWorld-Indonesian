@@ -12,7 +12,7 @@
   -->
   <Beggars.questContentRules.rulesStrings>
     <li>letterLabelBeggarsBetrayed-&gt;[groupLabelSingleOrPlural] disakiti</li>
-    <li>letterTextBeggarsBetrayed-&gt;[groupLabelSingleOrPlural] yang [wasWere] mencari amal Anda [hasHave] disakiti. Kolonis berkeyakinan amal akan tidak senang.</li>
+    <li>letterTextBeggarsBetrayed-&gt;[groupLabelSingleOrPlural] yang [wasWere] mencari amalmu [hasHave] disakiti. Kolonis berkeyakinan amal akan tidak senang.</li>
     <li>hasHave(beggarCount==1)-&gt;telah</li>
     <li>hasHave(beggarCount&gt;=2)-&gt;telah</li>
     <li>wasWere(beggarCount==1)-&gt;sedang</li>
@@ -67,7 +67,7 @@
     <li>beggingForInfo-&gt;untuk x[requestedThingCount] [requestedThing_label]</li>
     <li>traverObjective(beggarCount==1)-&gt;[beggars0_objective]</li>
     <li>traverObjective(beggarCount&gt;=2)-&gt;mereka</li>
-    <li>questDescription-&gt;[approachInfo]. [requestInfo]. [claimInfo].\n\n[interactionInfo].\n\n[moveOnInfo].\n\n[travelerInfo] bukan bagian fac mana pun. Bila Anda mau, Anda dapat memilih membunuh, menangkap, menjual, atau memanen [traverObjective], tanpa konsekuensi diplomatik.</li>
+    <li>questDescription-&gt;[approachInfo]. [requestInfo]. [claimInfo].\n\n[interactionInfo].\n\n[moveOnInfo].\n\n[travelerInfo] bukan bagian fac mana pun. Bila kamu mau, kamu dapat memilih membunuh, menangkap, menjual, atau memanen [traverObjective], tanpa konsekuensi diplomatik.</li>
     <li>approachInfo(beggarCount==1)-&gt;Seorang [groupLabelSingle] miskin bernama [beggars0_nameDef] mendekat mencari bantuan</li>
     <li>approachInfo(beggarCount&gt;=2)-&gt;Sekelompok [groupLabelPlural] miskin mendekat mencari bantuan</li>
     <li>approachInfo(beggarCount&gt;=2,childCount==1,priority=1)-&gt;Sekelompok [groupLabelPlural] miskin termasuk seorang anak mendekat mencari bantuan</li>
@@ -89,8 +89,8 @@
     <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==Penoxycyline)-&gt;Mereka menginginkan [requestedThing_label] agar dapat bepergian dengan aman selagi mencari tempat baru untuk disebut rumah</li>
     <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==Beer)-&gt;Mereka menginginkan [requestedThing_label] untuk membantu menenggelamkan kesedihan mereka setelah kehilangan rumah dalam serangan mengerikan</li>
     <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==Beer,allChildren==true,priority=1)-&gt;Mereka berharap menggunakan [requestedThing_label] untuk membebaskan teman mereka dari pedagang budak dengan membuat pedagang itu mabuk sebelum melancarkan pelarian</li>
-    <li>interactionInfo(beggarCount==1)-&gt;Anda dapat memberikan item kepada [beggars0_nameDef] dengan memilih kolonis dan klik kanan pada [beggars0_objective]</li>
-    <li>interactionInfo(beggarCount&gt;=2)-&gt;Anda dapat memberikan item kepada [groupLabelPlural] dengan memilih kolonis dan klik kanan pada [beggars0_nameDef]</li>
+    <li>interactionInfo(beggarCount==1)-&gt;Kamu dapat memberikan item kepada [beggars0_nameDef] dengan memilih kolonis dan klik kanan pada [beggars0_objective]</li>
+    <li>interactionInfo(beggarCount&gt;=2)-&gt;Kamu dapat memberikan item kepada [groupLabelPlural] dengan memilih kolonis dan klik kanan pada [beggars0_nameDef]</li>
     <li>moveOnInfo(beggarCount==1)-&gt;[beggars0_nameDef] akan pergi setelah [visitDurationTicks_duration]</li>
     <li>moveOnInfo(beggarCount&gt;=2)-&gt;[groupLabelPlural] akan pergi setelah [visitDurationTicks_duration]</li>
   </Beggars.questDescriptionRules.rulesStrings>

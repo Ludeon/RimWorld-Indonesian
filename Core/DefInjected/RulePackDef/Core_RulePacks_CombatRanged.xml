@@ -5,21 +5,21 @@
     <li>projectile-&gt;[WEAPON_projectile_label]</li>
   </Combat_RangedBase.rulePack.rulesStrings>
   <Combat_RangedFire.rulePack.rulesStrings>
-    <li>r_logentry-&gt;[INITIATOR_definite] [shot_a] [WEAPON_projectile_label] [burst] at [RECIPIENT_definite].</li>
+    <li>r_logentry-&gt;[INITIATOR_definite] [shotat] [RECIPIENT_definite] dengan [INITIATOR_possessive] [WEAPON_label].</li>
     <li>r_logentry-&gt;[INITIATOR_definite] [shot] [INITIATOR_possessive] [WEAPON_label] dan [RECIPIENT_definite].</li>
     <li>r_logentry-&gt;[INITIATOR_definite] [shotat] [RECIPIENT_definite].</li>
     <li>r_logentry-&gt;[INITIATOR_definite] [shot_a] [projectile] [burst] dan [RECIPIENT_definite].</li>
-    <li>r_logentry(RECIPIENT_missing==True)-&gt;[INITIATOR_definite] [shot_a] [WEAPON_projectile_label].</li>
+    <li>r_logentry(RECIPIENT_missing==True)-&gt;[INITIATOR_definite] [shot_a] [projectile].</li>
     <li>r_logentry(RECIPIENT_missing==True)-&gt;[INITIATOR_definite] [shot] [INITIATOR_possessive] [WEAPON_label].</li>
     <li>shot_a(p=2)-&gt;[verb_shot] a</li>
-    <li>shot_a-&gt;[adverb_shot] [verb_shot] a</li>
+    <li>shot_a-&gt;[skillAdv] [verb_shot] a</li>
     <li>shot(p=2)-&gt;[verb_shot]</li>
-    <li>shot-&gt;[adverb_shot] [verb_shot]</li>
-    <li>shotat-&gt;[adverb_shot] shot [aburst] at</li>
-    <li>shotat-&gt;fired [aburst] [adverb_shot] at</li>
+    <li>shot-&gt;[skillAdv] [verb_shot]</li>
+    <li>shotat-&gt;menembak [aburst] ke</li>
+    <li>shotat-&gt;[skillAdv] menembak [aburst] ke arah</li>
     <li>shotat(p=0.5)-&gt;mencoba menembak [aburst]</li>
     <li>shotat(p=0.3)-&gt;mengambil gambar</li>
-    <li>shotat(p=0.2)-&gt;took a [adjective_shot] shot at</li>
+    <li>shotat(p=0.2)-&gt;[skillAdv] menembak</li>
     <li>shotat-&gt;menembakkan [aburst] ke</li>
     <li>shotat-&gt;menembakkan [aburst] [skillAdv] ke</li>
     <li>shotat(p=0.5)-&gt;mengarahkan dan menembakkan [aburst] ke</li>
@@ -29,15 +29,15 @@
     <li>aburst(BURST==True,p=3)-&gt;sebuah ledakan</li>
     <li>burst-&gt;</li>
     <li>burst(BURST==True,p=3)-&gt;meletus</li>
-    <li>verb_shot-&gt;discharged</li>
+    <li>verb_shot-&gt;tembakan</li>
     <li>verb_shot-&gt;dipecat</li>
     <li>verb_shot(p=0.2)-&gt;habis</li>
   </Combat_RangedFire.rulePack.rulesStrings>
   <Combat_RangedFire_Thrown.rulePack.rulesStrings>
-    <li>r_logentry-&gt;[INITIATOR_definite] [threw] [INITIATOR_possessive] [WEAPON_projectile_label] at [RECIPIENT_definite].</li>
-    <li>r_logentry-&gt;[INITIATOR_definite] [threw_a] [WEAPON_projectile_label] at [RECIPIENT_definite].</li>
-    <li>r_logentry(RECIPIENT_missing==True)-&gt;[INITIATOR_definite] [threw] [INITIATOR_possessive] [WEAPON_projectile_label].</li>
-    <li>r_logentry(RECIPIENT_missing==True)-&gt;[INITIATOR_definite] [threw_a] [WEAPON_projectile_label].</li>
+    <li>r_logentry-&gt;[INITIATOR_definite] [threw] [INITIATOR_possessive] [projectile] dan [RECIPIENT_definite].</li>
+    <li>r_logentry-&gt;[INITIATOR_definite] [threw_a] [projectile] dan [RECIPIENT_definite].</li>
+    <li>r_logentry(RECIPIENT_missing==True)-&gt;[INITIATOR_definite] [threw] [INITIATOR_possessive] [projectile].</li>
+    <li>r_logentry(RECIPIENT_missing==True)-&gt;[INITIATOR_definite] [threw_a] [projectile].</li>
     <li>threw_a-&gt;[adverb_threw] [verb_threw] a</li>
     <li>threw_a(p=2)-&gt;[verb_threw] a</li>
     <li>threw(p=2)-&gt;[verb_threw]</li>
@@ -59,23 +59,23 @@
     <li>adjective_threw(INITIATOR_flesh!=Mechanoid)-&gt;waspada</li>
   </Combat_RangedFire_Thrown.rulePack.rulesStrings>
   <Combat_RangedDamage.rulePack.rulesStrings>
-    <li>r_logentry-&gt;[INITIATOR_definite]'s [WEAPON_projectile_label] [destroyed_past] [RECIPIENT_definite]'s [destroyed_targets].</li>
-    <li>r_logentry-&gt;[INITIATOR_definite]'s [WEAPON_projectile_label] [destroyed_past] [RECIPIENT_definite]'s [destroyed_targets] [to] [destroyed_suffix].</li>
-    <li>r_logentry(p=2)-&gt;[INITIATOR_definite]'s [WEAPON_projectile_label] [missed] [ORIGINALTARGET_definite] and [destroyed_past] [RECIPIENT_definite]'s [destroyed_targets].</li>
-    <li>r_logentry(p=2)-&gt;[INITIATOR_definite]'s [WEAPON_projectile_label] [missed] [ORIGINALTARGET_definite], [destroyed_present] [RECIPIENT_definite]'s [destroyed_targets].</li>
-    <li>r_logentry-&gt;[INITIATOR_definite]'s [WEAPON_projectile_label] [destroyed_past] [RECIPIENT_definite]'s [destroyed_targets] [expertly].</li>
-    <li>r_logentry-&gt;[RECIPIENT_definite]'s [destroyed_targets] was [destroyed_past] by [INITIATOR_definite]'s [WEAPON_projectile_label].</li>
-    <li>r_logentry(recipient_part_destroyed_count==0)-&gt;[INITIATOR_definite]'s [WEAPON_projectile_label] [damaged_past] [RECIPIENT_definite]'s [damaged_targets].</li>
-    <li>r_logentry(recipient_part_destroyed_count==0,p=2)-&gt;[INITIATOR_definite]'s [WEAPON_projectile_label] [missed] [ORIGINALTARGET_definite] and [damaged_past] [RECIPIENT_definite]'s [damaged_targets].</li>
-    <li>r_logentry(recipient_part_destroyed_count==0,p=2)-&gt;[INITIATOR_definite]'s [WEAPON_projectile_label] [missed] [ORIGINALTARGET_definite], [damaged_present] [RECIPIENT_definite]'s [damaged_targets].</li>
-    <li>r_logentry(recipient_part_destroyed_count==0)-&gt;[INITIATOR_definite]'s [WEAPON_projectile_label] [damaged_past] [RECIPIENT_definite]'s [damaged_targets] [expertly].</li>
-    <li>r_logentry(p=3)-&gt;[INITIATOR_definite]'s [WEAPON_projectile_label] [destroyed_past] [RECIPIENT_definite]'s [destroyed_targets] and [damaged_past] [RECIPIENT_possessive] [damaged_targets].</li>
-    <li>r_logentry(p=6)-&gt;[INITIATOR_definite]'s [WEAPON_projectile_label] [missed] [ORIGINALTARGET_definite], [destroyed_present] [RECIPIENT_definite]'s [destroyed_targets] and [damaged_present] [RECIPIENT_possessive] [damaged_targets].</li>
-    <li>r_logentry(p=0.2)-&gt;[INITIATOR_definite] hit [RECIPIENT_definite] with a [WEAPON_projectile_label].</li>
-    <li>r_logentry(p=0.2)-&gt;[INITIATOR_definite]'s [WEAPON_projectile_label] hit [RECIPIENT_definite].</li>
-    <li>r_logentry(p=0.4)-&gt;[INITIATOR_definite] [missed] [ORIGINALTARGET_definite] and hit [RECIPIENT_definite] with a [WEAPON_projectile_label].</li>
-    <li>r_logentry(p=0.4)-&gt;[INITIATOR_definite]'s [WEAPON_projectile_label] [missed] [ORIGINALTARGET_definite] and hit [RECIPIENT_definite].</li>
-    <li>r_logentry(p=0.2)-&gt;[INITIATOR_definite] hit [RECIPIENT_definite] with a [WEAPON_projectile_label] intended for [ORIGINALTARGET_definite].</li>
+    <li>r_logentry-&gt;[INITIATOR_definite] [projectile] [destroyed_past] [RECIPIENT_definite] [destroyed_targets].</li>
+    <li>r_logentry-&gt;[INITIATOR_definite] [projectile] [destroyed_past] [RECIPIENT_definite] [destroyed_targets] [to] [destroyed_suffix].</li>
+    <li>r_logentry(p=2)-&gt;[INITIATOR_definite] [projectile] [missed] [ORIGINALTARGET_definite] dan [destroyed_past] [RECIPIENT_definite] [destroyed_targets].</li>
+    <li>r_logentry(p=2)-&gt;[INITIATOR_definite] [projectile] [missed] [ORIGINALTARGET_definite], [destroyed_present] [RECIPIENT_definite] [destroyed_targets].</li>
+    <li>r_logentry-&gt;[RECIPIENT_definite] dari [destroyed_targets] adalah [destroyed_past] oleh [INITIATOR_definite] dari [projectile].</li>
+    <li>r_logentry-&gt;[RECIPIENT_definite] dari [destroyed_targets] diubah menjadi [destroyed_past] menjadi [destroyed_suffix] oleh [INITIATOR_definite] dari [projectile].</li>
+    <li>r_logentry(recipient_part_destroyed_count==0)-&gt;[INITIATOR_definite] [projectile] [damaged_past] [RECIPIENT_definite] [damaged_targets].</li>
+    <li>r_logentry(recipient_part_destroyed_count==0,p=2)-&gt;[INITIATOR_definite] [projectile] [missed] [ORIGINALTARGET_definite] dan [damaged_past] [RECIPIENT_definite] [damaged_targets].</li>
+    <li>r_logentry(recipient_part_destroyed_count==0,p=2)-&gt;[INITIATOR_definite] [projectile] [missed] [ORIGINALTARGET_definite], [damaged_present] [RECIPIENT_definite] [damaged_targets].</li>
+    <li>r_logentry(recipient_part_destroyed_count==0)-&gt;[RECIPIENT_definite] dari [damaged_targets] adalah [damaged_past] oleh [INITIATOR_definite] dari [projectile].</li>
+    <li>r_logentry(p=3)-&gt;[INITIATOR_definite] [projectile] [destroyed_past] [RECIPIENT_definite] [destroyed_targets] dan [damaged_past] [RECIPIENT_possessive] [damaged_targets].</li>
+    <li>r_logentry(p=6)-&gt;[INITIATOR_definite] [projectile] [missed] [ORIGINALTARGET_definite], [destroyed_present] [RECIPIENT_definite] [destroyed_targets] dan [damaged_present] [RECIPIENT_possessive] [damaged_targets].</li>
+    <li>r_logentry(p=0.2)-&gt;[INITIATOR_definite] memukul [RECIPIENT_definite] dengan [projectile].</li>
+    <li>r_logentry(p=0.2)-&gt;[INITIATOR_definite] [projectile] mencapai [RECIPIENT_definite].</li>
+    <li>r_logentry(p=0.4)-&gt;[INITIATOR_definite] [missed] [ORIGINALTARGET_definite] dan tekan [RECIPIENT_definite] dengan [projectile].</li>
+    <li>r_logentry(p=0.4)-&gt;[INITIATOR_definite] [projectile] [missed] [ORIGINALTARGET_definite] dan tekan [RECIPIENT_definite].</li>
+    <li>r_logentry(p=0.2)-&gt;[INITIATOR_definite] menyerang [RECIPIENT_definite] dengan [projectile] yang ditujukan untuk [ORIGINALTARGET_definite].</li>
     <li>projectile(p=0.05)-&gt;tembakan</li>
     <li>destroyed_past-&gt;hancur</li>
     <li>destroyed_past-&gt;hancur</li>
@@ -116,14 +116,14 @@
     <li>missed-&gt;nyaris meleset</li>
   </Combat_RangedDamage.rulePack.rulesStrings>
   <Combat_RangedDeflect.rulePack.rulesStrings>
-    <li>r_logentry-&gt;[INITIATOR_definite]'s [WEAPON_projectile_label] [damaged_past] [RECIPIENT_definite][damaged_target] [deflected_result].</li>
-    <li>r_logentry(p=2)-&gt;[INITIATOR_definite]'s [WEAPON_projectile_label] [missed] [ORIGINALTARGET_definite] and [damaged_past] [RECIPIENT_definite][damaged_target_possessive_opt] [deflected_result].</li>
-    <li>r_logentry-&gt;[RECIPIENT_definite][damaged_target_possessive_opt] was [damaged_past] by [INITIATOR_definite]'s [WEAPON_projectile_label] [deflected_result].</li>
-    <li>r_logentry(p=0.2)-&gt;[INITIATOR_definite] hit [RECIPIENT_definite][damaged_target_possessive_opt] with a [WEAPON_projectile_label] [deflected_result].</li>
-    <li>r_logentry(p=0.2)-&gt;[INITIATOR_definite]'s [WEAPON_projectile_label] hit [RECIPIENT_definite][damaged_target_possessive_opt] [deflected_result].</li>
-    <li>r_logentry(p=0.4)-&gt;[INITIATOR_definite] [missed] [ORIGINALTARGET_definite] and hit [RECIPIENT_definite][damaged_target_possessive_opt] with a [WEAPON_projectile_label] [deflected_result].</li>
-    <li>r_logentry(p=0.4)-&gt;[INITIATOR_definite]'s [WEAPON_projectile_label] [missed] [ORIGINALTARGET_definite] and hit [RECIPIENT_definite][damaged_target_possessive_opt] [deflected_result].</li>
-    <li>r_logentry(p=0.2)-&gt;[INITIATOR_definite] hit [RECIPIENT_definite][damaged_target_possessive_opt] with a [WEAPON_projectile_label] intended for [ORIGINALTARGET_definite] [deflected_result].</li>
+    <li>r_logentry-&gt;[INITIATOR_definite] [projectile] [damaged_past] [RECIPIENT_definite][damaged_target] [deflected_result].</li>
+    <li>r_logentry(p=2)-&gt;[INITIATOR_definite] [projectile] [missed] [ORIGINALTARGET_definite] dan [damaged_past] [RECIPIENT_definite][damaged_target_possessive_opt] [deflected_result].</li>
+    <li>r_logentry-&gt;[RECIPIENT_definite][damaged_target_possessive_opt] adalah [damaged_past] oleh [INITIATOR_definite] [projectile] [deflected_result].</li>
+    <li>r_logentry(p=0.2)-&gt;[INITIATOR_definite] memukul [RECIPIENT_definite][damaged_target_possessive_opt] dengan [projectile] [deflected_result].</li>
+    <li>r_logentry(p=0.2)-&gt;[INITIATOR_definite] [projectile] mencapai [RECIPIENT_definite][damaged_target_possessive_opt] [deflected_result].</li>
+    <li>r_logentry(p=0.4)-&gt;[INITIATOR_definite] [missed] [ORIGINALTARGET_definite] dan tekan [RECIPIENT_definite][damaged_target_possessive_opt] dengan [projectile] [deflected_result].</li>
+    <li>r_logentry(p=0.4)-&gt;[INITIATOR_definite] [projectile] [missed] [ORIGINALTARGET_definite] dan tekan [RECIPIENT_definite][damaged_target_possessive_opt] [deflected_result].</li>
+    <li>r_logentry(p=0.2)-&gt;[INITIATOR_definite] mencapai [RECIPIENT_definite][damaged_target_possessive_opt] dengan [projectile] yang ditujukan untuk [ORIGINALTARGET_definite] [deflected_result].</li>
     <li>projectile(p=0.05)-&gt;tembakan</li>
     <li>damaged_target_possessive_opt-&gt;</li>
     <li>damaged_target_possessive_opt(recipient_part_damaged0_outside==True)-&gt;[recipient_part_damaged0_label]</li>
@@ -141,13 +141,13 @@
     <li>missed-&gt;nyaris meleset</li>
   </Combat_RangedDeflect.rulePack.rulesStrings>
   <Combat_RangedMiss.rulePack.rulesStrings>
-    <li>r_logentry-&gt;[INITIATOR_definite]'s [WEAPON_projectile_label] [missed].</li>
-    <li>r_logentry-&gt;[ORIGINALTARGET_definite] [avoidance], [INITIATOR_definite]'s [WEAPON_projectile_label] [missing].</li>
+    <li>r_logentry-&gt;[INITIATOR_definite] [projectile] [missed].</li>
+    <li>r_logentry-&gt;[INITIATOR_definite] melewatkan [ORIGINALTARGET_definite].</li>
     <li>r_logentry-&gt;[ORIGINALTARGET_definite] [avoidance], [INITIATOR_definite] [projectile] [missing].</li>
     <li>missed(p=4)-&gt;dirindukan</li>
     <li>missed(p=2)-&gt;terjawab dengan margin kecil</li>
     <li>missed(p=2)-&gt;meleset dengan margin yang lebar</li>
-    <li>missed-&gt;was blown offcourse</li>
+    <li>missed-&gt;melebar</li>
     <li>missed-&gt;terbang ke udara</li>
     <li>missed-&gt;terbang tinggi ke udara</li>
     <li>missed-&gt;menggali ke dalam tanah</li>
@@ -171,7 +171,7 @@
     <li>missing-&gt;lewat dalam jarak satu meter dari [ORIGINALTARGET_definite]</li>
     <li>missing-&gt;bertiup ke luar jalur</li>
     <li>avoidance(ORIGINALTARGET_mobile==True,p=2)-&gt;[moved] disisihkan pada [moment] terakhir</li>
-    <li>avoidance(ORIGINALTARGET_mobile==True,p=0.3)-&gt;ducked behind [COVER_definite]</li>
+    <li>avoidance(ORIGINALTARGET_mobile==True,p=0.3)-&gt;[ducked] di belakang [COVER_definite]</li>
     <li>moved-&gt;terharu</li>
     <li>moved-&gt;tersentak</li>
     <li>moved-&gt;tersentak</li>
@@ -185,22 +185,22 @@
     <li>ducked-&gt;bersembunyi</li>
   </Combat_RangedMiss.rulePack.rulesStrings>
   <Combat_ExplosionImpact.rulePack.rulesStrings>
-    <li>prefix-&gt;The [blast] [fromof] [INITIATOR_definite]'s [WEAPON_projectile_label]</li>
-    <li>prefix-&gt;The [blast] [fromof] [INITIATOR_definite]'s [WEAPON_projectile_label]</li>
-    <li>prefix-&gt;[INITIATOR_definite]'s [WEAPON_projectile_label] [blast]</li>
-    <li>prefix-&gt;[INITIATOR_definite]'s [WEAPON_projectile_label]</li>
+    <li>prefix-&gt;[blast] [fromof] [INITIATOR_definite] [projectile]</li>
+    <li>prefix-&gt;[blast] [fromof] [INITIATOR_definite] [WEAPON_label]</li>
+    <li>prefix-&gt;[blast] [fromof] [INITIATOR_definite] [projectile]</li>
+    <li>prefix-&gt;[blast] [fromof] [INITIATOR_definite] [WEAPON_label]</li>
     <li>prefix-&gt;[blast] [INITIATOR_definite]</li>
     <li>prefix-&gt;[INITIATOR_definite] [projectile] [blast]</li>
     <li>prefix-&gt;[INITIATOR_definite] [WEAPON_label] [blast]</li>
     <li>prefix-&gt;[projectile] [INITIATOR_definite]</li>
     <li>prefix-&gt;[WEAPON_label] [INITIATOR_definite]</li>
-    <li>r_logentry-&gt;[prefix] [destroyed_past] [RECIPIENT_definite]'s [destroyed_targets] [adverb_flavortext].</li>
-    <li>r_logentry-&gt;[prefix] [adverb_flavortext] [destroyed_past] [RECIPIENT_definite]'s [destroyed_targets].</li>
-    <li>r_logentry-&gt;[RECIPIENT_definite] was [damaged_past] [adverb_flavortext] by [INITIATOR_definite].</li>
+    <li>r_logentry-&gt;[prefix] [injured] [RECIPIENT_definite].</li>
+    <li>r_logentry-&gt;[prefix] [destroyed_past] [RECIPIENT_definite] [destroyed_targets].</li>
+    <li>r_logentry-&gt;[prefix] [destroyed_past] [RECIPIENT_definite] [destroyed_targets] [strikeAdv].</li>
     <li>r_logentry-&gt;[prefix] [strikeAdv] [destroyed_past] [RECIPIENT_definite] [destroyed_targets].</li>
     <li>r_logentry-&gt;[prefix] [destroyed_past] [RECIPIENT_definite] [destroyed_targets] dan [damaged_past] [RECIPIENT_possessive] [damaged_targets].</li>
-    <li>r_logentry(recipient_part_destroyed_count==0)-&gt;[prefix] [damaged_past] [RECIPIENT_definite]'s [damaged_targets] [adverb_flavortext].</li>
-    <li>r_logentry(recipient_part_destroyed_count==0)-&gt;[prefix] [adverb_flavortext] [damaged_past] [RECIPIENT_definite]'s [damaged_targets].</li>
+    <li>r_logentry(recipient_part_destroyed_count==0)-&gt;[prefix] [damaged_past] [RECIPIENT_definite] [damaged_targets].</li>
+    <li>r_logentry(recipient_part_destroyed_count==0)-&gt;[prefix] [damaged_past] [RECIPIENT_definite] [damaged_targets] [strikeAdv].</li>
     <li>r_logentry(recipient_part_destroyed_count==0)-&gt;[prefix] [strikeAdv] [damaged_past] [RECIPIENT_definite] [damaged_targets].</li>
     <li>r_logentry-&gt;[RECIPIENT_definite] tadinya [damaged_past] oleh [INITIATOR_definite].</li>
     <li>r_logentry-&gt;[RECIPIENT_definite] tadinya [damaged_past] [strikeAdv] oleh [INITIATOR_definite].</li>

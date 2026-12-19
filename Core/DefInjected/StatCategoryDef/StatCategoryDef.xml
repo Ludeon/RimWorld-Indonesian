@@ -14,12 +14,12 @@
   <CapacityEffects.label>efek</CapacityEffects.label>
   <Drug.label>Obat</Drug.label>
   <DrugAddiction.label>kecanduan obat</DrugAddiction.label>
-  <EquippedStatOffsets.label>Offset ketika dipakai</EquippedStatOffsets.label>
+  <EquippedStatOffsets.label>Offset saat dipasang</EquippedStatOffsets.label>
   <Genetics.label>Genetika</Genetics.label>
   <Implant.label>Implan</Implant.label>
   <Mechanoid.label>Mekanoid</Mechanoid.label>
   <Meditation.label>Meditasi</Meditation.label>
-  <PawnCombat.label>Bertarung</PawnCombat.label>
+  <PawnCombat.label>Tempur</PawnCombat.label>
   <PawnFood.label>Makanan</PawnFood.label>
   <PawnHealth.label>Kesehatan</PawnHealth.label>
   <PawnMisc.label>Lain-lain</PawnMisc.label>
@@ -28,10 +28,10 @@
   <PawnSocial.label>Sosial</PawnSocial.label>
   <PawnWork.label>Kerja</PawnWork.label>
   <Source.label>sumber konten</Source.label>
-  <StuffOfEquipmentStatFactors.label>Pengandaan ketika alat dibuat oleh ini</StuffOfEquipmentStatFactors.label>
-  <StuffStatFactors.label>Pengandaan ketika dibuat oleh ini</StuffStatFactors.label>
-  <StuffStatOffsets.label>Offset ketika dibuat oleh ini</StuffStatOffsets.label>
-  <Surgery.label>Dapat dipakai untuk membedah</Surgery.label>
+  <StuffOfEquipmentStatFactors.label>Pengali saat peralatan dibuat dari ini</StuffOfEquipmentStatFactors.label>
+  <StuffStatFactors.label>Pengali saat dibuat dari ini</StuffStatFactors.label>
+  <StuffStatOffsets.label>Offset saat dibuat dari ini</StuffStatOffsets.label>
+  <Surgery.label>Bedah</Surgery.label>
   <Terrain.label>medan</Terrain.label>
   <Weapon.label>Senjata</Weapon.label>
   <Weapon_Melee.label>Senjata (jarak dekat)</Weapon_Melee.label>

@@ -3,9 +3,9 @@
   <!-- EN: discover ancient complex -->
   <DiscoverAncientComplex.label>temuan kompleks kuno</DiscoverAncientComplex.label>
   <!-- EN: you will discover the location of an ancient complex nearby. -->
-  <DiscoverAncientComplex.effectDesc>Anda akan menemukan lokasi kompleks kuno di dekatnya.</DiscoverAncientComplex.effectDesc>
+  <DiscoverAncientComplex.effectDesc>kamu akan menemukan lokasi kompleks kuno di dekatnya.</DiscoverAncientComplex.effectDesc>
   <!-- EN: You've discovered the location of an ancient complex. -->
-  <DiscoverAncientComplex.letterInfoText>Anda telah menemukan lokasi kompleks kuno.</DiscoverAncientComplex.letterInfoText>
+  <DiscoverAncientComplex.letterInfoText>Kamu telah menemukan lokasi kompleks kuno.</DiscoverAncientComplex.letterInfoText>
   <!-- EN: farm animals wander in -->
   <FarmAnimalsWanderIn.label>hewan ternak masuk</FarmAnimalsWanderIn.label>
   <!-- EN: a group of farm animals will be attracted and join the colony. -->
@@ -27,13 +27,13 @@
   <!-- EN: nearby faction goodwill -->
   <NearbyFactionGoodwill.label>goodwill faksi terdekat</NearbyFactionGoodwill.label>
   <!-- EN: you will gain goodwill from the nearest faction base. -->
-  <NearbyFactionGoodwill.effectDesc>Anda akan memperoleh goodwill dari basis faksi terdekat.</NearbyFactionGoodwill.effectDesc>
+  <NearbyFactionGoodwill.effectDesc>kamu akan memperoleh goodwill dari basis faksi terdekat.</NearbyFactionGoodwill.effectDesc>
   <!-- EN: You gained {AMOUNT} goodwill with {FACTION_name}. -->
-  <NearbyFactionGoodwill.letterInfoText>Anda memperoleh {AMOUNT} goodwill dengan {FACTION_name}.</NearbyFactionGoodwill.letterInfoText>
+  <NearbyFactionGoodwill.letterInfoText>Kamu memperoleh {AMOUNT} goodwill dengan {FACTION_name}.</NearbyFactionGoodwill.letterInfoText>
   <!-- EN: random recruit -->
   <RandomRecruit.label>rekrutan acak</RandomRecruit.label>
   <!-- EN: 50% chance of random recruit of the same ideoligion joining your colony. -->
-  <RandomRecruit.effectDesc>Peluang 50% rekrutan acak ideologi sama bergabung ke koloni Anda.</RandomRecruit.effectDesc>
+  <RandomRecruit.effectDesc>Peluang 50% rekrutan acak ideologi sama bergabung ke kolonimu.</RandomRecruit.effectDesc>
   <!-- EN: A wanderer has arrived and wants to join your colony. -->
-  <RandomRecruit.letterInfoText>Pengelana telah tiba dan ingin bergabung ke koloni Anda.</RandomRecruit.letterInfoText>
+  <RandomRecruit.letterInfoText>Pengelana telah tiba dan ingin bergabung ke kolonimu.</RandomRecruit.letterInfoText>
 </LanguageData>

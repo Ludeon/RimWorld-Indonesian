@@ -67,9 +67,9 @@
   <!-- EN: capture -->
   <TakeEntityToHoldingPlatform.verb>tangkap</TakeEntityToHoldingPlatform.verb>
   <!-- EN: transfer entities -->
-  <TransferEntity.label>transfer entitas</TransferEntity.label>
+  <TransferEntity.label>pindahkan entitas</TransferEntity.label>
   <!-- EN: transferring -->
-  <TransferEntity.gerund>mentransfer</TransferEntity.gerund>
+  <TransferEntity.gerund>memindahkan</TransferEntity.gerund>
   <!-- EN: transfer -->
-  <TransferEntity.verb>transfer</TransferEntity.verb>
+  <TransferEntity.verb>pindahkan</TransferEntity.verb>
 </LanguageData>

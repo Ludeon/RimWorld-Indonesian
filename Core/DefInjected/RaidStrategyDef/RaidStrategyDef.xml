@@ -1,22 +1,22 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <EmergeFromWater.arrivalTextEnemy>Mereka langsung menyerang.</EmergeFromWater.arrivalTextEnemy>
-  <EmergeFromWater.arrivalTextFriendly>Mereka segera bergerak untuk membantu Anda.</EmergeFromWater.arrivalTextFriendly>
+  <EmergeFromWater.arrivalTextFriendly>Mereka segera bergerak untuk membantumu.</EmergeFromWater.arrivalTextFriendly>
   <ImmediateAttack.arrivalTextEnemy>Mereka langsung menyerang.</ImmediateAttack.arrivalTextEnemy>
-  <ImmediateAttack.arrivalTextFriendly>Mereka segera bergerak untuk membantu Anda.</ImmediateAttack.arrivalTextFriendly>
-  <ImmediateAttackBreaching.arrivalTextEnemy>Mereka langsung menyerang.\n\nPara penyerbu ini berniat menerobos tembok Anda. Mereka akan menentukan sendiri jalur masuk ke koloni Anda dan menghancurkan apa pun yang menghalangi.</ImmediateAttackBreaching.arrivalTextEnemy>
-  <ImmediateAttackBreaching.arrivalTextFriendly>Mereka bergerak masuk untuk segera membantu Anda.</ImmediateAttackBreaching.arrivalTextFriendly>
-  <ImmediateAttackBreachingSmart.arrivalTextEnemy>Mereka langsung menyerang.\n\nPara penyerbu ini berniat menerobos tembok Anda. Mereka akan menentukan sendiri jalur masuk ke koloni Anda dan menghancurkan apa pun yang menghalangi.\n\nAwas—taktik mereka tampaknya luar biasa cerdik. Mereka akan menghindari garis tembak turret-mu dan menyadari keberadaan beberapa perangkap Anda.</ImmediateAttackBreachingSmart.arrivalTextEnemy>
-  <ImmediateAttackBreachingSmart.arrivalTextFriendly>Mereka bergerak masuk untuk segera membantu Anda.</ImmediateAttackBreachingSmart.arrivalTextFriendly>
+  <ImmediateAttack.arrivalTextFriendly>Mereka segera bergerak untuk membantumu.</ImmediateAttack.arrivalTextFriendly>
+  <ImmediateAttackBreaching.arrivalTextEnemy>Mereka langsung menyerang.\n\nPara penyerbu ini berniat menerobos tembokmu. Mereka akan menentukan sendiri jalur masuk ke kolonimu dan menghancurkan apa pun yang menghalangi.</ImmediateAttackBreaching.arrivalTextEnemy>
+  <ImmediateAttackBreaching.arrivalTextFriendly>Mereka bergerak masuk untuk segera membantumu.</ImmediateAttackBreaching.arrivalTextFriendly>
+  <ImmediateAttackBreachingSmart.arrivalTextEnemy>Mereka langsung menyerang.\n\nPara penyerbu ini berniat menerobos tembokmu. Mereka akan menentukan sendiri jalur masuk ke kolonimu dan menghancurkan apa pun yang menghalangi.\n\nAwas—taktik mereka tampaknya luar biasa cerdik. Mereka akan menghindari garis tembak turret-mu dan menyadari keberadaan beberapa perangkapmu.</ImmediateAttackBreachingSmart.arrivalTextEnemy>
+  <ImmediateAttackBreachingSmart.arrivalTextFriendly>Mereka bergerak masuk untuk segera membantumu.</ImmediateAttackBreachingSmart.arrivalTextFriendly>
   <ImmediateAttackFriendly.arrivalTextEnemy>Mereka langsung menyerang.</ImmediateAttackFriendly.arrivalTextEnemy>
-  <ImmediateAttackFriendly.arrivalTextFriendly>Mereka segera bergerak untuk membantu Anda.</ImmediateAttackFriendly.arrivalTextFriendly>
-  <ImmediateAttackSappers.arrivalTextEnemy>Sepertinya mereka akan menggunakan penyadap untuk membuat terowongan melewati pertahanan Anda.</ImmediateAttackSappers.arrivalTextEnemy>
-  <ImmediateAttackSmart.arrivalTextEnemy>Mereka langsung menyerang.\n\nAwas—taktik mereka tampaknya luar biasa cerdik. Mereka akan menghindari bidang tembak turret-mu dan menyadari keberadaan beberapa perangkap Anda.</ImmediateAttackSmart.arrivalTextEnemy>
-  <ImmediateAttackSmart.arrivalTextFriendly>Mereka segera bergerak untuk membantu Anda.</ImmediateAttackSmart.arrivalTextFriendly>
-  <Siege.arrivalTextEnemy>Sepertinya mereka akan mengepung koloni dan menghujani Anda dengan mortir dari kejauhan. Anda bisa menunggu sampai mereka menyerah—atau menyerang mereka.</Siege.arrivalTextEnemy>
-  <Siege.arrivalTextFriendly>Sepertinya mereka akan menggunakan taktik pengepungan untuk membantu Anda.</Siege.arrivalTextFriendly>
+  <ImmediateAttackFriendly.arrivalTextFriendly>Mereka segera bergerak untuk membantumu.</ImmediateAttackFriendly.arrivalTextFriendly>
+  <ImmediateAttackSappers.arrivalTextEnemy>Sepertinya mereka akan menggunakan penyadap untuk membuat terowongan melewati pertahananmu.</ImmediateAttackSappers.arrivalTextEnemy>
+  <ImmediateAttackSmart.arrivalTextEnemy>Mereka langsung menyerang.\n\nAwas—taktik mereka tampaknya luar biasa cerdik. Mereka akan menghindari bidang tembak turret-mu dan menyadari keberadaan beberapa perangkapmu.</ImmediateAttackSmart.arrivalTextEnemy>
+  <ImmediateAttackSmart.arrivalTextFriendly>Mereka segera bergerak untuk membantumu.</ImmediateAttackSmart.arrivalTextFriendly>
+  <Siege.arrivalTextEnemy>Sepertinya mereka akan mengepung koloni dan menghujanimu dengan mortir dari kejauhan. Kamu bisa menunggu sampai mereka menyerah—atau menyerang mereka.</Siege.arrivalTextEnemy>
+  <Siege.arrivalTextFriendly>Sepertinya mereka akan menggunakan taktik pengepungan untuk membantumu.</Siege.arrivalTextFriendly>
   <StageThenAttack.arrivalTextEnemy>Mereka akan bersiap sejenak, lalu menyerang.\n\nSiapkan pertahanan atau serang mereka lebih dahulu.</StageThenAttack.arrivalTextEnemy>
-  <StageThenAttack.arrivalTextFriendly>Mereka akan bersiap sejenak sebelum bergerak untuk membantu Anda.</StageThenAttack.arrivalTextFriendly>
+  <StageThenAttack.arrivalTextFriendly>Mereka akan bersiap sejenak sebelum bergerak untuk membantumu.</StageThenAttack.arrivalTextFriendly>
   <ImmediateAttackBreaching.letterLabelEnemy>Serangan</ImmediateAttackBreaching.letterLabelEnemy>
   <ImmediateAttackBreaching.letterLabelFriendly>Persahabatan</ImmediateAttackBreaching.letterLabelFriendly>
   <ImmediateAttackBreachingSmart.letterLabelEnemy>Serangan</ImmediateAttackBreachingSmart.letterLabelEnemy>

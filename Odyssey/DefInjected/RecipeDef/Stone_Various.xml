@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <!-- EN: make vacstone blocks -->
-  <Make_StoneBlocksVacstone.label>membuat blok vacstone</Make_StoneBlocksVacstone.label>
+  <Make_StoneBlocksVacstone.label>membuat blok batu vakum</Make_StoneBlocksVacstone.label>
   <!-- EN: Cuts vacstone chunks into usable blocks. -->
-  <Make_StoneBlocksVacstone.description>Memotong bongkahan vacstone menjadi blok yang dapat digunakan.</Make_StoneBlocksVacstone.description>
+  <Make_StoneBlocksVacstone.description>Memotong bongkahan batu vakum menjadi blok yang dapat digunakan.</Make_StoneBlocksVacstone.description>
   <Make_StoneBlocksVacstone.jobString>memotong balok batu dari bongkahan</Make_StoneBlocksVacstone.jobString>
 </LanguageData>

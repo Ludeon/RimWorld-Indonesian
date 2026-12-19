@@ -6,7 +6,7 @@
   <Salvagers.description>Faksi pemulung orbital yang kejam yang menjelajahi ruang angkasa untuk mencari kapal terlantar dan puing-puing berharga. Penyelamat beroperasi sepenuhnya di luar angkasa.</Salvagers.description>
   <!-- EN: boss -->
   <Salvagers.leaderTitle>bos</Salvagers.leaderTitle>
-  <Salvagers.messageDefendersAttacking>{0} dari {1} menyerang {2} Anda.</Salvagers.messageDefendersAttacking>
+  <Salvagers.messageDefendersAttacking>{0} dari {1} menyerang {2} kamu.</Salvagers.messageDefendersAttacking>
   <!-- EN: pirate -->
   <Salvagers.pawnSingular>bajak laut</Salvagers.pawnSingular>
   <!-- EN: pirates -->
@@ -17,7 +17,7 @@
   <TradersGuild.description>Koalisi longgar para pedagang orbital. Bersama-sama mereka membentuk pasar orbital yang membeli dan menjual barang dari seluruh dunia. Pedagang orbital juga sesekali akan membeli barang dari kapal dagang antarplanet, sehingga memberi mereka akses ke teknologi langka. \n\nPedagang ini jarang ditemukan di planet itu sendiri, lebih memilih untuk hidup dalam platform orbital mereka yang aman.</TradersGuild.description>
   <!-- EN: magister of trade -->
   <TradersGuild.leaderTitle>magister perdagangan</TradersGuild.leaderTitle>
-  <TradersGuild.messageDefendersAttacking>{0} dari {1} menyerang {2} Anda.</TradersGuild.messageDefendersAttacking>
+  <TradersGuild.messageDefendersAttacking>{0} dari {1} menyerang {2} kamu.</TradersGuild.messageDefendersAttacking>
   <!-- EN: guild member -->
   <TradersGuild.pawnSingular>anggota serikat</TradersGuild.pawnSingular>
   <!-- EN: guild members -->

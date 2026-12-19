@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <MainPageCredit>Sebuah generator cerita oleh Tynan Sylvester</MainPageCredit>
+  <MainPageCredit>Generator cerita oleh Tynan Sylvester</MainPageCredit>
   <Credits_Design>Desain</Credits_Design>
-  <Credits_Developers>Pengembang</Credits_Developers>
+  <Credits_Developers>Teknik</Credits_Developers>
   <Credit_MusicAndSound>Audio</Credit_MusicAndSound>
   <Credit_GameArt>Seni</Credit_GameArt>
   <Credit_Testers>Penguji</Credit_Testers>
-  <Credits_AdditionalDevelopment>Pembangunan tambahan</Credits_AdditionalDevelopment>
-  <Credit_SpecialThanks>Ucapan terima kasih khusus</Credit_SpecialThanks>
+  <Credits_AdditionalDevelopment>Pengembangan tambahan</Credits_AdditionalDevelopment>
+  <Credit_SpecialThanks>Terima kasih khusus</Credit_SpecialThanks>
   <Credits_TitleTester>Penguji sukarela</Credits_TitleTester>
   <Credits_TitleMods>Mod</Credits_TitleMods>
   <Credits_TitleLanguage>Bahasa {0} ({1})</Credits_TitleLanguage>
@@ -30,9 +30,9 @@
   <Credits_ChineseTraditional>Bahasa Tionghoa Tradisional</Credits_ChineseTraditional>
   <AndOtherVolunteers>dan banyak relawan baik hati lainnya!</AndOtherVolunteers>
   <Credit_TestLead>Ketua pengujian</Credit_TestLead>
-  <Credits_TitleCommunity>Sukarelawan komunitas</Credits_TitleCommunity>
-  <Credit_ModDonation>Penyumbang mod</Credit_ModDonation>
-  <Credit_WritingDonation>Penyumbang tulisan</Credit_WritingDonation>
-  <ThanksForPlaying>Terima kasih telah bermain!</ThanksForPlaying>
+  <Credits_TitleCommunity>Donasi komunitas</Credits_TitleCommunity>
+  <Credit_ModDonation>Donatur mod</Credit_ModDonation>
+  <Credit_WritingDonation>Donatur penulisan</Credit_WritingDonation>
+  <ThanksForPlaying>Terima kasih sudah bermain!</ThanksForPlaying>
   <SkipCredits>Lewati kredit</SkipCredits>
 </LanguageData>

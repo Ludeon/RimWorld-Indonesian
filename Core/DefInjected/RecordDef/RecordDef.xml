@@ -2,7 +2,7 @@
 <LanguageData>
   <Kills.description>Jumlah makhluk yang telah kubunuh.</Kills.description>
   <Kills.label>pembunuhan</Kills.label>
-  <TimeAsColonistOrColonyAnimal.description>Total waktu yang dihabiskan dengan setia kepada komunitas Anda.</TimeAsColonistOrColonyAnimal.description>
+  <TimeAsColonistOrColonyAnimal.description>Total waktu yang dihabiskan dengan setia kepada komunitasmu.</TimeAsColonistOrColonyAnimal.description>
   <TimeAsColonistOrColonyAnimal.label>waktu sebagai kolonis</TimeAsColonistOrColonyAnimal.label>
   <AnimalsSlaughtered.label>hewan disembelih</AnimalsSlaughtered.label>
   <AnimalsSlaughtered.description>Jumlah hewan yang telah saya sembelih.</AnimalsSlaughtered.description>
@@ -78,8 +78,8 @@
   <ThingsInstalled.description>Jumlah benda yang telah saya pasang.</ThingsInstalled.description>
   <ThingsRepaired.label>benda diperbaiki</ThingsRepaired.label>
   <ThingsRepaired.description>Jumlah benda yang telah saya perbaiki.</ThingsRepaired.description>
-  <ThingsUninstalled.label>benda dicopot</ThingsUninstalled.label>
-  <ThingsUninstalled.description>Jumlah benda yang telah saya copot.</ThingsUninstalled.description>
+  <ThingsUninstalled.label>benda dilepas</ThingsUninstalled.label>
+  <ThingsUninstalled.description>Jumlah benda yang telah saya lepas.</ThingsUninstalled.description>
   <TimesInMentalState.label>kali dalam kondisi mental</TimesInMentalState.label>
   <TimesInMentalState.description>Berapa kali saya mengalami gangguan mental.</TimesInMentalState.description>
   <TimesOnFire.label>kali terbakar</TimesOnFire.label>
@@ -91,7 +91,7 @@
   <TimeAsPrisoner.label>waktu sebagai tahanan</TimeAsPrisoner.label>
   <TimeAsPrisoner.description>Total waktu yang dihabiskan sebagai tahanan.</TimeAsPrisoner.description>
   <TimeAsQuestLodger.label>waktu menjadi tamu</TimeAsQuestLodger.label>
-  <TimeAsQuestLodger.description>Total waktu menjadi tamu komunitas Anda melalui misi.</TimeAsQuestLodger.description>
+  <TimeAsQuestLodger.description>Total waktu menjadi tamu komunitas kamu melalui misi.</TimeAsQuestLodger.description>
   <TimeCleaning.label>waktu membersihkan</TimeCleaning.label>
   <TimeCleaning.description>Total waktu yang dihabiskan untuk membersihkan.</TimeCleaning.description>
   <TimeConstructing.label>waktu membangun</TimeConstructing.label>

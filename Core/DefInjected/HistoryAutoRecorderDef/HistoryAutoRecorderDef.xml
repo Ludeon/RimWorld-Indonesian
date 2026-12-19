@@ -1,25 +1,25 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <Wealth_Total.label>harta (total)</Wealth_Total.label>
+  <Wealth_Total.label>kekayaan (total)</Wealth_Total.label>
   <Wealth_Total.valueFormat>${0}</Wealth_Total.valueFormat>
-  <Wealth_Items.label>harta (barang)</Wealth_Items.label>
+  <Wealth_Items.label>kekayaan (barang)</Wealth_Items.label>
   <Wealth_Items.valueFormat>{0}</Wealth_Items.valueFormat>
-  <Wealth_Buildings.label>harta (bangunan)</Wealth_Buildings.label>
+  <Wealth_Buildings.label>kekayaan (bangunan)</Wealth_Buildings.label>
   <Wealth_Buildings.valueFormat>{0}</Wealth_Buildings.valueFormat>
-  <Wealth_Pawns.label>harta (hewan)</Wealth_Pawns.label>
+  <Wealth_Pawns.label>kekayaan (makhluk)</Wealth_Pawns.label>
   <Wealth_Pawns.valueFormat>{0}</Wealth_Pawns.valueFormat>
-  <FreeColonists.label>penduduk bebas</FreeColonists.label>
+  <FreeColonists.label>kolonis bebas</FreeColonists.label>
   <FreeColonists.valueFormat>{0}</FreeColonists.valueFormat>
-  <Prisoners.label>tawanan</Prisoners.label>
+  <Prisoners.label>tahanan</Prisoners.label>
   <Prisoners.valueFormat>{0}</Prisoners.valueFormat>
   <ColonistMood.label>suasana hati</ColonistMood.label>
   <ColonistMood.valueFormat>{0}%</ColonistMood.valueFormat>
-  <Adaptation.label>pemulihan</Adaptation.label>
+  <Adaptation.label>pulih</Adaptation.label>
   <Adaptation.valueFormat>{0} hari</Adaptation.valueFormat>
-  <ThreatPoints.label>point kesenangan /10</ThreatPoints.label>
+  <ThreatPoints.label>poin ancaman /10</ThreatPoints.label>
   <ThreatPoints.valueFormat>{0} poin</ThreatPoints.valueFormat>
-  <PopAdaptation.label>Pemulihan populasi</PopAdaptation.label>
+  <PopAdaptation.label>pulih populasi</PopAdaptation.label>
   <PopAdaptation.valueFormat>{0} hari</PopAdaptation.valueFormat>
-  <PopIntent.label>Intent populasi x10</PopIntent.label>
+  <PopIntent.label>niat populasi x10</PopIntent.label>
   <PopIntent.valueFormat>{0} hari</PopIntent.valueFormat>
 </LanguageData>

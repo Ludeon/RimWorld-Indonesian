@@ -1,31 +1,31 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <!-- EN: twisted archotech support -->
-  <TwistedArchotechSupport_Large.label>penyangga archotech bengkok</TwistedArchotechSupport_Large.label>
+  <TwistedArchotechSupport_Large.label>penyangga arkotek bengkok</TwistedArchotechSupport_Large.label>
   <!-- EN: A twisted archotech structure. Visible psychic power flows through it into a nearby void node. It is impervious to damage. -->
-  <TwistedArchotechSupport_Large.description>Struktur archotech yang bengkok. Kekuatan psikis yang terlihat mengalir melaluinya ke simpul kehampaan di dekatnya. Ia kebal terhadap kerusakan.</TwistedArchotechSupport_Large.description>
+  <TwistedArchotechSupport_Large.description>Struktur arkotek yang bengkok. Kekuatan psikis yang terlihat mengalir melaluinya ke simpul kehampaan di dekatnya. Ia kebal terhadap kerusakan.</TwistedArchotechSupport_Large.description>
   <!-- EN: twisted archotech support -->
-  <TwistedArchotechSupport_Small.label>penyangga archotech bengkok</TwistedArchotechSupport_Small.label>
+  <TwistedArchotechSupport_Small.label>penyangga arkotek bengkok</TwistedArchotechSupport_Small.label>
   <!-- EN: A twisted archotech structure. Visible psychic power flows through it into a nearby void node. It is impervious to damage. -->
-  <TwistedArchotechSupport_Small.description>Struktur archotech yang bengkok. Kekuatan psikis yang terlihat mengalir melaluinya ke simpul kehampaan di dekatnya. Ia kebal terhadap kerusakan.</TwistedArchotechSupport_Small.description>
+  <TwistedArchotechSupport_Small.description>Struktur arkotek yang bengkok. Kekuatan psikis yang terlihat mengalir melaluinya ke simpul kehampaan di dekatnya. Ia kebal terhadap kerusakan.</TwistedArchotechSupport_Small.description>
   <!-- EN: twisted archotech support -->
-  <TwistedArchotechSupport_Vertical.label>penyangga archotech bengkok</TwistedArchotechSupport_Vertical.label>
+  <TwistedArchotechSupport_Vertical.label>penyangga arkotek bengkok</TwistedArchotechSupport_Vertical.label>
   <!-- EN: A twisted archotech structure. Visible psychic power flows through it into a nearby void node. It is impervious to damage. -->
-  <TwistedArchotechSupport_Vertical.description>Struktur archotech yang bengkok. Kekuatan psikis yang terlihat mengalir melaluinya ke simpul kehampaan di dekatnya. Ia kebal terhadap kerusakan.</TwistedArchotechSupport_Vertical.description>
+  <TwistedArchotechSupport_Vertical.description>Struktur arkotek yang bengkok. Kekuatan psikis yang terlihat mengalir melaluinya ke simpul kehampaan di dekatnya. Ia kebal terhadap kerusakan.</TwistedArchotechSupport_Vertical.description>
   <!-- EN: void metal mass -->
-  <VoidmetalMassLarge.label>massa void metal</VoidmetalMassLarge.label>
+  <VoidmetalMassLarge.label>massa logam hampa</VoidmetalMassLarge.label>
   <!-- EN: A jagged, irregular mass of material. Knife-like shapes protrude chaotically at every angle, inhuman and threatening. The material is an oily metallic substance that feels wet to the touch but leaves no residue. It is impervious to damage. -->
   <VoidmetalMassLarge.description>Massa material bergerigi dan tidak teratur. Bentuk mirip pisau menonjol kacau di setiap sudut, tak manusiawi dan mengancam. Materialnya adalah zat metalik berminyak yang terasa basah saat disentuh tetapi tidak meninggalkan residu. Ia kebal terhadap kerusakan.</VoidmetalMassLarge.description>
   <!-- EN: void metal mass -->
-  <VoidmetalMassMedium.label>massa void metal</VoidmetalMassMedium.label>
+  <VoidmetalMassMedium.label>massa logam hampa</VoidmetalMassMedium.label>
   <!-- EN: A jagged, irregular mass of material. Knife-like shapes protrude chaotically at every angle, inhuman and threatening. The material is an oily metallic substance that feels wet to the touch but leaves no residue. It is impervious to damage. -->
   <VoidmetalMassMedium.description>Massa material bergerigi dan tidak teratur. Bentuk mirip pisau menonjol kacau di setiap sudut, tak manusiawi dan mengancam. Materialnya adalah zat metalik berminyak yang terasa basah saat disentuh tetapi tidak meninggalkan residu. Ia kebal terhadap kerusakan.</VoidmetalMassMedium.description>
   <!-- EN: void metal mass -->
-  <VoidmetalMassSmall.label>massa void metal</VoidmetalMassSmall.label>
+  <VoidmetalMassSmall.label>massa logam hampa</VoidmetalMassSmall.label>
   <!-- EN: A jagged, irregular mass of material. Knife-like shapes protrude chaotically at every angle, inhuman and threatening. The material is an oily metallic substance that feels wet to the touch but leaves no residue. It is impervious to damage. -->
   <VoidmetalMassSmall.description>Massa material bergerigi dan tidak teratur. Bentuk mirip pisau menonjol kacau di setiap sudut, tak manusiawi dan mengancam. Materialnya adalah zat metalik berminyak yang terasa basah saat disentuh tetapi tidak meninggalkan residu. Ia kebal terhadap kerusakan.</VoidmetalMassSmall.description>
   <!-- EN: void metal wall -->
-  <VoidmetalWall.label>dinding void metal</VoidmetalWall.label>
+  <VoidmetalWall.label>dinding logam hampa</VoidmetalWall.label>
   <!-- EN: A solid mass of dark metal. Its surface is covered in jagged crystalline spikes. The material feels wet and oily to the touch but leaves no residue. It is impervious to damage. -->
   <VoidmetalWall.description>Massa padat logam gelap. Permukaannya tertutup duri kristalin bergerigi. Material terasa basah dan berminyak saat disentuh tetapi tidak meninggalkan residu. Ia kebal terhadap kerusakan.</VoidmetalWall.description>
   <!-- EN: void monolith -->
@@ -49,7 +49,7 @@
   <!-- EN: Fallen monolith -->
   <VoidMonolith.comps.CompProximityLetter.letterLabel>Monolit jatuh</VoidMonolith.comps.CompProximityLetter.letterLabel>
   <!-- EN: {PAWN_nameDef} has noticed an ancient monolith partly buried nearby.\n\nIf you investigate it, you could learn more. -->
-  <VoidMonolith.comps.CompProximityLetter.letterText>{PAWN_nameDef} telah memperhatikan monolit kuno terkubur sebagian di dekatnya.\n\nJika Anda menyelidikinya, Anda bisa belajar lebih banyak.</VoidMonolith.comps.CompProximityLetter.letterText>
+  <VoidMonolith.comps.CompProximityLetter.letterText>{PAWN_nameDef} telah memperhatikan monolit kuno terkubur sebagian di dekatnya.\n\nJika kamu menyelidikinya, kamu bisa belajar lebih banyak.</VoidMonolith.comps.CompProximityLetter.letterText>
   <!-- EN: void monolith attachment -->
   <VoidMonolithAttachmentBottomLeft.label>lampiran monolit kehampaan</VoidMonolithAttachmentBottomLeft.label>
   <!-- EN: void monolith attachment -->
@@ -63,7 +63,7 @@
   <!-- EN: void node -->
   <VoidNode.label>simpul kehampaan</VoidNode.label>
   <!-- EN: A roiling sphere of twisted psychic energy. Powered by nearby archotech machinery, it is one part of a bridge from our world into the black void. -->
-  <VoidNode.description>Bola bergolak energi psikis bengkok. Ditenagai oleh mesin archotech di dekatnya, ia adalah satu bagian jembatan dari dunia kita ke kehampaan hitam.</VoidNode.description>
+  <VoidNode.description>Bola bergolak energi psikis bengkok. Ditenagai oleh mesin arkotek di dekatnya, ia adalah satu bagian jembatan dari dunia kita ke kehampaan hitam.</VoidNode.description>
   <!-- EN: Order a colonist to touch this. -->
   <VoidNode.comps.CompVoidNode.activateDescString>Perintahkan pemukim menyentuh ini.</VoidNode.comps.CompVoidNode.activateDescString>
   <!-- EN: Touch... -->
