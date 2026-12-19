@@ -1,88 +1,88 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <DamageEvent_Include.rulePack.rulesStrings>
-    <li>r_logentry-&gt;[damage_source] [RECIPIENT_nameDef], [destroyed_present] [RECIPIENT_possessive] [destroyed_targets].</li>
-    <li>r_logentry-&gt;[damage_source] [RECIPIENT_nameDef], [destroyed_present] [RECIPIENT_possessive] [destroyed_targets] dan [damaged_present] [RECIPIENT_possessive] [damaged_targets].</li>
-    <li>r_logentry(recipient_part_destroyed_count==0)-&gt;[damage_source] [RECIPIENT_nameDef], [damaged_present] [RECIPIENT_possessive] [damaged_targets].</li>
+    <li>r_logentry-&gt;[damage_source] [RECIPIENT_nameDef], [destroyed_present] [destroyed_targets] [RECIPIENT_possessive].</li>
+    <li>r_logentry-&gt;[damage_source] [RECIPIENT_nameDef], [destroyed_present] [destroyed_targets] [RECIPIENT_possessive] dan [damaged_present] [damaged_targets] [RECIPIENT_possessive].</li>
+    <li>r_logentry(recipient_part_destroyed_count==0)-&gt;[damage_source] [RECIPIENT_nameDef], [damaged_present] [damaged_targets] [RECIPIENT_possessive].</li>
     <li>r_logentry(p=0.1)-&gt;[damage_source] [RECIPIENT_nameDef].</li>
   </DamageEvent_Include.rulePack.rulesStrings>
   <DamageEvent_Ceiling.rulePack.rulesStrings>
-    <li>damage_source-&gt;[roof] [collapsed] menyala</li>
+    <li>damage_source-&gt;[roof] [collapsed] menimpa</li>
     <li>roof-&gt;atap</li>
-    <li>roof-&gt;atap</li>
+    <li>roof-&gt;atap bangunan</li>
     <li>roof-&gt;langit-langit</li>
     <li>collapsed-&gt;runtuh</li>
-    <li>collapsed-&gt;menjatuhkan</li>
-    <li>collapsed-&gt;menyerah</li>
-    <li>damaged_present-&gt;menghancurkan</li>
+    <li>collapsed-&gt;roboh</li>
+    <li>collapsed-&gt;ambruk</li>
+    <li>damaged_present-&gt;menghantam</li>
     <li>damaged_present-&gt;memukul</li>
-    <li>damaged_present-&gt;memar</li>
+    <li>damaged_present-&gt;mememarkan</li>
     <li>damaged_present-&gt;mengoyak</li>
-    <li>destroyed_present-&gt;nyaring</li>
-    <li>destroyed_present-&gt;penumpasan</li>
-    <li>destroyed_present-&gt;melenyapkan</li>
+    <li>destroyed_present-&gt;menghancurkan</li>
+    <li>destroyed_present-&gt;meremukkan</li>
     <li>destroyed_present-&gt;memusnahkan</li>
-    <li>destroyed_present-&gt;pemecahan</li>
+    <li>destroyed_present-&gt;melenyapkan</li>
+    <li>destroyed_present-&gt;mematahkan</li>
   </DamageEvent_Ceiling.rulePack.rulesStrings>
   <DamageEvent_Fire.rulePack.rulesStrings>
-    <li>damage_source-&gt;[fire] terbakar</li>
+    <li>damage_source-&gt;[fire] membakar</li>
     <li>fire(p=3)-&gt;api</li>
-    <li>fire(p=3)-&gt;api</li>
-    <li>fire(p=3)-&gt;api</li>
-    <li>fire-&gt;panas</li>
+    <li>fire(p=3)-&gt;kobaran api</li>
+    <li>fire(p=3)-&gt;api itu</li>
+    <li>fire-&gt;panas api</li>
     <li>fire-&gt;kebakaran besar</li>
-    <li>fire-&gt;sebuah neraka</li>
-    <li>damaged_present-&gt;terik</li>
-    <li>damaged_present-&gt;panas sekali</li>
+    <li>fire-&gt;kobaran api yang dahsyat</li>
+    <li>damaged_present-&gt;menghanguskan</li>
+    <li>damaged_present-&gt;memanggang</li>
+    <li>damaged_present-&gt;menyengat</li>
     <li>damaged_present-&gt;membakar</li>
-    <li>damaged_present-&gt;bernyanyi</li>
-    <li>destroyed_present-&gt;hangus</li>
+    <li>destroyed_present-&gt;menghanguskan</li>
     <li>destroyed_present-&gt;memanggang</li>
     <li>destroyed_present-&gt;memasak</li>
     <li>destroyed_present-&gt;mengkremasi</li>
   </DamageEvent_Fire.rulePack.rulesStrings>
   <DamageEvent_TrapSpike.rulePack.rulesStrings>
-    <li>damage_source-&gt;[spiketrap] ditusuk</li>
-    <li>damage_source-&gt;[spiketrap] menyerang</li>
-    <li>damage_source-&gt;[spiketrap] diluncurkan pada</li>
-    <li>spiketrap(p=3)-&gt;perangkap lonjakan</li>
+    <li>damage_source-&gt;[spiketrap] menusuk</li>
+    <li>damage_source-&gt;[spiketrap] menghantam</li>
+    <li>damage_source-&gt;[spiketrap] melesat ke arah</li>
     <li>spiketrap(p=3)-&gt;perangkap paku</li>
-    <li>spiketrap-&gt;sepatu berduri</li>
-    <li>spiketrap-&gt;jebakan yang tajam</li>
-    <li>spiketrap-&gt;jebakan runcing</li>
-    <li>damaged_present-&gt;berlubang</li>
-    <li>damaged_present-&gt;tombak</li>
-    <li>damaged_present-&gt;tembus</li>
-    <li>damaged_present-&gt;menusuk ke dalam</li>
-    <li>destroyed_present-&gt;terkoyak</li>
-    <li>destroyed_present-&gt;merobek-robek</li>
-    <li>destroyed_present-&gt;mengeluarkan isi perut</li>
-    <li>destroyed_present-&gt;meledak</li>
+    <li>spiketrap(p=3)-&gt;perangkap paku itu</li>
+    <li>spiketrap-&gt;paku</li>
+    <li>spiketrap-&gt;perangkap tajam</li>
+    <li>spiketrap-&gt;perangkap berduri</li>
+    <li>damaged_present-&gt;melubangi</li>
+    <li>damaged_present-&gt;menombak</li>
+    <li>damaged_present-&gt;menembus</li>
+    <li>damaged_present-&gt;menusuk</li>
+    <li>destroyed_present-&gt;mengoyak</li>
+    <li>destroyed_present-&gt;mencabik</li>
+    <li>destroyed_present-&gt;mengeluarkan isi</li>
+    <li>destroyed_present-&gt;meledakkan</li>
   </DamageEvent_TrapSpike.rulePack.rulesStrings>
   <DamageEvent_PowerBeam.rulePack.rulesStrings>
-    <li>damage_source-&gt;[sky] dibuka pada</li>
-    <li>damage_source-&gt;Sinar [power] [damaged_past] yang luar biasa</li>
+    <li>damage_source-&gt;[sky] terbuka menimpa</li>
+    <li>damage_source-&gt;Sinar [power] yang luar biasa [damaged_past]</li>
     <li>damage_source-&gt;Kolom [light] [damaged_past]</li>
     <li>sky-&gt;langit</li>
     <li>sky-&gt;awan</li>
-    <li>sky-&gt;surga</li>
+    <li>sky-&gt;angkasa</li>
     <li>power-&gt;kekuatan</li>
     <li>power-&gt;energi</li>
     <li>power-&gt;panas</li>
-    <li>light-&gt;lampu</li>
+    <li>light-&gt;cahaya</li>
     <li>light-&gt;panas</li>
     <li>light-&gt;api</li>
     <li>light(p=0.2)-&gt;pijaran</li>
   </DamageEvent_PowerBeam.rulePack.rulesStrings>
   <DamageEvent_Tornado.rulePack.rulesStrings>
-    <li>damage_source-&gt;Tornado [spiraling] [enveloped]</li>
+    <li>damage_source-&gt;Puting beliung [spiraling] [enveloped]</li>
     <li>destroyed_present(p=3)-&gt;merobek</li>
-    <li>spiraling-&gt;sulur</li>
-    <li>spiraling-&gt;berputar</li>
-    <li>spiraling-&gt;pemintalan</li>
+    <li>spiraling-&gt;yang berputar</li>
+    <li>spiraling-&gt;yang berpusar</li>
+    <li>spiraling-&gt;yang berpilin</li>
     <li>spiraling(p=10)-&gt;</li>
-    <li>enveloped(p=8)-&gt;diselimuti</li>
-    <li>enveloped-&gt;ditelan</li>
-    <li>enveloped-&gt;dikelilingi</li>
+    <li>enveloped(p=8)-&gt;menelan</li>
+    <li>enveloped-&gt;menyelimuti</li>
+    <li>enveloped-&gt;mengurung</li>
   </DamageEvent_Tornado.rulePack.rulesStrings>
 </LanguageData>
