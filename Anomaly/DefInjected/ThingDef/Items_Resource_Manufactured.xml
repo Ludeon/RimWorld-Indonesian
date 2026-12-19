@@ -11,7 +11,7 @@
   <!-- EN: juggernaut serum -->
   <JuggernautSerum.label>serum juggernaut</JuggernautSerum.label>
   <!-- EN: A syringe of opaque milky-yellow liquid that increases the user's strength and speed, and allows them to recover from injuries faster. The serum is injected into the user's musculature, where it adds energy to various metabolic processes. However, the unstable substance also psychically influences the mind, provoking unsettling thoughts and severely reducing the user's mood. -->
-  <JuggernautSerum.description>Jarum suntik cairan kuning susu pekat yang meningkatkan kekuatan dan kecepatan pengguna, dan memungkinkan pulih dari cedera lebih cepat. Serum disuntikkan ke otot pengguna, di mana ia menambahkan energi ke berbagai proses metabolis. Namun, zat tidak stabil ini juga memengaruhi pikiran secara psikis, memicu pikiran mengganggu dan sangat mengurangi suasana hati pengguna.</JuggernautSerum.description>
+  <JuggernautSerum.description>Jarum suntik cairan kuning susu pekat yang meningkatkan kekuatan dan kecepatan pengguna, dan memungkinkan pulih dari cedera lebih cepat. Serum disuntikkan ke otot pengguna, lalu menambahkan energi ke berbagai proses metabolis. Namun, zat tidak stabil ini juga memengaruhi pikiran secara psikis, memicu pikiran mengganggu dan sangat mengurangi suasana hati pengguna.</JuggernautSerum.description>
   <!-- EN: Use {0_label} -->
   <JuggernautSerum.comps.CompUsable.useLabel>Gunakan {0_label}</JuggernautSerum.comps.CompUsable.useLabel>
   <!-- EN: Ingest {0} -->

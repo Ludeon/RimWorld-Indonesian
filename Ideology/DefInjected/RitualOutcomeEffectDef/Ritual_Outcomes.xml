@@ -55,7 +55,7 @@
   <!-- EN: an altar -->
   <BlindingCeremony.comps.4.expectedThingLabelTip>altar</BlindingCeremony.comps.4.expectedThingLabelTip>
   <!-- EN: If the {0} is satisfying, the blinded person might get a psylink upgrade or unlock new psychic powers. -->
-  <BlindingCeremony.extraPredictedOutcomeDescriptions.0>Bila {0} memuaskan, orang yang dibutakan mungkin mendapat peningkatan psylink atau membuka kekuatan psikis baru.</BlindingCeremony.extraPredictedOutcomeDescriptions.0>
+  <BlindingCeremony.extraPredictedOutcomeDescriptions.0>Bila {0} memuaskan, orang yang dibutakan mungkin mendapat peningkatan psilink atau membuka kekuatan psikis baru.</BlindingCeremony.extraPredictedOutcomeDescriptions.0>
   <!-- EN: Terrible -->
   <BlindingCeremony.outcomeChances.0.label>Mengerikan</BlindingCeremony.outcomeChances.0.label>
   <!-- EN: The {0} was terrible! The speech was stuttering and incoherent. The blinding technique was botched. Everyone was waiting for it to end. -->
@@ -69,13 +69,13 @@
   <!-- EN: The {0} was satisfying. The speech felt meaningful, and the blinding technique was precise and dignified. -->
   <BlindingCeremony.outcomeChances.2.description>{0} memuaskan. Pidatonya terasa bermakna, dan teknik pembuatan butanya presisi dan bermartabat.</BlindingCeremony.outcomeChances.2.description>
   <!-- EN: The blinded person will get a psylink upgrade or unlock a new psychic power. -->
-  <BlindingCeremony.outcomeChances.2.potentialExtraOutcomeDesc>Orang yang dibutakan akan mendapat peningkatan psylink atau membuka kekuatan psikis baru.</BlindingCeremony.outcomeChances.2.potentialExtraOutcomeDesc>
+  <BlindingCeremony.outcomeChances.2.potentialExtraOutcomeDesc>Orang yang dibutakan akan mendapat peningkatan psilink atau membuka kekuatan psikis baru.</BlindingCeremony.outcomeChances.2.potentialExtraOutcomeDesc>
   <!-- EN: Spectacular -->
   <BlindingCeremony.outcomeChances.3.label>Spektakuler</BlindingCeremony.outcomeChances.3.label>
   <!-- EN: The {0} was spectacular! The speech brought everyone to the edge of a frenzy just as the eye came out with a satisfying wet noise. -->
   <BlindingCeremony.outcomeChances.3.description>{0} spektakuler! Pidatonya membawa semua orang ke tepi kegilaan tepat saat mata keluar dengan bunyi basah yang memuaskan.</BlindingCeremony.outcomeChances.3.description>
   <!-- EN: The blinded person will get a psylink upgrade or unlock a new psychic power. -->
-  <BlindingCeremony.outcomeChances.3.potentialExtraOutcomeDesc>Orang yang dibutakan akan mendapat peningkatan psylink atau membuka kekuatan psikis baru.</BlindingCeremony.outcomeChances.3.potentialExtraOutcomeDesc>
+  <BlindingCeremony.outcomeChances.3.potentialExtraOutcomeDesc>Orang yang dibutakan akan mendapat peningkatan psilink atau membuka kekuatan psikis baru.</BlindingCeremony.outcomeChances.3.potentialExtraOutcomeDesc>
   <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
   <CelebratedDate.description>Tergantung kualitas ritual, peserta akan mendapatkan antara {MINMOOD} dan {MAXMOOD} suasana hati selama {MOODDAYS} hari.</CelebratedDate.description>
   <!-- EN: leader present -->

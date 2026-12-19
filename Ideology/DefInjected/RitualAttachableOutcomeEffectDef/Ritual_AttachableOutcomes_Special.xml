@@ -3,7 +3,7 @@
   <!-- EN: discover ancient complex -->
   <DiscoverAncientComplex.label>temuan kompleks kuno</DiscoverAncientComplex.label>
   <!-- EN: you will discover the location of an ancient complex nearby. -->
-  <DiscoverAncientComplex.effectDesc>kamu akan menemukan lokasi kompleks kuno di dekatnya.</DiscoverAncientComplex.effectDesc>
+  <DiscoverAncientComplex.effectDesc>Kamu akan menemukan lokasi kompleks kuno di dekatnya.</DiscoverAncientComplex.effectDesc>
   <!-- EN: You've discovered the location of an ancient complex. -->
   <DiscoverAncientComplex.letterInfoText>Kamu telah menemukan lokasi kompleks kuno.</DiscoverAncientComplex.letterInfoText>
   <!-- EN: farm animals wander in -->
@@ -27,7 +27,7 @@
   <!-- EN: nearby faction goodwill -->
   <NearbyFactionGoodwill.label>goodwill faksi terdekat</NearbyFactionGoodwill.label>
   <!-- EN: you will gain goodwill from the nearest faction base. -->
-  <NearbyFactionGoodwill.effectDesc>kamu akan memperoleh goodwill dari basis faksi terdekat.</NearbyFactionGoodwill.effectDesc>
+  <NearbyFactionGoodwill.effectDesc>Kamu akan memperoleh goodwill dari basis faksi terdekat.</NearbyFactionGoodwill.effectDesc>
   <!-- EN: You gained {AMOUNT} goodwill with {FACTION_name}. -->
   <NearbyFactionGoodwill.letterInfoText>Kamu memperoleh {AMOUNT} goodwill dengan {FACTION_name}.</NearbyFactionGoodwill.letterInfoText>
   <!-- EN: random recruit -->

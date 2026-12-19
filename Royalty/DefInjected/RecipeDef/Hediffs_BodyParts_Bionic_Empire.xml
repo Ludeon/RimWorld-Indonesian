@@ -43,11 +43,11 @@
   <!-- EN: Installing sterilizing stomach. -->
   <InstallDetoxifierStomach.jobString>Memasang lambung sterilisasi.</InstallDetoxifierStomach.jobString>
   <!-- EN: install gastro-analyzer -->
-  <InstallGastroAnalyzer.label>pasang analisis gastro</InstallGastroAnalyzer.label>
+  <InstallGastroAnalyzer.label>pasang penganalisis gastro</InstallGastroAnalyzer.label>
   <!-- EN: Install a gastro-analyzer. -->
-  <InstallGastroAnalyzer.description>Pasang analisis gastro.</InstallGastroAnalyzer.description>
+  <InstallGastroAnalyzer.description>Pasang penganalisis gastro.</InstallGastroAnalyzer.description>
   <!-- EN: Installing gastro-analyzer. -->
-  <InstallGastroAnalyzer.jobString>Memasang analisis gastro.</InstallGastroAnalyzer.jobString>
+  <InstallGastroAnalyzer.jobString>Memasang penganalisis gastro.</InstallGastroAnalyzer.jobString>
   <!-- EN: install healing enhancer -->
   <InstallHealingEnhancer.label>pasang penguat penyembuhan</InstallHealingEnhancer.label>
   <!-- EN: Install a healing enhancer. -->
@@ -139,11 +139,11 @@
   <!-- EN: Removing coagulator. -->
   <RemoveCoagulator.jobString>Melepas koagulator.</RemoveCoagulator.jobString>
   <!-- EN: remove gastro-analyzer -->
-  <RemoveGastroAnalyzer.label>lepas analisis gastro</RemoveGastroAnalyzer.label>
+  <RemoveGastroAnalyzer.label>lepas penganalisis gastro</RemoveGastroAnalyzer.label>
   <!-- EN: Remove gastro-analyzer. -->
-  <RemoveGastroAnalyzer.description>Lepas analisis gastro.</RemoveGastroAnalyzer.description>
+  <RemoveGastroAnalyzer.description>Lepas penganalisis gastro.</RemoveGastroAnalyzer.description>
   <!-- EN: Removing gastro-analyzer. -->
-  <RemoveGastroAnalyzer.jobString>Melepas analisis gastro.</RemoveGastroAnalyzer.jobString>
+  <RemoveGastroAnalyzer.jobString>Melepas penganalisis gastro.</RemoveGastroAnalyzer.jobString>
   <!-- EN: remove healing enhancer -->
   <RemoveHealingEnhancer.label>lepas penguat penyembuhan</RemoveHealingEnhancer.label>
   <!-- EN: Remove healing enhancer. -->

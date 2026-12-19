@@ -15,7 +15,7 @@
     <li>decidedToLeave-&gt;[othersWillNotAccept], dan {PAWNSALIVECOUNT_multiple ? have : has } memutuskan untuk keluar.</li>
     <li>whoAskedToStay-&gt;yang meminta untuk tinggal bersamamu</li>
     <li>oneOfThe-&gt;salah satu [faction_pawnsPlural] yang putus asa meminta untuk tinggal bersamamu</li>
-    <li>questOver-&gt;Pencarian '[resolvedQuestName]' telah berakhir.</li>
+    <li>questOver-&gt;Misi '[resolvedQuestName]' telah berakhir.</li>
     <li>letterIntroDeath-&gt;{SUBJECT_definite}, [oneOfThe] telah mati.</li>
     <li>lodgerDiedMemoryThoughtLetterLabel-&gt;[lodgersLabel] meninggal: Marah</li>
     <li>lodgerDiedMemoryThoughtLetterText-&gt;[letterIntroDeath]\n\n[appalledButNoAction]</li>
@@ -23,17 +23,17 @@
     <li>lodgerDiedAttackPlayerLetterText-&gt;[letterIntroDeath]\n\n[turnedViolent]</li>
     <li>lodgerDiedLeaveMapLetterLabel-&gt;[lodgersLabel] meninggal: Keberangkatan</li>
     <li>lodgerDiedLeaveMapLetterText-&gt;[letterIntroDeath]\n\n[decidedToLeave]</li>
-    <li>lodgersAllDiedLetterLabel-&gt;Pencarian gagal</li>
+    <li>lodgersAllDiedLetterLabel-&gt;Misi gagal</li>
     <li>lodgersAllDiedLetterText-&gt;{SUBJECT_definite}, [lastOrNot] putus asa [faction_pawnSingular] [whoAskedToStay], telah mati.\n\n[questOver]</li>
-    <li>letterIntroArrested-&gt;kamu menangkap {SUBJECT_definite}, [oneOfThe].</li>
+    <li>letterIntroArrested-&gt;Kamu menangkap {SUBJECT_definite}, [oneOfThe].</li>
     <li>lodgerArrestedMemoryThoughtLetterLabel-&gt;[lodgersLabel] ditangkap: Marah</li>
     <li>lodgerArrestedMemoryThoughtLetterText-&gt;[letterIntroArrested]\n\n[appalledButNoAction]</li>
     <li>lodgerArrestedAttackPlayerLetterLabel-&gt;[lodgersLabel] ditangkap: Balas dendam</li>
     <li>lodgerArrestedAttackPlayerLetterText-&gt;[letterIntroArrested]\n\n[turnedViolent]</li>
     <li>lodgerArrestedLeaveMapLetterLabel-&gt;[lodgersLabel] ditangkap: Keberangkatan</li>
     <li>lodgerArrestedLeaveMapLetterText-&gt;[letterIntroArrested]\n\n[decidedToLeave]</li>
-    <li>lodgersAllArrestedLetterLabel-&gt;Pencarian gagal</li>
-    <li>lodgersAllArrestedLetterText-&gt;kamu menangkap {SUBJECT_definite}, [lastOrNot] putus asa [faction_pawnSingular] [whoAskedToStay].\n\n[questOver]</li>
+    <li>lodgersAllArrestedLetterLabel-&gt;Misi gagal</li>
+    <li>lodgersAllArrestedLetterText-&gt;Kamu menangkap {SUBJECT_definite}, [lastOrNot] putus asa [faction_pawnSingular] [whoAskedToStay].\n\n[questOver]</li>
     <li>letterIntroLeftBehind-&gt;{SUBJECT_definite}, [oneOfThe], tertinggal.</li>
     <li>lodgerLeftBehindMemoryThoughtLetterLabel-&gt;[lodgersLabel] tertinggal: Kemarahan</li>
     <li>lodgerLeftBehindMemoryThoughtLetterText-&gt;[letterIntroLeftBehind]\n\n[appalledButNoAction]</li>
@@ -147,7 +147,7 @@
     <li>otherLodgers(lodgerCount&gt;=3)-&gt;dan beberapa [lodgersLabelPlural]</li>
     <li>otherMembers(lodgerCount==1)-&gt;</li>
     <li>otherMembers(lodgerCount&gt;=2)-&gt;dan semua anggota [faction_name] lainnya</li>
-    <li>questOver-&gt;Pencarian '[resolvedQuestName]' telah berakhir.</li>
+    <li>questOver-&gt;Misi '[resolvedQuestName]' telah berakhir.</li>
   </RefugeeBetrayal.questContentRules.rulesStrings>
   <RefugeeBetrayal.questDescriptionAndNameRules.rulesStrings>
     <li>lodgersLabel-&gt;pengungsi</li>
@@ -170,10 +170,10 @@
   </RefugeeBetrayal.questNameRules.rulesStrings>
   <RefugeeDelayedReward.questContentRules.rulesStrings>
     <li>rewardLetterLabel-&gt;Hadiah keramahtamahan</li>
-    <li>rewardLetterText-&gt;[rewardGiver_nameDef] telah menghubungi kamu. [rewardDelayTicks_duration] yang lalu, kamu membantu [rewardGiver_objective] dalam keadaan putus asa. \n\nSejak itu, [rewardGiver_pronoun] telah bangkit kembali [rewardGiver_possessive], dan sekarang [rewardGiver_pronoun] ingin memberi penghargaan yang pantas atas bantuan kamu. [rewardGiver_pronoun] mengirimi kamu yang berikut ini melalui drop pod:\n\n[listOfRewards]</li>
+    <li>rewardLetterText-&gt;[rewardGiver_nameDef] telah menghubungi kamu. [rewardDelayTicks_duration] yang lalu, kamu membantu [rewardGiver_objective] dalam keadaan putus asa. \n\nSejak itu, [rewardGiver_pronoun] telah bangkit kembali [rewardGiver_possessive], dan sekarang [rewardGiver_pronoun] ingin memberi penghargaan yang pantas atas bantuanmu. [rewardGiver_pronoun] mengirimi kamu yang berikut ini melalui drop pod:\n\n[listOfRewards]</li>
   </RefugeeDelayedReward.questContentRules.rulesStrings>
   <RefugeeDelayedReward.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;hadiah tertunda untuk pencarian pengungsi</li>
+    <li>questDescription-&gt;hadiah tertunda untuk misi pengungsi</li>
   </RefugeeDelayedReward.questDescriptionRules.rulesStrings>
   <RefugeeDelayedReward.questNameRules.rulesStrings>
     <li>questName-&gt;Pengungsi menunda hadiah</li>

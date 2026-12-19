@@ -70,8 +70,8 @@
     <li>lodgersDef(lodgersCount==1)-&gt;[lodgers0_nameDef]</li>
     <li>lodgersDef(lodgersCount&gt;=2)-&gt;[lodgersLabelPlural]</li>
     <li>joinerEnding(priority=1)-&gt;</li>
-    <li>joinerEnding-&gt;kamu akan dapat mengarahkan [lodgersDef] dengan cara yang sama seperti kamu mengarahkan kolonis kamu sendiri.[specialNeedsExplanation]</li>
-    <li>specialNeedsExplanation(asker_royalInCurrentFaction==True,priority=1)-&gt;kamu harus memenuhi segala kebutuhan kerajaan khusus yang mungkin dimiliki [lodgersLabelPlural].</li>
+    <li>joinerEnding-&gt;Kamu akan dapat mengarahkan [lodgersDef] dengan cara yang sama seperti kamu mengarahkan kolonis kamu sendiri.[specialNeedsExplanation]</li>
+    <li>specialNeedsExplanation(asker_royalInCurrentFaction==True,priority=1)-&gt;Kamu harus memenuhi segala kebutuhan kerajaan khusus yang mungkin dimiliki [lodgersLabelPlural].</li>
     <li>specialNeedsExplanation-&gt;</li>
     <li>theirHisHer(lodgersCount==1)-&gt;[lodgers0_possessive]</li>
     <li>theirHisHer(lodgersCount&gt;=2)-&gt;milik mereka</li>
@@ -81,7 +81,7 @@
     <li>lodgersWasWere(lodgersCount&gt;=2)-&gt;adalah</li>
     <li>appreciateAppreciates(lodgersCount==1)-&gt;menghargai</li>
     <li>appreciateAppreciates(lodgersCount&gt;=2)-&gt;menghargai</li>
-    <li>goodwillForMood(goodwillRewardForMood==true,priority=1)-&gt;\n\n[lodgersLabelSingOrPluralDef] [appreciateAppreciates] akomodasi berkualitas. kamu akan mendapatkan goodwill dengan [asker_faction_name] jika kamu menjaga suasana hati rata-rata [theirHisHer] di atas 50%.</li>
+    <li>goodwillForMood(goodwillRewardForMood==true,priority=1)-&gt;\n\n[lodgersLabelSingOrPluralDef] [appreciateAppreciates] akomodasi berkualitas. Kamu akan mendapatkan goodwill dengan [asker_faction_name] jika kamu menjaga suasana hati rata-rata [theirHisHer] di atas 50%.</li>
     <li>goodwillForMood-&gt;</li>
     <li>questDescription(askerIsNull==true,lodgersCount==1)-&gt;[lodgers0_title] bernama [lodgers0_nameFull] ingin kamu melindungi [lodgers0_objective] di [map_definite] untuk [shuttleDelayTicks_duration]. [allLodgerInfo][threatsInfo1][commonDescEnding]\n\n[joinerEnding]</li>
     <li>threatsInfo1(generateThreats==true,threatType==Raids,enemyFaction!=Mechanoid)-&gt;\n\n[lodgers0_nameDef] baru-baru ini ditangkap [wrongAct]. Untuk membalas dendam, [enemyFaction_pawnsPlural] akan datang demi [lodgers0_objective] selama [lodgers0_pronoun] bersamamu. [enemyGroupsParagraph]</li>

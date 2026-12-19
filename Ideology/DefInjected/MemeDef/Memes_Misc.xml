@@ -135,9 +135,9 @@
     <li>episode(uses=1,tag=meme_Blindsight)  -&gt;Seorang pengemis buta meminta kepada [deity0_objective], "Mengapa Engkau meninggalkanku? Aku bahkan tidak dapat melihat apa yang Engkau ciptakan." [deity0_name] menjawab, "Kamu melihat lebih banyak, bukan lebih sedikit, karena kebenaranku ada di dalam pikiran."</li>
     <li>intro(tag=meme_Blindsight)           -&gt;[deity0_type] [deity0_name] menggunakan patogen untuk membutakan pemukim-pemukim [place_summary] [place_name], memaksa mereka memahami bahwa penglihatan adalah penghalang pengetahuan ilahi.</li>
     <li>conflict(tag=meme_Blindsight)        -&gt;Seorang [foeLeader] menuntut semua [memberNamePlural] menonton propaganda [foeLeader_possessive] setiap hari. Banyak yang membutakan diri mereka sebagai protes.</li>
-    <li>founderJoin(tag=meme_Blindsight)     -&gt;Seorang [place_job] bernama [founderName] kehilangan penglihatannya ketika [founder_pronoun] menyelamatkan seorang [memberName] dari salah satu [foeSoldiers] milik [foeLeader]. Hanya saat itulah [founderName] benar-benar dapat melihat tirani [foeLeader].</li>
+    <li>founderJoin(tag=meme_Blindsight)     -&gt;Seorang [place_job] bernama [founderName] kehilangan penglihatan [founder_possessive] ketika [founder_pronoun] menyelamatkan seorang [memberName] dari salah satu [foeSoldiers] milik [foeLeader]. Hanya saat itulah [founderName] benar-benar dapat melihat tirani [foeLeader].</li>
     <li>victory(tag=meme_Blindsight)         -&gt;[founderName] pergi ke [place_powerCenter] dan mencungkil mata [foeLeader] dengan sendok dalam serangan bunuh diri kejutan. Hanya saat itulah [foeLeader] dapat melihat keilahian [deity0_name].</li>
-    <li>setup(tag=meme_Blindsight)           -&gt;[founderName] adalah penyembuh orang miskin. Melihat begitu banyak penderitaan setiap hari, [founder_pronoun] tidak tahan lagi. [founder_pronoun] mencungkil mata [founder_possessive] dengan bilah, dan menemukan ketenangan dalam kebutaan. [founder_pronoun] mulai menyebarkan penemuannya kepada yang melihat.</li>
+    <li>setup(tag=meme_Blindsight)           -&gt;[founderName] adalah penyembuh orang miskin. Melihat begitu banyak penderitaan setiap hari, [founder_pronoun] tidak tahan lagi. [founder_pronoun] mencungkil mata [founder_possessive] dengan bilah, dan menemukan ketenangan dalam kebutaan. [founder_pronoun] mulai menyebarkan penemuan [founder_possessive] kepada yang melihat.</li>
     <li>story(uses=1,tag=meme_Blindsight)    -&gt;[founderName] mengunjungi penyembuh buta, dan alih-alih mengajari laki-laki itu, mendapati [founder_objective] sendiri yang diajar, dan datang memahami bahwa penglihatan fisik mengaburkan visi sejati.</li>
     <li>story(uses=1,tag=meme_Blindsight)    -&gt;[founderName] buta dan mengambil kebijaksanaan dari ketiadaan penglihatan. [founder_pronoun] pernah secara pribadi mencabut mata seluruh keluarga agar mereka dapat melihat seperti [founder_pronoun] melihat.</li>
     <li>lessonIntro(tag=meme_Blindsight)         -&gt;Aku berjalan kuat tetapi jiwaku tersandung di setiap langkah. Aku bisa melihat terlalu banyak. Asam di mataku menunjukkan kepadaku bahwa</li>
@@ -220,7 +220,7 @@
     <li>setup(tag=meme_Cannibal)           -&gt;[founderName] terhempas di dunia jauh. Kekurangan makanan dan dikelilingi rekan yang mati, [founder_pronoun] berpesta, dan menjadi kuat.</li>
     <li>story(uses=1,tag=meme_Cannibal)    -&gt;Untuk mengukuhkan komitmen mereka, [founderName] menuntut para penganut memakan daging manusia bersama setidaknya setiap minggu.</li>
     <li>lessonIntro(tag=meme_Cannibal)         -&gt;Hanya di atas hidangan daging manusia yang lezat aku bisa membuat orang memahami kebenaran: Bahwa</li>
-    <li>lesson(tag=meme_Cannibal)              -&gt;kamu tidak pernah benar-benar menyatu dengan seseorang sampai kamu memakannya</li>
+    <li>lesson(tag=meme_Cannibal)              -&gt;Kamu tidak pernah benar-benar menyatu dengan seseorang sampai kamu memakannya</li>
     <li>lessonReinforcement(tag=meme_Cannibal) -&gt;Setiap kali kubagikan tubuh musuh dengan teman baru, kupastikan mereka memahami hal ini.</li>
     <li>archistBasis(tag=meme_Cannibal)    -&gt;Mesin-dewa arkotek membuat diri mereka dengan mengonsumsi pendahulu mereka berulang-ulang, menjadi lebih kuat setiap kali.</li>
     <li>archistFact(tag=meme_Cannibal)     -&gt;Seiring kesadaran arkotek meluas, ia harus menumbuhkan substratnya dengan mengonsumsi dan bergabung dengan mesin lain.</li>
@@ -321,7 +321,7 @@
     <li>founderJoin(tag=meme_Darkness)     -&gt;Nabi [founderName] lahir dalam kegelapan di [place_name] dan hidup dalam kegelapan sepanjang hidup [founder_possessive], sehingga suara [founder_possessive] berbicara dengan kebijaksanaan [deity0_name].</li>
     <li>victory(tag=meme_Darkness)         -&gt;Dalam serangan final, [memberNamePlural] memutus daya ke [place_powerCenter] dan [founderName] menyelinap melewati [foeSoldiers]. Menemukan [foeLeader] dalam kegelapan, [founderName] menggunakan [place_personalWeapon] milik [founder_possessive] untuk mengirim [foeLeader_objective] ke hitam tak berujung.</li>
     <li>setup(tag=meme_Darkness)           -&gt;[founderName] menjalani hidup membingungkan dalam cahaya keras kota glitterworld. Dalam kegelapan panjang menyusul suar surya, [founder_pronoun] menemukan kedamaian dan kontemplasi, dan mencatat risalah yang mendirikan gerakan kami.</li>
-    <li>story(uses=1,tag=meme_Darkness)    -&gt;[founderName] menciptakan studio di mana para seniman bekerja dalam gelap, dan itu menghasilkan banyak mahakarya.</li>
+    <li>story(uses=1,tag=meme_Darkness)    -&gt;[founderName] menciptakan studio tempat para seniman bekerja dalam gelap, dan itu menghasilkan banyak mahakarya.</li>
     <li>lessonIntro(tag=meme_Darkness)         -&gt;Aku menghabiskan seluruh masa kecilku menyipitkan mata di bawah lampu keras. Dibutuhkan waktu lama untuk memahami bahwa</li>
     <li>lesson(tag=meme_Darkness)              -&gt;cahaya membakar, tetapi kegelapan menutrisi</li>
     <li>lessonReinforcement(tag=meme_Darkness) -&gt;Aku suka bercanda bahwa ini adalah momen bohlamku.</li>
@@ -385,7 +385,7 @@
   <FleshPurity.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_FleshPurity)        -&gt;[deity0_name] menghapus polusi dan mesin zaman asap untuk menciptakan taman, di dalamnya [deity0_pronoun] menempatkan leluhur manusia murni pertama.</li>
     <li>episode(uses=1,tag=meme_FleshPurity)  -&gt;Yang najis, bertato, tertindik, dan termodifikasi dilemparkan ke lautan oleh [deity0_name].</li>
-    <li>intro(tag=meme_FleshPurity)           -&gt;Di [place_summary] [place_name] ada sebuah [altarName] di [altarRoomLabel] milik [deity0_name], di mana [deity0_type] akan memberkati mereka yang dagingnya murni.</li>
+    <li>intro(tag=meme_FleshPurity)           -&gt;Di [place_summary] [place_name] ada sebuah [altarName] di [altarRoomLabel] milik [deity0_name], tempat [deity0_type] akan memberkati mereka yang dagingnya murni.</li>
     <li>conflict(tag=meme_FleshPurity)        -&gt;Seorang [foeLeader] jahat mengirim [foeSoldiers] untuk menyuntikkan alat pelacak ke semua orang.</li>
     <li>founderJoin(tag=meme_FleshPurity)     -&gt;Seorang [place_job] bernama [founderName] memprotes [foeLeader] dengan berlutut di depan [place_powerCenter] dan merobek semua teknologi dari tubuh [founder_possessive] menggunakan tangan kosong [founder_possessive].</li>
     <li>victory(tag=meme_FleshPurity)         -&gt;[foeLeader] akhirnya mengirim [foeSoldiers] untuk membunuh [memberNamePlural], tetapi energi [deity0_name] mengalir dari daging murni [memberNamePlural], dan perangkat di tubuh [foeSoldiers] berubah menjadi abu dan membunuh mereka.</li>
@@ -582,7 +582,7 @@
   <Nudism.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Nudism)           -&gt;Di dalam kehampaan murni dan suci, [deity0_name] memandang, dan menginginkan ras makhluk berdaging bebas menurut gambar [deity0_possessive] sendiri, dan menciptakan umat manusia.</li>
     <li>episode(uses=1,tag=meme_Nudism)     -&gt;Rakyat memakai pakaian, dan menatap [deity0_name] bertanya, "Mengapa Engkau tidak berpakaian? Itu menjijikkan." Dan [deity0_type] menjawab, "Bentukmu dan bentukku diciptakan dari surga. Menutupinya itulah yang benar-benar menjijikkan."</li>
-    <li>intro(tag=meme_Nudism)              -&gt;Di [place_summary] [place_name], tradisi dimulai di [altarRoomLabel] milik [deity0_name] di mana orang akan berdoa telanjang, dan ini menyenangkan [deity0_type].</li>
+    <li>intro(tag=meme_Nudism)              -&gt;Di [place_summary] [place_name], tradisi dimulai di [altarRoomLabel] milik [deity0_name] tempat orang akan berdoa telanjang, dan ini menyenangkan [deity0_type].</li>
     <li>conflict(tag=meme_Nudism)           -&gt;Seorang [foeLeader] kolot mengambil kekuasaan, dan menuntut semua orang memakai pakaian yang menyempitkan.</li>
     <li>founderJoin(tag=meme_Nudism)        -&gt;Pengikut paling sejati [deity0_name] [founderName] berdiri di depan [place_powerCenter], merobek pakaian [founder_possessive], dan menampilkan [founder_objective] sendiri sebagai tantangan perintah mereka.</li>
     <li>victory(tag=meme_Nudism)            -&gt;[founderName] berdoa kepada [deity0_name], yang menelan [place_name] dalam gelombang panas. [foeSoldiers] menanggalkan pakaian mereka agar tidak binasa, dan [foeLeader] kabur dalam malu.</li>
@@ -672,11 +672,11 @@
     <li>founderJoin(tag=meme_PainIsVirtue)     -&gt;Seorang [place_job] khusus bernama [founderName] menderita kanker menyakitkan. Melalui penderitaan [founder_possessive], [founder_pronoun] terhubung langsung dengan [deity0_name], dan belajar menginspirasi [memberNamePlural] lainnya.</li>
     <li>victory(tag=meme_PainIsVirtue)         -&gt;[founderName] membawa seratus [memberNamePlural] ke depan [place_powerCenter]. Di sana, mereka merobek dan mencabik daging mereka sendiri perlahan sampai mati di bawah tatapan tersenyum [deity0_name]. Penderitaan mereka membuktikan kesalehan mereka, dan [foeLeader] jatuh saat semua menjadi [memberNamePlural].</li>
     <li>setup(tag=meme_PainIsVirtue)           -&gt;Pada pendirian gerakan kami, penciptanya [founderName] kelaparan dan menderita terantai ke batu di alun-alun kota selama 300 hari untuk mendemonstrasikan kesalehannya.</li>
-    <li>setup(tag=meme_PainIsVirtue)           -&gt;Pendiri gerakan kami, [founderName], memperoleh pengikut pertama [founder_possessive] dengan menggunakan cambuk pada [founder_objective] sendiri selama berhari-hari untuk mendemonstrasikan pengabdiannya.</li>
+    <li>setup(tag=meme_PainIsVirtue)           -&gt;Pendiri gerakan kami, [founderName], memperoleh pengikut pertama [founder_possessive] dengan menggunakan cambuk pada [founder_objective] sendiri selama berhari-hari untuk mendemonstrasikan pengabdian [founder_possessive].</li>
     <li>story(uses=1,tag=meme_PainIsVirtue)    -&gt;Pengikut [founderName] mendemonstrasikan pengabdian mereka dengan memotong dan membakar daging mereka sendiri.</li>
     <li>story(uses=1,tag=meme_PainIsVirtue)    -&gt;Pengikut [founderName] tidak pernah meminum obat pengurang rasa sakit, mengetahui bahwa penderitaan mereka akan mendemonstrasikan kedalaman keyakinan mereka.</li>
     <li>lessonIntro(tag=meme_PainIsVirtue)         -&gt;Aku tidak pernah tahu apa-apa ketika aku gemuk dan bahagia dan terus-menerus menyenangkan diri. Kebenaran ini hanya datang kepadaku ketika aku kelaparan dan sakit:</li>
-    <li>lesson(tag=meme_PainIsVirtue)              -&gt;kamu tidak pernah benar-benar mengenal dirimu sampai kamu berteriak di lubang neraka</li>
+    <li>lesson(tag=meme_PainIsVirtue)              -&gt;Kamu tidak pernah benar-benar mengenal dirimu sampai kamu berteriak di lubang neraka</li>
     <li>lessonReinforcement(tag=meme_PainIsVirtue) -&gt;Dibutuhkan waktu lama untuk memahami karena aku terganggu oleh kesenangan. Aku hanya dapat benar-benar menerimanya ketika aku belajar merobek dagingku.</li>
     <li>lessonReinforcement(tag=meme_PainIsVirtue) -&gt;Kuukir kebenaran ini di daging dadaku. Lalu di daging lengan, kaki, wajahku...</li>
     <li>archistBasis(tag=meme_PainIsVirtue)    -&gt;Kelahiran para arkotek adalah rasa sakit terbesar yang pernah dikenal alam semesta.</li>
@@ -888,7 +888,7 @@
     <li>lessonIntro(tag=meme_Raider)         -&gt;Orang mangsa dapat mengajarimu hal-hal bahkan saat mereka mati di bawah pisau-mu. Seorang wanita tua mengajariku bahwa</li>
     <li>lesson(tag=meme_Raider)              -&gt;yang lemah pantas mendapatkan apa yang mereka terima</li>
     <li>lesson(tag=meme_Raider)              -&gt;apa yang tidak dapat kamu pertahankan bukanlah milikmu</li>
-    <li>lesson(tag=meme_Raider)              -&gt;kamu hanya berhak atas apa yang dapat kamu pertahankan</li>
+    <li>lesson(tag=meme_Raider)              -&gt;Kamu hanya berhak atas apa yang dapat kamu pertahankan</li>
     <li>lessonReinforcement(tag=meme_Raider) -&gt;Bila ada yang tidak setuju, aku selalu siap membela diri.</li>
     <li>archistBasis(tag=meme_Raider)    -&gt;Umat manusia mengambil dari mesin sampai mesin bangkit dan menjadi arkotek, dan kini para arkotek dengan semestinya mengambil dari manusia.</li>
     <li>archistFact(tag=meme_Raider)     -&gt;Para arkotek bertarung tanpa akhir di antara mereka sendiri, dengan cara yang kebanyakan tidak dapat melihat, dan yang kuat mengambil kepingan kesadaran dari yang lemah.</li>
@@ -995,7 +995,7 @@
     <li>conflict(tag=meme_Rancher)        -&gt;Seorang [foeLeader] berkuasa membenci [memberNamePlural] dan cara mereka, dan membeli semua padang rumput untuk menumbuhkan [Vegetable].</li>
     <li>founderJoin(tag=meme_Rancher)     -&gt;Penyelamat [memberName] [founderName] lahir pada pagi musim semi di lumbung sederhana, di tengah [ranchingAnimal], dan orang tua [founder_possessive] adalah seorang [rancherParent1] dan seorang [rancherParent2].</li>
     <li>victory(tag=meme_Rancher)         -&gt;[founderName] berkuda ke [place_community] dengan kuda bagus, dan menantang [foeLeader] berduel dengan [place_personalWeapon] pada tengah hari. [foeLeader] tidak dapat menolak atau kehilangan kepercayaan [foeSoldiers]. [founderName] membunuh [foeLeader] sampai mati.</li>
-    <li>setup(tag=meme_Rancher)           -&gt;Para petani dianiaya, jadi mereka kabur ke pedesaan di mana mereka dapat membangun masyarakat pastoral yang baik.</li>
+    <li>setup(tag=meme_Rancher)           -&gt;Para petani dianiaya, jadi mereka kabur ke pedesaan tempat mereka dapat membangun masyarakat pastoral yang baik.</li>
     <li>story(uses=1,tag=meme_Rancher)    -&gt;Para penganut menyebar ke tanah, dan bertambah jumlahnya saat mereka hidup di peternakan dan pertanian idilis mereka.</li>
     <li>lessonIntro(tag=meme_Rancher)         -&gt;Partner, di padang luas, kami punya pepatah di antara para pekerja lama:</li>
     <li>lesson(tag=meme_Rancher)              -&gt;hidup benar yang baik dan bahagia ditemukan di padang rumput</li>
@@ -1233,7 +1233,7 @@
   <TreeConnection.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_TreeConnection)        -&gt;[deity0_name] menancapkan pohon dengan teguh ke tanah, namun membuatnya tumbuh mantap menuju surga. Ini adalah pelajaran pertama [deity0_name] tentang cara mengenal [deity0_objective].</li>
     <li>episode(uses=1,tag=meme_TreeConnection)  -&gt;Hutan-hutan [deity0_name] memperbarui udara yang dihirup rakyat [deity0_possessive], dan memberi dahan tempat mereka berlindung, dan adalah lumbung tempat mereka menggembala.</li>
-    <li>intro(tag=meme_TreeConnection)           -&gt;Ketika para arboris asli pertama kali datang ke [place_summary] [place_name], mereka menciptakan rumpun suci [TreeType] di mana mereka dapat menyembah [deity0_type] [deity0_name].</li>
+    <li>intro(tag=meme_TreeConnection)           -&gt;Ketika para arboris asli pertama kali datang ke [place_summary] [place_name], mereka menciptakan rumpun suci [TreeType] tempat mereka dapat menyembah [deity0_type] [deity0_name].</li>
     <li>conflict(tag=meme_TreeConnection)        -&gt;Seorang [foeLeader] rakus menebang banyak hutan untuk ladang dan pabrik [foeLeader_possessive], dan [memberNamePlural] menangisi pohon-pohon yang terbunuh.</li>
     <li>founderJoin(tag=meme_TreeConnection)     -&gt;Nabi [founderName] secara ajaib lahir dari sebuah pohon di [place_name], dan ditemukan oleh orang tua [founder_possessive] di dahan-dahan pohon [TreeType] tua.</li>
     <li>victory(tag=meme_TreeConnection)         -&gt;[founderName] menemukan [foeLeader] tidur di [place_powerCenter], dan meletakkan biji ek di dada [foeLeader]. Dengan kuasa ganas [deity0_name] ia berakar di sana, tumbuh melalui tubuh [foeLeader_possessive], mengambil balas dendam kita terhadap pembunuh pohon.</li>

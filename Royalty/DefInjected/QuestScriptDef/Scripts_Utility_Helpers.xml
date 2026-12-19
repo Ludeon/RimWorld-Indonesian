@@ -15,8 +15,8 @@
   -->
   <Util_MaybeGenerateHelpers.questDescriptionRules.rulesStrings>
     <li>helpersParagraph(helpersCount==0)-&gt;</li>
-    <li>helpersParagraph(helpersCount==1)-&gt;\n\nA [helperKind_label] akan ditempatkan di bawah kendali kamu. kamu harus memberi makan dan menampung [helpers0_objective], tetapi [helpers0_pronoun] bisa mati dalam pertempuran tanpa konsekuensi.\n\n</li>
-    <li>helpersParagraph(helpersCount&gt;=2)-&gt;\n\n[helpersCount] [helperKind_labelPlural] akan ditempatkan di bawah kendali kamu. kamu harus memberi makan dan menampung mereka, tetapi mereka mungkin mati dalam pertempuran tanpa konsekuensi.\n\n</li>
+    <li>helpersParagraph(helpersCount==1)-&gt;\n\nA [helperKind_label] akan ditempatkan di bawah kendali kamu. Kamu harus memberi makan dan menampung [helpers0_objective], tetapi [helpers0_pronoun] bisa mati dalam pertempuran tanpa konsekuensi.\n\n</li>
+    <li>helpersParagraph(helpersCount&gt;=2)-&gt;\n\n[helpersCount] [helperKind_labelPlural] akan ditempatkan di bawah kendali kamu. Kamu harus memberi makan dan menampung mereka, tetapi mereka mungkin mati dalam pertempuran tanpa konsekuensi.\n\n</li>
     <li>helpersArrivalLetterEnd(helpersCount==0)-&gt;</li>
     <li>helpersArrivalLetterEnd(helpersCount&gt;=1)-&gt;\n\n[helpersCount] [helpersLabelSingOrPlural] [helpersHasHave] telah dikirim untuk membantu kamu.</li>
     <li>helpersLabelSingOrPlural(helpersCount==1)-&gt;[helperKind_label]</li>

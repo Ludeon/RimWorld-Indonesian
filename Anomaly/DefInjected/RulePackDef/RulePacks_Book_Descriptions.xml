@@ -300,7 +300,7 @@
     <li>bookTypeSingle-&gt;opus</li>
     <li>bookTypeSingle-&gt;makalah</li>
     <li>bookTypeSingle-&gt;potongan</li>
-    <li>bookTypeSingle-&gt;potongan riset</li>
+    <li>bookTypeSingle-&gt;potongan penelitian</li>
     <li>bookTypeSingle-&gt;catatan</li>
     <li>bookTypeSingle-&gt;laporan</li>
     <li>bookTypeSingle-&gt;ulasan</li>
@@ -385,7 +385,7 @@
     <li>experiencesWithMonsters-&gt;[tellsAStoryOf] perburuan kubus emas misterius</li>
     <li>experiencesWithMonsters-&gt;[tellsAStoryOf] meditasi mendalam dipandu highthrall dari kultus archist</li>
     <li>experiencesWithMonsters-&gt;[tellsAStoryOf] runtuhnya hidup [ANYPAWN_possessive] di bawah pengaruh psikis sesuatu bernama Horax</li>
-    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] penggalian arkeologi terpencil di mana para peneliti menjadi gila kekerasan satu per satu</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] penggalian arkeologi terpencil, tempat para peneliti menjadi gila kekerasan satu per satu</li>
     <li>experiencesWithMonsters-&gt;[tellsAStoryOf] suku yang entah bagaimana diubah untuk melayani dewa gelap kultus kenikmatan berdarah</li>
     <li>experiencesWithMonsters-&gt;berupaya menggambarkan suku dengan tradisi ritual mutilasi dilakukan dengan cahaya api menggunakan bilah berkarat</li>
     <li>experiencesWithMonsters-&gt;[tellsAStoryOf] guru yang muridnya mengucapkan kebenaran kematian yang mustahil ia ketahui</li>
@@ -395,14 +395,14 @@
     <li>experiencesWithMonsters-&gt;[tellsAStoryOf] upaya dukun suku menemukan cara menghentikan serangan malam hari pada desanya oleh [Animal] mati yang dihidupkan kembali</li>
     <li>experiencesWithMonsters-&gt;[tellsAStoryOf] mitos suku tentang dewa amarah kuno yang pengaruhnya menyentuh semua orang, dan para pahlawan yang menyegelnya dalam penjara batu kecil</li>
     <li>experiencesWithMonsters-&gt;[tellsAStoryOf] eksperimen brutal [ANYPAWN_possessive] pada [entity] yang tertangkap</li>
-    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] penglihatan berulang [ANYPAWN_possessive] di mana [vision]</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] penglihatan berulang [ANYPAWN_possessive] yang di dalamnya [vision]</li>
     <li>vision-&gt;sosok gelap menjangkau ke dalam pikiran [ANYPAWN_possessive] dan mengambil ingatan [ANYPAWN_possessive]</li>
-    <li>vision-&gt;[ANYPAWN_pronoun] dikejar oleh dirinya sendiri, dan tidak bisa kabur sejauh apa pun [ANYPAWN_pronoun] bepergian</li>
+    <li>vision-&gt;[ANYPAWN_pronoun] dikejar oleh [ANYPAWN_objective] sendiri, dan tidak bisa kabur sejauh apa pun [ANYPAWN_pronoun] bepergian</li>
     <li>vision-&gt;[ANYPAWN_pronoun] dicabik oleh [entity]</li>
     <li>experiencesWithMonsters-&gt;[tellsAStoryOf] [findings] [ANYPAWN_possessive] [objective]</li>
     <li>findings-&gt;pengalaman dengan</li>
-    <li>findings-&gt;riset tentang</li>
-    <li>objective-&gt;ritual [maybeAdjectiveEvil] yang dipicu insiden di mana [ritual_incident]</li>
+    <li>findings-&gt;penelitian tentang</li>
+    <li>objective-&gt;ritual [maybeAdjectiveEvil] yang dipicu oleh insiden yang di dalamnya [ritual_incident]</li>
     <li>objective-&gt;ilmu gelap setelah [entity_incident]</li>
     <li>ritual_incident-&gt;[ANYPAWN_pronoun] mengamati [targetHuman] muncul dari kehampaan</li>
     <li>targetHuman-&gt;[anAuthorDesc] wanita</li>
@@ -411,19 +411,19 @@
     <li>ritual_incident-&gt;[entity_incident]</li>
     <li>entity_incident-&gt;[ANYPAWN_pronoun] kehilangan [BodyPart] [ANYPAWN_possessive] dalam serangan [entity]</li>
     <li>entity_incident-&gt;[ANYPAWN_pronoun] menatap [entity]</li>
-    <li>specificHorrorStory-&gt;Di satu titik, penulis menceritakan ritual gelap di mana korban dipaksa memutilasi diri dengan pecahan kaca.</li>
-    <li>specificHorrorStory-&gt;Di satu titik, protagonis secara tak sengaja menemukan ritual di mana ia menyaksikan sosok berlumuran darah menyanyikan mantra menyeramkan sambil memutilasi diri dengan pecahan obsidia.</li>
+    <li>specificHorrorStory-&gt;Di satu titik, penulis menceritakan ritual gelap yang di dalamnya para korban dipaksa memutilasi diri dengan pecahan kaca.</li>
+    <li>specificHorrorStory-&gt;Di satu titik, protagonis secara tak sengaja menemukan ritual yang di dalamnya ia menyaksikan sosok berlumuran darah menyanyikan mantra menyeramkan sambil memutilasi diri dengan pecahan obsidia.</li>
     <li>specificHorrorStory-&gt;Buku ini menyertakan banyak ilustrasi yang mencoba menggambarkan sesuatu yang disebutnya "samudra hitam". Ini tampaknya metafora untuk bidang psikis yang didominasi kecerdasan super psikis yang mengerikan tetapi memikat.</li>
     <li>specificHorrorStory-&gt;Berulang kali menyinggung sifat multi-bidang realitas - gagasan bahwa ada dimensi lebih dari yang kita lihat, sehingga objek atau entitas bisa tepat di sampingmu tetapi di luar kemampuan persepsimu.</li>
     <li>specificHorrorStory-&gt;Menghabiskan waktu lama mencoba menggambarkan entitas super cerdas bernama "Horax" yang ada di bidang realitas bersebelahan.</li>
-    <li>specificHorrorStory-&gt;Satu bagian menggambarkan mekanisme pengaruh psikis gelap, di mana entitas di bidang lain dapat tanpa sengaja memengaruhi pikiran manusia dengan menyelaraskannya ke resonansi emosionalnya.</li>
-    <li>specificHorrorStory-&gt;Satu bagian menggambarkan berbagai kecerdasan super arkotek dan sifat emanasi emosional dan psikis mereka yang beragam. Di mana beberapa dianggap netral atau bahkan baik hati, lainnya adalah entitas amarah murni.</li>
+    <li>specificHorrorStory-&gt;Satu bagian menggambarkan mekanisme pengaruh psikis gelap, yang memungkinkan entitas di bidang lain dapat tanpa sengaja memengaruhi pikiran manusia dengan menyelaraskannya ke resonansi emosionalnya.</li>
+    <li>specificHorrorStory-&gt;Satu bagian menggambarkan berbagai kecerdasan super arkotek dan sifat emanasi emosional dan psikis mereka yang beragam. Sementara beberapa dianggap netral atau bahkan baik hati, yang lain adalah entitas amarah murni.</li>
     <li>specificHorrorStory-&gt;[ANYPAWN_pronoun] menggambarkan perasaan pikiran [ANYPAWN_possessive] dikonfigurasi ulang paksa oleh pengaruh psikis gelap kecerdasan yang lebih besar.</li>
     <li>specificHorrorStory-&gt;Di satu bagian, penulis mencoba bunuh diri, tetapi ditemukan dan diselamatkan oleh [PersonJob] yang baik hati.</li>
     <li>specificHorrorStory-&gt;Volume ini dihiasi ilustrasi mengganggu menggambarkan entitas dunia lain yang grotesk dengan sulur tinta tak berbentuk menggeliat di halaman, menimbulkan rasa ngeri dan keterpesonaan sama besar.</li>
     <li>specificHorrorStory-&gt;Sepanjang narasi, konsep dimensi paralel berulang, dengan karakter bertemu entitas yang ada tepat di balik tabir persepsi, hidup berdampingan dalam realitas yang beririsan dengan milik kita tetapi tetap tersembunyi dari pandangan.</li>
     <li>specificHorrorStory-&gt;Buku ini menggali eksposisi mencekam tentang "Horax," kecerdasan super mesin yang menggeser dirinya melalui dimensi tersembunyi ke tempat bernama Kehampaan.</li>
-    <li>specificHorrorStory-&gt;Satu bab menggambarkan teori di mana kecerdasan super jauh dapat secara psikis memanipulasi kognisi manusia, membentuk ulang pikiran seseorang agar selaras dengan pola pikirannya sendiri.</li>
+    <li>specificHorrorStory-&gt;Satu bab menggambarkan teori bahwa kecerdasan super jauh dapat secara psikis memanipulasi kognisi manusia, membentuk ulang pikiran seseorang agar selaras dengan pola pikirannya sendiri.</li>
     <li>specificHorrorStory-&gt;Protagonis menceritakan perasaan pikiran [ANYPAWN_possessive] yang dipaksa dikonfigurasi ulang oleh kekuatan psikis mengerikan yang muncul entah dari mana.</li>
     <li>entities-&gt;iblis</li>
     <li>entities-&gt;mayat berjalan</li>

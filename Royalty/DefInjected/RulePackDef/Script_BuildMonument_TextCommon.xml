@@ -23,8 +23,8 @@
     <li>glory-&gt;kapal yang bagus</li>
     <li>glory-&gt;kekayaan</li>
     <li>glory-&gt;keluarga</li>
-    <li>failLetterEndingCommon(askerIsNull==true,priority=1)-&gt;kamu telah gagal dalam misi '[resolvedQuestName]'.</li>
-    <li>failLetterEndingCommon-&gt;kamu telah gagal dalam misi '[resolvedQuestName]'.\n\nHubungan kamu dengan [asker_faction_name] menurun sebesar [goodwillPenalty].</li>
+    <li>failLetterEndingCommon(askerIsNull==true,priority=1)-&gt;Kamu telah gagal dalam misi '[resolvedQuestName]'.</li>
+    <li>failLetterEndingCommon-&gt;Kamu telah gagal dalam misi '[resolvedQuestName]'.\n\nHubungan kamu dengan [asker_faction_name] menurun sebesar [goodwillPenalty].</li>
   </QuestConstructionDescriptionCommon.rulePack.rulesStrings>
   <QuestConstructionNameCommon.rulePack.rulesStrings>
     <li>questName-&gt;[constAdj] [construction]</li>

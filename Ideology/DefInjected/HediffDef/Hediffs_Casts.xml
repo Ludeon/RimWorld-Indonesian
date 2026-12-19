@@ -53,13 +53,13 @@
   <!-- EN: This person's construction and crafting speeds are boosted thanks to being near someone who is using the production command ability. -->
   <ProductionCommandBuff.description>Kecepatan konstruksi dan crafting orang ini ditingkatkan berkat berada di dekat seseorang yang menggunakan kemampuan perintah produksi.</ProductionCommandBuff.description>
   <!-- EN: research command -->
-  <ResearchCommand.label>perintah riset</ResearchCommand.label>
+  <ResearchCommand.label>perintah penelitian</ResearchCommand.label>
   <!-- EN: This person is using a special ability to provide suggestions and mental support, boosting the research speed of everyone nearby. -->
-  <ResearchCommand.description>Orang ini menggunakan kemampuan khusus memberi saran dan dukungan mental, meningkatkan kecepatan riset semua orang di dekatnya.</ResearchCommand.description>
+  <ResearchCommand.description>Orang ini menggunakan kemampuan khusus memberi saran dan dukungan mental, meningkatkan kecepatan penelitian semua orang di dekatnya.</ResearchCommand.description>
   <!-- EN: research command -->
-  <ResearchCommandBuff.label>perintah riset</ResearchCommandBuff.label>
+  <ResearchCommandBuff.label>perintah penelitian</ResearchCommandBuff.label>
   <!-- EN: This person's research speed is boosted because they are near someone who is using the research command ability. -->
-  <ResearchCommandBuff.description>Kecepatan riset orang ini ditingkatkan karena ia berada di dekat seseorang yang menggunakan kemampuan perintah riset.</ResearchCommandBuff.description>
+  <ResearchCommandBuff.description>Kecepatan penelitian orang ini ditingkatkan karena ia berada di dekat seseorang yang menggunakan kemampuan perintah penelitian.</ResearchCommandBuff.description>
   <!-- EN: work drive -->
   <WorkDrive.label>dorongan kerja</WorkDrive.label>
   <!-- EN: The sense of being called upon by a leader to work harder. -->

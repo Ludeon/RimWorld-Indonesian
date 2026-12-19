@@ -43,7 +43,7 @@
   <!-- EN: The implants must be extracted within a five-day grace period to avoid diplomatic consequences. -->
   <LetterRoyalTitleImplantGracePeriod>Implan harus dikeluarkan dalam masa tenggang lima hari untuk menghindari konsekuensi diplomatik.</LetterRoyalTitleImplantGracePeriod>
   <!-- EN: {PAWN_pronoun} can now give speeches from the throne. If it goes well, listeners will feel inspired. If it goes poorly, the speech will do social damage. The outcome depends on {PAWN_labelShort}'s social abilities. -->
-  <LetterRoyalTitleSpeechAbilityGained>{PAWN_pronoun} kini dapat memberikan pidato dari takhta. Jika berjalan baik, para pendengar akan merasa terinspirasi. Jika berjalan buruk, pidato akan menimbulkan kerusakan sosial. Hasilnya bergantung pada keterampilan sosial {PAWN_labelShort}.</LetterRoyalTitleSpeechAbilityGained>
+  <LetterRoyalTitleSpeechAbilityGained>{PAWN_pronoun} kini dapat memberikan pidato dari takhta. Jika berjalan baik, para pendengar akan merasa terinspirasi. Jika berjalan buruk, pidato akan menimbulkan kerusakan sosial. Hasilnya bergantung pada keahlian sosial {PAWN_labelShort}.</LetterRoyalTitleSpeechAbilityGained>
   <!-- EN: This title requires a throneroom that meets these requirements:{1} -->
   <LetterRoyalTitleThroneroomRequirements>Gelar ini mensyaratkan ruang takhta yang memenuhi syarat berikut:{1}</LetterRoyalTitleThroneroomRequirements>
   <!-- EN: This title requires a bedroom that meets these requirements:{1} -->

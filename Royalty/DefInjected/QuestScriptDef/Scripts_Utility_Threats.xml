@@ -24,7 +24,7 @@
     <li>defaultSiteAppearedLetterLabel->Site appeared: [site_label]</li>
   -->
   <Util_SpawnSiteThreat.questDescriptionRules.rulesStrings>
-    <li>threatDescription-&gt;sebuah situs baru akan muncul di dekatnya, di mana [allSitePartsDescriptions] Ancaman ini akan tetap ada sampai kamu menghancurkannya.</li>
+    <li>threatDescription-&gt;sebuah situs baru akan muncul di dekatnya. Di tempat itu, [allSitePartsDescriptions] Ancaman ini akan tetap ada sampai kamu menghancurkannya.</li>
     <li>defaultSiteAppearedLetterText-&gt;Situs baru telah muncul di dekatnya.\n\n[allSitePartsDescriptions]</li>
     <li>defaultSiteAppearedLetterLabel-&gt;Situs muncul: [site_label]</li>
   </Util_SpawnSiteThreat.questDescriptionRules.rulesStrings>

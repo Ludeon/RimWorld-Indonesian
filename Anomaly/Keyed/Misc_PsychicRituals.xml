@@ -39,7 +39,7 @@
   <!-- EN: The {0} psychic ritual can be performed again. -->
   <PsychicRitualCanBeCastAgain>Ritual psikis {0} dapat dilakukan lagi.</PsychicRitualCanBeCastAgain>
   <!-- EN: No basic anomaly research project selected. -->
-  <NoBasicResearchForPsychicRitual>Tidak ada proyek riset anomali dasar yang dipilih.</NoBasicResearchForPsychicRitual>
+  <NoBasicResearchForPsychicRitual>Tidak ada proyek penelitian anomali dasar yang dipilih.</NoBasicResearchForPsychicRitual>
   <!-- EN: Must perform {0} psychic ritual on the surface. -->
   <CantCastOnPocketMap>Harus melakukan ritual psikis {0} di permukaan.</CantCastOnPocketMap>
   <!-- EN: Warning: Performing a ritual on {PAWN_nameDef} will anger {PAWN_possessive} faction ({FACTION_name}) -->
@@ -185,5 +185,5 @@
   <!-- EN: {INVOKER_labelShort} will steal {1} {SKILL_label} XP from {TARGET_labelShort}. -->
   <PhilophagyTransferReport>{INVOKER_labelShort} akan mencuri {1} XP {SKILL_label} dari {TARGET_labelShort}.</PhilophagyTransferReport>
   <!-- EN: {TARGET_labelShort} has no skills to transfer. -->
-  <NoSkillsToTransfer>{TARGET_labelShort} tidak memiliki keterampilan untuk ditransfer.</NoSkillsToTransfer>
+  <NoSkillsToTransfer>{TARGET_labelShort} tidak memiliki keahlian untuk ditransfer.</NoSkillsToTransfer>
 </LanguageData>

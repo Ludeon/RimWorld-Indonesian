@@ -59,7 +59,7 @@
   <!-- EN: Sightstealer shrieks -->
   <LetterLabelSightstealerHowl>Jeritan sightstealer</LetterLabelSightstealerHowl>
   <!-- EN: Your colonists hear sightstealers shrieking in the distance.\n\nIt's hard to tell where they are or how many. They might arrive immediately or days from now. -->
-  <LetterSightstealerHowl>Kolonistamu mendengar sightstealer menjerit di kejauhan.\n\nSulit mengatakan di mana mereka atau berapa jumlahnya. Mereka mungkin tiba segera atau beberapa hari lagi.</LetterSightstealerHowl>
+  <LetterSightstealerHowl>Kolonistamu mendengar sightstealer menjerit di kejauhan.\n\nSulit menentukan di mana mereka berada atau berapa jumlahnya. Mereka mungkin tiba segera atau beberapa hari lagi.</LetterSightstealerHowl>
   <!-- EN: Sightstealer howling -->
   <LetterLabelSightstealerHowlBig>Lolongan sightstealer</LetterLabelSightstealerHowlBig>
   <!-- EN: Your colonists hear a huge number of distant sightstealers screaming in their twisted rage. They are coming.\n\nThey might arrive immediately, or days from now. -->
@@ -243,7 +243,7 @@
   <!-- EN: ready to study -->
   <ReadyToStudy>siap dipelajari</ReadyToStudy>
   <!-- EN: No active anomaly research project selected for {0} knowledge category. -->
-  <NoActiveResearchProject>Tidak ada proyek riset anomali aktif yang dipilih untuk kategori pengetahuan {0}.</NoActiveResearchProject>
+  <NoActiveResearchProject>Tidak ada proyek penelitian anomali aktif yang dipilih untuk kategori pengetahuan {0}.</NoActiveResearchProject>
   <!-- EN: Capturable -->
   <Capturable>Dapat ditangkap</Capturable>
   <!-- EN: Must be captured in a holding platform. -->
@@ -423,7 +423,7 @@
   <!-- EN: analyzed -->
   <Analyzed>dianalisis</Analyzed>
   <!-- EN: Highest skill -->
-  <HighestSkill>Keterampilan tertinggi</HighestSkill>
+  <HighestSkill>Keahlian tertinggi</HighestSkill>
   <!-- EN: {0} dropped a shard of dark archotechnology. You can collect and make use of it. -->
   <MessageShardDropped>{0} menjatuhkan pecahan arkoteknologi gelap. Kamu dapat mengumpulkan dan menggunakannya.</MessageShardDropped>
   <!-- EN: The blood rain has driven {0_nameIndef} into a berserk rage! -->
@@ -589,7 +589,7 @@
   <!-- EN: View quest -->
   <VoidMonolithViewQuest>Lihat misi</VoidMonolithViewQuest>
   <!-- EN: View Anomaly research -->
-  <VoidMonolithViewResearch>Lihat riset Anomaly</VoidMonolithViewResearch>
+  <VoidMonolithViewResearch>Lihat penelitian Anomaly</VoidMonolithViewResearch>
   <!-- EN: Current monolith level -->
   <CurrentMonolithLevel>Level monolit saat ini</CurrentMonolithLevel>
   <!-- EN: Send a colonist to investigate this. -->

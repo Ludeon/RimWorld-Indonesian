@@ -26,13 +26,13 @@
   <!-- EN: An ancient generator powered by a gravcore. Once capable of producing massive amounts of power, it has now fallen into disrepair. The reactor containment shield is leaking, causing toxic fallout to blanket the whole region.\n\nHack or destroy the reactor to obtain a gravcore. Be warned, it may explode if damaged. -->
   <AncientGravReactor.description>Generator kuno yang ditenagai oleh gravcore. Dulunya mampu menghasilkan listrik dalam jumlah besar, kini sudah rusak. Pelindung penahan reaktor bocor, menyebabkan dampak racun menyelimuti seluruh wilayah. \n\nRetas atau hancurkan reaktor untuk mendapatkan gravcore. Hati-hati, bisa meledak jika rusak.</AncientGravReactor.description>
   <AncientGravReactor.comps.CompHackable.destroyedLetterLabel>Gravcore diperoleh</AncientGravReactor.comps.CompHackable.destroyedLetterLabel>
-  <AncientGravReactor.comps.CompHackable.destroyedLetterText>kamu telah memperoleh gravcore dari reaktor kuno.\n\nReaktor sedang dimatikan dan dampak racun sudah mulai hilang.</AncientGravReactor.comps.CompHackable.destroyedLetterText>
+  <AncientGravReactor.comps.CompHackable.destroyedLetterText>Kamu telah memperoleh gravcore dari reaktor kuno.\n\nReaktor sedang dimatikan dan dampak racun sudah mulai hilang.</AncientGravReactor.comps.CompHackable.destroyedLetterText>
   <AncientGravReactor.comps.CompHackable.hackedLetterLabel>Gravcore diperoleh</AncientGravReactor.comps.CompHackable.hackedLetterLabel>
-  <AncientGravReactor.comps.CompHackable.hackedLetterText>kamu telah memperoleh gravcore dari reaktor kuno.\n\nReaktor sedang dimatikan dan dampak racun sudah mulai hilang.</AncientGravReactor.comps.CompHackable.hackedLetterText>
+  <AncientGravReactor.comps.CompHackable.hackedLetterText>Kamu telah memperoleh gravcore dari reaktor kuno.\n\nReaktor sedang dimatikan dan dampak racun sudah mulai hilang.</AncientGravReactor.comps.CompHackable.hackedLetterText>
   <AncientGravReactor.comps.CompHackable.hackedMessage>{HACKER_labelShort} telah selesai meretas {SUBJECT_definite}.</AncientGravReactor.comps.CompHackable.hackedMessage>
   <AncientGravReactor.comps.CompHackable.notHackedInspectString>Retas untuk mendapatkan gravcore.</AncientGravReactor.comps.CompHackable.notHackedInspectString>
   <AncientGravReactor.comps.CompLetterOnRevealed.label>reaktor kuno</AncientGravReactor.comps.CompLetterOnRevealed.label>
-  <AncientGravReactor.comps.CompLetterOnRevealed.text>kamu telah menemukan reaktor gravitasi kuno. Retas atau hancurkan untuk mendapatkan gravcore dan akhiri dampak beracun. \n\nBerhati-hatilah, ini dapat meledak jika rusak.</AncientGravReactor.comps.CompLetterOnRevealed.text>
+  <AncientGravReactor.comps.CompLetterOnRevealed.text>Kamu telah menemukan reaktor gravitasi kuno. Retas atau hancurkan untuk mendapatkan gravcore dan akhiri dampak beracun. \n\nBerhati-hatilah, ini dapat meledak jika rusak.</AncientGravReactor.comps.CompLetterOnRevealed.text>
   <!-- EN: ancient stockpile entrance -->
   <AncientHatch.label>pintu masuk timbunan kuno</AncientHatch.label>
   <!-- EN: The entrance to a long-abandoned subterranean facility. Hack it to open the hatch. -->
@@ -70,7 +70,7 @@
   <AncientTerraformer.description>Perangkat terraforming kuno yang ditenagai oleh gravcore. Ini mulai tidak berfungsi, menyebabkan suhu turun drastis.\n\nHancurkan terraformer untuk mendapatkan gravcore.</AncientTerraformer.description>
   <AncientTerraformer.comps.CompInspectString.inspectString>berisi: Gravcore</AncientTerraformer.comps.CompInspectString.inspectString>
   <AncientTerraformer.comps.CompLetterOnRevealed.label>terraformer kuno</AncientTerraformer.comps.CompLetterOnRevealed.label>
-  <AncientTerraformer.comps.CompLetterOnRevealed.text>kamu telah menemukan terraformer yang tidak berfungsi. Hancurkan untuk mendapatkan gravcore dan akhiri deep freeze.</AncientTerraformer.comps.CompLetterOnRevealed.text>
+  <AncientTerraformer.comps.CompLetterOnRevealed.text>Kamu telah menemukan terraformer yang tidak berfungsi. Hancurkan untuk mendapatkan gravcore dan akhiri deep freeze.</AncientTerraformer.comps.CompLetterOnRevealed.text>
   <!-- EN: ancient transport pod -->
   <AncientTransportPod.label>pod transportasi kuno</AncientTransportPod.label>
   <!-- EN: An ancient cargo pod capable of carrying people, animals, and items. It's still in working condition. -->
@@ -122,7 +122,7 @@
   <!-- EN: A launchable cargo pod intended to carry mechanoids. It is also usable for people, animals, and items. -->
   <MechanoidDropPod.description>Pod kargo yang dapat diluncurkan dimaksudkan untuk membawa mekanoid. Ini juga dapat digunakan untuk manusia, hewan, dan benda.</MechanoidDropPod.description>
   <!-- EN: mechanoid processor -->
-  <MechanoidProcessor.label>prosesor mekanisoid</MechanoidProcessor.label>
+  <MechanoidProcessor.label>prosesor mekanoid</MechanoidProcessor.label>
   <!-- EN: A powerful mechanoid computer. -->
   <MechanoidProcessor.description>Komputer mekanoid yang kuat.</MechanoidProcessor.description>
   <!-- EN: mechhive birther -->
@@ -134,7 +134,7 @@
   <!-- EN: A node in a distributed mechanoid computation network. -->
   <MechPylon.description>Sebuah node dalam jaringan komputasi mekanoid terdistribusi.</MechPylon.description>
   <!-- EN: mechanoid relay -->
-  <MechRelay.label>relai mekanisoid</MechRelay.label>
+  <MechRelay.label>relai mekanoid</MechRelay.label>
   <!-- EN: A node that coordinates signals across a planet-wide mechanoid communication network. The command signals originate at the mechhive - the center of mechanoid intelligence. -->
   <MechRelay.description>Sebuah node yang mengoordinasikan sinyal di seluruh jaringan komunikasi mekanoid seluruh planet. Sinyal perintah berasal dari mechhive – pusat kecerdasan mekanoid.</MechRelay.description>
   <MechRelay.comps.CompMechRelay.activeInspectString>Retas atau hancurkan stabilisator relai untuk mendapatkan gravcore.</MechRelay.comps.CompMechRelay.activeInspectString>

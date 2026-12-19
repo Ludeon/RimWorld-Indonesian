@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <!-- EN: Gravship -->
-  <Gravship>Gravitasi</Gravship>
+  <Gravship>Gravship</Gravship>
   <!-- EN: no grav engine -->
   <CannotLaunchNoEngine>tidak ada mesin gravitasi</CannotLaunchNoEngine>
   <!-- EN: not enough fuel -->
@@ -15,7 +15,7 @@
   <!-- EN: Substructure blueprints placed -->
   <SubstructureBlueprintsCount>Cetak biru substruktur ditempatkan</SubstructureBlueprintsCount>
   <!-- EN: not connected to grav engine -->
-  <CannotLaunchDisconnected>tidak terhubung ke mesin grav</CannotLaunchDisconnected>
+  <CannotLaunchDisconnected>tidak terhubung ke mesin gravitasi</CannotLaunchDisconnected>
   <!-- EN: no substructure -->
   <CannotLaunchNoSubstructure>tidak ada substruktur</CannotLaunchNoSubstructure>
   <!-- EN: no unblocked functioning thrusters -->
@@ -31,11 +31,11 @@
   <!-- EN: Cannot launch gravship -->
   <CannotPilotGravship>Tidak dapat meluncurkan gravship</CannotPilotGravship>
   <!-- EN: Launch gravship -->
-  <PilotGravship>Luncurkan gravitasi</PilotGravship>
+  <PilotGravship>Luncurkan gravship</PilotGravship>
   <!-- EN: gravship name -->
-  <GravshipName>nama gravitasi</GravshipName>
+  <GravshipName>nama gravship</GravshipName>
   <!-- EN: gravship range -->
-  <GravshipRange>rentang gravitasi</GravshipRange>
+  <GravshipRange>rentang gravship</GravshipRange>
   <!-- EN: stored chemfuel -->
   <StoredChemfuel>bahan bakar kimia yang disimpan</StoredChemfuel>
   <!-- EN: thruster blocked -->
@@ -75,7 +75,7 @@
   <!-- EN: The following thrusters were affected -->
   <ThrustersBrokeDown>Pendorong berikut terpengaruh</ThrustersBrokeDown>
   <!-- EN: No path to gravship -->
-  <NoPathToGravship>Tidak ada jalan menuju gravitasi</NoPathToGravship>
+  <NoPathToGravship>Tidak ada jalan menuju gravship</NoPathToGravship>
   <!-- EN: No path to pilot console -->
   <NoPathToPilotConsole>Tidak ada jalur ke konsol pilot</NoPathToPilotConsole>
   <!-- EN: Pilot console is not accessible from gravship -->
@@ -87,17 +87,17 @@
   <!-- EN: Warning: {0} will be blocked due to being indoors. -->
   <WarningThrusterInside>Peringatan: {0} akan diblokir karena berada di dalam ruangan.</WarningThrusterInside>
   <!-- EN: Max per gravship -->
-  <GravFacilityMaxSimultaneousConnections>Maks per gravitasi</GravFacilityMaxSimultaneousConnections>
+  <GravFacilityMaxSimultaneousConnections>Maks per gravship</GravFacilityMaxSimultaneousConnections>
   <!-- EN: Not connected to gravship -->
-  <ShieldNotConnectedToGravship>Tidak terhubung dengan gravitasi</ShieldNotConnectedToGravship>
+  <ShieldNotConnectedToGravship>Tidak terhubung dengan gravship</ShieldNotConnectedToGravship>
   <!-- EN: Gravship launch called off -->
-  <GravshipLaunchInterrupted>Peluncuran gravitasi dibatalkan</GravshipLaunchInterrupted>
+  <GravshipLaunchInterrupted>Peluncuran gravship dibatalkan</GravshipLaunchInterrupted>
   <!-- EN: Not connected to grav engine. -->
-  <NotConnectedToGravEngine>Tidak terhubung ke mesin grav.</NotConnectedToGravEngine>
+  <NotConnectedToGravEngine>Tidak terhubung ke mesin gravitasi.</NotConnectedToGravEngine>
   <!-- EN: Not functional -->
   <ThrusterNotFunctional>Tidak berfungsi</ThrusterNotFunctional>
   <!-- EN: not connected to grav engine -->
-  <ThrusterNotConnected>tidak terhubung ke mesin grav</ThrusterNotConnected>
+  <ThrusterNotConnected>tidak terhubung ke mesin gravitasi</ThrusterNotConnected>
   <!-- EN: blocked by {0_label} -->
   <ThrusterBlockedBy>diblokir oleh {0_label}</ThrusterBlockedBy>
   <!-- EN: must be outside -->
@@ -111,7 +111,7 @@
   <!-- EN: View range -->
   <ViewRange>Rentang tampilan</ViewRange>
   <!-- EN: View the gravship’s current range on the world map. -->
-  <ViewRangeDesc>Lihat jangkauan gravitasi saat ini di peta dunia.</ViewRangeDesc>
+  <ViewRangeDesc>Lihat jangkauan gravship saat ini di peta dunia.</ViewRangeDesc>
   <!-- EN: Landmark -->
   <Landmark>Tengara</Landmark>
   <!-- EN: {ANIMALKIND_label} habitat -->
@@ -149,7 +149,7 @@
   <!-- EN: cannot function in vacuum. -->
   <CannotFunctionInVacuum>tidak dapat berfungsi dalam ruang hampa.</CannotFunctionInVacuum>
   <!-- EN: Gravship -->
-  <GravshipOnTileInspectString>Gravitasi</GravshipOnTileInspectString>
+  <GravshipOnTileInspectString>Gravship</GravshipOnTileInspectString>
   <!-- EN: Hack to open. -->
   <HackableDoorLocked>Retas untuk membuka.</HackableDoorLocked>
   <!-- EN: Fish -->
@@ -221,9 +221,9 @@
   <!-- EN: Ancient grav engine -->
   <LetterAncientGravEngineDiscoveredLabel>Mesin gravitasi kuno</LetterAncientGravEngineDiscoveredLabel>
   <!-- EN: You've discovered an ancient grav engine. Destroy it to obtain a gravcore. -->
-  <LetterAncientGravEngineDiscovered>kamu telah menemukan mesin gravitasi kuno. Hancurkan untuk mendapatkan gravcore.</LetterAncientGravEngineDiscovered>
+  <LetterAncientGravEngineDiscovered>Kamu telah menemukan mesin gravitasi kuno. Hancurkan untuk mendapatkan gravcore.</LetterAncientGravEngineDiscovered>
   <!-- EN: Gravship -->
-  <PlayerPawnsArriveMethod_Gravship>Gravitasi</PlayerPawnsArriveMethod_Gravship>
+  <PlayerPawnsArriveMethod_Gravship>Gravship</PlayerPawnsArriveMethod_Gravship>
   <!-- EN: Toggle displaying expanding icons for landmarks. -->
   <ShowExpandingLandmarksToggleButton>Beralih menampilkan ikon perluasan untuk landmark.</ShowExpandingLandmarksToggleButton>
   <!-- EN: Before {PAWN_nameDef} stands the cerebrex core - a massive brain-like neural mesh that commands mechanoids across the planet.\n\nWith its stabilizers destroyed, {PAWN_nameDef} can now access it directly... but what should {PAWN_pronoun} do with that power? -->
@@ -257,11 +257,11 @@
   <!-- EN: Unique weapon -->
   <UniqueWeapon>Senjata unik</UniqueWeapon>
   <!-- EN: Reforming a caravan will abandon your gravship. Are you sure you want to continue?\n\nTo leave with your gravship, select the gravship's pilot console, then select 'launch'. -->
-  <ConfirmLoseGravship>Mereformasi karavan akan meninggalkan gravitasi kamu. Apakah kamu yakin ingin melanjutkan?\n\nUntuk keluar dengan gravship kamu, pilih konsol pilot gravship, lalu pilih 'launch'.</ConfirmLoseGravship>
+  <ConfirmLoseGravship>Mereformasi karavan akan meninggalkan gravship kamu. Apakah kamu yakin ingin melanjutkan?\n\nUntuk keluar dengan gravship kamu, pilih konsol pilot gravship, lalu pilih 'launch'.</ConfirmLoseGravship>
   <!-- EN: Reforming a caravan will abandon your shuttle. Are you sure you want to continue?\n\nTo leave with your shuttle, select the shuttle, then select 'launch'. -->
-  <ConfirmLoseShuttle>Mereformasi karavan akan meninggalkan pesawat ulang-alik kamu. kamu yakin ingin melanjutkan?\n\nUntuk berangkat dengan antar-jemput kamu, pilih antar-jemput, lalu pilih 'luncurkan'.</ConfirmLoseShuttle>
+  <ConfirmLoseShuttle>Mereformasi karavan akan meninggalkan pesawat ulang-alik kamu. Kamu yakin ingin melanjutkan?\n\nUntuk berangkat dengan antar-jemput kamu, pilih antar-jemput, lalu pilih 'luncurkan'.</ConfirmLoseShuttle>
   <!-- EN: Discover a quest -->
-  <BookHasQuest>Temukan sebuah pencarian</BookHasQuest>
+  <BookHasQuest>Temukan sebuah misi</BookHasQuest>
   <!-- EN: discovered -->
   <DiscoveredQuest>telah menemukan</DiscoveredQuest>
   <!-- EN: Your orbital scanner has detected -->

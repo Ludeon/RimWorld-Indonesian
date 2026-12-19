@@ -21,13 +21,13 @@
   <DestroyedSpaceSettlement.description>Permukiman yang hancur.</DestroyedSpaceSettlement.description>
   <Gravship.label>gravship</Gravship.label>
   <!-- EN: A gravship in flight. -->
-  <Gravship.description>Sebuah gravitasi dalam penerbangan.</Gravship.description>
+  <Gravship.description>Sebuah gravship dalam penerbangan.</Gravship.description>
   <!-- EN: gravship launch -->
-  <GravshipLaunch.label>peluncuran gravitasi</GravshipLaunch.label>
+  <GravshipLaunch.label>peluncuran gravship</GravshipLaunch.label>
   <!-- EN: The launch site of a gravship. -->
-  <GravshipLaunch.description>Tempat peluncuran sebuah kapal gravship.</GravshipLaunch.description>
+  <GravshipLaunch.description>Tempat peluncuran sebuah gravship.</GravshipLaunch.description>
   <!-- EN: mechhive -->
-  <Mechhive.label>sarang lebah</Mechhive.label>
+  <Mechhive.label>mechhive</Mechhive.label>
   <!-- EN: orbital item stash -->
   <OrbitalItemStash.label>simpanan item orbital</OrbitalItemStash.label>
   <OrbitalItemStash.description>Asteroid batu vakum yang telah lama ditarik ke orbit mengelilingi planet ini sebagai bagian dari operasi penambangan. Sebagian besar sumber daya berharga telah habis dari asteroid ini.\n\nLokasi ini dapat dicapai menggunakan transport pod, pesawat ulang-alik, atau gravship.</OrbitalItemStash.description>
@@ -40,7 +40,7 @@
   <!-- EN: orbital settlement -->
   <SpaceSettlement.label>permukiman orbital</SpaceSettlement.label>
   <!-- EN: An orbital platform controlled by another human faction. They won't appreciate visitors.\n\nThese platforms have long-range automatic weapon systems capable of destroying incoming ships. They can only safely be approached by a gravship with a signal jammer. -->
-  <SpaceSettlement.description>Platform orbital yang dikendalikan oleh faksi manusia lain. Mereka tidak akan menghargai pengunjung.\n\nPlatform ini memiliki sistem senjata otomatis jarak jauh yang mampu menghancurkan kapal yang masuk. Mereka hanya dapat didekati dengan aman menggunakan gravitasi yang dilengkapi pengacau sinyal.</SpaceSettlement.description>
+  <SpaceSettlement.description>Platform orbital yang dikendalikan oleh faksi manusia lain. Mereka tidak akan menghargai pengunjung.\n\nPlatform ini memiliki sistem senjata otomatis jarak jauh yang mampu menghancurkan kapal yang masuk. Mereka hanya dapat didekati dengan aman menggunakan gravship yang dilengkapi pengacau sinyal.</SpaceSettlement.description>
   <!-- EN: space site -->
   <SpaceSite.label>situs luar angkasa</SpaceSite.label>
 </LanguageData>
