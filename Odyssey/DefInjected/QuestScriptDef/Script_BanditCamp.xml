@@ -62,7 +62,7 @@
     <li>questMapText-&gt;pedagang berhati-hatilah - penjahat</li>
   </OpportunitySite_BanditCamp_Giver.questSubjectRules.rulesStrings>
   <OpportunitySite_BanditCamp_Giver.LetterLabelQuestExpired.slateRef>Quest kedaluwarsa: [resolvedQuestName]</OpportunitySite_BanditCamp_Giver.LetterLabelQuestExpired.slateRef>
-  <OpportunitySite_BanditCamp_Giver.LetterTextQuestExpired.slateRef>Kamp bandit telah berkemas dan melanjutkan perjalanan. Pencarian [resolvedQuestName] telah kedaluwarsa.</OpportunitySite_BanditCamp_Giver.LetterTextQuestExpired.slateRef>
-  <OpportunitySite_BanditCamp_Giver.LetterLabelQuestFailed.slateRef>Pencarian gagal: [resolvedQuestName]</OpportunitySite_BanditCamp_Giver.LetterLabelQuestFailed.slateRef>
-  <OpportunitySite_BanditCamp_Giver.LetterTextQuestFailed.slateRef>Setelah ditemukan, kamp bandit telah bubar. Pencarian [resolvedQuestName] telah berakhir.</OpportunitySite_BanditCamp_Giver.LetterTextQuestFailed.slateRef>
+  <OpportunitySite_BanditCamp_Giver.LetterTextQuestExpired.slateRef>Kamp bandit telah berkemas dan melanjutkan perjalanan. Misi [resolvedQuestName] telah kedaluwarsa.</OpportunitySite_BanditCamp_Giver.LetterTextQuestExpired.slateRef>
+  <OpportunitySite_BanditCamp_Giver.LetterLabelQuestFailed.slateRef>Misi gagal: [resolvedQuestName]</OpportunitySite_BanditCamp_Giver.LetterLabelQuestFailed.slateRef>
+  <OpportunitySite_BanditCamp_Giver.LetterTextQuestFailed.slateRef>Setelah ditemukan, kamp bandit telah bubar. Misi [resolvedQuestName] telah berakhir.</OpportunitySite_BanditCamp_Giver.LetterTextQuestFailed.slateRef>
 </LanguageData>

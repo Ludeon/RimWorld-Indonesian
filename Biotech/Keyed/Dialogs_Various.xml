@@ -215,9 +215,9 @@
   <!-- EN: Change when mechanoids will start and stop charging.\n\nMechanoids with energy below this range will automatically seek out a recharger. They will stop charging once they reach the top of this range. These settings only apply in work mode. -->
   <MechRechargeSettingsExplanation>Ubah kapan mekanoid mulai dan berhenti mengisi daya.\n\nMekanoid dengan energi di bawah rentang ini akan otomatis mencari pengisi ulang. Mereka akan berhenti mengisi daya setelah mencapai batas atas rentang ini. Pengaturan ini hanya berlaku dalam mode kerja.</MechRechargeSettingsExplanation>
   <!-- EN: Work skill -->
-  <MechWorkSkill>Keterampilan kerja</MechWorkSkill>
+  <MechWorkSkill>Keahlian kerja</MechWorkSkill>
   <!-- EN: The skill level that this mechanoid acts with. -->
-  <MechWorkSkillDesc>Tingkat keterampilan yang digunakan mekanoid ini.</MechWorkSkillDesc>
+  <MechWorkSkillDesc>Tingkat keahlian yang digunakan mekanoid ini.</MechWorkSkillDesc>
   <!-- EN: Any mech -->
   <AnyMech>Mek apa saja</AnyMech>
   <!-- EN: Any human -->

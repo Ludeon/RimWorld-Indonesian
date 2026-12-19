@@ -191,7 +191,7 @@
   <!-- EN: aptitudes -->
   <AptitudePlural>bakat</AptitudePlural>
   <!-- EN: Aptitude makes an individual perform at a higher or lower level than their learned skill.\n\nFor example, an aptitude of +1 for a skill means that a person with level 5 in that skill will perform as though they were at level 6.\n\nThe total value cannot exceed level 20 or fall below level 1. -->
-  <AptitudesDesc>Bakat membuat seseorang tampil pada tingkat yang lebih tinggi atau lebih rendah daripada keterampilan yang dipelajarinya.\n\nMisalnya, bakat +1 untuk suatu keterampilan berarti orang dengan tingkat 5 dalam keterampilan itu akan tampil seolah-olah berada di tingkat 6.\n\nNilai total tidak dapat melebihi tingkat 20 atau turun di bawah tingkat 1.</AptitudesDesc>
+  <AptitudesDesc>Bakat membuat seseorang tampil pada tingkat yang lebih tinggi atau lebih rendah daripada keahlian yang dipelajarinya.\n\nMisalnya, bakat +1 untuk suatu keahlian berarti orang dengan tingkat 5 dalam keahlian itu akan tampil seolah-olah berada di tingkat 6.\n\nNilai total tidak dapat melebihi tingkat 20 atau turun di bawah tingkat 1.</AptitudesDesc>
   <!-- EN: Father -->
   <FatherTip>Ayah</FatherTip>
   <!-- EN: Genetic mother -->
@@ -329,7 +329,7 @@
   <!-- EN: Implant this into a person to partially override their genetic code.\n\nThis is a surgical operation, so it requires a doctor, medical bed and {MEDICINEAMOUNT} medicine. -->
   <ImplantXenogermDesc>Tanamkan ini ke seseorang untuk menimpa sebagian kode genetiknya.\n\nIni adalah operasi bedah, jadi memerlukan dokter, tempat tidur medis, dan {MEDICINEAMOUNT} obat.</ImplantXenogermDesc>
   <!-- EN: Implanting a xenogerm will put {PAWN_nameDef} in a coma as the xenogerm integrates itself. On average, this lasts for {COMADURATION}. The length of the coma is dependent on the doctor's medical skill and the quality of your medical facilities. -->
-  <ImplantXenogermWarningDesc>Menanamkan xenogerm akan membuat {PAWN_nameDef} koma saat xenogerm berintegrasi. Rata-rata, ini berlangsung selama {COMADURATION}. Lama koma bergantung pada keterampilan medis dokter dan kualitas fasilitas medismu.</ImplantXenogermWarningDesc>
+  <ImplantXenogermWarningDesc>Menanamkan xenogerm akan membuat {PAWN_nameDef} koma saat xenogerm berintegrasi. Rata-rata, ini berlangsung selama {COMADURATION}. Lama koma bergantung pada keahlian medis dokter dan kualitas fasilitas medismu.</ImplantXenogermWarningDesc>
   <!-- EN: Additionally, implanting a xenogerm will overwrite existing xenogenes. {PAWN_nameDef}'s current xenotype is '{XENOTYPE}'. {PAWN_pronoun} has the following xenogenes:\n{XENOGENES} -->
   <ImplantXenogermWarningOverwriteXenogenes>Selain itu, menanamkan xenogerm akan menimpa xenogen yang sudah ada. Xenotipe {PAWN_nameDef} saat ini adalah '{XENOTYPE}'. {PAWN_pronoun} memiliki xenogen berikut:\n{XENOGENES}</ImplantXenogermWarningOverwriteXenogenes>
   <!-- EN: After implantation, {PAWN_nameDef} will have a metabolism value of {MET} and a food consumption multiplier of {CONSUMPTION}. -->
@@ -409,7 +409,7 @@
   <!-- EN: Children want to learn from different activities at different times. -->
   <LearningDesireTooltip>Anak-anak ingin belajar dari aktivitas yang berbeda pada waktu yang berbeda.</LearningDesireTooltip>
   <!-- EN: Development health is the average of a child's learning need since their last birthday.\n\nChildren with higher development health will have more options during growth moments and will gain more passions for skills. -->
-  <DevelopmentHealthGizmoTooltip>Kesehatan perkembangan adalah rata-rata kebutuhan belajar anak sejak ulang tahun terakhirnya.\n\nAnak-anak dengan kesehatan perkembangan lebih tinggi akan memiliki lebih banyak pilihan selama momen pertumbuhan dan akan mendapatkan lebih banyak minat untuk keterampilan.</DevelopmentHealthGizmoTooltip>
+  <DevelopmentHealthGizmoTooltip>Kesehatan perkembangan adalah rata-rata kebutuhan belajar anak sejak ulang tahun terakhirnya.\n\nAnak-anak dengan kesehatan perkembangan lebih tinggi akan memiliki lebih banyak pilihan selama momen pertumbuhan dan akan mendapatkan lebih banyak minat untuk keahlian.</DevelopmentHealthGizmoTooltip>
   <!-- EN: Must not be placed close to another {0_label} -->
   <MustNotBePlacedCloseToAnother>Tidak boleh ditempatkan dekat dengan {0_label} lain</MustNotBePlacedCloseToAnother>
   <!-- EN: Next terrain pollution in -->

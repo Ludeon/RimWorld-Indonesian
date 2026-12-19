@@ -1,17 +1,17 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <!-- EN: Gravship range offset -->
-  <StatsReport_GravshipRangeOffset>Rentang gravitasi diimbangi</StatsReport_GravshipRangeOffset>
+  <StatsReport_GravshipRangeOffset>Penyesuaian rentang gravship</StatsReport_GravshipRangeOffset>
   <!-- EN: How much further this building lets a gravship travel on the world map. -->
-  <StatsReport_GravshipRangeOffset_Desc>Seberapa jauh bangunan ini memungkinkan sebuah kapal gravitasi melakukan perjalanan di peta dunia.</StatsReport_GravshipRangeOffset_Desc>
+  <StatsReport_GravshipRangeOffset_Desc>Seberapa jauh bangunan ini memungkinkan sebuah gravship melakukan perjalanan di peta dunia.</StatsReport_GravshipRangeOffset_Desc>
   <!-- EN: Fuel savings -->
   <StatsReport_GravshipFuelSavings>Penghematan bahan bakar</StatsReport_GravshipFuelSavings>
   <!-- EN: How much this building reduces fuel needed for gravship travel. -->
-  <StatsReport_GravshipFuelSavings_Desc>Seberapa besar bangunan ini mengurangi kebutuhan bahan bakar untuk perjalanan gravitasi.</StatsReport_GravshipFuelSavings_Desc>
+  <StatsReport_GravshipFuelSavings_Desc>Seberapa besar bangunan ini mengurangi kebutuhan bahan bakar untuk perjalanan gravship.</StatsReport_GravshipFuelSavings_Desc>
   <!-- EN: Fuel consumption -->
   <StatsReport_GravEngineFuelConsumption>Konsumsi bahan bakar</StatsReport_GravEngineFuelConsumption>
   <!-- EN: A multiplier on how much fuel is needed during gravship travel. -->
-  <StatsReport_GravEngineFuelConsumption_Desc>Pengganda berapa banyak bahan bakar yang dibutuhkan selama perjalanan gravitasi.</StatsReport_GravEngineFuelConsumption_Desc>
+  <StatsReport_GravEngineFuelConsumption_Desc>Pengganda berapa banyak bahan bakar yang dibutuhkan selama perjalanan gravship.</StatsReport_GravEngineFuelConsumption_Desc>
   <!-- EN: Traits -->
   <Stat_ThingUniqueWeaponTrait_Label>Sifat-sifat</Stat_ThingUniqueWeaponTrait_Label>
   <!-- EN: This weapon's individual traits. -->

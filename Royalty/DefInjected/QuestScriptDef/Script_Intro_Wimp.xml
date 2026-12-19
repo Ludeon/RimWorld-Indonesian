@@ -71,7 +71,7 @@
   <!-- EN: The shuttle sent to collect [asker_nameDef] has been left behind. [asker_pronoun] will now leave on foot. -->
   <Intro_Wimp.root.nodes.pickupShipThingLeftBehind.node.nodes.Letter.text.slateRef>Pesawat ulang-alik yang dikirim untuk mengambil [asker_nameDef] telah tertinggal. [asker_pronoun] sekarang akan berangkat dengan berjalan kaki.</Intro_Wimp.root.nodes.pickupShipThingLeftBehind.node.nodes.Letter.text.slateRef>
   <!-- EN: Quest failed: [resolvedQuestName] -->
-  <Intro_Wimp.LetterLabelQuestFailed.slateRef>Pencarian gagal: [resolvedQuestName]</Intro_Wimp.LetterLabelQuestFailed.slateRef>
+  <Intro_Wimp.LetterLabelQuestFailed.slateRef>Misi gagal: [resolvedQuestName]</Intro_Wimp.LetterLabelQuestFailed.slateRef>
   <!-- EN: The shuttle sent to collect [asker_nameDef] has departed without [asker_objective]. [asker_pronoun] will now leave on foot. [failLetterEndingCommon] -->
   <Intro_Wimp.LetterTextQuestFailed.slateRef>Pesawat ulang-alik yang dikirim untuk mengambil [asker_nameDef] telah berangkat tanpa [asker_objective]. [asker_pronoun] sekarang akan berangkat dengan berjalan kaki. [failLetterEndingCommon]</Intro_Wimp.LetterTextQuestFailed.slateRef>
 </LanguageData>

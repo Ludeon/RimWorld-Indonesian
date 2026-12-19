@@ -113,9 +113,9 @@
   <!-- EN: {0_nameDef} is now old enough to do the following work -->
   <BirthdayBiologicalAgeWorkTypes>{0_nameDef} sekarang cukup besar untuk melakukan pekerjaan berikut</BirthdayBiologicalAgeWorkTypes>
   <!-- EN: Choose 1 skill for {0_nameDef} to increase {0_possessive} passion for -->
-  <BirthdayPickPassion>Pilih 1 keterampilan untuk {0_nameDef} guna meningkatkan minat {0_possessive}</BirthdayPickPassion>
+  <BirthdayPickPassion>Pilih 1 keahlian untuk {0_nameDef} guna meningkatkan minat {0_possessive}</BirthdayPickPassion>
   <!-- EN: Choose {1} skills for {0_nameDef} to increase {0_possessive} passion for -->
-  <BirthdayPickPassions>Pilih {1} keterampilan untuk {0_nameDef} guna meningkatkan minat {0_possessive}</BirthdayPickPassions>
+  <BirthdayPickPassions>Pilih {1} keahlian untuk {0_nameDef} guna meningkatkan minat {0_possessive}</BirthdayPickPassions>
   <!-- EN: Choose a trait for {0_nameDef} to gain -->
   <BirthdayPickTrait>Pilih sifat yang akan diperoleh {0_nameDef}</BirthdayPickTrait>
   <!-- EN: When this growth moment happened, {0_nameDef} was at growth tier {1}. Children at higher growth tiers get more trait and passion options to choose from, and more passions overall. Satisfying the learning need helps the child gain growth tiers faster. Growth tiers are reset after each growth moment. -->
@@ -165,7 +165,7 @@
   <!-- EN: Instead, {PAWN_pronoun} has fallen into a regeneration coma. -->
   <LetterTextRegenerationComa>Sebagai gantinya, {PAWN_pronoun} jatuh ke dalam koma regenerasi.</LetterTextRegenerationComa>
   <!-- EN: Due to the neural shock of traumatic deathrest, {PAWN_nameDef} has lost {XPLOSS} XP in {PAWN_possessive} {SKILL} skill. -->
-  <DeathrestLostSkill>Karena syok saraf dari deathrest traumatis, {PAWN_nameDef} kehilangan {XPLOSS} XP dalam keterampilan {SKILL} {PAWN_possessive}.</DeathrestLostSkill>
+  <DeathrestLostSkill>Karena syok saraf dari deathrest traumatis, {PAWN_nameDef} kehilangan {XPLOSS} XP dalam keahlian {SKILL} {PAWN_possessive}.</DeathrestLostSkill>
   <!-- EN: Lethal damage taken. -->
   <DeathrestLethalDamage>Mengalami kerusakan mematikan.</DeathrestLethalDamage>
   <!-- EN: Xenogerm implantation -->

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <AdvancedGravtech.label>teknologi gravitasi canggih</AdvancedGravtech.label>
-  <AdvancedGravtech.description>Bangun bagian gravitasi tingkat lanjut.</AdvancedGravtech.description>
+  <AdvancedGravtech.description>Bangun komponen gravship tingkat lanjut.</AdvancedGravtech.description>
   <!-- EN:
     <li>subject->teknologi gravitasi canggih</li>
     <li>subject_story->meneliti komponen gravitasi tingkat lanjut</li>
@@ -9,18 +9,18 @@
   -->
   <AdvancedGravtech.generalRules.rulesStrings>
     <li>subject-&gt;teknologi gravitasi canggih</li>
-    <li>subject_story-&gt;meneliti komponen gravitasi tingkat lanjut</li>
+    <li>subject_story-&gt;meneliti komponen gravship tingkat lanjut</li>
     <li>subject_gerund-&gt;meneliti gangguan sinyal</li>
   </AdvancedGravtech.generalRules.rulesStrings>
   <BasicGravtech.label>teknologi gravitasi dasar</BasicGravtech.label>
-  <BasicGravtech.description>Bangun gravship dan gunakan untuk menjelajahi planet ini. Tanpa grav jangkar, meluncurkan gravship akan meninggalkan peta kamu saat ini.</BasicGravtech.description>
+  <BasicGravtech.description>Bangun gravship dan gunakan untuk menjelajahi planet ini. Tanpa jangkar gravitasi, meluncurkan gravship akan meninggalkan peta kamu saat ini.</BasicGravtech.description>
   <!-- EN:
     <li>subject->gravitasi</li>
     <li>subject_story->menerbangkan gravship untuk perusahaan pariwisata</li>
     <li>subject_gerund->membangun gravship</li>
   -->
   <BasicGravtech.generalRules.rulesStrings>
-    <li>subject-&gt;gravitasi</li>
+    <li>subject-&gt;gravship</li>
     <li>subject_story-&gt;menerbangkan gravship untuk perusahaan pariwisata</li>
     <li>subject_gerund-&gt;membangun gravship</li>
   </BasicGravtech.generalRules.rulesStrings>
@@ -37,7 +37,7 @@
     <li>subject_gerund-&gt;membuat senjata balok</li>
   </BeamWeapons.generalRules.rulesStrings>
   <Fishing.label>penangkapan ikan</Fishing.label>
-  <Fishing.description>Tempatkan zona di mana kolonis kamu bisa memancing.</Fishing.description>
+  <Fishing.description>Tempatkan zona agar kolonis kamu bisa memancing.</Fishing.description>
   <Fishing.customUnlockTexts.0>Zona memancing</Fishing.customUnlockTexts.0>
   <!-- EN:
     <li>subject->penangkapan ikan</li>
@@ -50,7 +50,7 @@
     <li>subject_gerund-&gt;penangkapan ikan</li>
   </Fishing.generalRules.rulesStrings>
   <HeavyBridges.label>jembatan berat</HeavyBridges.label>
-  <HeavyBridges.description>Bangun jembatan berat yang menopang bangunan berat. kamu dapat menggunakan ini untuk membangun seluruh koloni di atas air.</HeavyBridges.description>
+  <HeavyBridges.description>Bangun jembatan berat yang menopang bangunan berat. Kamu dapat menggunakan ini untuk membangun seluruh koloni di atas air.</HeavyBridges.description>
   <!-- EN:
     <li>subject->konstruksi</li>
     <li>subject_story->jembatan yang dibangun</li>
@@ -87,11 +87,11 @@
   -->
   <OrbitalTech.generalRules.rulesStrings>
     <li>subject-&gt;pakaian orbital</li>
-    <li>subject_story-&gt;rakitan liner untuk pakaian vakum</li>
-    <li>subject_story-&gt;pakaian vakum yang telah diuji</li>
+    <li>subject_story-&gt;rakitan liner untuk baju antariksa</li>
+    <li>subject_story-&gt;baju antariksa yang telah diuji</li>
     <li>subject_story-&gt;mengembangkan teknologi rebreathing</li>
     <li>subject_story-&gt;mempelajari efek radiasi ruang angkasa pada jaringan manusia</li>
-    <li>subject_gerund-&gt;merakit pakaian vakum</li>
+    <li>subject_gerund-&gt;merakit baju antariksa</li>
     <li>subject_gerund-&gt;merakit alat bantu pernapasan</li>
     <li>subject_gerund-&gt;pengujian vakum</li>
   </OrbitalTech.generalRules.rulesStrings>
@@ -113,7 +113,7 @@
   </Shuttles.generalRules.rulesStrings>
   <StandardGravtech.label>teknologi gravitasi standar</StandardGravtech.label>
   <StandardGravtech.description>Bangun bagian gravship yang rumit.</StandardGravtech.description>
-  <StandardGravtech.discoveredLetterText>kamu sekarang memiliki teknologi untuk membuat pendorong besar. Ini memerlukan blok batu vakum yang dapat diperoleh dari asteroid yang mengorbit.\n\nkamu dapat melakukan perjalanan ke lokasi orbit menggunakan transport pod, pesawat ulang-alik, atau gravship. Pastikan untuk melengkapi kolonis kamu dengan pakaian vakum atau baju besi canggih lainnya untuk bertahan hidup di luar angkasa.</StandardGravtech.discoveredLetterText>
+  <StandardGravtech.discoveredLetterText>Kamu sekarang memiliki teknologi untuk membuat pendorong besar. Ini memerlukan blok batu vakum yang dapat diperoleh dari asteroid yang mengorbit.\n\nKamu dapat melakukan perjalanan ke lokasi orbit menggunakan transport pod, pesawat ulang-alik, atau gravship. Pastikan untuk melengkapi kolonis kamu dengan baju antariksa atau baju besi canggih lainnya untuk bertahan hidup di luar angkasa.</StandardGravtech.discoveredLetterText>
   <StandardGravtech.discoveredLetterTitle>Tentang: Mendapatkan batu vakum</StandardGravtech.discoveredLetterTitle>
   <!-- EN:
     <li>subject->gravtech</li>
@@ -121,8 +121,8 @@
     <li>subject_gerund->meneliti gravitasi</li>
   -->
   <StandardGravtech.generalRules.rulesStrings>
-    <li>subject-&gt;gravtech</li>
-    <li>subject_story-&gt;meneliti komponen gravitasi yang kompleks</li>
-    <li>subject_gerund-&gt;meneliti gravitasi</li>
+    <li>subject-&gt;teknologi gravitasi</li>
+    <li>subject_story-&gt;meneliti komponen gravship yang kompleks</li>
+    <li>subject_gerund-&gt;meneliti gravship</li>
   </StandardGravtech.generalRules.rulesStrings>
 </LanguageData>

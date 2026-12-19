@@ -15,19 +15,19 @@
   <!-- EN: poor {0} -->
   <AptitudePoor.label>{0} buruk</AptitudePoor.label>
   <!-- EN: The carrier's aptitude in {0} is reduced by 4. Aptitude acts like an offset on skill level. -->
-  <AptitudePoor.description>Bakat pembawa pada {0} berkurang 4. Bakat bertindak seperti pengimbang pada tingkat keterampilan.</AptitudePoor.description>
+  <AptitudePoor.description>Bakat pembawa pada {0} berkurang 4. Bakat bertindak seperti pengimbang pada tingkat keahlian.</AptitudePoor.description>
   <!-- EN: great {0} -->
   <AptitudeRemarkable.label>{0} hebat</AptitudeRemarkable.label>
   <!-- EN: The carrier's aptitude in {0} is increased by 8. Aptitude acts like an offset on skill level. Additionally, one level of passion is added to {0}. -->
-  <AptitudeRemarkable.description>Bakat pembawa pada {0} meningkat 8. Bakat bertindak seperti pengimbang pada tingkat keterampilan. Selain itu, satu tingkat minat ditambahkan ke {0}.</AptitudeRemarkable.description>
+  <AptitudeRemarkable.description>Bakat pembawa pada {0} meningkat 8. Bakat bertindak seperti pengimbang pada tingkat keahlian. Selain itu, satu tingkat minat ditambahkan ke {0}.</AptitudeRemarkable.description>
   <!-- EN: strong {0} -->
   <AptitudeStrong.label>{0} kuat</AptitudeStrong.label>
   <!-- EN: The carrier's aptitude in {0} is increased by 4. Aptitude acts like an offset on skill level. -->
-  <AptitudeStrong.description>Bakat pembawa pada {0} meningkat 4. Bakat bertindak seperti pengimbang pada tingkat keterampilan.</AptitudeStrong.description>
+  <AptitudeStrong.description>Bakat pembawa pada {0} meningkat 4. Bakat bertindak seperti pengimbang pada tingkat keahlian.</AptitudeStrong.description>
   <!-- EN: awful {0} -->
   <AptitudeTerrible.label>{0} mengerikan</AptitudeTerrible.label>
   <!-- EN: The carrier's aptitude in {0} is reduced by 8. Aptitude acts like an offset on skill level. Additionally, all passion is removed from {0}. -->
-  <AptitudeTerrible.description>Bakat pembawa pada {0} berkurang 8. Bakat bertindak seperti pengimbang pada tingkat keterampilan. Selain itu, semua minat pada {0} dihapus.</AptitudeTerrible.description>
+  <AptitudeTerrible.description>Bakat pembawa pada {0} berkurang 8. Bakat bertindak seperti pengimbang pada tingkat keahlian. Selain itu, semua minat pada {0} dihapus.</AptitudeTerrible.description>
   <!-- EN: {0} dependency -->
   <ChemicalDependency.label>ketergantungan {0}</ChemicalDependency.label>
   <!-- EN: Carriers of this gene need to ingest {0} on a regular basis to survive. After {DEFICIENCYDURATION} without {0}, carriers will suffer from {0} deficiency. After {COMADURATION}, they will fall into a coma. After {DEATHDURATION}, they will die. -->

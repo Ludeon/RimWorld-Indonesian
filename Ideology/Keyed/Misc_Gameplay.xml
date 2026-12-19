@@ -223,9 +223,9 @@
   <!-- EN: Everyone participating in the ritual gained a one-day work focus buff ({PERCENTAGE} global work speed)! -->
   <RitualOutcomeExtraDesc_DancePartyWorkFocus>Semua peserta ritual mendapatkan buff fokus kerja satu hari (kecepatan kerja global {PERCENTAGE})!</RitualOutcomeExtraDesc_DancePartyWorkFocus>
   <!-- EN: Thanks to a satisfying blinding ritual, {PAWN_labelShort} gained a psylink level! -->
-  <RitualOutcomeExtraDesc_BlindingPsylink>Berkat ritual pembuatan buta yang memuaskan, {PAWN_labelShort} mendapatkan satu tingkat psylink!</RitualOutcomeExtraDesc_BlindingPsylink>
+  <RitualOutcomeExtraDesc_BlindingPsylink>Berkat ritual pembuatan buta yang memuaskan, {PAWN_labelShort} mendapatkan satu tingkat psilink!</RitualOutcomeExtraDesc_BlindingPsylink>
   <!-- EN: With a new pyslink level {PAWN_pronoun} gained a {0} psycast. -->
-  <RitualOutcomeExtraDesc_BlindingPsylinkAbility>Dengan tingkat psylink baru {PAWN_pronoun} mendapatkan psycast {0}.</RitualOutcomeExtraDesc_BlindingPsylinkAbility>
+  <RitualOutcomeExtraDesc_BlindingPsylinkAbility>Dengan tingkat psilink baru {PAWN_pronoun} mendapatkan psycast {0}.</RitualOutcomeExtraDesc_BlindingPsylinkAbility>
   <!-- EN: Thanks to a satisfying {RITUAL}, {PAWN_labelShort} gained {INSPIRATION}! -->
   <RitualOutcomeExtraDesc_ConsumableInspiration>Berkat {RITUAL} yang memuaskan, {PAWN_labelShort} mendapatkan {INSPIRATION}!</RitualOutcomeExtraDesc_ConsumableInspiration>
   <!-- EN: Your skylanterns have attracted some friendly travelers. They will visit and leave a gift. -->
@@ -487,9 +487,9 @@
   <!-- EN: Ready -->
   <RechargeableReady>Siap</RechargeableReady>
   <!-- EN: Skill -->
-  <RoleRequirementSkill>Keterampilan</RoleRequirementSkill>
+  <RoleRequirementSkill>Keahlian</RoleRequirementSkill>
   <!-- EN: Any of skills -->
-  <RoleRequirementSkillAny>Salah satu keterampilan</RoleRequirementSkillAny>
+  <RoleRequirementSkillAny>Salah satu keahlian</RoleRequirementSkillAny>
   <!-- EN: Won't use ranged weapons -->
   <RoleEffectWontUseRangedWeapons>Tidak akan menggunakan senjata jarak jauh</RoleEffectWontUseRangedWeapons>
   <!-- EN: Won't use melee weapons -->
@@ -591,7 +591,7 @@
   <!-- EN: One of these conditions will be healed -->
   <HealingCycleOneWillHeal>Salah satu kondisi berikut akan sembuh</HealingCycleOneWillHeal>
   <!-- EN: Missing required research -->
-  <MissingRequiredResearch>Riset diperlukan tidak ada</MissingRequiredResearch>
+  <MissingRequiredResearch>Penelitian diperlukan tidak ada</MissingRequiredResearch>
   <!-- EN: Requires -->
   <BiosculpterRequiresIngredients>Memerlukan</BiosculpterRequiresIngredients>
   <!-- EN: On completion of the {CYCLE} cycle, the following will occur -->

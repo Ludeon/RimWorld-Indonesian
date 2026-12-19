@@ -1,7 +1,56 @@
 # Changelog
 
 Semua perubahan penting paket bahasa ini dicatat di sini.
-Versi mengikuti pola `v<versi game>.<revisi>` (rilis terakhir sebelum ini: v1.7.9).
+Versi mengikuti pola `v<versi game>.<revisi>` (rilis terakhir sebelum ini: v1.7.10).
+
+## v1.7.11 — 19 Desember 2026
+
+Rilis untuk RimWorld 1.6 dan 1.7. Basis: **v1.7.10**. Fokus rilis ini adalah
+audit terjemahan seluruh DLC (Royalty, Ideology, Biotech, Anomaly, Odyssey):
+**407 baris di 154 file** diperbaiki — 403 usulan audit + 4 label/questName
+`mechhive` opsional.
+
+### Perbaikan utama
+
+- **Biotech (4 critical, grammar):** memulihkan nama rule/token LHS
+  `sanguophage*` dan placeholder `[sanguophage*]` yang sempat diterjemahkan
+  menjadi `sanguofag*`; RHS tetap memakai `sanguofag`.
+- **Placeholder (12 baris high):** Anomaly 4 dan Ideology 8 baris; token/
+  placeholder disamakan kembali dengan EN.
+- **Odyssey — `gravship` (96 baris):** “gravitasi”/“kapal gravitasi”/
+  “gragship” untuk kapal → `gravship`; `grav engine` → “mesin gravitasi”;
+  `gravtech` → “teknologi gravitasi”; `grav anchor` → “jangkar gravitasi”.
+  Artefak `\n\nA` pada `Buildings_Gravship.xml` dibersihkan.
+- **Royalty — `gastro-analyzer` (11 baris):** “analisis gastro” →
+  “penganalisis gastro” (label, deskripsi, install/remove job, typo).
+- **Istilah baku lain:** `psylink` → `psilink` (6), `pakaian vakum` →
+  `baju antariksa` (7), `gas racun`/`hujan racun` → `gas toksik`/`hujan toksik`
+  (9), `mechanite`/`mekanik` → `mekanit` (2), `mekanis` → `mekanoid` (3),
+  `sanguophage` → `sanguofag` (1), `mechhive`/label `sarang lebah` →
+  `mechhive` (7).
+- **Sistematis non-istilah:** `keterampilan` → `keahlian` (54), `riset` →
+  `penelitian` (60), kalimat relatif `di mana` (29), kapitalisasi `kamu`
+  (80 baris), `Pencarian` konteks quest → `Misi` (25), `bantuan kamu`/
+  `layanan kamu` → `-mu` (6), `penyesua` → `penyesuai` (5), `terlihat` →
+  `tampak` (4), dan perbaikan kalimat/placeholder lain.
+- Istilah yang sudah wajar (`helm antariksa`, `mekanis` umum, `pencarian`
+  non-quest, `tanah terpolusi`, `wake-up`, `in vitro`, dll.) dipertahankan.
+
+### Glosarium
+
+- Tambah `gastro-analyzer` → `penganalisis gastro` (Royalty).
+- Tambah `mechhive` → `mechhive` (Odyssey).
+
+### Validasi build lokal
+
+- `python3 tools/validate.py`: 1.193 XML, 0 masalah.
+- `python3 tools/check_en.py`: OK (tidak ada key hilang/asing, placeholder
+  numerik cocok).
+- `python3 tools/build_pack.py --zip`: build 6 DLC — 1.271 file, 1.194 XML
+  valid, 0 XML rusak; zip 2.036.107 byte
+  (SHA-256 `f23d003707221b9e7803f03312187ac1c90df0c40baf352e990207812c467b2a`).
+- 407 baris terverifikasi ulang cocok dengan `proposals.tsv` + 4 baris
+  `mechhive` opsional.
 
 ## v1.7.10 — 19 Desember 2026
 

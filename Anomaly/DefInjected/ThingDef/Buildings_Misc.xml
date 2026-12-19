@@ -111,7 +111,7 @@
   <!-- EN: {PAWN_nameDef} teleported -->
   <GrayStatueTeleporter.comps.CompGrayStatueTeleporter.letterLabel>{PAWN_nameDef} berteleportasi</GrayStatueTeleporter.comps.CompGrayStatueTeleporter.letterLabel>
   <!-- EN: After approaching the strange statue, {PAWN_nameDef} blinked and found {PAWN_objective}self transported to a new location. -->
-  <GrayStatueTeleporter.comps.CompGrayStatueTeleporter.letterText>Setelah mendekati patung aneh, {PAWN_nameDef} berkedip dan menemukan dirinya terbawa ke lokasi baru.</GrayStatueTeleporter.comps.CompGrayStatueTeleporter.letterText>
+  <GrayStatueTeleporter.comps.CompGrayStatueTeleporter.letterText>Setelah mendekati patung aneh, {PAWN_nameDef} berkedip dan mendapati {PAWN_objective} sendiri terbawa ke lokasi baru.</GrayStatueTeleporter.comps.CompGrayStatueTeleporter.letterText>
   <!-- EN: wall -->
   <GrayWall.label>dinding</GrayWall.label>
   <!-- EN: An impassable gray wall. -->
@@ -125,11 +125,11 @@
   <!-- EN: holding platform -->
   <HoldingPlatform.label>platform penahan</HoldingPlatform.label>
   <!-- EN: A platform for holding dangerous entities. The corners have eyelets where strong chains can be attached.\n\nDowned entities can be captured and secured on a holding platform, where they can be studied for Anomaly knowledge. Increase containment strength by building strong walls and doors, and other special containment devices. -->
-  <HoldingPlatform.description>Platform untuk menahan entitas berbahaya. Sudut-sudutnya memiliki lubang kait tempat rantai kuat dapat dipasang.\n\nEntitas yang tumbang dapat ditangkap dan diamankan pada platform penahan, di mana mereka dapat dipelajari untuk pengetahuan Anomali. Tingkatkan kekuatan penahanan dengan membangun dinding dan pintu kuat, dan perangkat penahanan khusus lainnya.</HoldingPlatform.description>
+  <HoldingPlatform.description>Platform untuk menahan entitas berbahaya. Sudut-sudutnya memiliki lubang kait tempat rantai kuat dapat dipasang.\n\nEntitas yang tumbang dapat ditangkap dan diamankan pada platform penahan, tempat mereka dapat dipelajari untuk pengetahuan Anomali. Tingkatkan kekuatan penahanan dengan membangun dinding dan pintu kuat, dan perangkat penahanan khusus lainnya.</HoldingPlatform.description>
   <!-- EN: holding spot -->
   <HoldingSpot.label>spot penahan</HoldingSpot.label>
   <!-- EN: A spot for holding dangerous entities. Not as good as a steel holding platform, but a lot better than nothing.\n\nDowned entities can be secured at a holding spot where they can be studied. Increase containment strength by building strong walls and doors, and other special containment devices. -->
-  <HoldingSpot.description>Spot untuk menahan entitas berbahaya. Tidak sebaik platform penahan baja, tetapi jauh lebih baik daripada tidak ada sama sekali.\n\nEntitas yang tumbang dapat diamankan pada spot penahan di mana mereka dapat dipelajari. Tingkatkan kekuatan penahanan dengan membangun dinding dan pintu kuat, dan perangkat penahanan khusus lainnya.</HoldingSpot.description>
+  <HoldingSpot.description>Spot untuk menahan entitas berbahaya. Tidak sebaik platform penahan baja, tetapi jauh lebih baik daripada tidak ada sama sekali.\n\nEntitas yang tumbang dapat diamankan pada spot penahan, tempat mereka dapat dipelajari. Tingkatkan kekuatan penahanan dengan membangun dinding dan pintu kuat, dan perangkat penahanan khusus lainnya.</HoldingSpot.description>
   <!-- EN: noctolith -->
   <Noctolith.label>noctolith</Noctolith.label>
   <!-- EN: A twisted pillar of jagged blade-like structures made of dark, oily metal. It pulses with energy, powered by dark archotechnology at its core.\n\nIf you destroy the pillar, you can recover a shard of dark archotech. -->

@@ -25,21 +25,21 @@
   <!-- EN: In the process, {INVOKER_nameDef} glimpsed something horrifying beyond human understanding. The psychic darkness shocked {INVOKER_objective} into a short-term coma. -->
   <VoidProvocationDarkPsychicShock>Dalam prosesnya, {INVOKER_nameDef} mengintip sesuatu yang mengerikan melampaui pemahaman manusia. Kegelapan psikis menyengat {INVOKER_objective} ke dalam koma jangka pendek.</VoidProvocationDarkPsychicShock>
   <!-- EN: {INVOKER_nameDef} has completed {RITUAL_definite} ritual, absorbing skills and memories of {TARGET_nameDef}. -->
-  <PhilophagyCompleteText>{INVOKER_nameDef} telah menyelesaikan ritual {RITUAL_definite}, menyerap keterampilan dan ingatan {TARGET_nameDef}.</PhilophagyCompleteText>
+  <PhilophagyCompleteText>{INVOKER_nameDef} telah menyelesaikan ritual {RITUAL_definite}, menyerap keahlian dan ingatan {TARGET_nameDef}.</PhilophagyCompleteText>
   <!-- EN: {0_nameDef} gained {1} XP in {2_label} -->
   <PawnGainedXPInSkill>{0_nameDef} memperoleh {1} XP dalam {2_label}</PawnGainedXPInSkill>
   <!-- EN: {0_nameDef} lost {1} XP in {2_label} -->
   <PawnLostXPInSkill>{0_nameDef} kehilangan {1} XP dalam {2_label}</PawnLostXPInSkill>
   <!-- EN: rising from skill level {0} to {1}. -->
-  <PhilophagySkillLevelGained>naik dari level keterampilan {0} menjadi {1}.</PhilophagySkillLevelGained>
+  <PhilophagySkillLevelGained>naik dari level keahlian {0} menjadi {1}.</PhilophagySkillLevelGained>
   <!-- EN: falling from skill level {0} to {1}. -->
-  <PhilophagySkillLevelLost>turun dari level keterampilan {0} menjadi {1}.</PhilophagySkillLevelLost>
+  <PhilophagySkillLevelLost>turun dari level keahlian {0} menjadi {1}.</PhilophagySkillLevelLost>
   <!-- EN: remaining at skill level {0}. -->
-  <PhilophagySkillLevelRemains>tetap di level keterampilan {0}.</PhilophagySkillLevelRemains>
+  <PhilophagySkillLevelRemains>tetap di level keahlian {0}.</PhilophagySkillLevelRemains>
   <!-- EN: The process damaged {TARGET_nameDef}'s brain, putting {TARGET_objective} into a coma. -->
   <PhilophagyDamagedTarget>Proses itu merusak otak {TARGET_nameDef}, menempatkan {TARGET_objective} dalam koma.</PhilophagyDamagedTarget>
   <!-- EN: {0_nameDef} has been imbued with death refusal. {0_pronoun} can now self-resurrect after dying.\n\nThe process has atrophied {0_nameDef}'s brain, causing {0_objective} to lose a total of {1} XP in {0_possessive} skills. -->
-  <ImbueDeathRefuralCompleteText>{0_nameDef} telah diresapi penolakan kematian. {0_pronoun} kini dapat bangkit sendiri setelah mati.\n\nProses ini telah mengatrofikan otak {0_nameDef}, menyebabkan {0_objective} kehilangan total {1} XP dalam keterampilan {0_possessive}.</ImbueDeathRefuralCompleteText>
+  <ImbueDeathRefuralCompleteText>{0_nameDef} telah diresapi penolakan kematian. {0_pronoun} kini dapat bangkit sendiri setelah mati.\n\nProses ini telah mengatrofikan otak {0_nameDef}, menyebabkan {0_objective} kehilangan total {1} XP dalam keahlian {0_possessive}.</ImbueDeathRefuralCompleteText>
   <!-- EN: {0_nameDef} has completed {RITUAL_definite} ritual. Expect a herd of animals shortly. -->
   <SummonAnimalsSuccessText>{0_nameDef} telah menyelesaikan ritual {RITUAL_definite}. Harapkan kawanan hewan sebentar lagi.</SummonAnimalsSuccessText>
   <!-- EN: {0_nameDef} has completed {RITUAL_definite} ritual but something has gone terribly wrong! The ritual has attracted scaria-infected manhunting animals. Prepare for their arrival! -->
@@ -203,7 +203,7 @@
   <!-- EN: A transport pod carrying a ravenous hostile ghoul has landed nearby. On closer inspection, it appears to be {PAWN_nameDef}, a previous member of your crew.\n\nThe ghoul is currently in shock, but it will soon recover and attack anyone it sees. It can be captured to a holding platform for further study.\n\nCapture or kill it before it wakes. -->
   <GhoulPodCrashStartingPawnText>Pod angkutan membawa ghoul bermusuhan rakus telah mendarat di dekatnya. Setelah pemeriksaan lebih dekat, tampaknya itu adalah {PAWN_nameDef}, mantan anggota kolonimu.\n\nGhoul saat ini dalam syok, tetapi ia akan segera pulih dan menyerang siapa pun yang dilihatnya. Ia dapat ditangkap ke platform penahanan untuk studi lebih lanjut.\n\nTangkap atau bunuh sebelum ia bangun.</GhoulPodCrashStartingPawnText>
   <!-- EN: New research available -->
-  <LetterLabelEntityDiscovery>Riset baru tersedia</LetterLabelEntityDiscovery>
+  <LetterLabelEntityDiscovery>Penelitian baru tersedia</LetterLabelEntityDiscovery>
   <!-- EN: Your discovery of {ENTITY_definite} has yielded new insights. You can now research the following Anomaly projects -->
   <LetterTextEntityDiscoveryResearch>Penemuanmu tentang {ENTITY_definite} telah menghasilkan wawasan baru. Kamu kini dapat meneliti proyek Anomaly berikut</LetterTextEntityDiscoveryResearch>
   <!-- EN: Nociosphere defeated -->
@@ -237,7 +237,7 @@
   <!-- EN: Void curiosity -->
   <VoidCuriosityLabel>Rasa ingin tahu kehampaan</VoidCuriosityLabel>
   <!-- EN: {PAWN_nameDef} has begun to fixate on the void, and wishes to investigate it using the void provocation ritual.\n\nUse the void provocation ritual to discover and capture entities. Captured entities can be studied to complete Anomaly research projects, or connected to a bioferrite harvester to generate bioferrite.\n\nPlace a psychic ritual spot to perform the void provocation ritual. -->
-  <VoidCuriosityText_Researched>{PAWN_nameDef} telah mulai terfiksasi pada kehampaan, dan ingin menyelidikinya menggunakan ritual provokasi kehampaan.\n\nGunakan ritual provokasi kehampaan untuk menemukan dan menangkap entitas. Entitas tertangkap dapat dipelajari untuk menyelesaikan proyek riset Anomaly, atau dihubungkan ke pemanen bioferrit untuk menghasilkan bioferrit.\n\nTempatkan tempat ritual psikis untuk melakukan ritual provokasi kehampaan.</VoidCuriosityText_Researched>
+  <VoidCuriosityText_Researched>{PAWN_nameDef} telah mulai terfiksasi pada kehampaan, dan ingin menyelidikinya menggunakan ritual provokasi kehampaan.\n\nGunakan ritual provokasi kehampaan untuk menemukan dan menangkap entitas. Entitas tertangkap dapat dipelajari untuk menyelesaikan proyek penelitian Anomaly, atau dihubungkan ke pemanen bioferrit untuk menghasilkan bioferrit.\n\nTempatkan tempat ritual psikis untuk melakukan ritual provokasi kehampaan.</VoidCuriosityText_Researched>
   <!-- EN: {PAWN_nameDef} has begun to fixate on the void, and wishes to investigate it using the void provocation ritual.\n\nUse the void provocation ritual to discover and capture entities. Captured entities can be studied to complete Anomaly research projects, or connected to a bioferrite harvester to generate bioferrite.\n\nResearch void provocation, then place a psychic ritual spot to perform the ritual. -->
-  <VoidCuriosityText_NotResearched>{PAWN_nameDef} telah mulai terfiksasi pada kehampaan, dan ingin menyelidikinya menggunakan ritual provokasi kehampaan.\n\nGunakan ritual provokasi kehampaan untuk menemukan dan menangkap entitas. Entitas tertangkap dapat dipelajari untuk menyelesaikan proyek riset Anomaly, atau dihubungkan ke pemanen bioferrit untuk menghasilkan bioferrit.\n\nTeliti provokasi kehampaan, lalu tempatkan tempat ritual psikis untuk melakukan ritual.</VoidCuriosityText_NotResearched>
+  <VoidCuriosityText_NotResearched>{PAWN_nameDef} telah mulai terfiksasi pada kehampaan, dan ingin menyelidikinya menggunakan ritual provokasi kehampaan.\n\nGunakan ritual provokasi kehampaan untuk menemukan dan menangkap entitas. Entitas tertangkap dapat dipelajari untuk menyelesaikan proyek penelitian Anomaly, atau dihubungkan ke pemanen bioferrit untuk menghasilkan bioferrit.\n\nTeliti provokasi kehampaan, lalu tempatkan tempat ritual psikis untuk melakukan ritual.</VoidCuriosityText_NotResearched>
 </LanguageData>

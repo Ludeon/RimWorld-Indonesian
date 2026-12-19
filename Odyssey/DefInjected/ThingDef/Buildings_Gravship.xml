@@ -3,42 +3,42 @@
   <!-- EN: small chemfuel tank -->
   <ChemfuelTank.label>tangki bahan bakar kimia kecil</ChemfuelTank.label>
   <!-- EN: A chemfuel storage tank that supplies fuel for thrusters on a gravship. -->
-  <ChemfuelTank.description>Tangki penyimpanan bahan bakar kimia yang memasok bahan bakar untuk pendorong di kapal gravitasi.</ChemfuelTank.description>
+  <ChemfuelTank.description>Tangki penyimpanan bahan bakar kimia yang memasok bahan bakar untuk pendorong di gravship.</ChemfuelTank.description>
   <ChemfuelTank.comps.CompRefuelable.fuelGizmoLabel>bahan bakar kimia</ChemfuelTank.comps.CompRefuelable.fuelGizmoLabel>
   <ChemfuelTank.comps.CompRefuelable.fuelLabel>bahan bakar kimia</ChemfuelTank.comps.CompRefuelable.fuelLabel>
   <!-- EN: fuel optimizer -->
   <FuelOptimizer.label>pengoptimal bahan bakar</FuelOptimizer.label>
   <!-- EN: A gravtech unit that allows grav engine lift to coordinate more efficiently with traditional thrusters. It reduces the fuel needed for gravship flight.\n\nA gravship can support two fuel optimizers. -->
-  <FuelOptimizer.description>Unit gravtech yang memungkinkan pengangkatan mesin grav berkoordinasi lebih efisien dengan pendorong tradisional. Ini mengurangi bahan bakar yang dibutuhkan untuk penerbangan kapal gravitasi. Kapal gravitasi \n\nA dapat mendukung dua pengoptimal bahan bakar.</FuelOptimizer.description>
+  <FuelOptimizer.description>Unit teknologi gravitasi yang memungkinkan pengangkatan mesin gravitasi berkoordinasi lebih efisien dengan pendorong tradisional. Ini mengurangi bahan bakar yang dibutuhkan untuk penerbangan gravship. Gravship dapat mendukung dua pengoptimal bahan bakar.</FuelOptimizer.description>
   <!-- EN: grav anchor -->
   <GravAnchor.label>jangkar gravitasi</GravAnchor.label>
   <!-- EN: Prevents the local map from being destroyed during a gravship launch.\n\nGrav anchors passively reduce unstable gravitation shear in a large area, which prevents the damaging effects of a gravship launch. It can't be constructed on the gravship itself because it would prevent flight entirely. -->
-  <GravAnchor.description>Mencegah peta lokal agar tidak hancur selama peluncuran kapal gravitasi. \n\n Jangkar gravitasi secara pasif mengurangi geseran gravitasi yang tidak stabil di area yang luas, sehingga mencegah dampak merusak dari peluncuran kapal gravitasi. Itu tidak dapat dibangun di atas gravship itu sendiri karena akan menghalangi penerbangan sepenuhnya.</GravAnchor.description>
+  <GravAnchor.description>Mencegah peta lokal agar tidak hancur selama peluncuran gravship. \n\n Jangkar gravitasi secara pasif mengurangi geseran gravitasi yang tidak stabil di area yang luas, sehingga mencegah dampak merusak dari peluncuran gravship. Itu tidak dapat dibangun di atas gravship itu sendiri karena akan menghalangi penerbangan sepenuhnya.</GravAnchor.description>
   <!-- EN: gravcore power cell -->
   <GravcorePowerCell.label>sel daya gravcore</GravcorePowerCell.label>
   <!-- EN: A power generator that passively draws a small amount of energy from gravitational waves passing through the gravship. -->
-  <GravcorePowerCell.description>Pembangkit listrik yang secara pasif menarik sejumlah kecil energi dari gelombang gravitasi yang melewati gravitasi.</GravcorePowerCell.description>
+  <GravcorePowerCell.description>Pembangkit listrik yang secara pasif menarik sejumlah kecil energi dari gelombang gravitasi yang melewati gravship.</GravcorePowerCell.description>
   <!-- EN: grav engine -->
   <GravEngine.label>mesin gravitasi</GravEngine.label>
   <!-- EN: The ultratech heart of a gravship. The grav engine generates lift by inverting and intensifying the effect of gravity in a field around itself. This engine can lift upwards, but does not produce forward thrust. It can't function far from a large gravity well like a planet, so it is useless for interplanetary travel.\n\nWhen launched, anything on substructure that's connected to the grav engine will be transported to a new map. Without a grav anchor, launching a gravship will abandon your current map.\n\nGlitterworld engineers use gravships to launch orbital platforms and build skyrippers. They require massive and hyper-specialized facilities to produce, making them a rare sight outside of glitterworlds. -->
-  <GravEngine.description>Inti dari sebuah gravitasi ultratech. Mesin grav menghasilkan gaya angkat dengan membalikkan dan mengintensifkan efek gravitasi pada medan di sekitarnya. Mesin ini dapat mengangkat ke atas, namun tidak menghasilkan gaya dorong ke depan. Ia tidak dapat berfungsi jauh dari gravitasi besar seperti planet, sehingga tidak berguna untuk perjalanan antarplanet. \n\nSaat diluncurkan, apa pun di substruktur yang terhubung ke mesin grav akan dipindahkan ke peta baru. Tanpa jangkar grav, meluncurkan gravship akan meninggalkan peta kamu saat ini. \n\nInsinyur dunia gemerlap menggunakan gravship untuk meluncurkan platform orbital dan membangun skyripper. Mereka membutuhkan fasilitas yang sangat besar dan sangat terspesialisasi untuk memproduksinya, menjadikannya pemandangan langka di luar dunia gemerlap.</GravEngine.description>
+  <GravEngine.description>Inti dari sebuah gravship ultratech. Mesin gravitasi menghasilkan gaya angkat dengan membalikkan dan mengintensifkan efek gravitasi pada medan di sekitarnya. Mesin ini dapat mengangkat ke atas, namun tidak menghasilkan gaya dorong ke depan. Ia tidak dapat berfungsi jauh dari gravitasi besar seperti planet, sehingga tidak berguna untuk perjalanan antarplanet. \n\nSaat diluncurkan, apa pun di substruktur yang terhubung ke mesin gravitasi akan dipindahkan ke peta baru. Tanpa jangkar gravitasi, meluncurkan gravship akan meninggalkan peta kamu saat ini. \n\nInsinyur dunia gemerlap menggunakan gravship untuk meluncurkan platform orbital dan membangun skyripper. Mereka membutuhkan fasilitas yang sangat besar dan sangat terspesialisasi untuk memproduksinya, menjadikannya pemandangan langka di luar dunia gemerlap.</GravEngine.description>
   <!-- EN: grav field extender -->
   <GravFieldExtender.label>pemanjang bidang grav</GravFieldExtender.label>
   <!-- EN: An ultratech device used to increase the size of a gravship. It extends the area in which substructure can be built, and increases the amount of substructure that a gravship can support. Must be built near a grav engine.\n\nA gravship can support up to six grav field extenders. -->
-  <GravFieldExtender.description>Perangkat ultrateknologi yang digunakan untuk memperbesar ukuran gravitasi. Ini memperluas area di mana substruktur dapat dibangun, dan meningkatkan jumlah substruktur yang dapat didukung oleh kapal gravitasi. Harus dibuat di dekat mesin grav. Kapal grav \n\nA dapat mendukung hingga enam ekstender medan grav.</GravFieldExtender.description>
+  <GravFieldExtender.description>Perangkat ultrateknologi yang digunakan untuk memperbesar ukuran gravship. Ini memperluas area tempat substruktur dapat dibangun, dan meningkatkan jumlah substruktur yang dapat didukung oleh gravship. Harus dibuat di dekat mesin gravitasi. Gravship dapat mendukung hingga enam ekstender medan grav.</GravFieldExtender.description>
   <!-- EN: gravship hull -->
-  <GravshipHull.label>lambung kapal gravitasi</GravshipHull.label>
+  <GravshipHull.label>lambung gravship</GravshipHull.label>
   <!-- EN: A strong airtight wall that prevents oxygen leaks in the vacuum of space. The wall connects directly into the underlying substructure, meaning it can only be built on a gravship. -->
-  <GravshipHull.description>Dinding kedap udara yang kuat mencegah kebocoran oksigen di ruang hampa. Dinding tersebut terhubung langsung ke substruktur di bawahnya, artinya dinding tersebut hanya dapat dibangun di atas sebuah gravitasi.</GravshipHull.description>
+  <GravshipHull.description>Dinding kedap udara yang kuat mencegah kebocoran oksigen di ruang hampa. Dinding tersebut terhubung langsung ke substruktur di bawahnya, artinya dinding tersebut hanya dapat dibangun di atas sebuah gravship.</GravshipHull.description>
   <!-- EN: gravship shield generator -->
-  <GravshipShieldGenerator.label>generator perisai gravitasi</GravshipShieldGenerator.label>
+  <GravshipShieldGenerator.label>generator perisai gravship</GravshipShieldGenerator.label>
   <!-- EN: A shielding device that can protect a gravship. It modulates the grav field to create a short-lived momentum repulsor surface that blocks projectiles. It works against normal shots and mortars. Those inside can still shoot out.\n\nIt must be charged before use. One gravship can support two gravship shield generators. -->
-  <GravshipShieldGenerator.description>Perangkat pelindung yang dapat melindungi gravitasi. Ini memodulasi medan gravitasi untuk menciptakan permukaan repulsor momentum berumur pendek yang menghalangi proyektil. Ia bekerja melawan tembakan dan mortir normal. Yang di dalam masih bisa menembak.\n\nHarus diisi dayanya sebelum digunakan. Satu gravship dapat mendukung dua generator gravship shield.</GravshipShieldGenerator.description>
+  <GravshipShieldGenerator.description>Perangkat pelindung yang dapat melindungi gravship. Ini memodulasi medan gravitasi untuk menciptakan permukaan repulsor momentum berumur pendek yang menghalangi proyektil. Ia bekerja melawan tembakan dan mortir normal. Yang di dalam masih bisa menembak.\n\nHarus diisi dayanya sebelum digunakan. Satu gravship dapat mendukung dua generator perisai gravship.</GravshipShieldGenerator.description>
   <GravshipShieldGenerator.comps.CompInteractable_GravshipShieldGenerator.jobString>mengaktifkan</GravshipShieldGenerator.comps.CompInteractable_GravshipShieldGenerator.jobString>
   <!-- EN: large chemfuel tank -->
   <LargeChemfuelTank.label>tangki bahan bakar kimia yang besar</LargeChemfuelTank.label>
   <!-- EN: A massive chemfuel storage tank that supplies fuel for thrusters on a gravship. -->
-  <LargeChemfuelTank.description>Tangki penyimpanan bahan bakar kimia besar yang memasok bahan bakar untuk pendorong di kapal gravitasi.</LargeChemfuelTank.description>
+  <LargeChemfuelTank.description>Tangki penyimpanan bahan bakar kimia besar yang memasok bahan bakar untuk pendorong di gravship.</LargeChemfuelTank.description>
   <LargeChemfuelTank.comps.CompRefuelable.fuelGizmoLabel>bahan bakar kimia</LargeChemfuelTank.comps.CompRefuelable.fuelGizmoLabel>
   <LargeChemfuelTank.comps.CompRefuelable.fuelLabel>bahan bakar kimia</LargeChemfuelTank.comps.CompRefuelable.fuelLabel>
   <!-- EN: large thruster -->
@@ -49,22 +49,22 @@
   <!-- EN: pilot console -->
   <PilotConsole.label>konsol pilot</PilotConsole.label>
   <!-- EN: An interface that allows launching and piloting a gravship. It draws power directly from the grav engine. -->
-  <PilotConsole.description>Antarmuka yang memungkinkan peluncuran dan uji coba gravship. Ini mengambil tenaga langsung dari mesin grav.</PilotConsole.description>
+  <PilotConsole.description>Antarmuka yang memungkinkan peluncuran dan uji coba gravship. Ini mengambil tenaga langsung dari mesin gravitasi.</PilotConsole.description>
   <!-- EN: pilot subpersona core -->
   <PilotSubpersonaCore.label>inti subpersona pilot</PilotSubpersonaCore.label>
   <!-- EN: A low-grade subpersona specialized in gravship flight. It reduces the chance of an accident when flying a gravship, though it can't fully account for human error.\n\nA gravship can support up to two pilot subpersona cores. -->
-  <PilotSubpersonaCore.description>Subpersona tingkat rendah yang berspesialisasi dalam penerbangan gravitasi. Ini mengurangi kemungkinan kecelakaan saat menerbangkan kapal gravitasi, meskipun tidak dapat sepenuhnya memperhitungkan kesalahan manusia. Gravship \n\nA dapat mendukung hingga dua inti subpersona pilot.</PilotSubpersonaCore.description>
+  <PilotSubpersonaCore.description>Subpersona tingkat rendah yang berspesialisasi dalam penerbangan gravship. Ini mengurangi kemungkinan kecelakaan saat menerbangkan gravship, meskipun tidak dapat sepenuhnya memperhitungkan kesalahan manusia. Gravship dapat mendukung hingga dua inti subpersona pilot.</PilotSubpersonaCore.description>
   <!-- EN: mechanoid ship chunk -->
-  <ShipChunk_Mech.label>bongkahan kapal mekanisoid</ShipChunk_Mech.label>
+  <ShipChunk_Mech.label>bongkahan kapal mekanoid</ShipChunk_Mech.label>
   <!-- EN: A chunk of mechanoid spacecraft made of steel and gravlite panels. It seems to have been torn off either by uncontrolled re-entry forces or some kind of weapon.\n\nDeconstruct it to obtain valuable resources. -->
   <ShipChunk_Mech.description>Sepotong pesawat ruang angkasa mekanoid yang terbuat dari baja dan panel gravlite. Tampaknya telah terkoyak oleh kekuatan masuk kembali yang tidak terkendali atau semacam senjata. \n\nDekonstruksi untuk mendapatkan sumber daya yang berharga.</ShipChunk_Mech.description>
   <ShipChunk_Mech.comps.CompInspectString.inspectString>dekonstruksi untuk sumber daya yang berharga</ShipChunk_Mech.comps.CompInspectString.inspectString>
   <!-- EN: signal jammer -->
   <SignalJammer.label>pengacau sinyal</SignalJammer.label>
   <!-- EN: A signal emitter that disguises the electromagnetic signature of your gravship, allowing it to approach heavily-defended landing sites. -->
-  <SignalJammer.description>Pemancar sinyal yang menyamarkan tanda elektromagnetik gravitasi kamu, memungkinkannya mendekati lokasi pendaratan yang dijaga ketat.</SignalJammer.description>
+  <SignalJammer.description>Pemancar sinyal yang menyamarkan tanda elektromagnetik gravship kamu, memungkinkannya mendekati lokasi pendaratan yang dijaga ketat.</SignalJammer.description>
   <!-- EN: small thruster -->
   <SmallThruster.label>pendorong kecil</SmallThruster.label>
   <!-- EN: A chemfuel thruster that increases the range of a gravship. Thrusters require an unobstructed area free of large buildings and gravship substructure.\n\nA gravship can support up to four small thrusters. -->
-  <SmallThruster.description>Pendorong bahan bakar kimia yang meningkatkan jangkauan gravitasi. Pendorong memerlukan area yang tidak terhalang, bebas dari bangunan besar dan substruktur kapal gravitasi. Kapal gravitasi \n\nA dapat mendukung hingga empat pendorong kecil.</SmallThruster.description>
+  <SmallThruster.description>Pendorong bahan bakar kimia yang meningkatkan jangkauan gravship. Pendorong memerlukan area yang tidak terhalang, bebas dari bangunan besar dan substruktur gravship. Gravship dapat mendukung hingga empat pendorong kecil.</SmallThruster.description>
 </LanguageData>

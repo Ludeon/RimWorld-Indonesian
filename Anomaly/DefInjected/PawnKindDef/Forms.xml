@@ -5,7 +5,7 @@
   <!-- EN: A blind healer is approaching the colony. -->
   <Blindhealer.letterLabel>Penyembuh buta mendekati koloni.</Blindhealer.letterLabel>
   <!-- EN: A small, withered {PAWN_genderNoun} stands in front of you. Where {PAWN_possessive} eyes should be, there are only scar-crusted holes in {PAWN_possessive} flesh. Yet, even without eyes, {PAWN_pronoun} somehow looks at you with kindness. {PAWN_pronoun} says that {PAWN_pronoun} knows that {PAWN_possessive} skills are needed here and wants to stay for a while. -->
-  <Blindhealer.letterPrompt>{PAWN_genderNoun} kecil yang layu berdiri di depanmu. Di tempat mata {PAWN_possessive} seharusnya berada, hanya ada lubang berkerak bekas luka di daging {PAWN_possessive}. Namun, bahkan tanpa mata, {PAWN_pronoun} entah bagaimana menatapmu dengan kebaikan. {PAWN_pronoun} berkata {PAWN_pronoun} tahu bahwa keterampilan {PAWN_possessive} dibutuhkan di sini dan ingin tinggal sebentar.</Blindhealer.letterPrompt>
+  <Blindhealer.letterPrompt>{PAWN_genderNoun} kecil yang layu berdiri di depanmu. Di tempat mata {PAWN_possessive} seharusnya berada, hanya ada lubang berkerak bekas luka di daging {PAWN_possessive}. Namun, bahkan tanpa mata, {PAWN_pronoun} entah bagaimana menatapmu dengan kebaikan. {PAWN_pronoun} berkata {PAWN_pronoun} tahu bahwa keahlian {PAWN_possessive} dibutuhkan di sini dan ingin tinggal sebentar.</Blindhealer.letterPrompt>
   <!-- EN: drifter -->
   <CreepDrifter.label>pengembara</CreepDrifter.label>
   <!-- EN: A visitor is approaching the colony. -->
@@ -23,7 +23,7 @@
   <!-- EN: A dark scholar covered with twisted scars is approaching the colony. -->
   <DarkScholar.letterLabel>Cendekiawan gelap tertutup bekas luka bengkok mendekati koloni.</DarkScholar.letterLabel>
   <!-- EN: The dark scholar slouches in place, lifeless and silent. Only {PAWN_possessive} eyes seem alive, as if {PAWN_pronoun} could look inside you.\n\n{PAWN_pronoun} says that this is where {PAWN_pronoun} belongs and asks to stay for a while. {PAWN_possessive} tone indicates that {PAWN_pronoun} will not take 'no' for an answer. -->
-  <DarkScholar.letterPrompt>Cendekiawan gelap membungkuk di tempat, tanpa kehidupan dan senyap. Hanya mata {PAWN_possessive} yang tampak hidup, seolah {PAWN_pronoun} bisa melihat ke dalam dirimu.\n\n{PAWN_pronoun} berkata bahwa di sinilah tempatnya dan meminta untuk tinggal sebentar. Nada {PAWN_possessive} menunjukkan {PAWN_pronoun} tidak akan menerima jawaban 'tidak'.</DarkScholar.letterPrompt>
+  <DarkScholar.letterPrompt>Cendekiawan gelap membungkuk di tempat, tanpa kehidupan dan senyap. Hanya mata {PAWN_possessive} yang tampak hidup, seolah {PAWN_pronoun} bisa melihat ke dalam dirimu.\n\n{PAWN_pronoun} berkata bahwa di sinilah tempat {PAWN_pronoun} dan meminta untuk tinggal sebentar. Nada {PAWN_possessive} menunjukkan {PAWN_pronoun} tidak akan menerima jawaban 'tidak'.</DarkScholar.letterPrompt>
   <!-- EN: deal maker -->
   <DealMaker.label>pembuat kesepakatan</DealMaker.label>
   <!-- EN: A stunningly good-looking stranger is approaching the colony. -->

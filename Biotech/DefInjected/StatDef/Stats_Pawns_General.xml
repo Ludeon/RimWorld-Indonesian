@@ -57,7 +57,7 @@
   <!-- EN: mech remote shield distance -->
   <MechRemoteShieldDistance.label>jarak perisai jarak jauh mek</MechRemoteShieldDistance.label>
   <!-- EN: The maximum range at which a mechanitor can place a shield on a mechanoid. -->
-  <MechRemoteShieldDistance.description>Jarak maksimum di mana mekanitor dapat menempatkan perisai pada mekanoid.</MechRemoteShieldDistance.description>
+  <MechRemoteShieldDistance.description>Jarak maksimum yang dapat digunakan mekanitor untuk menempatkan perisai pada mekanoid.</MechRemoteShieldDistance.description>
   <!-- EN: mech remote shield energy -->
   <MechRemoteShieldEnergy.label>energi perisai jarak jauh mek</MechRemoteShieldEnergy.label>
   <!-- EN: The energy a remote shield will have when created by a mechanitor. -->

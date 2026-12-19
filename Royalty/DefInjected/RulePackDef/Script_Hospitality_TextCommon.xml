@@ -67,7 +67,7 @@
     <li>paralyzedInfo-&gt;[lodgersLabelSingOrPluralDef] [areIs] menderita abasia paralitik dan harus dirawat di tempat tidur.</li>
     <li>bloodRotInfo-&gt;[lodgersLabelSingOrPluralDef] [areIs] sakit busuk darah dan memerlukan perawatan harian. Penyakit ini dapat diperlambat dengan perawatan dan obat-obatan berkualitas tinggi, namun umumnya tidak dapat disembuhkan secara langsung. Jika penyakitnya menjadi parah, [lodgersLabelSingOrPluralDef] akan mati, jadi pastikan kamu memiliki persediaan medis yang diperlukan.</li>
     <li>minMoodInfo-&gt;</li>
-    <li>minMoodInfo(lodgersCountWithMoodThreshold&gt;0,priority=1)-&gt;\n\nkamu harus menjaga suasana hati [lodgersLabelSingOrPluralDef] di atas [lodgersMoodThreshold_percent].</li>
+    <li>minMoodInfo(lodgersCountWithMoodThreshold&gt;0,priority=1)-&gt;\n\nKamu harus menjaga suasana hati [lodgersLabelSingOrPluralDef] di atas [lodgersMoodThreshold_percent].</li>
     <li>workInfo-&gt;</li>
     <li>workInfo(lodgersWillNotWork==true,priority=1)-&gt;\n\n[lodgersLabelSingOrPluralDef] tidak akan melakukan pekerjaan apa pun.</li>
     <li>commonDescEnding-&gt;[helpersParagraph]</li>
@@ -98,7 +98,7 @@
     <li>areIs(lodgersCount&gt;=2)-&gt;adalah</li>
     <li>remainingWillNowLeave(lodgersCount==1)-&gt;</li>
     <li>remainingWillNowLeave(lodgersCount&gt;=2)-&gt;[lodgersLabelPlural] yang tersisa sekarang akan keluar.</li>
-    <li>failLetterEndingQuest-&gt;kamu telah gagal dalam misi '[resolvedQuestName]'.</li>
+    <li>failLetterEndingQuest-&gt;Kamu telah gagal dalam misi '[resolvedQuestName]'.</li>
     <li>failLetterEndingCommon(askerIsNull==true,priority=1)-&gt;[failLetterEndingQuest]</li>
     <li>failLetterEndingCommon-&gt;[failLetterEndingQuest]\n\nHubungan kamu dengan [asker_faction_name] mengalami penurunan sebesar [goodwillPenalty].</li>
   </QuestHospitalityCommon.rulePack.rulesStrings>

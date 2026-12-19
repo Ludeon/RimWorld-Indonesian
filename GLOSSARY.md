@@ -105,6 +105,7 @@ Aturan:
 | trooper | prajurit | |
 | prestige | prestise | Jenis senjata/peredam kebisingan kekaisaran |
 | eltex | eltex | Bahan kristal psikis; pertahankan |
+| gastro-analyzer | penganalisis gastro | Perangkat bionik; sejalan dengan “penganalisis multifungsi” di Core |
 | shard | serpihan | Serpihan kristal psikis |
 | lances | tombak | Senjata jarak jauh kekaisaran (tombak psikis) |
 | pulse | denyut | “Psychic pulse” = denyut psikis |
@@ -202,6 +203,7 @@ Aturan:
 | gravtech | teknologi gravitasi | Riset: dasar, standar, tingkat lanjut |
 | gravlite | gravlite | Nama material; pertahankan (seperti *plasteel*) |
 | gravcore | gravcore | Komponen inti gravship; pertahankan |
+| mechhive | mechhive | Pusat kecerdasan mekanoid; istilah dipertahankan |
 | vacstone | batu vakum | Bukan “batu vaksin” — *vac* = vakum |
 | vacsuit | baju antariksa | Pakaian pelindung untuk bertahan di ruang hampa |
 | vacsuit helmet | helm antariksa | Helm untuk bernapas di ruang hampa |

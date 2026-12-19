@@ -27,7 +27,7 @@
   <!-- EN: circadian half-cycler -->
   <CircadianHalfCycler.label>siklus-setengah sirkadian</CircadianHalfCycler.label>
   <!-- EN: An installed circadian half-cycler. Isolates half of the brain, allowing the other half to sleep while the user remains outwardly awake. By alternating brain halves, the user never needs to sleep. Unfortunately, two hemispheres are better than one - working with half a brain causes a reduction in consciousness. -->
-  <CircadianHalfCycler.description>Sebuah siklus-setengah sirkadian yang terpasang. Mengisolasi separuh otak, memungkinkan separuh lainnya tidur sementara pengguna tetap terlihat terjaga. Dengan menggantikan kedua belah otak, pengguna tidak pernah perlu tidur. Sayangnya, dua belah otak lebih baik daripada satu — bekerja dengan separuh otak menyebabkan penurunan kesadaran.</CircadianHalfCycler.description>
+  <CircadianHalfCycler.description>Sebuah siklus-setengah sirkadian yang terpasang. Mengisolasi separuh otak, memungkinkan separuh lainnya tidur sementara pengguna tetap tampak terjaga. Dengan menggantikan kedua belah otak, pengguna tidak pernah perlu tidur. Sayangnya, dua belah otak lebih baik daripada satu — bekerja dengan separuh otak menyebabkan penurunan kesadaran.</CircadianHalfCycler.description>
   <!-- EN: a circadian half-cycler -->
   <CircadianHalfCycler.labelNoun>siklus-setengah sirkadian</CircadianHalfCycler.labelNoun>
   <!-- EN: coagulator -->
@@ -43,11 +43,11 @@
   <!-- EN: a sterilizing stomach -->
   <DetoxifierStomach.labelNoun>lambung sterilisasi</DetoxifierStomach.labelNoun>
   <!-- EN: gastro-analyzer -->
-  <GastroAnalyzer.label>analisis gastro</GastroAnalyzer.label>
+  <GastroAnalyzer.label>penganalisis gastro</GastroAnalyzer.label>
   <!-- EN: An installed gastro-analyzer. Enhances the sense of smell, with a focus towards food-related smells. A multi-layered ultrafine absorption mesh detects compounds in the air. A microprocessor formats the readings into an olfactory nerve signal to send to the brain through a nerve-link interface. The result is that the user can smell foods with a depth, richness, and precision unknown among unenhanced humans, allowing them to cook more effectively. The whole unit is small enough to be installed in the nose without affecting the user's appearance. -->
-  <GastroAnalyzer.description>Sebuah analisis gastro yang terpasang. Meningkatkan indra penciuman, dengan fokus pada bau yang berhubungan dengan makanan. Jaring serap ultrahalus berlapis ganda mendeteksi senyawa di udara. Sebuah mikroprosesor memformat pembacaan menjadi sinyal saraf penciuman untuk dikirim ke otak melalui antarmuka tautan saraf. Hasilnya adalah pengguna dapat mencium makanan dengan kedalaman, kekayaan, dan presisi yang tidak dikalui manusia yang tidak ditingkatkan, memungkinkan mereka memasak secara lebih efektif. Seluruh unit cukup kecil untuk dipasang di hidung tanpa memengaruhi penampilan pengguna.</GastroAnalyzer.description>
+  <GastroAnalyzer.description>Sebuah penganalisis gastro yang terpasang. Meningkatkan indra penciuman, dengan fokus pada bau yang berhubungan dengan makanan. Jaring serap ultrahalus berlapis ganda mendeteksi senyawa di udara. Sebuah mikroprosesor memformat pembacaan menjadi sinyal saraf penciuman untuk dikirim ke otak melalui antarmuka tautan saraf. Hasilnya adalah pengguna dapat mencium makanan dengan kedalaman, kekayaan, dan presisi yang tidak diketahui manusia yang tidak ditingkatkan, memungkinkan mereka memasak secara lebih efektif. Seluruh unit cukup kecil untuk dipasang di hidung tanpa memengaruhi penampilan pengguna.</GastroAnalyzer.description>
   <!-- EN: a gastro-analyzer -->
-  <GastroAnalyzer.labelNoun>analisis gastro</GastroAnalyzer.labelNoun>
+  <GastroAnalyzer.labelNoun>penganalisis gastro</GastroAnalyzer.labelNoun>
   <!-- EN: healing enhancer -->
   <HealingEnhancer.label>penguat penyembuhan</HealingEnhancer.label>
   <!-- EN: An installed healing enhancer implant. Releases nanomachines and healing factors that speed up wound healing. This implant only helps with physical wounds, and does nothing to combat disease or other health problems. -->
@@ -75,7 +75,7 @@
   <!-- EN: neurocalculator -->
   <Neurocalculator.label>neurokalkulator</Neurocalculator.label>
   <!-- EN: An installed neurocalculator. A non-intelligent microcomputer controlled by a visual/tactile neural interface. It assists with memory and calculation, like a calculator and notepad embedded in the brain. -->
-  <Neurocalculator.description>Sebuah neurokalkulator yang terpasang. Mikrokomputer non-intelijen yang dikendalikan oleh antarmuka neural visual/taktil. Ia membantu memori dan perhitungan, seperti kalkulator dan buku catatan yang tertanam di otak.</Neurocalculator.description>
+  <Neurocalculator.description>Sebuah neurokalkulator yang terpasang. Mikrokomputer tidak cerdas yang dikendalikan oleh antarmuka neural visual/taktil. Ia membantu memori dan perhitungan, seperti kalkulator dan buku catatan yang tertanam di otak.</Neurocalculator.description>
   <!-- EN: a neurocalculator -->
   <Neurocalculator.labelNoun>neurokalkulator</Neurocalculator.labelNoun>
   <!-- EN: nuclear stomach -->

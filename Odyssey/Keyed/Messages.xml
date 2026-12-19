@@ -3,17 +3,17 @@
   <!-- EN: Must be placed on gravship substructure. -->
   <MessageMustBePlacedOnSubstructure>Harus ditempatkan pada substruktur gravship.</MessageMustBePlacedOnSubstructure>
   <!-- EN: Must be placed within the radius of a grav engine or grav field extender. -->
-  <MessageMustBePlacedInRangeOfGravEngineOrExtender>Harus ditempatkan dalam radius mesin grav atau pemanjang medan grav.</MessageMustBePlacedInRangeOfGravEngineOrExtender>
+  <MessageMustBePlacedInRangeOfGravEngineOrExtender>Harus ditempatkan dalam radius mesin gravitasi atau pemanjang medan gravitasi.</MessageMustBePlacedInRangeOfGravEngineOrExtender>
   <!-- EN: Cannot be placed under rock or mountain roofs. -->
   <MessageCannotPlaceUnderRockRoof>Tidak dapat ditempatkan di bawah atap batu atau gunung.</MessageCannotPlaceUnderRockRoof>
   <!-- EN: {ACTIVATOR_labelShort} has finished hacking {SUBJECT_definite}. -->
   <MessageStabilizerDeactivated>{ACTIVATOR_labelShort} telah selesai meretas {SUBJECT_definite}.</MessageStabilizerDeactivated>
   <!-- EN: Can't be placed on gravship substructure. -->
-  <MessageCannotPlaceOverSubstructure>Tidak dapat ditempatkan pada substruktur gravitasi.</MessageCannotPlaceOverSubstructure>
+  <MessageCannotPlaceOverSubstructure>Tidak dapat ditempatkan pada substruktur gravship.</MessageCannotPlaceOverSubstructure>
   <!-- EN: Gravship substructure is blocked. -->
-  <MessageSubstructureBlocked>Substruktur gravitasi diblokir.</MessageSubstructureBlocked>
+  <MessageSubstructureBlocked>Substruktur gravship diblokir.</MessageSubstructureBlocked>
   <!-- EN: Must be placed within range of a grav engine. -->
-  <MessageMustBePlacedInRangeOfGravEngine>Harus ditempatkan dalam jangkauan mesin grav.</MessageMustBePlacedInRangeOfGravEngine>
+  <MessageMustBePlacedInRangeOfGravEngine>Harus ditempatkan dalam jangkauan mesin gravitasi.</MessageMustBePlacedInRangeOfGravEngine>
   <!-- EN: {0} has died from vacuum exposure. -->
   <MessagePlantDiedOfRot_ExposedToVacuum>{0} telah mati karena paparan vakum.</MessagePlantDiedOfRot_ExposedToVacuum>
   <!-- EN: The ancient smoke vents have become active, darkening the sky. -->
@@ -43,7 +43,7 @@
   <!-- EN: While reading {BOOK_labelNoParenthesis}, {READER_nameDef} discovered a quest: {0} -->
   <MessageBookGaveQuest>Saat membaca {BOOK_labelNoParenthesis}, {READER_nameDef} menemukan sebuah misi: {0}</MessageBookGaveQuest>
   <!-- EN: Confirm gravship landing zone to continue. -->
-  <MessageConfirmLandingAreaFirst>Konfirmasikan zona pendaratan gravitasi untuk melanjutkan.</MessageConfirmLandingAreaFirst>
+  <MessageConfirmLandingAreaFirst>Konfirmasikan zona pendaratan gravship untuk melanjutkan.</MessageConfirmLandingAreaFirst>
   <!-- EN: Choose a landing site first. -->
   <MessageNoLandingSiteSelected>Pilih lokasi pendaratan terlebih dahulu.</MessageNoLandingSiteSelected>
   <!-- EN: Cannot store {THING_labelShort} on {TARGET_indefinite} -->

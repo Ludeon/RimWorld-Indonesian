@@ -9,9 +9,9 @@
     <li>attackReason-&gt;mengklaim bahwa pemindai survei diam-diam adalah senjata dan pengaktifannya telah menyebabkan gangguan psikis</li>
   </SurveySite.questContentRules.rulesStrings>
   <SurveySite.questDescriptionRules.rulesStrings>
-    <li>questDescription(askerIsNull==true)-&gt;AI anonim telah meminta bantuan kamu untuk mempertahankan peralatan survei di lokasi terpencil.\n\nOperasi survei akan memakan waktu sepuluh hingga lima belas hari dan memerlukan perjalanan ke tujuan yang jauh.\n\nSebagai imbalan atas layanan kamu, AI menawarkan perangkat gravtech yang berharga.</li>
-    <li>questDescription(asker_factionLeader==true)-&gt;[asker_faction_leaderTitle] [asker_nameFull] dari [asker_faction_name] telah mendengar rumor tentang gravitasimu. [asker_pronoun] ingin mensurvei wilayah yang jauh dan meminta kamu melindungi peralatan survei [asker_possessive].\n\nOperasi survei akan memakan waktu sepuluh hingga lima belas hari dan memerlukan perjalanan ke tujuan yang jauh.\n\nSebagai imbalan atas layanan kamu, [asker_nameDef] menawarkan perangkat gravtech yang berharga.</li>
-    <li>questDescription(asker_royalInCurrentFaction==true)-&gt;[asker_nameFull], [asker_royalTitleInCurrentFaction] dari [asker_faction_name], meminta kamu melindungi operasi survei [asker_possessive]. Jika kamu melakukannya, [asker_pronoun] akan memberi kamu imbalan yang besar.\n\nOperasi survei akan memakan waktu sepuluh hingga lima belas hari dan memerlukan perjalanan ke tujuan yang jauh.\n\nSebagai imbalan atas layanan kamu, [asker_nameDef] menawarkan perangkat gravtech yang berharga.</li>
+    <li>questDescription(askerIsNull==true)-&gt;AI anonim telah meminta bantuanmu untuk mempertahankan peralatan survei di lokasi terpencil.\n\nOperasi survei akan memakan waktu sepuluh hingga lima belas hari dan memerlukan perjalanan ke tujuan yang jauh.\n\nSebagai imbalan atas layananmu, AI menawarkan perangkat teknologi gravitasi yang berharga.</li>
+    <li>questDescription(asker_factionLeader==true)-&gt;[asker_faction_leaderTitle] [asker_nameFull] dari [asker_faction_name] telah mendengar rumor tentang gravshipmu. [asker_pronoun] ingin mensurvei wilayah yang jauh dan meminta kamu melindungi peralatan survei [asker_possessive].\n\nOperasi survei akan memakan waktu sepuluh hingga lima belas hari dan memerlukan perjalanan ke tujuan yang jauh.\n\nSebagai imbalan atas layananmu, [asker_nameDef] menawarkan perangkat teknologi gravitasi yang berharga.</li>
+    <li>questDescription(asker_royalInCurrentFaction==true)-&gt;[asker_nameFull], [asker_royalTitleInCurrentFaction] dari [asker_faction_name], meminta kamu melindungi operasi survei [asker_possessive]. Jika kamu melakukannya, [asker_pronoun] akan memberi kamu imbalan yang besar.\n\nOperasi survei akan memakan waktu sepuluh hingga lima belas hari dan memerlukan perjalanan ke tujuan yang jauh.\n\nSebagai imbalan atas layananmu, [asker_nameDef] menawarkan perangkat teknologi gravitasi yang berharga.</li>
   </SurveySite.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName->Survei [site]</li>
@@ -40,8 +40,8 @@
     <li>remote-&gt;Jauh</li>
   </SurveySite.questNameRules.rulesStrings>
   <SurveySite.LetterLabelQuestExpired.slateRef>Quest kedaluwarsa: [resolvedQuestName]</SurveySite.LetterLabelQuestExpired.slateRef>
-  <SurveySite.LetterTextQuestExpired.slateRef>Pemindai telah offline. Pencarian [resolvedQuestName] telah kedaluwarsa.</SurveySite.LetterTextQuestExpired.slateRef>
+  <SurveySite.LetterTextQuestExpired.slateRef>Pemindai telah offline. Misi [resolvedQuestName] telah kedaluwarsa.</SurveySite.LetterTextQuestExpired.slateRef>
   <SurveySite.root.nodes.Root_SurveyScanner.raidLetterText>{BASETEXT}\n\n[enemyFaction_pawnsPlural] [attackReason].</SurveySite.root.nodes.Root_SurveyScanner.raidLetterText>
-  <SurveySite.root.nodes.AllSignals.node.node.nodes.Letter.label.slateRef>Pencarian selesai</SurveySite.root.nodes.AllSignals.node.node.nodes.Letter.label.slateRef>
-  <SurveySite.root.nodes.AllSignals.node.node.nodes.Letter.text.slateRef>kamu telah berhasil menyelesaikan misi '[resolvedQuestName]'!</SurveySite.root.nodes.AllSignals.node.node.nodes.Letter.text.slateRef>
+  <SurveySite.root.nodes.AllSignals.node.node.nodes.Letter.label.slateRef>Misi selesai</SurveySite.root.nodes.AllSignals.node.node.nodes.Letter.label.slateRef>
+  <SurveySite.root.nodes.AllSignals.node.node.nodes.Letter.text.slateRef>Kamu telah berhasil menyelesaikan misi '[resolvedQuestName]'!</SurveySite.root.nodes.AllSignals.node.node.nodes.Letter.text.slateRef>
 </LanguageData>

@@ -149,7 +149,7 @@
     <li>subject-&gt;pembakaran bioferrit</li>
     <li>subject-&gt;bekerja untuk rig ekstraksi di asteroid arkotek</li>
     <li>subject_story-&gt;meneliti titik bakar material eksotis</li>
-    <li>subject_story-&gt;bergabung lengan riset corp senjata milworld</li>
+    <li>subject_story-&gt;bergabung lengan penelitian corp senjata milworld</li>
     <li>subject_story-&gt;membersihkan ranjau bio di gurun arkotek</li>
     <li>subject_story-&gt;membangun senjata berbasis bioferrit</li>
   </BioferriteIgnition.generalRules.rulesStrings>
@@ -366,7 +366,7 @@
   -->
   <EntityContainment.generalRules.rulesStrings>
     <li>subject-&gt;penahanan entitas</li>
-    <li>subject_story-&gt;bekerja di fasilitas riset prisonworld</li>
+    <li>subject_story-&gt;bekerja di fasilitas penelitian prisonworld</li>
     <li>subject_story-&gt;ditahan di prisonworld</li>
     <li>subject_story-&gt;bekerja dengan gerakan gerilya menerobos fasilitas penahanan</li>
     <li>subject_story-&gt;membangun pabrik pengemasan daging di rantai dinoworld</li>
@@ -588,7 +588,7 @@
   <!-- EN: philophagy -->
   <Philophagy.label>filofagi</Philophagy.label>
   <!-- EN: Perform a psychic ritual that drains experience from a victim and gives it to the invoker. The process will dull the target's mind, weakening their skills and causing brain damage. -->
-  <Philophagy.description>Lakukan ritual psikis yang menguras pengalaman dari korban dan memberikannya kepada pemanggil. Proses akan menumpulkan pikiran target, melemahkan keterampilan mereka dan menyebabkan kerusakan otak.</Philophagy.description>
+  <Philophagy.description>Lakukan ritual psikis yang menguras pengalaman dari korban dan memberikannya kepada pemanggil. Proses akan menumpulkan pikiran target, melemahkan keahlian mereka dan menyebabkan kerusakan otak.</Philophagy.description>
   <!-- EN:
     <li>subject-&gt;filofagi</li>
     <li>subject-&gt;skill transfer</li>
@@ -601,13 +601,13 @@
   -->
   <Philophagy.generalRules.rulesStrings>
     <li>subject-&gt;filofagi</li>
-    <li>subject-&gt;pengalihan keterampilan</li>
+    <li>subject-&gt;pengalihan keahlian</li>
     <li>subject_story-&gt;mengikuti jejak korban yang ditinggalkan filofag</li>
     <li>subject_story-&gt;meneliti proses replikasi neural di lab glitterworld</li>
     <li>subject_story-&gt;menyelidiki pikiran rusak korban kultus</li>
-    <li>subject_story-&gt;mendapati keterampilan [ANYPAWN_possessive] melemah setelah serangan psikis</li>
+    <li>subject_story-&gt;mendapati keahlian [ANYPAWN_possessive] melemah setelah serangan psikis</li>
     <li>subject_gerund-&gt;mengalihkan pembelajaran subjek</li>
-    <li>subject_gerund-&gt;melakukan ritual mencuri keterampilan korban</li>
+    <li>subject_gerund-&gt;melakukan ritual mencuri keahlian korban</li>
   </Philophagy.generalRules.rulesStrings>
   <!-- EN: pleasure pulse -->
   <PleasurePulse.label>pulsa kesenangan</PleasurePulse.label>
@@ -762,7 +762,7 @@
     <li>subject_story-&gt;mempelajari kurang tidur pada pekerja pabrik</li>
     <li>subject_story-&gt;meneliti penggunaan stimulan di antara pasukan Imperial</li>
     <li>subject_story-&gt;meneliti efek berbagai medan archao pada kesadaran manusia</li>
-    <li>subject_story-&gt;bekerja di lab eversleep glitterworld, di mana orang kaya memimpikan hidup mereka pergi</li>
+    <li>subject_story-&gt;bekerja di lab eversleep glitterworld, tempat orang kaya menghabiskan hidup mereka dalam mimpi</li>
     <li>subject_story-&gt;mengelola reveille di kamp kerja prisonworld</li>
     <li>subject_gerund-&gt;membangun penekan tidur dari arkotek</li>
     <li>subject_gerund-&gt;menekan tidur dengan arkotek</li>

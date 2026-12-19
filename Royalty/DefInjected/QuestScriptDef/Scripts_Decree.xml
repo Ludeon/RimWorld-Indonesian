@@ -4,7 +4,7 @@
     <li>questDescription->[decreeIntro]\n\nYou must build a monument. It is [monumentSize] in size and will require these resources (total value [monumentRequiredResourcesMarketValue_money]):\n\n[monumentRequiredResources]\n\n[decreeThreatInfo]\n\nYou must keep the monument safe for [keepMonumentTicks_duration] after completion, otherwise [asker_nameDef] will be unhappy.</li>
   -->
   <Decree_BuildMonument.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[decreeIntro]\n\nkamu harus membangun sebuah monumen. Monumen ini berukuran [monumentSize] dan memerlukan sumber daya berikut (nilai total [monumentRequiredResourcesMarketValue_money]):\n\n[monumentRequiredResources]\n\n[decreeThreatInfo]\n\nkamu harus menjaga monumen tetap aman [keepMonumentTicks_duration] setelah selesai, jika tidak, [asker_nameDef] tidak akan senang.</li>
+    <li>questDescription-&gt;[decreeIntro]\n\nKamu harus membangun sebuah monumen. Monumen ini berukuran [monumentSize] dan memerlukan sumber daya berikut (nilai total [monumentRequiredResourcesMarketValue_money]):\n\n[monumentRequiredResources]\n\n[decreeThreatInfo]\n\nKamu harus menjaga monumen tetap aman [keepMonumentTicks_duration] setelah selesai, jika tidak, [asker_nameDef] tidak akan senang.</li>
   </Decree_BuildMonument.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName->monument decree</li>
@@ -19,7 +19,7 @@
   <!-- EN: Monument completed -->
   <Decree_BuildMonument.LetterLabelMonumentCompleted.slateRef>Monumen selesai</Decree_BuildMonument.LetterLabelMonumentCompleted.slateRef>
   <!-- EN: You have completed construction of the monument.\n\nYou must keep it safe for [keepMonumentTicks_duration], otherwise [asker_nameDef] will be displeased. -->
-  <Decree_BuildMonument.LetterTextMonumentCompleted.slateRef>kamu telah menyelesaikan pembangunan monumen.\n\nkamu harus menyimpannya dengan aman untuk [keepMonumentTicks_duration], jika tidak, [asker_nameDef] akan tidak senang.</Decree_BuildMonument.LetterTextMonumentCompleted.slateRef>
+  <Decree_BuildMonument.LetterTextMonumentCompleted.slateRef>Kamu telah menyelesaikan pembangunan monumen.\n\nKamu harus menyimpannya dengan aman untuk [keepMonumentTicks_duration], jika tidak, [asker_nameDef] akan tidak senang.</Decree_BuildMonument.LetterTextMonumentCompleted.slateRef>
   <!-- EN: Monument destroyed -->
   <Decree_BuildMonument.LetterLabelMonumentDestroyed.slateRef>Monumen hancur</Decree_BuildMonument.LetterLabelMonumentDestroyed.slateRef>
   <!-- EN: [asker_nameDef] is offended that you allowed the monument to be ruined so soon after completion.\n\n[asker_pronoun] will be unhappy about this. -->
@@ -34,7 +34,7 @@
     <li>questDescription->[decreeIntro]\n\nYou must harvest [plantToHarvest_label] x[harvestItemCount].\n\nYou may need to plant and grow the [plantToHarvest_label] first.\n\n[decreeThreatInfo]</li>
   -->
   <Decree_HarvestCrop.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[decreeIntro]\n\nkamu harus memanen [plantToHarvest_label] x[harvestItemCount].\n\nkamu mungkin perlu menanam dan menumbuhkan [plantToHarvest_label] terlebih dahulu.\n\n[decreeThreatInfo]</li>
+    <li>questDescription-&gt;[decreeIntro]\n\nKamu harus memanen [plantToHarvest_label] x[harvestItemCount].\n\nKamu mungkin perlu menanam dan menumbuhkan [plantToHarvest_label] terlebih dahulu.\n\n[decreeThreatInfo]</li>
   </Decree_HarvestCrop.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName->[plantToHarvest_label] harvest decree</li>
@@ -48,7 +48,7 @@
     <li>animalToHuntWithCount(countToHunt!=1)->[countToHunt] [animalToHunt_labelPlural]</li>
   -->
   <Decree_HuntAnimal.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[decreeIntro]\n\nkamu harus berburu atau membantai [animalToHuntWithCount].\n\n[decreeThreatInfo]</li>
+    <li>questDescription-&gt;[decreeIntro]\n\nKamu harus berburu atau membantai [animalToHuntWithCount].\n\n[decreeThreatInfo]</li>
     <li>animalToHuntWithCount(countToHunt==1)-&gt;[animalToHunt_indefinite]</li>
     <li>animalToHuntWithCount(countToHunt!=1)-&gt;[countToHunt] [animalToHunt_labelPlural]</li>
   </Decree_HuntAnimal.questDescriptionRules.rulesStrings>
@@ -62,7 +62,7 @@
     <li>questDescription->[decreeIntro]\n\nYou must produce:\n\n - [thingToProduceLabel]\n\n[decreeThreatInfo]</li>
   -->
   <Decree_ProduceItem.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[decreeIntro]\n\nkamu harus menghasilkan:\n\n - [thingToProduceLabel]\n\n[decreeThreatInfo]</li>
+    <li>questDescription-&gt;[decreeIntro]\n\nKamu harus menghasilkan:\n\n - [thingToProduceLabel]\n\n[decreeThreatInfo]</li>
   </Decree_ProduceItem.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName->[defToProduce_label] production decree</li>

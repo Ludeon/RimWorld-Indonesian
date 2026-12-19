@@ -9,11 +9,11 @@
   <!-- EN: Need anomaly project -->
   <NeedAnomalyProject>Butuh proyek anomali</NeedAnomalyProject>
   <!-- EN: You have an entity marked for study but don't have a matching anomaly research project selected: -->
-  <NeedAnomalyProjectDesc>Kamu memiliki entitas yang ditandai untuk dipelajari tetapi belum memiliki proyek riset anomali yang cocok dipilih:</NeedAnomalyProjectDesc>
+  <NeedAnomalyProjectDesc>Kamu memiliki entitas yang ditandai untuk dipelajari tetapi belum memiliki proyek penelitian anomali yang cocok dipilih:</NeedAnomalyProjectDesc>
   <!-- EN: Need {NAME} anomaly research project -->
-  <NeedAnomalyProjectDescLine>Butuh proyek riset anomali {NAME}</NeedAnomalyProjectDescLine>
+  <NeedAnomalyProjectDescLine>Butuh proyek penelitian anomali {NAME}</NeedAnomalyProjectDescLine>
   <!-- EN: Open the research menu and select a project on the anomaly tab.\n\nYou can have a basic and an advanced research project selected at the same time.\n\n(Click to open the research menu.) -->
-  <NeedAnomalyProjectDescAppended>Buka menu riset dan pilih proyek di tab anomali.\n\nKamu dapat memilih proyek riset dasar dan lanjutan pada waktu yang sama.\n\n(Klik untuk membuka menu riset.)</NeedAnomalyProjectDescAppended>
+  <NeedAnomalyProjectDescAppended>Buka menu penelitian dan pilih proyek di tab anomali.\n\nKamu dapat memilih proyek penelitian dasar dan lanjutan pada waktu yang sama.\n\n(Klik untuk membuka menu penelitian.)</NeedAnomalyProjectDescAppended>
   <!-- EN: Visitor ignored -->
   <CreepJoinerTimeout>Pengunjung diabaikan</CreepJoinerTimeout>
   <!-- EN: The following visitors feel ignored and are becoming increasingly upset -->

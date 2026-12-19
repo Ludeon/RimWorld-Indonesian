@@ -156,7 +156,7 @@
     <li>lessonAttribution(p=2)-&gt;&lt;i&gt;[attributionSource_titleCase]&lt;/i&gt; oleh [founder_nameFull]</li>
     <li>lessonAttribution-&gt;[founder_nameFull]'s surat kepada [believer_nameFull]</li>
     <li>lessonAttribution-&gt;[founder_nameFull], dari pidato utama di [memeConference_titleCase]</li>
-    <li>lessonAttribution-&gt;[founder_nameFull], di ranjang kematiannya</li>
+    <li>lessonAttribution-&gt;[founder_nameFull], di ranjang kematian [founder_possessive]</li>
     <li>lessonAttribution-&gt;[founder_nameFull], tepat sebelum eksekusi</li>
     <li>lessonAttribution-&gt;[founder_nameFull], [speech] di [TerrainFeature]</li>
     <li>lessonAttribution-&gt;[founder_nameFull], [speech] di [Community]</li>
@@ -249,7 +249,7 @@
     <li>intro-&gt;Di [place_summary] [place_name], selama [ritualName], orang akan datang ke [altarName] di [altarRoomLabel] milik [deity0_name] dan berdoa dengan [memeConcept] di hati mereka.</li>
     <li>conflict-&gt;Seorang [foeLeader] bangkit dan mengancam menghancurkan [deity0_name] [deity0_objective]self menggunakan [place_massWeapon].</li>
     <li>conflict-&gt;Seorang [foeLeader] jahat dan [foeSoldiers] milik [foeLeader_possessive] memperbudak penyembah-penyembah [deity0_name].</li>
-    <li>conflict-&gt;Lalu [foeLeader] datang. [foeSoldiers] milik [foeLeader_possessive] membunuh banyak penyembah [deity0_name].</li>
+    <li>conflict-&gt;Lalu [foeLeader] datang. [foeLeader_possessive] [foeSoldiers] membunuh banyak penyembah [deity0_name] dengan [place_personalWeapon].</li>
     <li>conflict-&gt;Sekelompok [foeSoldiers] bangkit di bawah [foeLeader] mengerikan. Mereka memerangkap [memberNamePlural] dalam satu [place_community].</li>
     <li>conflict-&gt;Ada perdamaian, sampai seorang [foeLeader] dan [foeSoldiers] milik [foeLeader_possessive] memberontak melawan dominasi [deity0_name]. [memberNamePlural] dipaksa kabur ke [place_community] tersembunyi.</li>
     <li>founderJoin-&gt;Seorang pahlawan bernama [founderName] mencoba membunuh [foeLeader]. [founder_pronoun] gagal, tetapi [deity0_name] menyaksikan perjuangan [founderName], dan mengurapi [founder_objective] sebagai nabi [memberNamePlural].</li>

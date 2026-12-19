@@ -23,7 +23,7 @@
   <!-- EN: Link a target with a distant archotechnological engine that can bring them back from the dead in seconds. This process is not without side-effects. -->
   <ImbueDeathRefusal.description>Hubungkan target dengan mesin arkoteknologis jauh yang dapat mengembalikannya dari kematian dalam hitungan detik. Proses ini bukan tanpa efek samping.</ImbueDeathRefusal.description>
   <!-- EN: The target will gain death refusal.\n\nWith the current quality, all the target's skills will also be reduced by {0}. -->
-  <ImbueDeathRefusal.outcomeDescription>Target akan memperoleh penolakan kematian.\n\nDengan kualitas saat ini, semua keterampilan target juga akan berkurang sebesar {0}.</ImbueDeathRefusal.outcomeDescription>
+  <ImbueDeathRefusal.outcomeDescription>Target akan memperoleh penolakan kematian.\n\nDengan kualitas saat ini, semua keahlian target juga akan berkurang sebesar {0}.</ImbueDeathRefusal.outcomeDescription>
   <!-- EN: neurosis pulse -->
   <NeurosisPulse.label>denyut neurosis</NeurosisPulse.label>
   <!-- EN: This person has been affected by a psychic pulse of motivated, neurotic emotions. This makes them irritable, but also motivates them to work faster. -->
@@ -33,9 +33,9 @@
   <!-- EN: philophagy -->
   <Philophagy.label>filofagi</Philophagy.label>
   <!-- EN: Psychically draw experiences from the victim's mind and transfer them to the invoker, targeting the victim's highest skill. The target will suffer brain damage, causing them to fall into a coma for several days. -->
-  <Philophagy.description>Secara psikis, tarik pengalaman dari pikiran korban dan alihkan kepada pemanggil, menargetkan keterampilan tertinggi korban. Target akan menderita kerusakan otak, menyebabkan mereka jatuh koma selama beberapa hari.</Philophagy.description>
+  <Philophagy.description>Secara psikis, tarik pengalaman dari pikiran korban dan alihkan kepada pemanggil, menargetkan keahlian tertinggi korban. Target akan menderita kerusakan otak, menyebabkan mereka jatuh koma selama beberapa hari.</Philophagy.description>
   <!-- EN: With the current ritual quality, the invoker will steal {0} of the target's XP in their best skill.\n\nThe target will suffer brain damage and fall into a coma. -->
-  <Philophagy.outcomeDescription>Dengan kualitas ritual saat ini, pemanggil akan mencuri {0} XP target dalam keterampilan terbaiknya.\n\nTarget akan menderita kerusakan otak dan jatuh koma.</Philophagy.outcomeDescription>
+  <Philophagy.outcomeDescription>Dengan kualitas ritual saat ini, pemanggil akan mencuri {0} XP target dalam keahlian terbaiknya.\n\nTarget akan menderita kerusakan otak dan jatuh koma.</Philophagy.outcomeDescription>
   <!-- EN: pleasure pulse -->
   <PleasurePulse.label>denyut kenikmatan</PleasurePulse.label>
   <!-- EN: This person has been impacted by a psychic pulse of pleasurable sensations and emotions. They feel unnaturally happy, distracting them from their work. -->
