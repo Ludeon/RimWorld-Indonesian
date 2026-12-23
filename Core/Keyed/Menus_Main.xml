@@ -368,4 +368,6 @@
   <BakingModAssetPacks>Membuat paket aset</BakingModAssetPacks>
   <BakingModAssetPacksFor>Membuat paket aset untuk {0}</BakingModAssetPacksFor>
   <ModAssetPackBakeFailed>Pembuatan paket aset untuk {0} gagal, mod tidak diunggah:</ModAssetPackBakeFailed>
+  <PreparingWorkshopUpload>Menyiapkan unggahan</PreparingWorkshopUpload>
+  <WorkshopUploadStagingFailed>Gagal menyiapkan {0} untuk diunggah, mod tidak diunggah:</WorkshopUploadStagingFailed>
 </LanguageData>
