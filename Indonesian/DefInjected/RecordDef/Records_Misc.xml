@@ -27,16 +27,17 @@
   <PawnsDownedMechanoids.label>enemies downed (mechanoids)</PawnsDownedMechanoids.label>
   <PawnsDownedMechanoids.description>Jumlah of mechanoids I have downed.</PawnsDownedMechanoids.description>
 
-  <ShotsFired.label>shots fired</ShotsFired.label>
+  <ShotsFired.label>tembakan dilepaskan</ShotsFired.label>
   <ShotsFired.description>Jumlah of shots I have fired.</ShotsFired.description>
 
-  <Headshots.label>headshots</Headshots.label>
+  <Headshots.label>kena kepala</Headshots.label>
   <Headshots.description>Jumlah of headshots I have made.</Headshots.description>
 
-  <DamageDealt.label>damage dealt</DamageDealt.label>
+  <DamageDealt.label>kerusakan ditimbulkan</DamageDealt.label>
   <DamageDealt.description>The amount of damage I have dealt.</DamageDealt.description>
 
-  <DamageTaken.label>damage taken</DamageTaken.label>
+  <DamageTaken.label>
+  <DamageDealt.label>kerusakan diterima</DamageTaken.label>
   <DamageTaken.description>The amount of damage I have taken.</DamageTaken.description>
 
 
@@ -54,10 +55,10 @@
 
   <!-- Work -->
 
-  <OperationsReceived.label>operations received</OperationsReceived.label>
+  <OperationsReceived.label>operasi diterima</OperationsReceived.label>
   <OperationsReceived.description>How many times I have been medically operated on.</OperationsReceived.description>
 
-  <OperationsPerformed.label>operations performed</OperationsPerformed.label>
+  <OperationsPerformed.label>operasi dilakukan</OperationsPerformed.label>
   <OperationsPerformed.description>How many medical operations I have performed.</OperationsPerformed.description>
 
   <TimesTendedTo.label>tends received</TimesTendedTo.label>
