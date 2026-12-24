@@ -34,8 +34,8 @@
   <Exhausted.label>kelelahan</Exhausted.label>
   <FinishedResearchProject.label>menyelesaikan proyek penelitian</FinishedResearchProject.label>
   <Flashstorm.label>badai kilat</Flashstorm.label>
-  <GainedMasterSkillWithPassion.label>menguasai keterampilan yang diminati</GainedMasterSkillWithPassion.label>
-  <GainedMasterSkillWithoutPassion.label>menguasai keterampilan</GainedMasterSkillWithoutPassion.label>
+  <GainedMasterSkillWithPassion.label>menguasai keahlian yang diminati</GainedMasterSkillWithPassion.label>
+  <GainedMasterSkillWithoutPassion.label>menguasai keahlian</GainedMasterSkillWithoutPassion.label>
   <GaveBirth.label>melahirkan</GaveBirth.label>
   <HeatstrokeRevealed.label>serangan panas terungkap</HeatstrokeRevealed.label>
   <Hunted.label>hewan diburu</Hunted.label>
@@ -756,9 +756,9 @@
   </Flashstorm.rulePack.rulesStrings>
   <GainedMasterSkillWithPassion.rulePack.rulesStrings>
     <li>tale_noun-&gt;[PAWN_nameDef] menjadi ahli dalam tugas [SKILL_label]</li>
-    <li>image-&gt;[PAWN_nameFull] berlatih keterampilan [SKILL_label] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berlatih keahlian [SKILL_label] [circumstance_group]</li>
     <li>image-&gt;[PAWN_nameFull] membaca buku tebal tentang metode [SKILL_label] [circumstance_group]</li>
-    <li>image-&gt;[PAWN_nameFull] menerima pelatihan keterampilan [SKILL_label] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menerima pelatihan keahlian [SKILL_label] [circumstance_group]</li>
     <li>image-&gt;[PAWN_nameFull] bekerja dengan tergesa-gesa [circumstance_group]</li>
     <li>image-&gt;[PAWN_nameFull] menyelesaikan proyek [circumstance_group]</li>
     <li>circumstance_phrase-&gt;dengan ekspresi [AdjectiveFriendly]</li>
@@ -769,16 +769,16 @@
     <li>circumstance_phrase-&gt;dengan kelelahan yang terlihat</li>
     <li>desc_sentence-&gt;Subjek dikelilingi oleh hasil eksperimen [Quantity_adjphrase] yang gagal.</li>
     <li>desc_sentence-&gt;Subjek dikelilingi oleh buku [Quantity_adjphrase].</li>
-    <li>desc_sentence-&gt;Keterampilan [PAWN_possessive] terlihat dalam pekerjaan.</li>
+    <li>desc_sentence-&gt;Keahlian [PAWN_possessive] terlihat dalam pekerjaan.</li>
     <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] menonton dengan takjub.</li>
     <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] menonton dengan takjub.</li>
     <li>desc_sentence-&gt;[Quantity_adjphrase] roh halus para empu kuno mengawasi dari atas.</li>
   </GainedMasterSkillWithPassion.rulePack.rulesStrings>
   <GainedMasterSkillWithoutPassion.rulePack.rulesStrings>
     <li>tale_noun-&gt;[PAWN_nameDef] menjadi ahli dalam tugas [SKILL_label]</li>
-    <li>image-&gt;[PAWN_nameFull] berlatih keterampilan [SKILL_label] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berlatih keahlian [SKILL_label] [circumstance_group]</li>
     <li>image-&gt;[PAWN_nameFull] membaca buku tebal tentang metode [SKILL_label] [circumstance_group]</li>
-    <li>image-&gt;[PAWN_nameFull] menerima pelatihan keterampilan [SKILL_label] [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menerima pelatihan keahlian [SKILL_label] [circumstance_group]</li>
     <li>image-&gt;[PAWN_nameFull] bekerja dengan tergesa-gesa [circumstance_group]</li>
     <li>image-&gt;[PAWN_nameFull] menyelesaikan proyek [circumstance_group]</li>
     <li>circumstance_phrase-&gt;sambil berlumuran keringat</li>
@@ -787,7 +787,7 @@
     <li>circumstance_phrase-&gt;dengan ekspresi bosan</li>
     <li>desc_sentence-&gt;Adegan ini dikelilingi oleh eksperimen [Quantity_adjphrase] yang gagal.</li>
     <li>desc_sentence-&gt;Adegan itu dikelilingi oleh buku-buku [Quantity_adjphrase].</li>
-    <li>desc_sentence-&gt;Keterampilan [PAWN_possessive] terlihat dalam pekerjaan.</li>
+    <li>desc_sentence-&gt;Keahlian [PAWN_possessive] terlihat dalam pekerjaan.</li>
     <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] menonton dengan takjub.</li>
     <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] menonton dengan takjub.</li>
     <li>desc_sentence-&gt;[Quantity_adjphrase] roh halus para empu kuno mengawasi dari atas.</li>

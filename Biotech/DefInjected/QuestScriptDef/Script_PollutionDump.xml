@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <!-- EN:
-    <li>wastepacksLetterLabel->paket limbah tiba</li>
-    <li>wastepacksLetterText->Paket limbah beracun telah dikirim.</li>
+    <!-- EN:
+    <li>wastepacksLetterLabel->Wastepacks arrived</li>
+    <li>wastepacksLetterText->The toxic wastepacks have been delivered.</li>
   -->
   <PollutionDump.questContentRules.rulesStrings>
     <li>wastepacksLetterLabel-&gt;paket limbah tiba</li>
@@ -13,18 +13,18 @@
     <li>questDescription(asker_royalInCurrentFaction==True)-&gt;[asker_nameFull], seorang [asker_royalTitleInCurrentFaction] dari [asker_faction_name], memiliki permintaan khusus. [asker_pronoun] menghasilkan banyak paket limbah beracun yang [asker_pronoun] tidak ingin disimpan.\n\nJika menerima, [asker_nameDef] akan mengirim [wastepackCount] paket limbah beracun dengan kapsul angkut.\n\nJika tidak disimpan dalam keadaan beku, paket limbah beracun akan terurai seiring waktu dan mencemari medan di sekitarnya.</li>
     <li>questDescription(asker_factionLeader==True)-&gt;[asker_faction_leaderTitle] [asker_nameFull] dari [asker_faction_name] memiliki permintaan khusus. Seseorang membuang banyak paket limbah beracun di dekat salah satu permukiman [asker_possessive], dan [asker_pronoun] tidak dapat menyimpannya dengan aman.\n\nJika menerima, [asker_nameDef] akan mengirim [wastepackCount] paket limbah beracun dengan kapsul angkut.\n\nJika tidak disimpan dalam keadaan beku, paket limbah beracun akan terurai seiring waktu dan mencemari medan di sekitarnya.</li>
   </PollutionDump.questDescriptionRules.rulesStrings>
-  <!-- EN:
+    <!-- EN:
     <li>questName->[waste] [dump]</li>
     <li>questName(askerIsNull==False)->[asker_faction_pawnSingular] [waste] [dump]</li>
-    <li>questName(askerIsNull==False,asker_royalInCurrentFaction==False)->[waste] [dump] milik [asker_nameDef]</li>
-    <li>waste->limbah</li>
-    <li>waste->polusi</li>
-    <li>waste->toksin</li>
-    <li>waste->paket limbah</li>
-    <li>dump->pembuangan</li>
-    <li>dump->pengiriman</li>
-    <li>dump->penyingkiran</li>
-    <li>dump->masalah</li>
+    <li>questName(askerIsNull==False,asker_royalInCurrentFaction==False)->[asker_nameDef]'s [waste] [dump]</li>
+    <li>waste->waste</li>
+    <li>waste->pollution</li>
+    <li>waste->toxin</li>
+    <li>waste->wastepack</li>
+    <li>dump->dump</li>
+    <li>dump->drop</li>
+    <li>dump->clearance</li>
+    <li>dump->problem</li>
   -->
   <PollutionDump.questNameRules.rulesStrings>
     <li>questName-&gt;[waste] [dump]</li>

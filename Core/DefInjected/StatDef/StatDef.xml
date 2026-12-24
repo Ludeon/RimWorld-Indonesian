@@ -18,8 +18,8 @@
   <Ability_PsyfocusCost.label>biaya fokus psikis</Ability_PsyfocusCost.label>
   <Ability_Range.description>Jarak maksimum ke sasaran kemampuan ini atau ke pusat lokasi sasaran.</Ability_Range.description>
   <Ability_Range.label>jangkauan</Ability_Range.label>
-  <Ability_RequiredPsylink.description>Tingkat psylink minimum yang diperlukan untuk menggunakan kemampuan ini.</Ability_RequiredPsylink.description>
-  <Ability_RequiredPsylink.label>tingkat psylink</Ability_RequiredPsylink.label>
+  <Ability_RequiredPsylink.description>Tingkat psilink minimum yang diperlukan untuk menggunakan kemampuan ini.</Ability_RequiredPsylink.description>
+  <Ability_RequiredPsylink.label>tingkat psilink</Ability_RequiredPsylink.label>
   <AccuracyLong.description>Akurasi senjata pada jarak 40 sel atau lebih.\n\nPeluang tembakan mengenai sasaran juga dipengaruhi faktor lain.</AccuracyLong.description>
   <AccuracyLong.label>Akurasi (jauh)</AccuracyLong.label>
   <AccuracyMedium.description>Akurasi senjata pada jarak 25 sel.\n\nPeluang tembakan mengenai sasaran juga dipengaruhi faktor lain.</AccuracyMedium.description>
@@ -30,7 +30,7 @@
   <AccuracyTouch.label>Akurasi (sangat dekat)</AccuracyTouch.label>
   <AimingDelayFactor.description>Waktu yang dibutuhkan untuk menembak setelah memilih sasaran.</AimingDelayFactor.description>
   <AimingDelayFactor.label>waktu membidik</AimingDelayFactor.label>
-  <AnimalsLearningFactor.description>Pengali laju belajar keterampilan hewan.</AnimalsLearningFactor.description>
+  <AnimalsLearningFactor.description>Pengali laju belajar keahlian hewan.</AnimalsLearningFactor.description>
   <AnimalsLearningFactor.label>faktor pembelajaran hewan</AnimalsLearningFactor.label>
   <ArmorRating_Sharp.description>Perlindungan yang diberikan terhadap kerusakan tajam seperti peluru, tusukan pisau, ledakan, dan gigitan hewan.\n\nSaat menerima kerusakan, pertama peringkat armor ini dikurangi dengan nilai penetrasi armor serangan.\n\nPeringkat armor yang tersisa kemudian dibandingkan dengan nomor acak dari 0 hingga 100.\n\n - Jika nomor acak berada di bawah setengah rating armor, kerusakan akan dibelokkan tanpa membahayakan.\n - Jika nomor acak lebih dari setengah rating armor, namun tidak lebih tinggi dari rating armor, kerusakan akan berkurang setengahnya dan diubah menjadi tumpul.\n - Jika nomor acak lebih besar dari peringkat armor, armor tersebut tidak berpengaruh.\n\nMisalnya, pada rating armor 90% terhadap serangan dengan penetrasi armor 10%, terdapat 40% peluang untuk menangkis serangan tanpa membahayakan, dan 40% peluang untuk mengurangi kerusakan.\n\nsetiap lapisan pelindung diterapkan secara terpisah, dari luar ke dalam.</ArmorRating_Sharp.description>
   <ArmorRating_Sharp.labelForFullStatList>Pelindung - Tajam (stat pelindung)</ArmorRating_Sharp.labelForFullStatList>
@@ -92,7 +92,7 @@
   <FoodPoisonChanceFixedHuman.labelForFullStatList>peluang keracunan makanan (statistik makanan)</FoodPoisonChanceFixedHuman.labelForFullStatList>
   <ForagedNutritionPerDay.description>Jumlah nutrisi yang secara otomatis dikumpulkan orang ini per hari saat bepergian dengan karavan.</ForagedNutritionPerDay.description>
   <ForagedNutritionPerDay.label>makanan hasil meramu</ForagedNutritionPerDay.label>
-  <GlobalLearningFactor.description>Pengali laju belajar untuk semua keterampilan.</GlobalLearningFactor.description>
+  <GlobalLearningFactor.description>Pengali laju belajar untuk semua keahlian.</GlobalLearningFactor.description>
   <GlobalLearningFactor.label>faktor pembelajaran umum</GlobalLearningFactor.label>
   <ImmunityGainSpeed.description>Kecepatan karakter ini memperoleh kekebalan terhadap penyakit.\n\nJika terlalu lambat, karakter dapat mati karena penyakit sebelum kebal.</ImmunityGainSpeed.description>
   <ImmunityGainSpeed.label>kecepatan memperoleh kekebalan</ImmunityGainSpeed.label>
@@ -161,8 +161,8 @@
   <MeleeWeapon_DamageMultiplier.label>pengali kerusakan jarak dekat</MeleeWeapon_DamageMultiplier.label>
   <MentalBreakThreshold.description>Selama suasana hati seseorang berada di bawah nilai ini, ia berisiko mengalami gangguan mental.\n\nTingkat keparahannya bergantung pada seberapa jauh suasana hati berada di bawah ambang ini.</MentalBreakThreshold.description>
   <MentalBreakThreshold.label>ambang gangguan mental</MentalBreakThreshold.label>
-  <MinimumHandlingSkill.description>Makhluk ini tidak dapat dijinakkan, dilatih, atau diperintah oleh siapa pun yang keterampilan hewannya di bawah nilai ini.</MinimumHandlingSkill.description>
-  <MinimumHandlingSkill.label>keterampilan menangani hewan minimum</MinimumHandlingSkill.label>
+  <MinimumHandlingSkill.description>Makhluk ini tidak dapat dijinakkan, dilatih, atau diperintah oleh siapa pun yang keahlian hewannya di bawah nilai ini.</MinimumHandlingSkill.description>
+  <MinimumHandlingSkill.label>keahlian menangani hewan minimum</MinimumHandlingSkill.label>
   <MortarMissRadiusFactor.description>Pengali radius meleset mortir yang digunakan orang ini. Semakin kecil nilainya, semakin akurat tembakan mortir.</MortarMissRadiusFactor.description>
   <MortarMissRadiusFactor.label>pengali radius meleset mortir</MortarMissRadiusFactor.label>
   <MortarMissRadiusFactor.labelForFullStatList>pengali radius meleset mortir</MortarMissRadiusFactor.labelForFullStatList>
@@ -235,7 +235,7 @@
   <ShootingAccuracyTurret.description>Peluang dasar untuk tidak meleset per sel jarak tembak.\n\nPeluang mengenai sasaran juga dipengaruhi banyak faktor lain. Untuk melihat penjelasan peluang tembak, pilih penembak lalu arahkan kursor ke sasaran.</ShootingAccuracyTurret.description>
   <ShootingAccuracyTurret.label>akurasi menembak</ShootingAccuracyTurret.label>
   <ShootingAccuracyTurret.labelForFullStatList>akurasi menembak (turret)</ShootingAccuracyTurret.labelForFullStatList>
-  <SmeltingSpeed.description>Kecepatan orang ini mencium sesuatu.\n\nKarena peleburan adalah pekerjaan bodoh, kecepatan peleburan tidak dipengaruhi oleh keterampilan apa saja.</SmeltingSpeed.description>
+  <SmeltingSpeed.description>Kecepatan orang ini mencium sesuatu.\n\nKarena peleburan adalah pekerjaan bodoh, kecepatan peleburan tidak dipengaruhi oleh keahlian apa saja.</SmeltingSpeed.description>
   <SmeltingSpeed.label>kecepatan peleburan</SmeltingSpeed.label>
   <SocialImpact.description>Pengali besarnya pengaruh interaksi sosial orang ini terhadap orang lain.</SocialImpact.description>
   <SocialImpact.label>pengaruh sosial</SocialImpact.label>
@@ -272,7 +272,7 @@
   <Wildness.label>tingkat keliaran</Wildness.label>
   <WorkSpeedGlobal.description>Pengali kecepatan karakter dalam melakukan semua jenis pekerjaan.</WorkSpeedGlobal.description>
   <WorkSpeedGlobal.label>kecepatan kerja global</WorkSpeedGlobal.label>
-  <WorkSpeedGlobal.parts.1.label>Tambahan dari mechanitor</WorkSpeedGlobal.parts.1.label>
+  <WorkSpeedGlobal.parts.1.label>Tambahan dari mekanitor</WorkSpeedGlobal.parts.1.label>
   <WorkToBuild.description>Dasar jumlah kerja yang diperlukan untuk membangun sebuah struktur, setelah semua bahan dikumpulkan. \n\nKerja yang diperlukan untuk mendekonstruksi struktur juga didasarkan pada ini.</WorkToBuild.description>
   <WorkToBuild.label>kerja untuk membangun</WorkToBuild.label>
   <WorkToMake.description>Jumlah pekerjaan dasar untuk membuat benda setelah semua bahan terkumpul.</WorkToMake.description>
@@ -312,7 +312,7 @@
   <Insulation_Heat.labelForFullStatList>Insulasi - Panas (stat insulasi)</Insulation_Heat.labelForFullStatList>
   <EnergyShieldEnergyMax.description>Energi maksimum yang dapat dimiliki perisai pada satu waktu.\n\nEnergi lebih banyak menyerap lebih banyak kerusakan.</EnergyShieldEnergyMax.description>
   <EnergyShieldEnergyMax.label>energi maksimal perisai</EnergyShieldEnergyMax.label>
-  <EnergyShieldRechargeRate.description>Laju di mana perisai mendapatkan energi selama tidak rusak.</EnergyShieldRechargeRate.description>
+  <EnergyShieldRechargeRate.description>Laju perolehan energi perisai selama tidak rusak.</EnergyShieldRechargeRate.description>
   <EnergyShieldRechargeRate.label>laju pengisian ulang perisai</EnergyShieldRechargeRate.label>
   <PackRadius.description>Area yang terpengaruh ketika paket ini meledak.</PackRadius.description>
   <PackRadius.formatString>{0} cm</PackRadius.formatString>

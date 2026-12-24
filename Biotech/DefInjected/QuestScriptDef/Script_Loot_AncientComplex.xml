@@ -5,23 +5,23 @@
     <li>discoveryDesc(discovered==false)-&gt;mengetahui</li>
     <li>discoveryDesc(discovered==true)-&gt;menentukan lokasi</li>
   </OpportunitySite_AncientComplex_Mechanitor.questDescriptionRules.rulesStrings>
-  <!-- EN:
-    <li>questName(p=3)->[complexAdj] [complex] mekanitor</li>
-    <li>questName->[complex] mekanitor</li>
-    <li>complexAdj->rahasia</li>
-    <li>complexAdj->kuno</li>
-    <li>complexAdj->tua</li>
-    <li>complexAdj->tersembunyi</li>
-    <li>complexAdj->berdebu</li>
-    <li>complexAdj->berbahaya</li>
-    <li>complexAdj->tersembunyi</li>
-    <li>complex->kompleks</li>
-    <li>complex->sarang</li>
-    <li>complex->markas</li>
-    <li>complex->kompleks pertahanan</li>
-    <li>complex->makam bawah tanah</li>
-    <li>complex->kompleks mek</li>
-    <li>complex->lokasi mek</li>
+    <!-- EN:
+    <li>questName(p=3)->[complexAdj] mechanitor [complex]</li>
+    <li>questName->mechanitor [complex]</li>
+    <li>complexAdj->secret</li>
+    <li>complexAdj->ancient</li>
+    <li>complexAdj->old</li>
+    <li>complexAdj->hidden</li>
+    <li>complexAdj->dusty</li>
+    <li>complexAdj->dangerous</li>
+    <li>complexAdj->hidden</li>
+    <li>complex->complex</li>
+    <li>complex->lair</li>
+    <li>complex->base</li>
+    <li>complex->compound</li>
+    <li>complex->crypt</li>
+    <li>complex->mechplex</li>
+    <li>complex->mechsite</li>
   -->
   <OpportunitySite_AncientComplex_Mechanitor.questNameRules.rulesStrings>
     <li>questName(p=3)-&gt;[complexAdj] [complex] mekanitor</li>

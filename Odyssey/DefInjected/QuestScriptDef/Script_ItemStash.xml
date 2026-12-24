@@ -1,22 +1,22 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <!-- EN:
-    <li>questDescription->[discoveryMethod] lokasi kumpulan barang berharga senilai [itemStashContentsValue]. Koleksinya terdiri dari:\n\n[itemStashContents]\n\nSepertinya [allSitePartsDescriptionsExceptFirst]</li>
+    <!-- EN:
+    <li>questDescription->[discoveryMethod] the location of a collection of valuable items worth [itemStashContentsValue]. The collection consists of:\n\n[itemStashContents]\n\nIt seems that [allSitePartsDescriptionsExceptFirst]</li>
   -->
   <OpportunitySite_ItemStash_Giver.questDescriptionRules.rulesStrings>
     <li>questDescription-&gt;[discoveryMethod] lokasi kumpulan barang berharga senilai [itemStashContentsValue]. Koleksinya terdiri dari:\n\n[itemStashContents]\n\nSepertinya [allSitePartsDescriptionsExceptFirst]</li>
   </OpportunitySite_ItemStash_Giver.questDescriptionRules.rulesStrings>
-  <!-- EN:
-    <li>questName->[stash] dari [treasure]</li>
-    <li>stash->Menyimpan</li>
+    <!-- EN:
+    <li>questName->[stash] of [treasure]</li>
+    <li>stash->Stash</li>
     <li>stash->Cache</li>
-    <li>stash->Koleksi</li>
-    <li>stash->Gubuk</li>
-    <li>treasure->Harta karun</li>
-    <li>treasure->Barang berharga</li>
-    <li>treasure->Harta benda</li>
-    <li>treasure->Barang</li>
-    <li>treasure->Persediaan</li>
+    <li>stash->Collection</li>
+    <li>stash->Shack</li>
+    <li>treasure->Treasure</li>
+    <li>treasure->Valuables</li>
+    <li>treasure->Fortune</li>
+    <li>treasure->Goodies</li>
+    <li>treasure->Supplies</li>
   -->
   <OpportunitySite_ItemStash_Giver.questNameRules.rulesStrings>
     <li>questName-&gt;[stash] dari [treasure]</li>
@@ -30,15 +30,15 @@
     <li>treasure-&gt;Barang</li>
     <li>treasure-&gt;Persediaan</li>
   </OpportunitySite_ItemStash_Giver.questNameRules.rulesStrings>
-  <!-- EN:
-    <li>subject->simpanan jarahan</li>
-    <li>subject->harta karun rahasia</li>
-    <li>subject->barang berharga</li>
-    <li>questMapFeature->gambar peti harta karun</li>
-    <li>questMapFeature->gubuk perbekalan</li>
-    <li>questMapText->simpanan barang rahasia</li>
-    <li>questMapText->menjarah di sini</li>
-    <li>questMapText->barang berharga yang tersembunyi</li>
+    <!-- EN:
+    <li>subject->loot stashes</li>
+    <li>subject->secret treasures</li>
+    <li>subject->valuables</li>
+    <li>questMapFeature->drawing of a treasure chest</li>
+    <li>questMapFeature->supply shack</li>
+    <li>questMapText->secret item stash</li>
+    <li>questMapText->loot here</li>
+    <li>questMapText->hidden valuables</li>
   -->
   <OpportunitySite_ItemStash_Giver.questSubjectRules.rulesStrings>
     <li>subject-&gt;simpanan jarahan</li>

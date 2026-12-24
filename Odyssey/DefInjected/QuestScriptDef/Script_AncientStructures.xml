@@ -4,14 +4,14 @@
     <li>questDescription-&gt;[discoveryMethod] lokasi [structureNameWithArticle]. Kamu dapat menjarah bangunan tersebut untuk mendapatkan sumber daya yang berharga.\n\nBerhati-hatilah, bangunan kuno dapat mengandung berbagai ancaman.</li>
     <li>structureNameWithArticle-&gt;permukiman yang terinfestasi</li>
   </Opportunity_AncientInfestedSettlement.questDescriptionRules.rulesStrings>
-  <!-- EN:
+    <!-- EN:
+    <li>questName->The [ancient] [structureName]</li>
     <li>questName->[ancient] [structureName]</li>
-    <li>questName->[ancient] [structureName]</li>
-    <li>questName->Ditemukan [structureName]</li>
-    <li>questName->Penemuan [structureName]</li>
-    <li>ancient(p=2)->Kuno</li>
-    <li>ancient->Hilang</li>
-    <li>structureName->pemukiman yang terinfestasi</li>
+    <li>questName->Discovered [structureName]</li>
+    <li>questName->[structureName] Discovery</li>
+    <li>ancient(p=2)->Ancient</li>
+    <li>ancient->Lost</li>
+    <li>structureName->infested settlement</li>
   -->
   <Opportunity_AncientInfestedSettlement.questNameRules.rulesStrings>
     <li>questName-&gt;[ancient] [structureName]</li>
@@ -22,20 +22,20 @@
     <li>ancient-&gt;Hilang</li>
     <li>structureName-&gt;permukiman yang terinfestasi</li>
   </Opportunity_AncientInfestedSettlement.questNameRules.rulesStrings>
-  <!-- EN:
-    <li>subject->bangunan kuno</li>
-    <li>subject->landmark yang hilang</li>
-    <li>subject->struktur kuno</li>
-    <li>questMapFeature->gambar sebuah bangunan tua</li>
-    <li>questMapText->sasaran pemulungan</li>
-    <li>questMapText->situs eksplorasi</li>
-    <li>questMapText->struktur kuno yang berbahaya</li>
-    <li>questMapText->waspadalah terhadap jebakan</li>
-    <li>subject->sarang serangga</li>
-    <li>subject->infestasi</li>
-    <li>questMapFeature->sarang serangga</li>
-    <li>questMapFeature->gambar anatomi megaspider</li>
-    <li>questMapText->serangga di mana-mana</li>
+    <!-- EN:
+    <li>subject->ancient buildings</li>
+    <li>subject->lost landmarks</li>
+    <li>subject->ancient structures</li>
+    <li>questMapFeature->drawing of an old building</li>
+    <li>questMapText->scavenging target</li>
+    <li>questMapText->exploration site</li>
+    <li>questMapText->dangerous ancient structure</li>
+    <li>questMapText->beware of traps</li>
+    <li>subject->insect hives</li>
+    <li>subject->infestations</li>
+    <li>questMapFeature->insect hive</li>
+    <li>questMapFeature->anatomical drawing of a megaspider</li>
+    <li>questMapText->insects everywhere</li>
   -->
   <Opportunity_AncientInfestedSettlement.questSubjectRules.rulesStrings>
     <li>subject-&gt;bangunan kuno</li>
@@ -56,14 +56,14 @@
     <li>questDescription-&gt;[discoveryMethod] lokasi [structureNameWithArticle]. Kamu dapat menjarah bangunan tersebut untuk mendapatkan sumber daya yang berharga.\n\nBerhati-hatilah, bangunan kuno dapat mengandung berbagai ancaman.</li>
     <li>structureNameWithArticle-&gt;kilang bahan bakar kimia kuno</li>
   </Opportunity_AncientStructureChemfuelRefinery.questDescriptionRules.rulesStrings>
-  <!-- EN:
+    <!-- EN:
+    <li>questName->The [ancient] [structureName]</li>
     <li>questName->[ancient] [structureName]</li>
-    <li>questName->[ancient] [structureName]</li>
-    <li>questName->Ditemukan [structureName]</li>
-    <li>questName->Penemuan [structureName]</li>
-    <li>ancient(p=2)->Kuno</li>
-    <li>ancient->Hilang</li>
-    <li>structureName->kilang bahan bakar kimia</li>
+    <li>questName->Discovered [structureName]</li>
+    <li>questName->[structureName] Discovery</li>
+    <li>ancient(p=2)->Ancient</li>
+    <li>ancient->Lost</li>
+    <li>structureName->chemfuel refinery</li>
   -->
   <Opportunity_AncientStructureChemfuelRefinery.questNameRules.rulesStrings>
     <li>questName-&gt;[ancient] [structureName]</li>
@@ -74,22 +74,22 @@
     <li>ancient-&gt;Hilang</li>
     <li>structureName-&gt;kilang bahan bakar kimia</li>
   </Opportunity_AncientStructureChemfuelRefinery.questNameRules.rulesStrings>
-  <!-- EN:
-    <li>subject->bangunan kuno</li>
-    <li>subject->landmark yang hilang</li>
-    <li>subject->struktur kuno</li>
-    <li>questMapFeature->gambar sebuah bangunan tua</li>
-    <li>questMapText->sasaran pemulungan</li>
-    <li>questMapText->situs eksplorasi</li>
-    <li>questMapText->struktur kuno yang berbahaya</li>
-    <li>questMapText->waspadalah terhadap jebakan</li>
-    <li>subject->kilang kuno</li>
-    <li>subject->tanaman kimia</li>
-    <li>questMapFeature->kilang bahan bakar kimia</li>
-    <li>questMapFeature->gambar tangki bahan bakar kimia</li>
-    <li>questMapFeature->sketsa peralatan kilang</li>
-    <li>questMapText->depot bahan bakar kimia</li>
-    <li>questMapText->bahan bakar kimia di sini</li>
+    <!-- EN:
+    <li>subject->ancient buildings</li>
+    <li>subject->lost landmarks</li>
+    <li>subject->ancient structures</li>
+    <li>questMapFeature->drawing of an old building</li>
+    <li>questMapText->scavenging target</li>
+    <li>questMapText->exploration site</li>
+    <li>questMapText->dangerous ancient structure</li>
+    <li>questMapText->beware of traps</li>
+    <li>subject->ancient refineries</li>
+    <li>subject->chemplants</li>
+    <li>questMapFeature->chemfuel refinery</li>
+    <li>questMapFeature->picture of a chemfuel tank</li>
+    <li>questMapFeature->sketch of refinery equipment</li>
+    <li>questMapText->chemfuel depot</li>
+    <li>questMapText->chemfuel here</li>
   -->
   <Opportunity_AncientStructureChemfuelRefinery.questSubjectRules.rulesStrings>
     <li>subject-&gt;bangunan kuno</li>
@@ -112,14 +112,14 @@
     <li>questDescription-&gt;[discoveryMethod] lokasi [structureNameWithArticle]. Kamu dapat menjarah bangunan tersebut untuk mendapatkan sumber daya yang berharga.\n\nBerhati-hatilah, bangunan kuno dapat mengandung berbagai ancaman.</li>
     <li>structureNameWithArticle-&gt;sebuah garnisun kuno</li>
   </Opportunity_AncientStructureGarrison.questDescriptionRules.rulesStrings>
-  <!-- EN:
+    <!-- EN:
+    <li>questName->The [ancient] [structureName]</li>
     <li>questName->[ancient] [structureName]</li>
-    <li>questName->[ancient] [structureName]</li>
-    <li>questName->Ditemukan [structureName]</li>
-    <li>questName->Penemuan [structureName]</li>
-    <li>ancient(p=2)->Kuno</li>
-    <li>ancient->Hilang</li>
-    <li>structureName->garnisun</li>
+    <li>questName->Discovered [structureName]</li>
+    <li>questName->[structureName] Discovery</li>
+    <li>ancient(p=2)->Ancient</li>
+    <li>ancient->Lost</li>
+    <li>structureName->garrison</li>
   -->
   <Opportunity_AncientStructureGarrison.questNameRules.rulesStrings>
     <li>questName-&gt;[ancient] [structureName]</li>
@@ -130,23 +130,23 @@
     <li>ancient-&gt;Hilang</li>
     <li>structureName-&gt;garnisun</li>
   </Opportunity_AncientStructureGarrison.questNameRules.rulesStrings>
-  <!-- EN:
-    <li>subject->bangunan kuno</li>
-    <li>subject->landmark yang hilang</li>
-    <li>subject->struktur kuno</li>
-    <li>questMapFeature->gambar sebuah bangunan tua</li>
-    <li>questMapText->sasaran pemulungan</li>
-    <li>questMapText->situs eksplorasi</li>
-    <li>questMapText->struktur kuno yang berbahaya</li>
-    <li>questMapText->waspadalah terhadap jebakan</li>
-    <li>subject->situs militer kuno</li>
-    <li>subject->garnisun kuno</li>
-    <li>questMapFeature->garnisun</li>
-    <li>questMapFeature->gambar rak senjata</li>
-    <li>questMapFeature->sketsa arang senapan serbu</li>
-    <li>questMapText->fasilitas senjata</li>
-    <li>questMapText->gudang senjata kuno</li>
-    <li>questMapText->banyak peralatan militer</li>
+    <!-- EN:
+    <li>subject->ancient buildings</li>
+    <li>subject->lost landmarks</li>
+    <li>subject->ancient structures</li>
+    <li>questMapFeature->drawing of an old building</li>
+    <li>questMapText->scavenging target</li>
+    <li>questMapText->exploration site</li>
+    <li>questMapText->dangerous ancient structure</li>
+    <li>questMapText->beware of traps</li>
+    <li>subject->ancient military sites</li>
+    <li>subject->ancient garrisons</li>
+    <li>questMapFeature->garrison</li>
+    <li>questMapFeature->picture of weapon racks</li>
+    <li>questMapFeature->charcoal sketch of an assault rifle</li>
+    <li>questMapText->weapons facility</li>
+    <li>questMapText->ancient armory</li>
+    <li>questMapText->lots of military equipment</li>
   -->
   <Opportunity_AncientStructureGarrison.questSubjectRules.rulesStrings>
     <li>subject-&gt;bangunan kuno</li>
@@ -170,14 +170,14 @@
     <li>questDescription-&gt;[discoveryMethod] lokasi [structureNameWithArticle]. Kamu dapat menjarah bangunan tersebut untuk mendapatkan sumber daya yang berharga.\n\nBerhati-hatilah, bangunan kuno dapat mengandung berbagai ancaman.</li>
     <li>structureNameWithArticle-&gt;situs peluncuran kuno</li>
   </Opportunity_AncientStructureLaunchSite.questDescriptionRules.rulesStrings>
-  <!-- EN:
+    <!-- EN:
+    <li>questName->The [ancient] [structureName]</li>
     <li>questName->[ancient] [structureName]</li>
-    <li>questName->[ancient] [structureName]</li>
-    <li>questName->Ditemukan [structureName]</li>
-    <li>questName->Penemuan [structureName]</li>
-    <li>ancient(p=2)->Kuno</li>
-    <li>ancient->Hilang</li>
-    <li>structureName->situs peluncuran</li>
+    <li>questName->Discovered [structureName]</li>
+    <li>questName->[structureName] Discovery</li>
+    <li>ancient(p=2)->Ancient</li>
+    <li>ancient->Lost</li>
+    <li>structureName->launch site</li>
   -->
   <Opportunity_AncientStructureLaunchSite.questNameRules.rulesStrings>
     <li>questName-&gt;[ancient] [structureName]</li>
@@ -188,21 +188,21 @@
     <li>ancient-&gt;Hilang</li>
     <li>structureName-&gt;situs peluncuran</li>
   </Opportunity_AncientStructureLaunchSite.questNameRules.rulesStrings>
-  <!-- EN:
-    <li>subject->bangunan kuno</li>
-    <li>subject->landmark yang hilang</li>
-    <li>subject->struktur kuno</li>
-    <li>questMapFeature->gambar sebuah bangunan tua</li>
-    <li>questMapText->sasaran pemulungan</li>
-    <li>questMapText->situs eksplorasi</li>
-    <li>questMapText->struktur kuno yang berbahaya</li>
-    <li>questMapText->waspadalah terhadap jebakan</li>
-    <li>subject->situs peluncuran kuno</li>
-    <li>subject->pelabuhan antariksa</li>
-    <li>questMapFeature->situs peluncuran</li>
-    <li>questMapFeature->diagram peralatan pengisian bahan bakar pesawat ulang-alik</li>
-    <li>questMapFeature->sketsa harta karun yang dimuat ke dalam pod transportasi</li>
-    <li>questMapText->mereka punya bahan bakar</li>
+    <!-- EN:
+    <li>subject->ancient buildings</li>
+    <li>subject->lost landmarks</li>
+    <li>subject->ancient structures</li>
+    <li>questMapFeature->drawing of an old building</li>
+    <li>questMapText->scavenging target</li>
+    <li>questMapText->exploration site</li>
+    <li>questMapText->dangerous ancient structure</li>
+    <li>questMapText->beware of traps</li>
+    <li>subject->ancient launch sites</li>
+    <li>subject->spaceports</li>
+    <li>questMapFeature->launch site</li>
+    <li>questMapFeature->diagram of shuttle refueling apparatus</li>
+    <li>questMapFeature->sketch of treasure being loaded into transport pods</li>
+    <li>questMapText->they have fuel</li>
   -->
   <Opportunity_AncientStructureLaunchSite.questSubjectRules.rulesStrings>
     <li>subject-&gt;bangunan kuno</li>
@@ -224,14 +224,14 @@
     <li>questDescription-&gt;[discoveryMethod] lokasi [structureNameWithArticle]. Kamu dapat menjarah bangunan tersebut untuk mendapatkan sumber daya yang berharga.\n\nBerhati-hatilah, bangunan kuno dapat mengandung berbagai ancaman.</li>
     <li>structureNameWithArticle-&gt;sebuah gudang kuno</li>
   </Opportunity_AncientStructureWarehouse.questDescriptionRules.rulesStrings>
-  <!-- EN:
+    <!-- EN:
+    <li>questName->The [ancient] [structureName]</li>
     <li>questName->[ancient] [structureName]</li>
-    <li>questName->[ancient] [structureName]</li>
-    <li>questName->Ditemukan [structureName]</li>
-    <li>questName->Penemuan [structureName]</li>
-    <li>ancient(p=2)->Kuno</li>
-    <li>ancient->Hilang</li>
-    <li>structureName->gudang</li>
+    <li>questName->Discovered [structureName]</li>
+    <li>questName->[structureName] Discovery</li>
+    <li>ancient(p=2)->Ancient</li>
+    <li>ancient->Lost</li>
+    <li>structureName->warehouse</li>
   -->
   <Opportunity_AncientStructureWarehouse.questNameRules.rulesStrings>
     <li>questName-&gt;[ancient] [structureName]</li>
@@ -242,21 +242,21 @@
     <li>ancient-&gt;Hilang</li>
     <li>structureName-&gt;gudang</li>
   </Opportunity_AncientStructureWarehouse.questNameRules.rulesStrings>
-  <!-- EN:
-    <li>subject->bangunan kuno</li>
-    <li>subject->landmark yang hilang</li>
-    <li>subject->struktur kuno</li>
-    <li>questMapFeature->gambar sebuah bangunan tua</li>
-    <li>questMapText->sasaran pemulungan</li>
-    <li>questMapText->situs eksplorasi</li>
-    <li>questMapText->struktur kuno yang berbahaya</li>
-    <li>questMapText->waspadalah terhadap jebakan</li>
-    <li>subject->gudang kuno</li>
-    <li>subject->gudang</li>
-    <li>questMapFeature->gudang</li>
-    <li>questMapFeature->diagram rak berisi kotak</li>
-    <li>questMapFeature->sketsa forklift</li>
-    <li>questMapText->bangunan kuno yang besar</li>
+    <!-- EN:
+    <li>subject->ancient buildings</li>
+    <li>subject->lost landmarks</li>
+    <li>subject->ancient structures</li>
+    <li>questMapFeature->drawing of an old building</li>
+    <li>questMapText->scavenging target</li>
+    <li>questMapText->exploration site</li>
+    <li>questMapText->dangerous ancient structure</li>
+    <li>questMapText->beware of traps</li>
+    <li>subject->ancient storehouses</li>
+    <li>subject->warehouses</li>
+    <li>questMapFeature->warehouse</li>
+    <li>questMapFeature->diagram of shelves filled with boxes</li>
+    <li>questMapFeature->sketch of a forklift</li>
+    <li>questMapText->massive ancient building</li>
   -->
   <Opportunity_AncientStructureWarehouse.questSubjectRules.rulesStrings>
     <li>subject-&gt;bangunan kuno</li>

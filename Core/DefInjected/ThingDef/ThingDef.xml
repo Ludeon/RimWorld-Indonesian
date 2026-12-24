@@ -122,7 +122,7 @@
   <AnimalSleepingBox.label>kotak tidur hewan</AnimalSleepingBox.label>
   <AnimalSleepingSpot.description>Menetapkan lokasi di tanah sebagai tempat tidur hewan.</AnimalSleepingSpot.description>
   <AnimalSleepingSpot.label>lokasi tidur hewan</AnimalSleepingSpot.label>
-  <Apparel_ArmorRecon.description>Zirah ringan berbantuan tenaga yang dirancang agar pemakainya dapat bergerak cepat. Lempeng ringan dari anyaman plasteel menahan serangan tanpa menghambat gerakan. Alat bantu neuromimetik di bagian bawah tubuh memungkinkan manusia mengenakan zirah ini sambil tetap bergerak dengan mudah.\\n\\nZirah semacam ini sering digunakan pasukan pengintai imperium dan kepolisian dunia gemerlap.</Apparel_ArmorRecon.description>
+  <Apparel_ArmorRecon.description>Zirah ringan berbantuan tenaga yang dirancang agar pemakainya dapat bergerak cepat. Lempeng ringan dari anyaman plasteel menahan serangan tanpa menghambat gerakan. Alat bantu neuromimetik di bagian bawah tubuh memungkinkan manusia mengenakan zirah ini sambil tetap bergerak dengan mudah.\n\nZirah semacam ini sering digunakan pasukan pengintai imperium dan kepolisian dunia gemerlap.</Apparel_ArmorRecon.description>
   <Apparel_ArmorRecon.label>zirah pengintai</Apparel_ArmorRecon.label>
   <Apparel_BasicShirt.description>Kaos sederhana.</Apparel_BasicShirt.description>
   <Apparel_BasicShirt.label>kaos</Apparel_BasicShirt.label>
@@ -151,7 +151,7 @@
   <Apparel_Parka.label>parka</Apparel_Parka.label>
   <Apparel_PlateArmor.description>Lempeng zirah padat yang saling menutupi dan melindungi seluruh tubuh dari leher hingga kaki.</Apparel_PlateArmor.description>
   <Apparel_PlateArmor.label>zirah lempeng</Apparel_PlateArmor.label>
-  <Apparel_PowerArmor.description>Satu set zirah bertenaga. Lempeng berlapis dari anyaman plasteel sangat efektif menahan serangan dan hanya memiliki sedikit bagian sambungan yang rentan. Alat bantu neuromimetik memungkinkan manusia mengenakan zirah ini sambil tetap bergerak dengan mudah.\\n\\nZirah semacam ini sering digunakan marinir antariksa untuk serbuan cepat.</Apparel_PowerArmor.description>
+  <Apparel_PowerArmor.description>Satu set zirah bertenaga. Lempeng berlapis dari anyaman plasteel sangat efektif menahan serangan dan hanya memiliki sedikit bagian sambungan yang rentan. Alat bantu neuromimetik memungkinkan manusia mengenakan zirah ini sambil tetap bergerak dengan mudah.\n\nZirah semacam ini sering digunakan marinir antariksa untuk serbuan cepat.</Apparel_PowerArmor.description>
   <Apparel_PowerArmor.label>zirah marinir</Apparel_PowerArmor.label>
   <Apparel_PsychicInsanityLance.description>Pemancar psikis dengan penggunaan terbatas. Alat ini membanjiri pikiran sasaran dengan distorsi persepsi yang mengerikan hingga membuatnya mengamuk. Ada risiko kerusakan otak. Jangkauannya jauh, tetapi membutuhkan garis pandang.</Apparel_PsychicInsanityLance.description>
   <Apparel_PsychicInsanityLance.label>tombak kegilaan psikis</Apparel_PsychicInsanityLance.label>
@@ -365,7 +365,7 @@
   <DelayedEffecterSpawner.label>pemuncul efek tertunda</DelayedEffecterSpawner.label>
   <DiningChair.description>Kursi yang nyaman dan menarik. Dapat digunakan di meja makan, stasiun kerja, dan tempat lainnya.</DiningChair.description>
   <DiningChair.label>kursi makan</DiningChair.label>
-  <Donkey.description>Kerabat kecil kuda yang dijinakkan sejak zaman kuno untuk pekerjaan di pertanian. Suaranya yang kocak sekaligus menjengkelkan dan menggemaskan.\\n\\nDalam karavan, orang dapat menunggangi keledai untuk meningkatkan kecepatan karavan.</Donkey.description>
+  <Donkey.description>Kerabat kecil kuda yang dijinakkan sejak zaman kuno untuk pekerjaan di pertanian. Suaranya yang kocak sekaligus menjengkelkan dan menggemaskan.\n\nDalam karavan, orang dapat menunggangi keledai untuk meningkatkan kecepatan karavan.</Donkey.description>
   <Donkey.label>keledai</Donkey.label>
   <Donkey.tools.0.label>kepala</Donkey.tools.0.label>
   <Donkey.tools.1.label>kuku kiri</Donkey.tools.1.label>
@@ -380,7 +380,7 @@
   <DoubleSleepingSpot.label>lokasi tidur berdua</DoubleSleepingSpot.label>
   <Dresser.description>Lemari laci. Memberikan sedikit bonus kenyamanan pada semua ranjang di dekatnya. Menempatkan lebih dari satu lemari laci di dekat ranjang yang sama tidak memberi efek tambahan.</Dresser.description>
   <Dresser.label>lemari laci</Dresser.label>
-  <Dromedary.description>Mamalia darat besar yang beradaptasi dengan lingkungan gersang. Sejak zaman kuno, unta ini telah dijinakkan. Kulitnya sangat baik untuk menahan panas gurun, dan susunya cukup bergizi. Dromedari dapat digunakan sebagai hewan pengangkut dan tunggangan, tetapi langkahnya yang memantul membuatnya lebih lambat ditunggangi daripada kuda.\\n\\nDengan menyimpan air di punuk besarnya dan menyerap kembali kelembapan dari napas saat mengembuskannya, dromedari dapat bertahan berminggu-minggu tanpa minum.\\n\\nDalam karavan, orang dapat menunggangi dromedari untuk meningkatkan kecepatan karavan.</Dromedary.description>
+  <Dromedary.description>Mamalia darat besar yang beradaptasi dengan lingkungan gersang. Sejak zaman kuno, unta ini telah dijinakkan. Kulitnya sangat baik untuk menahan panas gurun, dan susunya cukup bergizi. Dromedari dapat digunakan sebagai hewan pengangkut dan tunggangan, tetapi langkahnya yang memantul membuatnya lebih lambat ditunggangi daripada kuda.\n\nDengan menyimpan air di punuk besarnya dan menyerap kembali kelembapan dari napas saat mengembuskannya, dromedari dapat bertahan berminggu-minggu tanpa minum.\n\nDalam karavan, orang dapat menunggangi dromedari untuk meningkatkan kecepatan karavan.</Dromedary.description>
   <Dromedary.label>unta dromedari</Dromedary.label>
   <Dromedary.tools.0.label>kuku kiri</Dromedary.tools.0.label>
   <Dromedary.tools.0.labelNoLocation>kuku</Dromedary.tools.0.labelNoLocation>
@@ -404,7 +404,7 @@
   <ElectricStove.label>kompor listrik</ElectricStove.label>
   <ElectricTailoringBench.description>Meja kerja dengan mesin jahit untuk membuat pakaian dengan cepat. Dapat digunakan tanpa listrik dengan kecepatan 50% dari biasanya.</ElectricTailoringBench.description>
   <ElectricTailoringBench.label>meja jahit listrik</ElectricTailoringBench.label>
-  <Elephant.description>Hewan darat terbesar yang belum dimodifikasi. Gajah memiliki belalai panjang untuk memanipulasi benda dan gading tajam untuk menusuk penyerang. Gading gajah mati yang berharga dapat diambil dengan menyembelihnya.\\n\\nSebagai makhluk cerdas dengan hubungan sosial yang rumit, gajah dapat digunakan sebagai hewan pengangkut atau dilatih untuk melakukan tugas yang sangat kompleks. Gajah berumur panjang dan dikenal mampu mengingat peristiwa serta hubungan dari beberapa dekade sebelumnya.</Elephant.description>
+  <Elephant.description>Hewan darat terbesar yang belum dimodifikasi. Gajah memiliki belalai panjang untuk memanipulasi benda dan gading tajam untuk menusuk penyerang. Gading gajah mati yang berharga dapat diambil dengan menyembelihnya.\n\nSebagai makhluk cerdas dengan hubungan sosial yang rumit, gajah dapat digunakan sebagai hewan pengangkut atau dilatih untuk melakukan tugas yang sangat kompleks. Gajah berumur panjang dan dikenal mampu mengingat peristiwa serta hubungan dari beberapa dekade sebelumnya.</Elephant.description>
   <Elephant.label>gajah</Elephant.label>
   <Elephant.tools.0.label>gading</Elephant.tools.0.label>
   <Elephant.tools.1.label>kaki kiri</Elephant.tools.1.label>
@@ -585,7 +585,7 @@
   <HiTechResearchBench.label>meja penelitian teknologi tinggi</HiTechResearchBench.label>
   <Hopper.description>Menyimpan sumber daya untuk digunakan mesin seperti dispenser pasta nutrien.</Hopper.description>
   <Hopper.label>corong</Hopper.label>
-  <Horse.description>Mamalia berkuku besar dengan bulu pendek, surai panjang, dan ekor panjang. Kuda telah dijinakkan sejak zaman kuno.\\n\\nDalam karavan, orang dapat menunggangi kuda untuk meningkatkan kecepatan karavan.</Horse.description>
+  <Horse.description>Mamalia berkuku besar dengan bulu pendek, surai panjang, dan ekor panjang. Kuda telah dijinakkan sejak zaman kuno.\n\nDalam karavan, orang dapat menunggangi kuda untuk meningkatkan kecepatan karavan.</Horse.description>
   <Horse.label>kuda</Horse.label>
   <Horse.race.meatLabel>daging kuda</Horse.race.meatLabel>
   <Horse.tools.0.label>kepala</Horse.tools.0.label>
@@ -593,7 +593,7 @@
   <Horse.tools.1.labelNoLocation>kuku</Horse.tools.1.labelNoLocation>
   <Horse.tools.2.label>kuku kanan</Horse.tools.2.label>
   <Horse.tools.2.labelNoLocation>kuku</Horse.tools.2.labelNoLocation>
-  <HorseshoesPin.description>Permainan kuno sederhana yang dimainkan dengan tapal kuda dan peniti besar di tanah. Pemain melemparkan sepatu kuda untuk mencoba mendaratkannya pada pin. Itu menenangkan, dan melatih keterampilan menembak.</HorseshoesPin.description>
+  <HorseshoesPin.description>Permainan kuno sederhana yang dimainkan dengan tapal kuda dan peniti besar di tanah. Pemain melemparkan sepatu kuda untuk mencoba mendaratkannya pada pin. Itu menenangkan, dan melatih keahlian menembak.</HorseshoesPin.description>
   <HorseshoesPin.label>paku tapal kuda</HorseshoesPin.label>
   <HospitalBed.description>Ranjang yang dirancang khusus untuk rumah sakit. Dapat disesuaikan bagi pasien dan dilengkapi peralatan bawaan, sehingga hasil perawatan medis lebih baik daripada di ranjang biasa.</HospitalBed.description>
   <HospitalBed.label>ranjang rumah sakit</HospitalBed.label>
@@ -721,7 +721,7 @@
   <Mote_ThoughtBad.label>partikel</Mote_ThoughtBad.label>
   <Mote_ThoughtGood.label>partikel</Mote_ThoughtGood.label>
   <Mote_ToxicDamage.label>partikel</Mote_ToxicDamage.label>
-  <Muffalo.description>Herbivora besar yang hidup berkelompok, keturunan kerbau dan beradaptasi dengan lingkungan dingin maupun hangat. Muffalo yang mengamuk mematikan, sedangkan muffalo jinak cukup tenang dan dapat digunakan sebagai hewan pengangkut.\\n\\nTidak ada yang benar-benar tahu mengapa warnanya biru. Bisa jadi itu hasil uji modifikasi genetik awal yang tak pernah diubah.</Muffalo.description>
+  <Muffalo.description>Herbivora besar yang hidup berkelompok, keturunan kerbau dan beradaptasi dengan lingkungan dingin maupun hangat. Muffalo yang mengamuk mematikan, sedangkan muffalo jinak cukup tenang dan dapat digunakan sebagai hewan pengangkut.\n\nTidak ada yang benar-benar tahu mengapa warnanya biru. Bisa jadi itu hasil uji modifikasi genetik awal yang tak pernah diubah.</Muffalo.description>
   <Muffalo.label>muffalo</Muffalo.label>
   <Muffalo.tools.0.label>kepala</Muffalo.tools.0.label>
   <Muffalo.tools.1.label>kuku kiri</Muffalo.tools.1.label>
@@ -796,7 +796,7 @@
   <Plant_Dandelion.label>dandelion</Plant_Dandelion.label>
   <Plant_Daylily.description>Bunga budidaya berkelopak lebar dan berumur pendek. Bunga lili siang sangat indah, tetapi harus sering ditanam ulang.</Plant_Daylily.description>
   <Plant_Daylily.label>lili siang</Plant_Daylily.label>
-  <Plant_Grass.description>Rumput liar. Tumbuh di mana saja yang mendapat sedikit cahaya dan memiliki tanah yang cukup subur.</Plant_Grass.description>
+  <Plant_Grass.description>Rumput liar. Tumbuh di mana saja selama tersedia sedikit cahaya dan tanah yang cukup subur.</Plant_Grass.description>
   <Plant_Grass.label>rumput</Plant_Grass.label>
   <Plant_HealrootWild.description>Tanaman yang tumbuh lambat dan menghasilkan obat herbal saat dipanen.\n\nVarietas healroot liar ini lebih tahan banting daripada healroot budidaya, tetapi terlalu sulit ditanam. Tanaman ini dihargai oleh kaum suku di iklim yang lebih dingin.</Plant_HealrootWild.description>
   <Plant_HealrootWild.label>healroot liar</Plant_HealrootWild.label>
@@ -838,9 +838,9 @@
   <Proj_GrenadeFrag.label>granat fragmentasi</Proj_GrenadeFrag.label>
   <Proj_GrenadeMolotov.label>bom molotov</Proj_GrenadeMolotov.label>
   <Proj_Rocket.label>roket</Proj_Rocket.label>
-  <PsychicAmplifier.comps.0.useLabel>Gunakan neuroformer untuk membentuk psylink</PsychicAmplifier.comps.0.useLabel>
-  <PsychicAmplifier.description>Perangkat konsumsi buatan arkoteknologi yang membentuk atau meningkatkan psylink dalam pikiran pengguna.\n\nPengguna menekan perangkat ke mata; perangkat lalu terhubung langsung ke otak dan menyusun ulang sebagian strukturnya. Setelah itu, perangkat hancur menjadi abu tak berharga.</PsychicAmplifier.description>
-  <PsychicAmplifier.label>neuroformer psylink</PsychicAmplifier.label>
+  <PsychicAmplifier.comps.0.useLabel>Gunakan neuroformer untuk membentuk psilink</PsychicAmplifier.comps.0.useLabel>
+  <PsychicAmplifier.description>Perangkat konsumsi buatan arkoteknologi yang membentuk atau meningkatkan psilink dalam pikiran pengguna.\n\nPengguna menekan perangkat ke mata; perangkat lalu terhubung langsung ke otak dan menyusun ulang sebagian strukturnya. Setelah itu, perangkat hancur menjadi abu tak berharga.</PsychicAmplifier.description>
+  <PsychicAmplifier.label>neuroformer psilink</PsychicAmplifier.label>
   <PsychicAnimalPulser.comps.1.useLabel>Aktifkan {0_label}</PsychicAnimalPulser.comps.1.useLabel>
   <PsychicAnimalPulser.description>Pemancar psikis gelombang luas sekali pakai. Denyut psikisnya memenuhi pikiran tingkat rendah dengan gambaran mengerikan, membuat semua hewan di kawasan itu mengamuk dan memburu manusia. Hewan yang sedang kamu kendalikan tidak akan terdampak.</PsychicAnimalPulser.description>
   <PsychicAnimalPulser.label>pemancar amuk hewan psikis</PsychicAnimalPulser.label>
@@ -883,9 +883,9 @@
   <Sheep.tools.1.labelNoLocation>hoof</Sheep.tools.1.labelNoLocation>
   <Sheep.tools.2.label>benar hoof</Sheep.tools.2.label>
   <Sheep.tools.2.labelNoLocation>hoof</Sheep.tools.2.labelNoLocation>
-  <Shelf.description>Rak bertingkat tiga yang mampu menampung barang tiga kali lebih banyak daripada lantai kosong. Barang yang disimpan di dalamnya tidak akan rusak dan tidak memengaruhi keindahan sekitarnya.\\n\\nKarena ruang rak terbatas, rak tidak dapat menampung bongkah, bangunan, tanaman, atau mayat besar.</Shelf.description>
+  <Shelf.description>Rak bertingkat tiga yang mampu menampung barang tiga kali lebih banyak daripada lantai kosong. Barang yang disimpan di dalamnya tidak akan rusak dan tidak memengaruhi keindahan sekitarnya.\n\nKarena ruang rak terbatas, rak tidak dapat menampung bongkah, bangunan, tanaman, atau mayat besar.</Shelf.description>
   <Shelf.label>rak penyimpanan</Shelf.label>
-  <ShelfSmall.description>Rak kecil bertingkat tiga yang mampu menampung barang tiga kali lebih banyak daripada lantai kosong. Barang yang disimpan di dalamnya tidak akan rusak dan tidak memengaruhi keindahan sekitarnya.\\n\\nKarena ruang rak terbatas, rak tidak dapat menampung bongkah, bangunan, tanaman, atau mayat besar.</ShelfSmall.description>
+  <ShelfSmall.description>Rak kecil bertingkat tiga yang mampu menampung barang tiga kali lebih banyak daripada lantai kosong. Barang yang disimpan di dalamnya tidak akan rusak dan tidak memengaruhi keindahan sekitarnya.\n\nKarena ruang rak terbatas, rak tidak dapat menampung bongkah, bangunan, tanaman, atau mayat besar.</ShelfSmall.description>
   <ShelfSmall.label>rak penyimpanan kecil</ShelfSmall.label>
   <Shell_HighExplosive.description>Sebuah cangkang berisi bahan peledak tinggi. Dapat ditembakkan dari mortir atau dipasang sebagai jebakan. Meledak saat rusak.</Shell_HighExplosive.description>
   <Shell_HighExplosive.label>peluru ledak tinggi</Shell_HighExplosive.label>
@@ -966,7 +966,7 @@
   <TechprofSubpersonaCore.comps.1.useLabel>Gunakan {0_label}</TechprofSubpersonaCore.comps.1.useLabel>
   <TechprofSubpersonaCore.description>Inti AI kecil yang menampung subpersona bermutu rendah dan dikhususkan untuk mengajarkan teknologi. Saat digunakan, AI ini akan langsung dan gratis mengajarkan teknologi yang sedang kamu teliti. Hanya dapat digunakan sekali.</TechprofSubpersonaCore.description>
   <TechprofSubpersonaCore.label>inti subpersona techprof</TechprofSubpersonaCore.label>
-  <TextBook.description>Buku yang berfokus pada pengajaran keterampilan.</TextBook.description>
+  <TextBook.description>Buku yang berfokus pada pengajaran keahlian.</TextBook.description>
   <TextBook.label>buku teks</TextBook.label>
   <Thrumbo.description>Makhluk raksasa dan anggun yang asal usulnya tidak diketahui. Thrumbo pada dasarnya lembut, tetapi sangat berbahaya saat marah. Meskipun bulunya yang panjang sangat indah, kulitnya juga sangat tahan terhadap kerusakan. Tanduknya yang setajam silet memiliki harga yang sangat mahal. \n\nL Legenda mengatakan bahwa lama thrumbo adalah makhluk paling bijaksana di alam semesta - ia memilih untuk tidak berbicara.</Thrumbo.description>
   <Thrumbo.label>thrumbo</Thrumbo.label>
@@ -1136,7 +1136,7 @@
   <Bullet_Shell_HighExplosive.label>granat peledak tinggi</Bullet_Shell_HighExplosive.label>
   <Bullet_Shell_Incendiary.label>granat api</Bullet_Shell_Incendiary.label>
   <Bullet_Shell_Smoke.label>granat asap</Bullet_Shell_Smoke.label>
-  <Shell_AntigrainWarhead.description>Testah ultra-teknologi yang dikunci oleh butir antimateri. Biasa digunakan oleh pesawat angkasa atau mesin perang glitterworld, menciptakan peledakan besar dan memulai api di sekitar sasaran. Dapat ditembakkan dari morter atau dipasang sebagai perangkap. Meledak saat rusak.</Shell_AntigrainWarhead.description>
+  <Shell_AntigrainWarhead.description>Testah ultra-teknologi yang dikunci oleh butir antimateri. Biasa digunakan oleh pesawat angkasa atau mesin perang dunia gemerlap, menciptakan peledakan besar dan memulai api di sekitar sasaran. Dapat ditembakkan dari morter atau dipasang sebagai perangkap. Meledak saat rusak.</Shell_AntigrainWarhead.description>
   <Shell_AntigrainWarhead.label>testah antigrain</Shell_AntigrainWarhead.label>
   <Shell_EMP.description>Granat yang diisi baterai dan antena, untuk menghasilkan impuls elektromagnetik saat diletakkan. Impuls elektromagnetik sementara menonaktifkan perangkat listrik dan mekanoid. Dapat ditembakkan dari morter atau dipasang sebagai perangkap. Meledak saat rusak.</Shell_EMP.description>
   <Shell_EMP.label>granat EMP</Shell_EMP.label>
@@ -1166,9 +1166,9 @@
   <HoopstoneRing.label>cincan hoopstone</HoopstoneRing.label>
   <GameOfUrBoard.description>Berdasarkan 2500 SM, papan permainan ini yang menarik namun menggeram dapat dimainkan oleh satu atau dua orang.</GameOfUrBoard.description>
   <GameOfUrBoard.label>papan Game of Ur</GameOfUrBoard.label>
-  <ChessTable.description>Permainan kuno para raja. Sering untuk beberapa jam sesekali, bahkan bermain sendirian. Melatih keterampilan intelektual.\n\nBangunan ini membutuhkan kursi atau tamku di samping untuk digunakan.</ChessTable.description>
+  <ChessTable.description>Permainan kuno para raja. Sering untuk beberapa jam sesekali, bahkan bermain sendirian. Melatih keahlian intelektual.\n\nBangunan ini membutuhkan kursi atau tamku di samping untuk digunakan.</ChessTable.description>
   <ChessTable.label>meja catur</ChessTable.label>
-  <PokerTable.description>Meja yang dirancang untuk bermain kartu judi seperti poker. Cara yang bagus untuk menguji keterampilan strategi dan sedikit keberuntungan.\n\nBangunan ini membutuhkan kursi atau tamku di samping untuk digunakan.</PokerTable.description>
+  <PokerTable.description>Meja yang dirancang untuk bermain kartu judi seperti poker. Cara yang bagus untuk menguji keahlian strategi dan sedikit keberuntungan.\n\nBangunan ini membutuhkan kursi atau tamku di samping untuk digunakan.</PokerTable.description>
   <PokerTable.label>meja poker</PokerTable.label>
   <BilliardsTable.description>Meja berpermukaan lembut untuk bermain berbagai jenis permainan biliar. Melatih kemampuan menembak.</BilliardsTable.description>
   <BilliardsTable.label>meja biliar</BilliardsTable.label>
@@ -1480,7 +1480,7 @@
   <Synthread.label>sintread</Synthread.label>
   <DevilstrandCloth.description>Kain yang dipintal dari mikroserat diekstrak dari jamur devilstrand. Ini sangat kuat, baik untuk mengisolasi.</DevilstrandCloth.description>
   <DevilstrandCloth.label>devilstrand</DevilstrandCloth.label>
-  <Hyperweave.description>Nano-serat yang ditenun menjadi lembaran molekul demi molekul menggunakan mekanites produksi khusus. Meskipun sebagian besar waktu lentur dengan bebas, kain ini mengeras untuk menyerap pukulan saat menghantam, dan sangat sulit dirobek. Rahasia produksinya hanya diketahui oleh budaya glitterworld paling maju.</Hyperweave.description>
+  <Hyperweave.description>Nano-serat yang ditenun menjadi lembaran molekul demi molekul menggunakan mekanites produksi khusus. Meskipun sebagian besar waktu lentur dengan bebas, kain ini mengeras untuk menyerap pukulan saat menghantam, dan sangat sulit dirobek. Rahasia produksinya hanya diketahui oleh budaya dunia gemerlap paling maju.</Hyperweave.description>
   <Hyperweave.label>hyperweave</Hyperweave.label>
   <WoolSheep.description>Wol domba. Ini menyediakan isolasi yang baik.</WoolSheep.description>
   <WoolSheep.label>wol domba</WoolSheep.label>

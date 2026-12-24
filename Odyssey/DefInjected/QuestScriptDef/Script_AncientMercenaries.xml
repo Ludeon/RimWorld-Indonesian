@@ -5,16 +5,16 @@
     <li>location(atLandmark==true)-&gt;Para prajurit bersembunyi di sebuah bangunan kuno di [landmarkName].</li>
     <li>location(atLandmark==false)-&gt;Para prajurit bersembunyi di sebuah bangunan kuno.</li>
   </OpportunitySite_AncientMercenaries.questDescriptionRules.rulesStrings>
-  <!-- EN:
+    <!-- EN:
+    <li>questName->The [ancient] [mercenaries]</li>
     <li>questName->[ancient] [mercenaries]</li>
-    <li>questName->[ancient] [mercenaries]</li>
-    <li>ancient->Kuno</li>
-    <li>ancient->Bangun</li>
-    <li>ancient->tidur kripto</li>
-    <li>mercenaries->Tentara bayaran</li>
-    <li>mercenaries->Tentara</li>
-    <li>mercenaries->Prajurit</li>
-    <li>mercenaries->Pejuang</li>
+    <li>ancient->Ancient</li>
+    <li>ancient->Awoken</li>
+    <li>ancient->Cryptosleep</li>
+    <li>mercenaries->Mercenaries</li>
+    <li>mercenaries->Soldiers</li>
+    <li>mercenaries->Warriors</li>
+    <li>mercenaries->Fighters</li>
   -->
   <OpportunitySite_AncientMercenaries.questNameRules.rulesStrings>
     <li>questName-&gt;[ancient] [mercenaries]</li>
@@ -27,16 +27,16 @@
     <li>mercenaries-&gt;Prajurit</li>
     <li>mercenaries-&gt;Pejuang</li>
   </OpportunitySite_AncientMercenaries.questNameRules.rulesStrings>
-  <!-- EN:
-    <li>subject->tentara bayaran kuno</li>
-    <li>subject->tentara kuno</li>
-    <li>subject->kuno</li>
-    <li>questMapFeature->garnisun militer</li>
-    <li>questMapFeature->gambar seorang prajurit kuno</li>
-    <li>questMapFeature->sketsa seorang pria dari waktu lain</li>
-    <li>questMapText->mereka sudah bangun</li>
-    <li>questMapText->zaman dahulu yang berbahaya</li>
-    <li>questMapText->senjata kuno</li>
+    <!-- EN:
+    <li>subject->ancient mercenaries</li>
+    <li>subject->ancient soldiers</li>
+    <li>subject->ancients</li>
+    <li>questMapFeature->military garrison</li>
+    <li>questMapFeature->drawing of an ancient soldier</li>
+    <li>questMapFeature->sketch of a man from another time</li>
+    <li>questMapText->they're awake</li>
+    <li>questMapText->dangerous ancients</li>
+    <li>questMapText->ancient weapons</li>
   -->
   <OpportunitySite_AncientMercenaries.questSubjectRules.rulesStrings>
     <li>subject-&gt;tentara bayaran kuno</li>

@@ -90,5 +90,11 @@ Terjemahan 1.7 lengkap untuk semua DLC (Core, Royalty, Ideology, Biotech, Anomal
 ---
 
 ## ⚖️ Lisensi | License  
-Untuk informasi lisensi, kunjungi:  
+Terjemahan dalam repositori ini mengikuti kebijakan bahasa resmi Ludeon Studios:
 👉 [http://ludeon.com/forums/index.php?topic=2933.0](http://ludeon.com/forums/index.php?topic=2933.0)
+
+Dengan berkontribusi ke proyek ini, kamu setuju memberikan Ludeon Studios lisensi
+nonexclusive, transferable, perpetual, dan worldwide untuk menggunakan konten
+terjemahan dalam produk apa pun, dengan atau tanpa kredit, tanpa kompensasi.
+Kredit kontributor dicantumkan di [Core/LanguageInfo.xml](Core/LanguageInfo.xml)
+sehingga tampil di daftar kredit game.

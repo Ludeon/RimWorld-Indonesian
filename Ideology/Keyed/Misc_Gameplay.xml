@@ -405,7 +405,7 @@
   <!-- EN: Connected to -->
   <ConnectedPawn>Terhubung ke</ConnectedPawn>
   <!-- EN: Nobody -->
-  <Nobody>Tidak ada</Nobody>
+  <Nobody>Tidak seorang pun</Nobody>
   <!-- EN: The person this {TREE_label} is connected to. If the connected person dies, this {TREE_label} will be unable to connect to another for {DURATION}. -->
   <ConnectedPawnDesc>Orang yang terhubung dengan {TREE_label} ini. Bila orang terhubung mati, {TREE_label} ini tidak akan dapat terhubung ke yang lain selama {DURATION}.</ConnectedPawnDesc>
   <!-- EN: Connection torn. Can connect in {0}. -->
@@ -591,7 +591,7 @@
   <!-- EN: One of these conditions will be healed -->
   <HealingCycleOneWillHeal>Salah satu kondisi berikut akan sembuh</HealingCycleOneWillHeal>
   <!-- EN: Missing required research -->
-  <MissingRequiredResearch>Penelitian diperlukan tidak ada</MissingRequiredResearch>
+  <MissingRequiredResearch>Penelitian yang dibutuhkan belum ada</MissingRequiredResearch>
   <!-- EN: Requires -->
   <BiosculpterRequiresIngredients>Memerlukan</BiosculpterRequiresIngredients>
   <!-- EN: On completion of the {CYCLE} cycle, the following will occur -->

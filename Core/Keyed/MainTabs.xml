@@ -3,13 +3,13 @@
   <ManualPriorities>Prioritas manual</ManualPriorities>
   <HigherPriority>prioritas lebih tinggi</HigherPriority>
   <LowerPriority>prioritas lebih rendah</LowerPriority>
-  <RelevantSkills>Keterampilan terkait: {0}\nRata-rata keterampilan terkait: {1}</RelevantSkills>
+  <RelevantSkills>Keahlian terkait: {0}\nRata-rata keahlian terkait: {1}</RelevantSkills>
   <ClickToJumpTo>Klik untuk menuju:</ClickToJumpTo>
   <CannotDoThisWork>{1_labelShort} tidak bisa mengerjakan jenis pekerjaan ini.</CannotDoThisWork>
   <NoneBrackets>(tidak ada)</NoneBrackets>
   <IncapableOfWorkTypeBecauseOfCapacities>Kolonis ini tidak dapat melakukan pekerjaan jenis ini karena kondisi kesehatannya.</IncapableOfWorkTypeBecauseOfCapacities>
   <EmergencyWorkMarker>D</EmergencyWorkMarker>
-  <SelectedWorkTypeWithVeryBadSkill>Peringatan: Rata-rata keterampilan terkait sangat rendah.</SelectedWorkTypeWithVeryBadSkill>
+  <SelectedWorkTypeWithVeryBadSkill>Peringatan: Rata-rata keahlian terkait sangat rendah.</SelectedWorkTypeWithVeryBadSkill>
   <PriorityOneDoneFirst>Prioritas 1 dikerjakan lebih dahulu. Prioritas 4 dikerjakan terakhir.</PriorityOneDoneFirst>
   <Priority0>Tidak dikerjakan</Priority0>
   <Priority1>Prioritas tertinggi</Priority1>

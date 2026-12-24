@@ -40,12 +40,12 @@
   <AlreadyFilledLower>sudah cukup terisi</AlreadyFilledLower>
   <MissingMaterials>kekurangan {0}</MissingMaterials>
   <NoMedicineMatchingCategory>Tidak ada obat yang sesuai dengan batasan “{CATEGORY}”.</NoMedicineMatchingCategory>
-  <UnderRequiredSkill>di bawah keterampilan minimum {0}</UnderRequiredSkill>
-  <UnderAllowedSkill>di bawah batas keterampilan {0}</UnderAllowedSkill>
-  <AboveAllowedSkill>di atas batas keterampilan {0}</AboveAllowedSkill>
+  <UnderRequiredSkill>di bawah keahlian minimum {0}</UnderRequiredSkill>
+  <UnderAllowedSkill>di bawah batas keahlian {0}</UnderAllowedSkill>
+  <AboveAllowedSkill>di atas batas keahlian {0}</AboveAllowedSkill>
   <NoReachableOutsideCell>tidak ada petak luar yang dapat dijangkau</NoReachableOutsideCell>
   <CannotExitMap>tidak dapat meninggalkan peta</CannotExitMap>
-  <MissingRequiredSkillLevel>tingkat keterampilan yang dibutuhkan belum tercapai</MissingRequiredSkillLevel>
+  <MissingRequiredSkillLevel>tingkat keahlian yang dibutuhkan belum tercapai</MissingRequiredSkillLevel>
   <AnimalInteractedTooRecently>hewan baru saja diajak berinteraksi</AnimalInteractedTooRecently>
   <PrisonerInteractedTooRecently>baru saja diajak berinteraksi</PrisonerInteractedTooRecently>
   <NoUsableFood>tidak ada makanan yang dapat digunakan</NoUsableFood>
@@ -53,7 +53,7 @@
   <NoFoodMatchingRestrictions>tidak ada makanan yang sesuai dengan pembatasan</NoFoodMatchingRestrictions>
   <NoIngredient>Tidak ada {0_label}</NoIngredient>
   <FoodBelowTitleRequirements>tidak memenuhi persyaratan {0}</FoodBelowTitleRequirements>
-  <AnimalsSkillTooLow>keterampilan menangani hewan terlalu rendah - perlu {0}</AnimalsSkillTooLow>
+  <AnimalsSkillTooLow>keahlian menangani hewan terlalu rendah - perlu {0}</AnimalsSkillTooLow>
   <CantInteractAnimalDowned>hewan tumbang</CantInteractAnimalDowned>
   <CantInteractAnimalAsleep>hewan sedang tidur</CantInteractAnimalAsleep>
   <CantInteractAnimalBusy>hewan sedang sibuk</CantInteractAnimalBusy>
@@ -65,7 +65,7 @@
   <CantRopeAnimalNoSpace>kandang tidak memiliki ruang</CantRopeAnimalNoSpace>
   <CantRopeAnimalMentalState>{0_labelShort} sedang dalam kondisi {1}</CantRopeAnimalMentalState>
   <CantRopeAnimalAlreadyInBestPen>sudah berada di kandang terbaik</CantRopeAnimalAlreadyInBestPen>
-  <SkillTooLowForConstruction>keterampilan {0} terlalu rendah</SkillTooLowForConstruction>
+  <SkillTooLowForConstruction>keahlian {0} terlalu rendah</SkillTooLowForConstruction>
   <NoComponentsToRepair>membutuhkan komponen</NoComponentsToRepair>
   <NoFuelToRefuel>membutuhkan {0}</NoFuelToRefuel>
   <NoWort>membutuhkan wort</NoWort>
@@ -75,7 +75,7 @@
   <ReservedForPrisoners>dikhususkan untuk tahanan</ReservedForPrisoners>
   <CannotReach>tidak dapat dijangkau</CannotReach>
   <NotSurgeryReady>belum siap untuk operasi</NotSurgeryReady>
-  <SkillDisabled>keterampilan tidak dikuasai</SkillDisabled>
+  <SkillDisabled>keahlian tidak dikuasai</SkillDisabled>
   <CantSowCavePlantBecauseOfLight>terlalu terang</CantSowCavePlantBecauseOfLight>
   <CantSowCavePlantBecauseUnroofed>tidak beratap</CantSowCavePlantBecauseUnroofed>
   <IncapableOfDeconstruction>tidak mampu membongkar</IncapableOfDeconstruction>
@@ -134,7 +134,7 @@
   <Incapable>tidak mampu</Incapable>
   <IncapableOfCapacity>tidak mampu melakukan {0}</IncapableOfCapacity>
   <MustHaveHediff>Harus memiliki {0_label}</MustHaveHediff>
-  <MinSkill>keterampilan minimum</MinSkill>
+  <MinSkill>keahlian minimum</MinSkill>
   <Equip>Kenakan {0}</Equip>
   <EquipWarningBrawler>(petarung akan tidak senang)</EquipWarningBrawler>
   <CannotEquip>Tidak dapat mengenakan {0}</CannotEquip>

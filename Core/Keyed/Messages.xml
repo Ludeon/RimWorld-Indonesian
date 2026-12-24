@@ -255,7 +255,7 @@
   <MessageBillValidationStoreZoneInsufficient>{1} tidak lagi dapat mengirim semua hasil sesuai “{0}” ke zona penyimpanan {2}.</MessageBillValidationStoreZoneInsufficient>
   <MessageAnimalReturnedWild>Karena kurangnya perawatan penjinakan, {1_labelShort} kembali ke alam liar.</MessageAnimalReturnedWild>
   <MessageAnimalReturnedWildReleased>{1_labelShort} telah dilepaskan kembali ke alam liar.</MessageAnimalReturnedWildReleased>
-  <MessageAnimalLostSkill>Karena kurangnya latihan rutin, {ANIMAL_labelShort} kehilangan keterampilan: {1}</MessageAnimalLostSkill>
+  <MessageAnimalLostSkill>Karena kurangnya latihan rutin, {ANIMAL_labelShort} kehilangan keahlian: {1}</MessageAnimalLostSkill>
   <MessageTranslationReportSaved>Laporan terjemahan ditulis ke {0}</MessageTranslationReportSaved>
   <MessageCaravanArrivalActionNoLongerValid>{0} tidak dapat mencapai tujuannya.</MessageCaravanArrivalActionNoLongerValid>
   <MessageEnterCooldownBlocksEntering>Terlalu berbahaya untuk masuk kembali selama {0}.</MessageEnterCooldownBlocksEntering>

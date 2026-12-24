@@ -209,7 +209,7 @@
   <LetterTechprintAppliedPartNotUnlockedYet>Persyaratan cetak teknologi proyek ini belum terpenuhi. Sejauh ini {0} cetak teknologi telah diterapkan. Total yang dibutuhkan: {1}.</LetterTechprintAppliedPartNotUnlockedYet>
   <LetterTechprintAppliedPartAlreadyUnlocked>Persyaratan cetak teknologi proyek ini sudah terpenuhi. Cetak teknologi tambahan itu memajukan penelitianmu tentang {PROJECT_label}. Setengah dari sisa pekerjaan penelitian, yaitu {0} poin, telah diselesaikan.</LetterTechprintAppliedPartAlreadyUnlocked>
   <LetterTechprintAppliedPartAlreadyResearched>Proyek ini sudah selesai diteliti, jadi cetak teknologi itu tidak menambah pengetahuanmu.</LetterTechprintAppliedPartAlreadyResearched>
-  <LetterTechprintAppliedPartExpAwarded>Dengan menerapkan cetak teknologi, {PAWN_labelShort} memperoleh {0} pengalaman dalam keterampilan {1}.</LetterTechprintAppliedPartExpAwarded>
+  <LetterTechprintAppliedPartExpAwarded>Dengan menerapkan cetak teknologi, {PAWN_labelShort} memperoleh {0} pengalaman dalam keahlian {1}.</LetterTechprintAppliedPartExpAwarded>
   <LetterQuestCompletedLabel>Misi selesai</LetterQuestCompletedLabel>
   <LetterQuestFailedLabel>Misi gagal</LetterQuestFailedLabel>
   <LetterQuestConcludedLabel>Misi berakhir</LetterQuestConcludedLabel>

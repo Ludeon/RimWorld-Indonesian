@@ -229,7 +229,7 @@
   </CarpetMaking.generalRules.rulesStrings>
   <ChargedShot.generalRules.rulesStrings>
     <li>subject-&gt;amunisi pulsa</li>
-    <li>subject_story-&gt;mempelajari monorel glitterworld dan memodifikasi teknologi senjata</li>
+    <li>subject_story-&gt;mempelajari monorel dunia gemerlap dan memodifikasi teknologi senjata</li>
     <li>subject_story-&gt;membunuh perayap mekanis dengan memasangkannya dengan tombak muatan</li>
     <li>subject_story-&gt;belajar cara mengisi amunisi senapan dengan muatan yang ditahan, sehingga sangat meningkatkan tingkat kematiannya</li>
     <li>subject_gerund-&gt;membuat amunisi pulsa</li>
@@ -427,7 +427,7 @@
     <li>subject-&gt;perangkap bahan peledak improvisasi</li>
     <li>subject_story-&gt;melucuti peluru sisa perang, mengirimnya ke garis depan baru sebagai ranjau</li>
     <li>subject_story-&gt;mendapat serangan mortir, hanya bertahan hidup dengan membuat jebakan dari banyak peluru tak berguna milik musuh</li>
-    <li>subject_story-&gt;mengadvokasi hak-hak permukiman kecil, di mana amunisi yang tidak meledak selalu menimbulkan bahaya</li>
+    <li>subject_story-&gt;mengadvokasi hak-hak permukiman kecil, tempat amunisi yang tidak meledak selalu menimbulkan bahaya</li>
     <li>subject_gerund-&gt;membuat perangkap bahan peledak improvisasi</li>
   </IEDs.generalRules.rulesStrings>
   <LongBlades.generalRules.rulesStrings>
@@ -517,7 +517,7 @@
     <li>subject-&gt;pendingin pasif</li>
     <li>subject_story-&gt;pindah ke dunia tropis yang terik dan mengembangkan teknik unik untuk tetap sejuk</li>
     <li>subject_story-&gt;meneliti teknik primitif untuk mendinginkan area dalam kenyamanan perpustakaan dunia inti</li>
-    <li>subject_story-&gt;memperhatikan, di tepi sebuah planet samudera, tempat di mana semburan air laut menetap lebih dingin</li>
+    <li>subject_story-&gt;memperhatikan, di tepi sebuah planet samudera, tempat semburan air laut menetap lebih dingin</li>
     <li>subject_gerund-&gt;membangun pendingin pasif</li>
   </PassiveCooler.generalRules.rulesStrings>
   <Pemmican.generalRules.rulesStrings>
@@ -567,7 +567,7 @@
   <PsychiteRefining.generalRules.rulesStrings>
     <li>subject-&gt;produksi psikis</li>
     <li>subject_story-&gt;menggunakan pekerjaan universitas [ANYPAWN_possessive] sebagai kedok untuk pengedar narkoba [ANYPAWN_possessive]</li>
-    <li>subject_story-&gt;memulai sebuah komune di mana serpihan dosis rendah dicampur ke dalam makanan</li>
+    <li>subject_story-&gt;memulai sebuah komune tempat serpihan dosis rendah dicampur ke dalam makanan</li>
     <li>subject_story-&gt;berkampanye untuk legalisasi yayo di dunia perkotaan terdekat</li>
     <li>subject_gerund-&gt;memurnikan jiwa</li>
   </PsychiteRefining.generalRules.rulesStrings>
@@ -610,7 +610,7 @@
   </ShieldBelt.generalRules.rulesStrings>
   <ShipBasics.generalRules.rulesStrings>
     <li>subject-&gt;rekayasa struktur kapal luar angkasa</li>
-    <li>subject_story-&gt;merekrut insinyur kapal luar angkasa untuk armada glitterworld</li>
+    <li>subject_story-&gt;merekrut insinyur kapal luar angkasa untuk armada dunia gemerlap</li>
     <li>subject_story-&gt;adalah seorang desainer struktur di distrik skyripper urbworld</li>
     <li>subject_story-&gt;memanen bangkai kapal di sabuk puing-puing dunia mati</li>
     <li>subject_gerund-&gt;membangun struktur kapal luar angkasa</li>

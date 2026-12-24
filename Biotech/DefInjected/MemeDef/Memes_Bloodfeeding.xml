@@ -27,20 +27,20 @@
     <li>bloodDrinkingAnimal-&gt;lamprey</li>
     <li>bloodDrinkingAnimal-&gt;ular kobra darah</li>
   </Bloodfeeding.descriptionMaker.rules.rulesStrings>
-  <!-- EN:
-    <li>memeAdjective->berdarah</li>
-    <li>memeAdjective->haus darah</li>
-    <li>memeCreed->ruang bawah tanah</li>
-    <li>memeCreed->sarang</li>
-    <li>memeCreed->perkumpulan</li>
+    <!-- EN:
+    <li>memeAdjective->blood</li>
+    <li>memeAdjective->blood hungry</li>
+    <li>memeCreed->crypt</li>
+    <li>memeCreed->lair</li>
+    <li>memeCreed->coven</li>
     <li>memeHyphenPrefix->hemo</li>
-    <li>memeConcept->darah</li>
-    <li>memeConcept->rasa lapar</li>
-    <li>memeLeaderNoun->sesepuh</li>
-    <li>memeLeaderNoun->tuan</li>
-    <li>memeLeaderNoun->peminum darah</li>
-    <li>memeMoralist->seneskal</li>
-    <li>memeMoralist->sanguinis</li>
+    <li>memeConcept->blood</li>
+    <li>memeConcept->hunger</li>
+    <li>memeLeaderNoun->elder</li>
+    <li>memeLeaderNoun->master</li>
+    <li>memeLeaderNoun->blood-drinker</li>
+    <li>memeMoralist->seneschal</li>
+    <li>memeMoralist->sanguinist</li>
     <li>memeMoralist->sanguinarian</li>
   -->
   <Bloodfeeding.generalRules.rulesStrings>

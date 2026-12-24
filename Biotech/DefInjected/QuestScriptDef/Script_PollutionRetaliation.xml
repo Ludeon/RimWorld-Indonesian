@@ -8,14 +8,14 @@
     <li>retaliationLetterText(sender_factionLeader==True)-&gt;[sender_faction_leaderTitle] [sender_nameFull] dari [sender_faction_name] menyatakan bahwa pembuangan limbah beracunmu secara ceroboh di luar peta telah merugikan [sender_possessive] faksi. Sebagai balasan, [sender_pronoun] menggunakan kapsul angkut untuk membombardirmu dengan paket limbah beracun.\n\nJika tidak disimpan dalam keadaan beku, paket limbah beracun akan terurai seiring waktu dan mencemari medan di sekitarnya.</li>
     <li>retaliationLetterText(sender_royalInCurrentFaction==True)-&gt;[sender_faction_leaderTitle] [sender_nameFull] dari [sender_faction_name] menyatakan pembuangan limbah beracunmu secara ceroboh di luar peta telah merugikan [sender_possessive] faksi, dan [sender_pronoun] merasa [sender_pronoun] terikat kehormatan untuk membalas. [sender_pronoun] menggunakan kapsul angkut untuk membombardirmu dengan paket limbah beracun.\n\nJika tidak disimpan dalam keadaan beku, paket limbah beracun akan terurai seiring waktu dan mencemari medan di sekitarnya.</li>
   </PollutionRetaliation.questContentRules.rulesStrings>
-  <!-- EN:
-    <li>questDescription->pembalasan polusi</li>
+    <!-- EN:
+    <li>questDescription->pollutionretaliation</li>
   -->
   <PollutionRetaliation.questDescriptionRules.rulesStrings>
     <li>questDescription-&gt;pembalasan polusi</li>
   </PollutionRetaliation.questDescriptionRules.rulesStrings>
-  <!-- EN:
-    <li>questDescription->pembalasan polusi</li>
+    <!-- EN:
+    <li>questDescription->pollutionretaliation</li>
   -->
   <PollutionRetaliation.questNameRules.rulesStrings>
     <li>questDescription-&gt;pembalasan polusi</li>

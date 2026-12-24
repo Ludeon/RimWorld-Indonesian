@@ -11,7 +11,7 @@
   <StatsReport_ShamblerCrawling>Shambler merangkak</StatsReport_ShamblerCrawling>
   <StatsReport_Material>Bahan</StatsReport_Material>
   <StatsReport_CharacterQuality>Kualitas karakter</StatsReport_CharacterQuality>
-  <StatsReport_Skills>Keterampilan</StatsReport_Skills>
+  <StatsReport_Skills>Keahlian</StatsReport_Skills>
   <StatsReport_OtherStats>Pasca-pemrosesan - statistik lain</StatsReport_OtherStats>
   <StatsReport_Health>Kesehatan</StatsReport_Health>
   <HealthFactorPercentImpact>Tingkat kepentingan {0}</HealthFactorPercentImpact>
@@ -86,7 +86,7 @@
   <Stat_MineableThing_Name>Hasil tambang</Stat_MineableThing_Name>
   <Stat_MineableThing_Desc>Barang yang akan diperoleh dari penambangan ini.</Stat_MineableThing_Desc>
   <Stat_MiningYield_Name>Hasil penambangan</Stat_MiningYield_Name>
-  <Stat_MiningYield_Desc>Jumlah maksimum barang yang diperoleh saat menambang ini. Hasil sebenarnya disesuaikan dengan keterampilan menambang penambang.</Stat_MiningYield_Desc>
+  <Stat_MiningYield_Desc>Jumlah maksimum barang yang diperoleh saat menambang ini. Hasil sebenarnya disesuaikan dengan keahlian menambang penambang.</Stat_MiningYield_Desc>
   <Stat_SourceSpecies_Name>Spesies asal</Stat_SourceSpecies_Name>
   <Stat_SourceSpecies_Desc>Spesies makhluk asal bahan ini.</Stat_SourceSpecies_Desc>
   <Stat_Stuff_Name>Bahan</Stat_Stuff_Name>
@@ -113,7 +113,7 @@
   <Stat_Thing_Plant_HarvestYield_Desc>Jumlah hasil yang diberikan tanaman ini saat dipanen.</Stat_Thing_Plant_HarvestYield_Desc>
   <Stat_Thing_Plant_MinGrowthTemperature_Desc>Suhu minimum yang dapat ditahan tanaman ini.\n\nSuhu di bawah nilai ini akan menyebabkan kerusakan seiring waktu.</Stat_Thing_Plant_MinGrowthTemperature_Desc>
   <Stat_Thing_Plant_MaxGrowthTemperature_Desc>Suhu maksimum yang dapat ditahan tanaman ini.\n\nSuhu di atas nilai ini akan menyebabkan kerusakan seiring waktu.</Stat_Thing_Plant_MaxGrowthTemperature_Desc>
-  <Stat_Thing_Plant_MinGrowingSkillToSow_Desc>Keterampilan minimum yang dibutuhkan petani untuk menanam tanaman ini.</Stat_Thing_Plant_MinGrowingSkillToSow_Desc>
+  <Stat_Thing_Plant_MinGrowingSkillToSow_Desc>Keahlian minimum yang dibutuhkan petani untuk menanam tanaman ini.</Stat_Thing_Plant_MinGrowingSkillToSow_Desc>
   <Stat_Race_Diet_Desc>Jenis makanan yang dapat dimakan makhluk ini.\n\nDapat memakan: {0}</Stat_Race_Diet_Desc>
   <Stat_Race_LeatherType_Desc>Jenis kulit yang dihasilkan saat makhluk ini disembelih.</Stat_Race_LeatherType_Desc>
   <Stat_Race_Animal_TameFailedRevengeChance_Desc>Peluang makhluk ini menyerang jika penjinak gagal menjinakkannya.</Stat_Race_Animal_TameFailedRevengeChance_Desc>
@@ -139,9 +139,9 @@
   <Stat_Thing_Weapon_MissRadius_Desc>Radius sebaran acak tembakan senjata ini.\n\nNilai tinggi membuat proyektil menyebar secara acak di sekitar sasaran.</Stat_Thing_Weapon_MissRadius_Desc>
   <Stat_Thing_Weapon_DirectHitChance_Desc>Peluang tembakan langsung mengenai sasaran jika tidak dicegat, dihindari, atau dihentikan.</Stat_Thing_Weapon_DirectHitChance_Desc>
   <Stat_Thing_MoodChange_Desc>Pengaruh bagian tubuh ini terhadap suasana hati pemiliknya.</Stat_Thing_MoodChange_Desc>
-  <Stat_Recipe_Skill_Desc>Keterampilan utama yang digunakan untuk mengerjakan resep ini.\n\nKeterampilan ini menentukan kualitas hasil dan akan meningkat saat resep dikerjakan.</Stat_Recipe_Skill_Desc>
+  <Stat_Recipe_Skill_Desc>Keahlian utama yang digunakan untuk mengerjakan resep ini.\n\nKeahlian ini menentukan kualitas hasil dan akan meningkat saat resep dikerjakan.</Stat_Recipe_Skill_Desc>
   <Stat_Recipe_Ingredients_Desc>Bahan yang dibutuhkan untuk mengerjakan resep ini.</Stat_Recipe_Ingredients_Desc>
-  <Stat_Recipe_SkillRequirements_Desc>Keterampilan yang dibutuhkan untuk mengerjakan resep ini.</Stat_Recipe_SkillRequirements_Desc>
+  <Stat_Recipe_SkillRequirements_Desc>Keahlian yang dibutuhkan untuk mengerjakan resep ini.</Stat_Recipe_SkillRequirements_Desc>
   <Stat_Recipe_Products_Desc>Hasil yang diproduksi oleh resep ini.</Stat_Recipe_Products_Desc>
   <Stat_Recipe_WorkSpeedStat_Desc>Statistik karakter yang menentukan kecepatan kerja resep ini.\n\nSemakin tinggi statistik pekerja, semakin cepat pekerjaan selesai.</Stat_Recipe_WorkSpeedStat_Desc>
   <Stat_Recipe_EfficiencyStat_Desc>Statistik yang menentukan kualitas atau jumlah hasil.\n\nSemakin tinggi statistik pekerja, semakin tinggi kualitas atau hasilnya.</Stat_Recipe_EfficiencyStat_Desc>
@@ -230,7 +230,7 @@
   <Stat_Animal_LitterSize>Jumlah anak per kelahiran</Stat_Animal_LitterSize>
   <Stat_Animal_LitterSizeDesc>Jumlah anak yang dilahirkan makhluk ini dalam satu kelahiran. Jika berupa rentang, jumlah anak tiap kelahiran akan dipilih secara acak dari rentang tersebut.</Stat_Animal_LitterSizeDesc>
   <Stat_Animal_AdultMeatAmount>Jumlah daging dewasa</Stat_Animal_AdultMeatAmount>
-  <Stat_Animal_AdultMeatAmountDesc>Jumlah dasar daging yang dihasilkan dari menyembelih anggota dewasa spesies ini. Hasil sebenarnya dipengaruhi faktor lain, seperti kerusakan tubuh dan keterampilan tukang jagal.</Stat_Animal_AdultMeatAmountDesc>
+  <Stat_Animal_AdultMeatAmountDesc>Jumlah dasar daging yang dihasilkan dari menyembelih anggota dewasa spesies ini. Hasil sebenarnya dipengaruhi faktor lain, seperti kerusakan tubuh dan keahlian tukang jagal.</Stat_Animal_AdultMeatAmountDesc>
   <Stat_Animal_GrowthTime>Waktu tumbuh</Stat_Animal_GrowthTime>
   <Stat_Animal_GrowthTimeDesc>Waktu normal yang dibutuhkan makhluk ini untuk mencapai usia dewasa. Waktu ini akan lebih lama jika makhluk tersebut kelaparan.</Stat_Animal_GrowthTimeDesc>
   <Stat_Animal_MeatPerDayDuringGrowth>Daging per hari selama pertumbuhan</Stat_Animal_MeatPerDayDuringGrowth>

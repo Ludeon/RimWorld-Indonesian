@@ -249,7 +249,7 @@
   <Difficulty_AdaptationEffectFactor_Label>Dampak adaptasi</Difficulty_AdaptationEffectFactor_Label>
   <Difficulty_AdaptationEffectFactor_Info>Adaptasi berarti pencerita membuat permainan lebih menantang saat kamu bermain dengan baik. Skor adaptasi meningkat seiring waktu dan turun saat kamu mengalami kerusakan.\n\nPengaturan ini menentukan seberapa besar skor adaptasi memengaruhi kesulitan.</Difficulty_AdaptationEffectFactor_Info>
   <Difficulty_FixedWealthMode_Label>Mode progres tanpa pengaruh kekayaan</Difficulty_FixedWealthMode_Label>
-  <Difficulty_FixedWealthMode_Info>Mainkan dengan mode progres yang tidak dipengaruhi kekayaan.\n\nDalam mode normal, pencerita menyesuaikan ancaman berdasarkan jumlah kolonis, kekayaan pemain, dan berbagai faktor lainnya. Mode tanpa pengaruh kekayaan menghapus faktor kekayaan dan menggantinya dengan kurva progres tetap berdasarkan waktu sejak setiap koloni didirikan.\n\nMode ini hanya disarankan bagi mereka yang menginginkan tantangan keterampilan ketat. Dalam mode ini, memulihkan diri dari kerugian besar mungkin hampir mustahil kecuali kamu mendirikan permukiman baru. Kamu juga bisa terlalu unggul dari kurva progres sehingga permainan menjadi terlalu mudah.</Difficulty_FixedWealthMode_Info>
+  <Difficulty_FixedWealthMode_Info>Mainkan dengan mode progres yang tidak dipengaruhi kekayaan.\n\nDalam mode normal, pencerita menyesuaikan ancaman berdasarkan jumlah kolonis, kekayaan pemain, dan berbagai faktor lainnya. Mode tanpa pengaruh kekayaan menghapus faktor kekayaan dan menggantinya dengan kurva progres tetap berdasarkan waktu sejak setiap koloni didirikan.\n\nMode ini hanya disarankan bagi mereka yang menginginkan tantangan keahlian ketat. Dalam mode ini, memulihkan diri dari kerugian besar mungkin hampir mustahil kecuali kamu mendirikan permukiman baru. Kamu juga bisa terlalu unggul dari kurva progres sehingga permainan menjadi terlalu mudah.</Difficulty_FixedWealthMode_Info>
   <Difficulty_FixedWealthTimeFactor_Label>Tahun hingga ancaman maksimum</Difficulty_FixedWealthTimeFactor_Label>
   <Difficulty_FixedWealthTimeFactor_Info>Jumlah tahun permainan hingga mode tanpa pengaruh kekayaan mencapai tingkat ancaman maksimum.\n\nPencerita tetap menyesuaikan ancaman berdasarkan jumlah kolonis dan berbagai faktor lainnya.</Difficulty_FixedWealthTimeFactor_Info>
   <DifficultyIdeologySection>Ideologi</DifficultyIdeologySection>
@@ -315,7 +315,7 @@
   <IncapableOfTooltipMutant>Disebabkan oleh</IncapableOfTooltipMutant>
   <Traits>Sifat</Traits>
   <PermanentMoodEffect>Efek suasana hati permanen</PermanentMoodEffect>
-  <Skills>Keterampilan</Skills>
+  <Skills>Keahlian</Skills>
   <NoneLower>tidak ada</NoneLower>
   <Adulthood>Masa dewasa</Adulthood>
   <Childhood>Masa kanak-kanak</Childhood>
@@ -328,7 +328,7 @@
   <Health>Kesehatan</Health>
   <Relations>Hubungan</Relations>
   <Possessions>Kepemilikan</Possessions>
-  <TeamSkills>Keterampilan tim</TeamSkills>
+  <TeamSkills>Keahlian tim</TeamSkills>
   <StartingPawnsSelected>Dipilih</StartingPawnsSelected>
   <StartingPawnsLeftBehind>Ditinggalkan</StartingPawnsLeftBehind>
   <GuiltyDesc>Orang ini dianggap bersalah. Orang lain tidak akan terganggu jika kamu mengusir, mengeksekusi, atau menangkapnya.\n\nStatus bersalah berakhir pada</GuiltyDesc>
@@ -349,9 +349,9 @@
   <GeneratingMapForNewEncounter>Membuat peta untuk pertemuan baru</GeneratingMapForNewEncounter>
   <ClickForMoreInfo>Klik untuk informasi lebih lanjut.</ClickForMoreInfo>
   <NoMoreInfoAvailable>Tidak ada informasi tambahan.</NoMoreInfoAvailable>
-  <BestSkillLabel>Keterampilan terbaik</BestSkillLabel>
+  <BestSkillLabel>Keahlian terbaik</BestSkillLabel>
   <BestSkillLetterLabel>Statistik terbaik {PAWN_nameDef}</BestSkillLetterLabel>
-  <BestSkillInfoLevel>tingkat keterampilan {0}</BestSkillInfoLevel>
+  <BestSkillInfoLevel>tingkat keahlian {0}</BestSkillInfoLevel>
   <Factions>Faksi</Factions>
   <TotalFactionsAllowed>maks. {0} faksi dasar diizinkan</TotalFactionsAllowed>
   <MaxFactionsForType>maks. {0}</MaxFactionsForType>

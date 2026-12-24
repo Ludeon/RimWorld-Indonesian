@@ -14,26 +14,26 @@
     <li>sanguophageSingOrPlural(sanguophageCountMinusOne&gt;=2)-&gt;sanguofag</li>
     <li>sanguophageInfo-&gt;(*Gray)Tentang sanguofag: Sanguofag adalah manusia super yang awet muda dan tak bisa mati, ditenagai arkite buatan arkotek di dalam aliran darahnya. Mereka rupawan dan sangat cerdas. Mereka dapat menyembuhkan luka apa pun dan tidak pernah menderita penyakit atau keracunan. Dalam pertarungan, mereka dapat meluncurkan duri mematikan dan menyembuhkan kawan yang terluka. Namun, sanguofag harus mengonsumsi hemogen dari darah manusia untuk bertahan hidup dan menjalani deathrest dalam waktu lama secara berkala. Api mudah membunuh mereka, sedangkan sinar UV memperlambat gerakan mereka.(/Gray)</li>
   </SanguophageMeetingHost.questDescriptionRules.rulesStrings>
-  <!-- EN:
+    <!-- EN:
     <li>questName->[meetAdjective] [meetNoun]</li>
-    <li>meetAdjective->sanguofag</li>
-    <li>meetAdjective->haus darah</li>
-    <li>meetAdjective->berdarah</li>
-    <li>meetAdjective->bayangan</li>
-    <li>meetAdjective->gelap</li>
-    <li>meetAdjective->merah darah</li>
-    <li>meetAdjective->merah</li>
-    <li>meetAdjective->berkeropeng</li>
-    <li>meetAdjective->hemik</li>
-    <li>meetAdjective->sanguin</li>
-    <li>meetNoun->pertemuan</li>
-    <li>meetNoun->tuan rumah</li>
-    <li>meetNoun->perkumpulan</li>
-    <li>meetNoun->pertemuan kembali</li>
-    <li>meetNoun->sidang</li>
-    <li>meetNoun->konklaf</li>
-    <li>meetNoun->kongres</li>
-    <li>meetNoun->perundingan</li>
+    <li>meetAdjective->sanguophage</li>
+    <li>meetAdjective->bloodthirsty</li>
+    <li>meetAdjective->blood</li>
+    <li>meetAdjective->shadow</li>
+    <li>meetAdjective->dark</li>
+    <li>meetAdjective->crimson</li>
+    <li>meetAdjective->red</li>
+    <li>meetAdjective->scab</li>
+    <li>meetAdjective->hemic</li>
+    <li>meetAdjective->sanguine</li>
+    <li>meetNoun->meeting</li>
+    <li>meetNoun->host</li>
+    <li>meetNoun->gathering</li>
+    <li>meetNoun->reunion</li>
+    <li>meetNoun->assembly</li>
+    <li>meetNoun->conclave</li>
+    <li>meetNoun->congress</li>
+    <li>meetNoun->parley</li>
   -->
   <SanguophageMeetingHost.questNameRules.rulesStrings>
     <li>questName-&gt;[meetAdjective] [meetNoun]</li>

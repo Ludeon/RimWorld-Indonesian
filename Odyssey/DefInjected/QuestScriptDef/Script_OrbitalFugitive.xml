@@ -24,16 +24,16 @@
     <li>reason-&gt;dalam keadaan mabuk mencemarkan ritual perdamaian</li>
     <li>reason-&gt;penghancuran kapal dagang orbital</li>
   </OrbitalFugitive.questDescriptionRules.rulesStrings>
-  <!-- EN:
-    <li>questName->Perburuan [fugitive_nameDef]</li>
-    <li>questName->Hadiah untuk [fugitive_nameDef]</li>
-    <li>questName->[fugitive_nameDef] dan [criminal]</li>
-    <li>questName->Orbital [criminal]</li>
-    <li>criminal->Pidana</li>
-    <li>criminal->Buronan</li>
-    <li>criminal->Penjahat</li>
-    <li>criminal->Penjahat</li>
-    <li>criminal->Pemberontak</li>
+    <!-- EN:
+    <li>questName->The Hunt for [fugitive_nameDef]</li>
+    <li>questName->A Bounty for [fugitive_nameDef]</li>
+    <li>questName->[fugitive_nameDef] the [criminal]</li>
+    <li>questName->The Orbital [criminal]</li>
+    <li>criminal->Criminal</li>
+    <li>criminal->Fugitive</li>
+    <li>criminal->Outlaw</li>
+    <li>criminal->Felon</li>
+    <li>criminal->Renegade</li>
   -->
   <OrbitalFugitive.questNameRules.rulesStrings>
     <li>questName-&gt;Perburuan [fugitive_nameDef]</li>

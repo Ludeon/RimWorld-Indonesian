@@ -12,9 +12,9 @@
   <VacuumExposure.label>paparan vakum</VacuumExposure.label>
   <!-- EN: This creature is suffering a variety of negative effects caused by exposure to the vacuum of space, including hypoxia and decompression sickness. They will soon die unless they can get to a pressurized area. -->
   <VacuumExposure.description>Makhluk ini menderita berbagai dampak negatif akibat paparan ruang hampa, termasuk hipoksia dan penyakit dekompresi. Mereka akan segera mati kecuali mereka dapat mencapai area bertekanan.</VacuumExposure.description>
-  <!-- EN: awal -->
+    <!-- EN: initial -->
   <VacuumExposure.stages.initial-0.label>awal</VacuumExposure.stages.initial-0.label>
-  <!-- EN: awal -->
+    <!-- EN: initial -->
   <VacuumExposure.stages.initial-1.label>awal</VacuumExposure.stages.initial-1.label>
   <VacuumExposure.stages.mild.label>lembut</VacuumExposure.stages.mild.label>
   <VacuumExposure.stages.moderate.label>sedang</VacuumExposure.stages.moderate.label>
