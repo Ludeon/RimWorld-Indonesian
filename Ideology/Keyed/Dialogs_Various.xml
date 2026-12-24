@@ -161,7 +161,7 @@
   <!-- EN: Because of {PAWN_possessive} belief in {IDEO_name}, {PAWN_nameDef} will become unhappy if {PAWN_pronoun} goes more than {DURATION} days without eating human meat. -->
   <LastHumanMeatDesc>Karena keyakinan {PAWN_possessive} kepada {IDEO_name}, {PAWN_nameDef} akan tidak senang bila {PAWN_pronoun} lebih dari {DURATION} hari tanpa memakan daging manusia.</LastHumanMeatDesc>
   <!-- EN: Executing {PAWN_labelShort} will negatively affect relations with {FACTION_name}. -->
-  <ExectueNeutralFactionSlave>Mengeksekusi {PAWN_labelShort} akan memengaruhi relasi dengan {FACTION_name} secara negatif.</ExectueNeutralFactionSlave>
+  <ExectueNeutralFactionSlave>Mengeksekusi {PAWN_labelShort} akan memengaruhi hubungan dengan {FACTION_name} secara negatif.</ExectueNeutralFactionSlave>
   <!-- EN: You must assign at least one non-slave colonist who can walk. -->
   <CaravanMustHaveAtLeastOneNonSlaveColonist>Kamu harus menetapkan setidaknya satu kolonis non-budak yang dapat berjalan.</CaravanMustHaveAtLeastOneNonSlaveColonist>
   <!-- EN: You must leave at least non-slave colonist who can walk. -->
