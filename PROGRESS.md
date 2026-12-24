@@ -6,7 +6,7 @@
 _(Dihitung dengan dibandingkan ke sumber EN 1.7.)_
 
 **Keyed vs EN:** hilang 0, asing 0 (8213 key EN)
-**Key DefInjected tak terindeks EN statis:** 4848 (umumnya field warisan ParentName; pemeriksaan otoritatif: TranslationReport dalam game)
+**Key DefInjected tak terindeks EN statis:** 4848 (umumnya bidang warisan ParentName; pemeriksaan otoritatif: TranslationReport dalam game)
 
 ## Ringkasan per DLC
 

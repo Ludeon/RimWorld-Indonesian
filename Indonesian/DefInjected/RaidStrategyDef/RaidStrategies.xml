@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <ImmediateAttack.arrivalTextFriendly>Mereka langsung datang membantumu.</ImmediateAttack.arrivalTextFriendly>
+  <ImmediateAttack.arrivalTextEnemy>Mereka langsung menyerang.</ImmediateAttack.arrivalTextEnemy>
+  <ImmediateAttack.letterLabelEnemy>Serbuan</ImmediateAttack.letterLabelEnemy>
+  <ImmediateAttack.letterLabelFriendly>Kawan</ImmediateAttack.letterLabelFriendly>
+
+  <StageThenAttack.arrivalTextFriendly>Mereka sedang bersiap untuk membantumu.</StageThenAttack.arrivalTextFriendly>
+  <StageThenAttack.arrivalTextEnemy>Mereka bersiap terlebih dahulu, kemudian menyerang.\n\nSiapkan pertahanan atau serang mereka terlebih dahulu.</StageThenAttack.arrivalTextEnemy>
+  <StageThenAttack.letterLabelEnemy>Serbuan</StageThenAttack.letterLabelEnemy>
+  <StageThenAttack.letterLabelFriendly>Kawan</StageThenAttack.letterLabelFriendly>
+
+  <ImmediateAttackSmart.arrivalTextFriendly>Mereka langsung datang membantumu.</ImmediateAttackSmart.arrivalTextFriendly>
+  <ImmediateAttackSmart.arrivalTextEnemy>Mereka langsung menyerangmu.\n\nHati-hati - mereka tampak tidak biasanya pintar dengan taktik mereka. Mereka akan menghindari mesin pengawas dan menyadari beberapa jebakan anda.</ImmediateAttackSmart.arrivalTextEnemy>
+  <ImmediateAttackSmart.letterLabelEnemy>Serbuan</ImmediateAttackSmart.letterLabelEnemy>
+  <ImmediateAttackSmart.letterLabelFriendly>Kawan</ImmediateAttackSmart.letterLabelFriendly>
+
+  <ImmediateAttackSappers.arrivalTextEnemy>Sepertinya mereka ingin menggunakan pasukan zeni untuk membuat terowongan guna mengitari pertahananmu.</ImmediateAttackSappers.arrivalTextEnemy>
+  <ImmediateAttackSappers.letterLabelEnemy>Serbuan</ImmediateAttackSappers.letterLabelEnemy>
+
+  <Siege.arrivalTextFriendly>Kelihatannya mereka ingin menggunakan taktik pengepungan untuk membantumu.</Siege.arrivalTextFriendly>
+  <Siege.arrivalTextEnemy>Kelihatannya mereka ingin mengepung koloni dan menghujanimu dengan mortar dari jarak jauh. Anda dapat menunggu mereka - atau langsung menyerang mereka.</Siege.arrivalTextEnemy>
+  <Siege.letterLabelEnemy>Pengepungan</Siege.letterLabelEnemy>
+  <Siege.letterLabelFriendly>Kawan</Siege.letterLabelFriendly>
+
+
+</LanguageData>

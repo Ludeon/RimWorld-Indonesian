@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <ButcherCorpseFlesh.label>Potong hewan</ButcherCorpseFlesh.label>
+  <ButcherCorpseFlesh.description>Potong seekor hewan untuk mendapatkan daging, bulu, dan bagian tubuh lainnya.</ButcherCorpseFlesh.description>
+  <ButcherCorpseFlesh.jobString>Memotong.</ButcherCorpseFlesh.jobString>
+
+  <ButcherCorpseMechanoid.label>disassemble mechanoid</ButcherCorpseMechanoid.label>
+  <ButcherCorpseMechanoid.description>Disassemble a dead mechanoid into its component parts.</ButcherCorpseMechanoid.description>
+  <ButcherCorpseMechanoid.jobString>Disassembling mechanoid.</ButcherCorpseMechanoid.jobString>
+
+
+</LanguageData>

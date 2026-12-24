@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Caravan.label>karavan</Caravan.label>
+  <Caravan.description>A group of traveling people.</Caravan.description>
+
+  <Settlement.label>hunian</Settlement.label>
+  <Settlement.description>A base of one of the factions.</Settlement.description>
+
+  <AbandonedSettlement.label>hunian ditinggalkan</AbandonedSettlement.label>
+  <AbandonedSettlement.description>An abandoned settlement.</AbandonedSettlement.description>
+
+  <DestroyedSettlement.label>hunian dihancurkan</DestroyedSettlement.label>
+  <DestroyedSettlement.description>A destroyed settlement.</DestroyedSettlement.description>
+
+  <EscapeShip.label>kapal mendarat</EscapeShip.label>
+  <EscapeShip.description>The location of a hidden ship which can help you escape the planet.</EscapeShip.description>
+
+  <AttackedNonPlayerCaravan.label>karavan diserang</AttackedNonPlayerCaravan.label>
+  <AttackedNonPlayerCaravan.description>A caravan under attack.</AttackedNonPlayerCaravan.description>
+
+  <TravelingTransportPods.label>pod transportasi</TravelingTransportPods.label>
+  <TravelingTransportPods.description>Transport pods in flight.</TravelingTransportPods.description>
+
+  <RoutePlannerWaypoint.label>titik arah</RoutePlannerWaypoint.label>
+  <RoutePlannerWaypoint.description>A temporary waypoint.</RoutePlannerWaypoint.description>
+
+  <PeaceTalks.label>perbincangan damai</PeaceTalks.label>
+  <PeaceTalks.description>A site designated for peace talks.</PeaceTalks.description>
+
+
+</LanguageData>
