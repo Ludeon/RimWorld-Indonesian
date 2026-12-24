@@ -24,7 +24,7 @@
     <li>complex->mechsite</li>
   -->
   <OpportunitySite_AncientComplex_Mechanitor.questNameRules.rulesStrings>
-    <li>questName(p=3)-&gt;[complexAdj] [complex] mekanitor</li>
+    <li>questName(p=3)-&gt;[complex] [complexAdj] mekanitor</li>
     <li>questName-&gt;[complex] mekanitor</li>
     <li>complexAdj-&gt;rahasia</li>
     <li>complexAdj-&gt;kuno</li>

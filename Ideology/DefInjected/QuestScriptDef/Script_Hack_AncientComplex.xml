@@ -28,7 +28,7 @@
     <li>dig-&gt;excavation</li>
   -->
   <AncientComplex_Standard.questNameRules.rulesStrings>
-    <li>questName(p=6)-&gt;[complexAdj] [complex]</li>
+    <li>questName(p=6)-&gt;[complex] [complexAdj]</li>
     <li>questName-&gt;[dig]</li>
     <li>complexAdj-&gt;kuno</li>
     <li>complexAdj-&gt;tua</li>

@@ -17,10 +17,10 @@
     <li>mercenaries->Fighters</li>
   -->
   <OpportunitySite_AncientMercenaries.questNameRules.rulesStrings>
-    <li>questName-&gt;[ancient] [mercenaries]</li>
-    <li>questName-&gt;[ancient] [mercenaries]</li>
-    <li>ancient-&gt;Kuno</li>
-    <li>ancient-&gt;Bangun</li>
+    <li>questName-&gt;[mercenaries] [ancient]</li>
+    <li>questName-&gt;[mercenaries] [ancient]</li>
+    <li>ancient-&gt;kuno</li>
+    <li>ancient-&gt;terbangun</li>
     <li>ancient-&gt;tidur kripto</li>
     <li>mercenaries-&gt;Tentara bayaran</li>
     <li>mercenaries-&gt;Tentara</li>

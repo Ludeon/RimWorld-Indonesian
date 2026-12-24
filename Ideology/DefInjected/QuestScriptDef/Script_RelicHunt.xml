@@ -26,7 +26,7 @@
   -->
   <RelicHunt.questNameRules.rulesStrings>
     <li>questName-&gt;[hunt] untuk [item]</li>
-    <li>questName-&gt;[itemAdj] [item]</li>
+    <li>questName-&gt;[item] [itemAdj]</li>
     <li>questName(classicMode==False)-&gt;[item] dari [ideo_name]</li>
     <li>hunt-&gt;perburuan</li>
     <li>hunt-&gt;pencarian</li>

@@ -12,7 +12,7 @@
   -->
   <Beggars.questContentRules.rulesStrings>
     <li>letterLabelBeggarsBetrayed-&gt;[groupLabelSingleOrPlural] disakiti</li>
-    <li>letterTextBeggarsBetrayed-&gt;[groupLabelSingleOrPlural] yang [wasWere] mencari amalmu [hasHave] disakiti. Kolonis berkeyakinan amal akan tidak senang.</li>
+    <li>letterTextBeggarsBetrayed-&gt;[groupLabelSingleOrPlural] yang mencari amalmu telah disakiti. Kolonis berkeyakinan amal akan tidak senang.</li>
     <li>hasHave(beggarCount==1)-&gt;telah</li>
     <li>hasHave(beggarCount&gt;=2)-&gt;telah</li>
     <li>wasWere(beggarCount==1)-&gt;sedang</li>

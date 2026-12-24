@@ -5,8 +5,8 @@
     <li>questDescription(asker_royalInCurrentFaction==True)-&gt;[asker_nameFull], [asker_royalTitleInCurrentFaction] dari [asker_faction_name], mengajukan permintaan kepada kamu. \n\n(*Threat)[groupsOf](/Threat) dari [enemyFaction_name] telah mengganggu karavan [asker_possessive] di area tersebut. [asker_nameDef] meminta kamu mengirimi mereka pesan tantangan, menarik mereka untuk menyerang dan menghilangkan ancaman itu sendiri.[endingCommon]</li>
     <li>groupsOf(raidCount==1,priority=1)-&gt;[enemyFaction_pawnsPlural]</li>
     <li>groupsOf-&gt;[numGroupsOf] [enemyFaction_pawnsPlural]</li>
-    <li>endingCommon(helpersCount==0)-&gt;\n\n[pawnKindsParagraph]\n\nJika kamu menerimanya, [enemyFaction_pawnsPlural] akan tiba di [firstRaidDelayTicks_duration].</li>
-    <li>endingCommon(helpersCount&gt;=1)-&gt;\n\n[pawnKindsParagraph][helpersParagraph] Jika kamu menerimanya, [enemyFaction_pawnsPlural] akan tiba di [firstRaidDelayTicks_duration].</li>
+    <li>endingCommon(helpersCount==0)-&gt;\n\n[pawnKindsParagraph]\n\nJika kamu menerimanya, [enemyFaction_pawnsPlural] akan tiba dalam [firstRaidDelayTicks_duration].</li>
+    <li>endingCommon(helpersCount&gt;=1)-&gt;\n\n[pawnKindsParagraph][helpersParagraph] Jika kamu menerimanya, [enemyFaction_pawnsPlural] akan tiba dalam [firstRaidDelayTicks_duration].</li>
   </ThreatReward_Raid_MiscReward.questDescriptionRules.rulesStrings>
   <ThreatReward_Raid_MiscReward.questNameRules.rulesStrings>
     <li>questName-&gt;[enemyFaction_pawnsPlural] Keberuntungan</li>

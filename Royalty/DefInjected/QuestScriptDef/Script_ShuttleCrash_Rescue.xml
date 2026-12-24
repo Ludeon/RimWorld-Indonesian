@@ -38,9 +38,9 @@
     <li>goodwillNegativelyAffected-&gt;Niat baik kamu dengan [asker_faction_name] telah terkena dampak negatif untuk setiap [pawnLabel] yang tersisa.</li>
     <li>commanderLandingDesc-&gt;[asker_nameDef], komandan yang meminta untuk mendaratkan pesawat ulang-alik [asker_possessive] di [map_definite]</li>
     <li>raidArrivedLetterLabel-&gt;Serangan: [enemyFaction_name]</li>
-    <li>raidArrivedLetterText-&gt;[enemyFaction_pawnsPlural] dari [enemyFaction_name] telah tiba. Mereka akan menyerang [asker_faction_pawnsPlural] yang jatuh di [map_definite].\n\nPertahankan [asker_faction_pawnsPlural] hingga pesawat penyelamat mereka tiba di [rescueShuttleAfterRaidDelay_duration].</li>
+    <li>raidArrivedLetterText-&gt;[enemyFaction_pawnsPlural] dari [enemyFaction_name] telah tiba. Mereka akan menyerang [asker_faction_pawnsPlural] yang jatuh di [map_definite].\n\nPertahankan [asker_faction_pawnsPlural] hingga pesawat penyelamat mereka tiba dalam [rescueShuttleAfterRaidDelay_duration].</li>
     <li>rescueShuttleArrivedLetterLabel-&gt;Pesawat penyelamat tiba</li>
-    <li>rescueShuttleArrivedLetterText-&gt;Pesawat penyelamat telah tiba untuk mengambil [pawnLabelSingleOrPlural] yang jatuh saat mendarat. Pastikan orang-orang ini ada di pesawat ulang-alik sebelum berangkat di [leaveDelay_duration]:\n\n[civilians]</li>
+    <li>rescueShuttleArrivedLetterText-&gt;Pesawat penyelamat telah tiba untuk mengambil [pawnLabelSingleOrPlural] yang jatuh saat mendarat. Pastikan orang-orang ini ada di pesawat ulang-alik sebelum berangkat dalam [leaveDelay_duration]:\n\n[civilians]</li>
     <li>questCompletedSuccessLetterLabel-&gt;Quest selesai: [resolvedQuestName]</li>
     <li>questCompletedSuccessLetterText-&gt;[commanderLandingDesc], telah lolos. [asker_pronoun] berterima kasih atas bantuan yang diterima [asker_pronoun] di [map_definite].\n\n[successLetterEndingCommon]</li>
     <li>questCompletedCiviliansLostSuccessLetterLabel-&gt;Quest selesai: [resolvedQuestName]</li>

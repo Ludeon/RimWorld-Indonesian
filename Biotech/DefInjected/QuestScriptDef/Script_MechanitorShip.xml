@@ -6,7 +6,7 @@
     <li>assaultBeginLetterLabel-&gt;serangan mekanoid</li>
     <li>assaultBeginLetterText-&gt;Mekanoid liar bergerak menyerang koloni!</li>
     <li>mechlinkAvailableLetterLabel-&gt;mechlink milik [mechanitor_nameDef] tersedia</li>
-    <li>mechlinkAvailableLetterText-&gt;Kapal yang jatuh itu membawa jasad mekanitor kuno.\n\nEkstrak mechlink milik [mechanitor_possessive] dengan memilih seorang kolonis lalu mengeklik kanan jasad itu.</li>
+    <li>mechlinkAvailableLetterText-&gt;Kapal yang jatuh itu membawa jasad mekanitor kuno.\n\nEkstrak mechlink [mechanitor_possessive] dengan memilih seorang kolonis lalu mengeklik kanan jasad itu.</li>
   </MechanitorShip.questContentRules.rulesStrings>
   <MechanitorShip.questDescriptionRules.rulesStrings>
     <li>questDescription-&gt;Kamu telah mendekripsi transponder kuno yang menunjukkan lokasi kapal mekanoid di orbit. Kapal itu rusak parah, tetapi kamu dapat mengirim sinyal untuk membuatnya mendarat di dekat sini.\n\nKapal itu berisi jasad mekanitor yang telah lama meninggal. Mekanitor dapat membuat dan mengendalikan mekanoid untuk bekerja dan bertempur. Dengan mengekstrak mechlink mekanitor yang telah meninggal, kamu dapat menjadikan salah satu kolonis sebagai mekanitor.\n\nWaspada—kapal itu juga berisi mekanoid bermusuhan. Kelompok mekanoid terdiri atas:\n\n[mechList]</li>

@@ -1,7 +1,43 @@
 # Changelog
 
 Semua perubahan penting paket bahasa ini dicatat di sini.
-Versi mengikuti pola `v<versi game>.<revisi>` (rilis terakhir sebelum ini: v1.7.11).
+Versi mengikuti pola `v<versi game>.<revisi>` (rilis terakhir sebelum ini: v1.7.12).
+
+## v1.7.13 — 24 Desember 2026
+
+Rilis untuk RimWorld 1.6 dan 1.7. Basis: **v1.7.12**. Fokus rilis ini adalah
+perbaikan terjemahan quest.
+
+### Perbaikan terjemahan quest
+
+- Template `QuestScriptDef` (Core dan semua DLC) dinaturalkan agar pesan quest
+  terbaca wajar dalam Bahasa Indonesia: urutan kata benda–kata sifat
+  dibalik dari pola Inggris (mis. `[complex] [complexAdj]`, “seekor anjing
+  setia”, “pengungsi yang putus asa”, “permukiman terinfestasi yang hilang”
+  — “yang” hanya pada pola itu dan pola pengungsi); token tata bahasa Inggris
+  (`[athe]`, `[hasHave]`, `[isAre]`/`[areIs]`, `[wasWere]`, `[theirHisHer]`)
+  dihapus atau kalimatnya disusun ulang; “sebuah” untuk manusia/hewan diganti
+  “seorang”/“seekor”; `di [duration]` menjadi `dalam [duration]`; possessive
+  `[X_possessive]` yang salah posisi diperbaiki.
+- Kalke diperbaiki: “menelepon dari dekat” → “menghubungi kamu dari dekat
+  sini”, “keberadaan mekanoid yang berat” → “kehadiran mekanoid dalam jumlah
+  besar”, surat operasi → “Operasi tanpa izin yang merugikan…”. Nama diri
+  `platAdj` berkapitalisasi benar (Apollo, Ajax, Orion, dst.), nilai
+  `platform->relai` dibetulkan, dan sisa teks Inggris pada kondisional
+  grammar diterjemahkan.
+- Tag dan aset rilis v1.7.12 tidak berubah.
+
+### Validasi dan build
+
+- `python3 tools/validate.py --en-dir ~/rimworld-port/en-rev893`: 1.192 XML
+  diperiksa, 13.595 komentar EN dicek, 0 masalah.
+- `python3 tools/check_en.py ~/rimworld-port/en-rev893`: OK.
+- Laporan terjemahan in-game (TranslationReport) bersih: semua bagian 0,
+  selain 111 keyed yang memang identik sah dengan Inggris.
+- Build 6 DLC (`python3 tools/build_pack.py --zip`): 1.269 file, 1.193 XML,
+  11 duplikat Keyed dibuang. Zip
+  `RimWorld-Indonesian-Language-Pack.zip`: 2.041.316 byte,
+  SHA-256 `0014d9133b45893b8ee4b6d1eb7af5d8fcdecabf17691bc634a63928c8fad832`.
 
 ## v1.7.12 — 24 Desember 2026
 

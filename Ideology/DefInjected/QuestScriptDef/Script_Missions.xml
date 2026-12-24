@@ -55,7 +55,7 @@
     <li>missionAdj-&gt;secret</li>
   -->
   <AncientComplex_Mission.questNameRules.rulesStrings>
-    <li>questName-&gt;[missionAdj] [complex] [investigation]</li>
+    <li>questName-&gt;[investigation] [complex] [missionAdj]</li>
     <li>missionAdj-&gt;tersembunyi</li>
     <li>missionAdj-&gt;rahasia</li>
     <li>missionAdj-&gt;rahasia</li>

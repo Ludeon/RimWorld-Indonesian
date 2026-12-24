@@ -81,10 +81,10 @@
     <li>animalKindLabelCorrect(animalCount&gt;=2)-&gt;[animalKind_labelPlural]</li>
     <li>manhuntingBeastIndef(animalCount==1)-&gt;seekor (*Threat)[animalKind_label] pemburu(/Threat)</li>
     <li>manhuntingBeastIndef(animalCount&gt;=2)-&gt;sekawanan (*Threat)[animalCount] [animalKind_labelPlural] pemburu(/Threat)</li>
-    <li>endSection-&gt;[helpersParagraph][animalKindLabelCorrect] akan tiba di [map_definite] [manhuntersDelayTicks_duration] setelah kamu menerimanya.</li>
-    <li>questDescription(askerIsNull==true,animalCount==1)-&gt;Seorang pedagang menelepon. (*Threat)[animalKind_label](/Threat) liar sedang memburunya! Dia ingin bantuanmu untuk menjauhkan binatang itu darinya. [endSection]</li>
+    <li>endSection-&gt;[helpersParagraph][animalKindLabelCorrect] akan tiba di [map_definite] dalam [manhuntersDelayTicks_duration] setelah kamu menerimanya.</li>
+    <li>questDescription(askerIsNull==true,animalCount==1)-&gt;Seorang pedagang menghubungi kamu. (*Threat)[animalKind_label](/Threat) liar sedang memburunya! Dia ingin bantuanmu untuk menjauhkan binatang itu darinya. [endSection]</li>
     <li>manhunterArrivalLetterEnd(askerIsNull==true,animalCount==1)-&gt;[animalKind_label] sedang memburu pedagang terdekat.</li>
-    <li>questDescription(askerIsNull==true,animalCount&gt;=2)-&gt;Seorang pedagang menelepon. Sekelompok (*Threat)[animalCount] [animalKind_labelPlural](/Threat) liar sedang memburunya! Dia ingin bantuanmu untuk menjauhkan hewan-hewan itu darinya. [endSection]</li>
+    <li>questDescription(askerIsNull==true,animalCount&gt;=2)-&gt;Seorang pedagang menghubungi kamu. Sekelompok (*Threat)[animalCount] [animalKind_labelPlural](/Threat) liar sedang memburunya! Dia ingin bantuanmu untuk menjauhkan hewan-hewan itu darinya. [endSection]</li>
     <li>manhunterArrivalLetterEnd(askerIsNull==true,animalCount&gt;=2)-&gt;[animalKind_labelPlural] sedang memburu pedagang terdekat.</li>
     <li>questDescription(asker_factionLeader==True)-&gt;Karavan [asker_faction_name] diganggu oleh [manhuntingBeastIndef]. [asker_faction_leaderTitle] [asker_nameFull] menginginkan bantuanmu untuk menarik binatang buas menjauh dari karavan. [endSection]</li>
     <li>manhunterArrivalLetterEnd(asker_factionLeader==True,animalCount==1)-&gt;[animalKind_label] mengganggu karavan dari [asker_faction_name].</li>
@@ -137,7 +137,7 @@
     <li>askerEnemies(priority=-1)->his enemies</li>
   -->
   <ThreatReward_SiteThreat_ItemPod.questDescriptionRules.rulesStrings>
-    <li>questDescription(askerIsNull==true)-&gt;Seorang pedagang menelepon dari dekat sini. [threat] sedang memburunya! Dia meminta kamu untuk memberi sinyal kepada mereka dan menarik mereka ke arah [map_definite] sehingga dia dapat melarikan diri. \n\nJika kamu mengirim sinyal, [askerEnemies] akan mengaktifkan situs terdekat untuk melecehkan kamu. [site/allSitePartsDescriptions] Situs ini akan tetap ada sampai kamu menghancurkannya.</li>
+    <li>questDescription(askerIsNull==true)-&gt;Seorang pedagang menghubungi kamu dari dekat sini. [threat] sedang memburunya! Dia meminta kamu untuk memberi sinyal kepada mereka dan menarik mereka ke arah [map_definite] sehingga dia dapat melarikan diri. \n\nJika kamu mengirim sinyal, [askerEnemies] akan mengaktifkan situs terdekat untuk melecehkan kamu. [site/allSitePartsDescriptions] Situs ini akan tetap ada sampai kamu menghancurkannya.</li>
     <li>questDescription(asker_factionLeader==True)-&gt;[asker_nameFull], [asker_faction_leaderTitle] dari [asker_faction_name], meminta bantuanmu. [askerEnemies] telah mengganggu permukiman [asker_possessive]. [asker_pronoun] menginginkan bantuanmu menggunakan sinyal untuk menarik mereka menuju [map_definite] dan menjauh dari orang-orang [asker_possessive]. \n\nJika [asker_pronoun] melakukannya, [askerEnemies] akan mengaktifkan situs terdekat untuk melecehkan kamu. [site/allSitePartsDescriptions] Situs ini akan tetap ada sampai kamu menghancurkannya.</li>
     <li>questDescription(asker_royalInCurrentFaction==True)-&gt;[asker_nameFull], [asker_royalTitleInCurrentFaction] dari [asker_faction_name], sedang berjalan di dekat [map_definite]. [asker_pronoun] diikuti oleh [threat] dan menginginkan bantuanmu menggunakan sinyal untuk menarik mereka menuju [map_definite].\n\nJika kamu melakukannya, [askerEnemies] akan mengaktifkan situs terdekat untuk melecehkan kamu. [site/allSitePartsDescriptions] Situs ini akan tetap ada sampai kamu menghancurkannya.</li>
     <li>threat(priority=1,site/Outpost_exists==True)-&gt;[site/enemyFaction_pawnsPlural] dari [site/enemyFaction_name]</li>

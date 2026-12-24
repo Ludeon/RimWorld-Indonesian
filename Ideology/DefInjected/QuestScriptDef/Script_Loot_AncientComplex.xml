@@ -32,7 +32,7 @@
     <li>finalWord-&gt;booty</li>
   -->
   <OpportunitySite_AncientComplex.questNameRules.rulesStrings>
-    <li>questName(p=3)-&gt;[complexAdj] [complex] [finalWord]</li>
+    <li>questName(p=3)-&gt;[complex] [complexAdj] [finalWord]</li>
     <li>questName-&gt;[complex] [finalWord]</li>
     <li>complexAdj-&gt;rahasia</li>
     <li>complexAdj-&gt;misterius</li>

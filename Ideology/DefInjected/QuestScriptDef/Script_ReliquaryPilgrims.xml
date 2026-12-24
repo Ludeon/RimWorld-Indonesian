@@ -17,11 +17,12 @@
     <li>factionAdj(pilgrimFaction==false)-&gt;[faction_pawnSingular]</li>
   -->
   <ReliquaryPilgrims.questContentRules.rulesStrings>
-    <li>pilgrimsArrivedLetterLabel-&gt;[factionAdj] [pilgrimSingularOrPlural] tiba</li>
+    <li>pilgrimsArrivedLetterLabel(pilgrimFaction==true)-&gt;[pilgrimSingularOrPlural] tiba</li>
+    <li>pilgrimsArrivedLetterLabel(pilgrimFaction==false)-&gt;[pilgrimSingularOrPlural] [factionAdj] tiba</li>
     <li>pilgrimsArrivedLetterText-&gt;[questDescription]</li>
     <li>delayedRewardLetterText-&gt;[pawns0_nameDef] berterima kasih kepadamu telah membiarkan [pawns0_objective] [andFollowers] memuliakan [relic_name] pada [venerateDate]. Sebagai hadiah, [pawns0_nameDef] mengirimkan kepadamu hal berikut via pod drop (nilai total [rewardsMarketValue_money]):\n\n[rewards].</li>
-    <li>pilgrimsLeavingMessage-&gt;[pilgrimsLabelSingularOrPlural] [hasHave] selesai memuliakan [relic_name] dan [areIs] kini pergi.</li>
-    <li>pilgrimsLeftMessage-&gt;[pilgrimsLabelSingularOrPlural] [hasHave] meninggalkan peta.</li>
+    <li>pilgrimsLeavingMessage-&gt;[pilgrimsLabelSingularOrPlural] telah selesai memuliakan [relic_name] dan kini pergi.</li>
+    <li>pilgrimsLeftMessage-&gt;[pilgrimsLabelSingularOrPlural] telah meninggalkan peta.</li>
     <li>areIs(pilgrimCount==1)-&gt;adalah</li>
     <li>areIs(pilgrimCount&gt;=2)-&gt;adalah</li>
     <li>andFollowers(pilgrimCount==1)-&gt;</li>
@@ -62,11 +63,11 @@
     <li>visitSingularOrPlural(pilgrimCount&gt;=2)-&gt;visit</li>
   -->
   <ReliquaryPilgrims.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[pilgrimsLabelSingularOrPlural] [hasHave] tiba untuk memuliakan [relic_name].\n\nBila kamu memastikan [pronounSingularOrPlural] [isAre] aman dan dihormati selagi [pronounSingularOrPlural] [visitSingularOrPlural] relik kuno, [pronounSingularOrPlural] mungkin menawarimu hadiah.</li>
-    <li>questDescription(pilgrimCount==1,childCount==1,priority=1)-&gt;[pilgrimsLabelSingularOrPlural], seorang anak, [hasHave] tiba untuk memuliakan [relic_name].\n\nBila kamu memastikan [pronounSingularOrPlural] [isAre] aman dan dihormati selagi [pronounSingularOrPlural] [visitSingularOrPlural] relik kuno, [pronounSingularOrPlural] mungkin menawarimu hadiah.</li>
-    <li>questDescription(pilgrimCount&gt;=2,childCount==1,priority=1)-&gt;Sekelompok [pilgrimsLabelSingularOrPlural] termasuk seorang anak telah tiba untuk memuliakan [relic_name].\n\nBila kamu memastikan [pronounSingularOrPlural] [isAre] aman dan dihormati selagi [pronounSingularOrPlural] [visitSingularOrPlural] relik kuno, [pronounSingularOrPlural] mungkin menawarimu hadiah.</li>
-    <li>questDescription(pilgrimCount&gt;=2,childCount&gt;=2,allChildren==false,priority=1)-&gt;Sekelompok [pilgrimsLabelSingularOrPlural] termasuk beberapa anak telah tiba untuk memuliakan [relic_name].\n\nBila kamu memastikan [pronounSingularOrPlural] [isAre] aman dan dihormati selagi [pronounSingularOrPlural] [visitSingularOrPlural] relik kuno, [pronounSingularOrPlural] mungkin menawarimu hadiah.</li>
-    <li>questDescription(pilgrimCount&gt;=2,allChildren==true,priority=1)-&gt;Sekelompok [pilgrimsLabelSingularOrPlural] anak telah tiba untuk memuliakan [relic_name].\n\nBila kamu memastikan [pronounSingularOrPlural] [isAre] aman dan dihormati selagi [pronounSingularOrPlural] [visitSingularOrPlural] relik kuno, [pronounSingularOrPlural] mungkin menawarimu hadiah.</li>
+    <li>questDescription-&gt;[pilgrimsLabelSingularOrPlural] telah tiba untuk memuliakan [relic_name].\n\nBila kamu memastikan [pronounSingularOrPlural] aman dan dihormati selagi [pronounSingularOrPlural] [visitSingularOrPlural] relik kuno, [pronounSingularOrPlural] mungkin menawarimu hadiah.</li>
+    <li>questDescription(pilgrimCount==1,childCount==1,priority=1)-&gt;[pilgrimsLabelSingularOrPlural], seorang anak, telah tiba untuk memuliakan [relic_name].\n\nBila kamu memastikan [pronounSingularOrPlural] aman dan dihormati selagi [pronounSingularOrPlural] [visitSingularOrPlural] relik kuno, [pronounSingularOrPlural] mungkin menawarimu hadiah.</li>
+    <li>questDescription(pilgrimCount&gt;=2,childCount==1,priority=1)-&gt;Sekelompok [pilgrimsLabelSingularOrPlural] termasuk seorang anak telah tiba untuk memuliakan [relic_name].\n\nBila kamu memastikan [pronounSingularOrPlural] aman dan dihormati selagi [pronounSingularOrPlural] [visitSingularOrPlural] relik kuno, [pronounSingularOrPlural] mungkin menawarimu hadiah.</li>
+    <li>questDescription(pilgrimCount&gt;=2,childCount&gt;=2,allChildren==false,priority=1)-&gt;Sekelompok [pilgrimsLabelSingularOrPlural] termasuk beberapa anak telah tiba untuk memuliakan [relic_name].\n\nBila kamu memastikan [pronounSingularOrPlural] aman dan dihormati selagi [pronounSingularOrPlural] [visitSingularOrPlural] relik kuno, [pronounSingularOrPlural] mungkin menawarimu hadiah.</li>
+    <li>questDescription(pilgrimCount&gt;=2,allChildren==true,priority=1)-&gt;Sekelompok [pilgrimsLabelSingularOrPlural] anak telah tiba untuk memuliakan [relic_name].\n\nBila kamu memastikan [pronounSingularOrPlural] aman dan dihormati selagi [pronounSingularOrPlural] [visitSingularOrPlural] relik kuno, [pronounSingularOrPlural] mungkin menawarimu hadiah.</li>
     <li>isAre(pilgrimCount==1)-&gt;adalah</li>
     <li>isAre(pilgrimCount&gt;=2)-&gt;adalah</li>
     <li>pronounSingularOrPlural(pilgrimCount==1)-&gt;[pawns0_pronoun]</li>
@@ -95,9 +96,8 @@
     <li>visit-&gt;veneration</li>
   -->
   <ReliquaryPilgrims.questNameRules.rulesStrings>
-    <li>questName(pilgrimCount==1)-&gt;[visitAdj] [visit] oleh [pilgrimsLabelSingularOrPlural]</li>
-    <li>questName(pilgrimCount&gt;=2)-&gt;[visitAdj] [visit] oleh [pilgrimsLabelSingularOrPlural]</li>
-    <li>visitAdj(p=6)-&gt;</li>
+    <li>questName(pilgrimCount==1)-&gt;[visit] [visitAdj] oleh [pilgrimsLabelSingularOrPlural]</li>
+    <li>questName(pilgrimCount&gt;=2)-&gt;[visit] [visitAdj] oleh [pilgrimsLabelSingularOrPlural]</li>
     <li>visitAdj-&gt;suci</li>
     <li>visitAdj-&gt;suci</li>
     <li>visitAdj-&gt;spiritual</li>

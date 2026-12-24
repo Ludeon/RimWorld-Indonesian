@@ -6,13 +6,13 @@
     <li>lodgersLabelSingularOrPlural(lodgerCount==1)-&gt;[lodgersLabel]</li>
     <li>lodgersLabelSingularOrPlural(lodgerCount&gt;=2)-&gt;[lodgersLabelPlural]</li>
     <li>lodgersArriveLetterLabel-&gt;[lodgersLabelSingularOrPlural] tiba</li>
-    <li>lodgersArriveLetterText-&gt;[lodgersSingularOrPluralDef] [hasHave] tiba. [lodgersPronoun] akan tinggal bersama kamu selama [questDurationTicks_duration] sehingga [lodgersPronoun] dapat beristirahat dan berkumpul kembali.</li>
+    <li>lodgersArriveLetterText-&gt;[lodgersSingularOrPluralDef] tiba. [lodgersPronoun] akan tinggal bersama kamu selama [questDurationTicks_duration] sehingga [lodgersPronoun] dapat beristirahat dan berkumpul kembali.</li>
     <li>hasHave(lodgerCount==1)-&gt;memiliki</li>
     <li>hasHave(lodgerCount&gt;=2)-&gt;memiliki</li>
-    <li>appalledButNoAction-&gt;{PAWNSALIVECOUNT_multiple ? others seem : last [lodgersLabel] is} terkejut dengan hal ini, tetapi {PAWNSALIVECOUNT_multiple ? are: is} tidak mengambil tindakan terhadap kamu.</li>
-    <li>othersWillNotAccept-&gt;{PAWNSALIVECOUNT_multiple ? others are : last [lodgersLabel] is} tidak mau menerima ini</li>
-    <li>turnedViolent-&gt;[othersWillNotAccept], dan {PAWNSALIVECOUNT_multiple ? have : has } berbalik melawan kamu dengan kasar.</li>
-    <li>decidedToLeave-&gt;[othersWillNotAccept], dan {PAWNSALIVECOUNT_multiple ? have : has } memutuskan untuk keluar.</li>
+    <li>appalledButNoAction-&gt;{PAWNSALIVECOUNT_multiple ? para pengungsi lain tampak : pengungsi terakhir tampak} terkejut dengan hal ini, tetapi tidak mengambil tindakan terhadap kamu.</li>
+    <li>othersWillNotAccept-&gt;{PAWNSALIVECOUNT_multiple ? para pengungsi lain : pengungsi terakhir} tidak mau menerima ini</li>
+    <li>turnedViolent-&gt;[othersWillNotAccept], dan berbalik melawan kamu dengan kasar.</li>
+    <li>decidedToLeave-&gt;[othersWillNotAccept], dan memutuskan untuk keluar.</li>
     <li>whoAskedToStay-&gt;yang meminta untuk tinggal bersamamu</li>
     <li>oneOfThe-&gt;salah satu [faction_pawnsPlural] yang putus asa meminta untuk tinggal bersamamu</li>
     <li>questOver-&gt;Misi '[resolvedQuestName]' telah berakhir.</li>
@@ -54,7 +54,7 @@
     <li>lodgerPsychicRitualTargetLeaveMapLetterLabel-&gt;[lodgersLabel] dilanggar: Keberangkatan</li>
     <li>lodgerPsychicRitualTargetLeaveMapLetterText-&gt;[letterIntroPsychicRitualTarget]\n\n[decidedToLeave]</li>
     <li>mutinyLetterLabel-&gt;Pengkhianatan</li>
-    <li>mutinyLetterText-&gt;[lodgersSingularOrPluralDef] [whoAskedToStay] [areIs] berbalik melawanmu!\n\nSepertinya [lodgersPronoun] sudah merencanakan pengkhianatan ini sejak lama.</li>
+    <li>mutinyLetterText-&gt;[lodgersSingularOrPluralDef] [whoAskedToStay] berbalik melawanmu!\n\nSepertinya [lodgersPronoun] sudah merencanakan pengkhianatan ini sejak lama.</li>
     <li>areIs(lodgerCount==1)-&gt;adalah</li>
     <li>areIs(lodgerCount&gt;=2)-&gt;adalah</li>
     <li>lodgersLeavingLetterLabel-&gt;[lodgersLabelSingularOrPlural] berangkat</li>
@@ -77,7 +77,7 @@
     <li>lodgersPossessive(lodgerCount&gt;=2)-&gt;milik mereka</li>
     <li>lodgersSingularOrPluralDef(lodgerCount==1)-&gt;[asker_nameDef]</li>
     <li>lodgersSingularOrPluralDef(lodgerCount&gt;=2)-&gt;[lodgersLabelPlural]</li>
-    <li>questDescription-&gt;[approachInfo] [claimInfo] [asker_nameDef] mohon izin untuk menginap di [map_definite] untuk [questDurationTicks_duration] agar [lodgersPronoun] dapat beristirahat dan berkumpul kembali. \n\nSebagai imbalannya, [lodgersPronoun] [offer] bekerja dan berjuang dengan bebas selama itu waktu.\n\n[joinInfo] [lodgersPronoun] mungkin juga akan membalas kamu nanti karena membantu [lodgersObjective] - tetapi tidak ada cara untuk mengetahui niat sebenarnya [lodgersPossessive].\n\n[travelerInfo] bukan bagian dari faksi mana pun. Jika mau, kamu dapat memilih untuk membunuh, menangkap, menjual, atau memanen [lodgersObjective], tanpa konsekuensi diplomatik.</li>
+    <li>questDescription-&gt;[approachInfo] [claimInfo] [asker_nameDef] mohon izin untuk menginap di [map_definite] untuk [questDurationTicks_duration] agar [lodgersPronoun] dapat beristirahat dan berkumpul kembali. \n\nSebagai imbalannya, [lodgersPronoun] [offer] bekerja dan berjuang dengan bebas selama waktu itu.\n\n[joinInfo] [lodgersPronoun] mungkin juga akan membalas kamu nanti karena membantu [lodgersObjective] - tetapi tidak ada cara untuk mengetahui niat sebenarnya [lodgersPossessive].\n\n[travelerInfo] bukan bagian dari faksi mana pun. Jika mau, kamu dapat memilih untuk membunuh, menangkap, menjual, atau memanen [lodgersObjective], tanpa konsekuensi diplomatik.</li>
     <li>approachInfo(lodgerCount==1)-&gt;[faction_pawnSingular] yang putus asa bernama [asker_nameDef] mendekat.</li>
     <li>approachInfo(lodgerCount==2)-&gt;[asker_nameDef] dan [faction_pawnSingular] lainnya yang putus asa mendekat.</li>
     <li>approachInfo(lodgerCount==2,childCount==1,priority=1)-&gt;[asker_nameDef] mendekat dengan seorang anak di belakangnya.</li>
@@ -102,10 +102,10 @@
     <li>travelerInfo(lodgerCount&gt;=2)-&gt;[faction_pawnsPlural] ini adalah</li>
   </Hospitality_Refugee.questDescriptionRules.rulesStrings>
   <Hospitality_Refugee.questNameRules.rulesStrings>
-    <li>questName(lodgerCount==1)-&gt;[asker_nameDef] dan [lodgerAdj]</li>
-    <li>questName(lodgerCount==1)-&gt;[athe] [lodgerAdj] [lodgerSingle]</li>
-    <li>questName(p=2,lodgerCount&gt;=2)-&gt;[lodgerAdj] [lodgerPlural]</li>
-    <li>questName(lodgerCount&gt;=2)-&gt;[asker_nameDef] [lodgerAdj] [lodgerPlural]</li>
+    <li>questName(lodgerCount==1)-&gt;[asker_nameDef], [lodgerSingle] yang [lodgerAdj]</li>
+    <li>questName(lodgerCount==1)-&gt;[lodgerSingle] yang [lodgerAdj]</li>
+    <li>questName(p=2,lodgerCount&gt;=2)-&gt;[lodgerPlural] [lodgerAdj]</li>
+    <li>questName(lodgerCount&gt;=2)-&gt;[lodgerPlural] [lodgerAdj] bersama [asker_nameDef]</li>
     <li>questName(lodgerCount&gt;=2)-&gt;[lodgerPlural] [asker_nameDef]</li>
     <li>athe-&gt;A</li>
     <li>athe-&gt;itu</li>
@@ -154,7 +154,8 @@
     <li>lodgersLabelPlural-&gt;pengungsi</li>
   </RefugeeBetrayal.questDescriptionAndNameRules.rulesStrings>
   <RefugeeBetrayal.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[factionOpponent_nameDef], [factionOpponent_faction_pawnSingular] dari [factionOpponent_faction_name], telah mengetahui bahwa [asker_nameDef] [otherLodgers] [areIs] dihosting di [map_definite]. [factionOpponent_pronoun] adalah musuh [asker_nameDef] dan ingin melihat [asker_objective] mati. \n\n[factionOpponent_pronoun] akan mengirimi kamu hadiah berikut jika kamu membunuh semua anggota [faction_name] (nilai total [betrayalRewardMarketValue_money]):\n\n[betrayalRewards]</li>
+    <li>questDescription(lodgerCount==1)-&gt;[factionOpponent_nameDef], [factionOpponent_faction_pawnSingular] dari [factionOpponent_faction_name], telah mengetahui bahwa [asker_nameDef] menginap di [map_definite]. [factionOpponent_pronoun] adalah musuh [asker_nameDef] dan ingin melihat [asker_objective] mati. \n\n[factionOpponent_pronoun] akan mengirimi kamu hadiah berikut jika kamu membunuh semua anggota [faction_name] (nilai total [betrayalRewardMarketValue_money]):\n\n[betrayalRewards]</li>
+    <li>questDescription(lodgerCount&gt;=2)-&gt;[factionOpponent_nameDef], [factionOpponent_faction_pawnSingular] dari [factionOpponent_faction_name], telah mengetahui bahwa [asker_nameDef] [otherLodgers] menginap di [map_definite]. [factionOpponent_pronoun] adalah musuh [asker_nameDef] dan ingin melihat [asker_objective] mati. \n\n[factionOpponent_pronoun] akan mengirimi kamu hadiah berikut jika kamu membunuh semua anggota [faction_name] (nilai total [betrayalRewardMarketValue_money]):\n\n[betrayalRewards]</li>
     <li>lodgersLabelSingularOrPlural(lodgerCount==1)-&gt;[lodgersLabel]</li>
     <li>lodgersLabelSingularOrPlural(lodgerCount&gt;=2)-&gt;[lodgersLabelPlural]</li>
     <li>otherLodgers(lodgerCount==1)-&gt;</li>
@@ -170,7 +171,7 @@
   </RefugeeBetrayal.questNameRules.rulesStrings>
   <RefugeeDelayedReward.questContentRules.rulesStrings>
     <li>rewardLetterLabel-&gt;Hadiah keramahtamahan</li>
-    <li>rewardLetterText-&gt;[rewardGiver_nameDef] telah menghubungi kamu. [rewardDelayTicks_duration] yang lalu, kamu membantu [rewardGiver_objective] dalam keadaan putus asa. \n\nSejak itu, [rewardGiver_pronoun] telah bangkit kembali [rewardGiver_possessive], dan sekarang [rewardGiver_pronoun] ingin memberi penghargaan yang pantas atas bantuanmu. [rewardGiver_pronoun] mengirimi kamu yang berikut ini melalui drop pod:\n\n[listOfRewards]</li>
+    <li>rewardLetterText-&gt;[rewardGiver_nameDef] telah menghubungi kamu. [rewardDelayTicks_duration] yang lalu, kamu membantu [rewardGiver_objective] dalam keadaan putus asa. \n\nSejak itu, [rewardGiver_pronoun] telah bangkit kembali, dan sekarang [rewardGiver_pronoun] ingin memberi penghargaan yang pantas atas bantuanmu. [rewardGiver_pronoun] mengirimi kamu yang berikut ini melalui drop pod:\n\n[listOfRewards]</li>
   </RefugeeDelayedReward.questContentRules.rulesStrings>
   <RefugeeDelayedReward.questDescriptionRules.rulesStrings>
     <li>questDescription-&gt;hadiah tertunda untuk misi pengungsi</li>

@@ -24,7 +24,7 @@
   <ThreatReward_GameCondition_Joiner.questDescriptionRules.rulesStrings>
     <li>questDescription-&gt;[introduction] bernama [joiner_nameFull] meminta bantuan! [joiner_pronoun] bersembunyi dari [hidingFrom]. [joiner_pronoun] ingin melarikan diri dan bergabung dengan kamu di [map_definite].[joiner_relationInfo]\n\n[condDesc]\n\nDesperate untuk tetap bersembunyi, [joiner_nameDef] mengaku tidak bisa memberi tahu kamu lebih banyak tentang [joiner_objective]diri.</li>
     <li>hidingFrom(gameCondition==ToxicFallout)-&gt;sekelompok serigala yang kelaparan</li>
-    <li>condDesc(gameCondition==ToxicFallout)-&gt;Namun, [joiner_nameDef] hanya dapat membunuh serigala dengan membakar tempat pembuangan sampah kimia beracun dalam jumlah besar di dekatnya. [gameConditionDuration_duration] dampak beracun akan menyusul.</li>
+    <li>condDesc(gameCondition==ToxicFallout)-&gt;Namun, [joiner_nameDef] hanya dapat membunuh serigala dengan membakar tempat pembuangan sampah kimia beracun dalam jumlah besar di dekatnya. Dampak beracun akan menyusul selama [gameConditionDuration_duration].</li>
     <li>hidingFrom(gameCondition==VolcanicWinter)-&gt;sekelompok kanibal</li>
     <li>condDesc(gameCondition==VolcanicWinter)-&gt;Namun, [joiner_nameDef] hanya dapat membunuh geng tersebut dengan membakar tumpukan sampah besar yang ditinggalkan di dekatnya. Jika [joiner_pronoun] bergabung dengan kamu, dampak asap akan menghalangi sinar matahari untuk [gameConditionDuration_duration].</li>
     <li>hidingFrom(gameCondition==EMIField)-&gt;sekelompok mekanoid</li>
@@ -58,7 +58,7 @@
     <li>introduction->A [joiner_age]-year-old [joiner_title]</li>
   -->
   <ThreatReward_Infestation_Joiner.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[introduction] bernama [joiner_nameDef] menelepon dari dekat. [joiner_pronoun] mengatakan [joiner_pronoun] meracuni koloni serangga bawah tanah, tetapi sekarang [joiner_pronoun] direndam dalam feromon serangga dan serangga tersebut memburu [joiner_objective]!\n\n[joiner_pronoun] memohon keselamatan dan menawarkan untuk bergabung dengan kamu di [map_definite].[joiner_relationInfo]\n\nJika kamu menerima, (*Threat)infestasi sarang [hivesCount](/Threat) akan dimulai di [infestationDelayTicks_duration].\n\n[joiner_nameDef] terlalu panik untuk menawarkan informasi lebih lanjut.</li>
+    <li>questDescription-&gt;[introduction] bernama [joiner_nameDef] menghubungi kamu dari dekat sini. [joiner_pronoun] mengatakan [joiner_pronoun] meracuni koloni serangga bawah tanah, tetapi sekarang [joiner_pronoun] direndam dalam feromon serangga dan serangga tersebut memburu [joiner_objective]!\n\n[joiner_pronoun] memohon keselamatan dan menawarkan untuk bergabung dengan kamu di [map_definite].[joiner_relationInfo]\n\nJika kamu menerima, (*Threat)infestasi sarang [hivesCount](/Threat) akan dimulai dalam [infestationDelayTicks_duration].\n\n[joiner_nameDef] terlalu panik untuk menawarkan informasi lebih lanjut.</li>
     <li>introduction(childCount==1,priority=1)-&gt;Seorang anak berusia [joiner_age] tahun</li>
     <li>introduction-&gt;[joiner_age] berusia setahun [joiner_title]</li>
   </ThreatReward_Infestation_Joiner.questDescriptionRules.rulesStrings>
@@ -89,9 +89,9 @@
     <li>introduction->A [joiner_age]-year-old [joiner_title]</li>
   -->
   <ThreatReward_Manhunters_Joiner.questDescriptionRules.rulesStrings>
-    <li>questDescription(animalCount==1)-&gt;[introduction] bernama [joiner_nameDef] menelepon dari dekat. [joiner_pronoun] mengatakan (*Threat)[animalKind_label] pemburu(/Threat) sedang memburu [joiner_objective]!\n\n[joiner_pronoun] memohon keselamatan dan menawarkan untuk bergabung dengan kamu di [map_definite].[joiner_relationInfo]\n\nJika kamu menerima [joiner_nameDef], perburuan [animalKind_label] akan menyusul di [manhuntersDelayTicks_duration].\n\n[joiner_nameDef] terlalu panik untuk ditawarkan informasi lebih lanjut.</li>
+    <li>questDescription(animalCount==1)-&gt;[introduction] bernama [joiner_nameDef] menghubungi kamu dari dekat sini. [joiner_pronoun] mengatakan (*Threat)[animalKind_label] pemburu(/Threat) sedang memburu [joiner_objective]!\n\n[joiner_pronoun] memohon keselamatan dan menawarkan untuk bergabung dengan kamu di [map_definite].[joiner_relationInfo]\n\nJika kamu menerima [joiner_nameDef], perburuan [animalKind_label] akan menyusul dalam [manhuntersDelayTicks_duration].\n\n[joiner_nameDef] terlalu panik untuk ditawarkan informasi lebih lanjut.</li>
     <li>manhunterArrivalLetterEnd(animalCount==1)-&gt;[animalKind_label] mengejar [joiner_nameDef].</li>
-    <li>questDescription(animalCount&gt;=2)-&gt;[introduction] bernama [joiner_nameDef] menelepon dari dekat. [joiner_pronoun] mengatakan (*Threat)sekawanan [animalCount] [animalKind_labelPlural] pemburu(/Threat) sedang memburu [joiner_objective]!\n\n[joiner_pronoun] memohon keselamatan dan menawarkan untuk bergabung dengan kamu di [map_definite].[joiner_relationInfo]\n\nJika kamu menerima [joiner_nameDef], perburuan [animalKind_labelPlural] akan menyusul di [manhuntersDelayTicks_duration].\n\n[joiner_nameDef] terlalu panik untuk menawarkan informasi lebih lanjut.</li>
+    <li>questDescription(animalCount&gt;=2)-&gt;[introduction] bernama [joiner_nameDef] menghubungi kamu dari dekat sini. [joiner_pronoun] mengatakan (*Threat)sekawanan [animalCount] [animalKind_labelPlural] pemburu(/Threat) sedang memburu [joiner_objective]!\n\n[joiner_pronoun] memohon keselamatan dan menawarkan untuk bergabung dengan kamu di [map_definite].[joiner_relationInfo]\n\nJika kamu menerima [joiner_nameDef], perburuan [animalKind_labelPlural] akan menyusul dalam [manhuntersDelayTicks_duration].\n\n[joiner_nameDef] terlalu panik untuk menawarkan informasi lebih lanjut.</li>
     <li>manhunterArrivalLetterEnd(animalCount&gt;=2)-&gt;[animalKind_labelPlural] mengejar [joiner_nameDef].</li>
     <li>introduction(childCount==1,priority=1)-&gt;Seorang anak berusia [joiner_age] tahun</li>
     <li>introduction-&gt;[joiner_age] berusia setahun [joiner_title]</li>
@@ -121,7 +121,7 @@
     <li>introduction->A [joiner_age]-year-old [joiner_title]</li>
   -->
   <ThreatReward_MysteryThreat_Joiner.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[introduction] bernama [joiner_nameDef] menelepon dari dekat. [joiner_pronoun] memohon untuk bergabung dengan kamu di [map_definite].[joiner_relationInfo]\n\nAda semacam ancaman setelah [joiner_nameDef], namun [joiner_pronoun] tidak mau mengatakan apa itu atau kapan ancaman itu akan menyusul. [joiner_pronoun] juga enggan memberi tahu kamu lebih banyak tentang [joiner_objective]self.</li>
+    <li>questDescription-&gt;[introduction] bernama [joiner_nameDef] menghubungi kamu dari dekat sini. [joiner_pronoun] memohon untuk bergabung dengan kamu di [map_definite].[joiner_relationInfo]\n\nAda semacam ancaman setelah [joiner_nameDef], namun [joiner_pronoun] tidak mau mengatakan apa itu atau kapan ancaman itu akan menyusul. [joiner_pronoun] juga enggan memberi tahu kamu lebih banyak tentang dirinya sendiri.</li>
     <li>introduction(childCount==1,priority=1)-&gt;Seorang anak berusia [joiner_age] tahun</li>
     <li>introduction-&gt;[joiner_age] berusia setahun [joiner_title]</li>
   </ThreatReward_MysteryThreat_Joiner.questDescriptionRules.rulesStrings>
@@ -161,7 +161,7 @@
     <li>introduction->A [joiner_age]-year-old [joiner_title]</li>
   -->
   <ThreatReward_RaidMultiFaction_Joiner.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[introduction] bernama [joiner_nameDef] menelepon dari dekat. [joiner_pronoun] mengakui [joiner_pronoun] mencemarkan ritual perdamaian antara [raid1/enemyFaction_name] dan [raid2/enemyFaction_name]. Sekarang mereka berdua mengejar [joiner_objective]!\n\n[joiner_pronoun] memohon keselamatan dan menawarkan untuk bergabung dengan kamu di [map_definite].[joiner_relationInfo]\n\nJika kamu menerima [joiner_nameDef], keduanya [raid1/enemyFaction_name] dan [raid2/enemyFaction_name] akan menyerang kamu di [raidDelayTicks_duration].\n\n[joiner_nameDef] terlalu panik untuk memberikan informasi lebih lanjut.</li>
+    <li>questDescription-&gt;[introduction] bernama [joiner_nameDef] menghubungi kamu dari dekat sini. [joiner_pronoun] mengakui [joiner_pronoun] mencemarkan ritual perdamaian antara [raid1/enemyFaction_name] dan [raid2/enemyFaction_name]. Sekarang mereka berdua mengejar [joiner_objective]!\n\n[joiner_pronoun] memohon keselamatan dan menawarkan untuk bergabung dengan kamu di [map_definite].[joiner_relationInfo]\n\nJika kamu menerima [joiner_nameDef], keduanya [raid1/enemyFaction_name] dan [raid2/enemyFaction_name] akan menyerang kamu dalam [raidDelayTicks_duration].\n\n[joiner_nameDef] terlalu panik untuk memberikan informasi lebih lanjut.</li>
     <li>introduction(childCount==1,priority=1)-&gt;Seorang anak berusia [joiner_age] tahun</li>
     <li>introduction-&gt;[joiner_age] berusia setahun [joiner_title]</li>
   </ThreatReward_RaidMultiFaction_Joiner.questDescriptionRules.rulesStrings>
@@ -195,7 +195,7 @@
     <li>joinersEnemies->[joiner_possessive] enemies</li>
   -->
   <ThreatReward_SiteThreat_Joiner.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[introduction] bernama [joiner_nameFull] menelepon dari dekat. [joiner_pronoun] bersembunyi dari [threat]. [joiner_pronoun] ingin melarikan diri dari tempat persembunyian [joiner_possessive] dan bergabung dengan kamu di [map_definite].[joiner_relationInfo]\n\nJika kamu menerima [joiner_objective], [joinersEnemies] akan menyiapkan situs terdekat untuk melecehkan kamu. [site/allSitePartsDescriptions]\n\nAncaman akan tetap ada sampai kamu menghancurkannya.</li>
+    <li>questDescription-&gt;[introduction] bernama [joiner_nameFull] menghubungi kamu dari dekat sini. [joiner_pronoun] bersembunyi dari [threat]. [joiner_pronoun] ingin melarikan diri dari tempat persembunyian [joiner_possessive] dan bergabung dengan kamu di [map_definite].[joiner_relationInfo]\n\nJika kamu menerima [joiner_objective], [joinersEnemies] akan menyiapkan situs terdekat untuk melecehkan kamu. [site/allSitePartsDescriptions]\n\nAncaman akan tetap ada sampai kamu menghancurkannya.</li>
     <li>introduction(childCount==1,priority=1)-&gt;Seorang anak berusia [joiner_age] tahun</li>
     <li>introduction-&gt;[joiner_age] berusia setahun [joiner_title]</li>
     <li>threat(priority=1,site/Outpost_exists==True)-&gt;[site/enemyFaction_pawnsPlural] dari [site/enemyFaction_name]</li>

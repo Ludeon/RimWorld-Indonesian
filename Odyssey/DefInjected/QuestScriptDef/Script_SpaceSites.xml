@@ -62,10 +62,10 @@
     <li>PlaceOutlander->[SylE][SylE][place_end]</li>
   -->
   <OpportunitySite_AbandonedPlatform.questNameRules.rulesStrings>
-    <li>questName(p=3)-&gt;[ancientPlatAdj] [platform]</li>
+    <li>questName(p=3)-&gt;[platform] [ancientPlatAdj]</li>
     <li>questName-&gt;[PlaceOutlander] [platform]</li>
     <li>questName-&gt;[platform] [greekLetter]</li>
-    <li>questName-&gt;[platAdj] [platform] [RomanNumeral]</li>
+    <li>questName-&gt;[platform] [platAdj] [RomanNumeral]</li>
     <li>ancientPlatAdj-&gt;ditinggalkan</li>
     <li>ancientPlatAdj-&gt;kuno</li>
     <li>ancientPlatAdj-&gt;[platAdj]</li>
@@ -82,25 +82,25 @@
     <li>platAdj-&gt;cahaya</li>
     <li>platAdj-&gt;ion</li>
     <li>platAdj-&gt;astralis</li>
-    <li>platAdj-&gt;apollo</li>
-    <li>platAdj-&gt;are</li>
+    <li>platAdj-&gt;Apollo</li>
+    <li>platAdj-&gt;Ares</li>
     <li>platAdj-&gt;neraka</li>
-    <li>platAdj-&gt;ajax</li>
-    <li>platAdj-&gt;eos</li>
-    <li>platAdj-&gt;eros</li>
-    <li>platAdj-&gt;krono</li>
-    <li>platAdj-&gt;zephyrus</li>
-    <li>platAdj-&gt;argumen</li>
-    <li>platAdj-&gt;orion</li>
+    <li>platAdj-&gt;Ajax</li>
+    <li>platAdj-&gt;Eos</li>
+    <li>platAdj-&gt;Eros</li>
+    <li>platAdj-&gt;Kronos</li>
+    <li>platAdj-&gt;Zephyrus</li>
+    <li>platAdj-&gt;Argos</li>
+    <li>platAdj-&gt;Orion</li>
     <li>platAdj-&gt;Hermes</li>
-    <li>platAdj-&gt;atlas</li>
-    <li>platAdj-&gt;helios</li>
-    <li>platAdj-&gt;hephaestus</li>
-    <li>platAdj-&gt;talos</li>
+    <li>platAdj-&gt;Atlas</li>
+    <li>platAdj-&gt;Helios</li>
+    <li>platAdj-&gt;Hephaestus</li>
+    <li>platAdj-&gt;Talos</li>
     <li>platAdj-&gt;pelopor</li>
     <li>platAdj-&gt;perlindungan</li>
     <li>platAdj-&gt;tenang</li>
-    <li>platAdj-&gt;skyforge</li>
+    <li>platAdj-&gt;Skyforge</li>
     <li>platAdj-&gt;titan</li>
     <li>platform(p=2)-&gt;stasiun</li>
     <li>platform-&gt;platform</li>
@@ -155,8 +155,8 @@
     <li>mechanoid->cyclops</li>
   -->
   <OpportunitySite_MechanoidPlatform.questNameRules.rulesStrings>
-    <li>questName-&gt;[platAdj] [platform] [designation]</li>
-    <li>questName-&gt;[platAdj] [platform]</li>
+    <li>questName-&gt;[platform] [platAdj] [designation]</li>
+    <li>questName-&gt;[platform] [platAdj]</li>
     <li>platAdj(p=3)-&gt;mekanoid</li>
     <li>platAdj(p=3)-&gt;[mechanoid]</li>
     <li>platAdj-&gt;asal</li>
@@ -259,10 +259,10 @@
     <li>PlaceOutlander->[SylE][SylE][place_end]</li>
   -->
   <OpportunitySite_OrbitalWreck.questNameRules.rulesStrings>
-    <li>questName(p=2)-&gt;reruntuhan [platAdj] [platform]</li>
-    <li>questName-&gt;[platAdj] [wreckage]</li>
+    <li>questName(p=2)-&gt;reruntuhan [platform] [platAdj]</li>
+    <li>questName-&gt;[wreckage] [platAdj]</li>
     <li>questName-&gt;[PlaceOutlander] [wreckage]</li>
-    <li>questName-&gt;[ruined] [platAdj] [platform]</li>
+    <li>questName-&gt;[platform] [platAdj] [ruined]</li>
     <li>platAdj-&gt;cahaya bintang</li>
     <li>platAdj-&gt;nebula</li>
     <li>platAdj-&gt;horison</li>
@@ -276,25 +276,25 @@
     <li>platAdj-&gt;cahaya</li>
     <li>platAdj-&gt;ion</li>
     <li>platAdj-&gt;astralis</li>
-    <li>platAdj-&gt;apollo</li>
-    <li>platAdj-&gt;are</li>
+    <li>platAdj-&gt;Apollo</li>
+    <li>platAdj-&gt;Ares</li>
     <li>platAdj-&gt;neraka</li>
-    <li>platAdj-&gt;ajax</li>
-    <li>platAdj-&gt;eos</li>
-    <li>platAdj-&gt;eros</li>
-    <li>platAdj-&gt;krono</li>
-    <li>platAdj-&gt;zephyrus</li>
-    <li>platAdj-&gt;argumen</li>
-    <li>platAdj-&gt;orion</li>
+    <li>platAdj-&gt;Ajax</li>
+    <li>platAdj-&gt;Eos</li>
+    <li>platAdj-&gt;Eros</li>
+    <li>platAdj-&gt;Kronos</li>
+    <li>platAdj-&gt;Zephyrus</li>
+    <li>platAdj-&gt;Argos</li>
+    <li>platAdj-&gt;Orion</li>
     <li>platAdj-&gt;Hermes</li>
-    <li>platAdj-&gt;atlas</li>
-    <li>platAdj-&gt;helios</li>
-    <li>platAdj-&gt;hephaestus</li>
-    <li>platAdj-&gt;talos</li>
+    <li>platAdj-&gt;Atlas</li>
+    <li>platAdj-&gt;Helios</li>
+    <li>platAdj-&gt;Hephaestus</li>
+    <li>platAdj-&gt;Talos</li>
     <li>platAdj-&gt;pelopor</li>
     <li>platAdj-&gt;perlindungan</li>
     <li>platAdj-&gt;tenang</li>
-    <li>platAdj-&gt;skyforge</li>
+    <li>platAdj-&gt;Skyforge</li>
     <li>platAdj-&gt;titan</li>
     <li>wreckage(p=2)-&gt;reruntuhan</li>
     <li>wreckage(p=2)-&gt;kecelakaan</li>
@@ -354,7 +354,7 @@
   -->
   <OpportunitySite_Satellite.questNameRules.rulesStrings>
     <li>questName-&gt;[PlaceOutlander] [platform]</li>
-    <li>questName-&gt;[platAdj] [platform]</li>
+    <li>questName-&gt;[platform] [platAdj]</li>
     <li>platAdj(p=4)-&gt;orbital</li>
     <li>platAdj-&gt;pengamatan</li>
     <li>platAdj-&gt;jaringan</li>
@@ -375,7 +375,7 @@
     <li>platAdj-&gt;astralis</li>
     <li>platAdj-&gt;gema</li>
     <li>platform(p=4)-&gt;satelit</li>
-    <li>platform-&gt;menyampaikan</li>
+    <li>platform-&gt;relai</li>
     <li>platform-&gt;cincin</li>
     <li>platform-&gt;satlink</li>
     <li>platform-&gt;penjaga</li>

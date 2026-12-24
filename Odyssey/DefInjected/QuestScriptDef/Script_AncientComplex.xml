@@ -4,7 +4,7 @@
     <li>questDescription-&gt;[discoveryMethod] kompleks kuno di dekat sini yang dikatakan berisi harta karun.\n\nKamu bisa masuk untuk mengambil jarahan di dalamnya.\n\nWaspadalah — struktur seperti ini bisa mengandung berbagai ancaman. Selain itu, aktivitasmu di kompleks itu bisa menarik perhatian yang tidak diinginkan.</li>
   </OpportunitySite_AncientComplex_Giver.questDescriptionRules.rulesStrings>
   <OpportunitySite_AncientComplex_Giver.questNameRules.rulesStrings>
-    <li>questName(p=3)-&gt;[complexAdj] [complex] [finalWord]</li>
+    <li>questName(p=3)-&gt;[complex] [complexAdj] [finalWord]</li>
     <li>questName-&gt;[complex] [finalWord]</li>
     <li>complexAdj-&gt;rahasia</li>
     <li>complexAdj-&gt;misterius</li>
