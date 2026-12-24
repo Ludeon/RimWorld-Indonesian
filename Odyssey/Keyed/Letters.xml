@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: {FACTION_pawnsPlural} from {FACTION_name} are attacking! They've used the gravcore to lure you into an ambush. -->
+  <GravcoreAbandonedSettlementRaid>{FACTION_pawnsPlural} dari {FACTION_name} menyerang! Mereka telah menggunakan gravcore untuk memancingmu melakukan penyergapan.</GravcoreAbandonedSettlementRaid>
+  <!-- EN: More reinforcements are on their way, and will arrive in the next few days. Prepare for their attack, or escape before they arrive. -->
+  <GravcoreAbandonedSettlementRaid_Reinforcements>Lebih banyak bala bantuan sedang dikirim, dan akan tiba dalam beberapa hari mendatang. Bersiaplah untuk serangan mereka, atau melarikan diri sebelum mereka tiba.</GravcoreAbandonedSettlementRaid_Reinforcements>
+  <!-- EN: Relay defense response -->
+  <GravcoreMechRelayRaidLetterLabel>Respon pertahanan relai</GravcoreMechRelayRaidLetterLabel>
+  <!-- EN: Mechanoids are arriving to defend the relay!\n\nThey are arriving by transport pod and will attack immediately. -->
+  <GravcoreMechRelayRaidLetterText>mekanoid datang untuk mempertahankan relay!\n\nMereka tiba dengan transport pod dan akan segera menyerang.</GravcoreMechRelayRaidLetterText>
+  <GravEngineInspectedLetterContents>Di antara reruntuhan platform mekanoid yang jatuh, sebuah mesin gravitasi masih utuh dan berdengung dengan energi.\n\nKamu dapat membangun substruktur di sekitar mesin ini untuk membuat gravship. Mesin ini melawan gravitasi, mengangkat kapal agar dapat melakukan perjalanan jarak jauh.\n\nUntuk meluncurkan gravship, teliti teknologi gravitasi dasar, lalu bangun tangki bahan bakar, pendorong, dan konsol pilot.\n\nPeluncuran gravship akan membuatmu meninggalkan peta saat ini, kecuali kamu membangun jangkar gravitasi terlebih dahulu.\n\n - Penelitian yang terbuka: teknologi gravitasi dasar\n - Lantai yang terbuka: substruktur gravship</GravEngineInspectedLetterContents>
+  <!-- EN: {RESOURCE} asteroid -->
+  <AsteroidLetter>Asteroid {RESOURCE}</AsteroidLetter>
+  <!-- EN: You've discovered the location of an asteroid orbiting the planet. It contains significant amounts of {RESOURCE}, and potentially other resources.\n\nOrbital miners steer valuable asteroids into planetary orbit so that they can be easily mined and sold to orbital traders. You do not detect any signs of life from this asteroid.\n\nYou can reach the asteroid with transport pods, shuttles, or a gravship. -->
+  <AsteroidLetterText>Kamu telah menemukan lokasi asteroid yang mengorbit planet ini. Ini mengandung sejumlah besar {RESOURCE}, dan kemungkinan sumber daya lainnya. \n\nPenambang orbital mengarahkan asteroid berharga ke orbit planet sehingga mereka dapat dengan mudah ditambang dan dijual kepada pedagang orbital. Kamu tidak mendeteksi tanda-tanda kehidupan apa pun dari asteroid ini.\n\nKamu dapat mencapai asteroid dengan transport pod, pesawat ulang-alik, atau gravship.</AsteroidLetterText>
+  <!-- EN: {RESOURCE} asteroid -->
+  <AsteroidName>Asteroid {RESOURCE}</AsteroidName>
+  <!-- EN: Ancient reactor -->
+  <AncientReactorArrivedLetter>Reaktor kuno</AncientReactorArrivedLetter>
+  <!-- EN: An ancient reactor is hidden within nearby ruins. The reactor is damaged and leaking, covering the region in toxic fallout. Locate and disable the reactor to obtain a gravcore and stop the fallout. -->
+  <AncientReactorArrivedLetterText>Sebuah reaktor kuno tersembunyi di dalam reruntuhan di dekatnya. Reaktornya rusak dan bocor, menyebabkan wilayah tersebut terkena dampak beracun. Temukan dan nonaktifkan reaktor untuk mendapatkan gravcore dan hentikan dampaknya.</AncientReactorArrivedLetterText>
+  <!-- EN: Ancient terraformer -->
+  <FrozenTerraformerArrivedLetter>Terraformer kuno</FrozenTerraformerArrivedLetter>
+  <!-- EN: The malfunctioning terraformer has encased itself in solid ice. The gravcore energy signal is coming from somewhere within. Find and destroy the terraformer to obtain the gravcore. -->
+  <FrozenTerraformerArrivedLetterText>Terraformer yang tidak berfungsi telah terbungkus dalam es padat. Sinyal energi gravcore datang dari suatu tempat di dalam. Temukan dan hancurkan terraformer untuk mendapatkan gravcore.</FrozenTerraformerArrivedLetterText>
+  <!-- EN: Ancient stockpile -->
+  <AncientStockpileArrivedLetter>Timbunan kuno</AncientStockpileArrivedLetter>
+  <!-- EN: The gravcore energy signal is coming from one of the nearby underground stockpiles. Hack the entrances and search the stockpiles to find the gravcore.\n\nBe careful, some of the defense systems may still be active. -->
+  <AncientStockpileArrivedLetterText>Sinyal energi gravcore berasal dari salah satu timbunan bawah tanah terdekat. Retas pintu masuk dan cari stok untuk menemukan gravcore.\n\nHati-hati, beberapa sistem pertahanan mungkin masih aktif.</AncientStockpileArrivedLetterText>
+  <!-- EN: Mechanoid platform -->
+  <OrbitalMechanoidPlatformLetterArrived>Platform mekanoid</OrbitalMechanoidPlatformLetterArrived>
+  <!-- EN: This orbital platform is built to service and deploy combat mechanoids, likely as part of some ancient planet-spanning war machine.\n\nThe gravcore signal is coming from somewhere within. -->
+  <OrbitalMechanoidPlatformLetterArrivedText>Platform orbital ini dibangun untuk melayani dan mengerahkan mekanoid tempur, kemungkinan besar sebagai bagian dari mesin perang kuno yang mencakup planet. \n\nSinyal gravcore datang dari suatu tempat di dalam.</OrbitalMechanoidPlatformLetterArrivedText>
+  <!-- EN: Ancient platform -->
+  <OrbitalAncientPlatformLetterArrived>Platform kuno</OrbitalAncientPlatformLetterArrived>
+  <!-- EN: The people who once inhabited this orbital platform are long gone and its original purpose has long been forgotten.\n\nThe gravcore signal is coming from somewhere within. -->
+  <OrbitalAncientPlatformLetterArrivedText>Orang-orang yang pernah menghuni platform orbital ini telah lama tiada dan tujuan aslinya telah lama terlupakan. \n\nSinyal gravcore datang dari suatu tempat di dalam.</OrbitalAncientPlatformLetterArrivedText>
+  <!-- EN: Crashed mechanoid platform -->
+  <CrashedPlatformArrivedLetter>Platform mekanoid rusak</CrashedPlatformArrivedLetter>
+  <!-- EN: The remains of an orbital platform are strewn nearby. Be careful, the wreckage contains hostile mechanoids.\n\nThe gravcore signal is coming from somewhere within the crash site. -->
+  <CrashedPlatformArrivedLetterText>Sisa-sisa platform orbital berserakan di dekatnya. Hati-hati, puing-puing berisi mekanoid yang bermusuhan. \n\nSinyal gravcore datang dari suatu tempat di dalam lokasi kecelakaan.</CrashedPlatformArrivedLetterText>
+  <!-- EN: Lava emergence -->
+  <LetterLabelLavaEmergence>Kemunculan lahar</LetterLabelLavaEmergence>
+  <!-- EN: Lava is emerging from cracks in the ground! It'll continue to pool until it creates a small lake. It will then take several days to cool, after which it can be removed. -->
+  <LetterLavaEmergence>Lava muncul dari retakan di tanah! Ini akan terus menggenang hingga menciptakan sebuah danau kecil. Diperlukan waktu beberapa hari untuk mendinginkannya, setelah itu dapat dikeluarkan.</LetterLavaEmergence>
+  <!-- EN: Lava flow -->
+  <LetterLabelLavaFlow>Aliran lahar</LetterLabelLavaFlow>
+  <!-- EN: Lava has begun to pour into the region, flooding the low-lying volcanic rock. Keep your colonists out of harm's way! -->
+  <LetterLavaFlow>Lava mulai mengalir ke wilayah tersebut, membanjiri batuan vulkanik dataran rendah. Jauhkan kolonis kamu dari bahaya!</LetterLavaFlow>
+  <!-- EN: Seasonal flooding -->
+  <LetterLabelSeasonalFlooding>Banjir musiman</LetterLabelSeasonalFlooding>
+  <!-- EN: Rainfall upriver is causing the river to swell. The flooding will subside after several days. -->
+  <LetterSeasonalFlooding>Curah hujan di hulu menyebabkan sungai meluap. Banjir akan mereda setelah beberapa hari.</LetterSeasonalFlooding>
+  <!-- EN: Low temperatures have begun to freeze the river. Flooding is subsiding. -->
+  <MessageSeasonalFloodingFrozen>Suhu rendah mulai membekukan sungai. Banjir mulai mereda.</MessageSeasonalFloodingFrozen>
+  <!-- EN: Flooding is subsiding. -->
+  <MessageFloodingSubsiding>Banjir mulai mereda.</MessageFloodingSubsiding>
+  <!-- EN: Rare catch -->
+  <LetterLabelRareCatch>Tangkapan langka</LetterLabelRareCatch>
+  <!-- EN: While fishing, {PAWN_nameDef} made an unusual catch -->
+  <LetterTextRareCatch>Saat memancing, {PAWN_nameDef} mendapatkan tangkapan yang tidak biasa</LetterTextRareCatch>
+  <!-- EN: Incoming mechanoids -->
+  <LetterLabelMechanoidThreat>Mekanoid masuk</LetterLabelMechanoidThreat>
+  <!-- EN: The mechhive's scanning process is close to determining your location. When it locates your gravship, it will send a massive mechanoid force to kill you.\n\nGather your supplies, then flee the map by selecting the pilot console, and selecting launch. -->
+  <LetterTextMechanoidThreat>Proses pemindaian mechhive hampir menentukan lokasi kamu. Ketika ia menemukan gravship kamu, ia akan mengirimkan kekuatan mekanoid besar-besaran untuk membunuh kamu. \n\nKumpulkan persediaan kamu, lalu tinggalkan peta dengan memilih konsol pilot, dan memilih peluncuran.</LetterTextMechanoidThreat>
+  <!-- EN: Mechhive signal -->
+  <LetterLabelMechhiveWarning>Sinyal mechhive</LetterLabelMechhiveWarning>
+  <!-- EN: You have detected a massive gravtech energy reading indicating that the mechhive is hidden somewhere in orbit. If you could find it, you could shut it down - or make use of its power.\n\nMechhives are production-and-control platforms that birth mechanoids and coordinate their actions around the planet. They're powered by a persona core.\n\nCollect more gravship technology to track down the mechhive's location. -->
+  <LetterTextMechhiveWarning>Kamu telah mendeteksi pembacaan energi teknologi gravitasi besar-besaran yang menunjukkan bahwa mechhive tersebut tersembunyi di suatu tempat di orbit. Jika kamu dapat menemukannya, kamu dapat mematikannya - atau memanfaatkan kekuatannya. \n\nMechhive adalah platform produksi dan kontrol yang melahirkan mekanoid dan mengoordinasikan tindakan mereka di seluruh planet. Mereka didukung oleh inti persona.\n\nKumpulkan lebih banyak teknologi gravship untuk melacak lokasi mechhive.</LetterTextMechhiveWarning>
+  <!-- EN: Cerebrex core -->
+  <OrbitalMechhiveLetterArrived>Inti cerebrex</OrbitalMechhiveLetterArrived>
+  <!-- EN: At the center of the orbital platform sits a massive mechanoid structure made of hair-fine ultratech filaments supporting an AI persona core. This is the intelligence core of the mechhive that directs mechanoids all over the planet.\n\nThe structure is protected by nearby stabilizers, making it nearly invulnerable. Find and destroy the cerebrex stabilizers to lower the core's defenses. -->
+  <OrbitalMechhiveLetterArrivedText>Di tengah platform orbital terdapat struktur mekanoid besar yang terbuat dari filamen ultrateknologi halus yang mendukung inti persona AI. Ini adalah inti intelijen dari mechhive yang mengarahkan mekanoid ke seluruh planet. \n\nStruktur dilindungi oleh stabilisator di dekatnya, membuatnya hampir kebal. Temukan dan hancurkan penstabil otak kecil untuk menurunkan pertahanan inti.</OrbitalMechhiveLetterArrivedText>
+  <!-- EN: Mechanoid assault -->
+  <MechhiveRaidLetterLabel>Serangan mekanoid</MechhiveRaidLetterLabel>
+  <!-- EN: The cerebrex core is sending mechanoids to attack you. Get ready! -->
+  <MechhiveRaidLetterText>Inti cerebrex mengirimkan mekanoid untuk menyerang kamu. Bersiap!</MechhiveRaidLetterText>
+  <!-- EN: Defense response -->
+  <MechhiveDefenseResponseLetterLabel>Respon pertahanan</MechhiveDefenseResponseLetterLabel>
+  <!-- EN: The mechanoid hive has summoned mechanoid reinforcements to defend itself. They are arriving by transport pod and will attack immediately! -->
+  <MechhiveDefenseResponseLetterText>Sarang mekanoid telah memanggil bala bantuan mekanoid untuk mempertahankan diri. Mereka tiba dengan transport pod dan akan segera menyerang!</MechhiveDefenseResponseLetterText>
+  <!-- EN: Cerebrex core -->
+  <CerebrexCoreLoweredLetterLabel>Inti cerebrex</CerebrexCoreLoweredLetterLabel>
+  <!-- EN: By destroying the stabilizers, you've lowered the cerebrex core's defenses. Send a colonist to inspect the core. -->
+  <CerebrexCoreLoweredLetterText>Dengan menghancurkan stabilisator, kamu telah menurunkan pertahanan inti otak kecil. Kirim kolonis untuk memeriksa intinya.</CerebrexCoreLoweredLetterText>
+  <!-- EN: Mechanoids deactivated -->
+  <CerebrexCoreDestroyedLetterLabel>Mekanoid dinonaktifkan</CerebrexCoreDestroyedLetterLabel>
+  <!-- EN: By destroying the cerebrex core, {PAWN_nameDef} has deactivated mechanoids across the planet.\n\nThe mechanoid threat is over. -->
+  <CerebrexCoreDestroyedLetterText>Dengan menghancurkan inti otak kecil, {PAWN_nameDef} telah menonaktifkan mekanoid di seluruh planet. \n\nAncaman mekanoid telah berakhir.</CerebrexCoreDestroyedLetterText>
+  <!-- EN: Cerebrex node -->
+  <CerebrexCoreScavengedLetterLabel>Nodus serebrex</CerebrexCoreScavengedLetterLabel>
+  <!-- EN: The scavenged node from the cerebrex core lies nearby. It responds strongly to the core, clearly still linked to it.\n\nEquip the node to a colonist to make use of it. -->
+  <CerebrexCoreScavengedLetterText>Node pemulung dari inti cerebrex terletak di dekatnya. Ia merespons dengan kuat terhadap inti, jelas masih terhubung dengannya. \n\nLengkapi node ke kolonis untuk memanfaatkannya.</CerebrexCoreScavengedLetterText>
+  <!-- EN: Attack begun -->
+  <LetterLabelGravshipEnteredEnemyBase>Serangan dimulai</LetterLabelGravshipEnteredEnemyBase>
+  <!-- EN: Your gravship has landed at {0} and is ready to begin the attack. -->
+  <LetterGravshipEnteredEnemyBase>Gravship kamu telah mendarat di {0} dan siap memulai serangan.</LetterGravshipEnteredEnemyBase>
+  <!-- EN: Surveying scanner -->
+  <LetterLabelSurveyScannerArrived>Pemindai survei</LetterLabelSurveyScannerArrived>
+  <!-- EN: Protect the scanner until it's finished surveying the area. This will take {DURATION}. -->
+  <LetterSurveyScannerArrived>Lindungi pemindai hingga selesai mensurvei area tersebut. Ini akan membutuhkan {DURATION}.</LetterSurveyScannerArrived>
+  <!-- EN: Due to ingesting psilocaps, [PAWN_nameIndef] has experienced an inspiration! -->
+  <LetterInspirationBeginPsilocap>Karena menelan psilocaps, [PAWN_nameIndef] mendapat inspirasi!</LetterInspirationBeginPsilocap>
+  <!-- EN: This happened due to ingesting psilocaps. -->
+  <MentalBreakReason_Psilocap>Ini terjadi karena menelan psilocaps.</MentalBreakReason_Psilocap>
+  <!-- EN: Insect lair -->
+  <EnteredMegahiveLabel>Sarang serangga</EnteredMegahiveLabel>
+  <!-- EN: {PAWN_nameDef} has arrived in the depths of a massive underground insect lair. The air is heavy with the stench of insect secretions. -->
+  <EnteredMegahiveText>{PAWN_nameDef} telah tiba di kedalaman sarang serangga bawah tanah yang besar. Udara dipenuhi bau kotoran serangga.</EnteredMegahiveText>
+  <!-- EN: The gravcore signal is coming from somewhere behind the burrow walls. Attack the burrow walls to explore further. -->
+  <EnteredMegahiveGravcoreExtra>Sinyal gravcore datang dari suatu tempat di balik dinding liang. Serang dinding liang untuk menjelajah lebih jauh.</EnteredMegahiveGravcoreExtra>
+  <!-- EN: View quest -->
+  <ViewQuest>Lihat misi</ViewQuest>
+</LanguageData>

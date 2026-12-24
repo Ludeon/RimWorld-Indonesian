@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Util_JoinerWalkIn.questDescriptionRules.rulesStrings>
+    <li>rewardDescription-&gt;seorang [joiner_title] berusia [joiner_age] tahun bernama [joiner_nameDef] akan tiba dan bergabung dengan kamu. [joiner_relationInfo]</li>
+  </Util_JoinerWalkIn.questDescriptionRules.rulesStrings>
+  <Util_JoinerDropIn.questDescriptionRules.rulesStrings>
+    <li>rewardDescription-&gt;seorang [joiner_title] berusia [joiner_age] tahun bernama [joiner_nameDef] akan tiba dengan kapsul transport.[joinerFactionInfo][joiner_relationInfo]</li>
+    <li>joinerFactionInfo(priority=1)-&gt; [joiner_pronoun] adalah anggota [joiner_factionName].</li>
+    <li>joinerFactionInfo-&gt;</li>
+  </Util_JoinerDropIn.questDescriptionRules.rulesStrings>
+  <Util_SendItemPods.questDescriptionRules.rulesStrings>
+    <li>rewardDescription-&gt;kapsul transport dengan sumber daya berikut akan tiba (total nilai [itemPodsTotalMarketValue_money]):\n\n[itemPodsContents]</li>
+  </Util_SendItemPods.questDescriptionRules.rulesStrings>
+</LanguageData>

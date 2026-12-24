@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: vacuum exposure revealed -->
+  <VacuumExposureRevealed.label>paparan vakum terungkap</VacuumExposureRevealed.label>
+    <!-- EN:
+    <li>tale_noun->[PAWN_nameDef] being exposed to hard vacuum</li>
+    <li>tale_noun->[PAWN_nameDef] suffering from vacuum exposure</li>
+    <li>image->[PAWN_nameFull] floating away from a ship [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] drifting through space [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] drifting among stars [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] staggering out an airlock [circumstance_group]</li>
+    <li>circumstance_phrase->while [PAWN_possessive] face slowly turns blue</li>
+    <li>circumstance_phrase->while [PAWN_possessive] saliva begins to boil</li>
+    <li>circumstance_phrase->while [PAWN_possessive] body begins to swell</li>
+    <li>circumstance_phrase->while [PAWN_possessive] skin begins to freeze</li>
+    <li>circumstance_phrase->while silently screaming</li>
+    <li>circumstance_phrase->and beginning to lose consciousness</li>
+    <li>circumstance_phrase->and gasping for air</li>
+    <li>desc_sentence->[PAWN_nameDef]'s eyes are turning glassy.</li>
+    <li>desc_sentence->An endless darkness surrounds the subject.</li>
+    <li>desc_sentence->The scene appears to take place in space.</li>
+    <li>desc_sentence->Beneath a shattered helmet are lifeless eyes.</li>
+    <li>desc_sentence->[Quantity_adjphrase] twisted stars surround the image.</li>
+    <li>desc_sentence->[PAWN_nameDef] wears a torn vacsuit.</li>
+    <li>desc_sentence->A [Color] asteroid looms large behind the image.</li>
+    <li>desc_sentence->Behind the image is a large [Color] planet.</li>
+  -->
+  <VacuumExposureRevealed.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] terkena vakum keras</li>
+    <li>tale_noun-&gt;[PAWN_nameDef] menderita paparan vakum</li>
+    <li>image-&gt;[PAWN_nameFull] melayang menjauhi kapal [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] melayang di angkasa [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] melayang di antara bintang-bintang [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] mengejutkan airlock [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;sementara wajah [PAWN_possessive] perlahan berubah menjadi biru</li>
+    <li>circumstance_phrase-&gt;sementara air liur [PAWN_possessive] mulai mendidih</li>
+    <li>circumstance_phrase-&gt;sementara bodi [PAWN_possessive] mulai membengkak</li>
+    <li>circumstance_phrase-&gt;sementara kulit [PAWN_possessive] mulai membeku</li>
+    <li>circumstance_phrase-&gt;sambil diam-diam berteriak</li>
+    <li>circumstance_phrase-&gt;dan mulai kehilangan kesadaran</li>
+    <li>circumstance_phrase-&gt;dan terengah-engah</li>
+    <li>desc_sentence-&gt;Mata [PAWN_nameDef] menjadi berkaca-kaca.</li>
+    <li>desc_sentence-&gt;Kegelapan tak berujung menyelimuti subjeknya.</li>
+    <li>desc_sentence-&gt;Adegan tersebut tampaknya terjadi di luar angkasa.</li>
+    <li>desc_sentence-&gt;Di bawah helm yang hancur ada mata tak bernyawa.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] bintang bengkok mengelilingi gambar.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] memakai baju antariksa yang sobek.</li>
+    <li>desc_sentence-&gt;Asteroid [Color] tampak besar di belakang gambar.</li>
+    <li>desc_sentence-&gt;Di belakang gambar terdapat planet besar [Color].</li>
+  </VacuumExposureRevealed.rulePack.rulesStrings>
+</LanguageData>

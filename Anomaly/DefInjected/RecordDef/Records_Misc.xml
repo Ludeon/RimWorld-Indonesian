@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: kills (entities) -->
+  <KillsEntities.label>pembunuhan (entitas)</KillsEntities.label>
+  <!-- EN: The number of entities I have killed. -->
+  <KillsEntities.description>Jumlah entitas yang telah kubunuh.</KillsEntities.description>
+  <!-- EN: enemies downed (entities) -->
+  <PawnsDownedEntities.label>musuh ditumbangkan (entitas)</PawnsDownedEntities.label>
+  <!-- EN: The number of entities I have downed. -->
+  <PawnsDownedEntities.description>Jumlah entitas yang telah kutumbangkan.</PawnsDownedEntities.description>
+</LanguageData>

@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Create or select an ideoligion for your faction. -->
+  <MessageMustChooseIdeo>Buat atau pilih ideologi untuk faksimu.</MessageMustChooseIdeo>
+  <!-- EN: The ideoligion name can't be empty. -->
+  <MessageIdeoNameCantBeEmpty>Nama ideologi tidak boleh kosong.</MessageIdeoNameCantBeEmpty>
+  <!-- EN: {PRECEPT1} and {PRECEPT2} are incompatible. -->
+  <MessageIdeoIncompatiblePrecepts>{PRECEPT1} dan {PRECEPT2} tidak kompatibel.</MessageIdeoIncompatiblePrecepts>
+  <!-- EN: {DESIREDAPPAREL} apparel desire overlaps with {ROLE} apparel requirement. -->
+  <MessageIdeoWarnRoleApparelOverlapsDesiredApparel>Keinginan pakaian {DESIREDAPPAREL} tumpang tindih dengan persyaratan pakaian {ROLE}.</MessageIdeoWarnRoleApparelOverlapsDesiredApparel>
+  <!-- EN: {DESIREDAPPAREL} overlaps with {ROLE} apparel requirement ({ROLEAPPAREL}). This will make it impossible for {ROLE}s to wear the required and desired apparel together. -->
+  <DescriptionIdeoWarnRoleApparelOverlapsDesiredApparel>{DESIREDAPPAREL} tumpang tindih dengan persyaratan pakaian {ROLE} ({ROLEAPPAREL}). Ini akan membuat {ROLE} tidak mungkin memakai pakaian wajib dan yang diinginkan bersama.</DescriptionIdeoWarnRoleApparelOverlapsDesiredApparel>
+  <!-- EN: {PRECEPT} needs one of these buildings -->
+  <MessageRitualMissingTarget>{PRECEPT} membutuhkan salah satu bangunan berikut</MessageRitualMissingTarget>
+  <!-- EN: {PRECEPT} needs an associated ritual. -->
+  <MessageBuildingMissingRitual>{PRECEPT} membutuhkan ritual terkait.</MessageBuildingMissingRitual>
+  <!-- EN: {0_labelShort} refuses to do this because of {0_possessive} ideoligion. -->
+  <MessagePawnUnwillingToDoDueToIdeo>{0_labelShort} menolak melakukan ini karena ideologi {0_possessive}.</MessagePawnUnwillingToDoDueToIdeo>
+  <!-- EN: {INITIATOR_nameDef} tried to convert {RECIPIENT_nameDef} to {INITIATOR_possessive} ideoligion. {RECIPIENT_nameDef}'s certainty has fallen from {CERTAINTYBEFORE} to {CERTAINTYAFTER}. {RECIPIENT_pronoun} resents the conversion attempt. -->
+  <MessageFailedConvertIdeoAttempt>{INITIATOR_nameDef} mencoba mengonversi {RECIPIENT_nameDef} ke ideologi {INITIATOR_possessive}. Keyakinan {RECIPIENT_nameDef} telah turun dari {CERTAINTYBEFORE} menjadi {CERTAINTYAFTER}. {RECIPIENT_pronoun} membenci upaya konversi tersebut.</MessageFailedConvertIdeoAttempt>
+  <!-- EN: {PAWN1_nameDef} tried to convert {PAWN2_nameDef} to {PAWN1_possessive} ideoligion. This led to a social fight! -->
+  <MessageFailedConvertIdeoAttemptSocialFight>{PAWN1_nameDef} mencoba mengonversi {PAWN2_nameDef} ke ideologi {PAWN1_possessive}. Ini memicu pertengkaran sosial!</MessageFailedConvertIdeoAttemptSocialFight>
+  <!-- EN: You must choose at least {0} memes. -->
+  <MessageNotEnoughMemes>Kamu harus memilih setidaknya {0} meme.</MessageNotEnoughMemes>
+  <!-- EN: You can't choose more than {0} memes. -->
+  <MessageTooManyMemes>Kamu tidak dapat memilih lebih dari {0} meme.</MessageTooManyMemes>
+  <!-- EN: You must choose a structure meme. -->
+  <MessageNotEnoughStructureMemes>Kamu harus memilih meme struktur.</MessageNotEnoughStructureMemes>
+  <!-- EN: {0_label} and {1_label} are incompatible with each other. -->
+  <MessageIncompatibleMemes>{0_label} dan {1_label} tidak kompatibel satu sama lain.</MessageIncompatibleMemes>
+  <!-- EN: You need {0} to start the {1}. -->
+  <MessageNoRequiredRolePawnToBeginRitual>Kamu membutuhkan {0} untuk memulai {1}.</MessageNoRequiredRolePawnToBeginRitual>
+  <!-- EN: At least {0} spectator(s) are required to start the {1}. -->
+  <MessageNotEnoughSpectators>Setidaknya {0} penonton diperlukan untuk memulai {1}.</MessageNotEnoughSpectators>
+  <!-- EN: You must choose a role. -->
+  <MessageRoleChangeChooseDifferentRole>Kamu harus memilih peran.</MessageRoleChangeChooseDifferentRole>
+  <!-- EN: Before starting the {1}, you must assign someone to the role of {0}. -->
+  <MessageNeedAssignedRoleToBeginRitual>Sebelum memulai {1}, kamu harus menetapkan seseorang untuk peran {0}.</MessageNeedAssignedRoleToBeginRitual>
+  <!-- EN: Need at least one {0} participating. -->
+  <MessageNeedAtLeastOneParticipantOfIdeo>Butuh setidaknya satu {0} yang berpartisipasi.</MessageNeedAtLeastOneParticipantOfIdeo>
+  <!-- EN: {0_labelShort} now holds the role of {1}. -->
+  <MessageRoleAssigned>{0_labelShort} kini memegang peran {1}.</MessageRoleAssigned>
+  <!-- EN: Since {0_labelShort} became a prisoner, {0_pronoun} no longer can hold the role of {1}. -->
+  <MessageRoleUnassignedPrisoner>Karena {0_labelShort} menjadi tahanan, {0_pronoun} tidak lagi dapat memegang peran {1}.</MessageRoleUnassignedPrisoner>
+  <!-- EN: Warning: {0} will be upset if a tree is cut. -->
+  <MessageWarningPlayerDesignatedTreeChopped>Peringatan: {0} akan kesal bila pohon ditebang.</MessageWarningPlayerDesignatedTreeChopped>
+  <!-- EN: Warning: {0} will be upset if mining occurs. -->
+  <MessageWarningPlayerDesignatedMining>Peringatan: {0} akan kesal bila penambangan terjadi.</MessageWarningPlayerDesignatedMining>
+  <!-- EN: The {TREE_label} has had its connection with {PAWN_nameDef} torn. It must recover for {DURATION} before it can reconnect again. -->
+  <MessageConnectedPawnDied>Koneksi {TREE_label} dengan {PAWN_nameDef} telah terputus. Ia harus pulih selama {DURATION} sebelum dapat terhubung lagi.</MessageConnectedPawnDied>
+  <!-- EN: {0_nameDef} has been emancipated by {1_nameDef}. -->
+  <MessageSlaveEmancipated>{0_nameDef} telah diemansipasi oleh {1_nameDef}.</MessageSlaveEmancipated>
+  <!-- EN: {0_nameDef} has been enslaved by {1_nameDef}. -->
+  <MessagePrisonerEnslaved>{0_nameDef} telah diperbudak oleh {1_nameDef}.</MessagePrisonerEnslaved>
+  <!-- EN: Prisoner {1_nameDef}'s will has been broken by {0_nameDef}. -->
+  <MessagePrisonerWillBroken>Kemauan tahanan {1_nameDef} telah dipatahkan oleh {0_nameDef}.</MessagePrisonerWillBroken>
+  <!-- EN: Enslavement will follow. -->
+  <MessagePrisonerWillBroken_RecruitAttempsWillBegin>Perbudakan akan menyusul.</MessagePrisonerWillBroken_RecruitAttempsWillBegin>
+  <!-- EN: No warden is capable of this enslavement. -->
+  <MessageNoWardenCapableOfEnslavement>Tidak ada sipir yang mampu melakukan perbudakan ini.</MessageNoWardenCapableOfEnslavement>
+  <!-- EN: You have no {MEMBERNAME} wardens to convert {PRISONER_nameDef}. {PRISONER_possessive} interaction mode has reverted to "No interaction". -->
+  <MessageNoWardenOfIdeo>Kamu tidak memiliki sipir {MEMBERNAME} untuk mengonversi {PRISONER_nameDef}. Mode interaksi {PRISONER_possessive} kembali ke "Tanpa interaksi".</MessageNoWardenOfIdeo>
+  <!-- EN: You've detected a {CAMP_label} nearby controlled by {FACTION_name}. -->
+  <MessageCampDetected>Kamu telah mendeteksi {CAMP_label} di dekatmu yang dikendalikan oleh {FACTION_name}.</MessageCampDetected>
+  <!-- EN: Charity refused -->
+  <MessageCharityEventRefused>Amal ditolak</MessageCharityEventRefused>
+  <!-- EN: Charity fulfilled -->
+  <MessageCharityEventFulfilled>Amal dipenuhi</MessageCharityEventFulfilled>
+  <!-- EN: {0} are leaving empty-handed. -->
+  <MessageBeggarsLeavingWithNoItems>{0} pergi dengan tangan kosong.</MessageBeggarsLeavingWithNoItems>
+  <!-- EN: The {0} has accepted the requested items and is leaving. -->
+  <MessageBeggarsLeavingWithItemsSingular>{0} telah menerima item yang diminta dan sedang pergi.</MessageBeggarsLeavingWithItemsSingular>
+  <!-- EN: {0} have accepted the requested items and are leaving. -->
+  <MessageBeggarsLeavingWithItemsPlural>{0} telah menerima item yang diminta dan sedang pergi.</MessageBeggarsLeavingWithItemsPlural>
+  <!-- EN: {0_nameDef} died without any treatment. -->
+  <MessageWandererLeftToDie>{0_nameDef} meninggal tanpa perawatan apa pun.</MessageWandererLeftToDie>
+  <!-- EN: {0_nameDef} was left to die. -->
+  <MessageWandererLeftBehind>{0_nameDef} dibiarkan mati.</MessageWandererLeftBehind>
+  <!-- EN: {0_nameDef} was recruited. -->
+  <MessageWandererRecruited>{0_nameDef} telah direkrut.</MessageWandererRecruited>
+  <!-- EN: {0_nameDef} left healthy. -->
+  <MessageWandererLeftHealthy>{0_nameDef} pergi dalam keadaan sehat.</MessageWandererLeftHealthy>
+  <!-- EN: {0} has been failed. -->
+  <MessageCharityQuestEndedFailed>{0} telah gagal.</MessageCharityQuestEndedFailed>
+  <!-- EN: {0} has been successfully completed. -->
+  <MessageCharityQuestEndedSuccess>{0} telah berhasil diselesaikan.</MessageCharityQuestEndedSuccess>
+  <!-- EN: Cannot remove -->
+  <CannotRemove>Tidak dapat dihapus</CannotRemove>
+  <!-- EN: Cannot remove {MEME} -->
+  <CannotRemoveMemeRequired>Tidak dapat menghapus {MEME}</CannotRemoveMemeRequired>
+  <!-- EN: Cannot remove {MEME}: Required by player faction. -->
+  <CannotRemoveMemeRequiredPlayer>Tidak dapat menghapus {MEME}: Diperlukan faksi pemain.</CannotRemoveMemeRequiredPlayer>
+  <!-- EN: Required by {FACTION_name}. -->
+  <RequiredByFaction>Diperlukan oleh {FACTION_name}.</RequiredByFaction>
+  <!-- EN: Roles cannot have overlapping apparel requirements. -->
+  <OverlappingRoleApparel>Peran tidak dapat memiliki persyaratan pakaian yang tumpang tindih.</OverlappingRoleApparel>
+  <!-- EN: {0} will self-destruct in {1}. -->
+  <SelfDestructCountdown>{0} akan menghancurkan diri dalam {1}.</SelfDestructCountdown>
+  <!-- EN: Precept name is too long (maximum {0} letters) -->
+  <PreceptNameTooLong>Nama precept terlalu panjang (maksimum {0} huruf)</PreceptNameTooLong>
+  <!-- EN: You've discovered an ancient terminal with info about the {0}! -->
+  <MessageAncientTerminalDiscovered>Kamu telah menemukan terminal kuno berisi info tentang {0}!</MessageAncientTerminalDiscovered>
+  <!-- EN: You've discovered secret information about {0}! Get back on the shuttle to launch it. -->
+  <MessageAncientComplexBackToShuttle>Kamu telah menemukan informasi rahasia tentang {0}! Kembali ke shuttle untuk meluncurkannya.</MessageAncientComplexBackToShuttle>
+  <!-- EN: An ancient supply satellite has been activated. Supplies will drop nearby. -->
+  <MessageAncientSignalActivated>Satelit pasokan kuno telah diaktifkan. Pasokan akan dijatuhkan di dekatmu.</MessageAncientSignalActivated>
+  <!-- EN: {0} from the {1} have detected the supply signal and are attacking. -->
+  <MessageAncientSignalHostileDetected>{0} dari {1} telah mendeteksi sinyal pasokan dan sedang menyerang.</MessageAncientSignalHostileDetected>
+  <!-- EN: All security systems are waking up! -->
+  <MessageAncientAltarThreatsWokenUp>Semua sistem keamanan sedang bangun!</MessageAncientAltarThreatsWokenUp>
+  <!-- EN: All security systems are alerted to your presence. -->
+  <MessageAncientAltarThreatsAlerted>Semua sistem keamanan siaga terhadap keberadaanmu.</MessageAncientAltarThreatsAlerted>
+  <!-- EN: Warning: {PAWNKINDLABELPLURAL} are venerated by all {PAWNS}, and will not be harmed. -->
+  <MessageAnimalIsVeneratedForAllColonists>Peringatan: {PAWNKINDLABELPLURAL} dimuliakan oleh semua {PAWNS}, dan tidak akan disakiti.</MessageAnimalIsVeneratedForAllColonists>
+  <!-- EN: Select at most {0} {1} to bring to the new colony. -->
+  <MessageNewColonyMax>Pilih paling banyak {0} {1} untuk dibawa ke koloni baru.</MessageNewColonyMax>
+  <!-- EN: You must select at least 1 colonist. -->
+  <MessageNewColoyRequiresOneColonist>Kamu harus memilih setidaknya 1 kolonis.</MessageNewColoyRequiresOneColonist>
+  <!-- EN: A {0} has been ignited and is going to explode! -->
+  <MessageFuelNodeTriggered>{0} telah menyala dan akan meledak!</MessageFuelNodeTriggered>
+  <!-- EN: {0_pawnsPlural} will wake up in {1}. -->
+  <MessageSleepingThreatDelayActivated>{0_pawnsPlural} akan bangun dalam {1}.</MessageSleepingThreatDelayActivated>
+  <!-- EN: Infestation arriving. -->
+  <MessageInfestationDelayActivated>Serbuan serangga tiba.</MessageInfestationDelayActivated>
+  <!-- EN: {0} was disturbed and might explode soon! -->
+  <MessageFuelNodeDelayActivated>{0} terganggu dan mungkin segera meledak!</MessageFuelNodeDelayActivated>
+  <!-- EN: Development points changed from {0} to {1} ({2}). -->
+  <MessageDevelopmentPointsEarned>Poin pengembangan berubah dari {0} menjadi {1} ({2}).</MessageDevelopmentPointsEarned>
+  <!-- EN: Only one change to structures, memes and styles is allowed. -->
+  <MessageFluidIdeoOneChangeAllowed>Hanya satu perubahan pada struktur, meme, dan gaya yang diizinkan.</MessageFluidIdeoOneChangeAllowed>
+</LanguageData>

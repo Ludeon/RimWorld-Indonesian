@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Need mechanitor colonist -->
+  <MissingRequiredMechanitor>Butuh kolonis mekanitor</MissingRequiredMechanitor>
+  <!-- EN: {0} not studied -->
+  <NotStudied>{0} belum dipelajari</NotStudied>
+  <!-- EN: Requires study of -->
+  <StudyRequirements>Membutuhkan studi tentang</StudyRequirements>
+  <!-- EN: Preferred xenotypes -->
+  <PreferredXenotypes>Xenotipe yang disukai</PreferredXenotypes>
+  <!-- EN: {0_nameDef} is only {1} years old. {2} work can only be done from age {3} -->
+  <WorkDisabledAge>{0_nameDef} baru berusia {1} tahun. Pekerjaan {2} hanya dapat dilakukan mulai usia {3}</WorkDisabledAge>
+  <!-- EN: Click to change work mode. -->
+  <ClickToChangeWorkMode>Klik untuk mengubah mode kerja.</ClickToChangeWorkMode>
+</LanguageData>

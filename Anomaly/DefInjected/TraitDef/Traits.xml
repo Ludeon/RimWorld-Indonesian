@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: body mastery -->
+  <BodyMastery.degreeDatas.body_mastery.label>penguasaan tubuh</BodyMastery.degreeDatas.body_mastery.label>
+  <!-- EN: {PAWN_nameDef} doesn't have basic needs like eating, sleeping, or comfort. {PAWN_possessive} body is driven by some unknown mechanism, which has turned {PAWN_possessive} eyes completely white. -->
+  <BodyMastery.degreeDatas.body_mastery.description>{PAWN_nameDef} tidak memiliki kebutuhan dasar seperti makan, tidur, atau kenyamanan. Tubuh {PAWN_possessive} digerakkan oleh mekanisme tak dikenal, yang telah membuat mata {PAWN_possessive} sepenuhnya putih.</BodyMastery.degreeDatas.body_mastery.description>
+  <!-- EN: disturbing -->
+  <Disturbing.degreeDatas.disturbing.label>mengganggu</Disturbing.degreeDatas.disturbing.label>
+  <!-- EN: {PAWN_nameDef} is a peculiar person who seems fixated on horrendous ideas. Talking to {PAWN_objective} is often upsetting. -->
+  <Disturbing.degreeDatas.disturbing.description>{PAWN_nameDef} adalah orang aneh yang tampak terpaku pada ide-ide mengerikan. Berbicara dengan {PAWN_objective} sering mengganggu.</Disturbing.degreeDatas.disturbing.description>
+  <!-- EN: joyous -->
+  <Joyous.degreeDatas.joyous.label>gembira</Joyous.degreeDatas.joyous.label>
+  <!-- EN: {PAWN_nameDef} has the ability to make everyone feel better and inspire them to be the best version of themselves. -->
+  <Joyous.degreeDatas.joyous.description>{PAWN_nameDef} memiliki kemampuan membuat semua orang merasa lebih baik dan menginspirasi mereka menjadi versi terbaik diri mereka.</Joyous.degreeDatas.joyous.description>
+  <!-- EN: occultist -->
+  <Occultist.degreeDatas.occultist.label>okultis</Occultist.degreeDatas.occultist.label>
+  <!-- EN: {PAWN_nameDef} has deep knowledge of the twisted patterns of dark psychic energy. {PAWN_pronoun} can study unnatural entities faster than others. {PAWN_pronoun} will also periodically teach this inhuman knowledge to others when {PAWN_pronoun} gets the chance. -->
+  <Occultist.degreeDatas.occultist.description>{PAWN_nameDef} memiliki pengetahuan mendalam tentang pola bengkok energi psikis gelap. {PAWN_pronoun} dapat mempelajari entitas gaib lebih cepat daripada orang lain. {PAWN_pronoun} juga akan secara berkala mengajarkan pengetahuan tak manusiawi ini kepada orang lain ketika {PAWN_pronoun} mendapat kesempatan.</Occultist.degreeDatas.occultist.description>
+  <!-- EN: perfect memory -->
+  <PerfectMemory.degreeDatas.perfect_memory.label>ingatan sempurna</PerfectMemory.degreeDatas.perfect_memory.label>
+  <!-- EN: {PAWN_nameDef} has outstanding memory, both in terms of retaining information but also muscle memory. {PAWN_possessive} skills will never decay. -->
+  <PerfectMemory.degreeDatas.perfect_memory.description>{PAWN_nameDef} memiliki ingatan luar biasa, baik dalam hal mempertahankan informasi maupun ingatan otot. Keahlian {PAWN_possessive} tidak akan pernah menurun.</PerfectMemory.degreeDatas.perfect_memory.description>
+  <!-- EN: void fascination -->
+  <VoidFascination.degreeDatas.void_fascination.label>keterpesonaan kehampaan</VoidFascination.degreeDatas.void_fascination.label>
+  <!-- EN: {PAWN_nameDef} is strangely intrigued by unnatural entities and is easily enthralled by them. -->
+  <VoidFascination.degreeDatas.void_fascination.description>{PAWN_nameDef} anehnya tertarik pada entitas gaib dan mudah terpesona oleh mereka.</VoidFascination.degreeDatas.void_fascination.description>
+</LanguageData>

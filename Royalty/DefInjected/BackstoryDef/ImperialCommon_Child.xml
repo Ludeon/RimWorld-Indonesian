@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: [PAWN_nameDef] was the child of a lord and a prostitute.\n\n[PAWN_possessive] father's line was secure and his holdings strong. Nobody ever came to [PAWN_nameDef] to endorse a bid for the title. [PAWN_pronoun] earned [PAWN_possessive] bread cleaning the brothel, but always felt [PAWN_pronoun] deserved much more. -->
+  <RoyalBastard64.description>[PAWN_nameDef] adalah anak seorang tuan dan pelacur. \n\n[PAWN_possessive] garis keturunan ayah aman dan kepemilikannya kuat. Tidak ada yang pernah datang ke [PAWN_nameDef] untuk mendukung tawaran judul tersebut. [PAWN_pronoun] mendapatkan [PAWN_possessive] roti saat membersihkan rumah bordil, namun [PAWN_pronoun] selalu merasa pantas mendapatkan lebih.</RoyalBastard64.description>
+  <!-- EN: royal bastard -->
+  <RoyalBastard64.title>bajingan kerajaan</RoyalBastard64.title>
+  <!-- EN: bastard -->
+  <RoyalBastard64.titleShort>bajingan</RoyalBastard64.titleShort>
+  <!-- EN: [PAWN_nameDef] was the child of house servants, and was trained to carry on the family duty.\n\n[PAWN_pronoun] carried things and polished silverware, but was never allowed into the lords' part of the house. -->
+  <ServingBoy97.description>[PAWN_nameDef] adalah anak dari pembantu rumah tangga, dan dilatih untuk menjalankan tugas keluarga. \n\n[PAWN_pronoun] membawa barang-barang dan peralatan perak yang dipoles, tetapi tidak pernah diizinkan masuk ke bagian rumah tuan.</ServingBoy97.description>
+  <!-- EN: serving boy -->
+  <ServingBoy97.title>anak pelayan</ServingBoy97.title>
+  <!-- EN: serving girl -->
+  <ServingBoy97.titleFemale>gadis pelayan</ServingBoy97.titleFemale>
+  <!-- EN: house boy -->
+  <ServingBoy97.titleShort>anak rumah</ServingBoy97.titleShort>
+  <!-- EN: house girl -->
+  <ServingBoy97.titleShortFemale>gadis rumah</ServingBoy97.titleShortFemale>
+  <!-- EN: [PAWN_nameDef] was born nine months after [PAWN_possessive] mother's town was conquered by enemy soldiers. The child of violence with no acknowledged father, [PAWN_nameDef] grew up at the bottom of the social pyramid.\n\n[PAWN_possessive] mother instilled her bitterness towards men and war into [PAWN_nameDef]. [PAWN_possessive] pet rabbit offered more warmth than any human in [PAWN_possessive] life. -->
+  <WarBastard60.description>[PAWN_nameDef] lahir sembilan bulan setelah kota induk [PAWN_possessive] ditaklukkan oleh tentara musuh. Anak kekerasan tanpa ayah yang diakui, [PAWN_nameDef] tumbuh di bagian bawah piramida sosial. Ibu \n\n[PAWN_possessive] menanamkan kepahitan terhadap laki-laki dan perang ke dalam [PAWN_nameDef]. Kelinci peliharaan [PAWN_possessive] menawarkan kehangatan lebih dari manusia mana pun dalam kehidupan [PAWN_possessive].</WarBastard60.description>
+  <!-- EN: war bastard -->
+  <WarBastard60.title>bajingan perang</WarBastard60.title>
+  <!-- EN: bastard -->
+  <WarBastard60.titleShort>bajingan</WarBastard60.titleShort>
+</LanguageData>

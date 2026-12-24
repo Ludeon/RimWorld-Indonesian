@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: preferred -->
+  <PreferredXenotype.label>disukai</PreferredXenotype.label>
+  <!-- EN: Believers consider this xenotype to hold a higher moral or spiritual status than others. They will be happy if their colony has only preferred xenotypes. However, having any preferred xenotypes means that all other xenotypes are considered disliked and believers will be unhappy living alongside them. -->
+  <PreferredXenotype.description>Penganut menganggap xenotipe ini memiliki status moral atau spiritual lebih tinggi daripada yang lain. Mereka akan bahagia jika koloninya hanya berisi xenotipe yang disukai. Namun, memiliki xenotipe yang disukai berarti semua xenotipe lain dianggap tidak disukai dan penganut akan tidak bahagia hidup berdampingan dengan mereka.</PreferredXenotype.description>
+  <PreferredXenotype.comps.0.description>Menjadi xenotipe yang tidak disukai</PreferredXenotype.comps.0.description>
+  <PreferredXenotype.comps.1.thoughtStageDescriptions.0>Xenotipe yang disukai</PreferredXenotype.comps.1.thoughtStageDescriptions.0>
+  <PreferredXenotype.comps.1.thoughtStageDescriptions.1>Xenotipe yang tidak disukai</PreferredXenotype.comps.1.thoughtStageDescriptions.1>
+  <PreferredXenotype.comps.2.thoughtStageDescriptions.0>Semua xenotipe disukai</PreferredXenotype.comps.2.thoughtStageDescriptions.0>
+  <PreferredXenotype.comps.2.thoughtStageDescriptions.1>Beberapa xenotipe tidak disukai</PreferredXenotype.comps.2.thoughtStageDescriptions.1>
+  <PreferredXenotype.comps.2.thoughtStageDescriptions.2>Banyak xenotipe tidak disukai</PreferredXenotype.comps.2.thoughtStageDescriptions.2>
+  <PreferredXenotype.comps.2.thoughtStageDescriptions.3>Sangat banyak xenotipe tidak disukai</PreferredXenotype.comps.2.thoughtStageDescriptions.3>
+</LanguageData>

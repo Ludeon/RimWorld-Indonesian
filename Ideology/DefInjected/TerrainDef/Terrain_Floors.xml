@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: totemic boards -->
+  <Boards_Totemic.label>papan totemik</Boards_Totemic.label>
+  <!-- EN: Fine wood boards decorated in a totemic style. -->
+  <Boards_Totemic.description>Papan kayu halus didekorasi gaya totemik.</Boards_Totemic.description>
+  <!-- EN: diamond mindbend carpet -->
+  <Carpet_MindbendA.label>karpet mindbend berlian</Carpet_MindbendA.label>
+  <!-- EN: Fine carpet decorated in a mind-bending style often associated with drug use. -->
+  <Carpet_MindbendA.description>Karpet halus didekorasi gaya pembengkok pikiran yang sering dikaitkan dengan penggunaan obat.</Carpet_MindbendA.description>
+  <!-- EN: purple mindbend carpet -->
+  <Carpet_MindbendB.label>karpet mindbend ungu</Carpet_MindbendB.label>
+  <!-- EN: Fine carpet decorated in a mind-bending style often associated with drug use. -->
+  <Carpet_MindbendB.description>Karpet halus didekorasi gaya pembengkok pikiran yang sering dikaitkan dengan penggunaan obat.</Carpet_MindbendB.description>
+  <!-- EN: green mindbend carpet -->
+  <Carpet_MindbendC.label>karpet mindbend hijau</Carpet_MindbendC.label>
+  <!-- EN: Fine carpet decorated in a mind-bending style often associated with drug use. -->
+  <Carpet_MindbendC.description>Karpet halus didekorasi gaya pembengkok pikiran yang sering dikaitkan dengan penggunaan obat.</Carpet_MindbendC.description>
+  <!-- EN: blue mindbend carpet -->
+  <Carpet_MindbendD.label>karpet mindbend biru</Carpet_MindbendD.label>
+  <!-- EN: Fine carpet decorated in a mind-bending style often associated with drug use. -->
+  <Carpet_MindbendD.description>Karpet halus didekorasi gaya pembengkok pikiran yang sering dikaitkan dengan penggunaan obat.</Carpet_MindbendD.description>
+  <!-- EN: yellow mindbend carpet -->
+  <Carpet_MindbendE.label>karpet mindbend kuning</Carpet_MindbendE.label>
+  <!-- EN: Fine carpet decorated in a mind-bending style often associated with drug use. -->
+  <Carpet_MindbendE.description>Karpet halus didekorasi gaya pembengkok pikiran yang sering dikaitkan dengan penggunaan obat.</Carpet_MindbendE.description>
+  <!-- EN: spikecore plates -->
+  <Plates_Spikecore.label>pelat spikecore</Plates_Spikecore.label>
+  <!-- EN: Fine steel plates decorated in an aggressive spikecore style. -->
+  <Plates_Spikecore.description>Pelat baja halus didekorasi gaya spikecore agresif.</Plates_Spikecore.description>
+  <!-- EN: morbid granite tile -->
+  <Tile_MorbidGranite.label>ubin granit morbid</Tile_MorbidGranite.label>
+  <!-- EN: Fine stone tiles in a morbid style. -->
+  <Tile_MorbidGranite.description>Ubin batu halus bergaya morbid.</Tile_MorbidGranite.description>
+  <!-- EN: morbid limestone tile -->
+  <Tile_MorbidLimestone.label>ubin batu kapur morbid</Tile_MorbidLimestone.label>
+  <!-- EN: Fine stone tiles in a morbid style. -->
+  <Tile_MorbidLimestone.description>Ubin batu halus bergaya morbid.</Tile_MorbidLimestone.description>
+  <!-- EN: morbid marble tile -->
+  <Tile_MorbidMarble.label>ubin marmer morbid</Tile_MorbidMarble.label>
+  <!-- EN: Fine stone tiles in a morbid style. -->
+  <Tile_MorbidMarble.description>Ubin batu halus bergaya morbid.</Tile_MorbidMarble.description>
+  <!-- EN: morbid sandstone tile -->
+  <Tile_MorbidSandstone.label>ubin batu pasir morbid</Tile_MorbidSandstone.label>
+  <!-- EN: Fine stone tiles in a morbid style. -->
+  <Tile_MorbidSandstone.description>Ubin batu halus bergaya morbid.</Tile_MorbidSandstone.description>
+  <!-- EN: morbid slate tile -->
+  <Tile_MorbidSlate.label>ubin batu tulis morbid</Tile_MorbidSlate.label>
+  <!-- EN: Fine stone tiles in a morbid style. -->
+  <Tile_MorbidSlate.description>Ubin batu halus bergaya morbid.</Tile_MorbidSlate.description>
+  <!-- EN: morbid vacstone tile -->
+  <Tile_MorbidVacstone.label>ubin batu vakum morbid</Tile_MorbidVacstone.label>
+  <!-- EN: Fine stone tiles in a morbid style. -->
+  <Tile_MorbidVacstone.description>Ubin batu halus bergaya morbid.</Tile_MorbidVacstone.description>
+  <!-- EN: granite spikecore tile -->
+  <Tile_SpikecoreGranite.label>ubin spikecore granit</Tile_SpikecoreGranite.label>
+  <!-- EN: Fine stone tiles in a spikecore style. -->
+  <Tile_SpikecoreGranite.description>Ubin batu halus bergaya spikecore.</Tile_SpikecoreGranite.description>
+  <!-- EN: limestone spikecore tile -->
+  <Tile_SpikecoreLimestone.label>ubin spikecore batu kapur</Tile_SpikecoreLimestone.label>
+  <!-- EN: Fine stone tiles in a spikecore style. -->
+  <Tile_SpikecoreLimestone.description>Ubin batu halus bergaya spikecore.</Tile_SpikecoreLimestone.description>
+  <!-- EN: marble spikecore tile -->
+  <Tile_SpikecoreMarble.label>ubin spikecore marmer</Tile_SpikecoreMarble.label>
+  <!-- EN: Fine stone tiles in a spikecore style. -->
+  <Tile_SpikecoreMarble.description>Ubin batu halus bergaya spikecore.</Tile_SpikecoreMarble.description>
+  <!-- EN: sandstone spikecore tile -->
+  <Tile_SpikecoreSandstone.label>ubin spikecore batu pasir</Tile_SpikecoreSandstone.label>
+  <!-- EN: Fine stone tiles in a spikecore style. -->
+  <Tile_SpikecoreSandstone.description>Ubin batu halus bergaya spikecore.</Tile_SpikecoreSandstone.description>
+  <!-- EN: slate spikecore tile -->
+  <Tile_SpikecoreSlate.label>ubin spikecore batu tulis</Tile_SpikecoreSlate.label>
+  <!-- EN: Fine stone tiles in a spikecore style. -->
+  <Tile_SpikecoreSlate.description>Ubin batu halus bergaya spikecore.</Tile_SpikecoreSlate.description>
+  <!-- EN: vacstone spikecore tile -->
+  <Tile_SpikecoreVacstone.label>ubin batu vakum spikecore</Tile_SpikecoreVacstone.label>
+  <!-- EN: Fine stone tiles in a spikecore style. -->
+  <Tile_SpikecoreVacstone.description>Ubin batu halus bergaya spikecore.</Tile_SpikecoreVacstone.description>
+  <!-- EN: totemic granite tile -->
+  <Tile_TotemicGranite.label>ubin granit totemik</Tile_TotemicGranite.label>
+  <!-- EN: Fine stone tiles in a totemic style. -->
+  <Tile_TotemicGranite.description>Ubin batu halus bergaya totemik.</Tile_TotemicGranite.description>
+  <!-- EN: totemic limestone tile -->
+  <Tile_TotemicLimestone.label>ubin batu kapur totemik</Tile_TotemicLimestone.label>
+  <!-- EN: Fine stone tiles in a totemic style. -->
+  <Tile_TotemicLimestone.description>Ubin batu halus bergaya totemik.</Tile_TotemicLimestone.description>
+  <!-- EN: totemic marble tile -->
+  <Tile_TotemicMarble.label>ubin marmer totemik</Tile_TotemicMarble.label>
+  <!-- EN: Fine stone tiles in a totemic style. -->
+  <Tile_TotemicMarble.description>Ubin batu halus bergaya totemik.</Tile_TotemicMarble.description>
+  <!-- EN: totemic sandstone tile -->
+  <Tile_TotemicSandstone.label>ubin batu pasir totemik</Tile_TotemicSandstone.label>
+  <!-- EN: Fine stone tiles in a totemic style. -->
+  <Tile_TotemicSandstone.description>Ubin batu halus bergaya totemik.</Tile_TotemicSandstone.description>
+  <!-- EN: totemic slate tile -->
+  <Tile_TotemicSlate.label>ubin batu tulis totemik</Tile_TotemicSlate.label>
+  <!-- EN: Fine stone tiles in a totemic style. -->
+  <Tile_TotemicSlate.description>Ubin batu halus bergaya totemik.</Tile_TotemicSlate.description>
+  <!-- EN: totemic vacstone tile -->
+  <Tile_TotemicVacstone.label>ubin batu vakum totemik</Tile_TotemicVacstone.label>
+  <!-- EN: Fine stone tiles in a totemic style. -->
+  <Tile_TotemicVacstone.description>Ubin batu halus bergaya totemik.</Tile_TotemicVacstone.description>
+  <!-- EN: hex tile -->
+  <Tile_Transhumanist.label>ubin heks</Tile_Transhumanist.label>
+  <!-- EN: Fine steel plates with a hexagonal pattern for that ultra-technological look. -->
+  <Tile_Transhumanist.description>Pelat baja halus dengan pola heksagonal untuk tampilan ultra-teknologis.</Tile_Transhumanist.description>
+</LanguageData>

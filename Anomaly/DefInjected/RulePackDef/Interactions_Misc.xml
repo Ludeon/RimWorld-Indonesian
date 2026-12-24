@@ -1,0 +1,141 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>rambled-&gt;rambled</li>
+    <li>rambled-&gt;whispered</li>
+    <li>rambled-&gt;chuckled</li>
+    <li>rambled-&gt;raved</li>
+    <li>rambled-&gt;ranted</li>
+    <li>rambled-&gt;mumbled</li>
+    <li>rambled-&gt;babbled</li>
+    <li>rambled-&gt;murmured</li>
+    <li>rambled-&gt;chattered</li>
+    <li>rambled-&gt;spluttered</li>
+    <li>darkSpeechAdverb-&gt;softly</li>
+    <li>darkSpeechAdverb-&gt;haltingly</li>
+    <li>darkSpeechAdverb-&gt;erratically</li>
+    <li>darkSpeechAdverb-&gt;darkly</li>
+    <li>darkSpeechAdverb-&gt;incoherently</li>
+    <li>darkSpeechAdverb-&gt;madly</li>
+    <li>subjectInsane-&gt;humanity's failings</li>
+    <li>subjectInsane-&gt;the end of existence</li>
+    <li>subjectInsane-&gt;the tyranny of time</li>
+    <li>subjectInsane-&gt;the void</li>
+    <li>subjectInsane-&gt;the illusion of reality</li>
+    <li>subjectInsane-&gt;the mind's labyrinthine horrors</li>
+    <li>subjectInsane-&gt;sinister shadows</li>
+    <li>subjectInsane-&gt;the inevitability of decay</li>
+    <li>subjectInsane-&gt;the madness of the cosmos</li>
+    <li>subjectInsane-&gt;dreams' deceptive truth</li>
+    <li>subjectInsane-&gt;the cryptic language of pain</li>
+    <li>subjectInsane-&gt;life's futile cycle</li>
+    <li>subjectInsane-&gt;the futility of hope</li>
+    <li>subjectInsane-&gt;the fragility of sanity</li>
+    <li>subjectInsane-&gt;the mockery of happiness</li>
+    <li>subjectInsane-&gt;the grotesqueness of existence</li>
+    <li>subjectInsane-&gt;the silence of the universe</li>
+    <li>subjectInsane-&gt;the cruel dance of fate</li>
+    <li>subjectInsane-&gt;the irrelevance of morality</li>
+    <li>subjectInsane-&gt;the mockery of love</li>
+    <li>subjectInsane-&gt;the bitter taste of truth</li>
+    <li>subjectInsane-&gt;the echoes of forgotten screams</li>
+    <li>subjectInsane-&gt;the deceit of memory</li>
+    <li>subjectInsane-&gt;the relentless march of entropy</li>
+    <li>subjectInsane-&gt;the cold embrace of solitude</li>
+    <li>subjectInsane-&gt;the harsh light of despair</li>
+    <li>subjectInsane-&gt;the emptiness of ambition</li>
+    <li>subjectInsane-&gt;the bitter irony of joy</li>
+    <li>subjectInsane-&gt;the hollow promises of faith</li>
+    <li>subjectInsane-&gt;the perverse beauty of suffering</li>
+    <li>subjectInsane-&gt;the inevitable fall of civilization</li>
+    <li>subjectDarkStudy-&gt;Horax</li>
+    <li>subjectDarkStudy-&gt;humanity</li>
+    <li>subjectDarkStudy-&gt;shamblers</li>
+    <li>subjectDarkStudy-&gt;machine horrors</li>
+    <li>subjectDarkStudy-&gt;fleshbeasts</li>
+    <li>subjectDarkStudy-&gt;pit gates</li>
+    <li>subjectDarkStudy-&gt;the unnatural darkness</li>
+    <li>subjectDarkStudy-&gt;void conduits</li>
+    <li>subjectDarkStudy-&gt;the monolith</li>
+    <li>subjectDarkStudy-&gt;the void</li>
+    <li>subjectDarkStudy-&gt;the physicality of fear</li>
+    <li>subjectDarkStudy-&gt;the power of rage</li>
+    <li>subjectDarkStudy-&gt;connections between humans</li>
+    <li>subjectDarkStudy-&gt;human goals and machine goals</li>
+    <li>subjectDarkStudy-&gt;where dark entities come from</li>
+    <li>subjectDarkStudy-&gt;the source of knowledge</li>
+    <li>subjectDarkStudy-&gt;psychic flows</li>
+    <li>subjectDarkStudy-&gt;psychic mechanisms</li>
+    <li>subjectDarkStudy-&gt;psychic manifestation</li>
+    <li>subjectDarkStudy-&gt;mechanisms of power</li>
+  -->
+  <DarkDialogue.rulePack.rulesStrings>
+    <li>rambled-&gt;mengoceh</li>
+    <li>rambled-&gt;berbisik</li>
+    <li>rambled-&gt;terkekeh</li>
+    <li>rambled-&gt;mengigau</li>
+    <li>rambled-&gt;mengoceh marah</li>
+    <li>rambled-&gt;bergumam</li>
+    <li>rambled-&gt;mengoceh tak jelas</li>
+    <li>rambled-&gt;bergumam pelan</li>
+    <li>rambled-&gt;mengoceh cepat</li>
+    <li>rambled-&gt;tergagap</li>
+    <li>darkSpeechAdverb-&gt;pelan</li>
+    <li>darkSpeechAdverb-&gt;tersendat</li>
+    <li>darkSpeechAdverb-&gt;tak menentu</li>
+    <li>darkSpeechAdverb-&gt;dengan gelap</li>
+    <li>darkSpeechAdverb-&gt;tak koheren</li>
+    <li>darkSpeechAdverb-&gt;gila</li>
+    <li>subjectInsane-&gt;kegagalan kemanusiaan</li>
+    <li>subjectInsane-&gt;akhir eksistensi</li>
+    <li>subjectInsane-&gt;tirani waktu</li>
+    <li>subjectInsane-&gt;kehampaan</li>
+    <li>subjectInsane-&gt;ilusi realitas</li>
+    <li>subjectInsane-&gt;kengerian labirin pikiran</li>
+    <li>subjectInsane-&gt;bayangan jahat</li>
+    <li>subjectInsane-&gt;keniscayaan pembusukan</li>
+    <li>subjectInsane-&gt;kegilaan kosmos</li>
+    <li>subjectInsane-&gt;kebenaran menipu mimpi</li>
+    <li>subjectInsane-&gt;bahasa samar rasa sakit</li>
+    <li>subjectInsane-&gt;siklus sia-sia kehidupan</li>
+    <li>subjectInsane-&gt;kesia-siaan harapan</li>
+    <li>subjectInsane-&gt;kerapuhan kewarasan</li>
+    <li>subjectInsane-&gt;ejekan kebahagiaan</li>
+    <li>subjectInsane-&gt;kengerian eksistensi</li>
+    <li>subjectInsane-&gt;kesunyian alam semesta</li>
+    <li>subjectInsane-&gt;tarian kejam takdir</li>
+    <li>subjectInsane-&gt;ketidakrelevanan moralitas</li>
+    <li>subjectInsane-&gt;ejekan cinta</li>
+    <li>subjectInsane-&gt;rasa pahit kebenaran</li>
+    <li>subjectInsane-&gt;gema jeritan terlupakan</li>
+    <li>subjectInsane-&gt;tipu daya ingatan</li>
+    <li>subjectInsane-&gt;barisan entropi tanpa henti</li>
+    <li>subjectInsane-&gt;pelukan dingin kesendirian</li>
+    <li>subjectInsane-&gt;cahaya keras keputusasaan</li>
+    <li>subjectInsane-&gt;kekosongan ambisi</li>
+    <li>subjectInsane-&gt;ironi pahit kegembiraan</li>
+    <li>subjectInsane-&gt;janji hampa iman</li>
+    <li>subjectInsane-&gt;keindahan menyimpang penderitaan</li>
+    <li>subjectInsane-&gt;runtuhnya peradaban yang tak terhindarkan</li>
+    <li>subjectDarkStudy-&gt;Horax</li>
+    <li>subjectDarkStudy-&gt;kemanusiaan</li>
+    <li>subjectDarkStudy-&gt;shambler</li>
+    <li>subjectDarkStudy-&gt;kengerian mesin</li>
+    <li>subjectDarkStudy-&gt;fleshbeast</li>
+    <li>subjectDarkStudy-&gt;gerbang pit</li>
+    <li>subjectDarkStudy-&gt;kegelapan gaib</li>
+    <li>subjectDarkStudy-&gt;saluran kehampaan</li>
+    <li>subjectDarkStudy-&gt;monolit</li>
+    <li>subjectDarkStudy-&gt;kehampaan</li>
+    <li>subjectDarkStudy-&gt;fisikalitas ketakutan</li>
+    <li>subjectDarkStudy-&gt;kekuatan amarah</li>
+    <li>subjectDarkStudy-&gt;koneksi antar manusia</li>
+    <li>subjectDarkStudy-&gt;tujuan manusia dan tujuan mesin</li>
+    <li>subjectDarkStudy-&gt;asal entitas gelap</li>
+    <li>subjectDarkStudy-&gt;sumber pengetahuan</li>
+    <li>subjectDarkStudy-&gt;aliran psikis</li>
+    <li>subjectDarkStudy-&gt;mekanisme psikis</li>
+    <li>subjectDarkStudy-&gt;manifestasi psikis</li>
+    <li>subjectDarkStudy-&gt;mekanisme kekuatan</li>
+  </DarkDialogue.rulePack.rulesStrings>
+</LanguageData>

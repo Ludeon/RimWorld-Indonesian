@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <AllowedAreaMech.label>area yang diizinkan</AllowedAreaMech.label>
+  <!-- EN: Allowed areas only apply for mechs in work and recharge modes. -->
+  <AllowedAreaMech.headerTip>Area yang diizinkan hanya berlaku untuk mek dalam mode bekerja dan isi ulang.</AllowedAreaMech.headerTip>
+  <!-- EN: auto repair -->
+  <AutoRepair.label>perbaikan otomatis</AutoRepair.label>
+  <!-- EN: control group -->
+  <ControlGroup.label>grup kendali</ControlGroup.label>
+  <!-- EN: draft -->
+  <DraftMech.label>perintah bertempur</DraftMech.label>
+  <!-- EN: energy -->
+  <Energy.label>energi</Energy.label>
+  <!-- EN: overseer -->
+  <Overseer.label>pengawas</Overseer.label>
+  <!-- EN: work mode -->
+  <WorkMode.label>mode kerja</WorkMode.label>
+</LanguageData>

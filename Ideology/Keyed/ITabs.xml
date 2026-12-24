@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Overrides some precepts related to -->
+  <OverridesSomePrecepts>Mengesampingkan beberapa precept terkait</OverridesSomePrecepts>
+  <!-- EN: Agrees with memes -->
+  <AgreeableMemes>Sepakat dengan meme</AgreeableMemes>
+  <!-- EN: Conflicts with memes -->
+  <DisagreeableMemes>Bertentangan dengan meme</DisagreeableMemes>
+  <!-- EN: Slave -->
+  <TabSlave>Budak</TabSlave>
+  <!-- EN: The faction goodwill you will gain if you release a slave. This is affected by the slaves's physical and mental health. -->
+  <SlaveReleaseRelationGainsDesc>Goodwill faksi yang akan kamu peroleh bila membebaskan budak. Ini dipengaruhi kesehatan fisik dan mental budak.</SlaveReleaseRelationGainsDesc>
+  <!-- EN: Relations gain on release -->
+  <SlaveReleasePotentialRelationGains>Kenaikan hubungan saat dibebaskan</SlaveReleasePotentialRelationGains>
+  <!-- EN: Slave rebellion interval -->
+  <SlaveRebellionMTBDays>Interval pemberontakan budak</SlaveRebellionMTBDays>
+  <!-- EN: The average number of days between slave rebellion attempts. Only time awake is counted. This is affected by suppression, mood, health, proximity to weapons, the number of slaves on the map, and the presence of colonists on the map. -->
+  <SlaveRebellionMTBDaysDescription>Rata-rata jumlah hari di antara percobaan pemberontakan budak. Hanya waktu bangun yang dihitung. Dipengaruhi penekanan, suasana hati, kesehatan, kedekatan dengan senjata, jumlah budak di peta, dan keberadaan kolonis di peta.</SlaveRebellionMTBDaysDescription>
+  <!-- EN: Suppression -->
+  <Suppression>Penekanan</Suppression>
+  <!-- EN: Suppression is the psychological effect of fear and control on a slave. If suppression is low, slaves are more likely to rebel. -->
+  <SuppressionDesc>Penekanan adalah efek psikologis ketakutan dan kontrol terhadap budak. Bila penekanan rendah, budak lebih mungkin memberontak.</SuppressionDesc>
+  <!-- EN: Suppression fall rate -->
+  <SuppressionFallRate>Tingkat penurunan penekanan</SuppressionFallRate>
+  <!-- EN: Suppression falls over time depending on its current level:\n\n- {1}+ suppression: {0} per day\n- {4}-{3} suppression: {2} per day\n- {6}- suppression: {5} per day\n\nApparel and terror can also affect the suppression fall rate. This slave's fall rate calculation is -->
+  <SuppressionFallRateDesc>Penekanan menurun seiring waktu tergantung tingkatnya saat ini:\n\n- penekanan {1}+: {0} per hari\n- penekanan {4}-{3}: {2} per hari\n- penekanan di bawah {6}: {5} per hari\n\nPakaian dan teror juga dapat memengaruhi tingkat penurunan penekanan. Perhitungan tingkat penurunan budak ini adalah</SuppressionFallRateDesc>
+  <!-- EN: Cannot emancipate -->
+  <CannotEmancipate>Tidak dapat mengemansipasi</CannotEmancipate>
+  <!-- EN: Cannot imprison -->
+  <CannotImprison>Tidak dapat memenjarakan</CannotImprison>
+  <!-- EN: Current suppression -->
+  <CurrentSuppression>Penekanan saat ini</CurrentSuppression>
+  <!-- EN: Terror -->
+  <Terror>Teror</Terror>
+  <!-- EN: Terror is a way to keep slaves suppressed. It rises when the slave spends time near terrifying things like terror sculptures. A slave can only be affected by three terror sources at a time.\n\nWhile terror is high, suppression falls slower as follows -->
+  <TerrorDescription>Teror adalah cara untuk menjaga budak tetap tertekan. Teror meningkat bila budak menghabiskan waktu di dekat hal-hal menakutkan seperti patung teror. Budak hanya dapat dipengaruhi oleh tiga sumber teror dalam satu waktu.\n\nSelama teror tinggi, penekanan menurun lebih lambat sebagai berikut</TerrorDescription>
+  <!-- EN: Recent terrifying observations -->
+  <TerrorCurrentThoughts>Pengamatan menakutkan terkini</TerrorCurrentThoughts>
+  <!-- EN: Base interval -->
+  <SuppressionBaseInterval>Interval dasar</SuppressionBaseInterval>
+  <!-- EN: Moving capacity -->
+  <SuppressionMovingCapacityFactor>Kapasitas bergerak</SuppressionMovingCapacityFactor>
+  <!-- EN: Suppression -->
+  <SuppressionFactor>Penekanan</SuppressionFactor>
+  <!-- EN: Mood -->
+  <SuppressionMoodFactor>Suasana hati</SuppressionMoodFactor>
+  <!-- EN: Slave count -->
+  <SuppressionSlaveCountFactor>Jumlah budak</SuppressionSlaveCountFactor>
+  <!-- EN: Escape route -->
+  <SuppressionEscapeFactor>Rute pelarian</SuppressionEscapeFactor>
+  <!-- EN: Weapon proximity -->
+  <SuppressionWeaponProximityFactor>Kedekatan senjata</SuppressionWeaponProximityFactor>
+  <!-- EN: Final interval -->
+  <SuppressionFinalInterval>Interval akhir</SuppressionFinalInterval>
+  <!-- EN: Unattended -->
+  <SuppressionUnattendedByColonists>Tanpa pengawasan</SuppressionUnattendedByColonists>
+  <!-- EN: At least one of the {0} slaves on this map is expected rebel on average every {1}. -->
+  <SuppressionRebellionAnySlave>Setidaknya satu dari {0} budak di peta ini diperkirakan akan memberontak rata-rata setiap {1}.</SuppressionRebellionAnySlave>
+  <!-- EN: Will -->
+  <WillLevel>Kemauan</WillLevel>
+  <!-- EN: How much the prisoner is determined not to submit. When this reaches zero, they can be enslaved. -->
+  <WillLevelDesc>Seberapa teguh tahanan tidak mau tunduk. Bila mencapai nol, mereka dapat diperbudak.</WillLevelDesc>
+  <!-- EN: {0} base will -->
+  <WillFromPawnKind>kemauan dasar {0}</WillFromPawnKind>
+  <!-- EN: Target ideoligion -->
+  <IdeoConversionTarget>Ideologi target</IdeoConversionTarget>
+  <!-- EN: The ideoligion your wardens will attempt to convert this prisoner to. -->
+  <IdeoConversionTargetDesc>Ideologi yang akan coba dikonversi sipir-mu kepada tahanan ini.</IdeoConversionTargetDesc>
+  <!-- EN: Change per day due to mood -->
+  <CertaintyChangePerDay>Perubahan per hari karena suasana hati</CertaintyChangePerDay>
+  <!-- EN: Change rate based on mood -->
+  <MoodChangeRate>Tingkat perubahan berdasarkan suasana hati</MoodChangeRate>
+  <!-- EN: {PAWN_nameDef}'s certainty in {IDEO_name} -->
+  <CertaintyInIdeo>Keyakinan {PAWN_nameDef} kepada {IDEO_name}</CertaintyInIdeo>
+  <!-- EN: A special status this person holds in their ideoligion. If you change or take away this role, they will become unhappy. -->
+  <RoleDesc>Status khusus yang dimiliki orang ini dalam ideologinya. Bila kamu mengubah atau mencabut peran ini, mereka akan tidak senang.</RoleDesc>
+  <!-- EN: Changing roles requires a role change ritual. Select any ritual spot or altar and press 'Begin role change'. -->
+  <RoleAssignmentTip>Mengubah peran memerlukan ritual ganti peran. Pilih tempat ritual atau altar mana pun dan tekan 'Mulai ganti peran'.</RoleAssignmentTip>
+  <!-- EN: Conversion attempts will be weaker because of trait/meme agreement -->
+  <ConversionWeakerDueToTraitAgreements>Upaya konversi akan lebih lemah karena kesepakatan trait/meme</ConversionWeakerDueToTraitAgreements>
+  <!-- EN: Conversion attempts will be stronger because of trait/meme conflict -->
+  <ConversionStrongerDueToTraitAgreements>Upaya konversi akan lebih kuat karena konflik trait/meme</ConversionStrongerDueToTraitAgreements>
+  <!-- EN: Cut -->
+  <Cut>Potong</Cut>
+  <!-- EN: Cut both eyes -->
+  <CutBothEyes>Potong kedua mata</CutBothEyes>
+</LanguageData>

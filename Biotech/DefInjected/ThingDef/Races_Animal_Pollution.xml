@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: toxalope -->
+  <Toxalope.label>toksalop</Toxalope.label>
+  <!-- EN: A pollution-adapted cousin of the boomalope, the toxalope grows toxic pouches on its back. When it dies, the toxic material explodes and produces a deadly toxic cloud. Unlike the boomalope, the toxalope cannot be milked. -->
+  <Toxalope.description>Kerabat boomalope yang beradaptasi dengan polusi ini menumbuhkan kantong racun di punggungnya. Saat mati, zat beracun itu meledak dan menghasilkan awan beracun yang mematikan. Berbeda dengan boomalope, toksalop tidak dapat diperah.</Toxalope.description>
+  <Toxalope.tools.head.label>kepala</Toxalope.tools.head.label>
+  <Toxalope.tools.left_hoof.label>kuku kiri</Toxalope.tools.left_hoof.label>
+  <Toxalope.tools.left_hoof.labelNoLocation>kuku</Toxalope.tools.left_hoof.labelNoLocation>
+  <Toxalope.tools.right_hoof.label>kuku kanan</Toxalope.tools.right_hoof.label>
+  <Toxalope.tools.right_hoof.labelNoLocation>kuku</Toxalope.tools.right_hoof.labelNoLocation>
+  <!-- EN: waste rat -->
+  <WasteRat.label>tikus limbah</WasteRat.label>
+  <!-- EN: A toxin-adapted variant of the common rat. Waste rats have evolved to be pollution-resistant, as well as larger, tougher, and more aggressive than standard rats. Their bite infects their attacker with toxic buildup. -->
+  <WasteRat.description>Varian tikus biasa yang beradaptasi dengan toksin. Tikus limbah berevolusi agar tahan polusi, serta menjadi lebih besar, tangguh, dan agresif daripada tikus biasa. Gigitannya membuat penyerang mengalami penumpukan toksin.</WasteRat.description>
+  <WasteRat.tools.left_claw.label>cakar kiri</WasteRat.tools.left_claw.label>
+  <WasteRat.tools.right_claw.label>cakar kanan</WasteRat.tools.right_claw.label>
+  <WasteRat.tools.head.label>kepala</WasteRat.tools.head.label>
+</LanguageData>

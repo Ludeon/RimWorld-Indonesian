@@ -1,0 +1,157 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: devourer -->
+  <Devourer.label>devourer</Devourer.label>
+  <!-- EN: left lung -->
+  <Devourer.corePart.parts.left_lung.customLabel>paru-paru kiri</Devourer.corePart.parts.left_lung.customLabel>
+  <!-- EN: right lung -->
+  <Devourer.corePart.parts.right_lung.customLabel>paru-paru kanan</Devourer.corePart.parts.right_lung.customLabel>
+  <!-- EN: left kidney -->
+  <Devourer.corePart.parts.left_kidney.customLabel>ginjal kiri</Devourer.corePart.parts.left_kidney.customLabel>
+  <!-- EN: right kidney -->
+  <Devourer.corePart.parts.right_kidney.customLabel>ginjal kanan</Devourer.corePart.parts.right_kidney.customLabel>
+  <!-- EN: left eye -->
+  <Devourer.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>mata kiri</Devourer.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>
+  <!-- EN: right eye -->
+  <Devourer.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>mata kanan</Devourer.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>
+  <!-- EN: left ear -->
+  <Devourer.corePart.parts.Neck.parts.Head.parts.left_ear.customLabel>telinga kiri</Devourer.corePart.parts.Neck.parts.Head.parts.left_ear.customLabel>
+  <!-- EN: right ear -->
+  <Devourer.corePart.parts.Neck.parts.Head.parts.right_ear.customLabel>telinga kanan</Devourer.corePart.parts.Neck.parts.Head.parts.right_ear.customLabel>
+  <!-- EN: left fin -->
+  <Devourer.corePart.parts.left_fin.customLabel>sirip kiri</Devourer.corePart.parts.left_fin.customLabel>
+  <!-- EN: right fin -->
+  <Devourer.corePart.parts.right_fin.customLabel>sirip kanan</Devourer.corePart.parts.right_fin.customLabel>
+  <!-- EN: fleshmass nucleus -->
+  <FleshmassNucleus.label>inti fleshmass</FleshmassNucleus.label>
+  <!-- EN: gorehulk -->
+  <Gorehulk.label>gorehulk</Gorehulk.label>
+  <!-- EN: chest spine cluster -->
+  <Gorehulk.corePart.parts.chest_spine_cluster.customLabel>gugus tulang belakang dada</Gorehulk.corePart.parts.chest_spine_cluster.customLabel>
+  <!-- EN: left lung -->
+  <Gorehulk.corePart.parts.left_lung.customLabel>paru-paru kiri</Gorehulk.corePart.parts.left_lung.customLabel>
+  <!-- EN: right lung -->
+  <Gorehulk.corePart.parts.right_lung.customLabel>paru-paru kanan</Gorehulk.corePart.parts.right_lung.customLabel>
+  <!-- EN: left kidney -->
+  <Gorehulk.corePart.parts.left_kidney.customLabel>ginjal kiri</Gorehulk.corePart.parts.left_kidney.customLabel>
+  <!-- EN: right kidney -->
+  <Gorehulk.corePart.parts.right_kidney.customLabel>ginjal kanan</Gorehulk.corePart.parts.right_kidney.customLabel>
+  <!-- EN: left eye -->
+  <Gorehulk.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>mata kiri</Gorehulk.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>
+  <!-- EN: right eye -->
+  <Gorehulk.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>mata kanan</Gorehulk.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>
+  <!-- EN: left shoulder -->
+  <Gorehulk.corePart.parts.left_shoulder.customLabel>bahu kiri</Gorehulk.corePart.parts.left_shoulder.customLabel>
+  <!-- EN: left clavicle -->
+  <Gorehulk.corePart.parts.left_shoulder.parts.left_clavicle.customLabel>klavikula kiri</Gorehulk.corePart.parts.left_shoulder.parts.left_clavicle.customLabel>
+  <!-- EN: left flesh club -->
+  <Gorehulk.corePart.parts.left_shoulder.parts.left_flesh_club.customLabel>pentungan daging kiri</Gorehulk.corePart.parts.left_shoulder.parts.left_flesh_club.customLabel>
+  <!-- EN: left spine cluster -->
+  <Gorehulk.corePart.parts.left_shoulder.parts.left_spine_cluster.customLabel>gugus tulang belakang kiri</Gorehulk.corePart.parts.left_shoulder.parts.left_spine_cluster.customLabel>
+  <!-- EN: right shoulder -->
+  <Gorehulk.corePart.parts.right_shoulder.customLabel>bahu kanan</Gorehulk.corePart.parts.right_shoulder.customLabel>
+  <!-- EN: right clavicle -->
+  <Gorehulk.corePart.parts.right_shoulder.parts.right_clavicle.customLabel>klavikula kanan</Gorehulk.corePart.parts.right_shoulder.parts.right_clavicle.customLabel>
+  <!-- EN: right flesh club -->
+  <Gorehulk.corePart.parts.right_shoulder.parts.right_flesh_club.customLabel>pentungan daging kanan</Gorehulk.corePart.parts.right_shoulder.parts.right_flesh_club.customLabel>
+  <!-- EN: right spine cluster -->
+  <Gorehulk.corePart.parts.right_shoulder.parts.right_spine_cluster.customLabel>gugus tulang belakang kanan</Gorehulk.corePart.parts.right_shoulder.parts.right_spine_cluster.customLabel>
+  <!-- EN: left leg -->
+  <Gorehulk.corePart.parts.left_leg.customLabel>kaki kiri</Gorehulk.corePart.parts.left_leg.customLabel>
+  <!-- EN: left femur -->
+  <Gorehulk.corePart.parts.left_leg.parts.left_femur.customLabel>femur kiri</Gorehulk.corePart.parts.left_leg.parts.left_femur.customLabel>
+  <!-- EN: left tibia -->
+  <Gorehulk.corePart.parts.left_leg.parts.left_tibia.customLabel>tibia kiri</Gorehulk.corePart.parts.left_leg.parts.left_tibia.customLabel>
+  <!-- EN: left foot -->
+  <Gorehulk.corePart.parts.left_leg.parts.left_foot.customLabel>telapak kaki kiri</Gorehulk.corePart.parts.left_leg.parts.left_foot.customLabel>
+  <!-- EN: left little toe -->
+  <Gorehulk.corePart.parts.left_leg.parts.left_foot.parts.left_little_toe.customLabel>jari kelingking kaki kiri</Gorehulk.corePart.parts.left_leg.parts.left_foot.parts.left_little_toe.customLabel>
+  <!-- EN: left fourth toe -->
+  <Gorehulk.corePart.parts.left_leg.parts.left_foot.parts.left_fourth_toe.customLabel>jari kaki keempat kiri</Gorehulk.corePart.parts.left_leg.parts.left_foot.parts.left_fourth_toe.customLabel>
+  <!-- EN: left middle toe -->
+  <Gorehulk.corePart.parts.left_leg.parts.left_foot.parts.left_middle_toe.customLabel>jari kaki tengah kiri</Gorehulk.corePart.parts.left_leg.parts.left_foot.parts.left_middle_toe.customLabel>
+  <!-- EN: left second toe -->
+  <Gorehulk.corePart.parts.left_leg.parts.left_foot.parts.left_second_toe.customLabel>jari kaki kedua kiri</Gorehulk.corePart.parts.left_leg.parts.left_foot.parts.left_second_toe.customLabel>
+  <!-- EN: left big toe -->
+  <Gorehulk.corePart.parts.left_leg.parts.left_foot.parts.left_big_toe.customLabel>jempol kaki kiri</Gorehulk.corePart.parts.left_leg.parts.left_foot.parts.left_big_toe.customLabel>
+  <!-- EN: right leg -->
+  <Gorehulk.corePart.parts.right_leg.customLabel>kaki kanan</Gorehulk.corePart.parts.right_leg.customLabel>
+  <!-- EN: right femur -->
+  <Gorehulk.corePart.parts.right_leg.parts.right_femur.customLabel>femur kanan</Gorehulk.corePart.parts.right_leg.parts.right_femur.customLabel>
+  <!-- EN: right tibia -->
+  <Gorehulk.corePart.parts.right_leg.parts.right_tibia.customLabel>tibia kanan</Gorehulk.corePart.parts.right_leg.parts.right_tibia.customLabel>
+  <!-- EN: right foot -->
+  <Gorehulk.corePart.parts.right_leg.parts.right_foot.customLabel>telapak kaki kanan</Gorehulk.corePart.parts.right_leg.parts.right_foot.customLabel>
+  <!-- EN: right little toe -->
+  <Gorehulk.corePart.parts.right_leg.parts.right_foot.parts.right_little_toe.customLabel>jari kelingking kaki kanan</Gorehulk.corePart.parts.right_leg.parts.right_foot.parts.right_little_toe.customLabel>
+  <!-- EN: right fourth toe -->
+  <Gorehulk.corePart.parts.right_leg.parts.right_foot.parts.right_fourth_toe.customLabel>jari kaki keempat kanan</Gorehulk.corePart.parts.right_leg.parts.right_foot.parts.right_fourth_toe.customLabel>
+  <!-- EN: right middle toe -->
+  <Gorehulk.corePart.parts.right_leg.parts.right_foot.parts.right_middle_toe.customLabel>jari kaki tengah kanan</Gorehulk.corePart.parts.right_leg.parts.right_foot.parts.right_middle_toe.customLabel>
+  <!-- EN: right second toe -->
+  <Gorehulk.corePart.parts.right_leg.parts.right_foot.parts.right_second_toe.customLabel>jari kaki kedua kanan</Gorehulk.corePart.parts.right_leg.parts.right_foot.parts.right_second_toe.customLabel>
+  <!-- EN: right big toe -->
+  <Gorehulk.corePart.parts.right_leg.parts.right_foot.parts.right_big_toe.customLabel>jempol kaki kanan</Gorehulk.corePart.parts.right_leg.parts.right_foot.parts.right_big_toe.customLabel>
+  <!-- EN: metalhorror -->
+  <Metalhorror.label>metalhorror</Metalhorror.label>
+  <!-- EN: left eye -->
+  <Metalhorror.corePart.parts.MetalhorrorNeck.parts.MetalhorrorHead.parts.left_eye.customLabel>mata kiri</Metalhorror.corePart.parts.MetalhorrorNeck.parts.MetalhorrorHead.parts.left_eye.customLabel>
+  <!-- EN: right eye -->
+  <Metalhorror.corePart.parts.MetalhorrorNeck.parts.MetalhorrorHead.parts.right_eye.customLabel>mata kanan</Metalhorror.corePart.parts.MetalhorrorNeck.parts.MetalhorrorHead.parts.right_eye.customLabel>
+  <!-- EN: right shoulder -->
+  <Metalhorror.corePart.parts.right_shoulder.customLabel>bahu kanan</Metalhorror.corePart.parts.right_shoulder.customLabel>
+  <!-- EN: right arm -->
+  <Metalhorror.corePart.parts.right_shoulder.parts.right_arm.customLabel>lengan kanan</Metalhorror.corePart.parts.right_shoulder.parts.right_arm.customLabel>
+  <!-- EN: right blade -->
+  <Metalhorror.corePart.parts.right_shoulder.parts.right_arm.parts.right_blade.customLabel>bilah kanan</Metalhorror.corePart.parts.right_shoulder.parts.right_arm.parts.right_blade.customLabel>
+  <!-- EN: left shoulder -->
+  <Metalhorror.corePart.parts.left_shoulder.customLabel>bahu kiri</Metalhorror.corePart.parts.left_shoulder.customLabel>
+  <!-- EN: left arm -->
+  <Metalhorror.corePart.parts.left_shoulder.parts.left_arm.customLabel>lengan kiri</Metalhorror.corePart.parts.left_shoulder.parts.left_arm.customLabel>
+  <!-- EN: left blade -->
+  <Metalhorror.corePart.parts.left_shoulder.parts.left_arm.parts.left_blade.customLabel>bilah kiri</Metalhorror.corePart.parts.left_shoulder.parts.left_arm.parts.left_blade.customLabel>
+  <!-- EN: left leg -->
+  <Metalhorror.corePart.parts.left_leg.customLabel>kaki kiri</Metalhorror.corePart.parts.left_leg.customLabel>
+  <!-- EN: left foot -->
+  <Metalhorror.corePart.parts.left_leg.parts.left_foot.customLabel>telapak kaki kiri</Metalhorror.corePart.parts.left_leg.parts.left_foot.customLabel>
+  <!-- EN: right leg -->
+  <Metalhorror.corePart.parts.right_leg.customLabel>kaki kanan</Metalhorror.corePart.parts.right_leg.customLabel>
+  <!-- EN: right foot -->
+  <Metalhorror.corePart.parts.right_leg.parts.right_foot.customLabel>telapak kaki kanan</Metalhorror.corePart.parts.right_leg.parts.right_foot.customLabel>
+  <!-- EN: nociosphere -->
+  <Nociosphere.label>nociosphere</Nociosphere.label>
+  <!-- EN: noctol -->
+  <Noctol.label>noctol</Noctol.label>
+  <!-- EN: left lung -->
+  <Noctol.corePart.parts.left_lung.customLabel>paru-paru kiri</Noctol.corePart.parts.left_lung.customLabel>
+  <!-- EN: right lung -->
+  <Noctol.corePart.parts.right_lung.customLabel>paru-paru kanan</Noctol.corePart.parts.right_lung.customLabel>
+  <!-- EN: left kidney -->
+  <Noctol.corePart.parts.left_kidney.customLabel>ginjal kiri</Noctol.corePart.parts.left_kidney.customLabel>
+  <!-- EN: right kidney -->
+  <Noctol.corePart.parts.right_kidney.customLabel>ginjal kanan</Noctol.corePart.parts.right_kidney.customLabel>
+  <!-- EN: left eye -->
+  <Noctol.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>mata kiri</Noctol.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>
+  <!-- EN: right eye -->
+  <Noctol.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>mata kanan</Noctol.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>
+  <!-- EN: left ear -->
+  <Noctol.corePart.parts.Neck.parts.Head.parts.left_ear.customLabel>telinga kiri</Noctol.corePart.parts.Neck.parts.Head.parts.left_ear.customLabel>
+  <!-- EN: right ear -->
+  <Noctol.corePart.parts.Neck.parts.Head.parts.right_ear.customLabel>telinga kanan</Noctol.corePart.parts.Neck.parts.Head.parts.right_ear.customLabel>
+  <!-- EN: front left leg -->
+  <Noctol.corePart.parts.front_left_leg.customLabel>kaki depan kiri</Noctol.corePart.parts.front_left_leg.customLabel>
+  <!-- EN: front left claw -->
+  <Noctol.corePart.parts.front_left_leg.parts.front_left_claw.customLabel>cakar depan kiri</Noctol.corePart.parts.front_left_leg.parts.front_left_claw.customLabel>
+  <!-- EN: front right leg -->
+  <Noctol.corePart.parts.front_right_leg.customLabel>kaki depan kanan</Noctol.corePart.parts.front_right_leg.customLabel>
+  <!-- EN: front right claw -->
+  <Noctol.corePart.parts.front_right_leg.parts.front_right_claw.customLabel>cakar depan kanan</Noctol.corePart.parts.front_right_leg.parts.front_right_claw.customLabel>
+  <!-- EN: rear left leg -->
+  <Noctol.corePart.parts.rear_left_leg.customLabel>kaki belakang kiri</Noctol.corePart.parts.rear_left_leg.customLabel>
+  <!-- EN: rear left claw -->
+  <Noctol.corePart.parts.rear_left_leg.parts.rear_left_claw.customLabel>cakar belakang kiri</Noctol.corePart.parts.rear_left_leg.parts.rear_left_claw.customLabel>
+  <!-- EN: rear right leg -->
+  <Noctol.corePart.parts.rear_right_leg.customLabel>kaki belakang kanan</Noctol.corePart.parts.rear_right_leg.customLabel>
+  <!-- EN: rear right claw -->
+  <Noctol.corePart.parts.rear_right_leg.parts.rear_right_claw.customLabel>cakar belakang kanan</Noctol.corePart.parts.rear_right_leg.parts.rear_right_claw.customLabel>
+</LanguageData>

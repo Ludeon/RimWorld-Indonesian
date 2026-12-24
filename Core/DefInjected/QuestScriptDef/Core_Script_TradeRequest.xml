@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <TradeRequest.questNameRules.rulesStrings>
+    <li>questName-&gt;Karavan ke [settlement_label]</li>
+    <li>questName-&gt;Berdagang dengan [settlement_label]</li>
+    <li>questName-&gt;Menjual ke [settlement_label]</li>
+    <li>questName-&gt;Perbekalan untuk [settlement_label]</li>
+    <li>questName-&gt;[trade] [special]</li>
+    <li>special-&gt;Khusus</li>
+    <li>special-&gt;Unik</li>
+    <li>special-&gt;Tidak biasa</li>
+    <li>trade-&gt;Perdagangan</li>
+    <li>trade-&gt;Pertukaran</li>
+    <li>trade-&gt;Kesepakatan</li>
+    <li>trade-&gt;Tawaran</li>
+  </TradeRequest.questNameRules.rulesStrings>
+  <TradeRequest.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Permukiman terdekat, [settlement_label], memiliki permintaan dagang khusus. Mereka ingin membeli:\n\n  [requestedThingCount]x [requestedThing_label] [qualityInfo](senilai [requestedThingMarketValue_money])\n\nJika kamu ingin melakukan perdagangan itu, kirimkan karavan dengan barang yang diminta.[travelTime]</li>
+    <li>qualityInfo(requestedThingHasQuality==True,priority=1)-&gt;kualitas normal+ </li>
+    <li>qualityInfo-&gt;</li>
+    <li>travelTime(canCaravan==True,priority=1)-&gt; Perkiraan waktu perjalanan adalah [estimatedTravelTime_duration].</li>
+    <li>travelTime-&gt;</li>
+  </TradeRequest.questDescriptionRules.rulesStrings>
+</LanguageData>

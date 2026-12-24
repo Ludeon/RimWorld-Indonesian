@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: inhuman -->
+  <Inhuman.label>tak manusiawi</Inhuman.label>
+  <!-- EN: Humanity is a barrier to our connection with the machine god and its pleasurable rewards. -->
+  <Inhuman.description>Kemanusiaan adalah penghalang hubungan kita dengan dewa mesin dan hadiah menyenangkannya.</Inhuman.description>
+  <!-- EN:
+    <li>memeAdjective-&gt;inhuman</li>
+    <li>memeAdjective-&gt;unhuman</li>
+    <li>memeAdjective-&gt;machine</li>
+    <li>memeAdjective-&gt;dark</li>
+    <li>memeConcept-&gt;inhumanity</li>
+    <li>memeConcept-&gt;darkness</li>
+    <li>memeConcept-&gt;void</li>
+    <li>memeConcept-&gt;entities</li>
+    <li>memeConcept-&gt;rage</li>
+  -->
+  <Inhuman.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;tak manusiawi</li>
+    <li>memeAdjective-&gt;bukan manusia</li>
+    <li>memeAdjective-&gt;mesin</li>
+    <li>memeAdjective-&gt;gelap</li>
+    <li>memeConcept-&gt;ketidakmanusiawian</li>
+    <li>memeConcept-&gt;kegelapan</li>
+    <li>memeConcept-&gt;kehampaan</li>
+    <li>memeConcept-&gt;entitas</li>
+    <li>memeConcept-&gt;amarah</li>
+  </Inhuman.generalRules.rulesStrings>
+  <!-- EN: ritualist -->
+  <Ritualist.label>ritualis</Ritualist.label>
+  <!-- EN: There is a greater energy in the universe. Through ritual we can understand it and harness its power. -->
+  <Ritualist.description>Ada energi yang lebih besar di alam semesta. Melalui ritual kita dapat memahaminya dan memanfaatkan kekuatannya.</Ritualist.description>
+  <!-- EN:
+    <li>memeAdjective-&gt;ritual</li>
+    <li>memeConcept-&gt;ritual</li>
+    <li>memeMoralist-&gt;ritualist</li>
+  -->
+  <Ritualist.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;ritual</li>
+    <li>memeConcept-&gt;ritual</li>
+    <li>memeMoralist-&gt;ritualis</li>
+  </Ritualist.generalRules.rulesStrings>
+</LanguageData>

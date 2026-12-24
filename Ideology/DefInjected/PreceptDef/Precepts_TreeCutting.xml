@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: disapproved -->
+  <TreeCutting_Disapproved.label>tidak disetujui</TreeCutting_Disapproved.label>
+  <!-- EN: To cut down a tree is a distasteful thing to do. -->
+  <TreeCutting_Disapproved.description>Menebang pohon adalah hal yang tidak menyenangkan untuk dilakukan.</TreeCutting_Disapproved.description>
+  <!-- EN: Someone cut down a tree -->
+  <TreeCutting_Disapproved.comps.2.description>Seseorang menebang pohon</TreeCutting_Disapproved.comps.2.description>
+  <!-- EN: horrible -->
+  <TreeCutting_Horrible.label>mengerikan</TreeCutting_Horrible.label>
+  <!-- EN: To cut down a tree is a horrible act. -->
+  <TreeCutting_Horrible.description>Menebang pohon adalah tindakan mengerikan.</TreeCutting_Horrible.description>
+  <!-- EN: Someone cut down a tree -->
+  <TreeCutting_Horrible.comps.2.description>Seseorang menebang pohon</TreeCutting_Horrible.comps.2.description>
+  <!-- EN: prohibited -->
+  <TreeCutting_Prohibited.label>dilarang</TreeCutting_Prohibited.label>
+  <!-- EN: To violate the forest by cutting down a tree is a deeply abhorrent act and should never be done. -->
+  <TreeCutting_Prohibited.description>Melanggar hutan dengan menebang pohon adalah tindakan yang sangat dibenci dan tidak boleh pernah dilakukan.</TreeCutting_Prohibited.description>
+  <!-- EN: Someone cut down a tree -->
+  <TreeCutting_Prohibited.comps.2.description>Seseorang menebang pohon</TreeCutting_Prohibited.comps.2.description>
+</LanguageData>

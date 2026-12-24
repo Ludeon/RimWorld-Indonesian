@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: light mech with blade -->
+  <Mech_Agrihand.label>mek ringan dengan bilah</Mech_Agrihand.label>
+  <Mech_Agrihand.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.sight_sensor.customLabel>sensor penglihatan</Mech_Agrihand.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.sight_sensor.customLabel>
+  <Mech_Agrihand.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.hearing_sensor.customLabel>sensor pendengaran</Mech_Agrihand.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.hearing_sensor.customLabel>
+  <Mech_Agrihand.corePart.parts.right_shoulder.customLabel>bahu kanan</Mech_Agrihand.corePart.parts.right_shoulder.customLabel>
+  <Mech_Agrihand.corePart.parts.right_shoulder.parts.right_arm.customLabel>lengan kanan</Mech_Agrihand.corePart.parts.right_shoulder.parts.right_arm.customLabel>
+  <Mech_Agrihand.corePart.parts.right_shoulder.parts.right_arm.parts.right_blade.customLabel>bilah kanan</Mech_Agrihand.corePart.parts.right_shoulder.parts.right_arm.parts.right_blade.customLabel>
+  <Mech_Agrihand.corePart.parts.left_leg.customLabel>kaki kiri</Mech_Agrihand.corePart.parts.left_leg.customLabel>
+  <Mech_Agrihand.corePart.parts.left_leg.parts.left_foot.customLabel>telapak kaki kiri</Mech_Agrihand.corePart.parts.left_leg.parts.left_foot.customLabel>
+  <Mech_Agrihand.corePart.parts.right_leg.customLabel>kaki kanan</Mech_Agrihand.corePart.parts.right_leg.customLabel>
+  <Mech_Agrihand.corePart.parts.right_leg.parts.right_foot.customLabel>telapak kaki kanan</Mech_Agrihand.corePart.parts.right_leg.parts.right_foot.customLabel>
+  <!-- EN: light mech -->
+  <Mech_Light.label>mek ringan</Mech_Light.label>
+  <Mech_Light.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.sight_sensor.customLabel>sensor penglihatan</Mech_Light.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.sight_sensor.customLabel>
+  <Mech_Light.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.hearing_sensor.customLabel>sensor pendengaran</Mech_Light.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.hearing_sensor.customLabel>
+  <Mech_Light.corePart.parts.left_leg.customLabel>kaki kiri</Mech_Light.corePart.parts.left_leg.customLabel>
+  <Mech_Light.corePart.parts.left_leg.parts.left_foot.customLabel>telapak kaki kiri</Mech_Light.corePart.parts.left_leg.parts.left_foot.customLabel>
+  <Mech_Light.corePart.parts.right_leg.customLabel>kaki kanan</Mech_Light.corePart.parts.right_leg.customLabel>
+  <Mech_Light.corePart.parts.right_leg.parts.right_foot.customLabel>telapak kaki kanan</Mech_Light.corePart.parts.right_leg.parts.right_foot.customLabel>
+</LanguageData>

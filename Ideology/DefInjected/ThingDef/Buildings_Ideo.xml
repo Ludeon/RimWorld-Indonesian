@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: grand altar -->
+  <Altar_Grand.label>altar agung</Altar_Grand.label>
+  <!-- EN: A grand platform that plays a role in ideoligious rituals. -->
+  <Altar_Grand.description>Platform agung yang berperan dalam ritual ideologis.</Altar_Grand.description>
+  <!-- EN: large altar -->
+  <Altar_Large.label>altar besar</Altar_Large.label>
+  <!-- EN: A large platform that plays a role in ideoligious rituals. -->
+  <Altar_Large.description>Platform besar yang berperan dalam ritual ideologis.</Altar_Large.description>
+  <!-- EN: medium altar -->
+  <Altar_Medium.label>altar sedang</Altar_Medium.label>
+  <!-- EN: A medium platform that plays a role in ideoligious rituals. -->
+  <Altar_Medium.description>Platform sedang yang berperan dalam ritual ideologis.</Altar_Medium.description>
+  <!-- EN: small altar -->
+  <Altar_Small.label>altar kecil</Altar_Small.label>
+  <!-- EN: A small platform that plays a role in ideoligious rituals. -->
+  <Altar_Small.description>Platform kecil yang berperan dalam ritual ideologis.</Altar_Small.description>
+  <!-- EN: biosculpter pod -->
+  <BiosculpterPod.label>pod bioskulptor</BiosculpterPod.label>
+  <!-- EN: An immersion pod full of bioactive gel. It can perform a variety of biological alterations including age reversal and pleasure-giving.\n\nThe pod biotunes to its user at the end of a cycle. While biotuned, it cannot be used by anyone else, but cycles will complete 25% more quickly. Biotuning resets if the pod is unused for 80 days.\n\nThe pod consumes 200W of power while working, but only 50W on standby. -->
+  <BiosculpterPod.description>Pod perendaman penuh gel bioaktif. Ia dapat melakukan berbagai perubahan biologis termasuk pembalikan usia dan pemberian kesenangan.\n\nPod terbiotune ke penggunanya pada akhir siklus. Selagi terbiotune, ia tidak dapat digunakan orang lain, tetapi siklus akan selesai 25% lebih cepat. Biotuning diatur ulang bila pod tidak digunakan selama 80 hari.\n\nPod mengonsumsi daya 200W selagi bekerja, tetapi hanya 50W saat siaga.</BiosculpterPod.description>
+  <!-- EN: medic -->
+  <BiosculpterPod.comps.CompBiosculpterPod_MedicCycle.label>medis</BiosculpterPod.comps.CompBiosculpterPod_MedicCycle.label>
+  <!-- EN: Heal all fresh wounds, blood loss, and one random infectious disease. -->
+  <BiosculpterPod.comps.CompBiosculpterPod_MedicCycle.description>Sembuhkan semua luka segar, kehilangan darah, dan satu penyakit menular acak.</BiosculpterPod.comps.CompBiosculpterPod_MedicCycle.description>
+  <!-- EN: bioregeneration -->
+  <BiosculpterPod.comps.CompBiosculpterPod_RegenerationCycle.label>bioregeneration</BiosculpterPod.comps.CompBiosculpterPod_RegenerationCycle.label>
+  <!-- EN: Heal all fresh wounds, heal one random permanent injury, and restore small missing body parts like fingers and toes. -->
+  <BiosculpterPod.comps.CompBiosculpterPod_RegenerationCycle.description>Sembuhkan semua luka segar, sembuhkan satu cedera permanen acak, dan pulihkan bagian tubuh kecil yang hilang seperti jari dan jari kaki.</BiosculpterPod.comps.CompBiosculpterPod_RegenerationCycle.description>
+  <!-- EN: age reversal -->
+  <BiosculpterPod.comps.CompBiosculpterPod_AgeReversalCycle.label>pembalikan usia</BiosculpterPod.comps.CompBiosculpterPod_AgeReversalCycle.label>
+  <!-- EN: Reverse {DURATION} of aging. -->
+  <BiosculpterPod.comps.CompBiosculpterPod_AgeReversalCycle.description>Balikkan {DURATION} penuaan.</BiosculpterPod.comps.CompBiosculpterPod_AgeReversalCycle.description>
+  <!-- EN: pleasure -->
+  <BiosculpterPod.comps.CompBiosculpterPod_PleasureCycle.label>kesenangan</BiosculpterPod.comps.CompBiosculpterPod_PleasureCycle.label>
+  <!-- EN: Temporarily reshape the nervous system to deliver elevated levels of happiness for a time. -->
+  <BiosculpterPod.comps.CompBiosculpterPod_PleasureCycle.description>Bentuk ulang sementara sistem saraf untuk memberi tingkat kebahagiaan yang meningkat untuk sementara.</BiosculpterPod.comps.CompBiosculpterPod_PleasureCycle.description>
+  <!-- EN: burnbong -->
+  <Burnbong.label>burnbong</Burnbong.label>
+  <!-- EN: A wood structure packed with smokeleaf. It can be ignited during a ritual and produce a huge amount of smokeleaf smoke for a few hours, after which it is destroyed. -->
+  <Burnbong.description>Struktur kayu penuh smokeleaf. Ia dapat dinyalakan selama ritual dan menghasilkan asap smokeleaf dalam jumlah besar selama beberapa jam, setelah itu ia hancur.</Burnbong.description>
+  <!-- EN: cannibal platter -->
+  <CannibalPlatter.label>piring kanibal</CannibalPlatter.label>
+  <!-- EN: An area of floor covered with pre-chopped and arranged human meat ready for a cannibal feast. -->
+  <CannibalPlatter.description>Area lantai tertutup daging manusia yang telah dipotong dan diatur siap untuk pesta kanibal.</CannibalPlatter.description>
+  <!-- EN: christmas tree -->
+  <ChristmasTree.label>pohon natal</ChristmasTree.label>
+  <!-- EN: A celebratory tree decorated with ornaments and lights traditionally made as part of Christmas celebrations. -->
+  <ChristmasTree.description>Pohon perayaan didekorasi ornamen dan lampu yang secara tradisional dibuat sebagai bagian perayaan Natal.</ChristmasTree.description>
+  <!-- EN: darktorch -->
+  <Darktorch.label>obor gelap</Darktorch.label>
+  <!-- EN: A specially-treated wooden torch that produces a dim light over a large area. People who prefer darklight work best with this light source. Can be automatically refueled with wood. Produces a small amount of heat. -->
+  <Darktorch.description>Obor kayu yang diperlakukan khusus yang menghasilkan cahaya remang di area luas. Orang yang menyukai cahaya gelap bekerja terbaik dengan sumber cahaya ini. Dapat diisi ulang otomatis dengan kayu. Menghasilkan sedikit panas.</Darktorch.description>
+  <!-- EN: fungus darktorch -->
+  <DarktorchFungus.label>obor gelap jamur</DarktorchFungus.label>
+  <!-- EN: A specially-treated fungus torch that produces a dim light over a large area. People who prefer darklight work best with this light source. Can be automatically refueled with raw fungus. Produces a small amount of heat. -->
+  <DarktorchFungus.description>Obor jamur yang diperlakukan khusus yang menghasilkan cahaya remang di area luas. Orang yang menyukai cahaya gelap bekerja terbaik dengan sumber cahaya ini. Dapat diisi ulang otomatis dengan jamur mentah. Menghasilkan sedikit panas.</DarktorchFungus.description>
+  <!-- EN: effigy -->
+  <Effigy.label>patung tiruan</Effigy.label>
+  <!-- EN: A rough wooden frame in the shape of a human, ready to be burned as part of a ritual. -->
+  <Effigy.description>Rangka kayu kasar berbentuk manusia, siap dibakar sebagai bagian ritual.</Effigy.description>
+  <!-- EN: ideogram -->
+  <Ideogram.label>ideogram</Ideogram.label>
+  <!-- EN: A large image drawn on the ground and reinforced with metal edges. It is used as a focus for rituals. -->
+  <Ideogram.description>Gambar besar digambar di tanah dan diperkuat tepi logam. Dipakai sebagai fokus ritual.</Ideogram.description>
+  <!-- EN: incense shrine -->
+  <IncenseShrine.label>kuil dupa</IncenseShrine.label>
+  <!-- EN: A collection of packed incense containers. It can be ignited and produce a powerful incense effect as a focus for rituals. It is destroyed after it burns down. -->
+  <IncenseShrine.description>Kumpulan wadah dupa terkemas. Ia dapat dinyalakan dan menghasilkan efek dupa kuat sebagai fokus ritual. Ia hancur setelah terbakar habis.</IncenseShrine.description>
+  <!-- EN: neural supercharger -->
+  <NeuralSupercharger.label>supercharger neural</NeuralSupercharger.label>
+  <!-- EN: A neuron-sensitizing device that can deliver one neural supercharge each day. A person with a neural supercharge will think and learn faster, but will also consume more food. The effect wears off in one day. Neural superchargers consume a lot of electricity. -->
+  <NeuralSupercharger.description>Perangkat pengindera neuron yang dapat memberi satu supercharge neural setiap hari. Orang dengan supercharge neural akan berpikir dan belajar lebih cepat, tetapi juga mengonsumsi lebih banyak makanan. Efeknya hilang dalam satu hari. Supercharger neural mengonsumsi banyak listrik.</NeuralSupercharger.description>
+  <!-- EN: Get neural supercharge -->
+  <NeuralSupercharger.comps.CompNeuralSupercharger.jobString>Dapatkan supercharge neural</NeuralSupercharger.comps.CompNeuralSupercharger.jobString>
+  <!-- EN: pyre -->
+  <Pyre.label>tumpukan kayu bakar</Pyre.label>
+  <!-- EN: A wooden tower for ritual burning. -->
+  <Pyre.description>Menara kayu untuk pembakaran ritual.</Pyre.description>
+  <!-- EN: ritual spot -->
+  <RitualSpot.label>tempat ritual</RitualSpot.label>
+  <!-- EN: A spot for carrying out certain kinds of rituals. -->
+  <RitualSpot.description>Tempat untuk menjalankan jenis ritual tertentu.</RitualSpot.description>
+  <!-- EN: sacrificial flag -->
+  <SacrificialFlag.label>bendera korban</SacrificialFlag.label>
+  <!-- EN: A flag representing enemies, ready to be burned as part of a ritual. -->
+  <SacrificialFlag.description>Bendera mewakili musuh, siap dibakar sebagai bagian ritual.</SacrificialFlag.description>
+  <!-- EN: sleep accelerator -->
+  <SleepAccelerator.label>akselerator tidur</SleepAccelerator.label>
+  <!-- EN: A bedside device that accelerates the sleeper's circadian rhythm. This speeds up sleep, but consumes a lot of electricity and also causes increased hunger. It must be placed directly adjacent to and facing the head of the bed. Placing more than one sleep accelerator near the same bed has no effect. -->
+  <SleepAccelerator.description>Perangkat di samping tempat tidur yang mempercepat ritme sirkadian penidur. Ini mempercepat tidur, tetapi mengonsumsi banyak listrik dan juga menyebabkan lapar meningkat. Harus ditempatkan langsung bersebelahan dan menghadap kepala tempat tidur. Menempatkan lebih dari satu akselerator tidur di dekat tempat tidur yang sama tidak berdampak.</SleepAccelerator.description>
+</LanguageData>

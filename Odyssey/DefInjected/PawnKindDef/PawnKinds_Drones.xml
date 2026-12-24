@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: hunter drone -->
+  <Drone_Hunter.label>drone pemburu</Drone_Hunter.label>
+  <!-- EN: hunter drones -->
+  <Drone_Hunter.labelPlural>drone pemburu</Drone_Hunter.labelPlural>
+  <!-- EN: sentry drone -->
+  <Drone_Sentry.label>drone penjaga</Drone_Sentry.label>
+  <!-- EN: sentry drones -->
+  <Drone_Sentry.labelPlural>drone penjaga</Drone_Sentry.labelPlural>
+  <!-- EN: wasp -->
+  <Drone_Wasp.label>tawon</Drone_Wasp.label>
+  <!-- EN: wasps -->
+  <Drone_Wasp.labelPlural>tawon</Drone_Wasp.labelPlural>
+</LanguageData>

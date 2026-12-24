@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: alligator -->
+  <Alligator.label>buaya</Alligator.label>
+  <Alligator.labelPlural>buaya</Alligator.labelPlural>
+  <!-- EN: alpha thrumbo -->
+  <AlphaThrumbo.label>alfa thrumbo</AlphaThrumbo.label>
+  <AlphaThrumbo.labelPlural>alfa thrumbo</AlphaThrumbo.labelPlural>
+  <AlphaThrumbo.lifeStages.alpha_thrumbo_calf.label>betis alfa thrumbo</AlphaThrumbo.lifeStages.alpha_thrumbo_calf.label>
+  <AlphaThrumbo.lifeStages.alpha_thrumbo_calf.labelPlural>betis alfa thrumbo</AlphaThrumbo.lifeStages.alpha_thrumbo_calf.labelPlural>
+  <!-- EN: badger -->
+  <Badger.label>luak</Badger.label>
+  <Badger.labelPlural>luak</Badger.labelPlural>
+  <!-- EN: bog hound -->
+  <BogHound.label>anjing rawa</BogHound.label>
+  <BogHound.labelPlural>anjing rawa</BogHound.labelPlural>
+  <BogHound.lifeStages.bog_hound_puppy.label>anak anjing rawa</BogHound.lifeStages.bog_hound_puppy.label>
+  <BogHound.lifeStages.bog_hound_puppy.labelPlural>anak anjing rawa</BogHound.lifeStages.bog_hound_puppy.labelPlural>
+  <!-- EN: bullfrog -->
+  <Bullfrog.label>katak</Bullfrog.label>
+  <Bullfrog.labelPlural>katak</Bullfrog.labelPlural>
+  <!-- EN: scimitar cat -->
+  <Cat_Scimitar.label>kucing pedang</Cat_Scimitar.label>
+  <Cat_Scimitar.labelPlural>kucing pedang</Cat_Scimitar.labelPlural>
+  <!-- EN: colossus toad -->
+  <ColossusToad.label>katak raksasa</ColossusToad.label>
+  <ColossusToad.labelPlural>katak raksasa</ColossusToad.labelPlural>
+  <!-- EN: gorilla -->
+  <Gorilla.label>gorila</Gorilla.label>
+  <Gorilla.labelPlural>gorila</Gorilla.labelPlural>
+  <!-- EN: hippo -->
+  <Hippo.label>kuda nil</Hippo.label>
+  <Hippo.labelPlural>kuda nil</Hippo.labelPlural>
+  <!-- EN: lava snail -->
+  <LavaSnail.label>siput lava</LavaSnail.label>
+  <LavaSnail.labelPlural>siput lava</LavaSnail.labelPlural>
+  <Mastodon.lifeStages.mastodon_calf.label>anak sapi mastodon</Mastodon.lifeStages.mastodon_calf.label>
+  <Mastodon.lifeStages.mastodon_calf.labelPlural>betis mastodon</Mastodon.lifeStages.mastodon_calf.labelPlural>
+  <!-- EN: mink -->
+  <Mink.label>cerpelai</Mink.label>
+  <Mink.labelPlural>cerpelai</Mink.labelPlural>
+  <!-- EN: monitor lizard -->
+  <MonitorLizard.label>biawak</MonitorLizard.label>
+  <MonitorLizard.labelPlural>biawak</MonitorLizard.labelPlural>
+  <!-- EN: moose -->
+  <Moose.label>rusa besar</Moose.label>
+  <!-- EN: moose -->
+  <Moose.labelPlural>rusa besar</Moose.labelPlural>
+  <Moose.lifeStages.moose_calf.label>anak rusa</Moose.lifeStages.moose_calf.label>
+  <Moose.lifeStages.moose_calf.labelPlural>anak rusa</Moose.lifeStages.moose_calf.labelPlural>
+  <!-- EN: muskoxen -->
+  <Muskox.labelPlural>muskox</Muskox.labelPlural>
+  <Muskox.lifeStages.muskox_calf.label>betis muskox</Muskox.lifeStages.muskox_calf.label>
+  <Muskox.lifeStages.muskox_calf.labelPlural>betis muskox</Muskox.lifeStages.muskox_calf.labelPlural>
+  <!-- EN: porcupine -->
+  <Porcupine.label>landak</Porcupine.label>
+  <Porcupine.labelPlural>landak</Porcupine.labelPlural>
+  <!-- EN: prairie dog -->
+  <PrairieDog.label>anjing padang rumput</PrairieDog.label>
+  <PrairieDog.labelPlural>anjing padang rumput</PrairieDog.labelPlural>
+  <!-- EN: tiger -->
+  <Tiger.label>harimau</Tiger.label>
+  <Tiger.labelFemale>harimau</Tiger.labelFemale>
+  <Tiger.labelFemalePlural>harimau</Tiger.labelFemalePlural>
+  <Tiger.labelMale>harimau</Tiger.labelMale>
+  <Tiger.labelMalePlural>harimau</Tiger.labelMalePlural>
+  <Tiger.labelPlural>harimau</Tiger.labelPlural>
+  <!-- EN: greatwolf -->
+  <Wolf_Great.label>serigala besar</Wolf_Great.label>
+  <!-- EN: greatwolves -->
+  <Wolf_Great.labelPlural>serigala besar</Wolf_Great.labelPlural>
+  <Wolf_Great.lifeStages.greatwolf_puppy.label>anak anjing serigala besar</Wolf_Great.lifeStages.greatwolf_puppy.label>
+  <Wolf_Great.lifeStages.greatwolf_puppy.labelPlural>anak anjing serigala besar</Wolf_Great.lifeStages.greatwolf_puppy.labelPlural>
+  <!-- EN: wolverine -->
+  <Wolverine.label>serigala</Wolverine.label>
+  <Wolverine.labelPlural>serigala</Wolverine.labelPlural>
+  <Mastodon.label>mastodon</Mastodon.label>
+  <Muskox.label>muskox</Muskox.label>
+</LanguageData>

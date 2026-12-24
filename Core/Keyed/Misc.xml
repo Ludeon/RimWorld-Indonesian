@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Autosaving>Menyimpan otomatis</Autosaving>
+  <GameStartDialog>Kalian bertiga terbangun di dalam sarkofagus tidur krio oleh suara sirene dan logam yang terkoyak. Kalian hampir tidak sempat mencapai kapsul penyelamat sebelum kapal hancur berkeping-keping.\n\nBeberapa waktu kemudian, kalian mendarat di dunia pinggiran yang tidak dikenal ini.\n\nSaat pecahan kapal bintang yang hancur berjatuhan di sekeliling kalian, kalian mulai menyusun rencana untuk bertahan hidup.</GameStartDialog>
+  <Colony>Koloni</Colony>
+  <ChangeLanguageFromMainMenu>Bahasa hanya dapat diubah dari layar opsi di menu utama.</ChangeLanguageFromMainMenu>
+  <AndLower>dan</AndLower>
+  <DisabledLower>nonaktif</DisabledLower>
+  <VersionIndicator>Versi {0}</VersionIndicator>
+  <GameVersionIndicator>Versi permainan</GameVersionIndicator>
+  <DevelopmentBuildLower>build pengembangan</DevelopmentBuildLower>
+  <CompiledOn>Dikompilasi {0}</CompiledOn>
+  <LoggedIntoSteamAs>Masuk ke Steam sebagai {0}</LoggedIntoSteamAs>
+  <ToCommaListAnd>{0} dan {1}</ToCommaListAnd>
+  <ToCommaListOr>{0} atau {1}</ToCommaListOr>
+  <Yes>Ya</Yes>
+  <No>Tidak</No>
+  <NoSubject>Tidak ada {0}</NoSubject>
+  <New>baru</New>
+  <Gender>Jenis kelamin</Gender>
+  <Sex>Jenis kelamin</Sex>
+  <min>min</min>
+  <max>maks</max>
+  <chance>peluang</chance>
+  <context>konteks</context>
+  <multiplier>pengali</multiplier>
+  <damage>kerusakan</damage>
+  <radius>radius</radius>
+  <expired>kedaluwarsa</expired>
+  <durationDays>durasi (hari)</durationDays>
+  <intervalDays>interval (hari)</intervalDays>
+  <delayDays>jeda (hari)</delayDays>
+  <repeat>ulangi</repeat>
+  <default>bawaan</default>
+  <distance>jarak</distance>
+  <YesUppercase>YA</YesUppercase>
+  <NoUppercase>TIDAK</NoUppercase>
+  <kg>kg</kg>
+  <Day>Hari</Day>
+  <day>hari</day>
+  <Default>Bawaan</Default>
+  <Average>Rata-rata</Average>
+  <Cause>Penyebab</Cause>
+  <Etc>dll.</Etc>
+  <MoneyFormat>${0}</MoneyFormat>
+  <Factors>Faktor</Factors>
+  <Uses>Penggunaan</Uses>
+  <Translation>Terjemahan</Translation>
+  <minDays>min (hari)</minDays>
+  <maxDays>maks (hari)</maxDays>
+  <Processing>Memproses</Processing>
+  <Inspect>Periksa</Inspect>
+  <Edit>Ubah</Edit>
+  <MeatLabel>Daging {0}</MeatLabel>
+  <MeatDesc>Daging mentah hasil pemotongan. Bisa dimasak menjadi hidangan atau dimakan mentah.</MeatDesc>
+  <MeatInsectDesc>Daging mentah hasil pemotongan. Jika terpaksa, bisa dimasak menjadi hidangan atau bahkan dimakan mentah. Sangat tidak menggugah selera.</MeatInsectDesc>
+  <MeatHumanDesc>Daging mentah hasil pemotongan. Bisa dimasak menjadi hidangan atau dimakan mentah, meskipun kebanyakan manusia tidak menyukai gagasan itu.</MeatHumanDesc>
+  <TechprintLabel>cetak teknologi ({PROJECT_label})</TechprintLabel>
+  <TechprintDesc>Ini adalah cetak teknologi untuk proyek penelitian “{PROJECT_label}”.\n\nBentuk fisik cetak teknologi beragam, mulai dari secarik kertas berisi diagram hingga mesin pengajaran canggih yang dapat beroperasi sendiri. Apa pun bentuknya, fungsinya sama. Cetak teknologi memberi peneliti keyakinan bahwa suatu gagasan dapat diwujudkan dan gambaran kasar tentang rancangan yang digunakan masyarakat yang lebih maju.\n\nPeneliti membutuhkan pengetahuan dasar dari cetak teknologi untuk mengetahui dari mana harus memulai penelitian suatu teknologi. Setelah cukup banyak cetak teknologi diterapkan, barulah peneliti dapat memahami detail cara memanfaatkan teknologi itu dalam situasi khususmu.\n\nMenerapkan cetak teknologi pada proyek yang masih memiliki kemajuan akan memenuhi setengah dari sisa progres penelitian. Selain itu, peneliti selalu memperoleh peningkatan keahlian intelektual saat menerapkan cetak teknologi, bahkan pada teknologi yang sudah selesai diteliti.</TechprintDesc>
+  <Unlocks>Membuka</Unlocks>
+  <CorpseLabel>Mayat {0}</CorpseLabel>
+  <CorpseDesc>Jasad {0} yang telah mati.</CorpseDesc>
+  <DeadLabel>{1_label} (mati)</DeadLabel>
+  <RoughStoneTerrainLabel>{0} kasar</RoughStoneTerrainLabel>
+  <RoughStoneTerrainDesc>Tanah {0} alami yang kasar.</RoughStoneTerrainDesc>
+  <RoughHewnStoneTerrainLabel>{0} pahat kasar</RoughHewnStoneTerrainLabel>
+  <RoughHewnStoneTerrainDesc>Lantai {0} alami yang dipahat kasar.</RoughHewnStoneTerrainDesc>
+  <SmoothStoneTerrainLabel>{0} halus</SmoothStoneTerrainLabel>
+  <SmoothStoneTerrainDesc>Lantai {0} alami yang dihaluskan.</SmoothStoneTerrainDesc>
+  <BlueprintLabelExtra> (cetak biru)</BlueprintLabelExtra>
+  <FrameLabelExtra> (rangka bangunan)</FrameLabelExtra>
+  <FactionUnaffiliated>Tidak berafiliasi</FactionUnaffiliated>
+  <StillWishContinue>Tetap lanjutkan?</StillWishContinue>
+  <BabyTalk>ba,bah,boo,buh,ga,gah,goo,nyah,na,nah,noo,woo,wah,wuh,ma,mah</BabyTalk>
+  <ThingMadeOfStuffLabel>{0} {1}</ThingMadeOfStuffLabel>
+  <SomeonesRoom>{PAWN_labelShort} punya {1}</SomeonesRoom>
+  <CouplesRoom>{PAWN1_labelShort} dan {PAWN2_labelShort} punya {2}</CouplesRoom>
+  <StatRelatesToCurrentRoom>Penting untuk jenis ruangan ini.</StatRelatesToCurrentRoom>
+  <DeepResourceRemaining>{COUNT} {RESOURCE_label} tersisa di bawah tanah di sini.</DeepResourceRemaining>
+  <VariousLabel>(berbagai macam)</VariousLabel>
+  <ColonistDied>Kolonis meninggal</ColonistDied>
+  <North>Utara</North>
+  <South>Selatan</South>
+  <West>Barat</West>
+  <East>Timur</East>
+  <ApplyingTechprint>menerapkan cetak teknologi ({0})</ApplyingTechprint>
+  <VariantOf>varian dari</VariantOf>
+  <BornOfParents>lahir dari {0}</BornOfParents>
+  <ParentsUnknown>orang tua tidak diketahui</ParentsUnknown>
+  <Colonist>kolonis</Colonist>
+</LanguageData>

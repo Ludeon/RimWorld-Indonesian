@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: awoken corpse -->
+  <AwokenCorpse.label>mayat bangkit</AwokenCorpse.label>
+  <!-- EN: ghoul -->
+  <Ghoul.label>ghoul</Ghoul.label>
+  <!-- EN: A person who has been turned into a ghoul.\n\nAbout ghouls: Ghouls are engineered murder machines, twisted by dark psychic influences.\n\nGhouls are very dangerous in melee combat. However, the process of their creation leaves them incapable of higher levels of thought, preventing them from holding weapons or tools. They cannot work and outside combat they wander in a half-conscious stupor.\n\nMany people find the constant twitching of ghouls disturbing. More disturbing is their dependence on raw meat. If they go hungry they will turn hostile, even attacking their creators to sate their hunger. -->
+  <Ghoul.description>Orang yang telah diubah menjadi ghoul.\n\nTentang ghoul: Ghoul adalah mesin pembunuh hasil rekayasa, diputarbalikkan oleh pengaruh psikis gelap.\n\nGhoul sangat berbahaya dalam pertarungan jarak dekat. Namun, proses penciptaannya membuat mereka tidak mampu berpikir tingkat tinggi, mencegah mereka memegang senjata atau alat. Mereka tidak dapat bekerja dan di luar pertarungan mereka mengembara dalam stupor setengah sadar.\n\nBanyak orang merasa kedutan konstan ghoul mengganggu. Lebih mengganggu adalah ketergantungan mereka pada daging mentah. Jika kelaparan mereka akan menjadi bermusuhan, bahkan menyerang pencipta mereka untuk memuaskan lapar.</Ghoul.description>
+  <!-- EN: One of your ghouls has died. -->
+  <Ghoul.deathLetter>Salah satu ghoulmu telah mati.</Ghoul.deathLetter>
+  <!-- EN: Unlike regular colonists, ghouls do not need to be buried and their death will not upset others. You may choose to bury them should you wish. -->
+  <Ghoul.deathLetterExtra>Tidak seperti pemukim biasa, ghoul tidak perlu dikuburkan dan kematian mereka tidak akan mengganggu orang lain. Kamu boleh memilih menguburkannya jika mau.</Ghoul.deathLetterExtra>
+  <!-- EN: teeth -->
+  <Ghoul.tools.teeth.label>gigi</Ghoul.tools.teeth.label>
+  <!-- EN: left claw -->
+  <Ghoul.tools.left_claw.label>cakar kiri</Ghoul.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Ghoul.tools.left_claw.labelNoLocation>cakar</Ghoul.tools.left_claw.labelNoLocation>
+  <!-- EN: right claw -->
+  <Ghoul.tools.right_claw.label>cakar kanan</Ghoul.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Ghoul.tools.right_claw.labelNoLocation>cakar</Ghoul.tools.right_claw.labelNoLocation>
+  <!-- EN: shambler -->
+  <Shambler.label>shambler</Shambler.label>
+  <!-- EN: A creature who has been raised from the dead by corrupted nano-scale archites.\n\nAbout shamblers: Shamblers are corpses which have been reanimated by archotechnology. They attack living creatures relentlessly and their immunity to pain makes them difficult to kill. However, the archites which animate them cannot sustain the rotting body for long, so shamblers expire after a few days of movement.\n\nThere are ways to raise your own shamblers and make yourself invisible to them, so they attack only outsiders. -->
+  <Shambler.description>Makhluk yang telah dibangkitkan dari kematian oleh arkite berskala nano yang terkontaminasi.\n\nTentang shambler: Shambler adalah mayat yang telah dihidupkan kembali oleh arkoteknologi. Mereka menyerang makhluk hidup tanpa henti dan kekebalan mereka terhadap rasa sakit membuat mereka sulit dibunuh. Namun, arkite yang menghidupkan mereka tidak dapat menopang tubuh busuk itu lama, jadi shambler kedaluwarsa setelah beberapa hari bergerak.\n\nAda cara untuk membangkitkan shamblermu sendiri dan membuat dirimu tak terlihat bagi mereka, sehingga mereka hanya menyerang orang luar.</Shambler.description>
+  <!-- EN: shambler -->
+  <Shambler.namePrefix>shambler </Shambler.namePrefix>
+  <!-- EN: Shambler wounds -->
+  <Shambler.renderNodeProperties.0.debugLabel>Luka shambler</Shambler.renderNodeProperties.0.debugLabel>
+  <!-- EN: Shambler wounds -->
+  <Shambler.renderNodeProperties.1.debugLabel>Luka shambler</Shambler.renderNodeProperties.1.debugLabel>
+  <!-- EN: teeth -->
+  <Shambler.tools.teeth.label>gigi</Shambler.tools.teeth.label>
+  <!-- EN: left hand -->
+  <Shambler.tools.left_hand.label>tangan kiri</Shambler.tools.left_hand.label>
+  <!-- EN: hand -->
+  <Shambler.tools.left_hand.labelNoLocation>tangan</Shambler.tools.left_hand.labelNoLocation>
+  <!-- EN: right hand -->
+  <Shambler.tools.right_hand.label>tangan kanan</Shambler.tools.right_hand.label>
+  <!-- EN: hand -->
+  <Shambler.tools.right_hand.labelNoLocation>tangan</Shambler.tools.right_hand.labelNoLocation>
+</LanguageData>

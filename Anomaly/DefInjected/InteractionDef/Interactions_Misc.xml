@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: creepy words -->
+  <CreepyWords.label>kata-kata menyeramkan</CreepyWords.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [rambled] about [subjectInsane].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [rambled] [darkSpeechAdverb] about [subjectInsane].</li>
+  -->
+  <CreepyWords.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [rambled] tentang [subjectInsane].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [rambled] [darkSpeechAdverb] tentang [subjectInsane].</li>
+  </CreepyWords.logRulesInitiator.rulesStrings>
+  <!-- EN: strange chat -->
+  <DisturbingChat.label>obrolan aneh</DisturbingChat.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [disturbed] [RECIPIENT_nameDef] by [talkingAbout] [subjectDisturbing].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spoke] [darkSpeechAdverb] to [RECIPIENT_nameDef] about [subjectDisturbing].</li>
+    <li>spoke-&gt;spoke</li>
+    <li>spoke-&gt;muttered</li>
+    <li>spoke-&gt;stammered</li>
+    <li>spoke-&gt;whined</li>
+    <li>spoke-&gt;grunted</li>
+    <li>spoke-&gt;mumbled</li>
+    <li>spoke(p=5)-&gt;[rambled]</li>
+    <li>subjectDisturbing-&gt;[subjectDarkStudy]</li>
+    <li>subjectDisturbing-&gt;[subjectInsane]</li>
+    <li>disturbed-&gt;disturbed</li>
+    <li>disturbed-&gt;horrified</li>
+    <li>disturbed-&gt;frightened</li>
+    <li>disturbed-&gt;upset</li>
+    <li>disturbed-&gt;perturbed</li>
+    <li>disturbed-&gt;unsettled</li>
+    <li>disturbed-&gt;disconcerted</li>
+    <li>disturbed-&gt;unnerved</li>
+    <li>disturbed-&gt;alarmed</li>
+    <li>disturbed-&gt;distressed</li>
+    <li>disturbed-&gt;dismayed</li>
+    <li>maybeDarkSpeechAdverb-&gt;</li>
+    <li>maybeDarkSpeechAdverb-&gt;[darkSpeechAdverb]</li>
+    <li>talkingAbout-&gt;describing</li>
+    <li>talkingAbout-&gt;explaining</li>
+    <li>talkingAbout-&gt;moaning [maybeDarkSpeechAdverb] about</li>
+    <li>talkingAbout-&gt;talking [maybeDarkSpeechAdverb] about</li>
+    <li>talkingAbout-&gt;ranting [maybeDarkSpeechAdverb] about</li>
+    <li>talkingAbout-&gt;going into detail about</li>
+  -->
+  <DisturbingChat.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [disturbed] [RECIPIENT_nameDef] dengan [talkingAbout] [subjectDisturbing].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spoke] [darkSpeechAdverb] kepada [RECIPIENT_nameDef] tentang [subjectDisturbing].</li>
+    <li>spoke-&gt;berbicara</li>
+    <li>spoke-&gt;bergumam</li>
+    <li>spoke-&gt;gagap</li>
+    <li>spoke-&gt;merengek</li>
+    <li>spoke-&gt;menggerutu</li>
+    <li>spoke-&gt;bergumam pelan</li>
+    <li>spoke(p=5)-&gt;[rambled]</li>
+    <li>subjectDisturbing-&gt;[subjectDarkStudy]</li>
+    <li>subjectDisturbing-&gt;[subjectInsane]</li>
+    <li>disturbed-&gt;mengganggu</li>
+    <li>disturbed-&gt;mengerikan</li>
+    <li>disturbed-&gt;menakutkan</li>
+    <li>disturbed-&gt;menggelisahkan</li>
+    <li>disturbed-&gt;terganggu</li>
+    <li>disturbed-&gt;gelisah</li>
+    <li>disturbed-&gt;tidak tenang</li>
+    <li>disturbed-&gt;gugup</li>
+    <li>disturbed-&gt;teralarm</li>
+    <li>disturbed-&gt;tertekan</li>
+    <li>disturbed-&gt;kecewa</li>
+    <li>maybeDarkSpeechAdverb-&gt;</li>
+    <li>maybeDarkSpeechAdverb-&gt;[darkSpeechAdverb]</li>
+    <li>talkingAbout-&gt;mendeskripsikan</li>
+    <li>talkingAbout-&gt;menjelaskan</li>
+    <li>talkingAbout-&gt;merintih [maybeDarkSpeechAdverb] tentang</li>
+    <li>talkingAbout-&gt;berbicara [maybeDarkSpeechAdverb] tentang</li>
+    <li>talkingAbout-&gt;mengoceh [maybeDarkSpeechAdverb] tentang</li>
+    <li>talkingAbout-&gt;merinci tentang</li>
+  </DisturbingChat.logRulesInitiator.rulesStrings>
+  <!-- EN: inhuman rambling -->
+  <InhumanRambling.label>ocehan tak manusiawi</InhumanRambling.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [rambled] about [subjectInsane].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [rambled] [darkSpeechAdverb] about [subjectInsane].</li>
+  -->
+  <InhumanRambling.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [rambled] tentang [subjectInsane].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [rambled] [darkSpeechAdverb] tentang [subjectInsane].</li>
+  </InhumanRambling.logRulesInitiator.rulesStrings>
+  <!-- EN: interrogate identity -->
+  <InterrogateIdentity.label>interogasi identitas</InterrogateIdentity.label>
+  <!-- EN:
+    <li>askedAbout-&gt;interrogated [RECIPIENT_nameDef] about</li>
+    <li>askedAbout-&gt;asked [RECIPIENT_nameDef] about</li>
+    <li>askedAbout-&gt;pressed [RECIPIENT_nameDef] for details about</li>
+    <li>askedAbout-&gt;inquired [RECIPIENT_nameDef] about</li>
+    <li>askedAbout-&gt;grilled [RECIPIENT_nameDef] on</li>
+    <li>askedAbout-&gt;pushed [RECIPIENT_nameDef] for answers about</li>
+    <li>askedAbout-&gt;asked [RECIPIENT_nameDef] tricky questions about</li>
+    <li>askedAbout-&gt;tried to catch [RECIPIENT_nameDef] off-guard with questions about</li>
+    <li>askedAbout-&gt;screamed at [RECIPIENT_nameDef], demanding information about</li>
+    <li>askedAbout-&gt;bombarded [RECIPIENT_nameDef] with inquiries about</li>
+    <li>askedAbout-&gt;confronted [RECIPIENT_nameDef] regarding</li>
+    <li>askedAbout-&gt;pestered [RECIPIENT_nameDef] about</li>
+    <li>askedAbout-&gt;probed [RECIPIENT_nameDef] on the subject of</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] previous work</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] previous relationships with other factions</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] birth</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] upbringing</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] parents</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] old friends</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] romantic history</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] likes and dislikes</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] emotional responses to disturbing situations</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] food preferences</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] deepest fears</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] cherished memories</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] personal regrets</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] dreams and aspirations</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] reasons for joining [RECIPIENT_possessive] current faction</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] role in a past significant event</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] hobbies and pastimes</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] moral values and principles</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] motivations</li>
+    <li>identityTopic-&gt;reasons behind [RECIPIENT_possessive] major decisions</li>
+    <li>identityTopic-&gt;past traumatic experiences</li>
+    <li>identityTopic-&gt;human thought processes</li>
+    <li>identityTopic-&gt;childhood experiences</li>
+    <li>identityTopic-&gt;school experiences</li>
+    <li>identityTopic-&gt;cultural experiences</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [askedAbout] [identityTopic].</li>
+  -->
+  <InterrogateIdentity.logRulesInitiator.rulesStrings>
+    <li>askedAbout-&gt;menginterogasi [RECIPIENT_nameDef] tentang</li>
+    <li>askedAbout-&gt;menanyakan [RECIPIENT_nameDef] tentang</li>
+    <li>askedAbout-&gt;menekan [RECIPIENT_nameDef] untuk detail tentang</li>
+    <li>askedAbout-&gt;bertanya kepada [RECIPIENT_nameDef] tentang</li>
+    <li>askedAbout-&gt;mendesak [RECIPIENT_nameDef] tentang</li>
+    <li>askedAbout-&gt;mendorong [RECIPIENT_nameDef] untuk jawaban tentang</li>
+    <li>askedAbout-&gt;menanyakan pertanyaan rumit kepada [RECIPIENT_nameDef] tentang</li>
+    <li>askedAbout-&gt;mencoba membuat [RECIPIENT_nameDef] lengah dengan pertanyaan tentang</li>
+    <li>askedAbout-&gt;berteriak pada [RECIPIENT_nameDef], menuntut informasi tentang</li>
+    <li>askedAbout-&gt;membombardir [RECIPIENT_nameDef] dengan pertanyaan tentang</li>
+    <li>askedAbout-&gt;menghadapi [RECIPIENT_nameDef] mengenai</li>
+    <li>askedAbout-&gt;mengganggu [RECIPIENT_nameDef] dengan pertanyaan tentang</li>
+    <li>askedAbout-&gt;menyelidiki [RECIPIENT_nameDef] mengenai topik</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] pekerjaan sebelumnya</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] hubungan sebelumnya dengan faksi lain</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] kelahiran</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] pengasuhan</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] orang tua</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] teman lama</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] riwayat romantis</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] kesukaan dan ketidaksukaan</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] respons emosional terhadap situasi mengganggu</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] preferensi makanan</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] ketakutan terdalam</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] kenangan berharga</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] penyesalan pribadi</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] mimpi dan aspirasi</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] alasan bergabung dengan faksi saat ini [RECIPIENT_possessive]</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] peran dalam peristiwa penting masa lalu</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] hobi dan waktu luang</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] nilai dan prinsip moral</li>
+    <li>identityTopic-&gt;[RECIPIENT_possessive] motivasi</li>
+    <li>identityTopic-&gt;alasan di balik keputusan besar [RECIPIENT_possessive]</li>
+    <li>identityTopic-&gt;pengalaman traumatis masa lalu</li>
+    <li>identityTopic-&gt;proses berpikir manusia</li>
+    <li>identityTopic-&gt;pengalaman masa kecil</li>
+    <li>identityTopic-&gt;pengalaman sekolah</li>
+    <li>identityTopic-&gt;pengalaman budaya</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [askedAbout] [identityTopic].</li>
+  </InterrogateIdentity.logRulesInitiator.rulesStrings>
+  <!-- EN: occult teaching -->
+  <OccultTeaching.label>pengajaran okultisme</OccultTeaching.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] explained [INITIATOR_possessive] theories about [subjectDarkStudy] to [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] shared [INITIATOR_possessive] ideas about [subjectDarkStudy] with [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] spoke about [subjectDarkStudy].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] went over the subject of [subjectDarkStudy].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] taught a lesson on [subjectDarkStudy].</li>
+  -->
+  <OccultTeaching.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] menjelaskan teori [INITIATOR_possessive] tentang [subjectDarkStudy] kepada [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] membagikan ide [INITIATOR_possessive] tentang [subjectDarkStudy] kepada [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] berbicara tentang [subjectDarkStudy].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] meninjau subjek [subjectDarkStudy].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] mengajarkan pelajaran tentang [subjectDarkStudy].</li>
+  </OccultTeaching.logRulesInitiator.rulesStrings>
+  <!-- EN: prisoner study -->
+  <PrisonerStudyAnomaly.label>studi tahanan</PrisonerStudyAnomaly.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] asked [RECIPIENT_nameDef] about [subjectDarkStudy].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] inquired about [subjectDarkStudy].</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef] mumbled about [subjectInsane].</li>
+  -->
+  <PrisonerStudyAnomaly.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] menanyakan kepada [RECIPIENT_nameDef] tentang [subjectDarkStudy].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] bertanya tentang [subjectDarkStudy].</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef] bergumam tentang [subjectInsane].</li>
+  </PrisonerStudyAnomaly.logRulesInitiator.rulesStrings>
+</LanguageData>

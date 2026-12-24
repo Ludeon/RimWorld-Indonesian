@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SaveButton>Simpan</SaveButton>
+  <ClearBinding>Hapus penetapan tombol</ClearBinding>
+  <ResetBinding>Atur ulang ke bawaan</ResetBinding>
+  <BindingButtonToolTip>Klik kiri untuk menetapkan tombol ini, atau klik kanan untuk melihat opsi.</BindingButtonToolTip>
+  <BindingButtonToolTipController>Tekan untuk menetapkan tombol ini, atau tekan pemicu kiri untuk melihat opsi.</BindingButtonToolTipController>
+  <PressAnyKeyOrEsc>Tekan tombol apa saja atau Esc untuk membatalkan...</PressAnyKeyOrEsc>
+  <PressAnyKeyOrEscController>Tekan tombol apa saja atau {Key:Cancel} untuk membatalkan...</PressAnyKeyOrEscController>
+  <KeyBindingOverwritten>Penetapan tombol diganti: {0}</KeyBindingOverwritten>
+</LanguageData>

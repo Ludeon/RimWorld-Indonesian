@@ -17,13 +17,14 @@
 ---
 
 ## 📌 Progress
-![Status Terjemahan](https://img.shields.io/badge/terjemahan-47,21%25-yellow)  
+![Status Terjemahan](https://img.shields.io/badge/terjemahan-100%25-green)  
 Lihat dokumen: [PROGRESS.md](PROGRESS.md)
 
+Terjemahan 1.7 lengkap untuk semua DLC (Core, Royalty, Ideology, Biotech, Anomaly, Odyssey) dengan struktur folder per-DLC. Sudah diuji dalam game: `TranslationReport.txt` bersih — 0 load errors, 0 missing keyed, 0 missing def-injected, 0 argument mismatches.
+
 **Target:**
-- [ ] Selesai: 30 Agustus 2025  
-- [ ] Uji coba di dalam game  
-- [ ] Submit ke Ludeon
+- [x] Terjemahan 1.7 lengkap (Core, Royalty, Ideology, Biotech, Anomaly, Odyssey)  
+- [x] Uji coba di dalam game  
 
 ---
 
@@ -36,6 +37,13 @@ Lihat dokumen: [PROGRESS.md](PROGRESS.md)
         <img src="https://avatars.githubusercontent.com/u/34961766?v=4" height="96"/><br/>
         <b>Ariq S. F. Ibrahim</b><br/>
         <code>@Rixenses</code>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Alkirhmdni">
+        <img src="https://avatars.githubusercontent.com/u/91581317?v=4" height="96"/><br/>
+        <b>Alki Rahmadani</b><br/>
+        <code>@Alkirhmdni</code>
       </a>
     </td>
   </tr>
@@ -81,5 +89,11 @@ Lihat dokumen: [PROGRESS.md](PROGRESS.md)
 ---
 
 ## ⚖️ Lisensi | License  
-Untuk informasi lisensi, kunjungi:  
+Terjemahan dalam repositori ini mengikuti kebijakan bahasa resmi Ludeon Studios:
 👉 [http://ludeon.com/forums/index.php?topic=2933.0](http://ludeon.com/forums/index.php?topic=2933.0)
+
+Dengan berkontribusi ke proyek ini, kamu setuju memberikan Ludeon Studios lisensi
+nonexclusive, transferable, perpetual, dan worldwide untuk menggunakan konten
+terjemahan dalam produk apa pun, dengan atau tanpa kredit, tanpa kompensasi.
+Kredit kontributor dicantumkan di [Core/LanguageInfo.xml](Core/LanguageInfo.xml)
+sehingga tampil di daftar kredit game.

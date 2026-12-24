@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SeedGenerator.rulePack.rulesStrings>
+    <li>r_seed(p=3)-&gt;[NamePerson]</li>
+    <li>r_seed-&gt;[Animal]</li>
+    <li>r_seed-&gt;[TerrainFeature]</li>
+    <li>r_seed-&gt;[PersonJob]</li>
+    <li>r_seed-&gt;[Enemy]</li>
+    <li>r_seed-&gt;[Gore]</li>
+    <li>r_seed-&gt;[Apparel]</li>
+    <li>r_seed-&gt;[AdjectiveAny]</li>
+    <li>r_seed-&gt;[ConceptAny]</li>
+    <li>r_seed-&gt;[Weapon]</li>
+    <li>r_seed-&gt;[Color]</li>
+    <li>r_seed-&gt;[Vegetable]</li>
+    <li>r_seed-&gt;[Game]</li>
+    <li>r_seed-&gt;[businessname]</li>
+    <li>r_seed-&gt;[businesstype]</li>
+    <li>r_seed-&gt;[Community]</li>
+  </SeedGenerator.rulePack.rulesStrings>
+</LanguageData>

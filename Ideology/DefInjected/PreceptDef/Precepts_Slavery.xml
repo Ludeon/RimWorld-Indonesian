@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: abhorrent -->
+  <Slavery_Abhorrent.label>sangat dibenci</Slavery_Abhorrent.label>
+  <!-- EN: Owning or trading human beings is deeply evil. -->
+  <Slavery_Abhorrent.description>Memiliki atau memperdagangkan manusia adalah kejahatan yang sangat dalam.</Slavery_Abhorrent.description>
+  <!-- EN: Each slave in colony -->
+  <Slavery_Abhorrent.comps.0.description>Setiap budak di koloni</Slavery_Abhorrent.comps.0.description>
+  <!-- EN: Someone sold a slave -->
+  <Slavery_Abhorrent.comps.5.description>Seseorang menjual budak</Slavery_Abhorrent.comps.5.description>
+  <!-- EN: acceptable -->
+  <Slavery_Acceptable.label>dapat diterima</Slavery_Acceptable.label>
+  <!-- EN: Slavery is a normal, unremarkable part of life. -->
+  <Slavery_Acceptable.description>Perbudakan adalah bagian kehidupan yang normal dan tidak luar biasa.</Slavery_Acceptable.description>
+  <!-- EN: disapproved -->
+  <Slavery_Disapproved.label>tidak disetujui</Slavery_Disapproved.label>
+  <!-- EN: Slavery is part of life, though it is extremely distasteful. -->
+  <Slavery_Disapproved.description>Perbudakan adalah bagian kehidupan, meskipun sangat tidak menyenangkan.</Slavery_Disapproved.description>
+  <!-- EN: Each slave in colony -->
+  <Slavery_Disapproved.comps.0.description>Setiap budak di koloni</Slavery_Disapproved.comps.0.description>
+  <!-- EN: Someone sold a slave -->
+  <Slavery_Disapproved.comps.5.description>Seseorang menjual budak</Slavery_Disapproved.comps.5.description>
+  <!-- EN: Someone enslaved a prisoner -->
+  <Slavery_Disapproved.comps.6.description>Seseorang memperbudak tahanan</Slavery_Disapproved.comps.6.description>
+  <!-- EN: honorable -->
+  <Slavery_Honorable.label>terhormat</Slavery_Honorable.label>
+  <!-- EN: One who owns and trades slaves should be honored and respected. -->
+  <Slavery_Honorable.description>Siapa pun yang memiliki dan memperdagangkan budak harus dihormati dan dihargai.</Slavery_Honorable.description>
+  <!-- EN: Each slave in colony -->
+  <Slavery_Honorable.comps.0.description>Setiap budak di koloni</Slavery_Honorable.comps.0.description>
+  <!-- EN: Someone sold a slave -->
+  <Slavery_Honorable.comps.6.description>Seseorang menjual budak</Slavery_Honorable.comps.6.description>
+  <!-- EN: Someone enslaved a prisoner -->
+  <Slavery_Honorable.comps.7.description>Seseorang memperbudak tahanan</Slavery_Honorable.comps.7.description>
+  <!-- EN: enslaved a prisoner -->
+  <Slavery_Honorable.comps.8.eventLabel>memperbudak tahanan</Slavery_Honorable.comps.8.eventLabel>
+  <!-- EN: horrible -->
+  <Slavery_Horrible.label>mengerikan</Slavery_Horrible.label>
+  <!-- EN: Owning or trading human beings is a horrible thing. -->
+  <Slavery_Horrible.description>Memiliki atau memperdagangkan manusia adalah hal yang mengerikan.</Slavery_Horrible.description>
+  <!-- EN: Each slave in colony -->
+  <Slavery_Horrible.comps.0.description>Setiap budak di koloni</Slavery_Horrible.comps.0.description>
+  <!-- EN: Someone sold a slave -->
+  <Slavery_Horrible.comps.5.description>Seseorang menjual budak</Slavery_Horrible.comps.5.description>
+  <!-- EN: Someone enslaved a prisoner -->
+  <Slavery_Horrible.comps.6.description>Seseorang memperbudak tahanan</Slavery_Horrible.comps.6.description>
+</LanguageData>

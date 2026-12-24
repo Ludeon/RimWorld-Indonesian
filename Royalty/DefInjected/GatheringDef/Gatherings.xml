@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: concert -->
+  <Concert.label>konser</Concert.label>
+  <!-- EN: The concert has been cancelled. -->
+  <Concert.calledOffMessage>Konser telah dibatalkan.</Concert.calledOffMessage>
+  <!-- EN: The concert has concluded. -->
+  <Concert.finishedMessage>Konser telah selesai.</Concert.finishedMessage>
+  <!-- EN: {ORGANIZER_labelShort} is holding a concert! Everyone who goes will gain recreation and social energy, and a lasting positive mood boost, both from social contact and from the music itself. -->
+  <Concert.letterText>{ORGANIZER_labelShort} menyelenggarakan konser! Semua orang yang datang akan memperoleh energi rekreasi dan sosial, serta peningkatan suasana hati positif yang bertahan lama, baik dari kontak sosial maupun dari musiknya sendiri.</Concert.letterText>
+  <!-- EN: Concert -->
+  <Concert.letterTitle>Konser</Concert.letterTitle>
+</LanguageData>

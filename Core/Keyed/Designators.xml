@@ -1,0 +1,152 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <DesignatorCancel>Batalkan</DesignatorCancel>
+  <DesignatorCancelDesc>Batalkan penandaan bangunan, penambangan, pengangkutan, pemanenan, dan semua penandaan lainnya.</DesignatorCancelDesc>
+  <DesignatorCutPlants>Potong tanaman</DesignatorCutPlants>
+  <DesignatorCutPlantsDesc>Tandai tanaman untuk dipotong dan dimusnahkan. Tanaman akan dicabut seluruhnya, dan semua makanan atau sumber daya yang dihasilkan akan dipanen.</DesignatorCutPlantsDesc>
+  <DesignatorDeconstruct>Bongkar</DesignatorDeconstruct>
+  <DesignatorDeconstructDesc>Bongkar ini untuk mendapatkan kembali sebagian sumber dayanya.</DesignatorDeconstructDesc>
+  <DesignatorDeconstructConduit>Bongkar saluran listrik</DesignatorDeconstructConduit>
+  <DesignatorDeconstructConduitDesc>Bongkar saluran listrik untuk mendapatkan kembali sebagian sumber dayanya.</DesignatorDeconstructConduitDesc>
+  <DesignatorUninstall>Lepas</DesignatorUninstall>
+  <DesignatorUninstallDesc>Lepas ini agar dapat dipindahkan, dijual, atau dipasang di tempat lain.</DesignatorUninstallDesc>
+  <DesignatorExtractTree>Cabut pohon</DesignatorExtractTree>
+  <DesignatorExtractTreeDesc>Cabut pohon ini tanpa membunuhnya agar dapat ditanam kembali di tempat lain.</DesignatorExtractTreeDesc>
+  <DesignatorHarvest>Panen</DesignatorHarvest>
+  <DesignatorHarvestDesc>Tandai tanaman untuk dipanen makanan atau hasil lainnya.</DesignatorHarvestDesc>
+  <DesignatorHarvestWood>Tebang kayu</DesignatorHarvestWood>
+  <DesignatorHarvestWoodDesc>Tandai pohon untuk ditebang dan diambil kayunya.</DesignatorHarvestWoodDesc>
+  <DesignatorHaulThings>Angkut barang</DesignatorHaulThings>
+  <DesignatorHaulThingsDesc>Tandai bongkahan batu dan barang lain untuk diangkut ke area pembuangan. Tidak perlu menandai barang seperti makanan atau mayat karena barang-barang itu selalu bisa diangkut.</DesignatorHaulThingsDesc>
+  <MustHaulHaulables>Hanya dapat menandai barang yang bisa diangkut tetapi tidak selalu diangkut (seperti bongkahan batu).</MustHaulHaulables>
+  <DesignatorHunt>Berburu</DesignatorHunt>
+  <DesignatorHuntDesc>Tandai hewan untuk diburu oleh pemburu.\n\nHanya pemburu dengan senjata jarak jauh yang sesuai yang akan berburu.</DesignatorHuntDesc>
+  <DesignatorMine>Tambang</DesignatorMine>
+  <DesignatorMineDesc>Tandai area batu untuk ditambang.</DesignatorMineDesc>
+  <DesignatorMineVein>Tambang urat batu</DesignatorMineVein>
+  <DesignatorMineVeinDesc>Tandai area batu untuk ditambang. Kolonis akan terus menambang sampai semua batu sejenis yang saling terhubung habis ditambang.</DesignatorMineVeinDesc>
+  <DesignatorSmoothSurface>Haluskan permukaan</DesignatorSmoothSurface>
+  <DesignatorSmoothSurfaceDesc>Tandai tanah dan dinding batu kasar untuk dihaluskan.</DesignatorSmoothSurfaceDesc>
+  <DesignatorSmoothWalls>Haluskan dinding</DesignatorSmoothWalls>
+  <DesignatorSmoothWallsDesc>Tandai dinding batu kasar untuk dihaluskan.</DesignatorSmoothWallsDesc>
+  <DesignatorSmoothFloors>Haluskan tanah</DesignatorSmoothFloors>
+  <DesignatorSmoothFloorsDesc>Tandai tanah batu kasar untuk dihaluskan.</DesignatorSmoothFloorsDesc>
+  <DesignatorPlan>Rencanakan</DesignatorPlan>
+  <DesignatorPlanDesc>Tempatkan penanda rencana. Penanda ini tidak melakukan apa pun selain membantumu merencanakan perluasan di masa depan.\n\nKlik kanan untuk menyembunyikan atau menampilkan semua zona rencana.</DesignatorPlanDesc>
+  <DesignatorPlanRemove>Hapus rencana</DesignatorPlanRemove>
+  <DesignatorPlanRemoveDesc>Hapus penanda rencana.</DesignatorPlanRemoveDesc>
+  <DesignatorForbid>Larang</DesignatorForbid>
+  <DesignatorForbidDesc>Tandai barang sebagai terlarang. Kolonis tidak akan dapat berinteraksi dengan barang yang ditandai.</DesignatorForbidDesc>
+  <DesignatorUnforbid>Izinkan</DesignatorUnforbid>
+  <DesignatorUnforbidDesc>Tandai barang sebagai tidak terlarang. Kolonis akan dapat berinteraksi dengan barang yang ditandai.</DesignatorUnforbidDesc>
+  <DesignatorAreaHomeExpand>Perluas area rumah</DesignatorAreaHomeExpand>
+  <DesignatorAreaHomeExpandDesc>Kolonis hanya akan memperbaiki bangunan, membersihkan lantai, dan memadamkan api di area rumah.</DesignatorAreaHomeExpandDesc>
+  <DesignatorAreaHomeClear>Hapus area rumah</DesignatorAreaHomeClear>
+  <DesignatorAreaHomeClearDesc>Hapus area rumah. Kolonis tidak akan lagi membersihkan, memperbaiki, atau memadamkan api di sini.</DesignatorAreaHomeClearDesc>
+  <DesignatorAreaBuildRoofExpand>Area pemasangan atap</DesignatorAreaBuildRoofExpand>
+  <DesignatorAreaBuildRoofExpandDesc>Kolonis akan memasang atap di area ini.</DesignatorAreaBuildRoofExpandDesc>
+  <DesignatorAreaNoRoofExpand>Area pembongkaran atap</DesignatorAreaNoRoofExpand>
+  <DesignatorAreaNoRoofExpandDesc>Kolonis akan membongkar atap di area ini (kecuali gunung di atasnya, yang tidak dapat dibongkar).</DesignatorAreaNoRoofExpandDesc>
+  <DesignatorAreaIgnoreRoofExpand>Abaikan atap di area</DesignatorAreaIgnoreRoofExpand>
+  <DesignatorAreaIgnoreRoofExpandDesc>Kolonis akan mengabaikan atap di area ini.</DesignatorAreaIgnoreRoofExpandDesc>
+  <DesignatorAreaSnowClearExpand>Area pembersihan salju</DesignatorAreaSnowClearExpand>
+  <DesignatorAreaSnowClearExpandDesc>Buat area yang akan dijaga kolonis agar tetap bebas salju.</DesignatorAreaSnowClearExpandDesc>
+  <DesignatorAreaSnowClearClear>Hapus area pembersihan salju</DesignatorAreaSnowClearClear>
+  <DesignatorAreaSnowClearClearDesc>Hapus area pembersihan salju. Kolonis tidak akan lagi berusaha menjaga area ini tetap bebas salju.</DesignatorAreaSnowClearClearDesc>
+  <DesignatorExpandAreaAllowed>Perluas area yang diizinkan</DesignatorExpandAreaAllowed>
+  <DesignatorExpandAreaAllowedDesc>Perluas area yang diizinkan.\n\nArea yang diizinkan adalah area tertentu yang bisa kamu tetapkan kepada kolonis. Kolonis tidak akan menerima pekerjaan atau memenuhi kebutuhan di luar area yang diizinkan.</DesignatorExpandAreaAllowedDesc>
+  <DesignatorClearAreaAllowed>Hapus area yang diizinkan</DesignatorClearAreaAllowed>
+  <DesignatorClearAreaAllowedDesc>Hapus petak dari area yang diizinkan.\n\nArea yang diizinkan adalah area tertentu yang bisa kamu tetapkan kepada kolonis. Kolonis tidak akan menerima pekerjaan atau memenuhi kebutuhan di luar area yang diizinkan.</DesignatorClearAreaAllowedDesc>
+  <ManageAreas>Kelola area...</ManageAreas>
+  <ManageAutoSlaughter>Kelola penyembelihan otomatis...</ManageAutoSlaughter>
+  <DesignatorGrowingZoneDesc>Buat zona tempat kolonis akan menanam jenis tanaman tertentu.</DesignatorGrowingZoneDesc>
+  <DesignatorZoneCreateStorageResourcesDesc>Buat zona penyimpanan untuk menaruh sumber daya.\nAlat ini juga dapat memperluas zona penyimpanan yang sudah ada.</DesignatorZoneCreateStorageResourcesDesc>
+  <DesignatorZoneCreateStorageDumpingDesc>Buat zona penyimpanan untuk menaruh barang tidak berguna.\nAlat ini juga dapat memperluas zona penyimpanan yang sudah ada.</DesignatorZoneCreateStorageDumpingDesc>
+  <DesignatorZoneDelete>Perkecil zona</DesignatorZoneDelete>
+  <DesignatorZoneDeleteSingular>Perkecil zona</DesignatorZoneDeleteSingular>
+  <DesignatorZoneDeleteDesc>Hapus zona, seperti zona penyimpanan atau zona tanam.</DesignatorZoneDeleteDesc>
+  <DesignatorZoneExpand>Perluas zona</DesignatorZoneExpand>
+  <DesignatorClaim>Klaim</DesignatorClaim>
+  <DesignatorClaimDesc>Klaim bangunan netral untuk koloni, termasuk reruntuhan kuno dan pangkalan pengepungan terlantar. Kolonis dapat memperbaiki dan merawat bangunan yang diklaim.</DesignatorClaimDesc>
+  <DesignatorRemoveFloor>Hapus lantai</DesignatorRemoveFloor>
+  <DesignatorRemoveFloorDesc>Hapus lantai untuk menyingkap tanah di bawahnya.</DesignatorRemoveFloorDesc>
+  <DesignatorRemoveBridge>Hapus jembatan</DesignatorRemoveBridge>
+  <DesignatorRemoveBridgeDesc>Bongkar jembatan untuk mendapatkan kembali sebagian sumber dayanya.</DesignatorRemoveBridgeDesc>
+  <DesignatorStrip>Lepaskan pakaian</DesignatorStrip>
+  <DesignatorStripDesc>Lepaskan pakaian dari mayat dan orang yang terluka.</DesignatorStripDesc>
+  <DesignatorOpen>Buka</DesignatorOpen>
+  <DesignatorOpenDesc>Buka wadah.</DesignatorOpenDesc>
+  <DesignatorEjectFuel>Keluarkan bahan bakar</DesignatorEjectFuel>
+  <DesignatorEjectFuelDesc>Keluarkan semua bahan bakar di dalamnya ke tanah.</DesignatorEjectFuelDesc>
+  <DesignatorSlaughter>Sembelih</DesignatorSlaughter>
+  <DesignatorSlaughterDesc>Sembelih hewan jinak.</DesignatorSlaughterDesc>
+  <DesignatorTame>Jinakkan</DesignatorTame>
+  <DesignatorTameDesc>Jinakkan hewan liar.</DesignatorTameDesc>
+  <CantTameScaria>Hewan yang terjangkit skaria tidak dapat dijinakkan.</CantTameScaria>
+  <DesignatorReleaseAnimalToWild>Lepaskan ke alam liar</DesignatorReleaseAnimalToWild>
+  <DesignatorReleaseAnimalToWildDesc>Lepaskan hewan kembali ke alam liar.</DesignatorReleaseAnimalToWildDesc>
+  <DesignatorStudy>Pelajari</DesignatorStudy>
+  <DesignatorStudyDesc>Pelajari benda ini untuk mengetahui lebih banyak tentangnya.</DesignatorStudyDesc>
+  <DesignatorPaintBuilding>Cat bangunan...</DesignatorPaintBuilding>
+  <DesignatorPaintBuildingDesc>Tandai dinding dan bangunan untuk dicat menggunakan pewarna dari tanaman tinctoria yang dapat kamu tanam. Hanya bangunan tertentu yang bisa dicat.</DesignatorPaintBuildingDesc>
+  <DesignatorPaintFloor>Cat lantai...</DesignatorPaintFloor>
+  <DesignatorPaintFloorDesc>Tandai lantai untuk dicat menggunakan pewarna dari tanaman tinctoria yang dapat kamu tanam. Hanya lantai tertentu yang bisa dicat.</DesignatorPaintFloorDesc>
+  <DesignatorRemovePaint>Hapus cat</DesignatorRemovePaint>
+  <DesignatorRemovePaintDesc>Hapus cat dari dinding, bangunan, dan lantai.</DesignatorRemovePaintDesc>
+  <DesignatorRemoveFloorPaint>Hapus cat lantai</DesignatorRemoveFloorPaint>
+  <DesignatorRemoveFloorPaintDesc>Hapus cat dari lantai.</DesignatorRemoveFloorPaintDesc>
+  <Paint>Cat</Paint>
+  <Color>Warna</Color>
+  <DesignatorEyedropper>Pemilih warna</DesignatorEyedropper>
+  <GrabExistingColor>Ambil warna yang ada</GrabExistingColor>
+  <DesignatorEyeDropperDesc_Paint>Ambil warna dari bangunan yang sudah dicat.</DesignatorEyeDropperDesc_Paint>
+  <DesignatorEyeDropperDesc_Carpet>Ambil warna dari karpet yang sudah ada.</DesignatorEyeDropperDesc_Carpet>
+  <SelectAPaintedBuilding>Pilih bangunan yang sudah dicat.</SelectAPaintedBuilding>
+  <SelectColoredFloor>Pilih karpet berwarna.</SelectColoredFloor>
+  <Grab>Ambil</Grab>
+  <GrabbedColor>Warna yang diambil</GrabbedColor>
+  <DesignatorExpandPlan>Perluas rencana</DesignatorExpandPlan>
+  <NewPlan>Rencana baru</NewPlan>
+  <DesignatorPlanShrinkSingular>Perkecil rencana</DesignatorPlanShrinkSingular>
+  <DesignatorPlanShrinkDesc>Hapus rencana.</DesignatorPlanShrinkDesc>
+  <UnchosenStuff>Bahan belum dipilih</UnchosenStuff>
+  <TooCloseToMapEdge>Terlalu dekat dengan tepi peta.</TooCloseToMapEdge>
+  <OutOfBounds>Di luar batas.</OutOfBounds>
+  <CannotPlaceInUndiscovered>Tidak dapat ditempatkan di area yang belum dijelajahi.</CannotPlaceInUndiscovered>
+  <InteractionSpotBlocked>Tempat interaksi terhalang oleh {1_labelShort}.</InteractionSpotBlocked>
+  <InteractionSpotOutOfBounds>Tempat interaksi berada di luar batas.</InteractionSpotOutOfBounds>
+  <InteractionSpotWillBeBlocked>Tempat interaksi akan terhalang oleh {1_labelShort}.</InteractionSpotWillBeBlocked>
+  <WouldBlockInteractionSpot>{0} akan menghalangi tempat interaksi {1}.</WouldBlockInteractionSpot>
+  <TerrainIsAlready>Tanah di sini sudah berupa {0}.</TerrainIsAlready>
+  <FoundationAlreadyExists>Fondasi sudah ada di sini.</FoundationAlreadyExists>
+  <TerrainUnremovable>Tanah yang ada di sini tidak dapat dihapus.</TerrainUnremovable>
+  <SurfaceBeingSmoothed>Permukaan ini sudah ditandai untuk dihaluskan.</SurfaceBeingSmoothed>
+  <IdenticalThingExists>Benda yang sama sudah ada di sini.</IdenticalThingExists>
+  <IdenticalBlueprintExists>Cetak biru yang sama sudah ada di sini.</IdenticalBlueprintExists>
+  <TerrainCannotSupport>{0_label} tidak dapat dibangun di atas tanah ini.</TerrainCannotSupport>
+  <TerrainCannotSupport_TerrainAffordance>{0_label} membutuhkan tanah yang mendukung: {1_label}</TerrainCannotSupport_TerrainAffordance>
+  <TerrainCannotSupport_TerrainAffordanceFromStuff>{0_label} (jika terbuat dari {2_label}) membutuhkan tanah yang mendukung: {1_label}</TerrainCannotSupport_TerrainAffordanceFromStuff>
+  <SpaceAlreadyOccupied>Tempat ini sudah ditempati.</SpaceAlreadyOccupied>
+  <SpaceBeingSmoothed>Tempat ini sedang dihaluskan.</SpaceBeingSmoothed>
+  <TerrainMustBeRemovable>Harus memilih lantai yang dapat dihapus.</TerrainMustBeRemovable>
+  <MustBeOnMovingWater>Kincir air harus berada di atas air yang mengalir.</MustBeOnMovingWater>
+  <InteractionSpotWillOverlap>Tempat interaksi akan bertumpang tindih dengan tempat interaksi {1_labelShort}.</InteractionSpotWillOverlap>
+  <InteractionSpotOverlaps>Tempat interaksi bertumpang tindih dengan tempat interaksi {1_labelShort}.</InteractionSpotOverlaps>
+  <CannotPlaceMonumentOver>Monumen tidak dapat ditempatkan di atas: {0}.</CannotPlaceMonumentOver>
+  <CannotPlaceMonumentOnTerrain>Tidak dapat membangun di atas: {0}.</CannotPlaceMonumentOnTerrain>
+  <MonumentOverlapsBuilding>Monumen tidak dapat ditempatkan di atas: {0}.</MonumentOverlapsBuilding>
+  <MonumentAdjacentToBuilding>Monumen tidak dapat ditempatkan bersebelahan dengan: {0}.</MonumentAdjacentToBuilding>
+  <CannotBePlantedHere>Tidak dapat ditanam di sini</CannotBePlantedHere>
+  <ExpandOrCreateZone>Perluas {0} atau\nBuat {1} baru</ExpandOrCreateZone>
+  <CreateNewZone>Buat {0} baru</CreateNewZone>
+  <ExpandOrCreatePlan>Perluas {0} atau\nBuat rencana baru</ExpandOrCreatePlan>
+  <CreateNewPlan>Buat rencana baru</CreateNewPlan>
+  <TransmitsPower>Menyalurkan listrik</TransmitsPower>
+  <ConstructionNeeded>Perlu dibangun</ConstructionNeeded>
+  <NoColonistWithSkillTip>Tidak ada {0} yang memiliki keahlian ini.</NoColonistWithSkillTip>
+  <SkillNeededForConstructing>Membutuhkan {0}</SkillNeededForConstructing>
+  <NoColonistWithAllSkillsForConstructing>Tidak ada {0} yang memiliki semua keahlian yang dibutuhkan.</NoColonistWithAllSkillsForConstructing>
+  <AllColonistsWithSkillHaveDisabledConstructingTip>Semua {0} yang memiliki keahlian ini tidak ditugaskan ke {1}.</AllColonistsWithSkillHaveDisabledConstructingTip>
+  <DesignatorExtractSkull>Ambil tengkorak</DesignatorExtractSkull>
+  <DesignatorExtractSkullDesc>Ambil tengkorak dari mayat.</DesignatorExtractSkullDesc>
+</LanguageData>

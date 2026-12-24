@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: abandoned landmark -->
+  <AbandonedLandmark.label>landmark yang ditinggalkan</AbandonedLandmark.label>
+  <!-- EN: An abandoned campsite at a landmark. -->
+  <AbandonedLandmark.description>Perkemahan yang ditinggalkan di sebuah landmark.</AbandonedLandmark.description>
+  <!-- EN: basic asteroid -->
+  <AsteroidBasic.label>dasar asteroid</AsteroidBasic.label>
+  <AsteroidBasic.description>Asteroid batu vakum yang telah lama ditarik ke orbit mengelilingi planet ini sebagai bagian dari operasi penambangan. Sebagian besar sumber daya berharga telah habis dari asteroid ini.\n\nLokasi ini dapat dicapai menggunakan transport pod, pesawat ulang-alik, atau gravship.</AsteroidBasic.description>
+  <!-- EN: asteroid mining site -->
+  <AsteroidMiningSite.label>lokasi penambangan asteroid</AsteroidMiningSite.label>
+  <!-- EN: A vacstone asteroid that was towed into orbit around the planet as part of a mining operation long ago. This asteroid has only been partially mined.\n\nThis location can be reached using transport pods, shuttles, or a gravship. -->
+  <AsteroidMiningSite.description>Asteroid batu vakum yang telah lama ditarik ke orbit mengelilingi planet ini sebagai bagian dari operasi penambangan. Asteroid ini baru ditambang sebagian.\n\nLokasi ini dapat dicapai menggunakan transport pod, pesawat ulang-alik, atau gravship.</AsteroidMiningSite.description>
+  <!-- EN: claimable site -->
+  <ClaimableSite.label>situs yang dapat diklaim</ClaimableSite.label>
+  <!-- EN: claimable space site -->
+  <ClaimableSpaceSite.label>situs luar angkasa yang dapat diklaim</ClaimableSpaceSite.label>
+  <!-- EN: destroyed settlement -->
+  <DestroyedSpaceSettlement.label>permukiman yang hancur</DestroyedSpaceSettlement.label>
+  <!-- EN: A destroyed settlement. -->
+  <DestroyedSpaceSettlement.description>Permukiman yang hancur.</DestroyedSpaceSettlement.description>
+  <Gravship.label>gravship</Gravship.label>
+  <!-- EN: A gravship in flight. -->
+  <Gravship.description>Sebuah gravship dalam penerbangan.</Gravship.description>
+  <!-- EN: gravship launch -->
+  <GravshipLaunch.label>peluncuran gravship</GravshipLaunch.label>
+  <!-- EN: The launch site of a gravship. -->
+  <GravshipLaunch.description>Tempat peluncuran sebuah gravship.</GravshipLaunch.description>
+  <!-- EN: mechhive -->
+  <Mechhive.label>mechhive</Mechhive.label>
+  <!-- EN: orbital item stash -->
+  <OrbitalItemStash.label>simpanan item orbital</OrbitalItemStash.label>
+  <OrbitalItemStash.description>Asteroid batu vakum yang telah lama ditarik ke orbit mengelilingi planet ini sebagai bagian dari operasi penambangan. Sebagian besar sumber daya berharga telah habis dari asteroid ini.\n\nLokasi ini dapat dicapai menggunakan transport pod, pesawat ulang-alik, atau gravship.</OrbitalItemStash.description>
+  <!-- EN: passenger shuttle -->
+  <PassengerShuttle.label>antar-jemput penumpang</PassengerShuttle.label>
+  <!-- EN: A passenger shuttle in flight. -->
+  <PassengerShuttle.description>Antar-jemput penumpang dalam penerbangan.</PassengerShuttle.description>
+  <!-- EN: space -->
+  <Space.label>ruang angkasa</Space.label>
+  <!-- EN: orbital settlement -->
+  <SpaceSettlement.label>permukiman orbital</SpaceSettlement.label>
+  <!-- EN: An orbital platform controlled by another human faction. They won't appreciate visitors.\n\nThese platforms have long-range automatic weapon systems capable of destroying incoming ships. They can only safely be approached by a gravship with a signal jammer. -->
+  <SpaceSettlement.description>Platform orbital yang dikendalikan oleh faksi manusia lain. Mereka tidak akan menghargai pengunjung.\n\nPlatform ini memiliki sistem senjata otomatis jarak jauh yang mampu menghancurkan kapal yang masuk. Mereka hanya dapat didekati dengan aman menggunakan gravship yang dilengkapi pengacau sinyal.</SpaceSettlement.description>
+  <!-- EN: space site -->
+  <SpaceSite.label>situs luar angkasa</SpaceSite.label>
+</LanguageData>

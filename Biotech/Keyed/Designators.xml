@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Assign to group -->
+  <DesignatorMechControlGroup>Tetapkan ke grup</DesignatorMechControlGroup>
+  <!-- EN: Assign the selected mech(s) to another control group under their current mechanitor overseer. -->
+  <DesignatorMechControlGroupDesc>Tetapkan mek yang dipilih ke grup kendali lain di bawah pengawas mekanitor mereka saat ini.</DesignatorMechControlGroupDesc>
+  <!-- EN: However, a {0} can build this. -->
+  <MechCanBuildThis>Namun, {0} dapat membangun ini.</MechCanBuildThis>
+  <!-- EN: Adopt -->
+  <DesignatorAdopt>Adopsi</DesignatorAdopt>
+  <!-- EN: Adopt this baby as a colonist. The baby will instantly become one of yours. -->
+  <DesignatorAdoptDesc>Adopsi bayi ini sebagai kolonis. Bayi akan langsung menjadi milikmu.</DesignatorAdoptDesc>
+  <!-- EN: Choose mech color... -->
+  <ChooseMechColor>Pilih warna mek...</ChooseMechColor>
+  <!-- EN: Pollution removal area -->
+  <DesignatorAreaPollutionClearExpand>Area pembersihan polusi</DesignatorAreaPollutionClearExpand>
+  <!-- EN: Designate an area where colonists will manually clean polluted terrain. Cleaning the terrain removes pollution from the ground and packages it into toxic wastepacks which can be carried away. -->
+  <DesignatorAreaPollutionClearExpandDesc>Tandai area tempat kolonis akan membersihkan tanah terpolusi secara manual. Membersihkan tanah menghilangkan polusi dari tanah dan mengemasnya menjadi paket limbah beracun yang dapat diangkut.</DesignatorAreaPollutionClearExpandDesc>
+  <!-- EN: Clear pollution removal area -->
+  <DesignatorAreaPollutionClearClear>Hapus area pembersihan polusi</DesignatorAreaPollutionClearClear>
+  <!-- EN: Removes the pollution removal area. Colonists will no longer manually extract pollution from the terrain in this area. -->
+  <DesignatorAreaPollutionClearClearDesc>Menghapus area pembersihan polusi. Kolonis tidak akan lagi mengekstrak polusi dari tanah di area ini secara manual.</DesignatorAreaPollutionClearClearDesc>
+</LanguageData>

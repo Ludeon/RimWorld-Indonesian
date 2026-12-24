@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NaturalMood.degreeDatas.3.description>[PAWN_nameDef] selalu tidak senang. [PAWN_pronoun] kesulitan mempertahankan suasana hati yang baik meskipun semuanya baik-baik saja.</NaturalMood.degreeDatas.3.description>
+  <NaturalMood.degreeDatas.3.label>depresif</NaturalMood.degreeDatas.3.label>
+  <Nudist.degreeDatas.0.description>{PAWN_nameDef} menikmati perasaan kebebasan yang muncul dari keberadaan telanjang. {PAWN_pronoun} bisa menangani pakaian, tapi akan lebih bahagia tanpanya.</Nudist.degreeDatas.0.description>
+  <Nudist.degreeDatas.0.label>nudist</Nudist.degreeDatas.0.label>
+  <SpeedOffset.degreeDatas.0.description>[PAWN_nameDef] selalu tertinggal dari grup setiap kali [PAWN_pronoun] pergi kemana saja.</SpeedOffset.degreeDatas.0.description>
+  <SpeedOffset.degreeDatas.0.label>slowpoke</SpeedOffset.degreeDatas.0.label>
+  <SpeedOffset.degreeDatas.1.description>[PAWN_nameDef] senang berada di tempat tujuan [PAWN_pronoun]. [PAWN_pronoun] berjalan lebih cepat dari kebanyakan orang.</SpeedOffset.degreeDatas.1.description>
+  <SpeedOffset.degreeDatas.1.label>cepat walker</SpeedOffset.degreeDatas.1.label>
+  <SpeedOffset.degreeDatas.2.description>[PAWN_nameDef] selalu bergerak dengan rasa terdesak - begitu banyak sehingga orang lain sering kali gagal mengikutinya.</SpeedOffset.degreeDatas.2.description>
+  <SpeedOffset.degreeDatas.2.label>jogger</SpeedOffset.degreeDatas.2.label>
+  <TorturedArtist.degreeDatas.0.mentalBreakInspirationGainReasonText>Sebagai artis yang menderita dan tersiksa, [PAWN_nameIndef] telah mendapatkan inspirasi.</TorturedArtist.degreeDatas.0.mentalBreakInspirationGainReasonText>
+  <Abrasive.degreeDatas.0.label>kasar</Abrasive.degreeDatas.0.label>
+  <Abrasive.degreeDatas.0.description>{PAWN_nameDef} selalu mengatakan persis apa yang ada di pikiran {PAWN_possessive}, terutama jika itu mengganggu {PAWN_objective}. Itu cenderung membuat orang lain tersinggung.</Abrasive.degreeDatas.0.description>
+  <AnnoyingVoice.degreeDatas.0.label>suara menjengkelkan</AnnoyingVoice.degreeDatas.0.label>
+  <AnnoyingVoice.degreeDatas.0.description>Suara {PAWN_nameDef} sangat tajam dan sengau, dan {PAWN_pronoun} cenderung berbicara dalam frasa yang menggonggong dan tidak jelas. Ini membuat orang lain cenderung tidak menyukai {PAWN_objective}.</AnnoyingVoice.degreeDatas.0.description>
+  <Ascetic.degreeDatas.0.label>asketis</Ascetic.degreeDatas.0.label>
+  <Ascetic.degreeDatas.0.description>{PAWN_nameDef} telah meninggalkan kenyamanan dan kesenangan fisik demi gaya hidup sederhana dan murni. {PAWN_pronoun} akan menjadi tidak bahagia jika {PAWN_pronoun} memiliki kamar tidur yang terlalu mewah. {PAWN_pronoun} juga tidak menyukai makanan mewah dan lebih suka makan mentah. {PAWN_pronoun} tidak pernah menilai orang lain dari penampilannya.</Ascetic.degreeDatas.0.description>
+  <Asexual.degreeDatas.0.label>aseksual</Asexual.degreeDatas.0.label>
+  <Asexual.degreeDatas.0.description>{PAWN_nameDef} tidak memiliki ketertarikan seksual kepada siapa pun.</Asexual.degreeDatas.0.description>
+  <Bisexual.degreeDatas.0.label>biseksual</Bisexual.degreeDatas.0.label>
+  <Bisexual.degreeDatas.0.description>{PAWN_nameDef} tertarik secara romantis kepada pria maupun wanita.</Bisexual.degreeDatas.0.description>
+  <Bloodlust.degreeDatas.0.label>haus darah</Bloodlust.degreeDatas.0.label>
+  <Bloodlust.degreeDatas.0.description>{PAWN_nameDef} merasa senang saat melukai orang, dan tidak pernah terganggu oleh darah atau kematian. {PAWN_pronoun} empat kali lebih mungkin memulai perkelahian sosial dibandingkan orang lain.</Bloodlust.degreeDatas.0.description>
+  <BodyPurist.degreeDatas.0.label>penganut kemurnian tubuh</BodyPurist.degreeDatas.0.label>
+  <BodyPurist.degreeDatas.0.description>{PAWN_nameDef} percaya bahwa tubuh manusia memiliki batas karena suatu alasan. Bagi {PAWN_objective}, bagian tubuh buatan dan xenogen tidak etis dan menjijikkan.</BodyPurist.degreeDatas.0.description>
+  <Brawler.degreeDatas.0.label>petarung jarak dekat</Brawler.degreeDatas.0.label>
+  <Brawler.degreeDatas.0.description>{PAWN_nameDef} suka bertarung jarak dekat dan personal. Akurasi {PAWN_possessive} sangat meningkat dalam pertempuran jarak dekat, tetapi {PAWN_pronoun} akan sangat tidak bahagia jika diminta membawa senjata jarak jauh.</Brawler.degreeDatas.0.description>
+  <Cannibal.degreeDatas.0.label>kanibal</Cannibal.degreeDatas.0.label>
+  <Cannibal.degreeDatas.0.description>{PAWN_nameDef} diajari bahwa memakan daging manusia itu salah dan mengerikan. Tetapi suatu kali, dahulu kala, {PAWN_pronoun} mencobanya... dan {PAWN_pronoun} menyukainya.</Cannibal.degreeDatas.0.description>
+  <CreepyBreathing.degreeDatas.0.label>napas menyeramkan</CreepyBreathing.degreeDatas.0.label>
+  <CreepyBreathing.degreeDatas.0.description>{PAWN_nameDef} selalu bernapas berat, dan terus berkeringat. Orang-orang merasa itu menyeramkan.</CreepyBreathing.degreeDatas.0.description>
+  <DislikesMen.degreeDatas.0.label>misandris</DislikesMen.degreeDatas.0.label>
+  <DislikesMen.degreeDatas.0.description>{PAWN_nameDef} sangat tidak menyukai dan tidak mempercayai pria.</DislikesMen.degreeDatas.0.description>
+  <DislikesWomen.degreeDatas.0.label>misoginis</DislikesWomen.degreeDatas.0.label>
+  <DislikesWomen.degreeDatas.0.description>{PAWN_nameDef} sangat tidak menyukai dan tidak mempercayai wanita.</DislikesWomen.degreeDatas.0.description>
+  <FastLearner.degreeDatas.0.label>pembelajar cepat</FastLearner.degreeDatas.0.label>
+  <FastLearner.degreeDatas.0.description>{PAWN_nameDef} memiliki bakat belajar. {PAWN_pronoun} menyerap hal-hal jauh lebih cepat daripada orang lain.</FastLearner.degreeDatas.0.description>
+  <Gay.degreeDatas.0.label>gay</Gay.degreeDatas.0.label>
+  <Gay.degreeDatas.0.description>{PAWN_nameDef} tertarik secara romantis kepada orang-orang dari jenis kelamin {PAWN_possessive} sendiri.</Gay.degreeDatas.0.description>
+  <Gourmand.degreeDatas.0.label>pelahap</Gourmand.degreeDatas.0.label>
+  <Gourmand.degreeDatas.0.description>Hidup {PAWN_nameDef} berpusat pada makanan. {PAWN_pronoun} cepat lapar, dan kadang-kadang diliputi dorongan untuk makan dengan rakus, bahkan saat tidak lapar.</Gourmand.degreeDatas.0.description>
+  <GreatMemory.degreeDatas.0.label>ingatan luar biasa</GreatMemory.degreeDatas.0.label>
+  <GreatMemory.degreeDatas.0.description>{PAWN_nameDef} memiliki ingatan yang fantastis untuk detail. {PAWN_pronoun} akan kehilangan keahlian yang tidak terpakai dengan laju setengah dari orang lain.</GreatMemory.degreeDatas.0.description>
+  <Greedy.degreeDatas.0.label>tamak</Greedy.degreeDatas.0.label>
+  <Greedy.degreeDatas.0.description>{PAWN_nameDef} membutuhkan kamar tidur yang benar-benar mewah. {PAWN_pronoun} kehilangan suasana hati jika {PAWN_pronoun} tidak mendapatkan apa yang {PAWN_pronoun} inginkan.</Greedy.degreeDatas.0.description>
+  <Jealous.degreeDatas.0.label>cemburu</Jealous.degreeDatas.0.label>
+  <Jealous.degreeDatas.0.description>Bagi {PAWN_nameDef}, memiliki kamar tidur yang kurang mewah daripada orang lain itu merendahkan. {PAWN_pronoun} kehilangan suasana hati jika ada kolonis yang memiliki kamar tidur lebih mewah.</Jealous.degreeDatas.0.description>
+  <Kind.degreeDatas.0.label>baik hati</Kind.degreeDatas.0.label>
+  <Kind.degreeDatas.0.description>{PAWN_nameDef} adalah orang yang sangat menyenangkan dan suka memberi. {PAWN_pronoun} jarang menghina orang lain atau memulai perkelahian, dan kadang-kadang menawarkan kata-kata baik untuk mencerahkan suasana hati orang-orang di sekitar {PAWN_objective}. {PAWN_pronoun} juga tidak pernah menilai orang dari penampilannya.</Kind.degreeDatas.0.description>
+  <Masochist.degreeDatas.0.label>masokis</Masochist.degreeDatas.0.label>
+  <Masochist.degreeDatas.0.description>Bagi {PAWN_nameDef}, ada sesuatu yang menggairahkan dari rasa sakit. {PAWN_pronoun} tidak tahu mengapa, {PAWN_pronoun} memang terhubung berbeda.</Masochist.degreeDatas.0.description>
+  <NightOwl.degreeDatas.0.label>burung hantu malam</NightOwl.degreeDatas.0.label>
+  <NightOwl.degreeDatas.0.description>{PAWN_nameDef} suka terjaga pada malam hari, dan tidur pada siang hari.\n\n{PAWN_pronoun} mendapat bonus suasana hati jika terjaga pada malam hari (23.00-06.00) dan kehilangan suasana hati jika terjaga pada siang hari (11.00-18.00).\n\n{PAWN_pronoun} tidak mendapat penalti suasana hati karena berada dalam kegelapan.</NightOwl.degreeDatas.0.description>
+  <Nimble.degreeDatas.0.label>lincah</Nimble.degreeDatas.0.label>
+  <Nimble.degreeDatas.0.description>{PAWN_nameDef} memiliki kecerdasan kinestetik yang luar biasa. {PAWN_pronoun} tampak menari di sekitar bahaya dengan keanggunan yang luar biasa.</Nimble.degreeDatas.0.description>
+  <Psychopath.degreeDatas.0.label>psikopat</Psychopath.degreeDatas.0.label>
+  <Psychopath.degreeDatas.0.description>{PAWN_nameDef} tidak memiliki empati. Penderitaan orang lain sama sekali tidak mengganggu {PAWN_objective}. {PAWN_pronoun} tidak keberatan jika orang lain disembelih, dibiarkan tidak terkubur, dipenjarakan, atau dijual ke perbudakan - kecuali jika itu memengaruhi {PAWN_objective}. {PAWN_pronoun} juga tidak merasakan dorongan suasana hati dari bersosialisasi.</Psychopath.degreeDatas.0.description>
+  <Pyromaniac.degreeDatas.0.label>piromania</Pyromaniac.degreeDatas.0.label>
+  <Pyromaniac.degreeDatas.0.description>{PAWN_nameDef} mencintai api. {PAWN_pronoun} tidak akan pernah memadamkan api, dan kadang-kadang akan membakar-bakar secara acak. {PAWN_pronoun} akan bahagia di dekat api, dan lebih bahagia saat menggunakan senjata pembakar.</Pyromaniac.degreeDatas.0.description>
+  <QuickSleeper.degreeDatas.0.label>tidur cepat</QuickSleeper.degreeDatas.0.label>
+  <QuickSleeper.degreeDatas.0.description>{PAWN_nameDef} tidak membutuhkan tidur sebanyak orang biasa. Baik {PAWN_pronoun} tidur di tempat tidur maupun di tanah, {PAWN_pronoun} akan sepenuhnya pulih dalam sekitar dua pertiga waktu biasanya.</QuickSleeper.degreeDatas.0.description>
+  <SlowLearner.degreeDatas.0.label>pembelajar lambat</SlowLearner.degreeDatas.0.label>
+  <SlowLearner.degreeDatas.0.description>{PAWN_nameDef} lambat dalam menyerap pelajaran. {PAWN_pronoun} belajar jauh lebih lambat daripada orang lain.</SlowLearner.degreeDatas.0.description>
+  <TooSmart.degreeDatas.0.label>terlalu pintar</TooSmart.degreeDatas.0.label>
+  <TooSmart.degreeDatas.0.description>{PAWN_nameDef} terlalu pintar untuk kebaikan {PAWN_possessive} sendiri. {PAWN_pronoun} mempelajari segala hal jauh lebih cepat daripada semua orang, tetapi bisa sangat eksentrik.</TooSmart.degreeDatas.0.description>
+  <TorturedArtist.degreeDatas.0.label>seniman tersiksa</TorturedArtist.degreeDatas.0.label>
+  <TorturedArtist.degreeDatas.0.description>{PAWN_nameDef} merasa terasing dan tidak dipahami oleh manusia lain. {PAWN_pronoun} akan memiliki penalti suasana hati terus-menerus, tetapi mendapat peluang (50%) untuk memperoleh inspirasi kreativitas setelah gangguan mental.</TorturedArtist.degreeDatas.0.description>
+  <Tough.degreeDatas.0.label>tangguh</Tough.degreeDatas.0.label>
+  <Tough.degreeDatas.0.description>{PAWN_nameDef} memiliki kulit tebal, daging padat, dan tulang yang kuat. {PAWN_pronoun} menerima jauh lebih sedikit kerusakan daripada orang lain dari pukulan yang sama. {PAWN_pronoun} sangat sulit dibunuh.</Tough.degreeDatas.0.description>
+  <Transhumanist.degreeDatas.0.label>penggemar modifikasi tubuh</Transhumanist.degreeDatas.0.label>
+  <Transhumanist.degreeDatas.0.description>{PAWN_nameDef} merasa terbatas dalam tubuh manusia {PAWN_possessive} yang lemah. {PAWN_pronoun} sering bermimpi ditingkatkan dengan bagian tubuh buatan atau xenogenetika.</Transhumanist.degreeDatas.0.description>
+  <Undergrounder.degreeDatas.0.label>penghuni bawah tanah</Undergrounder.degreeDatas.0.label>
+  <Undergrounder.degreeDatas.0.description>{PAWN_nameDef} tidak perlu merasakan alam terbuka atau cahaya. {PAWN_pronoun} tidak akan pernah merasa terkurung atau terkena demam kabin dan tidak terganggu oleh kegelapan. Namun, {PAWN_nameDef} akan tidak bahagia saat berada di luar ruangan.</Undergrounder.degreeDatas.0.description>
+  <Wimp.degreeDatas.0.label>pengecut</Wimp.degreeDatas.0.label>
+  <Wimp.degreeDatas.0.description>{PAWN_nameDef} lemah dan penakut. Sedikit rasa sakit saja akan melumpuhkan {PAWN_objective}.</Wimp.degreeDatas.0.description>
+  <Beauty.degreeDatas.0.label>cantik</Beauty.degreeDatas.0.label>
+  <Beauty.degreeDatas.0.description>Wajah [PAWN_nameDef] luar biasa indah, dengan struktur wajah eksotis namun akrab dan tatapan yang memikat. Orang-orang tertarik kepada [PAWN_objective] bahkan sebelum [PAWN_pronoun] membuka mulut [PAWN_possessive].</Beauty.degreeDatas.0.description>
+  <Beauty.degreeDatas.1.label>manis</Beauty.degreeDatas.1.label>
+  <Beauty.degreeDatas.1.description>Wajah [PAWN_nameDef] manis, yang membuat orang cenderung menyukai [PAWN_objective].</Beauty.degreeDatas.1.description>
+  <Beauty.degreeDatas.2.label>jelek</Beauty.degreeDatas.2.label>
+  <Beauty.degreeDatas.2.description>Wajah [PAWN_nameDef] agak jelek. Ini secara halus membuat orang lain menjauh dalam interaksi sosial.</Beauty.degreeDatas.2.description>
+  <Beauty.degreeDatas.3.label>sangat jelek</Beauty.degreeDatas.3.label>
+  <Beauty.degreeDatas.3.description>Wajah [PAWN_nameDef] sangat jelek. Wajah [PAWN_possessive] tampak seperti perpaduan antara gambar anak yang tidak berbakat, janin cacat dalam toples formaldehida, dan karya seni modern. Orang lain harus berusaha sadar untuk melihat [PAWN_objective] saat berbincang.</Beauty.degreeDatas.3.description>
+  <DrugDesire.degreeDatas.0.label>terpesona kimia</DrugDesire.degreeDatas.0.label>
+  <DrugDesire.degreeDatas.0.description>[PAWN_nameDef] sangat terpesona oleh sumber kesenangan kimia. Mengonsumsi obat rekreasional akan menciptakan suasana hati yang baik, sementara berpantang akan menyebabkan frustrasi yang meningkat seiring waktu dan kemungkinan pesta obat. [PAWN_pronoun] akan mengabaikan arahan untuk tidak menggunakan obat rekreasional, dan akan mengonsumsi lebih banyak daripada orang normal.</DrugDesire.degreeDatas.0.description>
+  <DrugDesire.degreeDatas.1.label>tertarik kimia</DrugDesire.degreeDatas.1.label>
+  <DrugDesire.degreeDatas.1.description>[PAWN_nameDef] memiliki ketertarikan tidak biasa pada sumber kesenangan kimia. Mengonsumsi obat rekreasional akan menciptakan suasana hati yang baik, sementara berpantang akan menyebabkan frustrasi yang meningkat seiring waktu dan kemungkinan pesta obat. [PAWN_pronoun] akan mengabaikan arahan untuk tidak menggunakan obat rekreasional, dan akan mengonsumsi lebih banyak daripada orang normal.</DrugDesire.degreeDatas.1.description>
+  <DrugDesire.degreeDatas.2.label>anti-obat</DrugDesire.degreeDatas.2.label>
+  <DrugDesire.degreeDatas.2.description>[PAWN_nameDef] membenci gagasan memperoleh kesenangan dari bahan kimia. [PAWN_pronoun] benar-benar menghindari alkohol dan obat rekreasional.</DrugDesire.degreeDatas.2.description>
+  <Immunity.degreeDatas.0.label>kekebalan super</Immunity.degreeDatas.0.label>
+  <Immunity.degreeDatas.0.description>[PAWN_nameDef] memiliki sistem kekebalan yang kuat secara alami. [PAWN_pronoun] akan memperoleh kekebalan jauh lebih cepat daripada orang normal, dan dapat bertahan dari penyakit yang akan membunuh orang lain.</Immunity.degreeDatas.0.description>
+  <Immunity.degreeDatas.1.label>mudah sakit</Immunity.degreeDatas.1.label>
+  <Immunity.degreeDatas.1.description>[PAWN_nameDef] memiliki sistem kekebalan yang buruk. [PAWN_pronoun] lebih sering sakit daripada biasanya, sering kali dengan penyakit yang belum pernah dialami siapa pun di koloni.</Immunity.degreeDatas.1.description>
+  <Industriousness.degreeDatas.0.label>rajin</Industriousness.degreeDatas.0.label>
+  <Industriousness.degreeDatas.0.description>[PAWN_nameDef] mudah tetap fokus pada tugas, dan menyelesaikan sesuatu jauh lebih cepat daripada orang biasa.</Industriousness.degreeDatas.0.description>
+  <Industriousness.degreeDatas.1.label>pekerja keras</Industriousness.degreeDatas.1.label>
+  <Industriousness.degreeDatas.1.description>[PAWN_nameDef] adalah pekerja keras alami dan akan menyelesaikan tugas lebih cepat daripada sebagian besar orang.</Industriousness.degreeDatas.1.description>
+  <Industriousness.degreeDatas.2.label>malas</Industriousness.degreeDatas.2.label>
+  <Industriousness.degreeDatas.2.description>[PAWN_nameDef] sedikit malas.</Industriousness.degreeDatas.2.description>
+  <Industriousness.degreeDatas.3.label>pemalas berat</Industriousness.degreeDatas.3.label>
+  <Industriousness.degreeDatas.3.description>[PAWN_nameDef] mencintai kemalasan dan membenci segala hal yang produktif. [PAWN_pronoun] bergerak lambat dan jarang tetap fokus pada tugas.</Industriousness.degreeDatas.3.description>
+  <NaturalMood.degreeDatas.0.label>periang</NaturalMood.degreeDatas.0.label>
+  <NaturalMood.degreeDatas.0.description>[PAWN_nameDef] secara alami selalu optimis tentang keadaannya, hampir sepanjang waktu, apa pun keadaannya.</NaturalMood.degreeDatas.0.description>
+  <NaturalMood.degreeDatas.1.label>optimis</NaturalMood.degreeDatas.1.label>
+  <NaturalMood.degreeDatas.1.description>[PAWN_nameDef] secara alami optimis tentang hidup. Sulit membuat [PAWN_objective] murung.</NaturalMood.degreeDatas.1.description>
+  <NaturalMood.degreeDatas.2.label>pesimis</NaturalMood.degreeDatas.2.label>
+  <NaturalMood.degreeDatas.2.description>[PAWN_nameDef] cenderung melihat sisi buruk kehidupan.</NaturalMood.degreeDatas.2.description>
+  <Nerves.degreeDatas.0.label>berkemauan besi</Nerves.degreeDatas.0.label>
+  <Nerves.degreeDatas.0.description>Kemauan [PAWN_nameDef] adalah perisai besi. [PAWN_pronoun] terus bertahan melalui suka dan duka, saat orang lain sudah tumbang jauh sebelumnya.</Nerves.degreeDatas.0.description>
+  <Nerves.degreeDatas.1.label>teguh</Nerves.degreeDatas.1.label>
+  <Nerves.degreeDatas.1.description>[PAWN_nameDef] tangguh secara mental dan tidak akan tumbang di bawah tekanan yang akan mematahkan sebagian besar orang.</Nerves.degreeDatas.1.description>
+  <Nerves.degreeDatas.2.label>gugup</Nerves.degreeDatas.2.label>
+  <Nerves.degreeDatas.2.description>[PAWN_nameDef] cenderung patah di bawah tekanan.</Nerves.degreeDatas.2.description>
+  <Nerves.degreeDatas.3.label>mudah meledak</Nerves.degreeDatas.3.label>
+  <Nerves.degreeDatas.3.description>[PAWN_nameDef] selalu berada di ambang ledakan. [PAWN_pronoun] adalah yang pertama tumbang dalam situasi sulit apa pun.</Nerves.degreeDatas.3.description>
+  <Neurotic.degreeDatas.0.label>neurotik</Neurotic.degreeDatas.0.label>
+  <Neurotic.degreeDatas.0.description>[PAWN_nameDef] suka jika segala sesuatunya rapi. [PAWN_pronoun] akan bekerja lebih keras daripada sebagian besar orang untuk mencapai keadaan itu, tetapi saraf [PAWN_possessive] bisa mengalahkan [PAWN_objective].</Neurotic.degreeDatas.0.description>
+  <Neurotic.degreeDatas.1.label>sangat neurotik</Neurotic.degreeDatas.1.label>
+  <Neurotic.degreeDatas.1.description>[PAWN_nameDef] merasa terus gugup tentang semua yang harus diselesaikan. [PAWN_pronoun] akan bekerja sangat keras untuk mencapai keadaan itu, tetapi saraf [PAWN_possessive] mudah mengalahkan [PAWN_objective].</Neurotic.degreeDatas.1.description>
+  <PsychicSensitivity.degreeDatas.0.label>hipersensitif psikis</PsychicSensitivity.degreeDatas.0.label>
+  <PsychicSensitivity.degreeDatas.0.description>Pikiran [PAWN_nameDef] seperti garpu tala psikis. [PAWN_pronoun] sangat sensitif terhadap fenomena psikis.</PsychicSensitivity.degreeDatas.0.description>
+  <PsychicSensitivity.degreeDatas.1.label>sensitif psikis</PsychicSensitivity.degreeDatas.1.label>
+  <PsychicSensitivity.degreeDatas.1.description>Pikiran [PAWN_nameDef] luar biasa sensitif terhadap fenomena psikis.</PsychicSensitivity.degreeDatas.1.description>
+  <PsychicSensitivity.degreeDatas.2.label>tumpul psikis</PsychicSensitivity.degreeDatas.2.label>
+  <PsychicSensitivity.degreeDatas.2.description>Pikiran [PAWN_nameDef] tidak selaras secara psikis dengan orang lain. [PAWN_pronoun] tidak begitu terpengaruh oleh fenomena psikis.</PsychicSensitivity.degreeDatas.2.description>
+  <PsychicSensitivity.degreeDatas.3.label>tuli psikis</PsychicSensitivity.degreeDatas.3.label>
+  <PsychicSensitivity.degreeDatas.3.description>Pikiran [PAWN_nameDef] bekerja pada frekuensi psikis yang berbeda dari orang lain. [PAWN_pronoun] sama sekali tidak terpengaruh oleh fenomena psikis.</PsychicSensitivity.degreeDatas.3.description>
+  <ShootingAccuracy.degreeDatas.0.label>penembak hati-hati</ShootingAccuracy.degreeDatas.0.label>
+  <ShootingAccuracy.degreeDatas.0.description>[PAWN_nameDef] membutuhkan lebih banyak waktu untuk membidik saat menembak. [PAWN_pronoun] menembak lebih jarang daripada orang lain, tetapi dengan akurasi lebih tinggi.</ShootingAccuracy.degreeDatas.0.description>
+  <ShootingAccuracy.degreeDatas.1.label>gemar menembak</ShootingAccuracy.degreeDatas.1.label>
+  <ShootingAccuracy.degreeDatas.1.description>Dor! Dor! Dor! [PAWN_nameDef] hanya suka menarik pelatuk. [PAWN_pronoun] menembak lebih cepat daripada orang lain, tetapi kurang akurat.</ShootingAccuracy.degreeDatas.1.description>
+</LanguageData>

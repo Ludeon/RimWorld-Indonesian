@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: anima tree linking -->
+  <AnimaTreeLinking.label>penghubungan pohon anima</AnimaTreeLinking.label>
+  <!-- EN: One person will link with an anima tree. The linker will meditate in front of the anima tree, forming a psychic link. Others gather in a circle to watch and add psychic strength to the ritual. -->
+  <AnimaTreeLinking.description>Satu orang akan terhubung dengan pohon anima. Orang yang menghubungkan akan bermeditasi di depan pohon anima, membentuk tautan psikis. Orang lain berkumpul dalam lingkaran untuk menyaksikan dan menambah kekuatan psikis pada ritual itu.</AnimaTreeLinking.description>
+  <!-- EN: throne speech -->
+  <ThroneSpeech.label>pidato takhta</ThroneSpeech.label>
+  <!-- EN: Initiate a speech from the throne. {ORGANIZER_labelShort} will go to {ORGANIZER_possessive} throne and call all colonists to listen to a speech there. If all goes well, listeners will feel inspired, and gain respect for {ORGANIZER_labelShort}. If it goes poorly, the speech will do social damage. The outcome depends on {ORGANIZER_labelShort}'s social abilities. -->
+  <ThroneSpeech.description>Memulai pidato dari takhta. {ORGANIZER_labelShort} akan pergi ke takhta {ORGANIZER_possessive} dan memanggil semua kolonis untuk mendengarkan pidato di sana. Jika semuanya berjalan baik, para pendengar akan merasa terinspirasi dan memperoleh penghormatan terhadap {ORGANIZER_labelShort}. Jika berjalan buruk, pidato akan menimbulkan kerusakan sosial. Hasilnya bergantung pada keahlian sosial {ORGANIZER_labelShort}.</ThroneSpeech.description>
+</LanguageData>

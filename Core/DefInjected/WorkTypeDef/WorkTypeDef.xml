@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Firefighter.description>Memadamkan api di koloni.</Firefighter.description>
+  <Firefighter.gerundLabel>memadamkan api</Firefighter.gerundLabel>
+  <Firefighter.labelShort>padamkan api</Firefighter.labelShort>
+  <Firefighter.pawnLabel>Pemadam api</Firefighter.pawnLabel>
+  <Firefighter.verb>Padamkan</Firefighter.verb>
+  <Art.description>Membuat karya seni indah dari bahan mentah.</Art.description>
+  <Art.gerundLabel>seni</Art.gerundLabel>
+  <Art.labelShort>seni</Art.labelShort>
+  <Art.pawnLabel>Seniman</Art.pawnLabel>
+  <Art.verb>Berkesenian di</Art.verb>
+  <BasicWorker.description>Tugas-tugas tidak terampil dan mudah. Lepaskan tahanan dan nyalakan sakelar mesin.</BasicWorker.description>
+  <BasicWorker.gerundLabel>tugas dasar</BasicWorker.gerundLabel>
+  <BasicWorker.labelShort>dasar</BasicWorker.labelShort>
+  <BasicWorker.pawnLabel>Pekerja</BasicWorker.pawnLabel>
+  <BasicWorker.verb>Menangani</BasicWorker.verb>
+  <Cleaning.description>Membersihkan salju dan lantai di area rumah.</Cleaning.description>
+  <Cleaning.gerundLabel>membersihkan</Cleaning.gerundLabel>
+  <Cleaning.labelShort>bersihkan</Cleaning.labelShort>
+  <Cleaning.pawnLabel>Pembersih</Cleaning.pawnLabel>
+  <Cleaning.verb>Bersihkan</Cleaning.verb>
+  <Construction.description>Membangun apa yang telah kamu tandai, dan memperbaiki bangunan yang rusak atau tidak berfungsi.</Construction.description>
+  <Construction.gerundLabel>membangun</Construction.gerundLabel>
+  <Construction.labelShort>bangun</Construction.labelShort>
+  <Construction.pawnLabel>Pembangun</Construction.pawnLabel>
+  <Construction.verb>Bangun</Construction.verb>
+  <Cooking.description>Menyiapkan hidangan dan memotong daging.</Cooking.description>
+  <Cooking.gerundLabel>memasak</Cooking.gerundLabel>
+  <Cooking.labelShort>masak</Cooking.labelShort>
+  <Cooking.pawnLabel>Koki</Cooking.pawnLabel>
+  <Cooking.verb>Masak</Cooking.verb>
+  <Crafting.description>Melakukan pekerjaan umum yang tidak membutuhkan keahlian tinggi di stasiun kerja. Termasuk memotong batu, melebur, dan lain-lain.</Crafting.description>
+  <Crafting.gerundLabel>membuat barang</Crafting.gerundLabel>
+  <Crafting.labelShort>buat barang</Crafting.labelShort>
+  <Crafting.pawnLabel>Perajin</Crafting.pawnLabel>
+  <Crafting.verb>Membuat barang di</Crafting.verb>
+  <Doctor.description>Mengobati yang sakit, membawakan mereka makanan, menghibur mereka, dan melakukan operasi yang ditugaskan. Dokter merawat kolonis dan tahanan.</Doctor.description>
+  <Doctor.gerundLabel>mengobati</Doctor.gerundLabel>
+  <Doctor.labelShort>dokter</Doctor.labelShort>
+  <Doctor.pawnLabel>Dokter</Doctor.pawnLabel>
+  <Doctor.verb>Merawat</Doctor.verb>
+  <Growing.description>Menanam benih, memanen tanaman, dan mencari tanaman liar.</Growing.description>
+  <Growing.gerundLabel>bercocok tanam</Growing.gerundLabel>
+  <Growing.labelShort>tanam</Growing.labelShort>
+  <Growing.pawnLabel>Petani</Growing.pawnLabel>
+  <Growing.verb>Tanam</Growing.verb>
+  <Handling.description>Menjinakkan, melatih, memanen sumber daya dari hewan, dan menyembelihnya.</Handling.description>
+  <Handling.gerundLabel>menangani hewan</Handling.gerundLabel>
+  <Handling.labelShort>tangani hewan</Handling.labelShort>
+  <Handling.pawnLabel>Penangani</Handling.pawnLabel>
+  <Handling.verb>Tangani</Handling.verb>
+  <Hauling.description>Membawa barang ke tempat yang seharusnya.</Hauling.description>
+  <Hauling.gerundLabel>mengangkut</Hauling.gerundLabel>
+  <Hauling.labelShort>angkut</Hauling.labelShort>
+  <Hauling.pawnLabel>Pengangkut</Hauling.pawnLabel>
+  <Hauling.verb>Angkut</Hauling.verb>
+  <Hunting.description>Membunuh hewan yang ditandai untuk diburu.</Hunting.description>
+  <Hunting.gerundLabel>berburu</Hunting.gerundLabel>
+  <Hunting.labelShort>buru</Hunting.labelShort>
+  <Hunting.pawnLabel>Pemburu</Hunting.pawnLabel>
+  <Hunting.verb>Buru</Hunting.verb>
+  <Mining.description>Menggali dan mengebor.</Mining.description>
+  <Mining.gerundLabel>menambang</Mining.gerundLabel>
+  <Mining.labelShort>tambang</Mining.labelShort>
+  <Mining.pawnLabel>Penambang</Mining.pawnLabel>
+  <Mining.verb>Tambang</Mining.verb>
+  <Patient.description>Pergi ke tempat tidur medis untuk perawatan jika kamu memiliki kondisi kesehatan yang mengancam nyawa.</Patient.description>
+  <Patient.gerundLabel>menjadi pasien</Patient.gerundLabel>
+  <Patient.labelShort>pasien</Patient.labelShort>
+  <Patient.pawnLabel>Pasien</Patient.pawnLabel>
+  <Patient.verb>Menjadi pasien</Patient.verb>
+  <PatientBedRest.description>Beristirahat di tempat tidur untuk pulih dari masalah medis yang tidak langsung mengancam nyawa.</PatientBedRest.description>
+  <PatientBedRest.gerundLabel>istirahat di tempat tidur</PatientBedRest.gerundLabel>
+  <PatientBedRest.labelShort>istirahat</PatientBedRest.labelShort>
+  <PatientBedRest.pawnLabel>Orang yang beristirahat</PatientBedRest.pawnLabel>
+  <PatientBedRest.verb>Menjadi pasien</PatientBedRest.verb>
+  <PlantCutting.description>Memotong atau memanen tanaman yang sudah ditandai.</PlantCutting.description>
+  <PlantCutting.gerundLabel>memotong tanaman</PlantCutting.gerundLabel>
+  <PlantCutting.labelShort>potong tanaman</PlantCutting.labelShort>
+  <PlantCutting.pawnLabel>Pemotong tanaman</PlantCutting.pawnLabel>
+  <PlantCutting.verb>Potong</PlantCutting.verb>
+  <Research.description>Melakukan pekerjaan penelitian.</Research.description>
+  <Research.gerundLabel>meneliti</Research.gerundLabel>
+  <Research.labelShort>teliti</Research.labelShort>
+  <Research.pawnLabel>Peneliti</Research.pawnLabel>
+  <Research.verb>Meneliti di</Research.verb>
+  <Smithing.description>Membuat senjata dan alat dari bahan mentah, baik sebagai pandai besi maupun dengan mesin.</Smithing.description>
+  <Smithing.gerundLabel>menempa</Smithing.gerundLabel>
+  <Smithing.labelShort>tempa</Smithing.labelShort>
+  <Smithing.pawnLabel>Pandai besi</Smithing.pawnLabel>
+  <Smithing.verb>Menempa di</Smithing.verb>
+  <Tailoring.description>Membuat pakaian dari bahan mentah.</Tailoring.description>
+  <Tailoring.gerundLabel>menjahit</Tailoring.gerundLabel>
+  <Tailoring.labelShort>jahit</Tailoring.labelShort>
+  <Tailoring.pawnLabel>Penjahit</Tailoring.pawnLabel>
+  <Tailoring.verb>Menjahit di</Tailoring.verb>
+  <Warden.description>Mengelola, memberi makan, mengobrol dengan, dan merekrut tahanan.</Warden.description>
+  <Warden.gerundLabel>mengawasi tahanan</Warden.gerundLabel>
+  <Warden.labelShort>awas tahanan</Warden.labelShort>
+  <Warden.pawnLabel>Pengawas</Warden.pawnLabel>
+  <Warden.verb>Tangani</Warden.verb>
+</LanguageData>

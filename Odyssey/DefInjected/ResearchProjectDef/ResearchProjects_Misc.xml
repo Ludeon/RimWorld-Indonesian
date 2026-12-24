@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <AdvancedGravtech.label>teknologi gravitasi canggih</AdvancedGravtech.label>
+  <AdvancedGravtech.description>Bangun komponen gravship tingkat lanjut.</AdvancedGravtech.description>
+    <!-- EN:
+    <li>subject->advanced gravtech</li>
+    <li>subject_story->researched advanced gravship components</li>
+    <li>subject_gerund->researching signal jamming</li>
+  -->
+  <AdvancedGravtech.generalRules.rulesStrings>
+    <li>subject-&gt;teknologi gravitasi canggih</li>
+    <li>subject_story-&gt;meneliti komponen gravship tingkat lanjut</li>
+    <li>subject_gerund-&gt;meneliti gangguan sinyal</li>
+  </AdvancedGravtech.generalRules.rulesStrings>
+  <BasicGravtech.label>teknologi gravitasi dasar</BasicGravtech.label>
+  <BasicGravtech.description>Bangun gravship dan gunakan untuk menjelajahi planet ini. Tanpa jangkar gravitasi, meluncurkan gravship akan meninggalkan peta kamu saat ini.</BasicGravtech.description>
+    <!-- EN:
+    <li>subject->gravship</li>
+    <li>subject_story->flew a gravship for a tourism company</li>
+    <li>subject_gerund->constructing gravships</li>
+  -->
+  <BasicGravtech.generalRules.rulesStrings>
+    <li>subject-&gt;gravship</li>
+    <li>subject_story-&gt;menerbangkan gravship untuk perusahaan pariwisata</li>
+    <li>subject_gerund-&gt;membangun gravship</li>
+  </BasicGravtech.generalRules.rulesStrings>
+  <BeamWeapons.label>senjata balok</BeamWeapons.label>
+  <BeamWeapons.description>Buatlah senjata yang menggunakan sinar gamma untuk membakar baju besi dan membakar target.</BeamWeapons.description>
+    <!-- EN:
+    <li>subject->beam weapons</li>
+    <li>subject_story->made gamma-ray beam weaponry</li>
+    <li>subject_gerund->making beam weapons</li>
+  -->
+  <BeamWeapons.generalRules.rulesStrings>
+    <li>subject-&gt;senjata balok</li>
+    <li>subject_story-&gt;membuat persenjataan sinar gamma</li>
+    <li>subject_gerund-&gt;membuat senjata balok</li>
+  </BeamWeapons.generalRules.rulesStrings>
+  <Fishing.label>penangkapan ikan</Fishing.label>
+  <Fishing.description>Tempatkan zona agar kolonis kamu bisa memancing.</Fishing.description>
+  <Fishing.customUnlockTexts.0>Zona memancing</Fishing.customUnlockTexts.0>
+    <!-- EN:
+    <li>subject->fishing</li>
+    <li>subject_story->fished for a living</li>
+    <li>subject_gerund->fishing</li>
+  -->
+  <Fishing.generalRules.rulesStrings>
+    <li>subject-&gt;penangkapan ikan</li>
+    <li>subject_story-&gt;memancing untuk mencari nafkah</li>
+    <li>subject_gerund-&gt;penangkapan ikan</li>
+  </Fishing.generalRules.rulesStrings>
+  <HeavyBridges.label>jembatan berat</HeavyBridges.label>
+  <HeavyBridges.description>Bangun jembatan berat yang menopang bangunan berat. Kamu dapat menggunakan ini untuk membangun seluruh koloni di atas air.</HeavyBridges.description>
+    <!-- EN:
+    <li>subject->construction</li>
+    <li>subject_story->built bridges</li>
+    <li>subject_gerund->constructing</li>
+  -->
+  <HeavyBridges.generalRules.rulesStrings>
+    <li>subject-&gt;konstruksi</li>
+    <li>subject_story-&gt;jembatan yang dibangun</li>
+    <li>subject_gerund-&gt;membangun</li>
+  </HeavyBridges.generalRules.rulesStrings>
+  <HunterDrones.label>drone pemburu</HunterDrones.label>
+  <HunterDrones.description>Buat perangkap dan paket yang dapat dipakai untuk melepaskan drone pemburu. Drone eksplosif ini mengejar musuh dan meledak ketika berada dalam jangkauan.</HunterDrones.description>
+    <!-- EN:
+    <li>subject->hunter drones</li>
+    <li>subject_story->made self-detonating drones</li>
+    <li>subject_gerund->making hunter drones</li>
+  -->
+  <HunterDrones.generalRules.rulesStrings>
+    <li>subject-&gt;drone pemburu</li>
+    <li>subject_story-&gt;membuat drone yang bisa meledak sendiri</li>
+    <li>subject_gerund-&gt;membuat drone pemburu</li>
+  </HunterDrones.generalRules.rulesStrings>
+  <OrbitalTech.label>teknologi orbital</OrbitalTech.label>
+  <OrbitalTech.description>Bangun gedung dan pakaian yang dapat melindungi dari ruang hampa udara yang keras.</OrbitalTech.description>
+    <!-- EN:
+    <li>subject->orbital apparel</li>
+    <li>subject_story->assembled liners for vacsuits</li>
+    <li>subject_story->tested vacsuits</li>
+    <li>subject_story->developed rebreather technology</li>
+    <li>subject_story->studied the effects of space radiation on human tissue</li>
+    <li>subject_gerund->assembling vacsuits</li>
+    <li>subject_gerund->assembling rebreathers</li>
+    <li>subject_gerund->testing vacsuits</li>
+  -->
+  <OrbitalTech.generalRules.rulesStrings>
+    <li>subject-&gt;pakaian orbital</li>
+    <li>subject_story-&gt;rakitan liner untuk baju antariksa</li>
+    <li>subject_story-&gt;baju antariksa yang telah diuji</li>
+    <li>subject_story-&gt;mengembangkan teknologi rebreathing</li>
+    <li>subject_story-&gt;mempelajari efek radiasi ruang angkasa pada jaringan manusia</li>
+    <li>subject_gerund-&gt;merakit baju antariksa</li>
+    <li>subject_gerund-&gt;merakit alat bantu pernapasan</li>
+    <li>subject_gerund-&gt;pengujian vakum</li>
+  </OrbitalTech.generalRules.rulesStrings>
+  <Shuttles.label>antar-jemput</Shuttles.label>
+  <Shuttles.description>Bangun pesawat ulang-alik yang dapat digunakan untuk perjalanan jarak jauh atau untuk mencapai orbit. Ini membutuhkan mesin pesawat ulang-alik yang dapat dibeli dari pedagang orbital, diselamatkan dari pesawat ulang-alik lain, atau diperoleh melalui misi.</Shuttles.description>
+    <!-- EN:
+    <li>subject->shuttles</li>
+    <li>subject_story->flew in a shuttle</li>
+    <li>subject_story->designed a shuttle</li>
+    <li>subject_gerund->engineering shuttles</li>
+    <li>subject_gerund->piloting shuttles</li>
+  -->
+  <Shuttles.generalRules.rulesStrings>
+    <li>subject-&gt;angkutan</li>
+    <li>subject_story-&gt;terbang dengan pesawat ulang-alik</li>
+    <li>subject_story-&gt;merancang pesawat ulang-alik</li>
+    <li>subject_gerund-&gt;angkutan teknik</li>
+    <li>subject_gerund-&gt;mengemudikan angkutan</li>
+  </Shuttles.generalRules.rulesStrings>
+  <StandardGravtech.label>teknologi gravitasi standar</StandardGravtech.label>
+  <StandardGravtech.description>Bangun bagian gravship yang rumit.</StandardGravtech.description>
+  <StandardGravtech.discoveredLetterText>Kamu sekarang memiliki teknologi untuk membuat pendorong besar. Ini memerlukan blok batu vakum yang dapat diperoleh dari asteroid yang mengorbit.\n\nKamu dapat melakukan perjalanan ke lokasi orbit menggunakan transport pod, pesawat ulang-alik, atau gravship. Pastikan untuk melengkapi kolonis kamu dengan baju antariksa atau baju besi canggih lainnya untuk bertahan hidup di luar angkasa.</StandardGravtech.discoveredLetterText>
+  <StandardGravtech.discoveredLetterTitle>Tentang: Mendapatkan batu vakum</StandardGravtech.discoveredLetterTitle>
+    <!-- EN:
+    <li>subject->gravtech</li>
+    <li>subject_story->researched complex gravship components</li>
+    <li>subject_gerund->researching gravships</li>
+  -->
+  <StandardGravtech.generalRules.rulesStrings>
+    <li>subject-&gt;teknologi gravitasi</li>
+    <li>subject_story-&gt;meneliti komponen gravship yang kompleks</li>
+    <li>subject_gerund-&gt;meneliti gravship</li>
+  </StandardGravtech.generalRules.rulesStrings>
+</LanguageData>

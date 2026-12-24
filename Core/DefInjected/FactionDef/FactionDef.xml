@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Ancients.label>kaum kuno netral</Ancients.label>
+  <AncientsHostile.label>kaum kuno yang bermusuhan</AncientsHostile.label>
+  <Insect.description>Makhluk raksasa mirip serangga ini hidup di bawah tanah dan menggali ke permukaan untuk menyerang saat tertarik oleh suara atau sinyal feromon. Berasal dari planet Sorne, para pengusaha antarbintang berhasil menangkap, memodifikasi secara genetik, dan membiakkan koloni serangga ini di dalam tangki untuk dijadikan senjata. Tidak jelas siapa yang membawa serangga Sorne ke planet ini, tetapi mereka ada di sini dan tetap sama berbahayanya.</Insect.description>
+  <Insect.label>garis keturunan serangga</Insect.label>
+  <Mechanoid.description>Mesin pembunuh yang asal-usulnya tak diketahui. Tersembunyi di bangunan kuno, di bawah gundukan debu, atau di dasar laut, mekanoid dapat merawat dirinya sendiri selama ribuan tahun. Kelompok mekanoid ini tampaknya memiliki tujuan yang sama, tetapi tindakannya tidak terkoordinasi dengan baik. Cendekiawan setempat menduga mereka adalah senjata otonom peninggalan perang kuno, sementara legenda suku menggambarkan mereka sebagai pelayan iblis dari dewa yang tertidur.</Mechanoid.description>
+  <Mechanoid.label>sarang mekanoid</Mechanoid.label>
+  <OutlanderCivil.description>Orang-orang ini telah tinggal di sini selama puluhan atau ratusan tahun dan telah kehilangan sebagian besar teknologi yang membawa mereka ke dunia ini. Mereka biasanya bekerja dengan mesin sederhana dan mempertahankan diri menggunakan senjata mesiu canggih.\n\nMereka mengutamakan urusan praktis seperti perdagangan, kepercayaan, dan kelangsungan hidup.\n\nKelompok ini sangat menjunjung perilaku beradab.</OutlanderCivil.description>
+  <OutlanderCivil.label>serikat pendatang sipil</OutlanderCivil.label>
+  <OutlanderCivil.leaderTitle>penasihat utama</OutlanderCivil.leaderTitle>
+  <OutlanderRough.description>Orang-orang ini telah tinggal di sini selama puluhan atau ratusan tahun dan telah kehilangan sebagian besar teknologi yang membawa mereka ke dunia ini. Mereka biasanya bekerja dengan mesin sederhana dan mempertahankan diri menggunakan senjata mesiu canggih.\n\nMereka mengutamakan urusan praktis seperti perdagangan, kepercayaan, dan kelangsungan hidup.\n\nKelompok ini memiliki kecenderungan barbar.</OutlanderRough.description>
+  <OutlanderRough.label>serikat pendatang keras</OutlanderRough.label>
+  <OutlanderRough.leaderTitle>penasihat utama</OutlanderRough.leaderTitle>
+  <Pirate.description>Konfederasi longgar geng perompak yang sepakat untuk lebih sering melawan pihak luar daripada satu sama lain.\n\nPara perompak tidak bercocok tanam, tidak membangun, dan jarang berdagang. Didorong oleh budaya darah dan kehormatan yang menjunjung kekuatan pribadi serta kekejaman, mereka memperkaya diri dengan merampok tetangga yang lebih produktif.\n\nTingkat teknologi mereka terutama bergantung pada pihak yang baru saja berhasil mereka rampas. Umumnya mereka membawa senjata mesiu, meski sebagian lebih suka menusuk korban dari jarak dekat.</Pirate.description>
+  <Pirate.label>geng perompak</Pirate.label>
+  <Pirate.leaderTitle>bos</Pirate.leaderTitle>
+  <PlayerColony.description>Koloni para pendatang yang baru tiba dari luar dunia ini.</PlayerColony.description>
+  <PlayerColony.label>Pendatang Baru</PlayerColony.label>
+  <PlayerTribe.description>Suku kecil.</PlayerTribe.description>
+  <PlayerTribe.label>Suku Baru</PlayerTribe.label>
+  <TribeCivil.description>Orang-orang ini telah tinggal di sini sejak lama. Mungkin nenek moyang mereka mendarat darurat di sini seribu tahun lalu. Mungkin mereka selamat dari bencana yang menghancurkan peradaban berteknologi di planet ini. Apa pun asalnya, para anggota suku umumnya hidup nomaden dan mengandalkan alam dengan peralatan serta senjata primitif.\n\nMeski tampak lemah secara teknologi, mereka bisa menjadi musuh berbahaya dan teman berharga berkat kemampuan bertempur dengan teknologi sederhana, jumlah mereka, dan daya tahannya.\n\nSuku ini berusaha menjalani hidup damai jika memungkinkan. Mereka cukup terbuka terhadap perdagangan dan persekutuan, bahkan dengan kelompok asing.</TribeCivil.description>
+  <TribeCivil.label>suku damai</TribeCivil.label>
+  <TribeCivil.leaderTitle>kepala suku</TribeCivil.leaderTitle>
+  <TribeRough.description>Orang-orang ini telah tinggal di sini sejak lama. Mungkin nenek moyang mereka mendarat darurat di sini seribu tahun lalu. Mungkin mereka selamat dari bencana yang menghancurkan peradaban berteknologi di planet ini. Apa pun asalnya, para anggota suku umumnya hidup nomaden dan mengandalkan alam dengan peralatan serta senjata primitif.\n\nMeski tampak lemah secara teknologi, mereka bisa menjadi musuh berbahaya dan teman berharga berkat kemampuan bertempur dengan teknologi sederhana, jumlah mereka, dan daya tahannya.\n\nSuku ini menjunjung dominasi melalui peperangan; mungkin sulit menjadikan mereka sekutu.</TribeRough.description>
+  <TribeRough.label>suku garang</TribeRough.label>
+  <TribeRough.leaderTitle>kepala suku</TribeRough.leaderTitle>
+  <TribeSavage.description>Orang-orang ini telah tinggal di sini sejak lama. Mungkin nenek moyang mereka mendarat darurat di sini seribu tahun lalu. Mungkin mereka selamat dari bencana yang menghancurkan peradaban berteknologi di planet ini. Apa pun asalnya, para anggota suku umumnya hidup nomaden dan mengandalkan alam dengan peralatan serta senjata primitif.\n\nMeski tampak lemah secara teknologi, mereka bisa menjadi musuh berbahaya berkat kemampuan bertempur dengan teknologi sederhana, jumlah mereka, dan daya tahannya.\n\nSuku ini digerakkan oleh budaya darah dan kehormatan; kamu tidak akan bisa bersekutu dengan mereka!</TribeSavage.description>
+  <TribeSavage.label>suku buas</TribeSavage.label>
+  <TribeSavage.leaderTitle>kepala suku</TribeSavage.leaderTitle>
+  <PlayerColony.leaderTitle>pemimpin</PlayerColony.leaderTitle>
+  <PlayerColony.messageDefendersAttacking>{0} dari {1} menyerang {2} kamu.</PlayerColony.messageDefendersAttacking>
+  <PlayerColony.pawnSingular>kolonis</PlayerColony.pawnSingular>
+  <PlayerColony.pawnsPlural>penjajah</PlayerColony.pawnsPlural>
+  <PlayerTribe.leaderTitle>pemimpin</PlayerTribe.leaderTitle>
+  <PlayerTribe.messageDefendersAttacking>{0} dari {1} menyerang {2} kamu.</PlayerTribe.messageDefendersAttacking>
+  <PlayerTribe.pawnSingular>anggota suku</PlayerTribe.pawnSingular>
+  <PlayerTribe.pawnsPlural>anggota suku</PlayerTribe.pawnsPlural>
+  <Ancients.fixedName>orang dahulu</Ancients.fixedName>
+  <Ancients.leaderTitle>pemimpin</Ancients.leaderTitle>
+  <Ancients.messageDefendersAttacking>Tentara kuno sedang menyerang.</Ancients.messageDefendersAttacking>
+  <Ancients.pawnSingular>kuno</Ancients.pawnSingular>
+  <Ancients.pawnsPlural>kuno</Ancients.pawnsPlural>
+  <AncientsHostile.fixedName>orang dahulu</AncientsHostile.fixedName>
+  <AncientsHostile.leaderTitle>pemimpin</AncientsHostile.leaderTitle>
+  <AncientsHostile.messageDefendersAttacking>Tentara kuno sedang menyerang.</AncientsHostile.messageDefendersAttacking>
+  <AncientsHostile.pawnSingular>kuno</AncientsHostile.pawnSingular>
+  <AncientsHostile.pawnsPlural>kuno</AncientsHostile.pawnsPlural>
+  <Mechanoid.leaderTitle>pemimpin</Mechanoid.leaderTitle>
+  <Mechanoid.messageDefendersAttacking>{0} dari {1} menyerang {2} kamu.</Mechanoid.messageDefendersAttacking>
+  <Mechanoid.pawnSingular>mekanis</Mechanoid.pawnSingular>
+  <Mechanoid.pawnsPlural>mekanoid</Mechanoid.pawnsPlural>
+  <Insect.fixedName>maaf Geneline</Insect.fixedName>
+  <Insect.leaderTitle>pemimpin</Insect.leaderTitle>
+  <Insect.messageDefendersAttacking>{0} dari {1} menyerang {2} kamu.</Insect.messageDefendersAttacking>
+  <Insect.pawnSingular>serangga</Insect.pawnSingular>
+  <Insect.pawnsPlural>serangga</Insect.pawnsPlural>
+  <OutlanderCivil.messageDefendersAttacking>{0} dari {1} menyerang {2} kamu.</OutlanderCivil.messageDefendersAttacking>
+  <OutlanderCivil.pawnSingular>orang asing</OutlanderCivil.pawnSingular>
+  <OutlanderCivil.pawnsPlural>orang asing</OutlanderCivil.pawnsPlural>
+  <OutlanderRough.messageDefendersAttacking>{0} dari {1} menyerang {2} kamu.</OutlanderRough.messageDefendersAttacking>
+  <OutlanderRough.pawnSingular>orang asing</OutlanderRough.pawnSingular>
+  <OutlanderRough.pawnsPlural>orang asing</OutlanderRough.pawnsPlural>
+  <TribeCivil.messageDefendersAttacking>{0} dari {1} menyerang {2} kamu.</TribeCivil.messageDefendersAttacking>
+  <TribeCivil.pawnSingular>anggota suku</TribeCivil.pawnSingular>
+  <TribeCivil.pawnsPlural>anggota suku</TribeCivil.pawnsPlural>
+  <TribeRough.messageDefendersAttacking>{0} dari {1} menyerang {2} kamu.</TribeRough.messageDefendersAttacking>
+  <TribeRough.pawnSingular>anggota suku</TribeRough.pawnSingular>
+  <TribeRough.pawnsPlural>anggota suku</TribeRough.pawnsPlural>
+  <TribeSavage.messageDefendersAttacking>{0} dari {1} menyerang {2} kamu.</TribeSavage.messageDefendersAttacking>
+  <TribeSavage.pawnSingular>anggota suku</TribeSavage.pawnSingular>
+  <TribeSavage.pawnsPlural>anggota suku</TribeSavage.pawnsPlural>
+  <Pirate.messageDefendersAttacking>{0} dari {1} menyerang {2} kamu.</Pirate.messageDefendersAttacking>
+  <Pirate.pawnSingular>bajak laut</Pirate.pawnSingular>
+  <Pirate.pawnsPlural>bajak laut</Pirate.pawnsPlural>
+</LanguageData>

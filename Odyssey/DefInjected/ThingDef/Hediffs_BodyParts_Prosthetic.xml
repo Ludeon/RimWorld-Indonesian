@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: pilot assistant -->
+  <PilotAssistant.label>asisten pilot</PilotAssistant.label>
+  <!-- EN: A neural interface that connects a pilot's brain directly to a vehicle, enhancing the pilot's control and reaction speed. Just don't think about crashing. -->
+  <PilotAssistant.description>Antarmuka saraf yang menghubungkan otak pilot langsung ke kendaraan, meningkatkan kendali pilot dan kecepatan reaksi. Hanya saja, jangan berpikir untuk jatuh.</PilotAssistant.description>
+  <!-- EN: vacskin gland -->
+  <VacskinGland.label>kelenjar kulit vakum</VacskinGland.label>
+  <!-- EN: This bionic gland releases a waxy substance that forms an insulating barrier on the skin, preventing vacuum burns but restricting movement. The gland also regulates blood oxygen levels, allowing longer survival in the vacuum of space. -->
+  <VacskinGland.description>Kelenjar bionik ini melepaskan zat lilin yang membentuk penghalang isolasi pada kulit, mencegah luka bakar akibat vakum namun membatasi pergerakan. Kelenjar ini juga mengatur kadar oksigen darah, memungkinkan kelangsungan hidup lebih lama di ruang hampa.</VacskinGland.description>
+  <BloodWarmer.label>penghangat darah</BloodWarmer.label>
+  <BloodWarmer.description>Prostetik bioferrit khusus yang secara aktif menghangatkan darah ghoul, memungkinkannya bertahan hidup di lingkungan dingin. Prostetik ini menggantikan ginjal ghoul, menghangatkan darah saat mengalir melaluinya.\n\nKarena prostetik ini sangat menyakitkan, hanya ghoul yang bisa menoleransi peningkatan ini.</BloodWarmer.description>
+</LanguageData>

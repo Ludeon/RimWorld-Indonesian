@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Kills.description>Jumlah makhluk yang telah kubunuh.</Kills.description>
+  <Kills.label>pembunuhan</Kills.label>
+  <TimeAsColonistOrColonyAnimal.description>Total waktu yang dihabiskan dengan setia kepada komunitasmu.</TimeAsColonistOrColonyAnimal.description>
+  <TimeAsColonistOrColonyAnimal.label>waktu sebagai kolonis</TimeAsColonistOrColonyAnimal.label>
+  <AnimalsSlaughtered.label>hewan disembelih</AnimalsSlaughtered.label>
+  <AnimalsSlaughtered.description>Jumlah hewan yang telah saya sembelih.</AnimalsSlaughtered.description>
+  <AnimalsTamed.label>hewan dijinakkan</AnimalsTamed.label>
+  <AnimalsTamed.description>Jumlah hewan yang telah saya jinakkan.</AnimalsTamed.description>
+  <ArtifactsActivated.label>artefak diaktifkan</ArtifactsActivated.label>
+  <ArtifactsActivated.description>Jumlah artefak yang telah saya aktifkan.</ArtifactsActivated.description>
+  <BodiesStripped.label>mayat dijarah</BodiesStripped.label>
+  <BodiesStripped.description>Jumlah mayat yang telah saya jarah.</BodiesStripped.description>
+  <CellsMined.label>sel ditambang</CellsMined.label>
+  <CellsMined.description>Jumlah sel yang telah saya tambang.</CellsMined.description>
+  <ContainersOpened.label>wadah dibuka</ContainersOpened.label>
+  <ContainersOpened.description>Jumlah wadah yang telah saya buka.</ContainersOpened.description>
+  <CorpsesBuried.label>mayat dikuburkan</CorpsesBuried.label>
+  <CorpsesBuried.description>Jumlah mayat yang telah saya kuburkan.</CorpsesBuried.description>
+  <DamageDealt.label>kerusakan ditimbulkan</DamageDealt.label>
+  <DamageDealt.description>Jumlah kerusakan yang telah saya timbulkan.</DamageDealt.description>
+  <DamageTaken.label>kerusakan diterima</DamageTaken.label>
+  <DamageTaken.description>Jumlah kerusakan yang telah saya terima.</DamageTaken.description>
+  <FiresExtinguished.label>kebakaran dipadamkan</FiresExtinguished.label>
+  <FiresExtinguished.description>Jumlah kebakaran yang telah saya padamkan.</FiresExtinguished.description>
+  <Headshots.label>tembakan kepala</Headshots.label>
+  <Headshots.description>Jumlah tembakan kepala yang telah saya lakukan.</Headshots.description>
+  <KillsAnimals.label>bunuh (hewan)</KillsAnimals.label>
+  <KillsAnimals.description>Jumlah hewan yang telah saya bunuh.</KillsAnimals.description>
+  <KillsHumanlikes.label>bunuh (humanoid)</KillsHumanlikes.label>
+  <KillsHumanlikes.description>Jumlah humanoid yang telah saya bunuh.</KillsHumanlikes.description>
+  <KillsMechanoids.label>bunuh (mekanoid)</KillsMechanoids.label>
+  <KillsMechanoids.description>Jumlah mekanoid yang telah saya bunuh.</KillsMechanoids.description>
+  <MealsCooked.label>hidangan dimasak</MealsCooked.label>
+  <MealsCooked.description>Jumlah hidangan yang telah saya masak.</MealsCooked.description>
+  <MessesCleaned.label>kekacauan dibersihkan</MessesCleaned.label>
+  <MessesCleaned.description>Jumlah kekacauan yang telah saya bersihkan.</MessesCleaned.description>
+  <NutritionEaten.label>nutrisi dimakan</NutritionEaten.label>
+  <NutritionEaten.description>Jumlah nutrisi yang telah saya makan.</NutritionEaten.description>
+  <OperationsPerformed.label>operasi dilakukan</OperationsPerformed.label>
+  <OperationsPerformed.description>Berapa banyak operasi medis yang telah saya lakukan.</OperationsPerformed.description>
+  <OperationsReceived.label>operasi diterima</OperationsReceived.label>
+  <OperationsReceived.description>Berapa kali saya menjalani operasi medis.</OperationsReceived.description>
+  <PawnsDowned.label>musuh dijatuhkan</PawnsDowned.label>
+  <PawnsDowned.description>Jumlah makhluk yang telah saya jatuhkan.</PawnsDowned.description>
+  <PawnsDownedAnimals.label>musuh dijatuhkan (hewan)</PawnsDownedAnimals.label>
+  <PawnsDownedAnimals.description>Jumlah hewan yang telah saya jatuhkan, baik saat berburu maupun bertempur.</PawnsDownedAnimals.description>
+  <PawnsDownedHumanlikes.label>musuh dijatuhkan (humanoid)</PawnsDownedHumanlikes.label>
+  <PawnsDownedHumanlikes.description>Jumlah humanoid yang telah saya jatuhkan.</PawnsDownedHumanlikes.description>
+  <PawnsDownedMechanoids.label>musuh dijatuhkan (mekanoid)</PawnsDownedMechanoids.label>
+  <PawnsDownedMechanoids.description>Jumlah mekanoid yang telah saya jatuhkan.</PawnsDownedMechanoids.description>
+  <PeopleCaptured.label>orang ditangkap</PeopleCaptured.label>
+  <PeopleCaptured.description>Jumlah orang yang telah saya tangkap.</PeopleCaptured.description>
+  <PlantsHarvested.label>tanaman dipanen</PlantsHarvested.label>
+  <PlantsHarvested.description>Jumlah tanaman yang telah saya panen.</PlantsHarvested.description>
+  <PlantsSown.label>tanaman ditanam</PlantsSown.label>
+  <PlantsSown.description>Jumlah tanaman yang telah saya tanam.</PlantsSown.description>
+  <PrisonersChatted.label>tahanan diajak bicara</PrisonersChatted.label>
+  <PrisonersChatted.description>Berapa kali saya mengobrol dengan tahanan.</PrisonersChatted.description>
+  <PrisonersRecruited.label>tahanan direkrut</PrisonersRecruited.label>
+  <PrisonersRecruited.description>Jumlah tahanan yang telah saya rekrut.</PrisonersRecruited.description>
+  <ResearchPointsResearched.label>poin penelitian</ResearchPointsResearched.label>
+  <ResearchPointsResearched.description>Jumlah poin penelitian yang telah saya teliti.</ResearchPointsResearched.description>
+  <ShotsFired.label>tembakan dilepaskan</ShotsFired.label>
+  <ShotsFired.description>Jumlah tembakan yang telah saya lepaskan.</ShotsFired.description>
+  <SwitchesFlicked.label>sakelar dinyalakan</SwitchesFlicked.label>
+  <SwitchesFlicked.description>Jumlah sakelar yang telah saya nyalakan.</SwitchesFlicked.description>
+  <ThingsConstructed.label>benda dibangun</ThingsConstructed.label>
+  <ThingsConstructed.description>Jumlah benda yang telah saya bangun.</ThingsConstructed.description>
+  <ThingsCrafted.label>benda dibuat</ThingsCrafted.label>
+  <ThingsCrafted.description>Jumlah benda yang telah saya buat.</ThingsCrafted.description>
+  <ThingsDeconstructed.label>benda dibongkar</ThingsDeconstructed.label>
+  <ThingsDeconstructed.description>Jumlah benda yang telah saya bongkar.</ThingsDeconstructed.description>
+  <ThingsHauled.label>benda diangkut</ThingsHauled.label>
+  <ThingsHauled.description>Jumlah benda yang telah saya angkut.</ThingsHauled.description>
+  <ThingsInstalled.label>benda dipasang</ThingsInstalled.label>
+  <ThingsInstalled.description>Jumlah benda yang telah saya pasang.</ThingsInstalled.description>
+  <ThingsRepaired.label>benda diperbaiki</ThingsRepaired.label>
+  <ThingsRepaired.description>Jumlah benda yang telah saya perbaiki.</ThingsRepaired.description>
+  <ThingsUninstalled.label>benda dilepas</ThingsUninstalled.label>
+  <ThingsUninstalled.description>Jumlah benda yang telah saya lepas.</ThingsUninstalled.description>
+  <TimesInMentalState.label>kali dalam kondisi mental</TimesInMentalState.label>
+  <TimesInMentalState.description>Berapa kali saya mengalami gangguan mental.</TimesInMentalState.description>
+  <TimesOnFire.label>kali terbakar</TimesOnFire.label>
+  <TimesOnFire.description>Berapa kali saya terbakar.</TimesOnFire.description>
+  <TimesTendedOther.label>perawatan diberikan</TimesTendedOther.label>
+  <TimesTendedOther.description>Berapa kali saya merawat kondisi medis orang lain.</TimesTendedOther.description>
+  <TimesTendedTo.label>perawatan diterima</TimesTendedTo.label>
+  <TimesTendedTo.description>Berapa kali kondisi medis saya dirawat.</TimesTendedTo.description>
+  <TimeAsPrisoner.label>waktu sebagai tahanan</TimeAsPrisoner.label>
+  <TimeAsPrisoner.description>Total waktu yang dihabiskan sebagai tahanan.</TimeAsPrisoner.description>
+  <TimeAsQuestLodger.label>waktu menjadi tamu</TimeAsQuestLodger.label>
+  <TimeAsQuestLodger.description>Total waktu menjadi tamu komunitas kamu melalui misi.</TimeAsQuestLodger.description>
+  <TimeCleaning.label>waktu membersihkan</TimeCleaning.label>
+  <TimeCleaning.description>Total waktu yang dihabiskan untuk membersihkan.</TimeCleaning.description>
+  <TimeConstructing.label>waktu membangun</TimeConstructing.label>
+  <TimeConstructing.description>Total waktu yang dihabiskan untuk membangun dan membongkar bangunan.</TimeConstructing.description>
+  <TimeDowned.label>waktu tumbang</TimeDowned.label>
+  <TimeDowned.description>Total waktu yang dihabiskan dalam keadaan tumbang.</TimeDowned.description>
+  <TimeDrafted.label>waktu siaga tempur</TimeDrafted.label>
+  <TimeDrafted.description>Total waktu yang dihabiskan dalam keadaan siaga tempur.</TimeDrafted.description>
+  <TimeFirefighting.label>waktu memadamkan api</TimeFirefighting.label>
+  <TimeFirefighting.description>Total waktu yang dihabiskan untuk memadamkan api.</TimeFirefighting.description>
+  <TimeGettingFood.label>waktu mencari makanan dan makan</TimeGettingFood.label>
+  <TimeGettingFood.description>Total waktu yang dihabiskan untuk mencari makanan dan makan.</TimeGettingFood.description>
+  <TimeGettingJoy.label>waktu hiburan</TimeGettingJoy.label>
+  <TimeGettingJoy.description>Total waktu yang dihabiskan untuk hiburan.</TimeGettingJoy.description>
+  <TimeHandlingAnimals.label>waktu menangani hewan</TimeHandlingAnimals.label>
+  <TimeHandlingAnimals.description>Total waktu yang dihabiskan untuk menangani hewan.</TimeHandlingAnimals.description>
+  <TimeHauling.label>waktu mengangkut</TimeHauling.label>
+  <TimeHauling.description>Total waktu yang dihabiskan untuk mengangkut barang.</TimeHauling.description>
+  <TimeHunting.label>waktu berburu</TimeHunting.label>
+  <TimeHunting.description>Total waktu yang dihabiskan untuk berburu.</TimeHunting.description>
+  <TimeInBed.label>waktu di tempat tidur</TimeInBed.label>
+  <TimeInBed.description>Total waktu yang dihabiskan di tempat tidur.</TimeInBed.description>
+  <TimeInBedForMedicalReasons.label>waktu di tempat tidur karena alasan medis</TimeInBedForMedicalReasons.label>
+  <TimeInBedForMedicalReasons.description>Total waktu yang dihabiskan di tempat tidur karena alasan medis: menunggu perawatan, pulih dari cedera, atau menjalani operasi.</TimeInBedForMedicalReasons.description>
+  <TimeInMentalState.label>waktu dalam kondisi mental abnormal</TimeInMentalState.label>
+  <TimeInMentalState.description>Total waktu yang dihabiskan dalam kondisi mental abnormal.</TimeInMentalState.description>
+  <TimeMining.label>waktu menambang</TimeMining.label>
+  <TimeMining.description>Total waktu yang dihabiskan untuk menambang.</TimeMining.description>
+  <TimeOnFire.label>waktu terbakar</TimeOnFire.label>
+  <TimeOnFire.description>Total waktu yang dihabiskan dalam keadaan terbakar.</TimeOnFire.description>
+  <TimeRepairing.label>waktu memperbaiki</TimeRepairing.label>
+  <TimeRepairing.description>Total waktu yang dihabiskan untuk memperbaiki.</TimeRepairing.description>
+  <TimeResearching.label>waktu meneliti</TimeResearching.label>
+  <TimeResearching.description>Total waktu yang dihabiskan untuk meneliti.</TimeResearching.description>
+  <TimeSowingAndHarvesting.label>waktu menabur dan memanen</TimeSowingAndHarvesting.label>
+  <TimeSowingAndHarvesting.description>Total waktu yang dihabiskan untuk menabur, memanen, dan memotong tanaman.</TimeSowingAndHarvesting.description>
+  <TimeTreatingAndFeeding.label>waktu merawat dan memberi makan</TimeTreatingAndFeeding.label>
+  <TimeTreatingAndFeeding.description>Total waktu yang dihabiskan untuk merawat dan memberi makan pasien.</TimeTreatingAndFeeding.description>
+  <TimeUnderRoof.label>waktu di bawah atap</TimeUnderRoof.label>
+  <TimeUnderRoof.description>Total waktu yang dihabiskan di bawah atap.</TimeUnderRoof.description>
+  <TimeWardening.label>waktu mengawasi tahanan</TimeWardening.label>
+  <TimeWardening.description>Total waktu yang dihabiskan untuk mengawasi tahanan.</TimeWardening.description>
+</LanguageData>

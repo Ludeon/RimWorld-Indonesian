@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <ThreatReward_Raid_Joiner.questNameRules.rulesStrings>
+    <li>questName-&gt;Menyelamatkan [runnerIndef]</li>
+    <li>questName-&gt;Penyelamatan [runnerIndef]</li>
+    <li>questName-&gt;Membantu [runnerIndef]</li>
+    <li>questName-&gt;Menerima [runnerIndef]</li>
+    <li>questName-&gt;[enemyFaction_pawnsPlural] memburu [runnerIndef]</li>
+    <li>questName-&gt;[runnerIndef] dalam Pelarian</li>
+    <li>questName-&gt;[runnerIndef] Mencari Rumah</li>
+    <li>questName-&gt;[runnerIndef] Dikejar [enemyFaction_pawnsPlural]</li>
+    <li>questName-&gt;[runnerIndef] dan [enemyFaction_pawnsPlural]</li>
+    <li>runnerIndef-&gt;[joiner_titleIndef]</li>
+    <li>runnerIndef-&gt;[joiner_nameIndef]</li>
+    <li>runnerIndef-&gt;seorang pengungsi</li>
+    <li>runnerIndef(childCount==1,priority=1)-&gt;seorang anak</li>
+  </ThreatReward_Raid_Joiner.questNameRules.rulesStrings>
+  <ThreatReward_Raid_Joiner.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[introduction] bernama [joiner_nameDef] menghubungi kamu dari dekat sini. [joiner_pronoun] sedang dikejar oleh [enemyFaction_pawnsPlural] dari [enemyFaction_name]!\n\n[joiner_pronoun] memohon perlindungan dan menawarkan untuk bergabung dengan kamu di [map_definite].[joiner_relationInfo]\n\nJika kamu menerima, kamu harus melawan [enemyFaction_pawnsPluralDef] yang mengejar [joiner_objective]. Kelompok [enemyFaction_pawnsPlural] itu terdiri dari: \n\n[raid/raidPawnKinds]\n\n[joiner_nameDef] terlalu panik untuk memberi informasi lebih lanjut.</li>
+    <li>introduction(childCount==1,priority=1)-&gt;Seorang anak berusia [joiner_age] tahun</li>
+    <li>introduction-&gt;Seorang [joiner_title] berusia [joiner_age] tahun</li>
+  </ThreatReward_Raid_Joiner.questDescriptionRules.rulesStrings>
+</LanguageData>

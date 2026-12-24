@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <LetterLabelAnimalInsanitySingle>{ANIMAL_labelShort} mengamuk</LetterLabelAnimalInsanitySingle>
+  <AnimalInsanitySingle>{ANIMAL_label} setempat mengamuk. Hewan itu akan menyerang siapa pun yang dilihatnya.</AnimalInsanitySingle>
+  <LetterLabelAnimalInsanityMultiple>{0} mengamuk</LetterLabelAnimalInsanityMultiple>
+  <AnimalInsanityMultiple>Sejenis gelombang psikis menyapu seluruh wilayah. Kolonismu baik-baik saja, tetapi...\n\nSepertinya banyak {0} di daerah ini menjadi gila.</AnimalInsanityMultiple>
+  <LetterLabelCropBlight>Hawar: {PLANTDEF_labelPlural}</LetterLabelCropBlight>
+  <LetterCropBlight>Hawar ditemukan pada {PLANTDEF_labelPlural}!\nKamu sebaiknya menebang atau membakar tanaman yang terinfeksi sebelum hawar menyebar.</LetterCropBlight>
+  <LetterLabelMiracleHeal>Keajaiban</LetterLabelMiracleHeal>
+  <MiracleHeal>{0} mengalami pemulihan ajaib!</MiracleHeal>
+  <EnemyRaidLeaderPresent>Salah satu {LEADER_factionPawnsPlural} — {LEADER_labelShort} — adalah pemimpin faksi.</EnemyRaidLeaderPresent>
+  <FriendlyRaidLeaderPresent>Salah satu {LEADER_factionPawnsPlural} — {LEADER_labelShort} — adalah pemimpin faksi.</FriendlyRaidLeaderPresent>
+  <LetterLabelRefugeePodCrash>Kapsul pengangkut jatuh</LetterLabelRefugeePodCrash>
+  <RefugeePodCrash>{PAWN_titleIndef} bernama {PAWN_nameDef} jatuh di dekat sini dalam kapsul pengangkut. Jika {PAWN_pronoun} selamat dari benturan, {PAWN_pronoun} akan terluka parah.</RefugeePodCrash>
+  <RefugeePodCrash_Child>{PAWN_nameDef} adalah anak berusia {AGE}.</RefugeePodCrash_Child>
+  <RefugeePodCrash_Factionless>{PAWN_nameDef} tidak berafiliasi dengan faksi mana pun. Kamu bisa menyelamatkan {PAWN_objective} dan berharap {PAWN_pronoun} bergabung dengan sukarela, atau menangkap {PAWN_objective} untuk direkrut atau diperbudak.</RefugeePodCrash_Factionless>
+  <RefugeePodCrash_Hostile>{PAWN_nameDef} berasal dari musuhmu, {PAWN_factionName}. Kamu bisa menangkap {PAWN_objective} untuk direkrut atau diperbudak.</RefugeePodCrash_Hostile>
+  <RefugeePodCrash_NonHostile>{PAWN_nameDef} berasal dari {PAWN_factionName}. Jika {PAWN_pronoun} pulang dengan selamat, {PAWN_pronoun} akan meningkatkan niat baik di antara faksimu.\n\nKamu juga bisa menangkap {PAWN_objective} untuk direkrut atau diperbudak, tetapi tindakan ini akan membuat faksi {PAWN_possessive} marah.</RefugeePodCrash_NonHostile>
+  <LetterLabelWandererJoins>Pengembara bergabung: {PAWN_nameDef}</LetterLabelWandererJoins>
+  <LetterWandererJoins>Seorang {PAWN_title} bernama {PAWN_nameDef} tiba dan ingin bergabung dengan koloni.\n\n[PAWN_pronoun] bersedia membantu, tetapi tidak akan pergi dengan sukarela karena mengaku tak punya tempat lain untuk dituju. Kamu bisa menolak {PAWN_objective} dan menyuruh {PAWN_objective} pergi. Namun, kolonis akan merasa terganggu jika mengusir seseorang yang sedang membutuhkan bantuan.</LetterWandererJoins>
+  <LetterLabelCargoPodCrash>Kapsul kargo</LetterLabelCargoPodCrash>
+  <CargoPodCrash>Kamu mendeteksi sekumpulan kapsul kargo yang jatuh di dekat sini.\n\nMungkin ada sesuatu yang berguna di antara puing-puingnya.</CargoPodCrash>
+  <AnElectricalConduit>saluran listrik</AnElectricalConduit>
+  <ShortCircuit>Kerusakan pada {0} menyebabkan korsleting.</ShortCircuit>
+  <ShortCircuitStartedFire>Kerusakan pada {0} menyebabkan korsleting yang memicu kebakaran.</ShortCircuitStartedFire>
+  <ShortCircuitDischargedEnergy>Semua energi sebesar {0} Wd di dalam baterai yang terhubung terlepas dalam ledakan listrik.</ShortCircuitDischargedEnergy>
+  <ShortCircuitWasLarge>Daya sebesar ini menghasilkan ledakan yang cukup besar.</ShortCircuitWasLarge>
+  <ShortCircuitWasHuge>Itu benar-benar ledakan yang sangat besar. Wow.</ShortCircuitWasHuge>
+  <TraderArrival>Sebuah kapal dagang melintas di dekat sini.\n\nMereka dikenal sebagai {0}. Mereka adalah {1}.\n\n{2}</TraderArrival>
+  <TraderArrivalFromFaction>Mereka berafiliasi dengan {FACTION_name}.</TraderArrivalFromFaction>
+  <TraderArrivalNoFaction>Mereka tidak berafiliasi dengan faksi mana pun.</TraderArrivalNoFaction>
+  <SingleTravelerPassing>Seorang {PAWN_title} dari {1} sedang melintas. Nama {PAWN_pronoun} adalah {PAWN_nameFull}.</SingleTravelerPassing>
+  <GroupTravelersPassing>Sekelompok pengelana dari {0} sedang melintas.</GroupTravelersPassing>
+  <LetterLabelSingleVisitorArrives>Pengunjung</LetterLabelSingleVisitorArrives>
+  <SingleVisitorArrives>{PAWN_titleIndef} dari {1} sedang mengunjungi koloni.\n\nNama {PAWN_pronoun} adalah {PAWN_nameFull}.{3}{4}</SingleVisitorArrives>
+  <SingleVisitorArrivesTraderInfo>Sepertinya {PAWN_pronoun} membawa beberapa barang untuk diperdagangkan.</SingleVisitorArrivesTraderInfo>
+  <SingleVisitorArrivesLeaderInfo>{PAWN_pronoun} adalah pemimpin faksi.</SingleVisitorArrivesLeaderInfo>
+  <LetterLabelGroupVisitorsArrive>Para pengunjung</LetterLabelGroupVisitorsArrive>
+  <GroupVisitorsArrive>Sekelompok orang dari {0} sedang mengunjungi koloni.{1}{2}</GroupVisitorsArrive>
+  <GroupVisitorsArriveTraderInfo>Sepertinya mereka membawa beberapa barang untuk diperdagangkan.</GroupVisitorsArriveTraderInfo>
+  <GroupVisitorsArriveLeaderInfo>Salah satu pengunjung — {1_labelShort} — adalah pemimpin faksi.</GroupVisitorsArriveLeaderInfo>
+  <VisitorsLeaving>Para pengunjung dari {0} sedang pergi.</VisitorsLeaving>
+  <LetterLabelManhunterPackArrived>Kawanan pemburu manusia</LetterLabelManhunterPackArrived>
+  <ManhunterPackArrived>Sekawanan {0} pemburu manusia telah memasuki daerah ini! Karena terjangkit penyakit skaria, mereka menjadi gila dan akan berkeliaran memburu daging makhluk humanoid.\n\nMereka tidak akan menyerang pintu kecuali melihat seseorang melewatinya. Bersembunyilah di dalam dan kamu akan aman. Mereka juga tidak akan menyerang menara senjata yang dimatikan, jadi matikan menaramu untuk menyelamatkannya.\n\n{0} akan meninggalkan daerah ini dalam satu atau dua hari. Kamu bisa bersembunyi sampai mereka pergi atau melawan mereka.</ManhunterPackArrived>
+  <MessageAnimalInsanityPulse>{SOURCE_label} memancarkan denyut psikis yang membuat hewan di dekatnya mengamuk.</MessageAnimalInsanityPulse>
+  <LetterShipPartDroveColonistInsane>Puing kapal yang jatuh memancarkan denyut psikis terarah yang membuat kolonis {0} menjadi gila.</LetterShipPartDroveColonistInsane>
+  <AwokeDaysAgo>Terbangun {0} hari lalu</AwokeDaysAgo>
+  <ActivatedDaysAgo>Diaktifkan {0} hari lalu</ActivatedDaysAgo>
+  <OpenedDaysAgo>Dibuka {0} hari lalu</OpenedDaysAgo>
+  <PsychicDroneLevel>Tingkat drone psikis: {0}</PsychicDroneLevel>
+  <LetterLabelPsychicDroneLevelIncreased>Drone semakin kuat</LetterLabelPsychicDroneLevelIncreased>
+  <LetterPsychicDroneLevelIncreased>Puing kapal yang jatuh kini memancarkan jenis drone psikis yang lebih kuat. Setiap {0} makhluk humanoid di daerah ini merasa semakin terganggu, ketakutan, dan paranoid.</LetterPsychicDroneLevelIncreased>
+  <LetterLabelAgentRevealed>Agen</LetterLabelAgentRevealed>
+  <LetterAgentRevealed>{0} terungkap sebagai agen musuhmu, {1}.\n\nMereka sedang berusaha melarikan diri.</LetterAgentRevealed>
+  <LetterLabelBeaversArrived>Berang-berang!</LetterLabelBeaversArrived>
+  <BeaversArrived>Sekelompok berang-berang alfa yang kelaparan baru saja tiba.\n\nCobalah membasmi mereka sebelum seluruh sumber kayu di daerah ini habis dilahap.</BeaversArrived>
+  <LetterLabelAnimalSelfTame>{1_kind} jinak sendiri</LetterLabelAnimalSelfTame>
+  <LetterAnimalSelfTame>{0} menjadi jinak.</LetterAnimalSelfTame>
+  <LetterAnimalSelfTameAndNameNumerical>{0} menjadi jinak. Kini hewan itu diberi nama {ANIMAL_nameFull}.</LetterAnimalSelfTameAndNameNumerical>
+  <LetterAnimalSelfTameAndName>{0} menjadi jinak. Para kolonis memutuskan untuk menamainya {ANIMAL_nameFull}.</LetterAnimalSelfTameAndName>
+  <LetterLabelFarmAnimalsWanderIn>{0} bergabung</LetterLabelFarmAnimalsWanderIn>
+  <LetterFarmAnimalsWanderIn>Sekelompok {0} yang ditinggalkan atau tersesat masuk ke daerah ini.\n\nMereka tampaknya terbiasa berinteraksi dengan manusia dan bergabung dengan koloni.</LetterFarmAnimalsWanderIn>
+  <LetterLabelThrumboPasses>Kawanan thrumbos langka</LetterLabelThrumboPasses>
+  <LetterThrumboPasses>Sekawanan kecil thrumbo memasuki daerah ini.\n\nMakhluk langka ini pada dasarnya tenang, tetapi sangat berbahaya jika diganggu. Beberapa pedagang bersedia membayar mahal untuk kulit dan tanduk mereka yang berharga.\n\nThrumbo akan meninggalkan daerah ini dalam beberapa hari.</LetterThrumboPasses>
+  <LetterLabelTraderCaravanArrival>{1} dari {0}</LetterLabelTraderCaravanArrival>
+  <LetterTraderCaravanArrival>Karavan dari {0} sedang mendekat. Mereka adalah {1}.</LetterTraderCaravanArrival>
+  <LetterCaravanArrivalCommonWarning>Mereka akan berada di sekitar koloni selama beberapa waktu sebelum pergi. Kamu bisa menyerang mereka, tetapi tindakan itu akan membuat faksi mereka marah!</LetterCaravanArrivalCommonWarning>
+  <RansomDemandTitle>Tuntutan tebusan di {0}</RansomDemandTitle>
+  <RansomDemand>{1} menghubungimu melalui radio. Mereka menahan mantan kolonis {PAWN_labelShort} dan meminta tebusan.\n\nMereka bersedia membebaskan {PAWN_objective} dan mengembalikannya kepadamu dengan imbalan {2} perak.</RansomDemand>
+  <RansomDemand_Accept>Terima</RansomDemand_Accept>
+  <RansomDemand_Reject>Tolak</RansomDemand_Reject>
+  <EscapeShipFoundLabel>Kapal ditemukan</EscapeShipFoundLabel>
+  <EscapeShipFound>Kamu telah mencapai koordinat yang dikirim oleh (*Name)Charlon Whitestone(/Name) dan menemukan kapal bintang tersembunyi.\n\nReaktor kapal masih berada dalam mode hibernasi mendalam, sehingga belum bisa terbang. Kamu dapat menyalakannya dengan berinteraksi dengan inti komputer.\n\n(*Name)Charlon Whitestone(/Name) memperingatkan bahwa proses penyalaan akan memakan waktu sekitar 15 hari dan jejak energinya akan terdeteksi dari jarak jauh. Jejak energi semacam ini menandakan kemampuan penerbangan antarbintang dan akan menarik gerombolan perompak putus asa serta kawanan mekanoid mematikan.\n\nKamu akan diserang dengan intensitas yang belum pernah kamu alami. Pastikan pertahananmu siap terlebih dahulu.</EscapeShipFound>
+  <EscapeShipFoundPeaceful>Kamu telah mencapai koordinat yang dikirim oleh (*Name)Charlon Whitestone(/Name) dan menemukan kapal bintang tersembunyi.\n\nReaktor kapal masih berada dalam mode hibernasi mendalam, sehingga belum bisa terbang. Kamu dapat menyalakannya dengan berinteraksi dengan inti komputer.\n\n(*Name)Charlon Whitestone(/Name) memperingatkan bahwa proses penyalaan akan memakan waktu sekitar 15 hari.</EscapeShipFoundPeaceful>
+  <CaravanMeetingTitle>Pertemuan karavan di dekat {0}</CaravanMeetingTitle>
+  <CaravanMeeting>{0} bertemu secara damai dengan karavan dari {1}. Anggota karavan tersebut terdiri dari:\n\n{2}</CaravanMeeting>
+  <CaravanMeeting_Trade>Berdagang</CaravanMeeting_Trade>
+  <CaravanMeeting_Attack>Serang</CaravanMeeting_Attack>
+  <CaravanMeeting_MoveOn>Lanjutkan perjalanan</CaravanMeeting_MoveOn>
+  <CaravanMeeting_TradeIncapable>tidak ada anggota karavan yang mampu berdagang</CaravanMeeting_TradeIncapable>
+  <CaravanMeeting_NoPermit>membutuhkan pedagang dengan gelar {0} dari {1_name}</CaravanMeeting_NoPermit>
+  <LetterLabelCaravanRequest>Permintaan karavan</LetterLabelCaravanRequest>
+  <LetterCaravanRequest>Permukiman terdekat, {0}, menghubungimu dengan permintaan perdagangan khusus. Mereka ingin membeli:\n\n  {1} (senilai {2})\n\nSebagai gantinya, mereka menawarkan:\n\n  {3} (senilai {4})\n\nPermintaan ini kedaluwarsa setelah: {5}\n\nJika ingin melakukan perdagangan ini, kirim karavan dengan barang yang diminta. Perkiraan waktu perjalanan adalah {6}. Kamu dapat meninjau tawaran ini dengan memilih {0} pada peta dunia.</LetterCaravanRequest>
+  <CaravanRequestInfo>Diminta: {0} ({2}) (tersisa {1})</CaravanRequestInfo>
+  <NormalQualityOrBetter>kualitas normal atau lebih baik</NormalQualityOrBetter>
+  <NotTainted>tidak tercemar</NotTainted>
+  <CaravanDemandTitle>Tuntutan karavan dari {0}</CaravanDemandTitle>
+  <CaravanDemand>{0} disergap oleh sekelompok {2} {4} dari {1}. Mereka akan menyerang kecuali kamu menyerahkan:\n\n{3}</CaravanDemand>
+  <CaravanDemand_Give>Serahkan dan lewat</CaravanDemand_Give>
+  <CaravanDemand_Fight>Tolak dan lawan</CaravanDemand_Fight>
+  <LetterLabelSiteNoLongerHostile>Misi tidak lagi tersedia</LetterLabelSiteNoLongerHostile>
+  <LetterLabelSiteNoLongerHostileMulti>Beberapa misi tidak lagi tersedia</LetterLabelSiteNoLongerHostileMulti>
+  <LetterSiteNoLongerHostile>Karena kamu tidak lagi bermusuhan dengan {0}, lokasi {1} tidak lagi tersedia.</LetterSiteNoLongerHostile>
+  <LetterSiteNoLongerHostileMulti>Karena kamu tidak lagi bermusuhan dengan {0}, lokasi berikut tidak lagi tersedia</LetterSiteNoLongerHostileMulti>
+  <LetterLabelQuestAskerFactionHostile>Misi gagal</LetterLabelQuestAskerFactionHostile>
+  <LetterQuestAskerFactionHostile>Misi ini tidak dapat diselesaikan karena {FACTION_name} sedang bermusuhan.</LetterQuestAskerFactionHostile>
+  <LetterLabelQuestAskerCaptured>Misi gagal</LetterLabelQuestAskerCaptured>
+  <LetterQuestAskerCaptured>Misi ini tidak dapat diselesaikan karena {SUBJECT_definite} telah ditangkap.</LetterQuestAskerCaptured>
+  <LetterLabelQuestAskerDied>Misi gagal</LetterLabelQuestAskerDied>
+  <LetterQuestAskerDied>Misi ini tidak dapat diselesaikan karena {SUBJECT_definite} telah meninggal.</LetterQuestAskerDied>
+</LanguageData>

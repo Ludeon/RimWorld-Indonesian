@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <OpportunitySite_PrisonerWillingToJoin.questNameRules.rulesStrings>
+    <li>questName-&gt;Penyelamatan [prisoner_nameDef]</li>
+    <li>questName-&gt;Penyelamatan [prisoner_nameDef]</li>
+    <li>questName-&gt;Pelarian [prisoner_nameDef]</li>
+    <li>questName-&gt;Menyelamatkan [prisoner_nameDef]</li>
+    <li>questName-&gt;Menyelamatkan [prisoner_nameDef]</li>
+    <li>questName-&gt;Membebaskan [prisoner_nameDef]</li>
+  </OpportunitySite_PrisonerWillingToJoin.questNameRules.rulesStrings>
+  <OpportunitySite_PrisonerWillingToJoin.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Seorang tahanan yang ditahan oleh [siteFaction_name] berhasil mencuri radio dan menghubungi kamu!\n\n[prisoner_nameDef] ditahan di kamp dekat [map_definite][underArmedGuard]. Selamatkan [prisoner_objective], dan [prisoner_pronoun] akan bergabung dengan koloni kamu. [prisoner_pronoun] berusia [prisoner_age] tahun, seorang [prisoner_title]. [prisoner_pronoun] mengatakan bahwa [allSitePartsDescriptionsExceptFirst][formerColonistInfo][prisonerFullRelationInfo]\n\nJika kamu melewatkan kesempatan ini, kamu mungkin tidak akan pernah mendengar kabar [prisoner_nameDef] lagi.</li>
+    <li>formerColonistInfo(priority=1)-&gt;\n\n[prisoner_formerlyColonistInfo]</li>
+    <li>formerColonistInfo-&gt;</li>
+    <li>underArmedGuard(allowViolentQuests==true,priority=1)-&gt; dengan penjagaan bersenjata</li>
+    <li>underArmedGuard-&gt;</li>
+  </OpportunitySite_PrisonerWillingToJoin.questDescriptionRules.rulesStrings>
+</LanguageData>

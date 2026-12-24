@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: toxic needle -->
+  <Bullet_ToxicNeedleGun.label>jarum beracun</Bullet_ToxicNeedleGun.label>
+  <!-- EN: beam graser -->
+  <Gun_BeamGraser.label>graser berkas</Gun_BeamGraser.label>
+  <!-- EN: A gamma ray laser which fires a sweeping beam. The narrow, high-energy beam can pierce thick armor and ignite targets. -->
+  <Gun_BeamGraser.description>Laser sinar gamma yang menembakkan berkas menyapu. Berkas sempit berenergi tinggi ini dapat menembus zirah tebal dan membakar sasaran.</Gun_BeamGraser.description>
+  <Gun_BeamGraser.tools.barrel.label>laras</Gun_BeamGraser.tools.barrel.label>
+  <Gun_BeamGraser.verbs.Verb_ShootBeam.label>graser berkas</Gun_BeamGraser.verbs.Verb_ShootBeam.label>
+  <!-- EN: needle launcher -->
+  <Gun_NeedleLauncher.label>peluncur jarum</Gun_NeedleLauncher.label>
+  <!-- EN: This mechanoid weapon is a compact version of the needle gun. Named after its needle-like projectiles, it fires single shots with great accuracy. The needle launcher has less range than its counterpart but is lightweight, allowing it to be wielded by fast-moving mechs. -->
+  <Gun_NeedleLauncher.description>Senjata mekanoid ini merupakan versi ringkas senapan jarum. Senjata yang dinamai berdasarkan proyektilnya yang menyerupai jarum ini menembakkan satu peluru dengan akurasi tinggi. Jangkauannya lebih pendek daripada senjata sejenis, tetapi bobotnya ringan sehingga dapat digunakan mek yang bergerak cepat.</Gun_NeedleLauncher.description>
+  <Gun_NeedleLauncher.tools.barrel.label>laras</Gun_NeedleLauncher.tools.barrel.label>
+  <Gun_NeedleLauncher.verbs.Verb_Shoot.label>peluncur jarum</Gun_NeedleLauncher.verbs.Verb_Shoot.label>
+  <!-- EN: toxic needle gun -->
+  <Gun_ToxicNeedle.label>senapan jarum beracun</Gun_ToxicNeedle.label>
+  <!-- EN: A mechanoid-built gun that fires toxin-infused metal needles. It can fire long distances and will poison the target in addition to doing physical damage. -->
+  <Gun_ToxicNeedle.description>Senapan buatan mekanoid yang menembakkan jarum logam beracun. Senapan ini dapat menembak dari jarak jauh dan meracuni sasaran selain menimbulkan kerusakan fisik.</Gun_ToxicNeedle.description>
+  <Gun_ToxicNeedle.tools.barrel.label>laras</Gun_ToxicNeedle.tools.barrel.label>
+  <Gun_ToxicNeedle.verbs.Verb_Shoot.label>senapan jarum beracun</Gun_ToxicNeedle.verbs.Verb_Shoot.label>
+</LanguageData>

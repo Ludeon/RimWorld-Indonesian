@@ -1,0 +1,259 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <AdministerMechSerumHealer.description>Berikan serum mech penyembuh.</AdministerMechSerumHealer.description>
+  <AdministerMechSerumHealer.jobString>Memberikan serum mech penyembuh.</AdministerMechSerumHealer.jobString>
+  <AdministerMechSerumHealer.label>berikan serum mech penyembuh</AdministerMechSerumHealer.label>
+  <Anesthetize.description>Buat makhluk pingsan dengan memberikan anestesi umum.</Anesthetize.description>
+  <Anesthetize.jobString>membius.</Anesthetize.jobString>
+  <Anesthetize.label>bius</Anesthetize.label>
+  <BurnApparel.description>Bakar pakaian yang tidak diinginkan untuk menghancurkannya sepenuhnya.</BurnApparel.description>
+  <BurnApparel.jobString>Membakar pakaian.</BurnApparel.jobString>
+  <BurnApparel.label>bakar pakaian</BurnApparel.label>
+  <BurnDrugs.description>Bakar obat-obatan yang tidak diinginkan untuk menghancurkannya sepenuhnya.</BurnDrugs.description>
+  <BurnDrugs.jobString>Membakar obat.</BurnDrugs.jobString>
+  <BurnDrugs.label>bakar obat</BurnDrugs.label>
+  <BurnWeapon.description>Bakar senjata yang tidak diinginkan untuk menghancurkannya sepenuhnya.</BurnWeapon.description>
+  <BurnWeapon.jobString>Membakar senjata.</BurnWeapon.jobString>
+  <BurnWeapon.label>bakar senjata</BurnWeapon.label>
+  <ButcherCorpseFlesh.description>Sembelih makhluk untuk memperoleh daging, kulit, dan produk tubuh lainnya.</ButcherCorpseFlesh.description>
+  <ButcherCorpseFlesh.jobString>menyembelih.</ButcherCorpseFlesh.jobString>
+  <ButcherCorpseFlesh.label>sembelih makhluk</ButcherCorpseFlesh.label>
+  <ButcherCorpseMechanoid.description>Cacah mekanoid mati untuk mencoba mengambil bahan yang masih dapat digunakan.</ButcherCorpseMechanoid.description>
+  <ButcherCorpseMechanoid.jobString>mencacah mekanoid.</ButcherCorpseMechanoid.jobString>
+  <ButcherCorpseMechanoid.label>cacah mekanoid</ButcherCorpseMechanoid.label>
+  <CookMealFine.ingredients.0.filter.customSummary>protein</CookMealFine.ingredients.0.filter.customSummary>
+  <CookMealSimple.description>Masak makanan sederhana dari satu bahan.</CookMealSimple.description>
+  <CookMealSimple.jobString>Cooking sederhana makanan.</CookMealSimple.jobString>
+  <CookMealSimple.label>cook sederhana makanan</CookMealSimple.label>
+  <CremateCorpse.description>Kremasikan mayat untuk menghancurkannya sepenuhnya.</CremateCorpse.description>
+  <CremateCorpse.jobString>Mengkremasi.</CremateCorpse.jobString>
+  <CremateCorpse.label>kremasikan mayat</CremateCorpse.label>
+  <CureScaria.description>Operasi medis khusus ini menyembuhkan skaria.</CureScaria.description>
+  <CureScaria.jobString>Menyembuhkan skaria.</CureScaria.jobString>
+  <CureScaria.label>sembuhkan skaria</CureScaria.label>
+  <CureScaria.successfullyRemovedHediffMessage>{0} berhasil menyembuhkan skaria milik {1}.</CureScaria.successfullyRemovedHediffMessage>
+  <Euthanize.description>Lakukan eutanasia pada makhluk dengan sayatan.</Euthanize.description>
+  <Euthanize.jobString>melakukan eutanasia dengan sayatan.</Euthanize.jobString>
+  <Euthanize.label>eutanasia dengan sayatan</Euthanize.label>
+  <ExciseCarcinoma.description>Mengangkat karsinoma.</ExciseCarcinoma.description>
+  <ExciseCarcinoma.jobString>Mengangkat karsinoma.</ExciseCarcinoma.jobString>
+  <ExciseCarcinoma.label>angkat karsinoma</ExciseCarcinoma.label>
+  <ExciseCarcinoma.successfullyRemovedHediffMessage>{0} telah berhasil mengeksisi karsinoma {1}.</ExciseCarcinoma.successfullyRemovedHediffMessage>
+  <InstallBionicEye.description>Pasang mata bionik.</InstallBionicEye.description>
+  <InstallBionicEye.jobString>Memasang mata bionik.</InstallBionicEye.jobString>
+  <InstallBionicEye.label>pasang mata bionik</InstallBionicEye.label>
+  <InstallSimpleProstheticLeg.description>Pasang kaki prostetik.</InstallSimpleProstheticLeg.description>
+  <InstallSimpleProstheticLeg.jobString>Memasang kaki prostetik.</InstallSimpleProstheticLeg.jobString>
+  <InstallSimpleProstheticLeg.label>pasang kaki prostetik</InstallSimpleProstheticLeg.label>
+  <Make_ChemfuelFromOrganics.ingredients.0.filter.customSummary>feedstock</Make_ChemfuelFromOrganics.ingredients.0.filter.customSummary>
+  <Make_Kibble.description>Buat pakan hewan dengan mencampurkan daging mentah dan tumbuhan.</Make_Kibble.description>
+  <Make_Kibble.ingredients.0.filter.customSummary>protein</Make_Kibble.ingredients.0.filter.customSummary>
+  <Make_Kibble.ingredients.1.filter.customSummary>sayuran</Make_Kibble.ingredients.1.filter.customSummary>
+  <Make_Kibble.jobString>Membuat pakan hewan.</Make_Kibble.jobString>
+  <Make_Kibble.label>buat pakan hewan</Make_Kibble.label>
+  <Make_Pemmican.description>Buat pemmikan, makanan awetan dari campuran daging dan bahan pangan nabati. Rasanya tidak terlalu enak, tetapi tahan lama tanpa pendinginan.</Make_Pemmican.description>
+  <Make_Pemmican.jobString>Membuat pemmikan.</Make_Pemmican.jobString>
+  <Make_Pemmican.label>buat pemmikan</Make_Pemmican.label>
+  <Make_PemmicanBulk.description>Buat pemmikan dalam jumlah besar, makanan awetan dari campuran daging dan bahan pangan nabati. Rasanya tidak terlalu enak, tetapi tahan lama tanpa pendinginan.</Make_PemmicanBulk.description>
+  <Make_PemmicanBulk.jobString>Membuat pemmikan.</Make_PemmicanBulk.jobString>
+  <Make_PemmicanBulk.label>buat pemmikan x4</Make_PemmicanBulk.label>
+  <Make_StoneBlocksAny.description>Potong bongkahan batu menjadi blok batu yang bisa digunakan.</Make_StoneBlocksAny.description>
+  <Make_StoneBlocksAny.jobString>memotong balok batu dari bongkahan</Make_StoneBlocksAny.jobString>
+  <Make_StoneBlocksAny.label>buat blok batu apa saja</Make_StoneBlocksAny.label>
+  <Make_StoneBlocksSandstone.description>Memotong bongkahan batupasir menjadi blok yang bisa digunakan.</Make_StoneBlocksSandstone.description>
+  <Make_StoneBlocksSandstone.jobString>memotong balok batu dari bongkahan</Make_StoneBlocksSandstone.jobString>
+  <Make_StoneBlocksSandstone.label>buat blok batupasir</Make_StoneBlocksSandstone.label>
+  <Make_Wort.description>Buat wort dari hop.</Make_Wort.description>
+  <Make_Wort.jobString>Membuat wort.</Make_Wort.jobString>
+  <Make_Wort.label>buat wort</Make_Wort.label>
+  <RemoveBodyPart.description>Angkat bagian tubuh.</RemoveBodyPart.description>
+  <RemoveBodyPart.jobString>mengangkat bagian tubuh.</RemoveBodyPart.jobString>
+  <RemoveBodyPart.label>angkat bagian tubuh</RemoveBodyPart.label>
+  <SmashCorpseMechanoid.description>Hancurkan mekanoid mati dengan perkakas tangan sederhana untuk mengambil bahan yang masih dapat digunakan.</SmashCorpseMechanoid.description>
+  <SmashCorpseMechanoid.jobString>menghancurkan mekanoid.</SmashCorpseMechanoid.jobString>
+  <SmashCorpseMechanoid.label>hancurkan mekanoid</SmashCorpseMechanoid.label>
+  <Sterilize.description>Sterilkan makhluk sehingga tidak lagi dapat reproduksi.</Sterilize.description>
+  <Sterilize.jobString>mesterilkan TargetA.</Sterilize.jobString>
+  <Sterilize.label>sterilkan</Sterilize.label>
+  <Sterilize.successfullyRemovedHediffMessage>{0} telah berhasil menseterilkan {1}.</Sterilize.successfullyRemovedHediffMessage>
+  <InstallNaturalHeart.description>Pasang jantung biologis.</InstallNaturalHeart.description>
+  <InstallNaturalHeart.jobString>Memasang jantung.</InstallNaturalHeart.jobString>
+  <InstallNaturalHeart.label>pasang jantung</InstallNaturalHeart.label>
+  <InstallNaturalLung.description>Pasang paru-paru.</InstallNaturalLung.description>
+  <InstallNaturalLung.jobString>Memasang paru-paru.</InstallNaturalLung.jobString>
+  <InstallNaturalLung.label>pasang paru-paru</InstallNaturalLung.label>
+  <InstallNaturalKidney.description>Pasang ginjal biologis.</InstallNaturalKidney.description>
+  <InstallNaturalKidney.jobString>Memasang ginjal.</InstallNaturalKidney.jobString>
+  <InstallNaturalKidney.label>pasang ginjal</InstallNaturalKidney.label>
+  <InstallNaturalLiver.description>Pasang hati biologis.</InstallNaturalLiver.description>
+  <InstallNaturalLiver.jobString>Memasang hati.</InstallNaturalLiver.jobString>
+  <InstallNaturalLiver.label>pasang hati</InstallNaturalLiver.label>
+  <InstallPegLeg.description>Pasang kaki kayu.</InstallPegLeg.description>
+  <InstallPegLeg.jobString>Memasang kaki kayu.</InstallPegLeg.jobString>
+  <InstallPegLeg.label>pasang kaki kayu</InstallPegLeg.label>
+  <InstallWoodenHand.description>Pasang tangan kayu.</InstallWoodenHand.description>
+  <InstallWoodenHand.jobString>Memasang tangan kayu.</InstallWoodenHand.jobString>
+  <InstallWoodenHand.label>pasang tangan kayu</InstallWoodenHand.label>
+  <InstallWoodenFoot.description>Pasang kaki kayu.</InstallWoodenFoot.description>
+  <InstallWoodenFoot.jobString>Memasang kaki kayu.</InstallWoodenFoot.jobString>
+  <InstallWoodenFoot.label>pasang kaki kayu</InstallWoodenFoot.label>
+  <InstallDenture.description>Pasang gigi palsu.</InstallDenture.description>
+  <InstallDenture.jobString>Memasang gigi palsu.</InstallDenture.jobString>
+  <InstallDenture.label>pasang gigi palsu</InstallDenture.label>
+  <InstallArchotechEye.description>Pasang mata arkotek.</InstallArchotechEye.description>
+  <InstallArchotechEye.jobString>Memasang mata arkotek.</InstallArchotechEye.jobString>
+  <InstallArchotechEye.label>pasang mata arkotek</InstallArchotechEye.label>
+  <InstallArchotechArm.description>Pasang lengan arkotek.</InstallArchotechArm.description>
+  <InstallArchotechArm.jobString>Memasang lengan arkotek.</InstallArchotechArm.jobString>
+  <InstallArchotechArm.label>pasang lengan arkotek</InstallArchotechArm.label>
+  <InstallArchotechLeg.description>Pasang kaki arkotek.</InstallArchotechLeg.description>
+  <InstallArchotechLeg.jobString>Memasang kaki arkotek.</InstallArchotechLeg.jobString>
+  <InstallArchotechLeg.label>pasang kaki arkotek</InstallArchotechLeg.label>
+  <InstallBionicArm.description>Pasang lengan bionik.</InstallBionicArm.description>
+  <InstallBionicArm.jobString>Memasang lengan bionik.</InstallBionicArm.jobString>
+  <InstallBionicArm.label>pasang lengan bionik</InstallBionicArm.label>
+  <InstallBionicEar.description>Pasang telinga bionik.</InstallBionicEar.description>
+  <InstallBionicEar.jobString>Memasang telinga bionik.</InstallBionicEar.jobString>
+  <InstallBionicEar.label>pasang telinga bionik</InstallBionicEar.label>
+  <InstallBionicHeart.description>Pasang jantung bionik.</InstallBionicHeart.description>
+  <InstallBionicHeart.jobString>Memasang jantung bionik.</InstallBionicHeart.jobString>
+  <InstallBionicHeart.label>pasang jantung bionik</InstallBionicHeart.label>
+  <InstallBionicJaw.description>Pasang rahang bionik.</InstallBionicJaw.description>
+  <InstallBionicJaw.jobString>Memasang rahang bionik.</InstallBionicJaw.jobString>
+  <InstallBionicJaw.label>pasang rahang bionik</InstallBionicJaw.label>
+  <InstallBionicLeg.description>Pasang kaki bionik.</InstallBionicLeg.description>
+  <InstallBionicLeg.jobString>Memasang kaki bionik.</InstallBionicLeg.jobString>
+  <InstallBionicLeg.label>pasang kaki bionik</InstallBionicLeg.label>
+  <InstallBionicSpine.description>Pasang tulang punggung bionik.</InstallBionicSpine.description>
+  <InstallBionicSpine.jobString>Memasang tulang punggung bionik.</InstallBionicSpine.jobString>
+  <InstallBionicSpine.label>pasang tulang punggung bionik</InstallBionicSpine.label>
+  <InstallBionicStomach.description>Pasang lambung bionik.</InstallBionicStomach.description>
+  <InstallBionicStomach.jobString>Memasang lambung bionik.</InstallBionicStomach.jobString>
+  <InstallBionicStomach.label>pasang lambung bionik</InstallBionicStomach.label>
+  <InstallBionicTongue.description>Pasang lidah bionik.</InstallBionicTongue.description>
+  <InstallBionicTongue.jobString>Memasang lidah bionik.</InstallBionicTongue.jobString>
+  <InstallBionicTongue.label>pasang lidah bionik</InstallBionicTongue.label>
+  <InstallDeathAcidifier.description>Pasang penghancur asam kematian.</InstallDeathAcidifier.description>
+  <InstallDeathAcidifier.jobString>Memasang penghancur asam kematian.</InstallDeathAcidifier.jobString>
+  <InstallDeathAcidifier.label>pasang penghancur asam kematian</InstallDeathAcidifier.label>
+  <CookMealFine.description>Masak hidangan agak rumit dari kombinasi bahan daging dan tanaman.</CookMealFine.description>
+  <CookMealFine.jobString>Memasak hidangan lezat.</CookMealFine.jobString>
+  <CookMealFine.label>masak hidangan lezat</CookMealFine.label>
+  <CookMealFineBulk.description>Masak 4 hidangan agak rumit dari kombinasi bahan daging dan tanaman. Sebagian bahan terbuang untuk menciptakan pengalaman makan yang baik.</CookMealFineBulk.description>
+  <CookMealFineBulk.ingredients.0.filter.customSummary>protein</CookMealFineBulk.ingredients.0.filter.customSummary>
+  <CookMealFineBulk.jobString>Memasak 4 hidangan lezat.</CookMealFineBulk.jobString>
+  <CookMealFineBulk.label>masak hidangan lezat x4</CookMealFineBulk.label>
+  <CookMealFineBulk_Meat.description>Masak 4 hidangan agak rumit dari bahan daging. Sebagian bahan terbuang untuk menciptakan pengalaman makan yang baik. Menghasilkan rasa yang bervariasi hanya dengan daging menimbulkan inefisiensi tambahan.</CookMealFineBulk_Meat.description>
+  <CookMealFineBulk_Meat.jobString>Memasak 4 hidangan lezat karnivora.</CookMealFineBulk_Meat.jobString>
+  <CookMealFineBulk_Meat.label>masak hidangan lezat karnivora x4</CookMealFineBulk_Meat.label>
+  <CookMealFineBulk_Veg.description>Masak 4 hidangan agak rumit dari bahan tanaman. Sebagian bahan terbuang untuk menciptakan pengalaman makan yang baik. Menghasilkan rasa yang bervariasi hanya dengan tanaman menimbulkan inefisiensi tambahan.</CookMealFineBulk_Veg.description>
+  <CookMealFineBulk_Veg.ingredients.0.filter.customSummary>bahan vegetarian</CookMealFineBulk_Veg.ingredients.0.filter.customSummary>
+  <CookMealFineBulk_Veg.jobString>Memasak 4 hidangan lezat vegetarian.</CookMealFineBulk_Veg.jobString>
+  <CookMealFineBulk_Veg.label>masak hidangan lezat vegetarian x4</CookMealFineBulk_Veg.label>
+  <CookMealFine_Meat.description>Masak hidangan agak rumit dari bahan daging.</CookMealFine_Meat.description>
+  <CookMealFine_Meat.jobString>Memasak hidangan lezat karnivora.</CookMealFine_Meat.jobString>
+  <CookMealFine_Meat.label>masak hidangan lezat karnivora</CookMealFine_Meat.label>
+  <CookMealFine_Veg.description>Masak hidangan agak rumit dari bahan tanaman.</CookMealFine_Veg.description>
+  <CookMealFine_Veg.ingredients.0.filter.customSummary>bahan vegetarian</CookMealFine_Veg.ingredients.0.filter.customSummary>
+  <CookMealFine_Veg.jobString>Memasak hidangan lezat vegetarian.</CookMealFine_Veg.jobString>
+  <CookMealFine_Veg.label>masak hidangan lezat vegetarian</CookMealFine_Veg.label>
+  <CookMealLavish.description>Masak hidangan sangat rumit dari kombinasi bahan daging dan tanaman. Sebagian besar bahan terbuang untuk menciptakan pengalaman makan terbaik.</CookMealLavish.description>
+  <CookMealLavish.ingredients.0.filter.customSummary>protein</CookMealLavish.ingredients.0.filter.customSummary>
+  <CookMealLavish.jobString>Memasak hidangan mewah.</CookMealLavish.jobString>
+  <CookMealLavish.label>masak hidangan mewah</CookMealLavish.label>
+  <CookMealLavishBulk.description>Masak 4 hidangan sangat rumit dari kombinasi bahan daging dan tanaman. Sebagian besar bahan terbuang untuk menciptakan pengalaman makan terbaik.</CookMealLavishBulk.description>
+  <CookMealLavishBulk.ingredients.0.filter.customSummary>protein</CookMealLavishBulk.ingredients.0.filter.customSummary>
+  <CookMealLavishBulk.jobString>Memasak 4 hidangan mewah.</CookMealLavishBulk.jobString>
+  <CookMealLavishBulk.label>masak hidangan mewah x4</CookMealLavishBulk.label>
+  <CookMealLavishBulk_Meat.description>Masak 4 hidangan sangat rumit dari bahan daging. Sebagian besar bahan terbuang untuk menciptakan pengalaman makan terbaik. Menghasilkan rasa yang bervariasi hanya dengan daging menimbulkan inefisiensi tambahan.</CookMealLavishBulk_Meat.description>
+  <CookMealLavishBulk_Meat.jobString>Memasak 4 hidangan mewah karnivora.</CookMealLavishBulk_Meat.jobString>
+  <CookMealLavishBulk_Meat.label>masak hidangan mewah karnivora x4</CookMealLavishBulk_Meat.label>
+  <CookMealLavishBulk_Veg.description>Masak 4 hidangan sangat rumit dari bahan tanaman. Sebagian besar bahan terbuang untuk menciptakan pengalaman makan terbaik. Menghasilkan rasa yang bervariasi hanya dengan tanaman menimbulkan inefisiensi tambahan.</CookMealLavishBulk_Veg.description>
+  <CookMealLavishBulk_Veg.ingredients.0.filter.customSummary>bahan vegetarian</CookMealLavishBulk_Veg.ingredients.0.filter.customSummary>
+  <CookMealLavishBulk_Veg.jobString>Memasak 4 hidangan mewah vegetarian.</CookMealLavishBulk_Veg.jobString>
+  <CookMealLavishBulk_Veg.label>masak hidangan mewah vegetarian x4</CookMealLavishBulk_Veg.label>
+  <CookMealLavish_Meat.description>Masak hidangan sangat rumit dari bahan daging. Sebagian besar bahan terbuang untuk menciptakan pengalaman makan terbaik. Menghasilkan rasa yang bervariasi hanya dengan daging menimbulkan inefisiensi tambahan.</CookMealLavish_Meat.description>
+  <CookMealLavish_Meat.jobString>Memasak hidangan mewah karnivora.</CookMealLavish_Meat.jobString>
+  <CookMealLavish_Meat.label>masak hidangan mewah karnivora</CookMealLavish_Meat.label>
+  <CookMealLavish_Veg.description>Masak hidangan sangat rumit dari bahan tanaman. Sebagian besar bahan terbuang untuk menciptakan pengalaman makan terbaik. Menghasilkan rasa yang bervariasi hanya dengan tanaman menimbulkan inefisiensi tambahan.</CookMealLavish_Veg.description>
+  <CookMealLavish_Veg.ingredients.0.filter.customSummary>bahan vegetarian</CookMealLavish_Veg.ingredients.0.filter.customSummary>
+  <CookMealLavish_Veg.jobString>Memasak hidangan mewah vegetarian.</CookMealLavish_Veg.jobString>
+  <CookMealLavish_Veg.label>masak hidangan mewah vegetarian</CookMealLavish_Veg.label>
+  <CookMealSimpleBulk.description>Masak 4 hidangan sederhana dari satu bahan.</CookMealSimpleBulk.description>
+  <CookMealSimpleBulk.jobString>Memasak 4 hidangan sederhana.</CookMealSimpleBulk.jobString>
+  <CookMealSimpleBulk.label>masak hidangan sederhana x4</CookMealSimpleBulk.label>
+  <CookMealSurvival.description>Siapkan hidangan bertahan hidup kemasan dari kombinasi bahan daging dan tanaman. Sebagian besar bahan terbuang dalam proses pengawetan.</CookMealSurvival.description>
+  <CookMealSurvival.ingredients.0.filter.customSummary>protein</CookMealSurvival.ingredients.0.filter.customSummary>
+  <CookMealSurvival.jobString>Memasak hidangan bertahan hidup.</CookMealSurvival.jobString>
+  <CookMealSurvival.label>masak hidangan bertahan hidup kemasan</CookMealSurvival.label>
+  <CookMealSurvivalBulk.description>Siapkan 4 hidangan bertahan hidup kemasan dari kombinasi bahan daging dan tanaman. Sebagian besar bahan terbuang dalam proses pengawetan.</CookMealSurvivalBulk.description>
+  <CookMealSurvivalBulk.ingredients.0.filter.customSummary>protein</CookMealSurvivalBulk.ingredients.0.filter.customSummary>
+  <CookMealSurvivalBulk.jobString>Memasak 4 hidangan bertahan hidup.</CookMealSurvivalBulk.jobString>
+  <CookMealSurvivalBulk.label>masak hidangan bertahan hidup kemasan x4</CookMealSurvivalBulk.label>
+  <InstallCochlearImplant.description>Pasang implan koklea.</InstallCochlearImplant.description>
+  <InstallCochlearImplant.jobString>Memasang implan koklea.</InstallCochlearImplant.jobString>
+  <InstallCochlearImplant.label>pasang implan koklea</InstallCochlearImplant.label>
+  <InstallJoywire.description>Pasang joywire.</InstallJoywire.description>
+  <InstallJoywire.jobString>Memasang joywire.</InstallJoywire.jobString>
+  <InstallJoywire.label>pasang joywire</InstallJoywire.label>
+  <InstallPainstopper.description>Pasang penahan nyeri.</InstallPainstopper.description>
+  <InstallPainstopper.jobString>Memasang penahan nyeri.</InstallPainstopper.jobString>
+  <InstallPainstopper.label>pasang penahan nyeri</InstallPainstopper.label>
+  <InstallPowerClaw.description>Pasang cakar daya.</InstallPowerClaw.description>
+  <InstallPowerClaw.jobString>Memasang cakar daya.</InstallPowerClaw.jobString>
+  <InstallPowerClaw.label>pasang cakar daya</InstallPowerClaw.label>
+  <InstallSimpleProstheticArm.description>Pasang lengan prostetik.</InstallSimpleProstheticArm.description>
+  <InstallSimpleProstheticArm.jobString>Memasang lengan prostetik.</InstallSimpleProstheticArm.jobString>
+  <InstallSimpleProstheticArm.label>pasang lengan prostetik</InstallSimpleProstheticArm.label>
+  <InstallSimpleProstheticHeart.description>Pasang jantung prostetik.</InstallSimpleProstheticHeart.description>
+  <InstallSimpleProstheticHeart.jobString>Memasang jantung prostetik.</InstallSimpleProstheticHeart.jobString>
+  <InstallSimpleProstheticHeart.label>pasang jantung prostetik</InstallSimpleProstheticHeart.label>
+  <RemovePainstopper.description>Lepas penahan nyeri.</RemovePainstopper.description>
+  <RemovePainstopper.jobString>Melepas penahan nyeri.</RemovePainstopper.jobString>
+  <RemovePainstopper.label>lepas penahan nyeri</RemovePainstopper.label>
+  <Make_StoneBlocksGranite.description>Memotong bongkahan granit menjadi blok yang dapat digunakan.</Make_StoneBlocksGranite.description>
+  <Make_StoneBlocksGranite.jobString>Memotong blok batu dari bongkahan.</Make_StoneBlocksGranite.jobString>
+  <Make_StoneBlocksGranite.label>buat blok granit</Make_StoneBlocksGranite.label>
+  <Make_StoneBlocksLimestone.description>Memotong bongkahan batu kapur menjadi blok yang dapat digunakan.</Make_StoneBlocksLimestone.description>
+  <Make_StoneBlocksLimestone.jobString>Memotong blok batu dari bongkahan.</Make_StoneBlocksLimestone.jobString>
+  <Make_StoneBlocksLimestone.label>buat blok batu kapur</Make_StoneBlocksLimestone.label>
+  <Make_StoneBlocksMarble.description>Memotong bongkahan marmer menjadi blok yang dapat digunakan.</Make_StoneBlocksMarble.description>
+  <Make_StoneBlocksMarble.jobString>Memotong blok batu dari bongkahan.</Make_StoneBlocksMarble.jobString>
+  <Make_StoneBlocksMarble.label>buat blok marmer</Make_StoneBlocksMarble.label>
+  <Make_StoneBlocksSlate.description>Memotong bongkahan batu tulis menjadi blok yang dapat digunakan.</Make_StoneBlocksSlate.description>
+  <Make_StoneBlocksSlate.jobString>Memotong blok batu dari bongkahan.</Make_StoneBlocksSlate.jobString>
+  <Make_StoneBlocksSlate.label>buat blok batu tulis</Make_StoneBlocksSlate.label>
+  <DestroyApparel.label>hancurkan pakaian</DestroyApparel.label>
+  <DestroyApparel.description>Gunakan panas untuk menghancurkan pakaian yang tidak diinginkan. Proses ini lebih cepat daripada peleburan, dan berfungsi pada barang yang tidak dapat dilebur, tetapi tidak menghasilkan sumber daya.</DestroyApparel.description>
+  <DestroyApparel.jobString>Menghancurkan pakaian.</DestroyApparel.jobString>
+  <DestroyWeapon.label>hancurkan senjata</DestroyWeapon.label>
+  <DestroyWeapon.description>Gunakan panas untuk menghancurkan senjata yang tidak diinginkan. Proses ini lebih cepat daripada peleburan, dan berfungsi pada barang yang tidak dapat dilebur, tetapi tidak menghasilkan sumber daya.</DestroyWeapon.description>
+  <DestroyWeapon.jobString>Menghancurkan senjata.</DestroyWeapon.jobString>
+  <ExtractMetalFromSlag.label>lebur logam dari terak</ExtractMetalFromSlag.label>
+  <ExtractMetalFromSlag.description>Gunakan panas dan elektromagnet kuat untuk mengekstrak logam berguna dari bongkahan terak.</ExtractMetalFromSlag.description>
+  <ExtractMetalFromSlag.jobString>Melebur logam dari terak.</ExtractMetalFromSlag.jobString>
+  <Make_ChemfuelFromOrganics.label>buat chemfuel dari bahan organik</Make_ChemfuelFromOrganics.label>
+  <Make_ChemfuelFromOrganics.description>Buat satu batch chemfuel dengan mengekstrak biofuel dari bahan pakan organik.</Make_ChemfuelFromOrganics.description>
+  <Make_ChemfuelFromOrganics.jobString>Memurnikan chemfuel dari bahan organik.</Make_ChemfuelFromOrganics.jobString>
+  <Make_ChemfuelFromWood.label>buat chemfuel dari kayu</Make_ChemfuelFromWood.label>
+  <Make_ChemfuelFromWood.description>Buat satu batch chemfuel dengan mengekstrak dan mengembunkan gas kayu dari kayu gelondongan.</Make_ChemfuelFromWood.description>
+  <Make_ChemfuelFromWood.jobString>Memurnikan chemfuel dari kayu.</Make_ChemfuelFromWood.jobString>
+  <Make_ComponentIndustrial.label>buat komponen</Make_ComponentIndustrial.label>
+  <Make_ComponentIndustrial.description>Buat komponen.</Make_ComponentIndustrial.description>
+  <Make_ComponentIndustrial.jobString>Membuat komponen.</Make_ComponentIndustrial.jobString>
+  <Make_ComponentSpacer.label>buat komponen canggih</Make_ComponentSpacer.label>
+  <Make_ComponentSpacer.description>Buat komponen canggih.</Make_ComponentSpacer.description>
+  <Make_ComponentSpacer.jobString>Membuat komponen canggih.</Make_ComponentSpacer.jobString>
+  <Make_Patchleather.label>buat kulit tambal</Make_Patchleather.label>
+  <Make_Patchleather.description>Gabungkan berbagai jenis kulit untuk membuat kulit tambal yang lemah.</Make_Patchleather.description>
+  <Make_Patchleather.jobString>Membuat kulit tambal.</Make_Patchleather.jobString>
+  <SmeltApparel.label>lebur pakaian</SmeltApparel.label>
+  <SmeltApparel.description>Gunakan panas dan elektromagnet kuat untuk menguraikan pakaian logam seperti armor menjadi sumber daya berguna.</SmeltApparel.description>
+  <SmeltApparel.jobString>Melebur pakaian.</SmeltApparel.jobString>
+  <SmeltOrDestroyThing.label>lebur atau hancurkan benda</SmeltOrDestroyThing.label>
+  <SmeltOrDestroyThing.description>Gunakan panas dan elektromagnet kuat untuk menguraikan benda logam seperti senjata dan armor menjadi sumber daya berguna, atau menghancurkannya jika tidak dapat dilebur.</SmeltOrDestroyThing.description>
+  <SmeltOrDestroyThing.jobString>Melebur/menghancurkan benda.</SmeltOrDestroyThing.jobString>
+  <SmeltWeapon.label>lebur senjata</SmeltWeapon.label>
+  <SmeltWeapon.description>Gunakan panas dan elektromagnet kuat untuk menguraikan senjata menjadi sumber daya berguna.</SmeltWeapon.description>
+  <SmeltWeapon.jobString>Melebur senjata.</SmeltWeapon.jobString>
+</LanguageData>

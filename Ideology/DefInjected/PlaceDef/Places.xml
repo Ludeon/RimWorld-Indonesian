@@ -1,0 +1,789 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>place_name-&gt;Atura Station</li>
+    <li>place_adjective-&gt;Aturan</li>
+    <li>place_summary-&gt;orbital shipyard</li>
+    <li>place_community-&gt;shuttle dock</li>
+    <li>place_community-&gt;manufacturing ring</li>
+    <li>place_community-&gt;residential ring</li>
+    <li>place_powerCenter-&gt;central control room</li>
+    <li>place_job-&gt;construction drone operator</li>
+    <li>place_job-&gt;manager</li>
+    <li>place_job-&gt;test pilot</li>
+    <li>place_job-&gt;sales agent</li>
+    <li>place_job-&gt;3D printer technician</li>
+    <li>place_personalWeapon-&gt;taser</li>
+    <li>place_personalWeapon-&gt;arc welder</li>
+    <li>place_massWeapon-&gt;[anEMPAttack]</li>
+    <li>place_massWeapon-&gt;remote-controlled welding drones</li>
+    <li>place_foeLeader-&gt;crime boss</li>
+    <li>place_foeSoldiers-&gt;thugs</li>
+  -->
+  <AturaStation.placeRules.rulesStrings>
+    <li>place_name-&gt;Stasiun Atura</li>
+    <li>place_adjective-&gt;Aturan</li>
+    <li>place_summary-&gt;galangan kapal orbital</li>
+    <li>place_community-&gt;dermaga shuttle</li>
+    <li>place_community-&gt;cincin manufaktur</li>
+    <li>place_community-&gt;cincin hunian</li>
+    <li>place_powerCenter-&gt;ruang kontrol pusat</li>
+    <li>place_job-&gt;operator drone konstruksi</li>
+    <li>place_job-&gt;manajer</li>
+    <li>place_job-&gt;pilot uji</li>
+    <li>place_job-&gt;agen penjualan</li>
+    <li>place_job-&gt;teknisi printer 3D</li>
+    <li>place_personalWeapon-&gt;taser</li>
+    <li>place_personalWeapon-&gt;las busur</li>
+    <li>place_massWeapon-&gt;[anEMPAttack]</li>
+    <li>place_massWeapon-&gt;drone las kendali jarak jauh</li>
+    <li>place_foeLeader-&gt;bos kejahatan</li>
+    <li>place_foeSoldiers-&gt;preman</li>
+  </AturaStation.placeRules.rulesStrings>
+  <!-- EN:
+    <li>place_name-&gt;Bagua 5</li>
+    <li>place_adjective-&gt;Bagucinquan</li>
+    <li>place_summary-&gt;junkyard planet</li>
+    <li>place_community-&gt;fortified scrapyard</li>
+    <li>place_community-&gt;rainwater processing plant</li>
+    <li>place_community-&gt;scrap-town</li>
+    <li>place_powerCenter-&gt;trader spaceport</li>
+    <li>place_job-&gt;scavenger</li>
+    <li>place_job-&gt;trader</li>
+    <li>place_job-&gt;tinkerer</li>
+    <li>place_job-&gt;guard</li>
+    <li>place_job-&gt;scrapper</li>
+    <li>place_personalWeapon-&gt;pipe rifle</li>
+    <li>place_personalWeapon-&gt;scrap-sword</li>
+    <li>place_massWeapon-&gt;a salvaged nuke</li>
+    <li>place_massWeapon-&gt;a rust virus</li>
+    <li>place_foeLeader-&gt;junk lord</li>
+    <li>place_foeSoldiers-&gt;metal-heads</li>
+  -->
+  <Bagua5.placeRules.rulesStrings>
+    <li>place_name-&gt;Bagua 5</li>
+    <li>place_adjective-&gt;Bagucinquan</li>
+    <li>place_summary-&gt;planet rongsokan</li>
+    <li>place_community-&gt;tempat rongsokan berbenteng</li>
+    <li>place_community-&gt;instalasi pengolahan air hujan</li>
+    <li>place_community-&gt;kota rongsok</li>
+    <li>place_powerCenter-&gt;pelabuhan antariksa pedagang</li>
+    <li>place_job-&gt;pemulung</li>
+    <li>place_job-&gt;pedagang</li>
+    <li>place_job-&gt;tukang utak-atik</li>
+    <li>place_job-&gt;penjaga</li>
+    <li>place_job-&gt;pengumpul rongsok</li>
+    <li>place_personalWeapon-&gt;senapan pipa</li>
+    <li>place_personalWeapon-&gt;pedang rongsok</li>
+    <li>place_massWeapon-&gt;nuklir hasil selamatkan</li>
+    <li>place_massWeapon-&gt;virus karat</li>
+    <li>place_foeLeader-&gt;tuan rongsok</li>
+    <li>place_foeSoldiers-&gt;kepala logam</li>
+  </Bagua5.placeRules.rulesStrings>
+  <!-- EN:
+    <li>place_name-&gt;Boccocarro</li>
+    <li>place_adjective-&gt;Boccin</li>
+    <li>place_summary-&gt;cavernous shell-world</li>
+    <li>place_community-&gt;surface tunnel</li>
+    <li>place_community-&gt;fungus cavern</li>
+    <li>place_community-&gt;drip-well</li>
+    <li>place_powerCenter-&gt;speech-hall</li>
+    <li>place_job-&gt;miner</li>
+    <li>place_job-&gt;fungus grower</li>
+    <li>place_job-&gt;surface scavenger</li>
+    <li>place_job-&gt;community cook</li>
+    <li>place_job-&gt;frog-hunter</li>
+    <li>place_personalWeapon-&gt;pickaxe</li>
+    <li>place_personalWeapon-&gt;hydraulic crossbow</li>
+    <li>place_massWeapon-&gt;[seismicDevice]</li>
+    <li>place_massWeapon-&gt;a blackpowder bomb</li>
+    <li>place_foeLeader-&gt;mine hypervisor</li>
+    <li>place_foeSoldiers-&gt;abyssal marines</li>
+  -->
+  <Boccocarro.placeRules.rulesStrings>
+    <li>place_name-&gt;Boccocarro</li>
+    <li>place_adjective-&gt;Boccin</li>
+    <li>place_summary-&gt;dunia cangkang berongga</li>
+    <li>place_community-&gt;terowongan permukaan</li>
+    <li>place_community-&gt;gua jamur</li>
+    <li>place_community-&gt;sumur tetes</li>
+    <li>place_powerCenter-&gt;aula pidato</li>
+    <li>place_job-&gt;penambang</li>
+    <li>place_job-&gt;penumbuh jamur</li>
+    <li>place_job-&gt;pemulung permukaan</li>
+    <li>place_job-&gt;juru masak komunitas</li>
+    <li>place_job-&gt;pemburu katak</li>
+    <li>place_personalWeapon-&gt;beliung</li>
+    <li>place_personalWeapon-&gt;busur silang hidrolik</li>
+    <li>place_massWeapon-&gt;[seismicDevice]</li>
+    <li>place_massWeapon-&gt;bom mesiu hitam</li>
+    <li>place_foeLeader-&gt;hypervisor tambang</li>
+    <li>place_foeSoldiers-&gt;marinir abyssal</li>
+  </Boccocarro.placeRules.rulesStrings>
+  <!-- EN:
+    <li>place_name-&gt;Chelis</li>
+    <li>place_adjective-&gt;Chelisi</li>
+    <li>place_summary-&gt;arid world</li>
+    <li>place_community-&gt;moisture farm</li>
+    <li>place_community-&gt;parch-town</li>
+    <li>place_community-&gt;water center</li>
+    <li>place_powerCenter-&gt;high lifehall</li>
+    <li>place_job-&gt;water gatherer</li>
+    <li>place_job-&gt;lizardskinner</li>
+    <li>place_job-&gt;oasis seeker</li>
+    <li>place_job-&gt;cactus gatherer</li>
+    <li>place_job-&gt;scav-herder</li>
+    <li>place_personalWeapon-&gt;sand-arrow</li>
+    <li>place_personalWeapon-&gt;cactus-club</li>
+    <li>place_massWeapon-&gt;an archotech-induced sandstorm</li>
+    <li>place_massWeapon-&gt;a spikelizard stampede</li>
+    <li>place_foeLeader-&gt;chief</li>
+    <li>place_foeSoldiers-&gt;sand-warriors</li>
+  -->
+  <Chelis.placeRules.rulesStrings>
+    <li>place_name-&gt;Chelis</li>
+    <li>place_adjective-&gt;Chelisi</li>
+    <li>place_summary-&gt;dunia kering</li>
+    <li>place_community-&gt;ladang kelembapan</li>
+    <li>place_community-&gt;kota kering</li>
+    <li>place_community-&gt;pusat air</li>
+    <li>place_powerCenter-&gt;aula hidup tinggi</li>
+    <li>place_job-&gt;pengumpul air</li>
+    <li>place_job-&gt;pengulit kadal</li>
+    <li>place_job-&gt;pencari oasis</li>
+    <li>place_job-&gt;pengumpul kaktus</li>
+    <li>place_job-&gt;penggembala rongsok</li>
+    <li>place_personalWeapon-&gt;panah pasir</li>
+    <li>place_personalWeapon-&gt;gada kaktus</li>
+    <li>place_massWeapon-&gt;badai pasir induksi arkotek</li>
+    <li>place_massWeapon-&gt;stampede kadal berduri</li>
+    <li>place_foeLeader-&gt;kepala suku</li>
+    <li>place_foeSoldiers-&gt;prajurit pasir</li>
+  </Chelis.placeRules.rulesStrings>
+  <!-- EN:
+    <li>place_name-&gt;Creticon</li>
+    <li>place_adjective-&gt;Creticonian</li>
+    <li>place_summary-&gt;blasted death-world</li>
+    <li>place_community-&gt;bunker</li>
+    <li>place_community-&gt;cavern</li>
+    <li>place_community-&gt;ice-shelter</li>
+    <li>place_powerCenter-&gt;director's bunker</li>
+    <li>place_job-&gt;water-recycler repairer</li>
+    <li>place_job-&gt;algae farmer</li>
+    <li>place_job-&gt;doctor</li>
+    <li>place_job-&gt;teacher</li>
+    <li>place_job-&gt;militia commander</li>
+    <li>place_job-&gt;shuttle pilot</li>
+    <li>place_personalWeapon-&gt;autopistol</li>
+    <li>place_personalWeapon-&gt;LMG</li>
+    <li>place_massWeapon-&gt;a shoulder-mounted nuclear missile</li>
+    <li>place_massWeapon-&gt;an orbital bombardment</li>
+    <li>place_massWeapon-&gt;chemical bombs</li>
+    <li>place_massWeapon-&gt;hacked mechanoids</li>
+    <li>place_foeLeader-&gt;warlord</li>
+    <li>place_foeSoldiers-&gt;mercenaries</li>
+  -->
+  <Creticon.placeRules.rulesStrings>
+    <li>place_name-&gt;Creticon</li>
+    <li>place_adjective-&gt;Creticonian</li>
+    <li>place_summary-&gt;dunia kematian terhangus</li>
+    <li>place_community-&gt;bunker</li>
+    <li>place_community-&gt;gua</li>
+    <li>place_community-&gt;tempat berlindung es</li>
+    <li>place_powerCenter-&gt;bunker direktur</li>
+    <li>place_job-&gt;reparatur daur ulang air</li>
+    <li>place_job-&gt;petani alga</li>
+    <li>place_job-&gt;dokter</li>
+    <li>place_job-&gt;guru</li>
+    <li>place_job-&gt;komandan milisi</li>
+    <li>place_job-&gt;pilot shuttle</li>
+    <li>place_personalWeapon-&gt;autopistol</li>
+    <li>place_personalWeapon-&gt;LMG</li>
+    <li>place_massWeapon-&gt;misil nuklir bahu</li>
+    <li>place_massWeapon-&gt;pemboman orbital</li>
+    <li>place_massWeapon-&gt;bom kimia</li>
+    <li>place_massWeapon-&gt;mekanoid diretas</li>
+    <li>place_foeLeader-&gt;panglima perang</li>
+    <li>place_foeSoldiers-&gt;tentara bayaran</li>
+  </Creticon.placeRules.rulesStrings>
+  <!-- EN:
+    <li>place_name-&gt;Filson</li>
+    <li>place_adjective-&gt;Filsoner</li>
+    <li>place_summary-&gt;rural farm-world</li>
+    <li>place_community-&gt;town hall</li>
+    <li>place_community-&gt;fertilizer processing plant</li>
+    <li>place_community-&gt;mega-granary</li>
+    <li>place_community-&gt;water-bore site</li>
+    <li>place_powerCenter-&gt;town hall</li>
+    <li>place_job-&gt;farm hand</li>
+    <li>place_job-&gt;fruit picker</li>
+    <li>place_job-&gt;transport driver</li>
+    <li>place_job-&gt;school teacher</li>
+    <li>place_job-&gt;soil engineer</li>
+    <li>place_personalWeapon-&gt;rifle</li>
+    <li>place_personalWeapon-&gt;scythe</li>
+    <li>place_massWeapon-&gt;fertilizer bombs</li>
+    <li>place_massWeapon-&gt;weaponized pesticide spray</li>
+    <li>place_massWeapon-&gt;space lens</li>
+    <li>place_foeLeader-&gt;landowner</li>
+    <li>place_foeSoldiers-&gt;militia</li>
+  -->
+  <Filson.placeRules.rulesStrings>
+    <li>place_name-&gt;Filson</li>
+    <li>place_adjective-&gt;Filsoner</li>
+    <li>place_summary-&gt;dunia ladang pedesaan</li>
+    <li>place_community-&gt;balai kota</li>
+    <li>place_community-&gt;instalasi pengolahan pupuk</li>
+    <li>place_community-&gt;lumbung mega</li>
+    <li>place_community-&gt;lokasi pengeboran air</li>
+    <li>place_powerCenter-&gt;balai kota</li>
+    <li>place_job-&gt;buruh ladang</li>
+    <li>place_job-&gt;pemetik buah</li>
+    <li>place_job-&gt;pengemudi angkutan</li>
+    <li>place_job-&gt;guru sekolah</li>
+    <li>place_job-&gt;insinyur tanah</li>
+    <li>place_personalWeapon-&gt;senapan</li>
+    <li>place_personalWeapon-&gt;sabit</li>
+    <li>place_massWeapon-&gt;bom pupuk</li>
+    <li>place_massWeapon-&gt;semprotan pestisida persenjataan</li>
+    <li>place_massWeapon-&gt;lensa antariksa</li>
+    <li>place_foeLeader-&gt;pemilik tanah</li>
+    <li>place_foeSoldiers-&gt;milisi</li>
+  </Filson.placeRules.rulesStrings>
+  <!-- EN:
+    <li>place_name-&gt;Ilwaba</li>
+    <li>place_adjective-&gt;Ilwaban</li>
+    <li>place_summary-&gt;regrown ruin-world</li>
+    <li>place_community-&gt;skyscraper village</li>
+    <li>place_community-&gt;highway trade-post</li>
+    <li>place_community-&gt;blast-land oasis</li>
+    <li>place_powerCenter-&gt;house of regrowth</li>
+    <li>place_job-&gt;crete-farmer</li>
+    <li>place_job-&gt;path-maker</li>
+    <li>place_job-&gt;artifact hunter</li>
+    <li>place_job-&gt;tunnelwalker</li>
+    <li>place_job-&gt;artifact restorer</li>
+    <li>place_personalWeapon-&gt;scrap-sword</li>
+    <li>place_personalWeapon-&gt;jag-dagger</li>
+    <li>place_massWeapon-&gt;a dug-up nuke</li>
+    <li>place_massWeapon-&gt;an ancient poison bomb</li>
+    <li>place_foeLeader-&gt;crypto-leader</li>
+    <li>place_foeSoldiers-&gt;crypto-soldiers</li>
+  -->
+  <Ilwaba.placeRules.rulesStrings>
+    <li>place_name-&gt;Ilwaba</li>
+    <li>place_adjective-&gt;Ilwaban</li>
+    <li>place_summary-&gt;dunia reruntuhan yang tumbuh kembali</li>
+    <li>place_community-&gt;desa pencakar langit</li>
+    <li>place_community-&gt;pos dagang jalan raya</li>
+    <li>place_community-&gt;oasis tanah ledak</li>
+    <li>place_powerCenter-&gt;rumah pertumbuhan kembali</li>
+    <li>place_job-&gt;petani crete</li>
+    <li>place_job-&gt;pembuat jalan</li>
+    <li>place_job-&gt;pemburu artefak</li>
+    <li>place_job-&gt;pejalan terowongan</li>
+    <li>place_job-&gt;restorator artefak</li>
+    <li>place_personalWeapon-&gt;pedang rongsok</li>
+    <li>place_personalWeapon-&gt;belati jag</li>
+    <li>place_massWeapon-&gt;nuklir galian</li>
+    <li>place_massWeapon-&gt;bom racun kuno</li>
+    <li>place_foeLeader-&gt;pemimpin kripto</li>
+    <li>place_foeSoldiers-&gt;prajurit kripto</li>
+  </Ilwaba.placeRules.rulesStrings>
+  <!-- EN:
+    <li>place_name-&gt;Iwamura</li>
+    <li>place_adjective-&gt;Iwamurian</li>
+    <li>place_summary-&gt;stony asteroid</li>
+    <li>place_community-&gt;market capsule</li>
+    <li>place_community-&gt;warehouse capsule</li>
+    <li>place_community-&gt;docking pier</li>
+    <li>place_powerCenter-&gt;station bridge</li>
+    <li>place_job-&gt;life-support engineer</li>
+    <li>place_job-&gt;merchant</li>
+    <li>place_job-&gt;flight controller</li>
+    <li>place_job-&gt;zero-g athlete</li>
+    <li>place_job-&gt;radio host</li>
+    <li>place_personalWeapon-&gt;charge rifle</li>
+    <li>place_personalWeapon-&gt;welding torch</li>
+    <li>place_massWeapon-&gt;an aerosolized toxin</li>
+    <li>place_massWeapon-&gt;[anEMPAttack]</li>
+    <li>place_massWeapon-&gt;a life-support sabotage virus</li>
+    <li>place_foeLeader-&gt;mega-corp CEO</li>
+    <li>place_foeSoldiers-&gt;rent-a-cops</li>
+  -->
+  <Iwamura.placeRules.rulesStrings>
+    <li>place_name-&gt;Iwamura</li>
+    <li>place_adjective-&gt;Iwamurian</li>
+    <li>place_summary-&gt;asteroid berbatu</li>
+    <li>place_community-&gt;kapsul pasar</li>
+    <li>place_community-&gt;kapsul gudang</li>
+    <li>place_community-&gt;dermaga sandar</li>
+    <li>place_powerCenter-&gt;jembatan stasiun</li>
+    <li>place_job-&gt;insinyur pendukung hidup</li>
+    <li>place_job-&gt;pedagang</li>
+    <li>place_job-&gt;pengendali penerbangan</li>
+    <li>place_job-&gt;atlet nol-g</li>
+    <li>place_job-&gt;penyiar radio</li>
+    <li>place_personalWeapon-&gt;senapan charge</li>
+    <li>place_personalWeapon-&gt;obor las</li>
+    <li>place_massWeapon-&gt;racun aerosol</li>
+    <li>place_massWeapon-&gt;[anEMPAttack]</li>
+    <li>place_massWeapon-&gt;virus sabotase pendukung hidup</li>
+    <li>place_foeLeader-&gt;CEO mega-corp</li>
+    <li>place_foeSoldiers-&gt;polisi sewaan</li>
+  </Iwamura.placeRules.rulesStrings>
+  <!-- EN:
+    <li>place_name-&gt;Kemia</li>
+    <li>place_adjective-&gt;Kemian</li>
+    <li>place_summary-&gt;toxic war-world</li>
+    <li>place_community-&gt;slum</li>
+    <li>place_community-&gt;tunnel colony</li>
+    <li>place_community-&gt;undertown</li>
+    <li>place_powerCenter-&gt;city lordhouse</li>
+    <li>place_job-&gt;street sweeper</li>
+    <li>place_job-&gt;cleanup engineer</li>
+    <li>place_job-&gt;protein farmer</li>
+    <li>place_job-&gt;taxi driver</li>
+    <li>place_job-&gt;weapons builder</li>
+    <li>place_personalWeapon-&gt;gas bomb</li>
+    <li>place_personalWeapon-&gt;toxic flamethrower</li>
+    <li>place_massWeapon-&gt;nuclear dirty bombs</li>
+    <li>place_massWeapon-&gt;a bio-engineered plague</li>
+    <li>place_massWeapon-&gt;penetrating toxic bombs</li>
+    <li>place_foeLeader-&gt;poison lord</li>
+    <li>place_foeSoldiers-&gt;venom-soldiers</li>
+  -->
+  <Kemia.placeRules.rulesStrings>
+    <li>place_name-&gt;Kemia</li>
+    <li>place_adjective-&gt;Kemian</li>
+    <li>place_summary-&gt;dunia perang beracun</li>
+    <li>place_community-&gt;slum</li>
+    <li>place_community-&gt;koloni terowongan</li>
+    <li>place_community-&gt;kota bawah</li>
+    <li>place_powerCenter-&gt;rumah tuan kota</li>
+    <li>place_job-&gt;penyapu jalan</li>
+    <li>place_job-&gt;insinyur pembersih</li>
+    <li>place_job-&gt;petani protein</li>
+    <li>place_job-&gt;pengemudi taksi</li>
+    <li>place_job-&gt;pembuat senjata</li>
+    <li>place_personalWeapon-&gt;bom gas</li>
+    <li>place_personalWeapon-&gt;penyembur api beracun</li>
+    <li>place_massWeapon-&gt;bom kotor nuklir</li>
+    <li>place_massWeapon-&gt;wabah hasil rekayasa bio</li>
+    <li>place_massWeapon-&gt;bom beracun penembus</li>
+    <li>place_foeLeader-&gt;tuan racun</li>
+    <li>place_foeSoldiers-&gt;prajurit bisa</li>
+  </Kemia.placeRules.rulesStrings>
+  <!-- EN:
+    <li>place_name-&gt;Lutuni</li>
+    <li>place_adjective-&gt;Lutuni</li>
+    <li>place_summary-&gt;rainforest paradise</li>
+    <li>place_community-&gt;augmentation clinic</li>
+    <li>place_community-&gt;hyper-yacht</li>
+    <li>place_community-&gt;zero-g stadium</li>
+    <li>place_powerCenter-&gt;space elevator complex</li>
+    <li>place_job-&gt;tourist guide</li>
+    <li>place_job-&gt;zero-g performer</li>
+    <li>place_job-&gt;luciferium distributor</li>
+    <li>place_job-&gt;virtual celebrity</li>
+    <li>place_job-&gt;shuttle pilot</li>
+    <li>place_personalWeapon-&gt;vibro-knife</li>
+    <li>place_personalWeapon-&gt;charge pistol</li>
+    <li>place_massWeapon-&gt;a structural disintegration bacterium</li>
+    <li>place_massWeapon-&gt;a smuggled orbital bombardment targeter</li>
+    <li>place_foeLeader-&gt;entertainment mogul</li>
+    <li>place_foeSoldiers-&gt;enforcers</li>
+  -->
+  <Lutuni.placeRules.rulesStrings>
+    <li>place_name-&gt;Lutuni</li>
+    <li>place_adjective-&gt;Lutuni</li>
+    <li>place_summary-&gt;surga hutan hujan</li>
+    <li>place_community-&gt;klinik augmentasi</li>
+    <li>place_community-&gt;kapal pesiar hiper</li>
+    <li>place_community-&gt;stadium nol-g</li>
+    <li>place_powerCenter-&gt;kompleks lift antariksa</li>
+    <li>place_job-&gt;pemandu wisata</li>
+    <li>place_job-&gt;penampil nol-g</li>
+    <li>place_job-&gt;distributor luciferium</li>
+    <li>place_job-&gt;selebritas virtual</li>
+    <li>place_job-&gt;pilot shuttle</li>
+    <li>place_personalWeapon-&gt;pisau vibro</li>
+    <li>place_personalWeapon-&gt;pistol charge</li>
+    <li>place_massWeapon-&gt;bakteri disintegrasi struktural</li>
+    <li>place_massWeapon-&gt;penarget pemboman orbital selundupan</li>
+    <li>place_foeLeader-&gt;mogul hiburan</li>
+    <li>place_foeSoldiers-&gt;penegak</li>
+  </Lutuni.placeRules.rulesStrings>
+  <!-- EN:
+    <li>place_name-&gt;Novaroma</li>
+    <li>place_adjective-&gt;Novaroman</li>
+    <li>place_summary-&gt;planetoid</li>
+    <li>place_community-&gt;ministry of permits</li>
+    <li>place_community-&gt;gated suburb</li>
+    <li>place_community-&gt;over-city</li>
+    <li>place_community-&gt;under-city</li>
+    <li>place_powerCenter-&gt;megacity overhall</li>
+    <li>place_job-&gt;clerk</li>
+    <li>place_job-&gt;official</li>
+    <li>place_job-&gt;food courier</li>
+    <li>place_job-&gt;taxi driver</li>
+    <li>place_job-&gt;retail worker</li>
+    <li>place_personalWeapon-&gt;revolver</li>
+    <li>place_personalWeapon-&gt;knife</li>
+    <li>place_massWeapon-&gt;[seismicDevice]</li>
+    <li>place_massWeapon-&gt;cluster bombs</li>
+    <li>place_massWeapon-&gt;a nuclear suitcase-bomb</li>
+    <li>place_foeLeader-&gt;high-underlord</li>
+    <li>place_foeSoldiers-&gt;undertroops</li>
+  -->
+  <Novaroma.placeRules.rulesStrings>
+    <li>place_name-&gt;Novaroma</li>
+    <li>place_adjective-&gt;Novaroman</li>
+    <li>place_summary-&gt;planetoid</li>
+    <li>place_community-&gt;kementerian izin</li>
+    <li>place_community-&gt;pinggiran berpagar</li>
+    <li>place_community-&gt;kota atas</li>
+    <li>place_community-&gt;kota bawah</li>
+    <li>place_powerCenter-&gt;aula atas megakota</li>
+    <li>place_job-&gt;juru tulis</li>
+    <li>place_job-&gt;pejabat</li>
+    <li>place_job-&gt;kurir makanan</li>
+    <li>place_job-&gt;pengemudi taksi</li>
+    <li>place_job-&gt;pekerja ritel</li>
+    <li>place_personalWeapon-&gt;revolver</li>
+    <li>place_personalWeapon-&gt;pisau</li>
+    <li>place_massWeapon-&gt;[seismicDevice]</li>
+    <li>place_massWeapon-&gt;bom cluster</li>
+    <li>place_massWeapon-&gt;bom koper nuklir</li>
+    <li>place_foeLeader-&gt;tuan bawah tinggi</li>
+    <li>place_foeSoldiers-&gt;pasukan bawah</li>
+  </Novaroma.placeRules.rulesStrings>
+  <!-- EN:
+    <li>place_name-&gt;Nuchadus</li>
+    <li>place_adjective-&gt;Nuchadean</li>
+    <li>place_summary-&gt;dim volcano-world</li>
+    <li>place_community-&gt;basalt island</li>
+    <li>place_community-&gt;caldera laketown</li>
+    <li>place_community-&gt;dirigible village</li>
+    <li>place_powerCenter-&gt;thermal fortress</li>
+    <li>place_job-&gt;seismologist</li>
+    <li>place_job-&gt;lava-snail farmer</li>
+    <li>place_job-&gt;tank-tread repairer</li>
+    <li>place_job-&gt;airborne scout</li>
+    <li>place_personalWeapon-&gt;obsidian dagger</li>
+    <li>place_personalWeapon-&gt;harpoon rifle</li>
+    <li>place_massWeapon-&gt;an archotech-induced volcano eruption</li>
+    <li>place_massWeapon-&gt;a chem-warfare bomb</li>
+    <li>place_foeLeader-&gt;lava lord</li>
+    <li>place_foeSoldiers-&gt;stygian soldiers</li>
+  -->
+  <Nuchadus.placeRules.rulesStrings>
+    <li>place_name-&gt;Nuchadus</li>
+    <li>place_adjective-&gt;Nuchadean</li>
+    <li>place_summary-&gt;dunia gunung berapi redup</li>
+    <li>place_community-&gt;pulau basal</li>
+    <li>place_community-&gt;kota danau kaldera</li>
+    <li>place_community-&gt;desa dirigible</li>
+    <li>place_powerCenter-&gt;benteng termal</li>
+    <li>place_job-&gt;seismolog</li>
+    <li>place_job-&gt;peternak siput lava</li>
+    <li>place_job-&gt;perbaikan tapak tangki</li>
+    <li>place_job-&gt;pramuka udara</li>
+    <li>place_personalWeapon-&gt;belati obsidian</li>
+    <li>place_personalWeapon-&gt;senapan harpun</li>
+    <li>place_massWeapon-&gt;letusan vulkanik induksi arkotek</li>
+    <li>place_massWeapon-&gt;bom perang kimia</li>
+    <li>place_foeLeader-&gt;tuan lava</li>
+    <li>place_foeSoldiers-&gt;prajurit stygian</li>
+  </Nuchadus.placeRules.rulesStrings>
+  <!-- EN:
+    <li>place_name-&gt;Oubanyen</li>
+    <li>place_adjective-&gt;Oubanyeni</li>
+    <li>place_summary-&gt;steamy jungle-world</li>
+    <li>place_community-&gt;tree-top village</li>
+    <li>place_community-&gt;shaman cave</li>
+    <li>place_community-&gt;hill-top ziggurat</li>
+    <li>place_powerCenter-&gt;city temple</li>
+    <li>place_job-&gt;shaman</li>
+    <li>place_job-&gt;hunter</li>
+    <li>place_job-&gt;fisher</li>
+    <li>place_job-&gt;gatherer</li>
+    <li>place_job-&gt;goat-herd</li>
+    <li>place_personalWeapon-&gt;pila</li>
+    <li>place_personalWeapon-&gt;ikwa</li>
+    <li>place_massWeapon-&gt;a lethal psychic drone</li>
+    <li>place_massWeapon-&gt;a neurotoxin bomb</li>
+    <li>place_foeLeader-&gt;tree-harvester</li>
+    <li>place_foeSoldiers-&gt;henchmen</li>
+  -->
+  <Oubanyen.placeRules.rulesStrings>
+    <li>place_name-&gt;Oubanyen</li>
+    <li>place_adjective-&gt;Oubanyeni</li>
+    <li>place_summary-&gt;dunia hutan beruap</li>
+    <li>place_community-&gt;desa puncak pohon</li>
+    <li>place_community-&gt;gua dukun</li>
+    <li>place_community-&gt;puncak bukit ziggurat</li>
+    <li>place_powerCenter-&gt;kuil kota</li>
+    <li>place_job-&gt;dukun</li>
+    <li>place_job-&gt;pemburu</li>
+    <li>place_job-&gt;nelayan</li>
+    <li>place_job-&gt;pengumpul</li>
+    <li>place_job-&gt;penggembala kambing</li>
+    <li>place_personalWeapon-&gt;pila</li>
+    <li>place_personalWeapon-&gt;ikwa</li>
+    <li>place_massWeapon-&gt;drone psikis mematikan</li>
+    <li>place_massWeapon-&gt;bom neurotoksin</li>
+    <li>place_foeLeader-&gt;penebang pohon</li>
+    <li>place_foeSoldiers-&gt;antek</li>
+  </Oubanyen.placeRules.rulesStrings>
+  <!-- EN:
+    <li>place_name-&gt;Rhydell</li>
+    <li>place_adjective-&gt;Rhydellian</li>
+    <li>place_summary-&gt;savage forest moon</li>
+    <li>place_community-&gt;converted dropship</li>
+    <li>place_community-&gt;low-shielded encampment</li>
+    <li>place_community-&gt;communication center</li>
+    <li>place_powerCenter-&gt;armored habitat</li>
+    <li>place_job-&gt;frontier botanist</li>
+    <li>place_job-&gt;trophy hunter</li>
+    <li>place_job-&gt;medic</li>
+    <li>place_job-&gt;camp cook</li>
+    <li>place_job-&gt;biolab engineer</li>
+    <li>place_personalWeapon-&gt;sniper rifle</li>
+    <li>place_personalWeapon-&gt;machete</li>
+    <li>place_massWeapon-&gt;a plant-derived neurotoxin gas</li>
+    <li>place_massWeapon-&gt;an orbital laser strike</li>
+    <li>place_foeLeader-&gt;deepcorp executive</li>
+    <li>place_foeSoldiers-&gt;deepcorp enforcers</li>
+  -->
+  <Rhydell.placeRules.rulesStrings>
+    <li>place_name-&gt;Rhydell</li>
+    <li>place_adjective-&gt;Rhydellian</li>
+    <li>place_summary-&gt;bulan hutan buas</li>
+    <li>place_community-&gt;dropship terkonversi</li>
+    <li>place_community-&gt;perkemahan berpelindung rendah</li>
+    <li>place_community-&gt;pusat komunikasi</li>
+    <li>place_powerCenter-&gt;habitat berlapis baja</li>
+    <li>place_job-&gt;botanikus perbatasan</li>
+    <li>place_job-&gt;pemburu trofi</li>
+    <li>place_job-&gt;medis</li>
+    <li>place_job-&gt;juru masak kamp</li>
+    <li>place_job-&gt;insinyur biolab</li>
+    <li>place_personalWeapon-&gt;senapan runduk</li>
+    <li>place_personalWeapon-&gt;parang</li>
+    <li>place_massWeapon-&gt;gas neurotoksin turunan tumbuhan</li>
+    <li>place_massWeapon-&gt;serangan laser orbital</li>
+    <li>place_foeLeader-&gt;eksekutif deepcorp</li>
+    <li>place_foeSoldiers-&gt;penegak deepcorp</li>
+  </Rhydell.placeRules.rulesStrings>
+  <!-- EN:
+    <li>place_name-&gt;Rogia</li>
+    <li>place_adjective-&gt;Rogian</li>
+    <li>place_summary-&gt;glitter-tech world</li>
+    <li>place_community-&gt;medical institute</li>
+    <li>place_community-&gt;space elevator</li>
+    <li>place_community-&gt;robotics factory</li>
+    <li>place_powerCenter-&gt;planetary capitol</li>
+    <li>place_job-&gt;starforce cadet</li>
+    <li>place_job-&gt;artisan farmer</li>
+    <li>place_job-&gt;social-media prodigy</li>
+    <li>place_job-&gt;zero-g athlete</li>
+    <li>place_job-&gt;glitter-tech smuggler</li>
+    <li>place_personalWeapon-&gt;charge lance</li>
+    <li>place_personalWeapon-&gt;persona monosword</li>
+    <li>place_massWeapon-&gt;antimatter warheads</li>
+    <li>place_massWeapon-&gt;a weaponized computer virus</li>
+    <li>place_massWeapon-&gt;remote-controlled mechanoid workers</li>
+    <li>place_foeLeader-&gt;corrupt bureaucrat</li>
+    <li>place_foeSoldiers-&gt;bionic guards</li>
+  -->
+  <Rogia.placeRules.rulesStrings>
+    <li>place_name-&gt;Rogia</li>
+    <li>place_adjective-&gt;Rogian</li>
+    <li>place_summary-&gt;dunia glitter-tech</li>
+    <li>place_community-&gt;institut medis</li>
+    <li>place_community-&gt;lift antariksa</li>
+    <li>place_community-&gt;pabrik robotika</li>
+    <li>place_powerCenter-&gt;kapitol planet</li>
+    <li>place_job-&gt;kadet starforce</li>
+    <li>place_job-&gt;petani artisan</li>
+    <li>place_job-&gt;prodigi media sosial</li>
+    <li>place_job-&gt;atlet nol-g</li>
+    <li>place_job-&gt;penyelundup glitter-tech</li>
+    <li>place_personalWeapon-&gt;lans charge</li>
+    <li>place_personalWeapon-&gt;monosword persona</li>
+    <li>place_massWeapon-&gt;hulu ledak antimateri</li>
+    <li>place_massWeapon-&gt;virus komputer persenjataan</li>
+    <li>place_massWeapon-&gt;pekerja mekanoid kendali jarak jauh</li>
+    <li>place_foeLeader-&gt;birokrat korup</li>
+    <li>place_foeSoldiers-&gt;penjaga bionik</li>
+  </Rogia.placeRules.rulesStrings>
+  <!-- EN:
+    <li>place_name-&gt;Wavia</li>
+    <li>place_adjective-&gt;Wavian</li>
+    <li>place_summary-&gt;oceanic planet</li>
+    <li>place_community-&gt;trading atoll</li>
+    <li>place_community-&gt;floating village</li>
+    <li>place_community-&gt;seaweed refinery</li>
+    <li>place_powerCenter-&gt;capitol bridge</li>
+    <li>place_job-&gt;fisher</li>
+    <li>place_job-&gt;pearl diver</li>
+    <li>place_job-&gt;sail maker</li>
+    <li>place_job-&gt;captain</li>
+    <li>place_job-&gt;sea-grass gatherer</li>
+    <li>place_personalWeapon-&gt;harpoon</li>
+    <li>place_personalWeapon-&gt;barbed net</li>
+    <li>place_massWeapon-&gt;a high-yield torpedo</li>
+    <li>place_massWeapon-&gt;a baited [seaBeast]</li>
+    <li>place_foeLeader-&gt;whaler admiral</li>
+    <li>place_foeSoldiers-&gt;whaler-marines</li>
+    <li>seaBeast-&gt;deep-kraken</li>
+    <li>seaBeast-&gt;Wavian leviathan</li>
+  -->
+  <Wavia.placeRules.rulesStrings>
+    <li>place_name-&gt;Wavia</li>
+    <li>place_adjective-&gt;Wavian</li>
+    <li>place_summary-&gt;planet oseanik</li>
+    <li>place_community-&gt;atol dagang</li>
+    <li>place_community-&gt;desa terapung</li>
+    <li>place_community-&gt;kilang rumput laut</li>
+    <li>place_powerCenter-&gt;jembatan kapitol</li>
+    <li>place_job-&gt;nelayan</li>
+    <li>place_job-&gt;penyelam mutiara</li>
+    <li>place_job-&gt;pembuat layar</li>
+    <li>place_job-&gt;kapten</li>
+    <li>place_job-&gt;pengumpul rumput laut</li>
+    <li>place_personalWeapon-&gt;harpun</li>
+    <li>place_personalWeapon-&gt;jaring berduri</li>
+    <li>place_massWeapon-&gt;torpedo hasil tinggi</li>
+    <li>place_massWeapon-&gt;[seaBeast] berumpan</li>
+    <li>place_foeLeader-&gt;laksamana pemburu paus</li>
+    <li>place_foeSoldiers-&gt;marinir pemburu paus</li>
+    <li>seaBeast-&gt;kraken dalam</li>
+    <li>seaBeast-&gt;leviathan Wavian</li>
+  </Wavia.placeRules.rulesStrings>
+  <!-- EN:
+    <li>place_name-&gt;Xanides</li>
+    <li>place_adjective-&gt;Xanidian</li>
+    <li>place_summary-&gt;exploited mineral-planet</li>
+    <li>place_community-&gt;strip mine</li>
+    <li>place_community-&gt;ore refinery</li>
+    <li>place_community-&gt;nutrient paste cafeteria</li>
+    <li>place_powerCenter-&gt;oxygen depot</li>
+    <li>place_job-&gt;miner</li>
+    <li>place_job-&gt;supervisor</li>
+    <li>place_job-&gt;technician</li>
+    <li>place_job-&gt;mechanic</li>
+    <li>place_job-&gt;life support engineer</li>
+    <li>place_personalWeapon-&gt;electro-baton</li>
+    <li>place_personalWeapon-&gt;autopistol</li>
+    <li>place_massWeapon-&gt;blasting charges</li>
+    <li>place_massWeapon-&gt;[anEMPAttack]</li>
+    <li>place_foeLeader-&gt;mine-corp boss</li>
+    <li>place_foeSoldiers-&gt;mine-corp troops</li>
+  -->
+  <Xanides.placeRules.rulesStrings>
+    <li>place_name-&gt;Xanides</li>
+    <li>place_adjective-&gt;Xanidian</li>
+    <li>place_summary-&gt;planet mineral tereksploitasi</li>
+    <li>place_community-&gt;tambang terbuka</li>
+    <li>place_community-&gt;kilang bijih</li>
+    <li>place_community-&gt;kantin pasta nutrisi</li>
+    <li>place_powerCenter-&gt;depo oksigen</li>
+    <li>place_job-&gt;penambang</li>
+    <li>place_job-&gt;pengawas</li>
+    <li>place_job-&gt;teknisi</li>
+    <li>place_job-&gt;mekanik</li>
+    <li>place_job-&gt;insinyur pendukung hidup</li>
+    <li>place_personalWeapon-&gt;baton elektro</li>
+    <li>place_personalWeapon-&gt;autopistol</li>
+    <li>place_massWeapon-&gt;muatan peledak</li>
+    <li>place_massWeapon-&gt;[anEMPAttack]</li>
+    <li>place_foeLeader-&gt;bos corp tambang</li>
+    <li>place_foeSoldiers-&gt;pasukan corp tambang</li>
+  </Xanides.placeRules.rulesStrings>
+  <!-- EN:
+    <li>place_name-&gt;Yttak</li>
+    <li>place_adjective-&gt;Yttaki</li>
+    <li>place_summary-&gt;ice-moon prison</li>
+    <li>place_community-&gt;meal hall</li>
+    <li>place_community-&gt;guard barracks</li>
+    <li>place_community-&gt;detention center</li>
+    <li>place_powerCenter-&gt;warden's office complex</li>
+    <li>place_job-&gt;detainee</li>
+    <li>place_job-&gt;guard</li>
+    <li>place_job-&gt;escapee</li>
+    <li>place_job-&gt;maintenance worker</li>
+    <li>place_job-&gt;transport driver</li>
+    <li>place_personalWeapon-&gt;shiv</li>
+    <li>place_personalWeapon-&gt;SMG</li>
+    <li>place_massWeapon-&gt;an improvised chemical bomb</li>
+    <li>place_massWeapon-&gt;an orbital laser strike</li>
+    <li>place_foeLeader-&gt;prison warden</li>
+    <li>place_foeSoldiers-&gt;corrupt guards</li>
+  -->
+  <Yttak.placeRules.rulesStrings>
+    <li>place_name-&gt;Yttak</li>
+    <li>place_adjective-&gt;Yttaki</li>
+    <li>place_summary-&gt;penjara bulan es</li>
+    <li>place_community-&gt;aula makan</li>
+    <li>place_community-&gt;barak penjaga</li>
+    <li>place_community-&gt;pusat penahanan</li>
+    <li>place_powerCenter-&gt;kompleks kantor sipir</li>
+    <li>place_job-&gt;tahanan</li>
+    <li>place_job-&gt;penjaga</li>
+    <li>place_job-&gt;pelarian</li>
+    <li>place_job-&gt;pekerja pemeliharaan</li>
+    <li>place_job-&gt;pengemudi angkutan</li>
+    <li>place_personalWeapon-&gt;senjata rakitan</li>
+    <li>place_personalWeapon-&gt;SMG</li>
+    <li>place_massWeapon-&gt;bom kimia improvisasi</li>
+    <li>place_massWeapon-&gt;serangan laser orbital</li>
+    <li>place_foeLeader-&gt;sipir penjara</li>
+    <li>place_foeSoldiers-&gt;penjaga korup</li>
+  </Yttak.placeRules.rulesStrings>
+  <!-- EN:
+    <li>place_name-&gt;Zoutera</li>
+    <li>place_adjective-&gt;Zoutin</li>
+    <li>place_summary-&gt;grassy dino-world</li>
+    <li>place_community-&gt;trading outpost</li>
+    <li>place_community-&gt;tent village</li>
+    <li>place_community-&gt;mammoth burial ground</li>
+    <li>place_powerCenter-&gt;hill-top fort</li>
+    <li>place_job-&gt;dino-rider</li>
+    <li>place_job-&gt;muffalo-herder</li>
+    <li>place_job-&gt;hunter</li>
+    <li>place_job-&gt;toughleather maker</li>
+    <li>place_personalWeapon-&gt;bamboo staff</li>
+    <li>place_personalWeapon-&gt;hunt-bomb arrows</li>
+    <li>place_massWeapon-&gt;a stampeding herd of [megaFauna]</li>
+    <li>place_massWeapon-&gt;a fertilizer bomb</li>
+    <li>place_foeLeader-&gt;tusk-king</li>
+    <li>place_foeSoldiers-&gt;tusk-warriors</li>
+    <li>megaFauna-&gt;ankylosaurs</li>
+    <li>megaFauna-&gt;blue mammoths</li>
+    <li>megaFauna-&gt;novoraptors</li>
+  -->
+  <Zoutera.placeRules.rulesStrings>
+    <li>place_name-&gt;Zoutera</li>
+    <li>place_adjective-&gt;Zoutin</li>
+    <li>place_summary-&gt;dunia dino berumput</li>
+    <li>place_community-&gt;pos dagang</li>
+    <li>place_community-&gt;desa tenda</li>
+    <li>place_community-&gt;kuburan mammoth</li>
+    <li>place_powerCenter-&gt;benteng puncak bukit</li>
+    <li>place_job-&gt;penunggang dino</li>
+    <li>place_job-&gt;penggembala muffalo</li>
+    <li>place_job-&gt;pemburu</li>
+    <li>place_job-&gt;pembuat kulit tangguh</li>
+    <li>place_personalWeapon-&gt;tongkat bambu</li>
+    <li>place_personalWeapon-&gt;panah bom buru</li>
+    <li>place_massWeapon-&gt;kawanan [megaFauna] yang mengamuk</li>
+    <li>place_massWeapon-&gt;bom pupuk</li>
+    <li>place_foeLeader-&gt;raja gading</li>
+    <li>place_foeSoldiers-&gt;prajurit gading</li>
+    <li>megaFauna-&gt;ankylosaurus</li>
+    <li>megaFauna-&gt;mammoth biru</li>
+    <li>megaFauna-&gt;novoraptor</li>
+  </Zoutera.placeRules.rulesStrings>
+</LanguageData>

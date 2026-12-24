@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: bulbfreak -->
+  <Bulbfreak.label>bulbfreak</Bulbfreak.label>
+  <!-- EN: A horrid oozing amalgamation of many smaller fleshbeasts, all controlled by a linked nervous system. It has two large claws which it uses to tear through its victims. Bulbfreaks are often smelled before they are seen, giving off an overwhelming odor of rancid meat. They are relatively slow and easy to kill, but once they die, they explode into a horde of smaller fleshbeasts. -->
+  <Bulbfreak.description>Amalgasi mengerikan yang mengering dari banyak fleshbeast yang lebih kecil, semuanya dikendalikan oleh sistem saraf yang terhubung. Ia memiliki dua cakar besar yang digunakan untuk merobek korbannya. Bulbfreak sering dicium sebelum terlihat, mengeluarkan bau daging tengik yang dahsyat. Mereka relatif lambat dan mudah dibunuh, tetapi begitu mati, mereka meledak menjadi gerombolan fleshbeast yang lebih kecil.</Bulbfreak.description>
+  <!-- EN: Emerged from {SOURCEPAWN_labelShort}. -->
+  <Bulbfreak.comps.CompInspectStringEmergence.inspectString>Muncul dari {SOURCEPAWN_labelShort}.</Bulbfreak.comps.CompInspectStringEmergence.inspectString>
+  <!-- EN: head -->
+  <Bulbfreak.tools.head.label>kepala</Bulbfreak.tools.head.label>
+  <!-- EN: dreadmeld -->
+  <Dreadmeld.label>dreadmeld</Dreadmeld.label>
+  <!-- EN: A gargantuan amalgamation of dozens of smaller fleshbeasts linked together by a loosely shared central nervous system. It uses its massive claws to dig tunnels through solid rock. Fleshbeast dreadmelds are rarely seen above ground, instead sheltering in caverns built from living flesh. They share a psychic connection with the flesh used to create their burrow. -->
+  <Dreadmeld.description>Amalgasi raksasa dari puluhan fleshbeast yang lebih kecil terhubung bersama oleh sistem saraf pusat yang longgar bersama. Ia menggunakan cakar masifnya untuk menggali terowongan melalui batuan padat. Dreadmeld fleshbeast jarang terlihat di atas tanah, sebagai gantinya berlindung di gua-gua yang dibangun dari daging hidup. Mereka berbagi koneksi psikis dengan daging yang digunakan untuk membuat liang mereka.</Dreadmeld.description>
+  <!-- EN: Emerged from {SOURCEPAWN_labelShort}. -->
+  <Dreadmeld.comps.CompInspectStringEmergence.inspectString>Muncul dari {SOURCEPAWN_labelShort}.</Dreadmeld.comps.CompInspectStringEmergence.inspectString>
+  <!-- EN: Dreadmeld released -->
+  <Dreadmeld.comps.CompLetterOnRevealed.label>dreadmeld dilepas</Dreadmeld.comps.CompLetterOnRevealed.label>
+  <!-- EN: You've discovered a fleshbeast dreadmeld! This mammoth creature seems to be made up of dozens of smaller fleshbeasts.\n\nIt appears to have some psychic connection to the fleshmass that supports this cavern. Killing it may destabilize the entire cave system. -->
+  <Dreadmeld.comps.CompLetterOnRevealed.text>Kamu telah menemukan fleshbeast dreadmeld! Makhluk raksasa ini tampaknya tersusun dari puluhan fleshbeast yang lebih kecil.\n\nTampaknya ia memiliki koneksi psikis dengan fleshmass yang menopang gua ini. Membunuhnya dapat mengganggu seluruh sistem gua.</Dreadmeld.comps.CompLetterOnRevealed.text>
+  <!-- EN: left spike -->
+  <Dreadmeld.tools.left_spike.label>duri kiri</Dreadmeld.tools.left_spike.label>
+  <!-- EN: spike -->
+  <Dreadmeld.tools.left_spike.labelNoLocation>duri</Dreadmeld.tools.left_spike.labelNoLocation>
+  <!-- EN: right spike -->
+  <Dreadmeld.tools.right_spike.label>duri kanan</Dreadmeld.tools.right_spike.label>
+  <!-- EN: spike -->
+  <Dreadmeld.tools.right_spike.labelNoLocation>duri</Dreadmeld.tools.right_spike.labelNoLocation>
+  <!-- EN: head -->
+  <Dreadmeld.tools.head.label>kepala</Dreadmeld.tools.head.label>
+  <!-- EN: fingerspike -->
+  <Fingerspike.label>fingerspike</Fingerspike.label>
+  <!-- EN: A fleshy dog-sized creature with a single spiked limb. Despite their short legs, fingerspikes can move remarkably fast. -->
+  <Fingerspike.description>Makhluk berdaging seukuran anjing dengan satu anggota tubuh berduri. Meskipun kakinya pendek, fingerspike dapat bergerak sangat cepat.</Fingerspike.description>
+  <!-- EN: Emerged from {SOURCEPAWN_labelShort}. -->
+  <Fingerspike.comps.CompInspectStringEmergence.inspectString>Muncul dari {SOURCEPAWN_labelShort}.</Fingerspike.comps.CompInspectStringEmergence.inspectString>
+  <!-- EN: spike -->
+  <Fingerspike.tools.spike.label>duri</Fingerspike.tools.spike.label>
+  <!-- EN: spike -->
+  <Fingerspike.tools.spike.labelNoLocation>duri</Fingerspike.tools.spike.labelNoLocation>
+  <!-- EN: head -->
+  <Fingerspike.tools.head.label>kepala</Fingerspike.tools.head.label>
+  <!-- EN: toughspike -->
+  <Toughspike.label>toughspike</Toughspike.label>
+  <!-- EN: A fleshy man-sized creature with two spiked limbs and an armored carapace. Toughspikes throw hardened keratin spikes to take down victims from a distance.\n\nToughspike corpses will dissolve into puddles of liquefied flesh if they're not butchered quickly. -->
+  <Toughspike.description>Makhluk berdaging seukuran manusia dengan dua anggota tubuh berduri dan karapaks berlapis baja. Toughspike melemparkan duri keratin yang mengeras untuk menumbangkan korban dari jarak jauh.\n\nMayat toughspike akan larut menjadi genangan daging cair jika tidak segera disembelih.</Toughspike.description>
+  <!-- EN: Emerged from {SOURCEPAWN_labelShort}. -->
+  <Toughspike.comps.CompInspectStringEmergence.inspectString>Muncul dari {SOURCEPAWN_labelShort}.</Toughspike.comps.CompInspectStringEmergence.inspectString>
+  <!-- EN: left spike -->
+  <Toughspike.tools.left_spike.label>duri kiri</Toughspike.tools.left_spike.label>
+  <!-- EN: spike -->
+  <Toughspike.tools.left_spike.labelNoLocation>duri</Toughspike.tools.left_spike.labelNoLocation>
+  <!-- EN: right spike -->
+  <Toughspike.tools.right_spike.label>duri kanan</Toughspike.tools.right_spike.label>
+  <!-- EN: spike -->
+  <Toughspike.tools.right_spike.labelNoLocation>duri</Toughspike.tools.right_spike.labelNoLocation>
+  <!-- EN: head -->
+  <Toughspike.tools.head.label>kepala</Toughspike.tools.head.label>
+  <!-- EN: trispike -->
+  <Trispike.label>trispike</Trispike.label>
+  <!-- EN: A man-sized amalgamation of several smaller fleshbeasts. Each of the creature's limbs is capable of surviving independently. On death, trispikes may split into separate fingerspikes as each limb rips free and attacks. -->
+  <Trispike.description>Amalgasi seukuran manusia dari beberapa fleshbeast yang lebih kecil. Setiap anggota tubuh makhluk ini mampu bertahan hidup secara independen. Saat mati, trispike dapat terpisah menjadi fingerspike terpisah saat setiap anggota tubuh lepas dan menyerang.</Trispike.description>
+  <!-- EN: Emerged from {SOURCEPAWN_labelShort}. -->
+  <Trispike.comps.CompInspectStringEmergence.inspectString>Muncul dari {SOURCEPAWN_labelShort}.</Trispike.comps.CompInspectStringEmergence.inspectString>
+  <!-- EN: left spike -->
+  <Trispike.tools.left_spike.label>duri kiri</Trispike.tools.left_spike.label>
+  <!-- EN: spike -->
+  <Trispike.tools.left_spike.labelNoLocation>duri</Trispike.tools.left_spike.labelNoLocation>
+  <!-- EN: right spike -->
+  <Trispike.tools.right_spike.label>duri kanan</Trispike.tools.right_spike.label>
+  <!-- EN: spike -->
+  <Trispike.tools.right_spike.labelNoLocation>duri</Trispike.tools.right_spike.labelNoLocation>
+  <!-- EN: top spike -->
+  <Trispike.tools.top_spike.label>duri atas</Trispike.tools.top_spike.label>
+  <!-- EN: spike -->
+  <Trispike.tools.top_spike.labelNoLocation>duri</Trispike.tools.top_spike.labelNoLocation>
+  <!-- EN: head -->
+  <Trispike.tools.head.label>kepala</Trispike.tools.head.label>
+  <Bulbfreak.tools.tentacle-0.label>tentakel</Bulbfreak.tools.tentacle-0.label>
+  <Bulbfreak.tools.tentacle-1.label>tentakel</Bulbfreak.tools.tentacle-1.label>
+  <Bulbfreak.tools.tentacle-2.label>tentakel</Bulbfreak.tools.tentacle-2.label>
+  <Bulbfreak.tools.tentacle-3.label>tentakel</Bulbfreak.tools.tentacle-3.label>
+  <Bulbfreak.tools.tentacle-4.label>tentakel</Bulbfreak.tools.tentacle-4.label>
+</LanguageData>

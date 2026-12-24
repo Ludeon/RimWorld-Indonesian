@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: fire EMP -->
+  <EMPPulse.label>api EMP</EMPPulse.label>
+  <!-- EN: Emit a burst of electromagnetic energy centered on the user. The burst will stun nearby mechanical targets like mechanoids or turrets. -->
+  <EMPPulse.description>Memancarkan semburan energi elektromagnetik yang berpusat pada pengguna. Ledakan tersebut akan menyebabkan efek stun pada target mekanis di dekatnya seperti mekanoid atau turret.</EMPPulse.description>
+  <!-- EN: launch EMP shell -->
+  <LaunchEMPShell.label>meluncurkan cangkang EMP</LaunchEMPShell.label>
+  <!-- EN: Launch a shell that releases a burst of electromagnetic energy, stunning mechanical targets. Can be reloaded using steel. -->
+  <LaunchEMPShell.description>Luncurkan cangkang yang melepaskan ledakan energi elektromagnetik, memukau target mekanis. Dapat diisi ulang menggunakan baja.</LaunchEMPShell.description>
+  <!-- EN: launch frag grenade -->
+  <LaunchFragGrenade.label>meluncurkan granat pecahan</LaunchFragGrenade.label>
+  <!-- EN: Launch a grenade. Can be reloaded using steel. -->
+  <LaunchFragGrenade.description>Luncurkan granat. Dapat diisi ulang menggunakan baja.</LaunchFragGrenade.description>
+  <!-- EN: launch incendiary shell -->
+  <LaunchIncendiaryShell.label>meluncurkan cangkang pembakar</LaunchIncendiaryShell.label>
+  <!-- EN: Launch a shell that creates an explosion on impact, igniting everything nearby. Can be reloaded using chemfuel. -->
+  <LaunchIncendiaryShell.description>Luncurkan cangkang yang menimbulkan ledakan saat terjadi benturan, membakar semua yang ada di dekatnya. Dapat diisi ulang menggunakan chemfuel.</LaunchIncendiaryShell.description>
+  <!-- EN: launch smoke shell -->
+  <LaunchSmokeShell.label>meluncurkan cangkang asap</LaunchSmokeShell.label>
+  <!-- EN: Launch a smoke shell that obscures incoming shots and prevents turrets from locking on. Can be reloaded using steel. -->
+  <LaunchSmokeShell.description>Luncurkan cangkang asap yang mengaburkan tembakan masuk dan mencegah menara terkunci. Dapat diisi ulang menggunakan baja.</LaunchSmokeShell.description>
+</LanguageData>

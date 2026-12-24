@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>questDescription-&gt;</li>
+  -->
+  <EndGame_ArchonexusVictory.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;</li>
+  </EndGame_ArchonexusVictory.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName-&gt;</li>
+  -->
+  <EndGame_ArchonexusVictory.questNameRules.rulesStrings>
+    <li>questName-&gt;</li>
+  </EndGame_ArchonexusVictory.questNameRules.rulesStrings>
+  <!-- EN:
+    <li>questDescription-&gt;[descriptionIntro] looking to expand their territory, and are interested in taking over [playerSettlements] with all [itsTheir] wealth and technology. If you can increase your total wealth to [requiredWealth_money], they will take the [settlementsSingularOrPlural].\n\nIn trade, they offer you part of a map showing the location of an ancient archotech nexus. The archonexus is thought to be a conduit through which an archotech superintelligence influences the physical world. If you could invoke its power, what happens next could go beyond physical reality.\n\n[onlyHaveHas] one piece of the map. The other parts are held by other factions.\n\nIf you accept their offer, the [factionPawnsPlural] will take possession of your settlement, including all items, people, and recorded research. They'll bring [colonistsAllowed] of your people and [animalsAllowed] of your animals to anywhere you want on the planet to start a new colony.\n\nLater, you can trade with others for the final two parts of the map.</li>
+    <li>itsTheir(playerSettlementsCount==1)-&gt;its</li>
+    <li>itsTheir(playerSettlementsCount&gt;=2)-&gt;their</li>
+    <li>settlementsSingularOrPlural(playerSettlementsCount==1)-&gt;settlement</li>
+    <li>settlementsSingularOrPlural(playerSettlementsCount&gt;=2)-&gt;settlements</li>
+    <li>onlyHaveHas(factionless==false)-&gt;[civilOutlander_name] only has</li>
+    <li>onlyHaveHas(factionless==true)-&gt;The group only have</li>
+    <li>factionPawnsPlural(factionless==false)-&gt;[civilOutlander_pawnsPlural]</li>
+    <li>factionPawnsPlural(factionless==true)-&gt;wild people</li>
+    <li>descriptionIntro(factionless==false)-&gt;[civilOutlander_name] is</li>
+    <li>descriptionIntro(factionless==true)-&gt;A group of wild people are</li>
+  -->
+  <EndGame_ArchonexusVictory_FirstCycle.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[descriptionIntro] ingin memperluas wilayah mereka, dan tertarik mengambil alih [playerSettlements] beserta semua kekayaan dan teknologi [itsTheir]. Bila kamu dapat meningkatkan total kekayaanmu menjadi [requiredWealth_money], mereka akan mengambil [settlementsSingularOrPlural].\n\nSebagai pertukaran, mereka menawari kamu sebagian peta yang menunjukkan lokasi arkotek nexus kuno. Archonexus diyakini sebagai saluran yang melaluinya superinteligensi arkotek memengaruhi dunia fisik. Bila kamu dapat memanggil kekuatannya, apa yang terjadi selanjutnya bisa melampaui realitas fisik.\n\n[onlyHaveHas] satu bagian peta. Bagian lainnya dipegang faksi lain.\n\nBila kamu menerima tawaran mereka, [factionPawnsPlural] akan menguasai permukimanmu, termasuk semua item, orang, dan penelitian tercatat. Mereka akan membawa [colonistsAllowed] orangmu dan [animalsAllowed] hewanmu ke mana pun kamu mau di planet ini untuk memulai koloni baru.\n\nNanti, kamu dapat berdagang dengan orang lain untuk dua bagian peta terakhir.</li>
+    <li>itsTheir(playerSettlementsCount==1)-&gt;-nya</li>
+    <li>itsTheir(playerSettlementsCount&gt;=2)-&gt;-nya</li>
+    <li>settlementsSingularOrPlural(playerSettlementsCount==1)-&gt;permukiman</li>
+    <li>settlementsSingularOrPlural(playerSettlementsCount&gt;=2)-&gt;permukiman</li>
+    <li>onlyHaveHas(factionless==false)-&gt;[civilOutlander_name] hanya memiliki</li>
+    <li>onlyHaveHas(factionless==true)-&gt;Kelompok itu hanya memiliki</li>
+    <li>factionPawnsPlural(factionless==false)-&gt;[civilOutlander_pawnsPlural]</li>
+    <li>factionPawnsPlural(factionless==true)-&gt;orang liar</li>
+    <li>descriptionIntro(factionless==false)-&gt;[civilOutlander_name] sedang</li>
+    <li>descriptionIntro(factionless==true)-&gt;Sekelompok orang liar sedang</li>
+  </EndGame_ArchonexusVictory_FirstCycle.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName-&gt;the archonexus</li>
+  -->
+  <EndGame_ArchonexusVictory_FirstCycle.questNameRules.rulesStrings>
+    <li>questName-&gt;archonexus</li>
+  </EndGame_ArchonexusVictory_FirstCycle.questNameRules.rulesStrings>
+  <!-- EN:
+    <li>questDescription-&gt;With the first archonexus map part securely recorded, you prepare for the next step of your journey.\n\n[cycle1Faction] told you of the cataclysm that destroyed this world. Humans built a great thinking machine here centuries ago. It turned against the people and there was a great war. Only a few were left when the machine transcended and fell dormant.\n\nThe map to the archonexus has three parts, and you hold one of them. [otherMapPartHolders] also each hold parts of the map. They'll trade their parts to you for a wealthy new colony and all of its recorded research.[descriptionStudyRequirement]\n\nIt's time to get building.</li>
+    <li>cycle1Faction(factionless==false)-&gt;[civilOutlander_leader_nameDef]</li>
+    <li>cycle1Faction(factionless==true)-&gt;The [wildPeople]</li>
+    <li>otherMapPartHolders(factionless==false)-&gt;[roughOutlander_name] and [roughTribe_name]</li>
+    <li>otherMapPartHolders(factionless==true)-&gt;other [wildPeople]</li>
+    <li>takeoverPawnsPlural(factionless==false)-&gt;[roughOutlander_pawnsPlural]</li>
+    <li>takeoverPawnsPlural(factionless==true)-&gt;[wildPeople]</li>
+    <li>wildPeople-&gt;wild people</li>
+    <li>descriptionStudyRequirement(studyRequirement==true)-&gt;\n\nThe next map part is encoded in a very strange way. In order to interpret it, you must first learn more about archotechnology by studying the structure here.</li>
+    <li>descriptionStudyRequirement(studyRequirement==false)-&gt;</li>
+  -->
+  <EndGame_ArchonexusVictory_SecondCycle.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Dengan bagian pertama peta archonexus yang tercatat aman, kamu bersiap untuk langkah berikutnya dalam perjalananmu.\n\n[cycle1Faction] memberi tahumu tentang kataklism yang menghancurkan dunia ini. Manusia membangun mesin berpikir besar di sini berabad-abad lalu. Ia berbalik melawan rakyat dan terjadi perang besar. Hanya sedikit yang tersisa ketika mesin transenden dan menjadi dorman.\n\nPeta menuju archonexus memiliki tiga bagian, dan kamu memegang salah satunya. [otherMapPartHolders] juga masing-masing memegang bagian peta. Mereka akan menukar bagian mereka kepadamu untuk koloni baru yang kaya dan semua penelitian tercatatnya.[descriptionStudyRequirement]\n\nWaktunya mulai membangun.</li>
+    <li>cycle1Faction(factionless==false)-&gt;[civilOutlander_leader_nameDef]</li>
+    <li>cycle1Faction(factionless==true)-&gt;Kaum [wildPeople]</li>
+    <li>otherMapPartHolders(factionless==false)-&gt;[roughOutlander_name] dan [roughTribe_name]</li>
+    <li>otherMapPartHolders(factionless==true)-&gt;kaum [wildPeople] lain</li>
+    <li>takeoverPawnsPlural(factionless==false)-&gt;[roughOutlander_pawnsPlural]</li>
+    <li>takeoverPawnsPlural(factionless==true)-&gt;[wildPeople]</li>
+    <li>wildPeople-&gt;orang liar</li>
+    <li>descriptionStudyRequirement(studyRequirement==true)-&gt;\n\nBagian peta berikutnya terkode dengan cara sangat aneh. Untuk menafsirkannya, kamu harus terlebih dahulu mempelajari lebih lanjut tentang arkoteknologi dengan mempelajari struktur di sini.</li>
+    <li>descriptionStudyRequirement(studyRequirement==false)-&gt;</li>
+  </EndGame_ArchonexusVictory_SecondCycle.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName-&gt;the archonexus</li>
+  -->
+  <EndGame_ArchonexusVictory_SecondCycle.questNameRules.rulesStrings>
+    <li>questName-&gt;archonexus</li>
+  </EndGame_ArchonexusVictory_SecondCycle.questNameRules.rulesStrings>
+  <!-- EN:
+    <li>questAcceptedLetterLabel-&gt;archonexus discovered</li>
+    <li>questAcceptedLetterText-&gt;[questDescriptionBeforeAccepted]</li>
+    <li>questDescriptionBeforeAccepted-&gt;You have two parts of the archonexus map. [factionName] have the last piece of the map, passed down from the time their ancestors survived the cataclysm. They'll trade it to you for a wealthy new colony along with its recorded research.[descriptionStudyRequirement]\n\nIt's time to get building.</li>
+    <li>questDescriptionAfterAccepted-&gt;[descriptionIntro] have given you the last part of the archonexus map. Using your knowledge of archotech info-encoding, you have decoded the map and pinpointed the location of the archonexus.\n\nYour allies don't expect you to return, so after you go there, they will take over [playerSettlements].\n\n[descriptionThreats]Now all that's left is to get to the archonexus, invoke the power of the machine god, and find out whether the stories are real.</li>
+    <li>factionName(factionless==false)-&gt;[roughTribe_name]</li>
+    <li>factionName(factionless==true)-&gt;The wild people</li>
+    <li>descriptionIntro(factionless==false)-&gt;[roughTribe_name]'s leader [roughTribe_leader_nameDef] has</li>
+    <li>descriptionIntro(factionless==true)-&gt;The wild people have</li>
+    <li>descriptionStudyRequirement(studyRequirement==true)-&gt;\n\nAs before, the map part is encoded. In order to decode it, you must first study the archotech structure.</li>
+    <li>descriptionStudyRequirement(studyRequirement==false)-&gt;</li>
+    <li>descriptionThreats(threatsEnabled==true)-&gt;The archonexus will likely have mechanoid defenders, so go prepared.\n\n</li>
+    <li>descriptionThreats(threatsEnabled==false)-&gt;</li>
+  -->
+  <EndGame_ArchonexusVictory_ThirdCycle.questContentRules.rulesStrings>
+    <li>questAcceptedLetterLabel-&gt;archonexus ditemukan</li>
+    <li>questAcceptedLetterText-&gt;[questDescriptionBeforeAccepted]</li>
+    <li>questDescriptionBeforeAccepted-&gt;Kamu memiliki dua bagian peta archonexus. [factionName] memegang bagian terakhir peta, diturunkan dari masa leluhur mereka selamat dari kataklism. Mereka akan menukarnya kepadamu untuk koloni baru yang kaya beserta penelitian tercatatnya.[descriptionStudyRequirement]\n\nWaktunya mulai membangun.</li>
+    <li>questDescriptionAfterAccepted-&gt;[descriptionIntro] telah memberimu bagian terakhir peta archonexus. Menggunakan pengetahuan encoding info arkotek-mu, kamu telah mendekode peta dan menentukan lokasi archonexus.\n\nSekutumu tidak mengharapkanmu kembali, jadi setelah kamu pergi ke sana, mereka akan mengambil alih [playerSettlements].\n\n[descriptionThreats]Kini yang tersisa hanyalah sampai ke archonexus, memanggil kekuatan dewa mesin, dan menemukan apakah kisah-kisah itu nyata.</li>
+    <li>factionName(factionless==false)-&gt;[roughTribe_name]</li>
+    <li>factionName(factionless==true)-&gt;Orang-orang liar</li>
+    <li>descriptionIntro(factionless==false)-&gt;Pemimpin [roughTribe_name], [roughTribe_leader_nameDef], telah</li>
+    <li>descriptionIntro(factionless==true)-&gt;Orang-orang liar telah</li>
+    <li>descriptionStudyRequirement(studyRequirement==true)-&gt;\n\nSeperti sebelumnya, bagian peta terkode. Untuk mendekodenya, kamu harus terlebih dahulu mempelajari struktur arkotek.</li>
+    <li>descriptionStudyRequirement(studyRequirement==false)-&gt;</li>
+    <li>descriptionThreats(threatsEnabled==true)-&gt;Archonexus kemungkinan memiliki pembela mekanoid, jadi bersiaplah.\n\n</li>
+    <li>descriptionThreats(threatsEnabled==false)-&gt;</li>
+  </EndGame_ArchonexusVictory_ThirdCycle.questContentRules.rulesStrings>
+  <!-- EN:
+    <li>questDescription-&gt;</li>
+  -->
+  <EndGame_ArchonexusVictory_ThirdCycle.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;</li>
+  </EndGame_ArchonexusVictory_ThirdCycle.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName-&gt;the archonexus</li>
+  -->
+  <EndGame_ArchonexusVictory_ThirdCycle.questNameRules.rulesStrings>
+    <li>questName-&gt;archonexus</li>
+  </EndGame_ArchonexusVictory_ThirdCycle.questNameRules.rulesStrings>
+</LanguageData>

@@ -1,0 +1,746 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Electricity.description>Manfaatkan kuasa listrik untuk ratusan tugas berbeda.</Electricity.description>
+  <Electricity.discoveredLetterText>Koloni kamu telah memanfaatkan kuasa yang oleh pihak luar disebut "listrik". Ia memiliki potensi untuk mengubah setiap aspek cara hidup masyarakat kamu.\n\nSekarang kamu telah membuka tab kuasa di menu Arsitek yang dapat digunakan untuk membuat generator listrik, saluran kuasa, dan mekanisme lain untuk mengendalikan kekuatan baru ini. Tab kuasa juga menampilkan jaringan listrik yang menghubungkan generator dan peralatan listrik.</Electricity.discoveredLetterText>
+  <Electricity.discoveredLetterTitle>Tentang: Listrik</Electricity.discoveredLetterTitle>
+  <Electricity.label>listrik</Electricity.label>
+  <Fabrication.discoveredLetterText>kamu sekarang memiliki teknologi untuk membangun bangku fabrikasi - tetapi hal ini juga memerlukan beberapa komponen canggih untuk memulai. kamu dapat mengumpulkan komponen tingkat lanjut dengan beberapa cara:\n\n -semua permukiman pendatang menjual komponen tingkat lanjut. Kirim karavan untuk membeli beberapa.\n -beberapa pedagang yang berkunjung menjual komponen canggih. Undang atau tunggu mereka.\n -beberapa misi dihargai dengan komponen lanjutan.</Fabrication.discoveredLetterText>
+  <Fabrication.discoveredLetterTitle>Tentang: Mendapatkan komponen tingkat lanjut</Fabrication.discoveredLetterTitle>
+  <MicroelectronicsBasics.description>Bekerja dengan mikroelektronika kompleks. Ini membuka meja penelitian teknologi tinggi dan konsol komunikasi.</MicroelectronicsBasics.description>
+  <MicroelectronicsBasics.label>mikroelektronika</MicroelectronicsBasics.label>
+  <MultiAnalyzer.description>Membangun multi-analisis yang meningkatkan kecepatan penelitian dan memungkinkan proyek penelitian tingkat lebih tinggi.</MultiAnalyzer.description>
+  <MultiAnalyzer.label>multi-analisistor</MultiAnalyzer.label>
+  <PsychoidBrewing.description>Siapkan daun psikoid menjadi teh yang sedikit menimbulkan euforia dan membuat ketagihan di api unggun atau kompor memasak.</PsychoidBrewing.description>
+  <PsychoidBrewing.label>seduhan psikoid</PsychoidBrewing.label>
+  <ShipBasics.description>Bangun struktur dan komponen pendukung kapal antarbintang. Ini langkah pertama untuk membuat kapal yang dapat meninggalkan sistem bintang ini.</ShipBasics.description>
+  <ShipBasics.discoveredLetterText>Meninggalkan planet ini berarti akhirnya bebas, dan mungkin bisa pulang.\n\nNamun, itu juga sangat berbahaya.\n\nKategori Kapal baru tersedia di menu Arsitek. Di sana kamu dapat membangun bagian kapal setelah meneliti teknologi yang sesuai. Kapal memerlukan beberapa bagian berbeda agar dapat diluncurkan, termasuk reaktor kapal.\n\nReaktor kapal memerlukan 15 hari untuk mengisi daya, dan banyak jiwa putus asa ingin meninggalkan planet ini. Setelah proses itu dimulai, reaktor kapal akan memancarkan tanda energi yang dapat dideteksi dari jarak ribuan kilometer. Para penyerbu akan berbondong-bondong menyerangmu dalam gelombang dengan intensitas yang belum pernah kamu lihat. Mekanoid juga diketahui tertarik pada tanda energi seperti itu.\n\nSemua itu belum dimulai sampai kamu mengaktifkan reaktor kapal, tetapi setelah aktif serangannya akan ganas. Kamu perlu menimbun sumber daya, senjata, dan pertahanan untuk menghadapi gempuran itu jika ingin melarikan diri hidup-hidup.</ShipBasics.discoveredLetterText>
+  <ShipBasics.discoveredLetterTitle>Tentang: Meluncurkan kapal</ShipBasics.discoveredLetterTitle>
+  <ShipBasics.label>dasar penerbangan antarbintang</ShipBasics.label>
+  <ShipComputerCore.description>Bangun sistem sinyal imbalan untuk membujuk inti persona yang sudah ada agar bersedia menjadi kapten mesin kapal. Karena orang-orang tidur selama perjalanan antarbintang, inti persona diperlukan untuk menangani keputusan rumit dalam penerbangan antarbintang yang berlangsung bertahun-tahun.</ShipComputerCore.description>
+  <ShipComputerCore.label>bujukan mesin</ShipComputerCore.label>
+  <ShipCryptosleep.description>Bangun kapsul tidur krio yang diperkuat agar tahan terpapar ruang hampa, untuk mengangkut orang dalam perjalanan antarbintang yang berlangsung bertahun-tahun.</ShipCryptosleep.description>
+  <ShipCryptosleep.label>kapsul tidur krio tahan ruang hampa</ShipCryptosleep.label>
+  <ShipEngine.description>Bangun penggerak Johnson-Tanaka untuk kapal. Penggerak JT dapat membawamu ke bintang lain dengan memanfaatkan efek skala kuantum untuk memancarkan momentum ke bintang yang jauh. Tentu saja, seperti semua kapal antarbintang, perjalanan tetap memakan waktu bertahun-tahun.</ShipEngine.description>
+  <ShipEngine.label>penggerak Johnson-Tanaka</ShipEngine.label>
+  <ShipReactor.description>Bangun reaktor nuklir berdaya tahan lama untuk memasok daya bagi kapal antarbintang. Perhatikan bahwa proses penyalaan reaktor berlangsung lama dan akan menarik perhatian para penyerbu.</ShipReactor.description>
+  <ShipReactor.label>reaktor kapal antarbintang</ShipReactor.label>
+  <ShipSensorCluster.description>Bangun sensor jarak jauh untuk kapal antarbintang. Sensor ini penting untuk navigasi, komunikasi, dan menghindari ancaman.</ShipSensorCluster.description>
+  <ShipSensorCluster.label>sensor penerbangan antarbintang</ShipSensorCluster.label>
+  <VitalsMonitor.description>Buat monitor tanda vital yang meningkatkan hasil medis saat ditempatkan di samping tempat tidur rumah sakit.</VitalsMonitor.description>
+  <VitalsMonitor.label>monitor tanda vital</VitalsMonitor.label>
+  <Fabrication.description>Buat meja fabrikasi yang mampu proyek high-tech mulai dari pemasangan komponen hingga tenaga listrik.</Fabrication.description>
+  <Fabrication.label>fabrikasi</Fabrication.label>
+  <AdvancedFabrication.description>Buat komponen canggih dari komponen standar dan bahan lain.</AdvancedFabrication.description>
+  <AdvancedFabrication.label>fabrikasi canggih</AdvancedFabrication.label>
+  <Cryptosleep.description>Buat sarkofagus tidur krio, yang dapat memasukkan makhluk hidup ke dalam keadaan tertangguh tak terbatas.</Cryptosleep.description>
+  <Cryptosleep.label>sarkofagus tidur krio</Cryptosleep.label>
+  <ReconArmor.description>Buat armor mata-mata, baju armor listrik ringan yang digunakan oleh pasukan pengintai yang perlu perlindungan saat bergerak.</ReconArmor.description>
+  <ReconArmor.label>armor mata-mata</ReconArmor.label>
+  <PoweredArmor.description>Buat armor marine, baju armor listrik umum yang digunakan oleh pasukan shock high-tech. Perhatikan bahwa ini memerlukan sumber daya canggih.</PoweredArmor.description>
+  <PoweredArmor.label>armor marine</PoweredArmor.label>
+  <ChargedShot.description>Buat senjata yang menembakan munisi berkunci pulsa untuk kerusakan tambahan. Perhatikan bahwa ini juga membutuhkan komponen canggih.</ChargedShot.description>
+  <ChargedShot.label>munisi berkunci pulsa</ChargedShot.label>
+  <Bionics.description>Buat bagian tubuh bionik high-tech untuk mengganti anggota badan dan mata yang hilang. Membutuhkan dokter terampil untuk memasangnya.</Bionics.description>
+  <Bionics.label>ganti bionik</Bionics.label>
+  <SniperTurret.description>Hasilkan turret slug uranium yang menembus armor. Ini menembakkan slug uranium yang merobek plastik dan logam.</SniperTurret.description>
+  <SniperTurret.label>turret peluru uranium</SniperTurret.label>
+  <RocketswarmLauncher.description>Hasilkan peluncur roket swarm, turret satu-ledakan yang dapat merusak area luas pada momen kunci.</RocketswarmLauncher.description>
+  <RocketswarmLauncher.label>peluncur roket swarm</RocketswarmLauncher.label>
+  <FlatscreenTelevision.description>Produseri televisi layar datar resolusi tinggi untuk kesenangan yang lebih besar.</FlatscreenTelevision.description>
+  <FlatscreenTelevision.label>televisi layar datar</FlatscreenTelevision.label>
+  <MoisturePump.description>Sangat lambat menyeimbangkan kelembapan tanah di sekitarnya, mengubah rawa atau air dangkal menjadi tanah kering, dan pasir lembut menjadi pasir biasa. Tidak memengaruhi air dalam.</MoisturePump.description>
+  <MoisturePump.label>pompa kelembaban</MoisturePump.label>
+  <HospitalBed.description>Buat ranjang rumah sakit yang meningkatkan hasil medis.</HospitalBed.description>
+  <HospitalBed.label>ranjang rumah sakit</HospitalBed.label>
+  <DeepDrilling.description>Borin dalam untuk mengekstraksi sumber daya dari bawah tanah. Kamu perlu pemindai tanah yang menembus.</DeepDrilling.description>
+  <DeepDrilling.label>boring dalam</DeepDrilling.label>
+  <GroundPenetratingScanner.description>Unit sensor yang digunakan peneliti untuk mencari sumber daya yang terkubur. Peluang menemukan sumber daya bergantung pada kemampuan penelitian operator. Sensor ini mengonsumsi banyak listrik. Jika kamu menemukan sumber daya terkubur, kamu harus menggunakan bor dalam untuk mengekstraknya. Sensor ini tidak berfungsi di bawah atap.</GroundPenetratingScanner.description>
+  <GroundPenetratingScanner.label>pemindai tanah yang menembus</GroundPenetratingScanner.label>
+  <TransportPod.description>Buat kapsul transportasi yang dapat diluncurkan yang dapat kamu gunakan untuk mengirim orang dan barang ke jarak jauh.</TransportPod.description>
+  <TransportPod.label>kapsul transportasi</TransportPod.label>
+  <MedicineProduction.description>Produseri obat standar industrial-tech dengan menggabungkan obat herbal, neutroamine, dan kain.</MedicineProduction.description>
+  <MedicineProduction.label>produksi obat</MedicineProduction.label>
+  <LongRangeMineralScanner.description>Unit sensor lateral yang digunakan peneliti untuk mendeteksi jenis mineral tertentu di seluruh planet. Peluang menemukan sumber daya bergantung pada kemampuan penelitian operator. Sensor ini dapat disetel untuk membidik jenis sumber daya tertentu. Sensor ini mengonsumsi banyak listrik. Jika kamu menemukan sumber daya, kamu harus melakukan perjalanan untuk mengambilnya.</LongRangeMineralScanner.description>
+  <LongRangeMineralScanner.label>pemindai mineral jarak jauh</LongRangeMineralScanner.label>
+  <ShieldBelt.description>Buat gear perisai yang dapat dikenakan. Perisai menggunakan teknologi repulsi momentum untuk mencegah proyektil dari.</ShieldBelt.description>
+  <ShieldBelt.label>perisai</ShieldBelt.label>
+  <PrecisionRifling.description>Buat senjata presisi seperti senapan assault dan senapan sofis.</PrecisionRifling.description>
+  <PrecisionRifling.label>rifling presisi</PrecisionRifling.label>
+  <HeavyTurrets.description>Produksi turret meriam otomatis berat.</HeavyTurrets.description>
+  <HeavyTurrets.label>turret autocannon</HeavyTurrets.label>
+  <MultibarrelWeapons.description>Susun minigun.</MultibarrelWeapons.description>
+  <MultibarrelWeapons.label>senjata multibarrel</MultibarrelWeapons.label>
+  <AirConditioning.label>pendingin udara</AirConditioning.label>
+  <AirConditioning.description>Bangun pendingin agar orang nyaman dalam cuaca panas, atau untuk membuat ruang pendingin bagi barang yang mudah rusak.</AirConditioning.description>
+  <Autodoors.label>pintu otomatis</Autodoors.label>
+  <Autodoors.description>Bangun pintu otomatis yang terbuka sendiri saat seseorang mendekat, tanpa memperlambat siapa pun.</Autodoors.description>
+  <Batteries.label>baterai</Batteries.label>
+  <Batteries.description>Bangun baterai untuk menyimpan listrik.</Batteries.description>
+  <BiofuelRefining.label>pemurnian biofuel</BiofuelRefining.label>
+  <BiofuelRefining.description>Bangun kilang biofuel untuk membuat bahan bakar kimia dari bahan biologis seperti kayu atau bahan makanan.</BiofuelRefining.description>
+  <BlowbackOperation.label>operasi blok-belakang</BlowbackOperation.label>
+  <BlowbackOperation.description>Buat senjata blok-belakang berdaya rendah seperti pistol otomatis dan pistol mesin.</BlowbackOperation.description>
+  <ColoredLights.label>lampu canggih</ColoredLights.label>
+  <ColoredLights.description>Bangun lampu luar ruangan yang kuat. Selain itu, sesuaikan warna lampu listrik dan kurangi konsumsi dayanya hingga setengah. Ini tidak memengaruhi lampu matahari.</ColoredLights.description>
+  <Firefoam.label>busa pemadam</Firefoam.label>
+  <Firefoam.description>Bangun pelempar busa pemadam, perangkat keselamatan kebakaran otomatis yang menyebarkan busa tahan api sebagai respons terhadap api yang mendekat.</Firefoam.description>
+  <FlakArmor.label>armor flak</FlakArmor.label>
+  <FlakArmor.description>Buat pakaian dengan armor logam yang dijahit untuk menahan peluru dan ledakan. Armor yang berat ini sedikit memperlambat gerakan.</FlakArmor.description>
+  <FoamTurret.label>turret busa</FoamTurret.label>
+  <FoamTurret.description>Produksi turret yang dapat diaktifkan untuk menyemprotkan busa pemadam api.</FoamTurret.description>
+  <GasOperation.label>operasi gas</GasOperation.label>
+  <GasOperation.description>Buat senjata berdaya tinggi seperti senapan rantai, LMG, dan SMG berat.</GasOperation.description>
+  <GeothermalPower.label>tenaga panas bumi</GeothermalPower.label>
+  <GeothermalPower.description>Bangun pembangkit listrik panas bumi di atas geiser uap, untuk listrik tanpa henti.</GeothermalPower.description>
+  <GunTurrets.label>turret senjata</GunTurrets.label>
+  <GunTurrets.description>Produksi turret senjata otomatis sederhana.</GunTurrets.description>
+  <Gunsmithing.label>pandai senjata</Gunsmithing.label>
+  <Gunsmithing.description>Buat senjata sederhana yang dioperasikan manual seperti revolver, senapan pompa, senapan bolt-action, dan peluncur pembakar.</Gunsmithing.description>
+  <Hydroponics.label>hidroponik</Hydroponics.label>
+  <Hydroponics.description>Bangun bak hidroponik untuk menanam tanaman dengan cepat di dalam ruangan, terlepas dari medan atau cuaca di luar.</Hydroponics.description>
+  <IEDs.label>IED</IEDs.label>
+  <IEDs.description>Bangun jebakan improvisasi dari segala jenis peluru mortir.</IEDs.description>
+  <Machining.label>permesinan</Machining.label>
+  <Machining.description>Bangun meja permesinan untuk membuat senjata, granat, armor flak, dan mencacah mekanoid mati untuk mendapatkan sumber daya.</Machining.description>
+  <Mortars.label>mortir</Mortars.label>
+  <Mortars.description>Bangun mortir yang dapat melontarkan peluru jarak jauh - bahkan melewati dinding.</Mortars.description>
+  <NutrientPaste.label>pasta nutrisi</NutrientPaste.label>
+  <NutrientPaste.description>Bangun dispenser pasta nutrisi yang secara efisien menghasilkan hidangan layak makan dari bahan baku bergizi mentah, tanpa memerlukan tenaga kerja sama sekali.</NutrientPaste.description>
+  <PackagedSurvivalMeal.label>hidangan bertahan hidup kemasan</PackagedSurvivalMeal.label>
+  <PackagedSurvivalMeal.description>Produksi hidangan bertahan hidup kemasan yang tidak pernah basi. Cocok untuk perjalanan.</PackagedSurvivalMeal.description>
+  <Prosthetics.label>prostetik</Prosthetics.label>
+  <Prosthetics.description>Bangun bagian tubuh prostetik yang murah untuk menggantikan anggota tubuh yang hilang. Memerlukan dokter terampil untuk memasangnya.</Prosthetics.description>
+  <SmokepopBelt.label>paket asap</SmokepopBelt.label>
+  <SmokepopBelt.description>Bangun paket asap yang memungkinkan pemakainya menyebarkan tabir asap defensif.</SmokepopBelt.description>
+  <SolarPanels.label>panel surya</SolarPanels.label>
+  <SolarPanels.description>Bangun panel surya untuk pembangkit listrik.</SolarPanels.description>
+  <SterileMaterials.label>bahan steril</SterileMaterials.label>
+  <SterileMaterials.description>Bangun ubin steril untuk membuat ruang bersih demi perawatan medis, penelitian, dan memasak yang lebih aman dan efektif.</SterileMaterials.description>
+  <TubeTelevision.label>televisi tabung</TubeTelevision.label>
+  <TubeTelevision.description>Produksi televisi tabung untuk tontonan rekreasi.</TubeTelevision.description>
+  <WatermillGenerator.label>generator kincir air</WatermillGenerator.label>
+  <WatermillGenerator.description>Bangun generator kincir air di sungai untuk menghasilkan pasokan listrik yang stabil.</WatermillGenerator.description>
+  <Brewing.label>pembuatan bir</Brewing.label>
+  <Brewing.description>Bangun tempat pembuatan bir dan tong fermentasi untuk mengubah hop menjadi bir yang lezat.</Brewing.description>
+  <CarpetMaking.label>pembuatan karpet</CarpetMaking.label>
+  <CarpetMaking.description>Tenun karpet indah dari kain.</CarpetMaking.description>
+  <Cocoa.label>kakao</Cocoa.label>
+  <Cocoa.description>Tabur pohon kakao untuk membuat cokelat lezat kamu sendiri. Makan cokelat memenuhi kebutuhan rekreasi dan juga barang dagangan yang berharga.</Cocoa.description>
+  <ComplexClothing.label>pakaian rumit</ComplexClothing.label>
+  <ComplexClothing.description>Jahit pakaian rumit seperti celana, duster, dan topi koboi.</ComplexClothing.description>
+  <ComplexFurniture.label>perabot rumit</ComplexFurniture.label>
+  <ComplexFurniture.description>Bangun perabot rumit seperti tempat tidur, meja samping, kursi makan, kursi lengan, lemari laci, lemari perkakas, meja biliar, dan meja poker, ventilasi, sarkofagus, dan banyak lagi.</ComplexFurniture.description>
+  <Devilstrand.label>devilstrand</Devilstrand.label>
+  <Devilstrand.description>Tanam devilstrand, jamur tumbuh lambat yang menghasilkan serat tanaman sangat tangguh dan tahan panas.</Devilstrand.description>
+  <DrugProduction.label>produksi obat</DrugProduction.label>
+  <DrugProduction.description>Bangun laboratorium obat untuk sintesis obat dasar. Penelitian lebih lanjut diperlukan untuk membuat obat tertentu.</DrugProduction.description>
+  <GoJuiceProduction.label>produksi go-juice</GoJuiceProduction.label>
+  <GoJuiceProduction.description>Produksi go-juice, obat sintetis peningkat performa tempur yang meningkatkan kemampuan menembak, jarak dekat, dan bergerak, serta menumpulkan rasa sakit.</GoJuiceProduction.description>
+  <Greatbow.label>busur besar</Greatbow.label>
+  <Greatbow.description>Buat busur besar untuk membunuh musuh dari jarak jauh.</Greatbow.description>
+  <LongBlades.label>bilah panjang</LongBlades.label>
+  <LongBlades.description>Buat pedang panjang dan tombak.</LongBlades.description>
+  <PassiveCooler.label>pendingin pasif</PassiveCooler.label>
+  <PassiveCooler.description>Buat pendingin pasif untuk mendinginkan ruangan dalam tanpa listrik.</PassiveCooler.description>
+  <Pemmican.label>pemikan</Pemmican.label>
+  <Pemmican.description>Buat pemmican, campuran awetan daging dan bahan tanaman yang tidak cepat rusak untuk waktu lama. Cocok untuk perjalanan.</Pemmican.description>
+  <PenoxycylineProduction.label>produksi penoxycyline</PenoxycylineProduction.label>
+  <PenoxycylineProduction.description>Produksi penoxycyline, obat pencegah penyakit yang memblokir wabah, malaria, dan lainnya sebelum dimulai.</PenoxycylineProduction.description>
+  <PlateArmor.label>armor lempeng</PlateArmor.label>
+  <PlateArmor.description>Tempa setelan armor lempeng dari logam atau kayu. Armor berat ini terasa memperlambat gerakan, tetapi melindungi dengan sangat efektif.</PlateArmor.description>
+  <PsychiteRefining.label>pemurnian psikite</PsychiteRefining.label>
+  <PsychiteRefining.description>Murnikan daun psikoid menjadi flake dan yayo, bentuk berbeda dari obat psikite yang memabukkan.</PsychiteRefining.description>
+  <RecurveBow.label>busur recurve</RecurveBow.label>
+  <RecurveBow.description>Bangun busur recurve, senjata jarak jauh yang efektif dan murah.</RecurveBow.description>
+  <Smithing.label>pandai besi</Smithing.label>
+  <Smithing.description>Bangun bengkel besi untuk membuat senjata logam seperti pisau, gladius, dan gada. Olah logam menjadi ubin lantai yang bersih dan indah.</Smithing.description>
+  <Stonecutting.label>pemotongan batu</Stonecutting.label>
+  <Stonecutting.description>Potong bongkahan batu menjadi blok batu untuk konstruksi. Bangun lantai ubin batu yang indah atau jalan beton yang buruk.</Stonecutting.description>
+  <TreeSowing.label>penaburan pohon</TreeSowing.label>
+  <TreeSowing.description>Tabur pohon alami bioma lokal di ladang kamu.</TreeSowing.description>
+  <WakeUpProduction.label>produksi wake-up</WakeUpProduction.label>
+  <WakeUpProduction.description>Sintesis wake-up, obat peningkat performa kerja yang menggantikan kebutuhan tidur.</WakeUpProduction.description>
+  <AdvancedFabrication.generalRules.rulesStrings>
+    <li>subject-&gt;fabrikasi komponen tingkat lanjut</li>
+    <li>subject_story-&gt;memperdagangkan komponen-komponen canggih kepada para rimworlder yang putus asa</li>
+    <li>subject_story-&gt;mempelajari rahasia pembuatan komponen canggih dan mati tanpa mengungkapkannya</li>
+    <li>subject_story-&gt;menolak keras biaya ekstrem untuk membuat komponen canggih dan memilih gaya hidup yang lebih sederhana</li>
+    <li>subject_gerund-&gt;membuat komponen canggih</li>
+  </AdvancedFabrication.generalRules.rulesStrings>
+  <AirConditioning.generalRules.rulesStrings>
+    <li>subject-&gt;AC</li>
+    <li>subject_story-&gt;mengunjungi kota terpanas di planet ini</li>
+    <li>subject_story-&gt;bekerja di lapisan es, di gudang antarbintang yang dijaga mendekati nol mutlak</li>
+    <li>subject_story-&gt;mempelajari semua tentang AC dan freezer, lalu kembali ke rumah</li>
+    <li>subject_gerund-&gt;membangun unit pendingin udara</li>
+  </AirConditioning.generalRules.rulesStrings>
+  <Autodoors.generalRules.rulesStrings>
+    <li>subject-&gt;pintu otomatis</li>
+    <li>subject-&gt;pintu otomatis</li>
+    <li>subject_story-&gt;direkrut oleh perusahaan keamanan robotika, membuka pintu untuk berkarir sebagai penguji otomasi</li>
+    <li>subject_story-&gt;membuat prototipe model pintu otomatis yang unik</li>
+    <li>subject_story-&gt;bekerja sangat keras untuk memastikan pintu mengeluarkan 'desisan' yang memuaskan saat dibuka atau ditutup</li>
+    <li>subject_gerund-&gt;membangun pintu otomatis</li>
+  </Autodoors.generalRules.rulesStrings>
+  <Batteries.generalRules.rulesStrings>
+    <li>subject-&gt;baterai</li>
+    <li>subject_story-&gt;menemukan bahwa danau asam di tepi pantai dunia kematian berfungsi sebagai baterai alami</li>
+    <li>subject_story-&gt;bertugas menjaga dukungan kehidupan jika koloni kehilangan kekuasaan</li>
+    <li>subject_story-&gt;bekerja di dunia sampah, memperbaiki mesin dan baterai</li>
+    <li>subject_gerund-&gt;baterai bangunan</li>
+  </Batteries.generalRules.rulesStrings>
+  <BiofuelRefining.generalRules.rulesStrings>
+    <li>subject-&gt;biofuel</li>
+    <li>subject_story-&gt;terjebak ketika kapal generasi kehilangan tenaga. [ANYPAWN_pronoun] menggunakan pengetahuan [ANYPAWN_possessive] tentang pemurnian untuk mengubah sisa-sisa manusia menjadi biofuel dan menghidupkan kembali mesin</li>
+    <li>subject_story-&gt;menggunakan biorefinery otomatis untuk memulai proses terraforming yang panjang di dunia es</li>
+    <li>subject_story-&gt;memulai penyulingan untuk membuat minuman keras tetapi, menyadari bahwa minuman tersebut tidak dapat diminum, dia malah menjualnya sebagai bahan bakar kimia</li>
+    <li>subject_gerund-&gt;pemurnian biofuel</li>
+  </BiofuelRefining.generalRules.rulesStrings>
+  <Bionics.generalRules.rulesStrings>
+    <li>subject-&gt;prostesis bionik</li>
+    <li>subject_story-&gt;bekerja terutama dengan tentara yang cacat, membuat elemen wajah bionik yang dibuat khusus sehingga mereka dapat kembali ke orang yang mereka cintai</li>
+    <li>subject_story-&gt;mempelajari video gerakan manusia yang diperlambat untuk membuat prostetik bionik dengan lebih baik</li>
+    <li>subject_story-&gt;secara sukarela memasang berbagai prototipe bionik, yang berakhir dengan mesin yang lebih besar daripada manusia</li>
+    <li>subject_gerund-&gt;membuat prostetik bionik</li>
+    <li>subject_gerund-&gt;memanfaatkan bagian tubuh bionik</li>
+  </Bionics.generalRules.rulesStrings>
+  <BlowbackOperation.generalRules.rulesStrings>
+    <li>subject-&gt;pistol</li>
+    <li>subject-&gt;senjata api blowback</li>
+    <li>subject_story-&gt;menggunakan senapan mesin dalam pertempuran parit yang menguasai planet ini</li>
+    <li>subject_story-&gt;menjual pistol otomatis bertenaga rendah kepada penegak hukum di orbital</li>
+    <li>subject_story-&gt;membuat senjata yang dioperasikan dengan blowback untuk wajib militer yang rabun jauh</li>
+    <li>subject_gerund-&gt;membuat senjata api blowback</li>
+  </BlowbackOperation.generalRules.rulesStrings>
+  <Brewing.generalRules.rulesStrings>
+    <li>subject-&gt;pembuatan bir</li>
+    <li>subject_story-&gt;menyeduh minuman keras unik yang menjadi terkenal di seluruh sistem</li>
+    <li>subject_story-&gt;pensiun untuk menjalankan rumah publik di dunia binatang</li>
+    <li>subject_story-&gt;mengkhususkan diri dalam teknik fermentasi yang dikontrol iklim</li>
+    <li>subject_gerund-&gt;membangun pabrik bir</li>
+    <li>subject_gerund-&gt;menyeduh bir</li>
+  </Brewing.generalRules.rulesStrings>
+  <CarpetMaking.generalRules.rulesStrings>
+    <li>subject-&gt;pembuatan karpet</li>
+    <li>subject_story-&gt;belajar menenun karpet dari rambut, untuk Kaisar yang jauh</li>
+    <li>subject_story-&gt;meninggalkan koleksi karpet dan permadani yang tak tertandingi</li>
+    <li>subject_story-&gt;menetap di bulan abad pertengahan, tempat kerajinan tenun karpet sangat dihargai</li>
+    <li>subject_gerund-&gt;menenun karpet</li>
+  </CarpetMaking.generalRules.rulesStrings>
+  <ChargedShot.generalRules.rulesStrings>
+    <li>subject-&gt;amunisi pulsa</li>
+    <li>subject_story-&gt;mempelajari monorel dunia gemerlap dan memodifikasi teknologi senjata</li>
+    <li>subject_story-&gt;membunuh perayap mekanis dengan memasangkannya dengan tombak muatan</li>
+    <li>subject_story-&gt;belajar cara mengisi amunisi senapan dengan muatan yang ditahan, sehingga sangat meningkatkan tingkat kematiannya</li>
+    <li>subject_gerund-&gt;membuat amunisi pulsa</li>
+    <li>subject_gerund-&gt;memanfaatkan amunisi pulsa</li>
+  </ChargedShot.generalRules.rulesStrings>
+  <Cocoa.generalRules.rulesStrings>
+    <li>subject-&gt;kakao</li>
+    <li>subject-&gt;cokelat</li>
+    <li>subject_story-&gt;menjadi terobsesi dengan coklat dan harus ditahan</li>
+    <li>subject_story-&gt;mempelajari proses fermentasi kakao untuk tesis</li>
+    <li>subject_story-&gt;mendirikan toko coklat terbaik di sektor ini</li>
+    <li>subject_gerund-&gt;memproduksi coklat</li>
+    <li>subject_gerund-&gt;budidaya kakao</li>
+  </Cocoa.generalRules.rulesStrings>
+  <ColoredLights.generalRules.rulesStrings>
+    <li>subject-&gt;pencahayaan tingkat lanjut</li>
+    <li>subject_story-&gt;memasang lampu sorot di sekeliling perimeter keamanan dunia penjara</li>
+    <li>subject_story-&gt;memastikan sisi gelap planet ini mendapat penerangan yang baik</li>
+    <li>subject_story-&gt;pindah ke konser lari untuk pengacau antarbintang, yang mengkhususkan diri dalam mengendalikan rig penerangan besar di kapal</li>
+    <li>subject_gerund-&gt;membangun lampu canggih</li>
+  </ColoredLights.generalRules.rulesStrings>
+  <ComplexClothing.generalRules.rulesStrings>
+    <li>subject-&gt;penjahitan yang rumit</li>
+    <li>subject_story-&gt;pakaian tahan pakai yang dirancang khusus untuk penduduk kota dunia perkotaan</li>
+    <li>subject_story-&gt;akan bersantai dengan menjahit dan bercerita kepada anak-anak desa</li>
+    <li>subject_story-&gt;belajar membuat pakaian untuk dikenakan di pertunjukan akbar rombongan [ANYPAWN_possessive]</li>
+    <li>subject_gerund-&gt;menjahit pakaian yang rumit</li>
+  </ComplexClothing.generalRules.rulesStrings>
+  <ComplexFurniture.generalRules.rulesStrings>
+    <li>subject-&gt;pekerjaan tukang kayu</li>
+    <li>subject_story-&gt;belajar mengukir kayu di bawah bimbingan seorang tukang kayu ulung</li>
+    <li>subject_story-&gt;membangun kota kabin kayu sendirian</li>
+    <li>subject_story-&gt;mendirikan pabrik, menjual furnitur berkualitas tinggi kepada pedagang yang lewat</li>
+    <li>subject_gerund-&gt;membangun furnitur yang rumit</li>
+  </ComplexFurniture.generalRules.rulesStrings>
+  <Cryptosleep.generalRules.rulesStrings>
+    <li>subject-&gt;tidur kripto</li>
+    <li>subject_story-&gt;dimaksudkan untuk menguji prototipe peti mati cryptosleep dan dibangunkan satu generasi kemudian, sendirian</li>
+    <li>subject_story-&gt;menghukum penjahat terburuk dalam sistem dengan cryptosleep yang tidak terbatas, bukan hukuman mati</li>
+    <li>subject_story-&gt;menggunakan kapsul cryptosleep untuk menahan pasien yang sakit parah, sehingga mereka dapat melihat anak-anak mereka setelah mereka dewasa</li>
+    <li>subject_gerund-&gt;membangun peti mati cryptosleep</li>
+    <li>subject_gerund-&gt;menginduksi cryptosleep</li>
+  </Cryptosleep.generalRules.rulesStrings>
+  <DeepDrilling.generalRules.rulesStrings>
+    <li>subject-&gt;penambangan dalam</li>
+    <li>subject_story-&gt;pindah dengan perusahaan yang dipimpin oleh tikus tanah, mempelajari penggalian terdalamnya</li>
+    <li>subject_story-&gt;mengebor hingga ke akar lapisan es untuk menemukan bioma pramanusia yang telah punah di dunia</li>
+    <li>subject_story-&gt;menjadi kaya dari sumber daya yang digali dari inti dunia</li>
+    <li>subject_gerund-&gt;menambang secara mendalam</li>
+  </DeepDrilling.generalRules.rulesStrings>
+  <Devilstrand.generalRules.rulesStrings>
+    <li>subject-&gt;budidaya untaian setan</li>
+    <li>subject_story-&gt;menggunakan Devilstrand sebagai sekat api alami</li>
+    <li>subject_story-&gt;menetapkan teknik untuk mengolah Devilstrand dengan mudah</li>
+    <li>subject_story-&gt;menjadi terobsesi dengan jamur dan menyatakan dirinya sebagai Putri kerajaan [ANYPAWN_possessive]</li>
+    <li>subject_gerund-&gt;membudidayakan untaian setan</li>
+  </Devilstrand.generalRules.rulesStrings>
+  <DrugProduction.generalRules.rulesStrings>
+    <li>subject-&gt;produksi obat</li>
+    <li>subject-&gt;sintesis obat</li>
+    <li>subject_story-&gt;bekerja di laboratorium asteroid di tepi ruang berpenduduk</li>
+    <li>subject_story-&gt;belajar cara membuat obat-obatan dari bahan kimia daur ulang, yang menyebabkan dia menghabiskan waktu bertahun-tahun di penjara</li>
+    <li>subject_story-&gt;bekerja sebagai ahli kimia, tetapi malah menjadi pedagang obat-obatan terlarang</li>
+    <li>subject_gerund-&gt;membangun laboratorium obat</li>
+    <li>subject_gerund-&gt;memproduksi obat-obatan</li>
+  </DrugProduction.generalRules.rulesStrings>
+  <Electricity.generalRules.rulesStrings>
+    <li>subject-&gt;listrik</li>
+    <li>subject_story-&gt;tersambar petir dan bertekad untuk memanfaatkannya</li>
+    <li>subject_story-&gt;menciptakan generator dan bola lampu pertama di dunia abad pertengahan</li>
+    <li>subject_story-&gt;dieksekusi di dunia feodal karena penghujatan menciptakan cahaya</li>
+    <li>subject_gerund-&gt;memanfaatkan listrik</li>
+  </Electricity.generalRules.rulesStrings>
+  <Fabrication.generalRules.rulesStrings>
+    <li>subject-&gt;bangku fabrikasi berteknologi tinggi</li>
+    <li>subject_story-&gt;menghabiskan waktu bertahun-tahun untuk membuat komponen yang canggih, membuat bangku fabrikasi untuk membuat komponen yang lebih canggih</li>
+    <li>subject_story-&gt;memperdagangkan segalanya untuk membangun bangku fabrikasi tunggal</li>
+    <li>subject_story-&gt;membangun keajaiban teknologi yang dipuja oleh penduduk desa liar sebagai keajaiban</li>
+    <li>subject_gerund-&gt;membangun proyek-proyek berteknologi tinggi</li>
+    <li>subject_gerund-&gt;membangun stasiun fabrikasi berteknologi tinggi</li>
+  </Fabrication.generalRules.rulesStrings>
+  <Firefoam.generalRules.rulesStrings>
+    <li>subject-&gt;popper firefoam</li>
+    <li>subject-&gt;perangkat keselamatan kebakaran</li>
+    <li>subject_story-&gt;memimpin sebuah badan yang menyebarkan keselamatan kebakaran kepada seluruh penduduk</li>
+    <li>subject_story-&gt;menjadi petugas pemadam kebakaran</li>
+    <li>subject_story-&gt;diselamatkan oleh popper ketika api minyak tidak terkendali</li>
+    <li>subject_gerund-&gt;membuat popper firefoam</li>
+    <li>subject_gerund-&gt;memadamkan api dengan popper</li>
+  </Firefoam.generalRules.rulesStrings>
+  <FlakArmor.generalRules.rulesStrings>
+    <li>subject-&gt;baju besi antipeluru</li>
+    <li>subject_story-&gt;memasok baju besi antipeluru kepada milisi yang menguasai kota</li>
+    <li>subject_story-&gt;belajar menjahit pelat logam menjadi pakaian, untuk melindungi sanak saudara dari geng keliling</li>
+    <li>subject_story-&gt;selamat dari peluru senapan berkat pelat logam yang dijahit ke saku dada</li>
+    <li>subject_gerund-&gt;membuat baju besi antipeluru</li>
+  </FlakArmor.generalRules.rulesStrings>
+  <FlatscreenTelevision.generalRules.rulesStrings>
+    <li>subject-&gt;televisi layar datar</li>
+    <li>subject_story-&gt;bereksperimen dengan melepas tabung dari televisi</li>
+    <li>subject_story-&gt;gelisah untuk siaran [tv_content] beresolusi tinggi di seluruh galaksi</li>
+    <li>tv_content-&gt;sinetron</li>
+    <li>tv_content-&gt;program berita</li>
+    <li>tv_content-&gt;propaganda revolusioner</li>
+    <li>tv_content-&gt;mode dunia gemerlap</li>
+    <li>tv_content-&gt;docartoons</li>
+    <li>subject_story-&gt;menjadi eksekutif televisi, yang bertanggung jawab atas [tv_content]</li>
+    <li>subject_gerund-&gt;memproduksi televisi layar datar</li>
+  </FlatscreenTelevision.generalRules.rulesStrings>
+  <FoamTurret.generalRules.rulesStrings>
+    <li>subject-&gt;menara busa</li>
+    <li>subject-&gt;menara pemadam kebakaran</li>
+    <li>subject_story-&gt;menara senjata didesain ulang untuk memadamkan api, bukan menciptakannya</li>
+    <li>subject_story-&gt;memasukkan sensor panas dan ejektor busa ke dalam sasis menara standar</li>
+    <li>subject_story-&gt;dipuji setelah memasang menara busa murah di tempat umum dan menyelamatkan banyak nyawa</li>
+    <li>subject_gerund-&gt;membangun menara pemadam kebakaran</li>
+    <li>subject_gerund-&gt;memadamkan api dengan menara</li>
+  </FoamTurret.generalRules.rulesStrings>
+  <GasOperation.generalRules.rulesStrings>
+    <li>subject-&gt;persenjataan berat</li>
+    <li>subject-&gt;senjata api berkekuatan tinggi</li>
+    <li>subject_story-&gt;melengkapi pasukan senjata khusus pengawal tiran dengan senapan mesin ringan</li>
+    <li>subject_story-&gt;memasok beberapa tentara planet dengan senjata api berat</li>
+    <li>subject_story-&gt;merancang senjata berkekuatan tinggi jenis baru, yang masih dikenal sampai sekarang</li>
+    <li>subject_gerund-&gt;membuat senjata api berat</li>
+  </GasOperation.generalRules.rulesStrings>
+  <GeothermalPower.generalRules.rulesStrings>
+    <li>subject-&gt;tenaga panas bumi</li>
+    <li>subject_story-&gt;mempelajari tenaga uap dan mendirikan pembangkit listrik tenaga panas bumi di seluruh wilayah</li>
+    <li>subject_story-&gt;memanfaatkan kekuatan gunung berapi yang tidak aktif untuk memberi daya pada jaringan lokal</li>
+    <li>subject_story-&gt;berdebat dengan penduduk setempat yang ingin melestarikan pemandangan geyser, bukan menggunakannya untuk kekuasaan</li>
+    <li>subject_gerund-&gt;memanfaatkan energi panas bumi</li>
+    <li>subject_gerund-&gt;membangun pembangkit listrik tenaga panas bumi</li>
+  </GeothermalPower.generalRules.rulesStrings>
+  <GoJuiceProduction.generalRules.rulesStrings>
+    <li>subject-&gt;produksi go-jus</li>
+    <li>subject_story-&gt;dikeluarkan karena meminum go-jus selama pertandingan olahraga tim</li>
+    <li>subject_story-&gt;menemukan go-juice secara besar-besaran meningkatkan produktivitas di pertambangan dan tempat penebangan kayu</li>
+    <li>subject_story-&gt;tidak pernah menjalankan misi tanpa go-juice atau raksasa di saku</li>
+    <li>subject_gerund-&gt;mensintesis go-jus</li>
+  </GoJuiceProduction.generalRules.rulesStrings>
+  <Greatbow.generalRules.rulesStrings>
+    <li>subject-&gt;busur besar</li>
+    <li>subject_story-&gt;menembakkan anak panah menembus helm besi raja feodal</li>
+    <li>subject_story-&gt;memburu muffalo untuk diambil bulunya di dunia liar</li>
+    <li>subject_story-&gt;tinggal sendirian di hutan hijau, hujan anak panah menyapa siapa pun yang mendekat dalam jarak satu mil dari tepinya</li>
+    <li>subject_gerund-&gt;membuat busur besar</li>
+  </Greatbow.generalRules.rulesStrings>
+  <GroundPenetratingScanner.generalRules.rulesStrings>
+    <li>subject-&gt;geofisika</li>
+    <li>subject-&gt;pemindai yang menembus tanah</li>
+    <li>subject_story-&gt;menemukan tulang belulang raksasa purba, jauh di bawah permukaan planet</li>
+    <li>subject_story-&gt;menemukan lapisan emas yang kaya saat memindai timah dan menjadi sangat kaya</li>
+    <li>subject_story-&gt;memindai tanah untuk mencari ladang ranjau kuno, untuk melindungi masyarakat</li>
+    <li>subject_gerund-&gt;membangun pemindai geofisika</li>
+  </GroundPenetratingScanner.generalRules.rulesStrings>
+  <GunTurrets.generalRules.rulesStrings>
+    <li>subject-&gt;menara senjata</li>
+    <li>subject_story-&gt;mengerjakan rutinitas AI, untuk mengaktifkan menara senjata untuk mengidentifikasi teman dan musuh</li>
+    <li>subject_story-&gt;merancang sarung menara senjata modular, yang mampu menampung semua jenis senjata</li>
+    <li>subject_story-&gt;menonaktifkan menara musuh dari jarak jauh, sebelum memimpin penyerangan</li>
+    <li>subject_gerund-&gt;membangun menara senjata otomatis</li>
+  </GunTurrets.generalRules.rulesStrings>
+  <Gunsmithing.generalRules.rulesStrings>
+    <li>subject-&gt;senjata api sederhana</li>
+    <li>subject_story-&gt;membuat pistol 12 tembakan yang unik dan memenangkan baku tembak demi tembak-menembak</li>
+    <li>subject_story-&gt;mengkhususkan diri dalam pembuatan senjata sederhana, menyediakan senapan dan senapan untuk pemburu</li>
+    <li>subject_story-&gt;diatur sebagai pembuat senjata, mencapai ketenaran di seluruh sektor</li>
+    <li>subject_gerund-&gt;pandai besi</li>
+    <li>subject_gerund-&gt;membuat senjata api</li>
+  </Gunsmithing.generalRules.rulesStrings>
+  <HeavyTurrets.generalRules.rulesStrings>
+    <li>subject-&gt;menara meriam otomatis</li>
+    <li>subject_story-&gt;menahan serangan kultus sendirian, bersembunyi di balik dinding menara</li>
+    <li>subject_story-&gt;disewa untuk membangun garis pertahanan karung pasir dan menara bagi penduduk setempat</li>
+    <li>subject_story-&gt;membangun menara demi menara, tidak pernah bertanya siapa yang membelinya</li>
+    <li>subject_gerund-&gt;membuat menara autocannon yang berat</li>
+  </HeavyTurrets.generalRules.rulesStrings>
+  <HospitalBed.generalRules.rulesStrings>
+    <li>subject-&gt;rawat inap</li>
+    <li>subject_story-&gt;mengawasi revolusi dalam standar perawatan medis</li>
+    <li>subject_story-&gt;membangun rumah sakit umum pertama dalam sistem tersebut</li>
+    <li>subject_story-&gt;berfokus pada keuntungan, menjual peralatan medis unggulan [ANYPAWN_pronoun] kepada orang kaya</li>
+    <li>subject_gerund-&gt;membangun tempat tidur rumah sakit</li>
+  </HospitalBed.generalRules.rulesStrings>
+  <Hydroponics.generalRules.rulesStrings>
+    <li>subject-&gt;hidroponik</li>
+    <li>subject_story-&gt;bergabung dengan kru kapal generasi sebagai spesialis tanaman mereka</li>
+    <li>subject_story-&gt;mendirikan fasilitas hidroponik untuk memberi makan mereka yang kelaparan</li>
+    <li>subject_story-&gt;berkeliling, mengajarkan pertumbuhan tanaman buatan kepada kolonis baru</li>
+    <li>subject_gerund-&gt;membangun hidroponik</li>
+    <li>subject_gerund-&gt;menanam tanaman di dalam ruangan</li>
+  </Hydroponics.generalRules.rulesStrings>
+  <IEDs.generalRules.rulesStrings>
+    <li>subject-&gt;perangkap bahan peledak improvisasi</li>
+    <li>subject_story-&gt;melucuti peluru sisa perang, mengirimnya ke garis depan baru sebagai ranjau</li>
+    <li>subject_story-&gt;mendapat serangan mortir, hanya bertahan hidup dengan membuat jebakan dari banyak peluru tak berguna milik musuh</li>
+    <li>subject_story-&gt;mengadvokasi hak-hak permukiman kecil, tempat amunisi yang tidak meledak selalu menimbulkan bahaya</li>
+    <li>subject_gerund-&gt;membuat perangkap bahan peledak improvisasi</li>
+  </IEDs.generalRules.rulesStrings>
+  <LongBlades.generalRules.rulesStrings>
+    <li>subject-&gt;persenjataan abad pertengahan</li>
+    <li>subject_story-&gt;berkuda bersama Kavaleri Cahaya Kelima Betaduke saat mereka menaklukkan sektor ini</li>
+    <li>subject_story-&gt;diperbudak sebagai pembuat senjata di bawah arena di planet zaman besi</li>
+    <li>subject_story-&gt;melatih hoplite di dunia perang untuk menggunakan jangkauan senjata mereka</li>
+    <li>subject_gerund-&gt;menempa senjata abad pertengahan</li>
+  </LongBlades.generalRules.rulesStrings>
+  <LongRangeMineralScanner.generalRules.rulesStrings>
+    <li>subject-&gt;deteksi mineral jarak jauh</li>
+    <li>subject_story-&gt;membangun begitu banyak pemindai sehingga seluruh geologi planet ini terungkap</li>
+    <li>subject_story-&gt;menemukan dengan pemindai apa yang ditambang oleh permukiman lain dan menghasilkan keuntungan besar melalui perdagangan</li>
+    <li>subject_story-&gt;menambang seluruh batu giok di planet ini untuk patung keagamaan</li>
+    <li>subject_gerund-&gt;membangun pemindai mineral jarak jauh</li>
+  </LongRangeMineralScanner.generalRules.rulesStrings>
+  <Machining.generalRules.rulesStrings>
+    <li>subject-&gt;permesinan</li>
+    <li>subject_story-&gt;mengumpulkan sisa-sisa mechanoid yang mati dan mencabik-cabiknya untuk mendapatkan sumber daya</li>
+    <li>subject_story-&gt;diam-diam membangun gudang senjata buatan sendiri di ruang bawah tanah sebuah rumah di pinggiran kota</li>
+    <li>subject_story-&gt;membuat meja permesinan untuk banyak pembuat senjata, meskipun mereka seorang pasifis</li>
+    <li>subject_gerund-&gt;peralatan permesinan bangunan</li>
+    <li>subject_gerund-&gt;permesinan</li>
+  </Machining.generalRules.rulesStrings>
+  <MedicineProduction.generalRules.rulesStrings>
+    <li>subject-&gt;sintesis medis</li>
+    <li>subject-&gt;produksi obat</li>
+    <li>subject_story-&gt;meneliti pengobatan dunia perkotaan, yang bertujuan untuk mendistribusikan pengetahuan secara lebih luas</li>
+    <li>subject_story-&gt;bingung dengan asal usul neutroamine dan bertekad untuk mencari tahu lebih lanjut</li>
+    <li>subject_story-&gt;menyita sumber daya pengedar narkoba dan sebagai gantinya memproduksi obat-obatan yang bermanfaat</li>
+    <li>subject_gerund-&gt;memproduksi obat-obatan berteknologi industri</li>
+  </MedicineProduction.generalRules.rulesStrings>
+  <MicroelectronicsBasics.generalRules.rulesStrings>
+    <li>subject-&gt;mikroelektronika</li>
+    <li>subject_story-&gt;beralih ke pengembangan mikroelektronika</li>
+    <li>subject_story-&gt;membangun varian pertama dari banyak varian penelitian</li>
+    <li>subject_story-&gt;berpindah dari kota ke kota, memuji manfaat penelitian murni</li>
+    <li>subject_gerund-&gt;membuat mikroelektronika</li>
+  </MicroelectronicsBasics.generalRules.rulesStrings>
+  <MoisturePump.generalRules.rulesStrings>
+    <li>subject-&gt;pompa kelembaban</li>
+    <li>subject_story-&gt;mempelajari pompa kelembaban kincir angin kuno di Bumi</li>
+    <li>subject_story-&gt;mengeringkan rawa-rawa besar yang menjadi tempat berkembang biaknya penyakit</li>
+    <li>subject_story-&gt;mencoba mengeringkan lautan, dengan bodohnya</li>
+    <li>subject_gerund-&gt;membangun pompa kelembaban</li>
+  </MoisturePump.generalRules.rulesStrings>
+  <Mortars.generalRules.rulesStrings>
+    <li>subject-&gt;artileri</li>
+    <li>subject-&gt;mortir</li>
+    <li>subject_story-&gt;berperan penting dalam pengepungan rumah kaca yang menggulingkan dewan kota</li>
+    <li>subject_story-&gt;mengembangkan tabung mortir ringan yang dapat dilipat untuk polisi setempat</li>
+    <li>subject_story-&gt;menghancurkan banyak bangunan terlantar dari kejauhan, dengan bahan peledak</li>
+    <li>subject_gerund-&gt;membuat mortir</li>
+    <li>subject_gerund-&gt;membangun artileri sederhana</li>
+  </Mortars.generalRules.rulesStrings>
+  <MultiAnalyzer.generalRules.rulesStrings>
+    <li>subject-&gt;multi-analisis</li>
+    <li>subject_story-&gt;mengotomatiskan laboratorium penelitian</li>
+    <li>subject_story-&gt;membuka rahasia trans-spektrum alam semesta</li>
+    <li>subject_story-&gt;membantu mengidentifikasi isotop stabil baru</li>
+    <li>subject_gerund-&gt;membangun multi-analisis</li>
+  </MultiAnalyzer.generalRules.rulesStrings>
+  <MultibarrelWeapons.generalRules.rulesStrings>
+    <li>subject-&gt;minigun</li>
+    <li>subject_story-&gt;membuat minigun portabel yang unik, yang merupakan satu-satunya benda yang ditemukan setelah hilangnya pasukan</li>
+    <li>subject_story-&gt;merancang gerbong besar untuk memastikan amunisi minigun tidak habis</li>
+    <li>subject_story-&gt;membuat senjata secara eksplisit untuk membunuh setiap orang di sebuah ruangan</li>
+    <li>subject_gerund-&gt;membuat senjata multibarel</li>
+  </MultibarrelWeapons.generalRules.rulesStrings>
+  <NutrientPaste.generalRules.rulesStrings>
+    <li>subject-&gt;pasta nutrisi</li>
+    <li>subject_story-&gt;bekerja di kantin pabrik dan merancang pasta nutrisi sebagai cara untuk menghindari semua pekerjaan</li>
+    <li>subject_story-&gt;kehilangan rasa [ANYPAWN_possessive] karena penyakit, maka dibuatlah pasta nutrisi yang murah dan tidak berasa</li>
+    <li>subject_story-&gt;menganjurkan daur ulang semua bahan organik menjadi pasta nutrisi, bahkan mayat</li>
+    <li>subject_gerund-&gt;membangun dispenser pasta nutrisi</li>
+  </NutrientPaste.generalRules.rulesStrings>
+  <PackagedSurvivalMeal.generalRules.rulesStrings>
+    <li>subject-&gt;makanan bertahan hidup yang dikemas</li>
+    <li>subject-&gt;makanan yang tidak mudah rusak</li>
+    <li>subject_story-&gt;Saya tahu, ketika bencana terjadi, persediaan makanan dalam kemasan cukup untuk bertahan hidup sampai tim penyelamat tiba</li>
+    <li>subject_story-&gt;mendirikan dapur sosial, yang menyumbangkan makanan untuk bertahan hidup ke semua kapal yang berangkat</li>
+    <li>subject_story-&gt;menemukan makanan untuk bertahan hidup di pegunungan yang berusia ratusan tahun</li>
+    <li>subject_gerund-&gt;menyiapkan makanan untuk bertahan hidup</li>
+  </PackagedSurvivalMeal.generalRules.rulesStrings>
+  <PassiveCooler.generalRules.rulesStrings>
+    <li>subject-&gt;penguapan</li>
+    <li>subject-&gt;pendingin pasif</li>
+    <li>subject_story-&gt;pindah ke dunia tropis yang terik dan mengembangkan teknik unik untuk tetap sejuk</li>
+    <li>subject_story-&gt;meneliti teknik primitif untuk mendinginkan area dalam kenyamanan perpustakaan dunia inti</li>
+    <li>subject_story-&gt;memperhatikan, di tepi sebuah planet samudera, tempat semburan air laut menetap lebih dingin</li>
+    <li>subject_gerund-&gt;membangun pendingin pasif</li>
+  </PassiveCooler.generalRules.rulesStrings>
+  <Pemmican.generalRules.rulesStrings>
+    <li>subject-&gt;produksi pemmican</li>
+    <li>subject_story-&gt;menguasai produksi pemmican selama ziarah panjang ke puncak menara planet ini</li>
+    <li>subject_story-&gt;selamat hanya di pemmican ketika sebuah kapal penumpang jatuh di dunia kaca</li>
+    <li>subject_story-&gt;mengajarkan produksi pemmican kepada suku-suku liar</li>
+    <li>subject_gerund-&gt;membuat pemmican</li>
+  </Pemmican.generalRules.rulesStrings>
+  <PenoxycylineProduction.generalRules.rulesStrings>
+    <li>subject-&gt;produksi penoksisilin</li>
+    <li>subject_story-&gt;memberi kuliah kepada United Planets tentang pengobatan pencegahan</li>
+    <li>subject_story-&gt;diusir dari Dawn Falls sebagai dukun, karena menjual obat yang "tidak menghasilkan apa-apa"</li>
+    <li>subject_story-&gt;mencegah wabah malaria menyebar melalui dosis penoxycyline yang hati-hati</li>
+    <li>subject_gerund-&gt;mensintesis penoksisilin</li>
+  </PenoxycylineProduction.generalRules.rulesStrings>
+  <PlateArmor.generalRules.rulesStrings>
+    <li>subject-&gt;pelat baja</li>
+    <li>subject_story-&gt;membuat baju besi dari besi tua, ketika pihak berwenang mengepung gubuk keluarga [ANYPAWN_possessive]</li>
+    <li>subject_story-&gt;dikenal sebagai Green Smith, ketika lumut tumbuh di baju besi kayu</li>
+    <li>subject_story-&gt;memulai kolektif pekerja lapis baja pertama di dunia perkotaan</li>
+    <li>subject_gerund-&gt;menempa pelat baja</li>
+  </PlateArmor.generalRules.rulesStrings>
+  <PoweredArmor.generalRules.rulesStrings>
+    <li>subject-&gt;baju besi laut</li>
+    <li>subject_story-&gt;digunakan oleh pasukan kejutan untuk mempertahankan baju besi mereka</li>
+    <li>subject_story-&gt;menguji armor itu dengan berjalan, tanpa senjata, melewati desa liar yang bermusuhan tanpa menerima goresan sedikit pun</li>
+    <li>subject_story-&gt;menginginkan baju besi itu sebagai perlindungan terhadap cuaca buruk di planet ini, tetapi baju besi itu juga berfungsi dengan baik melawan bajak laut</li>
+    <li>subject_gerund-&gt;membangun baju besi pasukan kejut</li>
+    <li>subject_gerund-&gt;membangun baju besi laut</li>
+    <li>subject_gerund-&gt;membangun baju besi canggih untuk penggunaan umum</li>
+  </PoweredArmor.generalRules.rulesStrings>
+  <PrecisionRifling.generalRules.rulesStrings>
+    <li>subject-&gt;pasukan penembak</li>
+    <li>subject_story-&gt;meningkatkan toleransi proses pengecoran, memungkinkan produksi senapan berkualitas</li>
+    <li>subject_story-&gt;diburu oleh neanderthal tetapi membuat senapan sniper untuk membunuh pemimpin mereka dengan aman</li>
+    <li>subject_story-&gt;menjadi terkenal sebentar karena menembakkan buah ambrosia dari tangan tuannya</li>
+    <li>subject_gerund-&gt;membuat senapan</li>
+  </PrecisionRifling.generalRules.rulesStrings>
+  <Prosthetics.generalRules.rulesStrings>
+    <li>subject-&gt;prostesis</li>
+    <li>subject_story-&gt;anggota tubuhnya diganti dengan prostetik, untuk menunjukkan betapa mudahnya itu</li>
+    <li>subject_story-&gt;membuka klinik prostetik</li>
+    <li>subject_story-&gt;mulai membuat anggota badan palsu yang dipesan khusus untuk banyak veteran perang di daerah tersebut</li>
+    <li>subject_gerund-&gt;membuat prostetik</li>
+  </Prosthetics.generalRules.rulesStrings>
+  <PsychiteRefining.generalRules.rulesStrings>
+    <li>subject-&gt;produksi psikis</li>
+    <li>subject_story-&gt;menggunakan pekerjaan universitas [ANYPAWN_possessive] sebagai kedok untuk pengedar narkoba [ANYPAWN_possessive]</li>
+    <li>subject_story-&gt;memulai sebuah komune tempat serpihan dosis rendah dicampur ke dalam makanan</li>
+    <li>subject_story-&gt;berkampanye untuk legalisasi yayo di dunia perkotaan terdekat</li>
+    <li>subject_gerund-&gt;memurnikan jiwa</li>
+  </PsychiteRefining.generalRules.rulesStrings>
+  <PsychoidBrewing.generalRules.rulesStrings>
+    <li>subject-&gt;psikoid</li>
+    <li>subject_story-&gt;bergabung dengan komune psikoid berumur pendek di dunia kultus</li>
+    <li>subject_story-&gt;bereksperimen dengan psikoid untuk membantu tentara yang trauma</li>
+    <li>subject_story-&gt;psikoid yang dilegalkan untuk produksi massal di beberapa dunia inti, ketika [ANYPAWN_pronoun] memiliki kekuatan untuk melakukannya</li>
+    <li>subject_gerund-&gt;pembuatan bir psikoid</li>
+  </PsychoidBrewing.generalRules.rulesStrings>
+  <ReconArmor.generalRules.rulesStrings>
+    <li>subject-&gt;baju besi pengintaian</li>
+    <li>subject_story-&gt;memimpin pengintai pemberontak melawan pasukan Kekaisaran, sampai ditangkap</li>
+    <li>subject_story-&gt;membuat armor bertenaga ringan dan cukup tangguh bagi pengguna palu untuk mendekati musuh</li>
+    <li>subject_story-&gt;armor pengintaian dimaksudkan lebih untuk pemburu daripada tentara. Bagaimanapun, itu terjual dengan baik</li>
+    <li>subject_gerund-&gt;membuat baju besi pengintaian</li>
+    <li>subject_gerund-&gt;mengurangi berat baju besi</li>
+  </ReconArmor.generalRules.rulesStrings>
+  <RecurveBow.generalRules.rulesStrings>
+    <li>subject-&gt;bowyery</li>
+    <li>subject-&gt;pembuatan busur</li>
+    <li>subject_story-&gt;melacak seekor boomalope gila selama empat hari sebelum membunuhnya dengan satu anak panah</li>
+    <li>subject_story-&gt;menetap di dekat hutan yew untuk mendapatkan bahan yang sempurna untuk busur</li>
+    <li>subject_story-&gt;membesarkan anak-anak koloni sebagai pemburu-pengumpul, dan masing-masing adalah pemanah ulung</li>
+    <li>subject_gerund-&gt;membuat busur</li>
+  </RecurveBow.generalRules.rulesStrings>
+  <RocketswarmLauncher.generalRules.rulesStrings>
+    <li>subject-&gt;menara roket</li>
+    <li>subject_story-&gt;bersaksi tentang penggunaan peluncur roket terhadap sasaran sipil</li>
+    <li>subject_story-&gt;membangun pertahanan terakhir, termasuk perangkap dan peluncur, jika permukiman terancam</li>
+    <li>subject_story-&gt;dimulai dengan membuat roket primitif untuk mencapai luar angkasa, namun tingkat kegagalan yang tinggi menyebabkan roket tersebut digunakan kembali sebagai senjata</li>
+    <li>subject_gerund-&gt;membangun menara roket</li>
+  </RocketswarmLauncher.generalRules.rulesStrings>
+  <ShieldBelt.generalRules.rulesStrings>
+    <li>subject-&gt;perisai pribadi</li>
+    <li>subject_story-&gt;selamat dari upaya pembunuhan, berkat perisai prototipe</li>
+    <li>subject_story-&gt;bergegas ke biliar, menggunakan penolak momentum yang tersembunyi</li>
+    <li>subject_story-&gt;membunuh musuh dengan menggerakkan pedangnya cukup perlahan untuk melewati perisai mereka</li>
+    <li>subject_gerund-&gt;membuat perisai pribadi</li>
+  </ShieldBelt.generalRules.rulesStrings>
+  <ShipBasics.generalRules.rulesStrings>
+    <li>subject-&gt;rekayasa struktur kapal luar angkasa</li>
+    <li>subject_story-&gt;merekrut insinyur kapal luar angkasa untuk armada dunia gemerlap</li>
+    <li>subject_story-&gt;adalah seorang desainer struktur di distrik skyripper urbworld</li>
+    <li>subject_story-&gt;memanen bangkai kapal di sabuk puing-puing dunia mati</li>
+    <li>subject_gerund-&gt;membangun struktur kapal luar angkasa</li>
+  </ShipBasics.generalRules.rulesStrings>
+  <ShipComputerCore.generalRules.rulesStrings>
+    <li>subject-&gt;insentif inti persona</li>
+    <li>subject-&gt;pemeliharaan kewarasan AI kapal luar angkasa</li>
+    <li>subject_story-&gt;mendapatkan kembali kendali atas inti kapal yang menyimpang dengan rekondisi yang cermat</li>
+    <li>subject_story-&gt;menyiapkan simulasi manajemen koloni untuk menempati inti kapal selama bertahun-tahun perjalanan antarbintang</li>
+    <li>subject_story-&gt;menjaga perusahaan inti kapal selama perjalanan antarbintang 'pendek', belajar banyak tentang inti dalam prosesnya</li>
+    <li>subject_gerund-&gt;memberi insentif pada inti persona</li>
+    <li>subject_gerund-&gt;menjaga kewarasan AI kapal luar angkasa</li>
+    <li>subject_gerund-&gt;membangun sistem sinyal penghargaan</li>
+  </ShipComputerCore.generalRules.rulesStrings>
+  <ShipCryptosleep.generalRules.rulesStrings>
+    <li>subject-&gt;peti mati cryptosleep tingkat kapal luar angkasa</li>
+    <li>subject_story-&gt;mengganti peti mati cryptosleep yang gagal di CMC Celeste, sehingga kapal generasi lama dapat digunakan kembali</li>
+    <li>subject_story-&gt;secara tidak sengaja terlempar ke luar angkasa, bertahan di peti mati yang dirancang sendiri selama dua bulan</li>
+    <li>subject_story-&gt;memberi kuliah tentang perbedaan antara peralatan tingkat planet dan kapal luar angkasa</li>
+    <li>subject_gerund-&gt;membangun peti mati cryptosleep yang diperkeras</li>
+  </ShipCryptosleep.generalRules.rulesStrings>
+  <ShipEngine.generalRules.rulesStrings>
+    <li>subject-&gt;Teori Johnson-Tanaka</li>
+    <li>subject-&gt;transfer momentum eksotik</li>
+    <li>subject_story-&gt;mengajar di universitas tentang Johnson, Tanaka dan efek skala kuantum</li>
+    <li>subject_story-&gt;membangun dorongan Johnson-Tanaka dari prinsip pertama untuk tesis</li>
+    <li>subject_story-&gt;mempertahankan perjalanan Johnson-Tanaka selama dua dekade, saat kapal melakukan perjalanan antar bintang</li>
+    <li>subject_gerund-&gt;membangun drive kapal luar angkasa</li>
+  </ShipEngine.generalRules.rulesStrings>
+  <ShipReactor.generalRules.rulesStrings>
+    <li>subject-&gt;reaktor nuklir kapal luar angkasa</li>
+    <li>subject_story-&gt;membangun reaktor baru untuk kapal koloni, tetapi tidak pernah bisa melihatnya lepas landas</li>
+    <li>subject_story-&gt;membela kapal sementara reaktornya beroperasi, melawan perampok yang putus asa untuk keluar dari dunia</li>
+    <li>subject_story-&gt;menggunakan reaktor kapal luar angkasa sebagai tenaga cadangan untuk bank gen yang terkubur di bawah lapisan es planet ini</li>
+    <li>subject_gerund-&gt;membangun reaktor kapal luar angkasa</li>
+  </ShipReactor.generalRules.rulesStrings>
+  <ShipSensorCluster.generalRules.rulesStrings>
+    <li>subject-&gt;navigasi antarbintang</li>
+    <li>subject_story-&gt;menggunakan prototipe sensor kapal luar angkasa untuk mendeteksi asteroid tingkat kepunahan yang akan datang dan mengevakuasi planet ini</li>
+    <li>subject_story-&gt;bekerja sebagai navigator dan memasak di kapal pesiar berbintang dunia gemerlap</li>
+    <li>subject_story-&gt;menyempurnakan desain sensor jarak jauh, meningkatkan kegunaannya</li>
+    <li>subject_gerund-&gt;menavigasi ruang antarbintang</li>
+    <li>subject_gerund-&gt;membangun sensor kapal luar angkasa</li>
+  </ShipSensorCluster.generalRules.rulesStrings>
+  <Smithing.generalRules.rulesStrings>
+    <li>subject-&gt;pandai besi</li>
+    <li>subject_story-&gt;menetap di dusun abad pertengahan dan menguasai kerajinan logam sederhana</li>
+    <li>subject_story-&gt;membangun bengkel pandai besi dunia gemerlap untuk serikat pemeragaan Renaisans</li>
+    <li>subject_gerund-&gt;pandai besi</li>
+  </Smithing.generalRules.rulesStrings>
+  <SmokepopBelt.generalRules.rulesStrings>
+    <li>subject-&gt;tabir asap</li>
+    <li>subject_story-&gt;bekerja sebagai pengangkut band, menggunakan asap untuk efek khusus</li>
+    <li>subject_story-&gt;membentuk garis pertahanan asap di sekitar kota-kota setempat, untuk mencegah satwa liar kembali</li>
+    <li>subject_story-&gt;menggunakan paket asap untuk melatih petugas pemadam kebakaran baru, tanpa bahaya kebakaran yang sebenarnya</li>
+    <li>subject_gerund-&gt;membuat paket smokepop</li>
+    <li>subject_gerund-&gt;menyebarkan tabir asap</li>
+  </SmokepopBelt.generalRules.rulesStrings>
+  <SniperTurret.generalRules.rulesStrings>
+    <li>subject-&gt;menara penembak jitu</li>
+    <li>subject_story-&gt;memimpin pembersihan setelah perang, mengumpulkan sisa-sisa uranium radioaktif dari garis depan</li>
+    <li>subject_story-&gt;melihat menara menembak langsung melalui mekanisme penyerangan dan perlu memahami caranya</li>
+    <li>subject_story-&gt;meneliti efek kepadatan amunisi pada baju besi</li>
+    <li>subject_gerund-&gt;membangun menara penembak jitu</li>
+  </SniperTurret.generalRules.rulesStrings>
+  <SolarPanels.generalRules.rulesStrings>
+    <li>subject-&gt;panel surya</li>
+    <li>subject-&gt;energi matahari</li>
+    <li>subject_story-&gt;mendirikan pembangkit listrik tenaga surya multi-spektrum</li>
+    <li>subject_story-&gt;mempelajari cara memaksimalkan persentase energi matahari yang ditangkap</li>
+    <li>subject_story-&gt;berangkat dengan sundiver untuk melihat fotosfer bintang yang terbang melintasinya</li>
+    <li>subject_gerund-&gt;membangun panel surya</li>
+  </SolarPanels.generalRules.rulesStrings>
+  <SterileMaterials.generalRules.rulesStrings>
+    <li>subject-&gt;permukaan yang steril</li>
+    <li>subject_story-&gt;mencegah banyak kematian dengan memaksakan sterilisasi semua peralatan yang efektif dan konsisten</li>
+    <li>subject_story-&gt;memulai dapur kibble yang, uniknya sistemnya, diketahui bebas dari keracunan makanan</li>
+    <li>subject_story-&gt;mendirikan pabrik ubin dekoratif, dengan usaha sampingan peralatan medis dan ubin steril</li>
+    <li>subject_gerund-&gt;mensterilkan permukaan</li>
+    <li>subject_gerund-&gt;membangun permukaan yang disterilkan</li>
+  </SterileMaterials.generalRules.rulesStrings>
+  <Stonecutting.generalRules.rulesStrings>
+    <li>subject-&gt;pasangan bata</li>
+    <li>subject_story-&gt;adalah yang pertama dalam jajaran perancang kuil, semuanya memiliki nama yang sama</li>
+    <li>subject_story-&gt;mengembangkan teknik unik untuk memotong batu yang paling keras dengan peralatan dasar</li>
+    <li>subject_story-&gt;memasang ubin keseluruhan istana raja muda di dunia abad pertengahan</li>
+    <li>subject_gerund-&gt;pemotongan batu</li>
+    <li>subject_gerund-&gt;memotong batu</li>
+  </Stonecutting.generalRules.rulesStrings>
+  <TransportPod.generalRules.rulesStrings>
+    <li>subject-&gt;pod transportasi</li>
+    <li>subject_story-&gt;mendaratkan pod di tengah-tengah suku liar dan nyaris lolos hidup-hidup</li>
+    <li>subject_story-&gt;menghabiskan banyak uang untuk mengirimkan pod transportasi ke objek kasih sayang [ANYPAWN_possessive], membawa satu cincin kawin</li>
+    <li>subject_story-&gt;mencegah kelaparan melalui penyebaran pod yang bijaksana</li>
+    <li>subject_gerund-&gt;membangun pod transportasi</li>
+  </TransportPod.generalRules.rulesStrings>
+  <TreeSowing.generalRules.rulesStrings>
+    <li>subject-&gt;penaburan pohon</li>
+    <li>subject_story-&gt;menyebarkan pohon di planetoid yang telah lama mati, mencoba menghidupkan kembali</li>
+    <li>subject_story-&gt;menerbitkan makalah tentang menjaga ekosistem alami</li>
+    <li>subject_story-&gt;bekerja di pembibitan pohon di dunia binatang</li>
+    <li>subject_gerund-&gt;menabur pohon</li>
+  </TreeSowing.generalRules.rulesStrings>
+  <TubeTelevision.generalRules.rulesStrings>
+    <li>subject-&gt;televisi tabung</li>
+    <li>subject_story-&gt;merancang pesawat televisi retro palsu yang dapat menangkap sinyal antarbintang</li>
+    <li>subject_story-&gt;pindah ke dunia penyiaran, memproduksi program hanya untuk televisi tabung kuno</li>
+    <li>subject_story-&gt;memastikan bahwa setiap orang mengetahui bahaya tabung sinar katoda</li>
+    <li>subject_gerund-&gt;memproduksi televisi tabung</li>
+  </TubeTelevision.generalRules.rulesStrings>
+  <VitalsMonitor.generalRules.rulesStrings>
+    <li>subject-&gt;pemantauan tanda-tanda vital</li>
+    <li>subject_story-&gt;berjuang di rumah sakit yang penuh sesak dan bersumpah untuk bekerja demi perubahan</li>
+    <li>subject_story-&gt;merawat seorang penyintas dunia kaca agar kembali sehat</li>
+    <li>subject_story-&gt;memantau bangsal isolasi dari jarak jauh, mengirimkan mechanoid untuk perawatan</li>
+    <li>subject_gerund-&gt;memantau tanda-tanda vital</li>
+    <li>subject_gerund-&gt;membangun monitor tanda-tanda vital</li>
+  </VitalsMonitor.generalRules.rulesStrings>
+  <WakeUpProduction.generalRules.rulesStrings>
+    <li>subject-&gt;produksi bangun tidur</li>
+    <li>subject_story-&gt;mencoba mengatasi kecanduan kafein dengan bangun tidur</li>
+    <li>subject_story-&gt;mengobati penderita narkolepsi dan orang yang berjalan dalam tidur dengan dosis bangun yang diatur waktunya secara cermat</li>
+    <li>subject_story-&gt;memindahkan semua orang ke sisi gelap asteroid dan menggunakan kesadaran untuk mempertahankan bioritme mereka</li>
+    <li>subject_gerund-&gt;mensintesis bangun</li>
+  </WakeUpProduction.generalRules.rulesStrings>
+  <WatermillGenerator.generalRules.rulesStrings>
+    <li>subject-&gt;generator kincir air</li>
+    <li>subject_story-&gt;menyaksikan ranting dan dedaunan ditarik ke hilir dan membayangkan kekuatan di sana</li>
+    <li>subject_story-&gt;terhubung dengan kabel ke pabrik tepung kuno di dunia feodal</li>
+    <li>subject_story-&gt;mendaratkan kapal uap di pantai dunia reruntuhan dan mengubahnya menjadi kincir air</li>
+    <li>subject_gerund-&gt;generator kincir air</li>
+  </WatermillGenerator.generalRules.rulesStrings>
+</LanguageData>

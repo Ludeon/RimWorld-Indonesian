@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>sent-&gt;[RECIPIENT_nameDef] was not convinced.</li>
+  -->
+  <Sentence_ConvertIdeoAttemptFail.rulePack.rulesStrings>
+    <li>sent-&gt;[RECIPIENT_nameDef] tidak yakin.</li>
+  </Sentence_ConvertIdeoAttemptFail.rulePack.rulesStrings>
+  <!-- EN:
+    <li>sent-&gt;[RECIPIENT_nameDef] was not convinced and resented the attempt.</li>
+  -->
+  <Sentence_ConvertIdeoAttemptFailResentment.rulePack.rulesStrings>
+    <li>sent-&gt;[RECIPIENT_nameDef] tidak yakin dan membenci upaya itu.</li>
+  </Sentence_ConvertIdeoAttemptFailResentment.rulePack.rulesStrings>
+  <!-- EN:
+    <li>sent-&gt;[RECIPIENT_nameDef] reacted in anger and started a social fight.</li>
+  -->
+  <Sentence_ConvertIdeoAttemptFailSocialFight.rulePack.rulesStrings>
+    <li>sent-&gt;[RECIPIENT_nameDef] bereaksi marah dan mulai berkelahi secara sosial.</li>
+  </Sentence_ConvertIdeoAttemptFailSocialFight.rulePack.rulesStrings>
+  <!-- EN:
+    <li>sent-&gt;[RECIPIENT_nameDef] was convinced and changed [RECIPIENT_possessive] ideoligion.</li>
+  -->
+  <Sentence_ConvertIdeoAttemptSuccess.rulePack.rulesStrings>
+    <li>sent-&gt;[RECIPIENT_nameDef] yakin dan mengubah ideologi [RECIPIENT_possessive].</li>
+  </Sentence_ConvertIdeoAttemptSuccess.rulePack.rulesStrings>
+</LanguageData>

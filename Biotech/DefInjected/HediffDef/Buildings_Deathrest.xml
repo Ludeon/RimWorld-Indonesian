@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: glucosoid rush -->
+  <GlucosoidRush.label>lonjakan glukosoid</GlucosoidRush.label>
+  <!-- EN: Move speed is increased because this person used a glucosoid pump while deathresting. This effect lasts until the next deathrest. -->
+  <GlucosoidRush.description>Kecepatan gerak meningkat karena orang ini menggunakan pompa glukosoid saat menjalani deathrest. Efek ini bertahan hingga deathrest berikutnya.</GlucosoidRush.description>
+  <GlucosoidRush.extraTooltip>Bertahan hingga deathrest berikutnya.</GlucosoidRush.extraTooltip>
+  <!-- EN: hemogen amplified -->
+  <HemogenAmplified.label>hemogen meningkat</HemogenAmplified.label>
+  <!-- EN: All hemogen gains are multiplied up because this person used a hemogen amplifier while deathresting. This effect lasts until the next deathrest. -->
+  <HemogenAmplified.description>Semua perolehan hemogen berlipat ganda karena orang ini menggunakan penguat hemogen saat menjalani deathrest. Efek ini bertahan hingga deathrest berikutnya.</HemogenAmplified.description>
+  <HemogenAmplified.extraTooltip>Bertahan hingga deathrest berikutnya.</HemogenAmplified.extraTooltip>
+  <!-- EN: psychofluid rush -->
+  <PsychofluidRush.label>lonjakan psikofluida</PsychofluidRush.label>
+  <!-- EN: Psychic sensitivity is enhanced because this person used a psychofluid pump while deathresting. This effect lasts until the next deathrest. -->
+  <PsychofluidRush.description>Kepekaan psikis meningkat karena orang ini menggunakan pompa psikofluida saat menjalani deathrest. Efek ini bertahan hingga deathrest berikutnya.</PsychofluidRush.description>
+  <PsychofluidRush.extraTooltip>Bertahan hingga deathrest berikutnya.</PsychofluidRush.extraTooltip>
+</LanguageData>

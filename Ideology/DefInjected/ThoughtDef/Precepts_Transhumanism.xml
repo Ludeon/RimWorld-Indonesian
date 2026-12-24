@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: harmful aging -->
+  <AgeReversalDemanded.stages.harmful_aging.label>penuaan berbahaya</AgeReversalDemanded.stages.harmful_aging.label>
+  <!-- EN: I'm getting old. I should get an age reversal in a biosculpter pod. -->
+  <AgeReversalDemanded.stages.harmful_aging.description>Aku menua. Aku harus mendapat pembalikan usia di pod bioskulptor.</AgeReversalDemanded.stages.harmful_aging.description>
+  <!-- EN: terrible aging -->
+  <AgeReversalDemanded.stages.terrible_aging.label>penuaan mengerikan</AgeReversalDemanded.stages.terrible_aging.label>
+  <!-- EN: My youth is draining away. I should get an age reversal in a biosculpter pod. -->
+  <AgeReversalDemanded.stages.terrible_aging.description>Masa mudaku terkuras pergi. Aku harus mendapat pembalikan usia di pod bioskulptor.</AgeReversalDemanded.stages.terrible_aging.description>
+  <!-- EN: horrific aging -->
+  <AgeReversalDemanded.stages.horrific_aging.label>penuaan mengerikan</AgeReversalDemanded.stages.horrific_aging.label>
+  <!-- EN: I am trapped in a decaying prison of flesh! I need to get an age reversal in a biosculpter pod. -->
+  <AgeReversalDemanded.stages.horrific_aging.description>Aku terjebak dalam penjara daging yang membusuk! Aku perlu mendapat pembalikan usia di pod bioskulptor.</AgeReversalDemanded.stages.horrific_aging.description>
+  <!-- EN: received age reversal -->
+  <AgeReversalReceived.stages.received_age_reversal.label>menerima pembalikan usia</AgeReversalReceived.stages.received_age_reversal.label>
+  <!-- EN: Aging and death have no hold on me. I am forever, as an enhanced human ought to be. -->
+  <AgeReversalReceived.stages.received_age_reversal.description>Penuaan dan kematian tidak berkuasa atasku. Aku abadi, sebagaimana manusia teraugmentasi seharusnya.</AgeReversalReceived.stages.received_age_reversal.description>
+  <!-- EN: used biosculpter pod -->
+  <BioSculpterDespised.stages.used_biosculpter_pod.label>menggunakan pod bioskulptor</BioSculpterDespised.stages.used_biosculpter_pod.label>
+  <!-- EN: My body was despoiled by the use of a biosculpter pod. -->
+  <BioSculpterDespised.stages.used_biosculpter_pod.description>Tubuhku dinodai oleh penggunaan pod bioskulptor.</BioSculpterDespised.stages.used_biosculpter_pod.description>
+  <!-- EN: want neural supercharge -->
+  <NeedNeuralSupercharge.stages.want_neural_supercharge.label>menginginkan supercharge neural</NeedNeuralSupercharge.stages.want_neural_supercharge.label>
+  <!-- EN: Without a neural supercharge, I'm running below my true capacity. It's depressing. -->
+  <NeedNeuralSupercharge.stages.want_neural_supercharge.description>Tanpa supercharge neural, aku berjalan di bawah kapasitas sejati. Itu membuat frustrasi.</NeedNeuralSupercharge.stages.want_neural_supercharge.description>
+  <!-- EN: used sleep accelerator -->
+  <SleptUsingSleepAccelerator.stages.used_sleep_accelerator.label>menggunakan akselerator tidur</SleptUsingSleepAccelerator.stages.used_sleep_accelerator.label>
+  <!-- EN: I slept with a sleep accelerator. It's helping me attain my true potential, as one should. -->
+  <SleptUsingSleepAccelerator.stages.used_sleep_accelerator.description>Aku tidur dengan akselerator tidur. Itu membantuku mencapai potensi sejatiku, sebagaimana seharusnya.</SleptUsingSleepAccelerator.stages.used_sleep_accelerator.description>
+</LanguageData>

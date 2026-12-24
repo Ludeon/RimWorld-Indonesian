@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: invoking archotech. -->
+  <ActivateArchonexusCore.reportString>memanggil arkotek.</ActivateArchonexusCore.reportString>
+  <!-- EN: Blinding TargetA. -->
+  <Blind.reportString>membutakan TargetA.</Blind.reportString>
+  <!-- EN: carrying TargetA to biosculpter pod. -->
+  <CarryToBiosculpterPod.reportString>membawa TargetA ke pod bioskulptor.</CarryToBiosculpterPod.reportString>
+  <!-- EN: delivering TargetA to altar. -->
+  <DeliverToAltar.reportString>mengantar TargetA ke altar.</DeliverToAltar.reportString>
+  <!-- EN: dyeing hair -->
+  <DyeHair.reportString>mewarnai rambut</DyeHair.reportString>
+  <!-- EN: entering biosculpter pod. -->
+  <EnterBiosculpterPod.reportString>memasuki pod bioskulptor.</EnterBiosculpterPod.reportString>
+  <!-- EN: extracting TargetB from TargetA. -->
+  <ExtractRelic.reportString>mencabut TargetB dari TargetA.</ExtractRelic.reportString>
+  <!-- EN: extracting TargetB to inventory. -->
+  <ExtractToInventory.reportString>mencabut TargetB ke inventaris.</ExtractToInventory.reportString>
+  <!-- EN: getting neural supercharge from TargetA -->
+  <GetNeuralSupercharge.reportString>mendapat supercharge neural dari TargetA</GetNeuralSupercharge.reportString>
+  <!-- EN: giving TargetA to TargetB. -->
+  <GiveToPawn.reportString>memberikan TargetA kepada TargetB.</GiveToPawn.reportString>
+  <!-- EN: inducing TargetA to rebel. -->
+  <InduceSlaveToRebel.reportString>membujuk TargetA memberontak.</InduceSlaveToRebel.reportString>
+  <!-- EN: installing TargetA in TargetB -->
+  <InstallRelic.reportString>memasang TargetA di TargetB</InstallRelic.reportString>
+  <!-- EN: praying. -->
+  <MeditatePray.reportString>berdoa.</MeditatePray.reportString>
+  <!-- EN: changing style at TargetA. -->
+  <OpenStylingStationDialog.reportString>mengubah gaya di TargetA.</OpenStylingStationDialog.reportString>
+  <!-- EN: recoloring apparel -->
+  <RecolorApparel.reportString>mewarnai ulang pakaian</RecolorApparel.reportString>
+  <!-- EN: Sacrificing TargetA. -->
+  <Sacrifice.reportString>mengorbankan TargetA.</Sacrifice.reportString>
+  <!-- EN: Scarifying TargetA. -->
+  <Scarify.reportString>menyarifikasi TargetA.</Scarify.reportString>
+  <!-- EN: changing style at TargetA. -->
+  <UseStylingStation.reportString>mengubah gaya di TargetA.</UseStylingStation.reportString>
+  <!-- EN: changing style at TargetA. -->
+  <UseStylingStationAutomatic.reportString>mengubah gaya di TargetA.</UseStylingStationAutomatic.reportString>
+</LanguageData>

@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Impressiveness.label>kesan</Impressiveness.label>
+  <Impressiveness.scoreStages.0.label>buruk</Impressiveness.scoreStages.0.label>
+  <Impressiveness.scoreStages.1.label>membosankan</Impressiveness.scoreStages.1.label>
+  <Impressiveness.scoreStages.2.label>sedang</Impressiveness.scoreStages.2.label>
+  <Impressiveness.scoreStages.3.label>decent</Impressiveness.scoreStages.3.label>
+  <Impressiveness.scoreStages.4.label>slightly impressive</Impressiveness.scoreStages.4.label>
+  <Impressiveness.scoreStages.5.label>somewhat impressive</Impressiveness.scoreStages.5.label>
+  <Impressiveness.scoreStages.6.label>sangat impressive</Impressiveness.scoreStages.6.label>
+  <Impressiveness.scoreStages.7.label>extremely impressive</Impressiveness.scoreStages.7.label>
+  <Impressiveness.scoreStages.8.label>unbelievably impressive</Impressiveness.scoreStages.8.label>
+  <Impressiveness.scoreStages.9.label>wondrously impressive</Impressiveness.scoreStages.9.label>
+  <Beauty.label>keindahan</Beauty.label>
+  <Beauty.scoreStages.0.label>menjijikkan</Beauty.scoreStages.0.label>
+  <Beauty.scoreStages.1.label>jelek</Beauty.scoreStages.1.label>
+  <Beauty.scoreStages.2.label>netral</Beauty.scoreStages.2.label>
+  <Beauty.scoreStages.3.label>cantik</Beauty.scoreStages.3.label>
+  <Beauty.scoreStages.4.label>indah</Beauty.scoreStages.4.label>
+  <Beauty.scoreStages.5.label>sangat indah</Beauty.scoreStages.5.label>
+  <Beauty.scoreStages.6.label>luar biasa indah</Beauty.scoreStages.6.label>
+  <Beauty.scoreStages.7.label>indah tak terbayangkan</Beauty.scoreStages.7.label>
+  <Cleanliness.label>kebersihan</Cleanliness.label>
+  <Cleanliness.scoreStages.0.label>sangat kotor</Cleanliness.scoreStages.0.label>
+  <Cleanliness.scoreStages.1.label>kotor</Cleanliness.scoreStages.1.label>
+  <Cleanliness.scoreStages.2.label>agak kotor</Cleanliness.scoreStages.2.label>
+  <Cleanliness.scoreStages.3.label>bersih</Cleanliness.scoreStages.3.label>
+  <Cleanliness.scoreStages.4.label>steril</Cleanliness.scoreStages.4.label>
+  <Space.label>ruang</Space.label>
+  <Space.scoreStages.0.label>sesak</Space.scoreStages.0.label>
+  <Space.scoreStages.1.label>agak sempit</Space.scoreStages.1.label>
+  <Space.scoreStages.2.label>berukuran sedang</Space.scoreStages.2.label>
+  <Space.scoreStages.3.label>agak luas</Space.scoreStages.3.label>
+  <Space.scoreStages.4.label>cukup luas</Space.scoreStages.4.label>
+  <Space.scoreStages.5.label>sangat luas</Space.scoreStages.5.label>
+  <Space.scoreStages.6.label>luar biasa luas</Space.scoreStages.6.label>
+  <Wealth.label>kekayaan</Wealth.label>
+  <Wealth.scoreStages.0.label>miskin</Wealth.scoreStages.0.label>
+  <Wealth.scoreStages.1.label>agak miskin</Wealth.scoreStages.1.label>
+  <Wealth.scoreStages.2.label>biasa</Wealth.scoreStages.2.label>
+  <Wealth.scoreStages.3.label>agak kaya</Wealth.scoreStages.3.label>
+  <Wealth.scoreStages.4.label>kaya</Wealth.scoreStages.4.label>
+  <Wealth.scoreStages.5.label>mewah</Wealth.scoreStages.5.label>
+  <Wealth.scoreStages.6.label>sangat mewah</Wealth.scoreStages.6.label>
+  <Wealth.scoreStages.7.label>luar biasa mewah</Wealth.scoreStages.7.label>
+  <Wealth.scoreStages.8.label>mewah tak terbayangkan</Wealth.scoreStages.8.label>
+  <FoodPoisonChance.label>peluang keracunan makanan</FoodPoisonChance.label>
+  <GraveVisitingJoyGainFactor.label>faktor rekreasi mengunjungi makam</GraveVisitingJoyGainFactor.label>
+  <InfectionChanceFactor.label>faktor peluang infeksi</InfectionChanceFactor.label>
+  <ReadingBonus.label>bonus membaca</ReadingBonus.label>
+  <ResearchSpeedFactor.label>faktor kecepatan penelitian</ResearchSpeedFactor.label>
+  <SurgerySuccessChanceCleanlinessFactor.label>faktor kebersihan peluang keberhasilan operasi</SurgerySuccessChanceCleanlinessFactor.label>
+</LanguageData>

@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: {0_definite}'s activity is rising due to taking damage. -->
+  <MessageActivityRisingDamage>Aktivitas {0_definite} meningkat karena menerima kerusakan.</MessageActivityRisingDamage>
+  <!-- EN: {0_definite} has died on a holding platform. -->
+  <EntityDiedOnHoldingPlatform>{0_definite} telah mati di platform penahanan.</EntityDiedOnHoldingPlatform>
+  <!-- EN: New entity discovered -->
+  <MessageEntityDiscovered>Entitas baru ditemukan</MessageEntityDiscovered>
+  <!-- EN: The cultists are in a trance and don't respond when attacked. -->
+  <MessageHateChantersAbsorbed>Para kultis dalam trans dan tidak merespons ketika diserang.</MessageHateChantersAbsorbed>
+  <!-- EN: The hate chanting has increased in volume. -->
+  <MessageHateChantIncreased>Nyanyian kebencian meningkat volumenya.</MessageHateChantIncreased>
+  <!-- EN: {0_nameDef} can self-resurrect on command using death refusal. -->
+  <SelfResurrectText>{0_nameDef} dapat bangkit sendiri atas perintah menggunakan penolakan kematian.</SelfResurrectText>
+  <!-- EN: {0_nameDef} is using death refusal to self-resurrect. -->
+  <MessageUsingSelfResurrection>{0_nameDef} menggunakan penolakan kematian untuk bangkit sendiri.</MessageUsingSelfResurrection>
+  <!-- EN: The pit gate has collapsed. -->
+  <MessagePitGateCollapsed>Gerbang lubang telah runtuh.</MessagePitGateCollapsed>
+  <!-- EN: A pit burrow has collapsed. -->
+  <MessagePitBurrowCollapsed>Liang lubang telah runtuh.</MessagePitBurrowCollapsed>
+  <!-- EN: The flesh sack contained something -->
+  <FleshmassContainedMessage>Kantung daging berisi sesuatu</FleshmassContainedMessage>
+  <!-- EN: {0_pawnsPluralDef} are attacking! -->
+  <MessagePsychicRitualAssault>{0_pawnsPluralDef} menyerang!</MessagePsychicRitualAssault>
+  <!-- EN: {FACTION_pawnsPluralDef} are beginning the psychic ritual -->
+  <MessageAIPsychicRitualBegan>{FACTION_pawnsPluralDef} mulai melakukan ritual psikis</MessageAIPsychicRitualBegan>
+  <!-- EN: Cannot target: {0_nameDef} is not an animal or human. -->
+  <MessageBiomutationLanceInvalidTargetRace>Tidak dapat menargetkan: {0_nameDef} bukan hewan atau manusia.</MessageBiomutationLanceInvalidTargetRace>
+  <!-- EN: Cannot target: {0_nameDef} is too large. -->
+  <MessageBiomutationLanceTargetTooBig>Tidak dapat menargetkan: {0_nameDef} terlalu besar.</MessageBiomutationLanceTargetTooBig>
+  <!-- EN: Warning: No rooms have the minimum containment strength for {0}. It may escape soon. -->
+  <MessageNoRoomWithMinimumContainmentStrength>Peringatan: Tidak ada ruangan yang memiliki kekuatan penahanan minimum untuk {0}. Ia mungkin segera kabur.</MessageNoRoomWithMinimumContainmentStrength>
+  <!-- EN: Warning: {0} is below minimum containment strength for {1}. It may escape soon. -->
+  <MessageTargetBelowMinimumContainmentStrength>Peringatan: {0} di bawah kekuatan penahanan minimum untuk {1}. Ia mungkin segera kabur.</MessageTargetBelowMinimumContainmentStrength>
+  <!-- EN: Can't transfer to {0} reserved by someone else. -->
+  <MessageHolderReserved>Tidak dapat memindahkan ke {0} yang dipesan orang lain.</MessageHolderReserved>
+  <!-- EN: {EXECUTIONER_labelShort} has executed {VICTIM_kindIndef}. -->
+  <MessageEntityExecuted>{EXECUTIONER_labelShort} telah mengeksekusi {VICTIM_kindIndef}.</MessageEntityExecuted>
+  <!-- EN: Warning: Reinstalling an occupied holding platform will release the entity. Transfer the entity to another platform first. -->
+  <MessageOccupiedHoldingPlatformReinstalled>Peringatan: Memasang ulang platform penahanan yang terpakai akan melepaskan entitas. Pindahkan entitas ke platform lain terlebih dahulu.</MessageOccupiedHoldingPlatformReinstalled>
+  <!-- EN: Warning: Uninstalling an occupied holding platform will release the entity. Transfer the entity to another platform first. -->
+  <MessageOccupiedHoldingPlatformUninstalled>Peringatan: Mencabut platform penahanan yang terpakai akan melepaskan entitas. Pindahkan entitas ke platform lain terlebih dahulu.</MessageOccupiedHoldingPlatformUninstalled>
+  <!-- EN: Warning: Deconstructing an occupied holding platform will release the entity. Transfer the entity to another platform first. -->
+  <MessageOccupiedHoldingPlatformDeconstructed>Peringatan: Membongkar platform penahanan yang terpakai akan melepaskan entitas. Pindahkan entitas ke platform lain terlebih dahulu.</MessageOccupiedHoldingPlatformDeconstructed>
+  <!-- EN: A hostile duplicate of {0_nameDef} has appeared. -->
+  <MessageHostileDuplicate>Duplikat bermusuhan dari {0_nameDef} telah muncul.</MessageHostileDuplicate>
+  <!-- EN: A proximity detector has detected an invisible creature. -->
+  <MessageProximityDetectorTriggered>Detektor kedekatan telah mendeteksi makhluk tak terlihat.</MessageProximityDetectorTriggered>
+  <!-- EN: Something in the darkness has attacked {0_nameDef}. -->
+  <MessagePawnAttackedInDarkness>Sesuatu dalam kegelapan telah menyerang {0_nameDef}.</MessagePawnAttackedInDarkness>
+  <!-- EN: A hidden revenant has been revealed! -->
+  <MessageRevenantForcedVisibility>Revenant tersembunyi telah terungkap!</MessageRevenantForcedVisibility>
+  <!-- EN: {PAWN_nameDef} can hear the revenant {1} nearby! -->
+  <MessageRevenantHeard>{PAWN_nameDef} dapat mendengar revenant {1} di dekatnya!</MessageRevenantHeard>
+  <!-- EN: {ABILITY_label} cannot be used on non-bleeding creatures. -->
+  <MessageCannotUseOnNonBleeder>{ABILITY_label} tidak dapat digunakan pada makhluk yang tidak berdarah.</MessageCannotUseOnNonBleeder>
+  <!-- EN: {WAKER_nameDef} has disturbed a fingerspike. -->
+  <MessageFingerspikeDisturbed>{WAKER_nameDef} telah mengganggu fingerspike.</MessageFingerspikeDisturbed>
+  <!-- EN: {WAKER_nameDef} has disturbed several fingerspikes. -->
+  <MessageFingerspikeDisturbedPlural>{WAKER_nameDef} telah mengganggu beberapa fingerspike.</MessageFingerspikeDisturbedPlural>
+  <!-- EN: The death pall has begun to resurrect corpses. -->
+  <DeathPallResurrectedMessage>Death pall telah mulai menghidupkan kembali mayat.</DeathPallResurrectedMessage>
+</LanguageData>

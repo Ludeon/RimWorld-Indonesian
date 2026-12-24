@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Event_Stun.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[SUBJECT_definite] menjadi [stunned] karena serangan itu.</li>
+    <li>r_logentry-&gt;[SUBJECT_definite] adalah [stunned] oleh serangan [INITIATOR_definite].</li>
+    <li>stunned(p=3)-&gt;tertegun</li>
+    <li>stunned-&gt;terhuyung</li>
+    <li>stunned-&gt;linglung</li>
+    <li>stunned-&gt;bingung</li>
+    <li>r_logentry-&gt;[SUBJECT_definite] [staggered].</li>
+    <li>r_logentry-&gt;[SUBJECT_definite] [staggered] dari serangan.</li>
+    <li>r_logentry-&gt;[SUBJECT_definite] [staggered] dari serangan [INITIATOR_definite].</li>
+    <li>staggered(p=3)-&gt;terhuyung</li>
+    <li>staggered-&gt;tersendat</li>
+    <li>staggered-&gt;terhuyung-huyung</li>
+    <li>staggered-&gt;goyah</li>
+    <li>r_logentry-&gt;[SUBJECT_definite] [stumbled] berkeliling dengan muram.</li>
+    <li>r_logentry-&gt;[SUBJECT_definite] [stumbled] berkeliling dalam kebingungan.</li>
+    <li>stumbled(p=3)-&gt;tersandung</li>
+    <li>stumbled-&gt;goyah</li>
+    <li>stumbled-&gt;terhuyung-huyung</li>
+    <li>stumbled-&gt;terhuyung</li>
+  </Event_Stun.rulePack.rulesStrings>
+  <Event_AbilityUsed.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_definite] menggunakan [ABILITY_label] di [SUBJECT_definite].</li>
+  </Event_AbilityUsed.rulePack.rulesStrings>
+  <Event_ItemUsed.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_definite] menggunakan [ITEM_indefinite] di [SUBJECT_definite].</li>
+  </Event_ItemUsed.rulePack.rulesStrings>
+</LanguageData>

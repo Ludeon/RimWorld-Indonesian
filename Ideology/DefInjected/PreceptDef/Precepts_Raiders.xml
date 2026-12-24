@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: required -->
+  <Raiding_Required.label>diwajibkan</Raiding_Required.label>
+  <!-- EN: We don't work like common laborers, we take from the weak as the strong should. Failing to do so is a tremendous shame. -->
+  <Raiding_Required.description>Kami tidak bekerja seperti buruh biasa, kami mengambil dari yang lemah sebagaimana yang kuat seharusnya. Gagal melakukannya adalah rasa malu yang luar biasa.</Raiding_Required.description>
+  <!-- EN: Less than {DAYSSINCELASTRAIDTHRESHOLD} days since our last raid -->
+  <Raiding_Required.comps.3.thoughtStageDescriptions.0>Kurang dari {DAYSSINCELASTRAIDTHRESHOLD} hari sejak serbuan terakhir kami</Raiding_Required.comps.3.thoughtStageDescriptions.0>
+  <!-- EN: More than {DAYSSINCELASTRAIDTHRESHOLD} days since our last raid -->
+  <Raiding_Required.comps.3.thoughtStageDescriptions.1>Lebih dari {DAYSSINCELASTRAIDTHRESHOLD} hari sejak serbuan terakhir kami</Raiding_Required.comps.3.thoughtStageDescriptions.1>
+  <!-- EN: respected -->
+  <Raiding_Respected.label>dihormati</Raiding_Respected.label>
+  <!-- EN: We don't work like common laborers, we take from the weak as the strong should. Failing to do so is a mark of shame. -->
+  <Raiding_Respected.description>Kami tidak bekerja seperti buruh biasa, kami mengambil dari yang lemah sebagaimana yang kuat seharusnya. Gagal melakukannya adalah tanda malu.</Raiding_Respected.description>
+  <!-- EN: Less than {DAYSSINCELASTRAIDTHRESHOLD} days since our last raid -->
+  <Raiding_Respected.comps.3.thoughtStageDescriptions.0>Kurang dari {DAYSSINCELASTRAIDTHRESHOLD} hari sejak serbuan terakhir kami</Raiding_Respected.comps.3.thoughtStageDescriptions.0>
+  <!-- EN: More than {DAYSSINCELASTRAIDTHRESHOLD} days since our last raid -->
+  <Raiding_Respected.comps.3.thoughtStageDescriptions.1>Lebih dari {DAYSSINCELASTRAIDTHRESHOLD} hari sejak serbuan terakhir kami</Raiding_Respected.comps.3.thoughtStageDescriptions.1>
+</LanguageData>

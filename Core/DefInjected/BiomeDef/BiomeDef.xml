@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <AridShrubland.description>Wilayah kering, tetapi belum cukup kering untuk menjadi gurun sejati. Padang terbuka berumput dan semak perlahan berganti menjadi kelompok pepohonan yang tersebar. Tanamannya tahan banting dan hewannya cukup beragam, tetapi tanah yang cocok untuk bercocok tanam sulit ditemukan.</AridShrubland.description>
+  <AridShrubland.label>semak belukar kering</AridShrubland.label>
+  <BorealForest.description>Hutan dengan pepohonan konifer. Meski musim dinginnya keras, hutan boreal menopang beragam populasi hewan kecil dan besar serta mengalami musim panas yang hangat.</BorealForest.description>
+  <BorealForest.label>hutan boreal</BorealForest.label>
+  <ColdBog.description>Lahan basah yang dipenuhi pepohonan dan sulur. Sebagian besar tanah berawa di sini tidak mampu menopang bangunan berat, dan pergerakan menjadi lambat karena tumbuhan lebat yang menghalangi. Penyakit endemik di ekosistem yang padat dan basah ini.</ColdBog.description>
+  <ColdBog.label>rawa dingin</ColdBog.label>
+  <Desert.description>Wilayah yang sangat kering dan hanya mampu menopang sedikit kehidupan. Tanah yang cocok untuk bercocok tanam sangat terbatas, dan hewan jarang ditemukan. Gurun dapat terasa panas ataupun sangat dingin.</Desert.description>
+  <Desert.label>gurun</Desert.label>
+  <ExtremeDesert.description>Wilayah sangat panas dan kering yang hampir tidak memiliki kehidupan. Panas terik dan nyaris tiadanya tanah yang bisa ditanami membuat bertahan hidup di sini sangat sulit.</ExtremeDesert.description>
+  <ExtremeDesert.label>gurun ekstrem</ExtremeDesert.label>
+  <ExtremeDesert.settleWarning>Panas terik dan nyaris tiadanya tanah yang bisa ditanami membuat bertahan hidup di sini sangat sulit.</ExtremeDesert.settleWarning>
+  <IceSheet.description>Hamparan es yang ketebalannya dapat mencapai beberapa kilometer. Tidak ada tanah untuk menumbuhkan tanaman. Hewan yang ada di sini sedang bermigrasi ke tempat lain—atau tersesat parah.</IceSheet.description>
+  <IceSheet.label>lapisan es</IceSheet.label>
+  <IceSheet.settleWarning>Lapisan es sangat tidak ramah untuk dihuni. Tidak ada tanah untuk tanaman dan hampir tidak ada kehidupan hewan. Bertahan hidup dalam jangka panjang merupakan tantangan.</IceSheet.settleWarning>
+  <Lake.description>Danau besar. Indah untuk ditinggali di tepinya, tidak begitu indah untuk ditinggali di dalamnya.</Lake.description>
+  <Lake.label>danau</Lake.label>
+  <Ocean.description>Laut lepas. Bagus untuk ikan, kurang bagus untukmu.</Ocean.description>
+  <Ocean.label>samudra</Ocean.label>
+  <SeaIce.description>Hamparan es permanen yang mengapung di atas air. Tidak ada tanah untuk menumbuhkan tanaman, tidak ada mineral untuk ditambang, dan hampir tidak ada kehidupan hewan.</SeaIce.description>
+  <SeaIce.label>es laut</SeaIce.label>
+  <SeaIce.settleWarning>Es laut sangat tidak ramah untuk dihuni. Tidak ada tanah untuk tanaman dan hampir tidak ada kehidupan hewan. Bertahan hidup dalam jangka panjang merupakan tantangan.</SeaIce.settleWarning>
+  <TemperateForest.description>Hutan pepohonan gugur yang diselingi lahan terbuka subur. Berbagai jenis hewan berkeliaran di antara pepohonan dan di padang rumput.</TemperateForest.description>
+  <TemperateForest.label>hutan beriklim sedang</TemperateForest.label>
+  <TemperateSwamp.description>Lahan basah yang dipenuhi tumbuhan dan penyakit. Semak lebat menyulitkan pergerakan, dan membuka lahan untuk pembangunan memakan waktu lama. Sebagian besar tanahnya terlalu berawa untuk menopang bangunan berat.</TemperateSwamp.description>
+  <TemperateSwamp.label>rawa beriklim sedang</TemperateSwamp.label>
+  <TropicalRainforest.description>Hutan rimba lebat dan lembap yang ramai oleh satwa liar serta dipenuhi penyakit. Meski indah dipandang, bioma ini sangat berbahaya. Semak rapat, hewan agresif, dan penyakit terus mengintai membuat sebagian penjelajah menyebutnya “neraka hijau”.</TropicalRainforest.description>
+  <TropicalRainforest.label>hutan hujan tropis</TropicalRainforest.label>
+  <TropicalSwamp.description>Rawa panas dan lembap yang sesak oleh tumbuhan serta dipenuhi parasit dan patogen. Sebagian besar lahannya terlalu berawa untuk dibangun. Pergerakan sulit, hewan agresif, dan penyakit merajalela membuat hidup di sini seperti mimpi buruk.</TropicalSwamp.description>
+  <TropicalSwamp.label>rawa tropis</TropicalSwamp.label>
+  <Tundra.description>Dataran yang sebagian besar membeku ini hampir tidak memiliki pohon dan hanya sedikit tumbuhan. Ada beberapa hewan kecil yang tersebar di antara kawanan besar herbivor migran dan para pemangsanya.</Tundra.description>
+  <Tundra.label>tundra</Tundra.label>
+  <Underground.description>Hamparan gelap berupa gua dan terowongan yang saling terhubung.</Underground.description>
+  <Underground.label>bawah tanah</Underground.label>
+</LanguageData>

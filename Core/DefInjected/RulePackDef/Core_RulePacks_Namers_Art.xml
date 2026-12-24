@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NamerArtCommon.rulePack.rulesStrings>
+    <li>r_art_name(p=4)-&gt;[Artwork] [Trans] [ConceptAny]</li>
+    <li>r_art_name(p=4)-&gt;[maybe_a] [maybe_adjective] [Artwork]</li>
+    <li>r_art_name-&gt;[maybe_a] [maybe_adjective] [ConceptAny]</li>
+    <li>r_art_name-&gt;[maybe_a] [maybe_adjective] [TerrainFeature]</li>
+    <li>r_art_name-&gt;[maybe_a] [maybe_adjective] [Vegetable]</li>
+    <li>r_art_name-&gt;[maybe_a] [maybe_adjective] [Game]</li>
+    <li>r_art_name-&gt;[maybe_a] [maybe_adjective] [Animal]</li>
+    <li>r_art_name-&gt;[maybe_a] [maybe_adjective] [Gore]</li>
+    <li>r_art_name-&gt;[maybe_a] [maybe_adjective] [NaturalObject]</li>
+    <li>r_art_name-&gt;[maybe_a] [maybe_adjective] [PersonFamily]</li>
+    <li>r_art_name-&gt;[maybe_a] [maybe_adjective] [Enemy]</li>
+    <li>r_art_name(p=2)-&gt;[Artwork] Nomor [art_name_numeric]</li>
+    <li>r_art_name-&gt;Nomor [art_name_numeric]</li>
+    <li>r_art_name-&gt;[art_name_numeric]</li>
+    <li>r_art_name-&gt;[Artwork] [art_name_numeric]</li>
+    <li>r_art_name-&gt;[ConceptAny] Nomor [art_name_numeric]</li>
+    <li>r_art_name-&gt;[art_name_numeric] [Trans] [ANYPAWN_nameIndef]</li>
+    <li>r_art_name(p=6)-&gt;[Artwork] [ANYPAWN_nameIndef]</li>
+    <li>r_art_name(p=3)-&gt;[maybe_a] [ANYPAWN_nameIndef] [Trans] [Color]</li>
+    <li>r_art_name(p=3)-&gt;[PersonalCharacteristic] [ANYPAWN_nameIndef]</li>
+    <li>r_art_name(p=3)-&gt;[PersonalCharacteristic] dari [ANYPAWN_nameIndef]</li>
+    <li>r_art_name(p=3)-&gt;[ConceptAny] [Trans] [ANYPAWN_nameIndef]</li>
+    <li>r_art_name(p=3)-&gt;[maybe_a] [Artwork] [Trans] [ANYPAWN_nameIndef]</li>
+    <li>art_name_numeric-&gt;[maybe_letter][Digit][maybe_letter]</li>
+    <li>art_name_numeric-&gt;[maybe_letter][Digit][Digit][maybe_letter]</li>
+    <li>art_name_numeric-&gt;[maybe_letter][Digit][Digit][Digit][maybe_letter]</li>
+    <li>art_name_numeric-&gt;[maybe_letter][RomanNumeral][maybe_letter]</li>
+    <li>art_name_numeric-&gt;[maybe_letter][RomanNumeral][Digit][maybe_letter]</li>
+    <li>art_name_numeric-&gt;[maybe_letter][Digit][RomanNumeral][maybe_letter]</li>
+    <li>art_name_numeric-&gt;[maybe_letter][Digit][RomanNumeral][Digit][maybe_letter]</li>
+    <li>art_name_numeric-&gt;[maybe_letter][RomanNumeral][Digit][RomanNumeral][maybe_letter]</li>
+    <li>art_name_numeric-&gt;[maybe_letter][RomanNumeral][Digit][Digit][RomanNumeral][maybe_letter]</li>
+    <li>maybe_letter(p=8)-&gt;</li>
+    <li>maybe_letter-&gt;[Letter]</li>
+    <li>maybe_letter-&gt;[Letter][Letter]</li>
+    <li>maybe_a(p=3)-&gt;</li>
+    <li>maybe_a-&gt;sebuah</li>
+    <li>maybe_adjective(p=5)-&gt;</li>
+    <li>maybe_adjective(p=2)-&gt;[AdjectiveAngsty]</li>
+    <li>maybe_adjective-&gt;[AdjectiveBadass]</li>
+    <li>maybe_adjective-&gt;[Color]</li>
+  </NamerArtCommon.rulePack.rulesStrings>
+  <NamerArtWeapon.rulePack.rulesStrings>
+    <li>r_art_name-&gt;[ConceptBadass]</li>
+    <li>r_art_name-&gt;[AnimalBadass]</li>
+    <li>r_art_name-&gt;[AdjectiveBadass] [AnimalBadass]</li>
+    <li>r_art_name-&gt;[ColorBadass] [AnimalBadass]</li>
+    <li>r_art_name-&gt;[ConceptBadass] [ColorBadass]</li>
+    <li>r_art_name(p=3)-&gt;[ConceptBadass] [ANYPAWN_nameIndef]</li>
+    <li>r_art_name(p=3)-&gt;[AnimalBadass] [ANYPAWN_nameIndef]</li>
+    <li>r_art_name(p=3)-&gt;[PersonBadass] [ANYPAWN_nameIndef]</li>
+    <li>r_art_name(p=3)-&gt;[PersonAlly] [ANYPAWN_nameIndef]</li>
+    <li>r_art_name(p=3)-&gt;[PersonFamily] [ANYPAWN_nameIndef]</li>
+    <li>r_art_name(p=3)-&gt;[ConceptBadass] dari [ANYPAWN_nameIndef]</li>
+    <li>r_art_name(p=3)-&gt;[ColorBadass] [ANYPAWN_nameIndef]</li>
+  </NamerArtWeapon.rulePack.rulesStrings>
+</LanguageData>

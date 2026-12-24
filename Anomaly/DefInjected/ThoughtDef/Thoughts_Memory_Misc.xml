@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: ate twisted meat -->
+  <AteTwistedMeat.stages.ate_twisted_meat.label>memakan daging bengkok</AteTwistedMeat.stages.ate_twisted_meat.label>
+  <!-- EN: It was so gristly and stringy - like eating cancer. I want to throw up. -->
+  <AteTwistedMeat.stages.ate_twisted_meat.description>Sangat berurat dan berserabut - seperti memakan kanker. Aku ingin muntah.</AteTwistedMeat.stages.ate_twisted_meat.description>
+  <!-- EN: {0} became a ghoul -->
+  <BecameGhoul.stages.became_a_ghoul.label>{0} menjadi ghoul</BecameGhoul.stages.became_a_ghoul.label>
+  <!-- EN: That vacant look... Are they even in there anymore? -->
+  <BecameGhoul.stages.became_a_ghoul.description>Tatapan kosong itu... Apa mereka masih ada di sana?</BecameGhoul.stages.became_a_ghoul.description>
+  <!-- EN: bliss lobotomy -->
+  <BlissLobotomy.stages.bliss_lobotomy.label>lobotomi nikmat</BlissLobotomy.stages.bliss_lobotomy.label>
+  <!-- EN: Happy... good... happy... warm... -->
+  <BlissLobotomy.stages.bliss_lobotomy.description>Bahagia... enak... bahagia... hangat...</BlissLobotomy.stages.bliss_lobotomy.description>
+  <!-- EN: observed chimera -->
+  <Chimera.stages.observed_chimera.label>mengamati chimera</Chimera.stages.observed_chimera.label>
+  <!-- EN: That misshapen creature, the cracked whorled flesh... horrifying. -->
+  <Chimera.stages.observed_chimera.description>Makhluk cacat itu, daging berputar yang retak... mengerikan.</Chimera.stages.observed_chimera.description>
+  <!-- EN: closed the void -->
+  <ClosedTheVoid.stages.closed_the_void.label>menutup kehampaan</ClosedTheVoid.stages.closed_the_void.label>
+  <!-- EN: I can't believe it's finally over. -->
+  <ClosedTheVoid.stages.closed_the_void.description>Aku tidak percaya ini akhirnya selesai.</ClosedTheVoid.stages.closed_the_void.description>
+  <!-- EN: closed the void -->
+  <ClosedTheVoidOpinion.stages.closed_the_void.label>menutup kehampaan</ClosedTheVoidOpinion.stages.closed_the_void.label>
+  <!-- EN: unnatural darkness lifted -->
+  <DarknessLifted.stages.unnatural_darkness_lifted.label>kegelapan gaib terangkat</DarknessLifted.stages.unnatural_darkness_lifted.label>
+  <!-- EN: It's finally gone! I can breathe again. -->
+  <DarknessLifted.stages.unnatural_darkness_lifted.description>Akhirnya pergi! Aku bisa bernapas lagi.</DarknessLifted.stages.unnatural_darkness_lifted.description>
+  <!-- EN: embraced the void -->
+  <EmbracedTheVoid.stages.embraced_the_void.label>memeluk kehampaan</EmbracedTheVoid.stages.embraced_the_void.label>
+  <!-- EN: This is just the beginning. -->
+  <EmbracedTheVoid.stages.embraced_the_void.description>Ini baru permulaan.</EmbracedTheVoid.stages.embraced_the_void.description>
+  <!-- EN: healed me -->
+  <HealedMe.stages.healed_me.label>menyembuhkanku</HealedMe.stages.healed_me.label>
+  <!-- EN: {0} rambling -->
+  <HeardInhumanRambling.stages.rambling.label>{0} mengoceh</HeardInhumanRambling.stages.rambling.label>
+  <!-- EN: {OTHERPAWN_nameDef} is talking nonsense. Is {OTHERPAWN_pronoun} insane? -->
+  <HeardInhumanRambling.stages.rambling.description>{OTHERPAWN_nameDef} berbicara omong kosong. Apa {OTHERPAWN_pronoun} gila?</HeardInhumanRambling.stages.rambling.description>
+  <!-- EN: mutated my arm -->
+  <MutatedMyArm.stages.mutated_my_arm.label>memutasi lenganku</MutatedMyArm.stages.mutated_my_arm.label>
+  <!-- EN: cube joy -->
+  <PlayedWithCube.stages.cube_joy.label>kegembiraan kubus</PlayedWithCube.stages.cube_joy.label>
+  <!-- EN: My wonderful cube. My precious cube. I love it. It's so beautiful. -->
+  <PlayedWithCube.stages.cube_joy.description>Kubusku yang luar biasa. Kubusku yang berharga. Aku mencintainya. Sangat indah.</PlayedWithCube.stages.cube_joy.description>
+  <!-- EN: psychic ritual victim -->
+  <PsychicRitualVictim.stages.psychic_ritual_victim.label>korban ritual psikis</PsychicRitualVictim.stages.psychic_ritual_victim.label>
+  <!-- EN: They used me for their twisted ceremony. I'll never forget that horrid chanting. -->
+  <PsychicRitualVictim.stages.psychic_ritual_victim.description>Mereka menggunakanku untuk upacara bengkok mereka. Aku tidak akan pernah melupakan nyanyian mengerikan itu.</PsychicRitualVictim.stages.psychic_ritual_victim.description>
+  <!-- EN: unnatural corpse is angry -->
+  <UnnaturalCorpseDestroyed.stages.unnatural_corpse_is_angry.label>mayat gaib marah</UnnaturalCorpseDestroyed.stages.unnatural_corpse_is_angry.label>
+  <!-- EN: I can still feel the corpse. It's out there. It's thinking of me. It hates me. -->
+  <UnnaturalCorpseDestroyed.stages.unnatural_corpse_is_angry.description>Aku masih bisa merasakan mayat itu. Ia di luar sana. Ia memikirkanku. Ia membenciku.</UnnaturalCorpseDestroyed.stages.unnatural_corpse_is_angry.description>
+  <!-- EN: void catharsis -->
+  <VoidCatharsis.stages.void_catharsis.label>katarsis kehampaan</VoidCatharsis.stages.void_catharsis.label>
+  <!-- EN: There was a madness building in my mind. It's gone, for now. -->
+  <VoidCatharsis.stages.void_catharsis.description>Ada kegilaan yang menumpuk di pikiranku. Sudah pergi, untuk sekarang.</VoidCatharsis.stages.void_catharsis.description>
+  <!-- EN: void closed -->
+  <VoidClosed.stages.void_closed.label>kehampaan tertutup</VoidClosed.stages.void_closed.label>
+  <!-- EN: We can sleep easier now. Those things won't be coming back any time soon. -->
+  <VoidClosed.stages.void_closed.description>Kita bisa tidur lebih nyenyak sekarang. Makhluk-makhluk itu tidak akan datang lagi dalam waktu dekat.</VoidClosed.stages.void_closed.description>
+  <!-- EN: Void curiosity -->
+  <VoidCuriosity.stages.Void_curiosity.label>keingintahuan kehampaan</VoidCuriosity.stages.Void_curiosity.label>
+  <!-- EN: We should perform a void provocation ritual. Who knows what phenomena we might discover? -->
+  <VoidCuriosity.stages.Void_curiosity.description>Kita harus melakukan ritual provokasi kehampaan. Siapa tahu fenomena apa yang mungkin kita temukan?</VoidCuriosity.stages.Void_curiosity.description>
+  <!-- EN: Void curiosity satisfied -->
+  <VoidCuriositySatisfied.stages.Void_curiosity_satisfied.label>keingintahuan kehampaan terpuaskan</VoidCuriositySatisfied.stages.Void_curiosity_satisfied.label>
+  <!-- EN: I regret nothing. -->
+  <VoidCuriositySatisfied.stages.Void_curiosity_satisfied.description>Aku tidak menyesal apa pun.</VoidCuriositySatisfied.stages.Void_curiosity_satisfied.description>
+  <ObeliskAbduction.stages.obelisk_abduction-0.label>penculikan obelisk</ObeliskAbduction.stages.obelisk_abduction-0.label>
+  <ObeliskAbduction.stages.obelisk_abduction-0.description>Benda mengerikan itu memenjarakanku!</ObeliskAbduction.stages.obelisk_abduction-0.description>
+  <ObeliskAbduction.stages.obelisk_abduction-1.label>penculikan obelisk</ObeliskAbduction.stages.obelisk_abduction-1.label>
+  <ObeliskAbduction.stages.obelisk_abduction-1.description>Obelisk suci itu memilihku!</ObeliskAbduction.stages.obelisk_abduction-1.description>
+  <PsychicRitualGuilt.stages.guilt-0.label>rasa bersalah {RITUAL}</PsychicRitualGuilt.stages.guilt-0.label>
+  <PsychicRitualGuilt.stages.guilt-0.description>Rasanya salah telah ikut serta dalam ritual itu.</PsychicRitualGuilt.stages.guilt-0.description>
+  <PsychicRitualGuilt.stages.guilt-1.label>rasa bersalah {RITUAL}</PsychicRitualGuilt.stages.guilt-1.label>
+  <PsychicRitualGuilt.stages.guilt-1.description>Ritual itu adalah kejahatan terhadap korbannya. Aku seharusnya tidak berada di sana.</PsychicRitualGuilt.stages.guilt-1.description>
+  <PsychicRitualGuilt.stages.guilt-2.label>rasa bersalah {RITUAL}</PsychicRitualGuilt.stages.guilt-2.label>
+  <PsychicRitualGuilt.stages.guilt-2.description>Ritual itu tidak kurang dari penyiksaan. Itu jahat!</PsychicRitualGuilt.stages.guilt-2.description>
+</LanguageData>

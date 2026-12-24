@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: changing dryad caste of TargetA. -->
+  <ChangeTreeMode.reportString>mengubah kasta dryad TargetA.</ChangeTreeMode.reportString>
+  <!-- EN: creating cocoon. -->
+  <CreateAndEnterCocoon.reportString>membuat kepompong.</CreateAndEnterCocoon.reportString>
+  <!-- EN: creating healing pod. -->
+  <CreateAndEnterHealingPod.reportString>membuat pod penyembuh.</CreateAndEnterHealingPod.reportString>
+  <!-- EN: merging into TargetB. -->
+  <MergeIntoGaumakerPod.reportString>bergabung ke TargetB.</MergeIntoGaumakerPod.reportString>
+  <!-- EN: converting TargetA. -->
+  <PrisonerConvert.reportString>mengonversi TargetA.</PrisonerConvert.reportString>
+  <!-- EN: enslaving TargetA. -->
+  <PrisonerEnslave.reportString>memperbudak TargetA.</PrisonerEnslave.reportString>
+  <!-- EN: reducing will of TargetA. -->
+  <PrisonerReduceWill.reportString>mengurangi kemauan TargetA.</PrisonerReduceWill.reportString>
+  <!-- EN: pruning TargetA. -->
+  <PruneGauranlenTree.reportString>memangkas TargetA.</PruneGauranlenTree.reportString>
+  <!-- EN: returning to TargetA. -->
+  <ReturnToGauranlenTree.reportString>kembali ke TargetA.</ReturnToGauranlenTree.reportString>
+  <!-- EN: emancipating TargetA. -->
+  <SlaveEmancipation.reportString>mengemansipasi TargetA.</SlaveEmancipation.reportString>
+  <!-- EN: executing TargetA. -->
+  <SlaveExecution.reportString>mengeksekusi TargetA.</SlaveExecution.reportString>
+  <!-- EN: suppressing TargetA. -->
+  <SlaveSuppress.reportString>menekan TargetA.</SlaveSuppress.reportString>
+</LanguageData>

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: install pilot assistant -->
+  <InstallPilotAssistant.label>instal asisten pilot</InstallPilotAssistant.label>
+  <!-- EN: Install a pilot assistant. -->
+  <InstallPilotAssistant.description>Instal asisten pilot.</InstallPilotAssistant.description>
+  <!-- EN: Installing pilot assistant. -->
+  <InstallPilotAssistant.jobString>memasang asisten pilot</InstallPilotAssistant.jobString>
+  <!-- EN: install vacskin gland -->
+  <InstallVacskinGland.label>pasang kelenjar vakum</InstallVacskinGland.label>
+  <!-- EN: Install a vacskin gland. -->
+  <InstallVacskinGland.description>Pasang kelenjar vakum.</InstallVacskinGland.description>
+  <!-- EN: Installing vacskin gland. -->
+  <InstallVacskinGland.jobString>memasang kelenjar vakum</InstallVacskinGland.jobString>
+  <!-- EN: remove pilot assistant -->
+  <RemovePilotAssistant.label>hapus asisten pilot</RemovePilotAssistant.label>
+  <!-- EN: Remove pilot assistant. -->
+  <RemovePilotAssistant.description>Hapus asisten pilot.</RemovePilotAssistant.description>
+  <!-- EN: Removing pilot assistant. -->
+  <RemovePilotAssistant.jobString>menghapus asisten pilot</RemovePilotAssistant.jobString>
+  <!-- EN: remove vacskin gland -->
+  <RemoveVacskinGland.label>menghilangkan kelenjar vakum</RemoveVacskinGland.label>
+  <!-- EN: Remove vacskin gland. -->
+  <RemoveVacskinGland.description>Hapus kelenjar vakum.</RemoveVacskinGland.description>
+  <!-- EN: Removing vacskin gland. -->
+  <RemoveVacskinGland.jobString>mengeluarkan kelenjar kulit vakum</RemoveVacskinGland.jobString>
+  <InstallBloodWarmer.label>pasang penghangat darah</InstallBloodWarmer.label>
+  <InstallBloodWarmer.description>Pasang penghangat darah.</InstallBloodWarmer.description>
+  <InstallBloodWarmer.jobString>Memasang penghangat darah.</InstallBloodWarmer.jobString>
+</LanguageData>

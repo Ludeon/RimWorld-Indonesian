@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>terminalHackedMessage-&gt;Terminal hacked. {COUNT} / [terminalCount] complete.</li>
+    <li>allTerminalsHackedMessage-&gt;You've hacked all of the terminals and discovered secret information about [relic_name]! You can now leave.</li>
+  -->
+  <AncientComplex_Standard.questContentRules.rulesStrings>
+    <li>terminalHackedMessage-&gt;Terminal diretas. {COUNT} / [terminalCount] selesai.</li>
+    <li>allTerminalsHackedMessage-&gt;Kamu telah meretas semua terminal dan menemukan informasi rahasia tentang [relic_name]! Kamu kini dapat pergi.</li>
+  </AncientComplex_Standard.questContentRules.rulesStrings>
+  <!-- EN:
+    <li>questDescription-&gt;You've learned of an ancient complex nearby. It is said to contain information about [relic_name].\n\nIf you can break into the structure and hack the computers inside, you can collect the information.\n\nWatch out - there may be all manner of dangers inside, and other enemies may also be attracted by activity at the structure.</li>
+  -->
+  <AncientComplex_Standard.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Kamu telah mengetahui kompleks kuno di dekatnya. Dikatakan berisi informasi tentang [relic_name].\n\nBila kamu dapat membobol struktur dan meretas komputer di dalamnya, kamu dapat mengumpulkan informasi.\n\nHati-hati - mungkin ada segala macam bahaya di dalamnya, dan musuh lain juga mungkin tertarik oleh aktivitas di struktur.</li>
+  </AncientComplex_Standard.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName(p=6)-&gt;The [complexAdj] [complex]</li>
+    <li>questName-&gt;The [dig]</li>
+    <li>complexAdj-&gt;ancient</li>
+    <li>complexAdj-&gt;old</li>
+    <li>complexAdj-&gt;dusty</li>
+    <li>complexAdj-&gt;secret</li>
+    <li>complex-&gt;complex</li>
+    <li>complex-&gt;compound</li>
+    <li>complex-&gt;installation</li>
+    <li>dig-&gt;dig</li>
+    <li>dig-&gt;excavation</li>
+  -->
+  <AncientComplex_Standard.questNameRules.rulesStrings>
+    <li>questName(p=6)-&gt;[complex] [complexAdj]</li>
+    <li>questName-&gt;[dig]</li>
+    <li>complexAdj-&gt;kuno</li>
+    <li>complexAdj-&gt;tua</li>
+    <li>complexAdj-&gt;berdebu</li>
+    <li>complexAdj-&gt;rahasia</li>
+    <li>complex-&gt;kompleks</li>
+    <li>complex-&gt;kompleks</li>
+    <li>complex-&gt;instalasi</li>
+    <li>dig-&gt;penggalian</li>
+    <li>dig-&gt;ekskavasi</li>
+  </AncientComplex_Standard.questNameRules.rulesStrings>
+</LanguageData>

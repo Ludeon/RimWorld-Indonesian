@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <OpportunitySite_ItemStash.questNameRules.rulesStrings>
+    <li>questName(priority=1)-&gt;[stash] [treasure] [asker_nameDef]</li>
+    <li>questName-&gt;[stash] [treasure]</li>
+    <li>stash-&gt;Persembunyian</li>
+    <li>stash-&gt;Simpanan</li>
+    <li>stash-&gt;Koleksi</li>
+    <li>stash-&gt;Gubuk</li>
+    <li>treasure-&gt;Harta</li>
+    <li>treasure-&gt;Barang berharga</li>
+    <li>treasure-&gt;Kekayaan</li>
+    <li>treasure-&gt;Harta</li>
+    <li>treasure-&gt;Perbekalan</li>
+  </OpportunitySite_ItemStash.questNameRules.rulesStrings>
+  <OpportunitySite_ItemStash.questDescriptionRules.rulesStrings>
+    <li>questDescription(askerIsNull==true)-&gt;Kita telah menyadap pesan tentang kumpulan barang berharga senilai [itemStashContentsValue] tidak jauh dari [map_definite]. Kumpulan itu terdiri dari:\n\n[itemStashContents]\n\nTampaknya [allSitePartsDescriptionsExceptFirst]</li>
+    <li>questDescription(asker_factionLeader==True)-&gt;[asker_nameDef], [asker_faction_leaderTitle] dari [asker_faction_name], telah memberitahu kita tentang kumpulan barang berharga senilai [itemStashContentsValue] tidak jauh dari kita. Kumpulan itu terdiri dari:\n\n[itemStashContents]\n\n[asker_label] mengatakan bahwa [allSitePartsDescriptionsExceptFirst]</li>
+  </OpportunitySite_ItemStash.questDescriptionRules.rulesStrings>
+</LanguageData>

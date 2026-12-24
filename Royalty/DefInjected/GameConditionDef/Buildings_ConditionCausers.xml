@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: climate adjustment -->
+  <ClimateAdjustment.label>penyesuaian iklim</ClimateAdjustment.label>
+  <!-- EN: A nearby climate adjuster is shifting the temperature. -->
+  <ClimateAdjustment.description>Sebuah penyesuai iklim di dekat sini sedang menggeser suhu.</ClimateAdjustment.description>
+  <!-- EN: A climate adjuster machine has begun shifting the temperature. -->
+  <ClimateAdjustment.letterText>Sebuah mesin penyesuai iklim telah mulai menggeser suhu.</ClimateAdjustment.letterText>
+  <!-- EN: EMI field -->
+  <EMIField.label>medan EMI</EMIField.label>
+  <!-- EN: An electromagnetic interference dynamo is projecting an EM interference field, disabling electrical devices. -->
+  <EMIField.description>Sebuah dinamo interferensi elektromagnetik memancarkan medan interferensi EMI, menonaktifkan perangkat listrik.</EMIField.description>
+  <!-- EN: a distant EMI dynamo will blast [map_definite] with an EMI field, shutting down electrical devices for [gameConditionDuration_duration] -->
+  <EMIField.descriptionFuture>sebuah dinamo EMI di kejauhan akan menyemprotkan [map_definite] dengan medan EMI, mematikan perangkat listrik selama [gameConditionDuration_duration]</EMIField.descriptionFuture>
+  <!-- EN: The EMI field has disappeared. -->
+  <EMIField.endMessage>Medan EMI telah menghilang.</EMIField.endMessage>
+  <!-- EN: An EMI field has been generated. It is disabling electrical devices. -->
+  <EMIField.letterText>Sebuah medan EMI telah terbentuk. Medan itu menonaktifkan perangkat listrik.</EMIField.letterText>
+  <!-- EN: giant smoke cloud -->
+  <GiantSmokeCloud.label>awan asap raksasa</GiantSmokeCloud.label>
+  <!-- EN: A nearby smoke spewer is reducing sunlight in this region. -->
+  <GiantSmokeCloud.description>Sebuah peniup asap di dekat sini sedang mengurangi sinar matahari di wilayah ini.</GiantSmokeCloud.description>
+  <!-- EN: A smoke spewer machine has begun obscuring the sun. -->
+  <GiantSmokeCloud.letterText>Sebuah mesin peniup asap telah mulai menutupi matahari.</GiantSmokeCloud.letterText>
+  <!-- EN: psychic suppression -->
+  <PsychicSuppression.label>penindasan psikis</PsychicSuppression.label>
+  <!-- EN: A psychic suppression field is affecting {0}s and reducing their consciousness. The effect is modulated by an individual's psychic sensitivity. -->
+  <PsychicSuppression.description>Sebuah medan penindasan psikis memengaruhi {0} dan mengurangi kesadaran mereka. Efek itu dimodulasi oleh kepekaan psikis individu.</PsychicSuppression.description>
+  <!-- EN: a psychic suppression wave will reduce the consciousness of all [psychicSuppressorGender]s around [map_definite] for [gameConditionDuration_duration] -->
+  <PsychicSuppression.descriptionFuture>sebuah gelombang penindasan psikis akan mengurangi kesadaran semua [psychicSuppressorGender] di sekitar [map_definite] selama [gameConditionDuration_duration]</PsychicSuppression.descriptionFuture>
+  <!-- EN: The psychic suppressor field has dissipated. -->
+  <PsychicSuppression.endMessage>Medan penekan psikis telah terurai.</PsychicSuppression.endMessage>
+  <!-- EN: A psychic suppressor field has begun reducing the consciousness of {0}s across the whole region. The effect is modulated by an individual's psychic sensitivity. -->
+  <PsychicSuppression.letterText>Sebuah medan penekan psikis telah mulai mengurangi kesadaran {0} di seluruh wilayah. Efek itu dimodulasi oleh kepekaan psikis individu.</PsychicSuppression.letterText>
+  <!-- EN: sun blocked -->
+  <SunBlocker.label>matahari terhalang</SunBlocker.label>
+  <!-- EN: A nearby sun blocker machine is turning the upper atmosphere opaque, blocking the sun. -->
+  <SunBlocker.description>Sebuah mesin penghalang matahari di dekat sini sedang membuat atmosfer atas menjadi buram, menghalangi matahari.</SunBlocker.description>
+  <!-- EN: A sun blocker machine has begun blocking the sun. -->
+  <SunBlocker.letterText>Sebuah mesin penghalang matahari telah mulai menghalangi matahari.</SunBlocker.letterText>
+  <!-- EN: toxic spewer -->
+  <ToxicSpewer.label>peniup racun</ToxicSpewer.label>
+  <!-- EN: A nearby toxic spewer is blanketing this whole region with poison. -->
+  <ToxicSpewer.description>Sebuah peniup racun di dekat sini sedang menyelimuti seluruh wilayah ini dengan racun.</ToxicSpewer.description>
+  <!-- EN: A toxic spewer machine has begun blanketing the whole region with poison. -->
+  <ToxicSpewer.letterText>Sebuah mesin peniup racun telah mulai menyelimuti seluruh wilayah dengan racun.</ToxicSpewer.letterText>
+  <!-- EN: forced weather -->
+  <WeatherController.label>cuaca paksa</WeatherController.label>
+  <!-- EN: A nearby weather controller is forcing the weather into this configuration. -->
+  <WeatherController.description>Sebuah pengendali cuaca di dekat sini sedang memaksa cuaca ke konfigurasi ini.</WeatherController.description>
+  <!-- EN: a weather-control system will force the weather around [map_definite] to be [forcedWeather_indefinite] for [gameConditionDuration_duration] -->
+  <WeatherController.descriptionFuture>sebuah sistem pengendali cuaca akan memaksa cuaca di sekitar [map_definite] menjadi [forcedWeather_indefinite] selama [gameConditionDuration_duration]</WeatherController.descriptionFuture>
+  <!-- EN: The weather controller is no longer changing the weather. -->
+  <WeatherController.endMessage>Pengendali cuaca tidak lagi mengubah cuaca.</WeatherController.endMessage>
+  <!-- EN: A weather controller machine has begun affecting the weather. -->
+  <WeatherController.letterText>Sebuah mesin pengendali cuaca telah mulai memengaruhi cuaca.</WeatherController.letterText>
+</LanguageData>

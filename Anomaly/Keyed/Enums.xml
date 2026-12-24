@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: none -->
+  <HateChantDroneLevel_None>tidak ada</HateChantDroneLevel_None>
+  <!-- EN: whispers -->
+  <HateChantDroneLevel_VeryLow>bisikan</HateChantDroneLevel_VeryLow>
+  <!-- EN: quiet -->
+  <HateChantDroneLevel_Low>pelan</HateChantDroneLevel_Low>
+  <!-- EN: moderate -->
+  <HateChantDroneLevel_Medium>sedang</HateChantDroneLevel_Medium>
+  <!-- EN: loud -->
+  <HateChantDroneLevel_High>keras</HateChantDroneLevel_High>
+  <!-- EN: extreme -->
+  <HateChantDroneLevel_Extreme>ekstrem</HateChantDroneLevel_Extreme>
+  <!-- EN: Disabled -->
+  <MonolithGenerationMethod_Disabled>Dinonaktifkan</MonolithGenerationMethod_Disabled>
+  <!-- EN: Near colonists -->
+  <MonolithGenerationMethod_NearColonists>Dekat kolonis</MonolithGenerationMethod_NearColonists>
+</LanguageData>

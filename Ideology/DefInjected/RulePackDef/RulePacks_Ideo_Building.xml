@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>buildingName-&gt;altar</li>
+    <li>buildingName-&gt;shrine</li>
+    <li>buildingName-&gt;chancel</li>
+    <li>buildingName-&gt;platform</li>
+  -->
+  <NamerAltar.rulePack.rulesStrings>
+    <li>buildingName-&gt;altar</li>
+    <li>buildingName-&gt;kuil</li>
+    <li>buildingName-&gt;kansei</li>
+    <li>buildingName-&gt;platform</li>
+  </NamerAltar.rulePack.rulesStrings>
+  <!-- EN:
+    <li>buildingName-&gt;totem</li>
+    <li>buildingName-&gt;effigy</li>
+    <li>buildingName-&gt;pyre</li>
+  -->
+  <NamerBurnTarget.rulePack.rulesStrings>
+    <li>buildingName-&gt;totem</li>
+    <li>buildingName-&gt;patung tiruan</li>
+    <li>buildingName-&gt;tumpukan kayu bakar</li>
+  </NamerBurnTarget.rulePack.rulesStrings>
+  <!-- EN:
+    <li>buildingName-&gt;platter</li>
+    <li>buildingName-&gt;dish</li>
+    <li>buildingName-&gt;feast</li>
+    <li>buildingName-&gt;manpork</li>
+  -->
+  <NamerCannibalPlatter.rulePack.rulesStrings>
+    <li>buildingName-&gt;piring</li>
+    <li>buildingName-&gt;hidangan</li>
+    <li>buildingName-&gt;pesta</li>
+    <li>buildingName-&gt;manpork</li>
+  </NamerCannibalPlatter.rulePack.rulesStrings>
+  <!-- EN:
+    <li>buildingName-&gt;tree</li>
+    <li>buildingName-&gt;pine</li>
+  -->
+  <NamerChristmasTree.rulePack.rulesStrings>
+    <li>buildingName-&gt;pohon</li>
+    <li>buildingName-&gt;pinus</li>
+  </NamerChristmasTree.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_ideoBuildingName(p=2)-&gt;[memeAdjective] [buildingName]</li>
+    <li>r_ideoBuildingName-&gt;[buildingName] of [chosenTheme]</li>
+    <li>r_ideoBuildingName-&gt;[chosenAdjective] [buildingName]</li>
+    <li>r_ideoBuildingName-&gt;[keyDeity]'s [buildingName]</li>
+    <li>r_ideoBuildingName-&gt;[buildingName] of [keyDeity]</li>
+    <li>r_ideoBuildingName-&gt;[buildingName] of [memeConcept]</li>
+    <li>r_ideoBuildingName-&gt;[buildingName] of [chosenIdeoName]</li>
+  -->
+  <NamerIdeoBuilding.rulePack.rulesStrings>
+    <li>r_ideoBuildingName(p=2)-&gt;[memeAdjective] [buildingName]</li>
+    <li>r_ideoBuildingName-&gt;[buildingName] dari [chosenTheme]</li>
+    <li>r_ideoBuildingName-&gt;[chosenAdjective] [buildingName]</li>
+    <li>r_ideoBuildingName-&gt;[buildingName] milik [keyDeity]</li>
+    <li>r_ideoBuildingName-&gt;[buildingName] dari [keyDeity]</li>
+    <li>r_ideoBuildingName-&gt;[buildingName] dari [memeConcept]</li>
+    <li>r_ideoBuildingName-&gt;[buildingName] dari [chosenIdeoName]</li>
+  </NamerIdeoBuilding.rulePack.rulesStrings>
+  <!-- EN:
+    <li>buildingName-&gt;ideogram</li>
+    <li>buildingName-&gt;symbol</li>
+    <li>buildingName-&gt;mark</li>
+    <li>buildingName-&gt;shape</li>
+    <li>buildingName-&gt;emblem</li>
+    <li>buildingName-&gt;figure</li>
+    <li>buildingName-&gt;image</li>
+    <li>buildingName-&gt;logo</li>
+  -->
+  <NamerIdeogram.rulePack.rulesStrings>
+    <li>buildingName-&gt;ideogram</li>
+    <li>buildingName-&gt;simbol</li>
+    <li>buildingName-&gt;tanda</li>
+    <li>buildingName-&gt;bentuk</li>
+    <li>buildingName-&gt;lambang</li>
+    <li>buildingName-&gt;wujud</li>
+    <li>buildingName-&gt;gambar</li>
+    <li>buildingName-&gt;logo</li>
+  </NamerIdeogram.rulePack.rulesStrings>
+  <!-- EN:
+    <li>buildingName-&gt;statue</li>
+    <li>buildingName-&gt;sculpture</li>
+    <li>buildingName-&gt;carving</li>
+    <li>buildingName-&gt;image</li>
+    <li>buildingName-&gt;form</li>
+    <li>buildingName-&gt;shape</li>
+  -->
+  <NamerIdeoSculpture.rulePack.rulesStrings>
+    <li>buildingName-&gt;patung</li>
+    <li>buildingName-&gt;pahatan</li>
+    <li>buildingName-&gt;ukiran</li>
+    <li>buildingName-&gt;citra</li>
+    <li>buildingName-&gt;wujud</li>
+    <li>buildingName-&gt;bentuk</li>
+  </NamerIdeoSculpture.rulePack.rulesStrings>
+  <!-- EN:
+    <li>buildingName-&gt;smoker</li>
+    <li>buildingName-&gt;gasser</li>
+    <li>buildingName-&gt;fumer</li>
+    <li>buildingName-&gt;smolderer</li>
+  -->
+  <NamerSmoker.rulePack.rulesStrings>
+    <li>buildingName-&gt;perokok</li>
+    <li>buildingName-&gt;penggas</li>
+    <li>buildingName-&gt;pengasap</li>
+    <li>buildingName-&gt;pembara</li>
+  </NamerSmoker.rulePack.rulesStrings>
+</LanguageData>

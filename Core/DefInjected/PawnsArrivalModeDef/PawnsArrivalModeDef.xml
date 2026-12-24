@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <EdgeWalkIn.textEnemy>Sebelompok {0} dari {1} telah tiba di dekat sini.</EdgeWalkIn.textEnemy>
+  <EdgeWalkIn.textFriendly>Sebelompok {0} yang ramah dari {1} telah tiba di dekat sini.</EdgeWalkIn.textFriendly>
+  <EdgeWalkIn.textWillArrive>{0_pawnsPluralDef} akan tiba dengan berjalan kaki.</EdgeWalkIn.textWillArrive>
+  <EdgeDrop.textEnemy>Sebelompok {0} dari {1} telah tiba dalam kapsul pengiriman di dekat sini.</EdgeDrop.textEnemy>
+  <EdgeDrop.textFriendly>Sebelompok {0} yang ramah dari {1} telah tiba dalam kapsul pengiriman di dekat sini.</EdgeDrop.textFriendly>
+  <EdgeDrop.textWillArrive>{0_pawnsPluralDef} akan tiba dalam kapsul pengiriman.</EdgeDrop.textWillArrive>
+  <EdgeWalkInGroups.textEnemy>{0} dari {1} telah tiba di dekat sini, mendekati dari sudut yang berbeda.</EdgeWalkInGroups.textEnemy>
+  <EdgeWalkInGroups.textFriendly>{0} yang ramah dari {1} telah tiba di dekat sini, mendekati dari sudut yang berbeda.</EdgeWalkInGroups.textFriendly>
+  <EdgeWalkInGroups.textWillArrive>{0_pawnsPluralDef} akan tiba dengan berjalan kaki, mendekati dari beberapa sudut sekaligus.</EdgeWalkInGroups.textWillArrive>
+  <EdgeDropGroups.textEnemy>Beberapa kelompok terpisah dari {0} dari {1} telah tiba dalam kapsul pengiriman di dekat sini.</EdgeDropGroups.textEnemy>
+  <EdgeDropGroups.textFriendly>Beberapa kelompok terpisah dari {0} yang ramah dari {1} telah tiba dalam kapsul pengiriman di dekat sini.</EdgeDropGroups.textFriendly>
+  <EdgeDropGroups.textWillArrive>Beberapa kelompok terpisah dari {0_pawnsPluralDef} akan tiba dalam kapsul pengiriman.</EdgeDropGroups.textWillArrive>
+  <CenterDrop.textEnemy>Sebelompok {0} dari {1} telah jatuh tepat di atas kamu!</CenterDrop.textEnemy>
+  <CenterDrop.textFriendly>Sebelompok {0} yang ramah dari {1} telah jatuh tepat di atas kamu!</CenterDrop.textFriendly>
+  <CenterDrop.textWillArrive>{0_pawnsPluralDef} akan tiba dalam kapsul pengiriman tepat di atas kamu.</CenterDrop.textWillArrive>
+  <RandomDrop.textEnemy>Sebelompok {0} dari {1} telah tiba dalam kapsul pengiriman. Kapsul mereka rusak dan mendarat tersebar di seluruh area!</RandomDrop.textEnemy>
+  <RandomDrop.textFriendly>Sebelompok {0} yang ramah dari {1} telah tiba dalam kapsul pengiriman. Kapsul mereka rusak dan mendarat tersebar di seluruh area!</RandomDrop.textFriendly>
+  <RandomDrop.textWillArrive>{0_pawnsPluralDef} akan tiba dalam kapsul pengiriman.</RandomDrop.textWillArrive>
+  <MechClusterDrop.textEnemy>Sebuah klaster mekanoid {0} telah mendarat dalam kapsul pengiriman di dekat sini.</MechClusterDrop.textEnemy>
+  <MechClusterDrop.textWillArrive>Klaster mekanoid akan tiba dalam kapsul pengiriman.</MechClusterDrop.textWillArrive>
+  <EmergeFromWater.textEnemy>Beberapa {0} muncul dari air.</EmergeFromWater.textEnemy>
+  <EmergeFromWater.textWillArrive>{0_pawnsPluralDef} akan muncul dari air.</EmergeFromWater.textWillArrive>
+  <EdgeWalkInDistributed.textEnemy>Sebelompok {0} dari {1} telah tiba dari segala arah.</EdgeWalkInDistributed.textEnemy>
+  <EdgeWalkInDistributed.textFriendly>Sebelompok {0} yang ramah dari {1} telah tiba dari segala arah.</EdgeWalkInDistributed.textFriendly>
+  <EdgeWalkInDistributed.textWillArrive>{0_pawnsPluralDef} akan tiba dengan berjalan kaki dari segala arah.</EdgeWalkInDistributed.textWillArrive>
+  <SpecificDropDebug.textEnemy>Sebelompok {0} dari {1} telah tiba dalam kapsul pengiriman di dekat sini.</SpecificDropDebug.textEnemy>
+  <SpecificDropDebug.textFriendly>Sebelompok {0} yang ramah dari {1} telah tiba dalam kapsul pengiriman di dekat sini.</SpecificDropDebug.textFriendly>
+  <SpecificDropDebug.textWillArrive>{0_pawnsPluralDef} akan tiba dalam kapsul pengiriman.</SpecificDropDebug.textWillArrive>
+</LanguageData>

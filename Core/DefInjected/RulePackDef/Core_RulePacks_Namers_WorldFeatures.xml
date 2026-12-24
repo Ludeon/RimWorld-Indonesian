@@ -1,0 +1,253 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <WorldFeatureNamerCommon.rulePack.rulesStrings>
+    <li>r_name-&gt;[narrative_name] [terrain_word]</li>
+    <li>r_name(p=0.05)-&gt;[storyname] [terrain_word]</li>
+    <li>narrative_name(p=12)-&gt;[WordTribal]</li>
+    <li>narrative_name(p=12)-&gt;[PlaceOutlander]</li>
+    <li>narrative_name-&gt;[Color][NaturalObject]</li>
+    <li>narrative_name-&gt;[AdjectiveNatural][BodyPart]</li>
+    <li>narrative_name-&gt;[Animal]</li>
+    <li>narrative_name-&gt;[Color]</li>
+    <li>narrative_name-&gt;[Color][Animal]</li>
+    <li>narrative_name-&gt;[AdjectiveNatural][Animal]</li>
+    <li>narrative_name-&gt;[Animal][BodyPart]</li>
+    <li>narrative_name-&gt;[Color] [Animal]</li>
+    <li>narrative_name-&gt;[AdjectiveNatural] [Animal]</li>
+    <li>narrative_name-&gt;[Animal] [BodyPart]</li>
+    <li>storyname(p=50)-&gt;[story_result] [subject]</li>
+    <li>storyname(p=2)-&gt;[BodyPart] [subject]</li>
+    <li>storyname-&gt;[Gore] [subject]</li>
+    <li>subject(p=5)-&gt;[NamePerson]</li>
+    <li>subject-&gt;[Animal]</li>
+    <li>subject-&gt;[WordTribal]</li>
+    <li>subject-&gt;[PlaceOutlander]</li>
+    <li>story_result-&gt;kebodohan</li>
+    <li>story_result-&gt;keburukan</li>
+    <li>story_result-&gt;kegilaan</li>
+    <li>story_result-&gt;kesalahan</li>
+    <li>story_result-&gt;kesalahan</li>
+    <li>story_result-&gt;kesalahan</li>
+    <li>story_result-&gt;khayalan</li>
+    <li>story_result-&gt;sukacita</li>
+    <li>story_result-&gt;sukacita</li>
+    <li>story_result-&gt;rasa takjub</li>
+    <li>story_result-&gt;kebanggaan</li>
+    <li>story_result-&gt;permata</li>
+    <li>story_result-&gt;hadiah</li>
+    <li>story_result-&gt;karunia</li>
+    <li>story_result-&gt;menghormati</li>
+    <li>story_result-&gt;jackpot</li>
+    <li>story_result-&gt;piala</li>
+    <li>story_result-&gt;kesombongan</li>
+    <li>story_result-&gt;kesombongan</li>
+    <li>story_result-&gt;berdiri</li>
+    <li>story_result-&gt;kehilangan</li>
+    <li>story_result-&gt;utang</li>
+    <li>story_result-&gt;runtuh</li>
+    <li>story_result-&gt;pengrusakan</li>
+    <li>story_result-&gt;bencana alam</li>
+    <li>story_result-&gt;menghancurkan</li>
+    <li>story_result-&gt;kehancuran</li>
+    <li>story_result-&gt;kehancuran</li>
+    <li>story_result-&gt;kejatuhan</li>
+    <li>story_result-&gt;akhir</li>
+    <li>story_result-&gt;masa pensiun</li>
+    <li>story_result-&gt;pencapaian</li>
+    <li>story_result-&gt;akhir</li>
+    <li>story_result-&gt;menggertak</li>
+    <li>story_result-&gt;tipu</li>
+    <li>story_result-&gt;tipu muslihat</li>
+    <li>story_result-&gt;fasad</li>
+    <li>story_result-&gt;tipuan</li>
+  </WorldFeatureNamerCommon.rulePack.rulesStrings>
+  <NamerMountainRange.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;pasang [narrative_name]</li>
+    <li>terrain_word(p=5)-&gt;pegunungan</li>
+    <li>terrain_word(p=2)-&gt;jangkauan</li>
+    <li>terrain_word-&gt;puncak</li>
+    <li>terrain_word-&gt;perbukitan</li>
+    <li>terrain_word-&gt;tebing</li>
+  </NamerMountainRange.rulePack.rulesStrings>
+  <NamerArchipelago.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;pulau [narrative_name]</li>
+    <li>terrain_word(p=4)-&gt;kepulauan</li>
+    <li>terrain_word(p=3)-&gt;pulau-pulau</li>
+    <li>terrain_word(p=3)-&gt;kepulauan</li>
+    <li>terrain_word-&gt;karang</li>
+    <li>terrain_word-&gt;atol</li>
+    <li>terrain_word-&gt;batu</li>
+    <li>terrain_word-&gt;pulau kecil</li>
+    <li>terrain_word-&gt;poin</li>
+    <li>terrain_word-&gt;rantai</li>
+  </NamerArchipelago.rulePack.rulesStrings>
+  <NamerIsland.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;pulau [narrative_name]</li>
+    <li>terrain_word(p=4)-&gt;pulau</li>
+    <li>terrain_word(p=2)-&gt;pulau kecil</li>
+    <li>terrain_word-&gt;karang</li>
+    <li>terrain_word-&gt;atol</li>
+    <li>terrain_word-&gt;batu</li>
+    <li>terrain_word-&gt;pulau kecil</li>
+    <li>terrain_word-&gt;titik</li>
+  </NamerIsland.rulePack.rulesStrings>
+  <NamerPeninsula.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;titik [narrative_name]</li>
+    <li>r_name(p=0.2)-&gt;tanjung [narrative_name]</li>
+    <li>terrain_word(p=5)-&gt;semenanjung</li>
+    <li>terrain_word(p=2)-&gt;titik</li>
+    <li>terrain_word-&gt;tanjung</li>
+    <li>terrain_word-&gt;tanjung</li>
+    <li>terrain_word-&gt;klakson</li>
+  </NamerPeninsula.rulePack.rulesStrings>
+  <NamerBay.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;jurang [narrative_name]</li>
+    <li>terrain_word(p=6)-&gt;teluk</li>
+    <li>terrain_word-&gt;gelung</li>
+    <li>terrain_word-&gt;teluk</li>
+    <li>terrain_word-&gt;pelabuhan</li>
+    <li>terrain_word-&gt;teluk kecil</li>
+  </NamerBay.rulePack.rulesStrings>
+  <NamerLake.rulePack.rulesStrings>
+    <li>r_name-&gt;danau [narrative_name]</li>
+    <li>terrain_word(p=6)-&gt;danau</li>
+    <li>terrain_word-&gt;kolam</li>
+    <li>terrain_word-&gt;baskom</li>
+    <li>terrain_word-&gt;waduk</li>
+    <li>terrain_word(p=0.3)-&gt;genangan air</li>
+    <li>terrain_word(p=0.3)-&gt;danau</li>
+  </NamerLake.rulePack.rulesStrings>
+  <NamerSea.rulePack.rulesStrings>
+    <li>terrain_word(p=6)-&gt;laut</li>
+    <li>terrain_word-&gt;laguna</li>
+    <li>terrain_word-&gt;laut</li>
+  </NamerSea.rulePack.rulesStrings>
+  <NamerOcean.rulePack.rulesStrings>
+    <li>r_name(p=0.4)-&gt;[ocean_adjective] [narrative_name]</li>
+    <li>ocean_adjective-&gt;biru</li>
+    <li>ocean_adjective-&gt;putih</li>
+    <li>ocean_adjective-&gt;abu-abu</li>
+    <li>ocean_adjective-&gt;jernih</li>
+    <li>ocean_adjective-&gt;berangin</li>
+    <li>ocean_adjective-&gt;penuh badai</li>
+    <li>ocean_adjective-&gt;tenang</li>
+    <li>ocean_adjective-&gt;luas</li>
+    <li>ocean_adjective-&gt;tak ada habisnya</li>
+    <li>ocean_adjective-&gt;datar</li>
+    <li>ocean_adjective-&gt;tetap</li>
+    <li>ocean_adjective-&gt;bergelombang</li>
+    <li>ocean_adjective-&gt;lembut</li>
+    <li>terrain_word(p=6)-&gt;laut</li>
+    <li>terrain_word(p=3)-&gt;laut</li>
+    <li>terrain_word-&gt;bentangan</li>
+  </NamerOcean.rulePack.rulesStrings>
+  <NamerDesert.rulePack.rulesStrings>
+    <li>r_name(p=0.4)-&gt;[desert_adjective] [narrative_name]</li>
+    <li>desert_adjective-&gt;datar</li>
+    <li>desert_adjective-&gt;putih</li>
+    <li>desert_adjective-&gt;tak ada habisnya</li>
+    <li>desert_adjective-&gt;kejam</li>
+    <li>desert_adjective-&gt;kering</li>
+    <li>desert_adjective-&gt;kering</li>
+    <li>desert_adjective-&gt;panjang</li>
+    <li>desert_adjective-&gt;terjemur</li>
+    <li>desert_adjective-&gt;cerah</li>
+    <li>desert_adjective-&gt;mempesona</li>
+    <li>desert_adjective-&gt;panas</li>
+    <li>desert_adjective-&gt;berkeringat</li>
+    <li>desert_adjective-&gt;berpasir</li>
+    <li>desert_adjective-&gt;berbatu-batu</li>
+    <li>terrain_word(p=6)-&gt;gurun</li>
+    <li>terrain_word-&gt;dataran tinggi</li>
+    <li>terrain_word-&gt;flat</li>
+    <li>terrain_word-&gt;baskom</li>
+    <li>terrain_word-&gt;limbah</li>
+    <li>terrain_word-&gt;gurun</li>
+    <li>terrain_word-&gt;tandus</li>
+  </NamerDesert.rulePack.rulesStrings>
+  <NamerSwamp.rulePack.rulesStrings>
+    <li>r_name(p=0.1)-&gt;fen [narrative_name]</li>
+    <li>r_name(p=0.3)-&gt;[swamp_adjective] [narrative_name]</li>
+    <li>swamp_adjective-&gt;basah</li>
+    <li>swamp_adjective-&gt;beruap</li>
+    <li>swamp_adjective-&gt;tersedak</li>
+    <li>swamp_adjective-&gt;busuk</li>
+    <li>swamp_adjective-&gt;membusuk</li>
+    <li>swamp_adjective-&gt;ditumbuhi terlalu banyak</li>
+    <li>swamp_adjective-&gt;kusut</li>
+    <li>swamp_adjective-&gt;anggur</li>
+    <li>swamp_adjective-&gt;berduri</li>
+    <li>terrain_word(p=6)-&gt;rawa</li>
+    <li>terrain_word-&gt;baskom</li>
+    <li>terrain_word-&gt;lahan basah</li>
+    <li>terrain_word-&gt;rawa</li>
+    <li>terrain_word-&gt;rawa</li>
+    <li>terrain_word-&gt;rawa</li>
+    <li>terrain_word-&gt;rawa</li>
+  </NamerSwamp.rulePack.rulesStrings>
+  <NamerTropicalRainforest.rulePack.rulesStrings>
+    <li>r_name(p=0.3)-&gt;[rainforest_adjective] [narrative_name]</li>
+    <li>rainforest_adjective-&gt;basah</li>
+    <li>rainforest_adjective-&gt;beruap</li>
+    <li>rainforest_adjective-&gt;tersedak</li>
+    <li>rainforest_adjective-&gt;ditumbuhi terlalu banyak</li>
+    <li>rainforest_adjective-&gt;kusut</li>
+    <li>rainforest_adjective-&gt;anggur</li>
+    <li>rainforest_adjective-&gt;berduri</li>
+    <li>terrain_word(p=6)-&gt;hutan hujan</li>
+    <li>terrain_word(p=3)-&gt;hutan</li>
+    <li>terrain_word-&gt;hutan</li>
+    <li>terrain_word-&gt;belukar</li>
+    <li>terrain_word-&gt;hutan</li>
+    <li>terrain_word-&gt;menjerat</li>
+  </NamerTropicalRainforest.rulePack.rulesStrings>
+  <NamerForest.rulePack.rulesStrings>
+    <li>terrain_word(p=6)-&gt;hutan</li>
+    <li>terrain_word-&gt;belukar</li>
+    <li>terrain_word-&gt;hutan</li>
+    <li>terrain_word-&gt;belukar</li>
+  </NamerForest.rulePack.rulesStrings>
+  <NamerBorealForest.rulePack.rulesStrings>
+    <li>terrain_word(p=6)-&gt;hutan</li>
+    <li>terrain_word(p=3)-&gt;taiga</li>
+    <li>terrain_word-&gt;belukar</li>
+    <li>terrain_word-&gt;hutan</li>
+    <li>terrain_word-&gt;hutan</li>
+    <li>terrain_word-&gt;menjerat</li>
+    <li>terrain_word-&gt;belukar</li>
+  </NamerBorealForest.rulePack.rulesStrings>
+  <NamerAridShrubland.rulePack.rulesStrings>
+    <li>terrain_word(p=4)-&gt;semak belukar</li>
+    <li>terrain_word(p=4)-&gt;semak belukar</li>
+    <li>terrain_word(p=2)-&gt;dataran tinggi</li>
+    <li>terrain_word(p=2)-&gt;menggosok</li>
+    <li>terrain_word-&gt;gurun</li>
+    <li>terrain_word-&gt;semak-semak</li>
+    <li>terrain_word-&gt;sikat</li>
+    <li>terrain_word-&gt;tandus</li>
+  </NamerAridShrubland.rulePack.rulesStrings>
+  <NamerIceSheet.rulePack.rulesStrings>
+    <li>terrain_word-&gt;lembaran</li>
+    <li>terrain_word-&gt;bentangan</li>
+    <li>terrain_word(p=0.5)-&gt;mencapai</li>
+    <li>terrain_word(p=0.3)-&gt;bidang</li>
+    <li>terrain_word(p=0.3)-&gt;menjangkau</li>
+    <li>terrain_word(p=0.3)-&gt;bidang</li>
+    <li>terrain_word(p=0.3)-&gt;menggeliat</li>
+    <li>terrain_word(p=0.3)-&gt;sistem</li>
+  </NamerIceSheet.rulePack.rulesStrings>
+  <NamerTundra.rulePack.rulesStrings>
+    <li>terrain_word(p=4)-&gt;dataran tinggi</li>
+    <li>terrain_word(p=4)-&gt;tandus</li>
+    <li>terrain_word(p=2)-&gt;taiga</li>
+    <li>terrain_word-&gt;menggosok</li>
+    <li>terrain_word-&gt;semak belukar</li>
+    <li>terrain_word-&gt;semak belukar</li>
+    <li>terrain_word-&gt;semak-semak</li>
+    <li>terrain_word-&gt;sikat</li>
+    <li>terrain_word-&gt;tandus</li>
+    <li>terrain_word-&gt;bentangan</li>
+    <li>terrain_word-&gt;padang rumput</li>
+    <li>terrain_word-&gt;flat</li>
+  </NamerTundra.rulePack.rulesStrings>
+</LanguageData>

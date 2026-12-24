@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Clear.description>Hari yang jelas. Tidak ada penalti atau pengubah.</Clear.description>
+  <Clear.label>jelas</Clear.label>
+  <Fog.description>Kabur mengurangi akurasi senjata jarak jauh.</Fog.description>
+  <Fog.label>kabur</Fog.label>
+  <Rain.description>Hujan mengurangi akurasi senjata jarak jauh, memadamkan api, dan melambatkan orang.</Rain.description>
+  <Rain.label>hujan</Rain.label>
+  <DryThunderstorm.description>Gaduh hujan kering berbahaya karena petir dapat memulai api dan tidak ada hujan untuk memadamkannya.</DryThunderstorm.description>
+  <DryThunderstorm.label>gaduh hujan kering</DryThunderstorm.label>
+  <RainyThunderstorm.description>Petir akan memulai api, tetapi hujan akan memadamkannya. Hujan juga mengurangi kecepatan gerakan dan akurasi menembak.</RainyThunderstorm.description>
+  <RainyThunderstorm.label>gaduh hujan</RainyThunderstorm.label>
+  <FoggyRain.description>Mengurangi akurasi dan kecepatan gerakan.</FoggyRain.description>
+  <FoggyRain.label>hujan berkabut</FoggyRain.label>
+  <SnowHard.description>Salju mengurangi akurasi senjata jarak jauh, memadamkan api, dan melambatkan orang.</SnowHard.description>
+  <SnowHard.label>salju berat</SnowHard.label>
+  <SnowGentle.description>Salju mengurangi akurasi senjata jarak jauh, memadamkan api, dan melambatkan orang.</SnowGentle.description>
+  <SnowGentle.label>salju lembut</SnowGentle.label>
+  <Underground.description>Tidak ada cuaca di bawah tanah.</Underground.description>
+  <Underground.label>bawah tanah</Underground.label>
+</LanguageData>

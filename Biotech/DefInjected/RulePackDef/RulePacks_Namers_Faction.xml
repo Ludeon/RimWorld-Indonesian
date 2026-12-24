@@ -1,0 +1,234 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NeanderthalUtility.rulePack.rulesStrings>
+    <li>maybeApo(p=8)-&gt;</li>
+    <li>maybeApo-&gt;'</li>
+    <li>placeNameCore-&gt;[SylN][maybeApo][SylN]</li>
+    <li>placeNameCore-&gt;[SylN][maybeApo][SylN][maybeApo][SylN]</li>
+    <li>placeNameCore-&gt;[SylN][maybeApo][placeEnd]</li>
+    <li>placeNameCore-&gt;[SylN][maybeApo][SylN][maybeApo][placeEnd]</li>
+    <li>placeEnd-&gt;ils</li>
+    <li>placeEnd-&gt;ilt</li>
+    <li>placeEnd-&gt;ig</li>
+    <li>placeEnd-&gt;fweg</li>
+    <li>placeEnd-&gt;then</li>
+    <li>placeEnd-&gt;thor</li>
+    <li>placeEnd-&gt;bog</li>
+    <li>placeEnd-&gt;ton</li>
+    <li>placeEnd-&gt;ten</li>
+    <li>placeEnd-&gt;moor</li>
+    <li>placeEnd-&gt;mouk</li>
+    <li>placeEnd-&gt;mun</li>
+    <li>placeEnd-&gt;mursh</li>
+    <li>placeEnd-&gt;man</li>
+    <li>placeEnd-&gt;bel</li>
+    <li>placeEnd-&gt;sil</li>
+    <li>placeEnd-&gt;sonk</li>
+    <li>placeEnd-&gt;soud</li>
+  </NeanderthalUtility.rulePack.rulesStrings>
+  <NamerFactionTribalNeanderthal.rulePack.rulesStrings>
+    <li>r_name(p=2)-&gt;[placeNameCore]</li>
+    <li>r_name-&gt;[placeNameCore] [political_union_tribal]</li>
+    <li>r_name-&gt;[political_union_tribal] dari [placeNameCore]</li>
+  </NamerFactionTribalNeanderthal.rulePack.rulesStrings>
+  <NamerSettlementTribalNeaderthal.rulePack.rulesStrings>
+    <li>r_name-&gt;[placeNameCore]</li>
+  </NamerSettlementTribalNeaderthal.rulePack.rulesStrings>
+  <ImpidUtility.rulePack.rulesStrings>
+    <li>placeNameCore-&gt;[SylI][SylI]</li>
+    <li>placeNameCore-&gt;[SylI][SylI][SylI]</li>
+    <li>placeNameCore-&gt;[SylI][placeEnd]</li>
+    <li>placeNameCore-&gt;[SylI][SylI][placeEnd]</li>
+    <li>placeEnd-&gt;ach</li>
+    <li>placeEnd-&gt;az</li>
+    <li>placeEnd-&gt;eth</li>
+    <li>placeEnd-&gt;zoz</li>
+    <li>placeEnd-&gt;och</li>
+    <li>placeEnd-&gt;oz</li>
+    <li>placeEnd-&gt;echz</li>
+    <li>placeEnd-&gt;ess</li>
+    <li>placeEnd-&gt;onss</li>
+    <li>placeEnd-&gt;in</li>
+    <li>placeEnd-&gt;ichs</li>
+    <li>placeEnd-&gt;izz</li>
+    <li>placeEnd-&gt;sezz</li>
+    <li>placeEnd-&gt;tch</li>
+    <li>placeEnd-&gt;tchz</li>
+    <li>placeEnd-&gt;ken</li>
+    <li>placeEnd-&gt;kev</li>
+    <li>placeEnd-&gt;vel</li>
+  </ImpidUtility.rulePack.rulesStrings>
+  <NamerFactionTribalImpid.rulePack.rulesStrings>
+    <li>r_name(p=2)-&gt;[placeNameCore]</li>
+    <li>r_name-&gt;[placeNameCore] [faction]</li>
+    <li>r_name-&gt;[faction] dari [placeNameCore]</li>
+    <li>faction-&gt;klade</li>
+    <li>faction-&gt;liga</li>
+    <li>faction-&gt;kapal lari</li>
+    <li>faction-&gt;kapal cepat</li>
+    <li>faction-&gt;rumah api</li>
+    <li>faction-&gt;rumah api</li>
+  </NamerFactionTribalImpid.rulePack.rulesStrings>
+  <NamerSettlementTribalImpid.rulePack.rulesStrings>
+    <li>r_name-&gt;[placeNameCore]</li>
+  </NamerSettlementTribalImpid.rulePack.rulesStrings>
+  <YttakinUtility.rulePack.rulesStrings>
+    <li>placeNameCore-&gt;[SylY][SylY]</li>
+    <li>placeNameCore-&gt;[SylY][SylY][SylY]</li>
+    <li>placeNameCore-&gt;[SylY][placeEnd]</li>
+    <li>placeNameCore-&gt;[SylY][SylY][placeEnd]</li>
+    <li>placeEnd-&gt;esh</li>
+    <li>placeEnd-&gt;sytt</li>
+    <li>placeEnd-&gt;wytt</li>
+    <li>placeEnd-&gt;wott</li>
+    <li>placeEnd-&gt;wosh</li>
+    <li>placeEnd-&gt;barg</li>
+    <li>placeEnd-&gt;berg</li>
+    <li>placeEnd-&gt;bersh</li>
+    <li>placeEnd-&gt;bug</li>
+    <li>placeEnd-&gt;bytt</li>
+    <li>placeEnd-&gt;byon</li>
+    <li>placeEnd-&gt;den</li>
+    <li>placeEnd-&gt;gen</li>
+    <li>placeEnd-&gt;yul</li>
+    <li>placeEnd-&gt;ya</li>
+    <li>placeEnd-&gt;ysh</li>
+    <li>placeEnd-&gt;ytt</li>
+    <li>placeEnd-&gt;ys</li>
+    <li>placeEnd-&gt;yn</li>
+  </YttakinUtility.rulePack.rulesStrings>
+  <NamerFactionPirateYttakin.rulePack.rulesStrings>
+    <li>r_name(p=2)-&gt;[placeNameCore]</li>
+    <li>r_name-&gt;[placeNameCore] [faction]</li>
+    <li>r_name-&gt;[faction] dari [placeNameCore]</li>
+    <li>faction-&gt;klan-deru</li>
+    <li>faction-&gt;suku</li>
+    <li>faction-&gt;klan</li>
+    <li>faction-&gt;deru</li>
+    <li>faction-&gt;kawanan</li>
+    <li>faction-&gt;keluarga</li>
+    <li>faction-&gt;bulu</li>
+    <li>faction-&gt;deru-kerabat</li>
+  </NamerFactionPirateYttakin.rulePack.rulesStrings>
+  <NamerSettlementPirateYttakin.rulePack.rulesStrings>
+    <li>r_name-&gt;[placeNameCore]</li>
+  </NamerSettlementPirateYttakin.rulePack.rulesStrings>
+  <NamerFactionOutlanderPig.rulePack.rulesStrings>
+    <li>r_name(p=2)-&gt;[nameCore]</li>
+    <li>r_name-&gt;[nameCore] [political_union_outlander]</li>
+    <li>r_name-&gt;[political_union_outlander] dari [nameCore]</li>
+    <li>maybeHyphen(p=3)-&gt;</li>
+    <li>maybeHyphen-&gt;-</li>
+    <li>nameCore-&gt;[SylP][maybeHyphen][SylP]</li>
+    <li>nameCore-&gt;[SylP][maybeHyphen][SylP][maybeHyphen][SylP]</li>
+    <li>nameCore-&gt;[SylP][maybeHyphen][end]</li>
+    <li>nameCore-&gt;[SylP][maybeHyphen][SylP][maybeHyphen][end]</li>
+    <li>end-&gt;oo</li>
+    <li>end-&gt;lok</li>
+    <li>end-&gt;lom</li>
+    <li>end-&gt;oink</li>
+    <li>end-&gt;gug</li>
+    <li>end-&gt;und</li>
+    <li>end-&gt;oog</li>
+    <li>end-&gt;pig</li>
+    <li>end-&gt;pog</li>
+    <li>end-&gt;mok</li>
+    <li>end-&gt;mm</li>
+  </NamerFactionOutlanderPig.rulePack.rulesStrings>
+  <NamerSettlementOutlanderPig.rulePack.rulesStrings>
+    <li>r_name-&gt;[townname_wordgen]</li>
+    <li>maybeHyphen(p=3)-&gt;</li>
+    <li>maybeHyphen-&gt;-</li>
+    <li>townname_wordgen-&gt;[SylP][maybeHyphen][SylP]</li>
+    <li>townname_wordgen-&gt;[SylP][maybeHyphen][SylP][maybeHyphen][SylP]</li>
+    <li>townname_wordgen-&gt;[SylP][maybeHyphen][townend]</li>
+    <li>townname_wordgen-&gt;[SylP][maybeHyphen][SylP][maybeHyphen][townend]</li>
+    <li>townend-&gt;bille</li>
+    <li>townend-&gt;wille</li>
+    <li>townend-&gt;bwug</li>
+    <li>townend-&gt;born</li>
+    <li>townend-&gt;grab</li>
+    <li>townend-&gt;bal</li>
+    <li>townend-&gt;wope</li>
+    <li>townend-&gt;ig</li>
+    <li>townend-&gt;kess</li>
+    <li>townend-&gt;mur</li>
+    <li>townend-&gt;wig</li>
+    <li>townend-&gt;gon</li>
+    <li>townend-&gt;og</li>
+    <li>townend-&gt;wen</li>
+    <li>townend-&gt;wag</li>
+    <li>townend-&gt;woog</li>
+    <li>townend-&gt;worg</li>
+    <li>townend-&gt;roog</li>
+    <li>townend-&gt;rog</li>
+    <li>townend-&gt;welg</li>
+    <li>townend-&gt;op</li>
+    <li>townend-&gt;pig</li>
+  </NamerSettlementOutlanderPig.rulePack.rulesStrings>
+  <WasterUtility.rulePack.rulesStrings>
+    <li>poison-&gt;racun</li>
+    <li>poison-&gt;toksin</li>
+    <li>poison-&gt;toksin</li>
+    <li>poison-&gt;cekikan</li>
+    <li>poison-&gt;gas</li>
+    <li>poison-&gt;pil</li>
+    <li>poison-&gt;psyck</li>
+    <li>poison-&gt;virus</li>
+    <li>poison-&gt;bisa</li>
+    <li>poison-&gt;kanker</li>
+    <li>poison-&gt;toksoid</li>
+    <li>poison-&gt;hawar</li>
+    <li>poison-&gt;miasma</li>
+    <li>poison-&gt;kotoran</li>
+    <li>poison-&gt;sampah</li>
+    <li>poison-&gt;polusi</li>
+    <li>poison-&gt;pembusukan</li>
+    <li>poison-&gt;sampah</li>
+    <li>poison-&gt;hama</li>
+  </WasterUtility.rulePack.rulesStrings>
+  <NamerFactionPirateWaster.rulePack.rulesStrings>
+    <li>r_name-&gt;[poison] [groupname]</li>
+    <li>r_name-&gt;[poison] [men]</li>
+    <li>men-&gt;pria</li>
+    <li>men-&gt;kru</li>
+    <li>men-&gt;geng</li>
+    <li>men-&gt;pencekik</li>
+    <li>men-&gt;pemakai pil</li>
+    <li>men-&gt;pemakai psi</li>
+    <li>men-&gt;pemakai racun</li>
+    <li>men-&gt;penyebar hawar</li>
+    <li>men-&gt;penghuni limbah</li>
+    <li>men-&gt;pengemas</li>
+    <li>men-&gt;orang licin</li>
+    <li>men-&gt;orang licin</li>
+    <li>men-&gt;hama</li>
+    <li>men-&gt;sampah</li>
+  </NamerFactionPirateWaster.rulePack.rulesStrings>
+  <NamerSettlementPirateWaster.rulePack.rulesStrings>
+    <li>r_name-&gt;[townNameWordgen]</li>
+    <li>r_name-&gt;[townNameCombo]</li>
+    <li>townNameWordgen-&gt;[SylE][SylE]</li>
+    <li>townNameWordgen-&gt;[SylE][SylE][SylE]</li>
+    <li>townNameWordgen-&gt;[SylE][townEndToxic]</li>
+    <li>townNameWordgen-&gt;[SylE][SylE][townEndToxic]</li>
+    <li>townEndToxic-&gt;tox</li>
+    <li>townEndToxic-&gt;vor</li>
+    <li>townEndToxic-&gt;son</li>
+    <li>townEndToxic-&gt;zon</li>
+    <li>townEndToxic-&gt;toth</li>
+    <li>townEndToxic-&gt;zoun</li>
+    <li>townEndToxic-&gt;slick</li>
+    <li>townEndToxic-&gt;pill</li>
+    <li>townEndToxic-&gt;ash</li>
+    <li>townEndToxic-&gt;ven</li>
+    <li>townNameCombo-&gt;[poison] [town]</li>
+    <li>town-&gt;kota</li>
+    <li>town-&gt;pangkalan</li>
+    <li>town-&gt;benteng</li>
+    <li>town-&gt;pelabuhan</li>
+    <li>town-&gt;tempat sembelih</li>
+    <li>town-&gt;tempat penjagalan</li>
+    <li>town-&gt;tangki</li>
+  </NamerSettlementPirateWaster.rulePack.rulesStrings>
+</LanguageData>

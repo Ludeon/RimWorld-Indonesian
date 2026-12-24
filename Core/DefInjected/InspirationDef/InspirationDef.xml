@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Frenzy_Go.label>amukan bergerak</Frenzy_Go.label>
+  <Frenzy_Go.baseInspectLine>Terinspirasi: Amukan bergerak</Frenzy_Go.baseInspectLine>
+  <Frenzy_Go.beginLetter>[PAWN_pronoun] akan bergerak lebih cepat selama 8 hari ke depan.</Frenzy_Go.beginLetter>
+  <Frenzy_Go.endMessage>{0} tidak lagi terinspirasi (amukan bergerak).</Frenzy_Go.endMessage>
+  <Frenzy_Shoot.label>amukan menembak</Frenzy_Shoot.label>
+  <Frenzy_Shoot.baseInspectLine>Terinspirasi: Amukan menembak</Frenzy_Shoot.baseInspectLine>
+  <Frenzy_Shoot.beginLetter>[PAWN_pronoun] akan menembak lebih akurat selama 8 hari ke depan.</Frenzy_Shoot.beginLetter>
+  <Frenzy_Shoot.endMessage>{0} tidak lagi terinspirasi (amukan menembak).</Frenzy_Shoot.endMessage>
+  <Frenzy_Work.label>amukan bekerja</Frenzy_Work.label>
+  <Frenzy_Work.baseInspectLine>Terinspirasi: Amukan bekerja</Frenzy_Work.baseInspectLine>
+  <Frenzy_Work.beginLetter>[PAWN_pronoun] akan bekerja lebih cepat selama 8 hari ke depan.</Frenzy_Work.beginLetter>
+  <Frenzy_Work.endMessage>{0} tidak lagi terinspirasi (amukan bekerja).</Frenzy_Work.endMessage>
+  <Inspired_Creativity.label>kreativitas terinspirasi</Inspired_Creativity.label>
+  <Inspired_Creativity.baseInspectLine>Terinspirasi: Kreativitas terinspirasi</Inspired_Creativity.baseInspectLine>
+  <Inspired_Creativity.beginLetter>Item, karya seni, atau perabot berikutnya yang [PAWN_pronoun] buat akan dua tingkat kualitas lebih tinggi daripada seharusnya. Ini bahkan memungkinkan pembuatan item legendaris.\n\nInspirasi akan berakhir setelah 8 hari, atau saat karya selesai.</Inspired_Creativity.beginLetter>
+  <Inspired_Creativity.endMessage>{0} tidak lagi terinspirasi (kreativitas terinspirasi).</Inspired_Creativity.endMessage>
+  <Inspired_Recruitment.label>rekrutmen terinspirasi</Inspired_Recruitment.label>
+  <Inspired_Recruitment.baseInspectLine>Terinspirasi: Rekrutmen terinspirasi</Inspired_Recruitment.baseInspectLine>
+  <Inspired_Recruitment.beginLetter>[PAWN_pronoun] akan berhasil merekrut tahanan berikutnya terlepas dari kesulitan atau resistensi, asalkan mereka tidak setia tanpa ragu.\n\nInspirasi akan berakhir setelah 8 hari, atau saat tahanan direkrut.</Inspired_Recruitment.beginLetter>
+  <Inspired_Recruitment.endMessage>{0} tidak lagi terinspirasi (rekrutmen terinspirasi).</Inspired_Recruitment.endMessage>
+  <Inspired_Surgery.label>operasi terinspirasi</Inspired_Surgery.label>
+  <Inspired_Surgery.baseInspectLine>Terinspirasi: Operasi terinspirasi</Inspired_Surgery.baseInspectLine>
+  <Inspired_Surgery.beginLetter>Saat berikutnya [PAWN_pronoun] melakukan operasi, peluang keberhasilan [PAWN_possessive] akan berlipat ganda. Peluang gagal minimum yang kecil tetap berlaku.\n\nInspirasi akan berakhir setelah 8 hari, atau saat operasi dilakukan.</Inspired_Surgery.beginLetter>
+  <Inspired_Surgery.endMessage>{0} tidak lagi terinspirasi (operasi terinspirasi).</Inspired_Surgery.endMessage>
+  <Inspired_Taming.label>penjinakan terinspirasi</Inspired_Taming.label>
+  <Inspired_Taming.baseInspectLine>Terinspirasi: Penjinakan terinspirasi</Inspired_Taming.baseInspectLine>
+  <Inspired_Taming.beginLetter>[PAWN_pronoun] akan berhasil menjinakkan hewan berikutnya terlepas dari kesulitan.\n\nInspirasi akan berakhir setelah 8 hari, atau saat hewan dijinakkan.</Inspired_Taming.beginLetter>
+  <Inspired_Taming.endMessage>{0} tidak lagi terinspirasi (penjinakan terinspirasi).</Inspired_Taming.endMessage>
+  <Inspired_Trade.label>perdagangan terinspirasi</Inspired_Trade.label>
+  <Inspired_Trade.baseInspectLine>Terinspirasi: Perdagangan terinspirasi</Inspired_Trade.baseInspectLine>
+  <Inspired_Trade.beginLetter>[PAWN_pronoun] akan mendapatkan bonus harga dagang yang signifikan saat menutup kesepakatan dagang [PAWN_possessive] berikutnya.\n\nInspirasi akan kedaluwarsa setelah 8 hari, atau saat kesepakatan selesai.</Inspired_Trade.beginLetter>
+  <Inspired_Trade.endMessage>{0} tidak lagi terinspirasi (perdagangan terinspirasi).</Inspired_Trade.endMessage>
+</LanguageData>

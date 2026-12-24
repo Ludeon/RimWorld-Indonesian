@@ -1,0 +1,140 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <ClickToJumpToProblem>Klik untuk langsung menuju masalah</ClickToJumpToProblem>
+  <BreakRiskMinor>Risiko gangguan mental ringan</BreakRiskMinor>
+  <BreakRiskMajor>Risiko gangguan mental berat</BreakRiskMajor>
+  <BreakRiskExtreme>Risiko gangguan mental ekstrem</BreakRiskExtreme>
+  <BreakRiskMinorDesc>Suasana hati kolonis ini buruk dan mereka bisa mengalami gangguan mental ringan kapan saja:\n{0}</BreakRiskMinorDesc>
+  <BreakRiskMajorDesc>Suasana hati kolonis ini sangat buruk dan mereka bisa mengalami gangguan mental berat kapan saja:\n{0}</BreakRiskMajorDesc>
+  <BreakRiskExtremeDesc>Kolonis ini mengalami stres berat dan bisa mengalami gangguan mental ekstrem (yang mungkin disertai kekerasan) kapan saja:\n{0}</BreakRiskExtremeDesc>
+  <BreakRiskDescEnding>Periksa tab Kebutuhan kolonis ini untuk mengetahui penyebabnya.\n\nUntuk memperbaiki suasana hati kolonis, kamu bisa memberi mereka makanan mewah, menambah jam rekreasi harian dan menyediakan sarana rekreasi yang lebih baik, menempatkan mereka di lingkungan yang indah, membiarkan mereka minum dan merokok, dan masih banyak lagi.</BreakRiskDescEnding>
+  <ColonistNeedsRescue>Kolonis perlu diselamatkan</ColonistNeedsRescue>
+  <ColonistsNeedRescue>Kolonis perlu diselamatkan</ColonistsNeedRescue>
+  <ColonistsNeedRescueDesc>Kolonis ini terkapar dan tidak berdaya:\n{0}\nKirim kolonis lain untuk menyelamatkan mereka dan menggendong mereka kembali ke tempat tidur.\n\n(Untuk menyelamatkan, pilih kolonis lain, lalu klik kanan pada korban dan pilih Selamatkan.)</ColonistsNeedRescueDesc>
+  <ColonistsNeedRescueDescController>Kolonis ini terkapar dan tidak berdaya:\n{0}\n\nKirim kolonis lain untuk menyelamatkan mereka dan menggendong mereka kembali ke tempat tidur.\n\n(Untuk menyelamatkan, pilih kolonis lain, lalu tekan tombol pemicu kiri pada korban dan pilih Selamatkan.)</ColonistsNeedRescueDescController>
+  <NeedDefenses>Pertahanan dibutuhkan</NeedDefenses>
+  <NeedDefensesDesc>Kamu sudah cukup lama berada di sini dan mungkin sudah terlihat. Serangan perompak akan segera dimulai.\n\nSiapkan pertahanan, seperti karung pasir atau jebakan.</NeedDefensesDesc>
+  <NeedDoctor>Dokter dibutuhkan</NeedDoctor>
+  <NeedDoctorDesc>Kolonis ini membutuhkan perawatan medis, tetapi tidak ada kolonis sehat yang ditugaskan sebagai dokter.\n{0}\n\nTugaskan kolonis sehat ke jenis pekerjaan Dokter. Jika tidak dirawat, luka mungkin tidak akan sembuh dengan baik dan bisa menjadi permanen.</NeedDoctorDesc>
+  <NeedMiner>Penambang dibutuhkan</NeedMiner>
+  <NeedMinerDesc>Kamu telah menandai beberapa batu untuk ditambang, tetapi tidak ada kolonis dengan jenis pekerjaan Menambang.\n\nTugaskan jenis pekerjaan Menambang kepada seorang kolonis.</NeedMinerDesc>
+  <NeedWarden>Sipir dibutuhkan</NeedWarden>
+  <NeedWardenDesc>Kamu memiliki tahanan, tetapi tidak ada kolonis dengan jenis pekerjaan Sipir.\n\nTugaskan jenis pekerjaan Sipir kepada seorang kolonis.</NeedWardenDesc>
+  <LowFood>Persediaan makanan menipis</LowFood>
+  <LowFoodDesc>Persediaan makananmu sangat sedikit dan berbahaya.\n\n    Jumlah makanan setara bar penuh di penyimpanan: {0}\n    Kolonis dan tahanan yang mendapat makanan: {1}\n    Persediaan makanan untuk berapa hari: {2}\n\nTanam, beli, cari, atau buru makanan.</LowFoodDesc>
+  <LowMedicine>Persediaan obat menipis</LowMedicine>
+  <LowMedicineDesc>Hanya tersisa {0} obat di penyimpanan.\n\nBeli obat lagi dari pedagang.</LowMedicineDesc>
+  <NoMedicineDesc>Obat di penyimpananmu sudah habis.\n\nBeli obat lagi dari pedagang.</NoMedicineDesc>
+  <NeedColonistBeds>Tempat tidur kolonis dibutuhkan</NeedColonistBeds>
+  <NeedColonistBedsDesc>Jumlah kolonis melebihi jumlah tempat tidur kolonis. Seseorang tidak akan memiliki tempat untuk tidur.\n\nBuat tempat tidur lagi atau ubah tempat tidur tahanan menjadi tempat tidur kolonis.\n\nJika sumber dayamu habis, tempat tidur sederhana gratis dan bisa langsung ditempatkan.</NeedColonistBedsDesc>
+  <AlertColonistLeftUnburied>Jenazah kolonis belum dikuburkan</AlertColonistLeftUnburied>
+  <AlertColonistLeftUnburiedDesc>Jenazah seorang kolonis belum dikuburkan.\n\nHal ini dapat memperburuk suasana hati kolonis.</AlertColonistLeftUnburiedDesc>
+  <AlertTatteredApparel>Pakaian compang-camping</AlertTatteredApparel>
+  <AlertTatteredApparelDesc>Kolonis ini mengenakan pakaian compang-camping sehingga suasana hati mereka memburuk:\n{0}\n\nBerikan pakaian yang kondisinya lebih baik.\n\nKamu bisa menjahit pakaian di tempat kerajinan atau meja jahit, atau membelinya dari pedagang.</AlertTatteredApparelDesc>
+  <AlertUnhappyNudity>Tidak nyaman telanjang</AlertUnhappyNudity>
+  <AlertUnhappyNudityDesc>Kolonis ini telanjang dan tidak senang karenanya:\n{0}\n\nBerikan pakaian kepada mereka.\n\nKamu bisa menjahit pakaian di tempat kerajinan atau meja jahit, atau membelinya dari pedagang.</AlertUnhappyNudityDesc>
+  <Starvation>Kelaparan</Starvation>
+  <StarvationDesc>Kolonis ini kelaparan:\n{0}\n\nBerikan makanan kepada mereka.</StarvationDesc>
+  <StarvationAnimals>Hewan kelaparan</StarvationAnimals>
+  <StarvationAnimalsDesc>Hewan koloni ini kelaparan:\n{0}\n\nBerikan makanan kepada mereka.</StarvationAnimalsDesc>
+  <Exhaustion>Kelelahan</Exhaustion>
+  <ExhaustionDesc>Kolonis ini kelelahan dan perlu beristirahat:\n{0}\n\nBiarkan mereka beristirahat. Mereka membutuhkan tempat tidur yang ditandai untuk penggunaan kolonis. Pastikan juga mereka tidak sedang diperintahkan bertempur.</ExhaustionDesc>
+  <NeedFoodHopper>Corong makanan dibutuhkan</NeedFoodHopper>
+  <NeedFoodHopperDesc>Kamu memiliki dispenser pasta nutrien tanpa corong di sebelahnya.\n\nAgar dapat berfungsi, dispenser pasta harus mengambil bahan makanan mentah dari corong yang berdekatan.\n\nBangun corong di sebelah dispenser.</NeedFoodHopperDesc>
+  <NeedMealSource>Sarana memasak dibutuhkan</NeedMealSource>
+  <NeedMealSourceDesc>Kamu tidak memiliki sarana untuk mengolah makanan mentah menjadi makanan siap santap.\n\nBangun kompor, api unggun, atau dispenser pasta nutrien.\n\n(Sarana ini tidak boleh berada di dalam sel penjara karena kolonis tidak dapat menggunakannya.)</NeedMealSourceDesc>
+  <NeedJoySource>Variasi rekreasi dibutuhkan</NeedJoySource>
+  <NeedJoySourceDesc>Hanya ada {0} jenis rekreasi berbeda yang tersedia di {1}, tetapi pada tingkat ekspektasi saat ini ({2}), kolonis membutuhkan {3} jenis rekreasi berbeda agar tetap puas. Sediakan sarana rekreasi dengan jenis rekreasi baru yang berbeda.\n\n{4}\n\n{5}\n\nCatatan: Kamu bisa memeriksa jenis rekreasi suatu benda di halaman statistiknya, yang dapat dibuka dengan tombol “i”.</NeedJoySourceDesc>
+  <AvailableRecreationTypes>Jenis rekreasi tersedia</AvailableRecreationTypes>
+  <MissingRecreationTypes>Jenis rekreasi yang belum tersedia</MissingRecreationTypes>
+  <CurrentExpectationsAndRecreation>Pada ekspektasi saat ini ({0}), setiap toleransi turun sebesar {1} per hari saat terjaga. Disarankan menyediakan {2} jenis rekreasi.</CurrentExpectationsAndRecreation>
+  <bored>bosan</bored>
+  <Boredom>Kebosanan</Boredom>
+  <BoredomDesc>Orang-orang ini membutuhkan rekreasi atau ditugaskan untuk berekreasi, tetapi sudah bosan dengan semua sarana rekreasi yang tersedia:\n\n{0}\n\nSediakan lebih banyak variasi rekreasi.\n\nJenis rekreasi yang tersedia untuk {PAWN_labelShort}:\n{2}</BoredomDesc>
+  <NeedBatteries>Baterai dibutuhkan</NeedBatteries>
+  <NeedBatteriesDesc>Kamu memiliki generator surya atau angin, tetapi tidak memiliki baterai. Listrik akan padam setiap kali matahari terbenam atau angin mereda.</NeedBatteriesDesc>
+  <NeedBatteriesResearchedDesc>Bangun satu atau dua baterai agar pasokan listrik tetap tersedia.</NeedBatteriesResearchedDesc>
+  <NeedBatteriesNotResearchedDesc>Teliti teknologi baterai, lalu bangun beberapa baterai agar pasokan listrik tetap tersedia.</NeedBatteriesNotResearchedDesc>
+  <BrawlerHasRangedWeapon>Petarung membawa senjata jarak jauh</BrawlerHasRangedWeapon>
+  <BrawlerHasRangedWeaponDesc>Salah satu kolonis memiliki sifat kepribadian Petarung, tetapi membawa senjata jarak jauh. Hal ini akan sangat memperburuk suasana hatinya.</BrawlerHasRangedWeaponDesc>
+  <ShieldUserHasRangedWeapon>Pengguna perisai membawa senjata jarak jauh</ShieldUserHasRangedWeapon>
+  <ShieldUserHasRangedWeaponDesc>Salah satu kolonis mengenakan sabuk perisai dan membawa senjata jarak jauh. Ia tidak akan bisa menembakkan senjatanya menembus perisai (kecuali ke sasaran yang sudah bersentuhan dengannya).</ShieldUserHasRangedWeaponDesc>
+  <NeedResearchProject>Proyek penelitian dibutuhkan</NeedResearchProject>
+  <NeedResearchProjectDesc>Kamu sudah memiliki peralatan penelitian, tetapi belum memilih proyek.\n\n(Klik untuk membuka menu penelitian.)</NeedResearchProjectDesc>
+  <ColonistIdle>1 kolonis menganggur</ColonistIdle>
+  <ColonistsIdle>{0} kolonis menganggur</ColonistsIdle>
+  <ColonistsIdleDesc>Kolonis ini berkeliaran tanpa melakukan pekerjaan:\n{0}\n\nSebaiknya carikan pekerjaan yang berguna untuk mereka.</ColonistsIdleDesc>
+  <CaravanIdle>Karavan menganggur</CaravanIdle>
+  <CaravanIdleDesc>Karavan ini menunggu tujuan berikutnya darimu:\n{0}</CaravanIdleDesc>
+  <ColonistNeedsTreatment>Perlu perawatan medis</ColonistNeedsTreatment>
+  <ColonistNeedsTreatmentDesc>Orang-orang ini membutuhkan perawatan medis. Tanpa perawatan, mereka bisa meninggal akibat luka atau lukanya menjadi permanen.\n{0}\n\nBawa mereka ke tempat tidur medis untuk dirawat.\n\n(Pertama, tetapkan tempat tidur sebagai tempat tidur medis dengan memilihnya lalu mengubah pengaturannya. Setelah itu, pilih orang yang terluka dan klik kanan pada tempat tidur medis untuk menjadikannya pasien.)</ColonistNeedsTreatmentDesc>
+  <ColonistNeedsTreatmentDescController>Orang-orang ini membutuhkan perawatan medis. Tanpa perawatan, mereka bisa meninggal akibat luka atau lukanya menjadi permanen.\n{0}\n\nBawa mereka ke tempat tidur medis untuk dirawat.\n\n(Pertama, tetapkan tempat tidur sebagai tempat tidur medis dengan memilihnya lalu mengubah pengaturannya. Setelah itu, pilih orang yang terluka dan tekan tombol pemicu kiri pada tempat tidur medis untuk menjadikannya pasien.)</ColonistNeedsTreatmentDescController>
+  <AlertHypothermia>Hipotermia</AlertHypothermia>
+  <AlertHypothermiaDesc>Kolonis ini mengalami hipotermia:\n{0}\n\nPastikan pakaian mereka sesuai dengan musim dan ruangan di dalam bangunan dipanaskan dengan baik.</AlertHypothermiaDesc>
+  <PatientsAwaitingMedicalOperation>{0} pasien menunggu operasi medis</PatientsAwaitingMedicalOperation>
+  <PatientsAwaitingMedicalOperationDesc>Pasien ini menunggu operasi medis:\n{0}\n\nPastikan semua peralatan medis yang diperlukan tersedia dan ada dokter yang tidak sedang bertugas.</PatientsAwaitingMedicalOperationDesc>
+  <FireInHomeArea>Kebakaran!</FireInHomeArea>
+  <FireInHomeAreaDesc>Terjadi kebakaran di area rumah.</FireInHomeAreaDesc>
+  <PawnsWithLifeThreateningDisease>Darurat medis</PawnsWithLifeThreateningDisease>
+  <PawnsWithLifeThreateningDiseaseDesc>Orang-orang ini terancam meninggal akibat penyakit parah:\n{0}\n\nPastikan mereka mendapat perawatan medis sebaik mungkin.</PawnsWithLifeThreateningDiseaseDesc>
+  <PawnsWithLifeThreateningDiseaseAmputationDesc>Orang-orang ini terancam meninggal akibat penyakit parah:\n{0}\n\nJika memungkinkan, pertimbangkan untuk mengamputasi atau mengganti anggota tubuh yang terinfeksi demi menyelamatkan kolonis.</PawnsWithLifeThreateningDiseaseAmputationDesc>
+  <BilliardsNeedsSpace>Meja biliar membutuhkan ruang</BilliardsNeedsSpace>
+  <BilliardsNeedsSpaceDesc>Salah satu meja biliar bersebelahan dengan penghalang yang membuat kolonis tidak dapat menggunakannya.\n\nMeja biliar harus memiliki ruang kosong di semua sisinya agar bisa digunakan.</BilliardsNeedsSpaceDesc>
+  <ChessTablesNeedChairs>Meja catur membutuhkan kursi</ChessTablesNeedChairs>
+  <ChessTablesNeedChairsDesc>Salah satu meja catur tidak memiliki kursi di sebelahnya.\n\nBangun kursi atau bangku di sebelahnya agar kolonis dapat menggunakan meja catur. Hingga dua orang dapat bermain di satu meja catur sekaligus.</ChessTablesNeedChairsDesc>
+  <PokerTablesNeedChairs>Meja poker membutuhkan kursi</PokerTablesNeedChairs>
+  <PokerTablesNeedChairsDesc>Salah satu meja poker tidak memiliki kursi di sebelahnya.\n\nBangun kursi atau bangku di sebelahnya agar kolonis dapat menggunakan meja poker. Hingga delapan orang dapat bermain di satu meja poker sekaligus.</PokerTablesNeedChairsDesc>
+  <HunterHasShieldAndRangedWeapon>Pemburu membawa senjata jarak jauh dan mengenakan perisai</HunterHasShieldAndRangedWeapon>
+  <HunterHasShieldAndRangedWeaponDesc>Salah satu pemburumu menggunakan senjata jarak jauh dan mengenakan sabuk perisai yang menghalangi tembakan jarak jauh.\n\nIa tidak akan bisa berburu sebelum perisainya dilepas.</HunterHasShieldAndRangedWeaponDesc>
+  <NeedWarmClothes>Pakaian hangat dibutuhkan</NeedWarmClothes>
+  <NeedWarmClothesDesc1>Setidaknya {0} kolonis akan kekurangan pakaian hangat saat musim dingin tiba.</NeedWarmClothesDesc1>
+  <NeedWarmClothesDesc1All>Semua kolonis akan kekurangan pakaian hangat saat musim dingin tiba.</NeedWarmClothesDesc1All>
+  <NeedWarmClothesDesc2>Suhu luar diperkirakan mencapai {0}.\n\nKamu bisa menjahit pakaian hangat di meja jahit atau membelinya dari pedagang.</NeedWarmClothesDesc2>
+  <ImmobileCaravan>Karavan tidak dapat bergerak</ImmobileCaravan>
+  <ImmobileCaravanDesc>Salah satu karavanmu tidak dapat bergerak karena membawa terlalu banyak barang.\n\nAgar karavan dapat bergerak lagi, tinggalkan sebagian barang di tab BARANG.</ImmobileCaravanDesc>
+  <BuildingCantBeUsedRoofed>Bangunan tidak dapat digunakan karena tertutup atap</BuildingCantBeUsedRoofed>
+  <BuildingCantBeUsedRoofedDesc>Satu atau beberapa bangunan hanya dapat digunakan jika tidak beratap, tetapi saat ini tertutup atap. Bangunan tersebut tidak akan dapat digunakan sampai atapnya dibongkar.</BuildingCantBeUsedRoofedDesc>
+  <AlertHeatstroke>Sengatan panas</AlertHeatstroke>
+  <AlertHeatstrokeDesc>Orang-orang ini mengalami sengatan panas:\n{0}\n\nPindahkan mereka ke tempat yang lebih sejuk. Kamu dapat mendinginkan ruangan dengan pendingin pasif atau pendingin listrik. Area jauh di bawah tanah juga sejuk secara alami jika dipisahkan dari luar dengan pintu.</AlertHeatstrokeDesc>
+  <QuestPartMoodBelowThreshold>Tamu tidak senang</QuestPartMoodBelowThreshold>
+  <QuestPartMoodBelowThresholdDesc>Misi {0} mengharuskanmu menjaga suasana hati orang ini tetap baik. Namun, suasana hatinya sedang tidak baik. Lakukan sesuatu untuk membuatnya merasa lebih baik:\n{1}</QuestPartMoodBelowThresholdDesc>
+  <QuestPartShuttleLeaveDelay>Pesawat ulang-alik berangkat dalam {0}</QuestPartShuttleLeaveDelay>
+  <QuestPartShuttleLeaveDelayDesc>Pesawat ulang-alik akan berangkat dalam {1}. Misi {0} mengharuskanmu menaikkan orang atau barang berikut ke pesawat sebelum berangkat:\n{2}</QuestPartShuttleLeaveDelayDesc>
+  <QuestPartShuttleLeaveDelayDescHidden>Pesawat ulang-alik akan berangkat dalam {0}.</QuestPartShuttleLeaveDelayDescHidden>
+  <QuestPartShuttleArriveDelay>Pesawat ulang-alik tiba dalam {0}</QuestPartShuttleArriveDelay>
+  <QuestPartShuttleArriveDelayDesc>Sebuah pesawat ulang-alik akan tiba dalam {1}. Misi {0} mengharuskanmu menaikkan orang atau barang berikut ke pesawat sebelum berangkat:\n{2}</QuestPartShuttleArriveDelayDesc>
+  <QuestPartShuttleArriveDelayDescHidden>Sebuah pesawat ulang-alik akan tiba dalam {0}.</QuestPartShuttleArriveDelayDescHidden>
+  <DisallowedBuildingInsideMonument>Monumen akan dihancurkan</DisallowedBuildingInsideMonument>
+  <DisallowedBuildingInsideMonumentDesc>Kamu membangun bangunan terlarang di dalam salah satu monumenmu. Monumen itu akan dianggap hancur dalam {0}.</DisallowedBuildingInsideMonumentDesc>
+  <ActivatorCountdown>Pengaktif hitung mundur {0}</ActivatorCountdown>
+  <ActivatorCountdownDesc>Sebuah pengaktif hitung mundur sedang menghitung mundur untuk membangunkan mekanoid di dekatnya.</ActivatorCountdownDesc>
+  <ActivatorCountdownMultiple>{0} pengaktif hitung mundur</ActivatorCountdownMultiple>
+  <ActivatorCountdownDescMultiple>Ada {0} pengaktif hitung mundur yang sedang menghitung mundur untuk membangunkan mekanoid di dekatnya.</ActivatorCountdownDescMultiple>
+  <QuestExpiresSoon>Misi kedaluwarsa dalam {0}</QuestExpiresSoon>
+  <QuestExpiresSoonDesc>Misi “{0}” akan kedaluwarsa dalam {1}.</QuestExpiresSoonDesc>
+  <AlertAnimalFilth>Kotoran hewan</AlertAnimalFilth>
+  <AlertAnimalFilthDesc>Hewan yang menghasilkan kotoran berada di dalam ruangan pada lantai bersih.\n\nHewan menghasilkan banyak sekali kotoran saat berjalan di lantai biasa. Jaga hewan penghasil kotoran di luar ruangan atau di atas alas jerami agar kotoran yang dihasilkan jauh lebih sedikit.\n\nKamu dapat memeriksa tingkat produksi kotoran hewan di statistiknya dengan mengeklik tombol “i”.\n\nHewan berikut menjadi masalah:\n{0}</AlertAnimalFilthDesc>
+  <AlertAnimalPenNeeded>Kandang hewan dibutuhkan</AlertAnimalPenNeeded>
+  <AlertAnimalPenNeededDesc>Beberapa hewan jinakmu suka berkeliaran. Jika tidak ditempatkan di kandang atau ditambatkan ke tempat tambat karavan, mereka akan pergi.</AlertAnimalPenNeededDesc>
+  <AlertAnimalPenNeededNoHandlers>Kamu tidak memiliki pawang untuk membawa hewan ke kandang.\n\nTugaskan seorang kolonis ke jenis pekerjaan Menangani hewan.</AlertAnimalPenNeededNoHandlers>
+  <AlertAnimalPenNeededDescExplanation>Buat kandang hewan dengan membangun penanda kandang di dalam area berpagar, berbarrikade, atau berdinding. Pilih penanda kandang untuk melihat jenis hewan yang dapat ditampung dan kapasitasnya.\n\nPawang hewan akan secara otomatis membawa hewan ke kandang yang ditugaskan kepada mereka.\n\nKandang harus memiliki pintu atau gerbang agar hewan bisa masuk.</AlertAnimalPenNeededDescExplanation>
+  <AlertAnimalPenNotEnclosed>Kandang tidak tertutup</AlertAnimalPenNotEnclosed>
+  <AlertAnimalPenNotEnclosedDesc>Penanda kandang hewan tidak berada di area tertutup.\n\nTutup kandang dengan pagar, barikade, gerbang, tembok, atau pintu agar hewan tidak berkeliaran keluar.\n\nJika semua penanda kandangmu berada di area terbuka, pawang tetap dapat menuntun hewan yang berkeliaran kembali ke rumah, tetapi ini harus dilakukan lagi dari waktu ke waktu saat hewan kembali pergi.</AlertAnimalPenNotEnclosedDesc>
+  <AlertPredatorInAnimalPen>{ANIMAL_labelShort} berada di kandang hewan</AlertPredatorInAnimalPen>
+  <AlertPredatorInAnimalPenDesc>{ANIMAL_labelShort} pemangsa masuk ke kandang hewan.\n\nIa mungkin memburu hewanmu.\n\nKamu bisa membunuhnya atau menunggu dan berharap ia pergi.</AlertPredatorInAnimalPenDesc>
+  <AlertAnimalIsRoaming>Hewan berkeliaran pergi</AlertAnimalIsRoaming>
+  <AlertAnimalIsRoamingDesc>Beberapa hewan jinakmu suka berkeliaran dan mulai pergi. Jika mencapai tepi peta, mereka akhirnya akan meninggalkan area.\n\nJika kamu memiliki kandang tertutup, pawang hewan dapat membawa mereka kembali. Hewan di dalam kandang tidak akan berkeliaran.\n\nHewan berikut sedang berkeliaran:\n{0}</AlertAnimalIsRoamingDesc>
+  <AlertPennedAnimalHungry>Hewan di kandang kelaparan</AlertPennedAnimalHungry>
+  <AlertPennedAnimalHungryDesc>Beberapa hewan di kandangmu kelaparan.\n\nPilih penanda kandang dan buka tab Makanan untuk melihat rinciannya.\n\nHewan pemakan rumput mungkin membutuhkan kandang yang lebih luas agar rumputnya cukup. Hewan lain mungkin perlu diberi rumput kering atau makanan sejenis melalui zona penyimpanan.\n\nHewan berikut di kandang sedang kelaparan:\n{0}</AlertPennedAnimalHungryDesc>
+  <AlertHitchedAnimalHungryNoFood>Hewan tambatan kelaparan</AlertHitchedAnimalHungryNoFood>
+  <AlertHitchedAnimalHungryNoFoodDesc>Beberapa hewan yang ditambatkan kelaparan. Mungkin tidak ada makanan yang cocok dalam jangkauan mereka.\n\nBawakan makanan atau singkirkan tempat tambat agar mereka bisa mencari makanan sendiri.\n\nHewan tambatan berikut sedang kelaparan:\n{0}</AlertHitchedAnimalHungryNoFoodDesc>
+  <AlertTimedRaidsArrivingIn>Serangan tiba dalam {0}</AlertTimedRaidsArrivingIn>
+  <AlertTimedRaidsArrivingInDesc>Musuh tertarik ke lokasi berikut dan akan segera datang dalam jumlah besar.\n\n{0}</AlertTimedRaidsArrivingInDesc>
+  <AlertTimedRaidsArrivingAt>Tiba di {0} dalam {1}</AlertTimedRaidsArrivingAt>
+  <FactionWillBecomeHostileIfNotLeavingWithin>Faksi akan memusuhimu jika kamu tetap tinggal</FactionWillBecomeHostileIfNotLeavingWithin>
+  <FactionWillBecomeHostileIfNotLeavingWithinDesc>Faksi berikut akan memusuhimu jika kamu terlalu lama berada di permukiman atau pos terdepan mereka:\n{0}</FactionWillBecomeHostileIfNotLeavingWithinDesc>
+  <AlertMinifiedTreeAboutToDie>{0} pohon sekarat</AlertMinifiedTreeAboutToDie>
+  <AlertMinifiedTreeAboutToDieDesc>{0} pohon yang dicabut akan mati dalam waktu kurang dari satu hari. Hal ini akan membuat sebagian kolonis tidak senang karena keyakinan mereka.\n\nKamu bisa mencegahnya dengan menanam kembali pohon-pohon ini.</AlertMinifiedTreeAboutToDieDesc>
+  <NeedResearchBench>Meja penelitian dibutuhkan</NeedResearchBench>
+  <NeedResearchBenchDesc>Kamu memiliki proyek penelitian aktif “{0}”. Proyek ini mengharuskanmu membangun {1}.</NeedResearchBenchDesc>
+</LanguageData>

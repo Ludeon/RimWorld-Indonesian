@@ -1,0 +1,203 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+    <!-- EN:
+    <li>r_name->The [spaceAdj] Salvagers</li>
+    <li>r_name->The [spaceAdj] Scavengers</li>
+    <li>r_name->[spaceAdj] [AnimalBadass]s</li>
+    <li>r_name->The [spaceAdj] [AnimalBadass]s</li>
+    <li>r_name->The [spaceAdj] [Enemy]s</li>
+    <li>r_name->The [spaceNoun] [Enemy]s</li>
+    <li>r_name->The [spaceNoun] [groupname]</li>
+    <li>r_name->The [spaceAdj] [groupname]</li>
+    <li>r_name->The [ColorBadass] [spaceNoun]</li>
+    <li>r_name->The [AdjectiveBadass] [spaceNoun]</li>
+    <li>r_name->The [ColorBadass] [spaceCollectiveNoun]</li>
+    <li>r_name->The [AdjectiveBadass] [spaceCollectiveNoun]</li>
+    <li>r_name->The [spaceNoun]s of [ConceptBadass]</li>
+    <li>r_name(p=2)->[NamePerson]'s [spaceNoun]s</li>
+    <li>r_name(p=2)->[NamePerson]'s [spaceCollectiveNoun]</li>
+    <li>r_name(p=2)->[NamePerson]'s [spaceAdj] [spaceCollectiveNoun]</li>
+    <li>spaceAdj->Orbital</li>
+    <li>spaceAdj->Cosmic</li>
+    <li>spaceAdj->Astral</li>
+    <li>spaceAdj->Solar</li>
+    <li>spaceAdj->Celestial</li>
+    <li>spaceNoun->Star</li>
+    <li>spaceNoun->Moon</li>
+    <li>spaceNoun->Comet</li>
+    <li>spaceNoun->Asteroid</li>
+    <li>spaceNoun->Eclipse</li>
+    <li>spaceCollectiveNoun->Armada</li>
+    <li>spaceCollectiveNoun->Fleet</li>
+    <li>spaceCollectiveNoun->Flotilla</li>
+    <li>spaceCollectiveNoun->Fleet</li>
+    <li>spaceCollectiveNoun->Corsairs</li>
+    <li>spaceCollectiveNoun->Pirates</li>
+    <li>spaceCollectiveNoun->Marauders</li>
+    <li>spaceCollectiveNoun->Reapers</li>
+  -->
+  <NamerFactionSalvagers.rulePack.rulesStrings>
+    <li>r_name-&gt;Penyelamat [spaceAdj]</li>
+    <li>r_name-&gt;Pemulung [spaceAdj]</li>
+    <li>r_name-&gt;[spaceAdj] [AnimalBadass]</li>
+    <li>r_name-&gt;[spaceAdj] [AnimalBadass]</li>
+    <li>r_name-&gt;[spaceAdj] [Enemy]</li>
+    <li>r_name-&gt;[spaceNoun] [Enemy]</li>
+    <li>r_name-&gt;[spaceNoun] [groupname]</li>
+    <li>r_name-&gt;[spaceAdj] [groupname]</li>
+    <li>r_name-&gt;[ColorBadass] [spaceNoun]</li>
+    <li>r_name-&gt;[AdjectiveBadass] [spaceNoun]</li>
+    <li>r_name-&gt;[ColorBadass] [spaceCollectiveNoun]</li>
+    <li>r_name-&gt;[AdjectiveBadass] [spaceCollectiveNoun]</li>
+    <li>r_name-&gt;[spaceNoun] dari [ConceptBadass]</li>
+    <li>r_name(p=2)-&gt;[spaceNoun] milik [NamePerson]</li>
+    <li>r_name(p=2)-&gt;[spaceCollectiveNoun] [NamePerson]</li>
+    <li>r_name(p=2)-&gt;[NamePerson] [spaceAdj] [spaceCollectiveNoun]</li>
+    <li>spaceAdj-&gt;orbital</li>
+    <li>spaceAdj-&gt;Kosmik</li>
+    <li>spaceAdj-&gt;Astral</li>
+    <li>spaceAdj-&gt;Tenaga surya</li>
+    <li>spaceAdj-&gt;Surgawi</li>
+    <li>spaceNoun-&gt;Bintang</li>
+    <li>spaceNoun-&gt;Bulan</li>
+    <li>spaceNoun-&gt;Komet</li>
+    <li>spaceNoun-&gt;Asteroid</li>
+    <li>spaceNoun-&gt;Gerhana</li>
+    <li>spaceCollectiveNoun-&gt;Armada</li>
+    <li>spaceCollectiveNoun-&gt;Armada</li>
+    <li>spaceCollectiveNoun-&gt;armada</li>
+    <li>spaceCollectiveNoun-&gt;Armada</li>
+    <li>spaceCollectiveNoun-&gt;Corsair</li>
+    <li>spaceCollectiveNoun-&gt;Bajak laut</li>
+    <li>spaceCollectiveNoun-&gt;Perampok</li>
+    <li>spaceCollectiveNoun-&gt;mesin penuai</li>
+  </NamerFactionSalvagers.rulePack.rulesStrings>
+    <!-- EN:
+    <li>r_name->[tradeAdj] [tradeNoun]</li>
+    <li>tradeAdj->merchant's</li>
+    <li>tradeAdj->orbital</li>
+    <li>tradeAdj->trade</li>
+    <li>tradeAdj->spacer's</li>
+    <li>tradeAdj->space</li>
+    <li>tradeAdj->cosmic</li>
+    <li>tradeAdj->skyflight</li>
+    <li>tradeAdj->voidborn</li>
+    <li>tradeAdj->exo</li>
+    <li>tradeNoun->guild</li>
+    <li>tradeNoun->consortium</li>
+    <li>tradeNoun->syndicate</li>
+    <li>tradeNoun->alliance</li>
+    <li>tradeNoun->cartel</li>
+    <li>tradeNoun->coalition</li>
+    <li>tradeNoun->federation</li>
+    <li>tradeNoun->conglomerate</li>
+    <li>tradeNoun->corporation</li>
+    <li>tradeNoun->company</li>
+    <li>tradeNoun->network</li>
+    <li>tradeNoun->exchange</li>
+    <li>tradeNoun->bazaar</li>
+    <li>tradeNoun->emporium</li>
+    <li>tradeNoun->nexus</li>
+  -->
+  <NamerFactionTradersGuild.rulePack.rulesStrings>
+    <li>r_name-&gt;[tradeAdj] [tradeNoun]</li>
+    <li>tradeAdj-&gt;milik pedagang</li>
+    <li>tradeAdj-&gt;orbital</li>
+    <li>tradeAdj-&gt;berdagang</li>
+    <li>tradeAdj-&gt;pengatur jarak</li>
+    <li>tradeAdj-&gt;ruang angkasa</li>
+    <li>tradeAdj-&gt;kosmik</li>
+    <li>tradeAdj-&gt;penerbangan angkasa</li>
+    <li>tradeAdj-&gt;lahir kosong</li>
+    <li>tradeAdj-&gt;ekso</li>
+    <li>tradeNoun-&gt;serikat</li>
+    <li>tradeNoun-&gt;konsorsium</li>
+    <li>tradeNoun-&gt;sindikat</li>
+    <li>tradeNoun-&gt;persekutuan</li>
+    <li>tradeNoun-&gt;kartel</li>
+    <li>tradeNoun-&gt;koalisi</li>
+    <li>tradeNoun-&gt;federasi</li>
+    <li>tradeNoun-&gt;konglomerat</li>
+    <li>tradeNoun-&gt;perusahaan</li>
+    <li>tradeNoun-&gt;perusahaan</li>
+    <li>tradeNoun-&gt;jaringan</li>
+    <li>tradeNoun-&gt;menukarkan</li>
+    <li>tradeNoun-&gt;pasar</li>
+    <li>tradeNoun-&gt;emporium</li>
+    <li>tradeNoun-&gt;perhubungan</li>
+  </NamerFactionTradersGuild.rulePack.rulesStrings>
+    <!-- EN:
+    <li>r_name->[platAdj] [platform]</li>
+    <li>platAdj->starlight</li>
+    <li>platAdj->sunshine</li>
+    <li>platAdj->nebula</li>
+    <li>platAdj->stardust</li>
+    <li>platAdj->orion</li>
+    <li>platAdj->horizon</li>
+    <li>platAdj->galaxy</li>
+    <li>platAdj->cosmos</li>
+    <li>platAdj->void</li>
+    <li>platAdj->asteroid</li>
+    <li>platAdj->comet</li>
+    <li>platAdj->eclipse</li>
+    <li>platAdj->quasar</li>
+    <li>platAdj->pulsar</li>
+    <li>platAdj->meteor</li>
+    <li>platAdj->zenith</li>
+    <li>platAdj->lunar</li>
+    <li>platAdj->solar</li>
+    <li>platAdj->celestial</li>
+    <li>platAdj->moonbeam</li>
+    <li>platAdj->sunburst</li>
+    <li>platAdj->starfield</li>
+    <li>platAdj->cosmic</li>
+    <li>platAdj->astral</li>
+    <li>platAdj->aurora</li>
+    <li>platAdj->luminary</li>
+    <li>platAdj->corona</li>
+    <li>platform->platform</li>
+    <li>platform->station</li>
+    <li>platform->hub</li>
+    <li>platform->station</li>
+    <li>platform->base</li>
+    <li>platform->dock</li>
+    <li>platform->ring</li>
+  -->
+  <NamerSettlementTradersGuild.rulePack.rulesStrings>
+    <li>r_name-&gt;[platAdj] [platform]</li>
+    <li>platAdj-&gt;cahaya bintang</li>
+    <li>platAdj-&gt;cahaya matahari</li>
+    <li>platAdj-&gt;nebula</li>
+    <li>platAdj-&gt;debu bintang</li>
+    <li>platAdj-&gt;orion</li>
+    <li>platAdj-&gt;horison</li>
+    <li>platAdj-&gt;galaksi</li>
+    <li>platAdj-&gt;kosmos</li>
+    <li>platAdj-&gt;ruang kosong</li>
+    <li>platAdj-&gt;asteroid</li>
+    <li>platAdj-&gt;komet</li>
+    <li>platAdj-&gt;gerhana</li>
+    <li>platAdj-&gt;quasar</li>
+    <li>platAdj-&gt;pulsar</li>
+    <li>platAdj-&gt;meteor</li>
+    <li>platAdj-&gt;puncak</li>
+    <li>platAdj-&gt;bulan</li>
+    <li>platAdj-&gt;tenaga surya</li>
+    <li>platAdj-&gt;surgawi</li>
+    <li>platAdj-&gt;cahaya bulan</li>
+    <li>platAdj-&gt;sinar matahari</li>
+    <li>platAdj-&gt;bintang</li>
+    <li>platAdj-&gt;kosmik</li>
+    <li>platAdj-&gt;astral</li>
+    <li>platAdj-&gt;aurora</li>
+    <li>platAdj-&gt;orang termasyhur</li>
+    <li>platAdj-&gt;korona</li>
+    <li>platform-&gt;platform</li>
+    <li>platform-&gt;stasiun</li>
+    <li>platform-&gt;pusat</li>
+    <li>platform-&gt;stasiun</li>
+    <li>platform-&gt;basis</li>
+    <li>platform-&gt;dermaga</li>
+    <li>platform-&gt;cincin</li>
+  </NamerSettlementTradersGuild.rulePack.rulesStrings>
+</LanguageData>

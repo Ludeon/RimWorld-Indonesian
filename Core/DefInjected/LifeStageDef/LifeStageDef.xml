@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <AnimalAdult.label>dewasa</AnimalAdult.label>
+  <AnimalBaby.label>bayi</AnimalBaby.label>
+  <AnimalBabyTiny.label>bayi</AnimalBabyTiny.label>
+  <AnimalJuvenile.label>muda</AnimalJuvenile.label>
+  <EusocialInsectAdult.label>dewasa</EusocialInsectAdult.label>
+  <EusocialInsectJuvenile.label>belum dewasa</EusocialInsectJuvenile.label>
+  <EusocialInsectLarva.label>larva</EusocialInsectLarva.label>
+  <HumanlikeAdult.label>dewasa</HumanlikeAdult.label>
+  <HumanlikeBaby.customMoodTipString>Suasana hati menunjukkan seberapa bahagia atau tertekan seseorang. Bayi dengan suasana hati rendah lebih mungkin menangis, sedangkan bayi dengan suasana hati tinggi lebih mungkin terkikik.</HumanlikeBaby.customMoodTipString>
+  <HumanlikeBaby.label>bayi</HumanlikeBaby.label>
+  <HumanlikeChild.label>anak</HumanlikeChild.label>
+  <HumanlikeTeenager.label>remaja</HumanlikeTeenager.label>
+  <MechanoidFullyFormed.label>terbentuk sempurna</MechanoidFullyFormed.label>
+  <HumanlikeTeenager.adjective>remaja</HumanlikeTeenager.adjective>
+</LanguageData>

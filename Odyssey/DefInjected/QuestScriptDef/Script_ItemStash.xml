@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+    <!-- EN:
+    <li>questDescription->[discoveryMethod] the location of a collection of valuable items worth [itemStashContentsValue]. The collection consists of:\n\n[itemStashContents]\n\nIt seems that [allSitePartsDescriptionsExceptFirst]</li>
+  -->
+  <OpportunitySite_ItemStash_Giver.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[discoveryMethod] lokasi kumpulan barang berharga senilai [itemStashContentsValue]. Koleksinya terdiri dari:\n\n[itemStashContents]\n\nSepertinya [allSitePartsDescriptionsExceptFirst]</li>
+  </OpportunitySite_ItemStash_Giver.questDescriptionRules.rulesStrings>
+    <!-- EN:
+    <li>questName->[stash] of [treasure]</li>
+    <li>stash->Stash</li>
+    <li>stash->Cache</li>
+    <li>stash->Collection</li>
+    <li>stash->Shack</li>
+    <li>treasure->Treasure</li>
+    <li>treasure->Valuables</li>
+    <li>treasure->Fortune</li>
+    <li>treasure->Goodies</li>
+    <li>treasure->Supplies</li>
+  -->
+  <OpportunitySite_ItemStash_Giver.questNameRules.rulesStrings>
+    <li>questName-&gt;[stash] dari [treasure]</li>
+    <li>stash-&gt;Menyimpan</li>
+    <li>stash-&gt;Cache</li>
+    <li>stash-&gt;Koleksi</li>
+    <li>stash-&gt;Gubuk</li>
+    <li>treasure-&gt;Harta karun</li>
+    <li>treasure-&gt;Barang berharga</li>
+    <li>treasure-&gt;Harta benda</li>
+    <li>treasure-&gt;Barang</li>
+    <li>treasure-&gt;Persediaan</li>
+  </OpportunitySite_ItemStash_Giver.questNameRules.rulesStrings>
+    <!-- EN:
+    <li>subject->loot stashes</li>
+    <li>subject->secret treasures</li>
+    <li>subject->valuables</li>
+    <li>questMapFeature->drawing of a treasure chest</li>
+    <li>questMapFeature->supply shack</li>
+    <li>questMapText->secret item stash</li>
+    <li>questMapText->loot here</li>
+    <li>questMapText->hidden valuables</li>
+  -->
+  <OpportunitySite_ItemStash_Giver.questSubjectRules.rulesStrings>
+    <li>subject-&gt;simpanan jarahan</li>
+    <li>subject-&gt;harta karun rahasia</li>
+    <li>subject-&gt;barang berharga</li>
+    <li>questMapFeature-&gt;gambar peti harta karun</li>
+    <li>questMapFeature-&gt;gubuk perbekalan</li>
+    <li>questMapText-&gt;simpanan barang rahasia</li>
+    <li>questMapText-&gt;menjarah di sini</li>
+    <li>questMapText-&gt;barang berharga yang tersembunyi</li>
+  </OpportunitySite_ItemStash_Giver.questSubjectRules.rulesStrings>
+  <OpportunitySite_ItemStash_Giver.LetterLabelQuestExpired.slateRef>Quest kedaluwarsa: [resolvedQuestName]</OpportunitySite_ItemStash_Giver.LetterLabelQuestExpired.slateRef>
+  <OpportunitySite_ItemStash_Giver.LetterTextQuestExpired.slateRef>Komunikasi yang disadap menunjukkan bahwa simpanan barang tersebut telah diklaim oleh orang lain. Misi [resolvedQuestName] telah kedaluwarsa.</OpportunitySite_ItemStash_Giver.LetterTextQuestExpired.slateRef>
+</LanguageData>

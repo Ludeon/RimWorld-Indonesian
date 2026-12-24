@@ -1,0 +1,467 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Namer_TextBook.rulePack.rulesStrings>
+    <li>title-&gt;[titleBasic]</li>
+    <li>title(p=2)-&gt;[titleAuthored]</li>
+    <li>title(p=2)-&gt;[titleAuthoredNoSubject]</li>
+    <li>title(length_subject_primary[less_than]20,p=4)-&gt;[titleAuthoredOneSubject]</li>
+    <li>title(length_subject_primary[less_than]20,has_subject_secondary==true,length_subject_secondary[less_than]20,p=4)-&gt;[titleBasicTwoSubjects]</li>
+    <li>title(length_subject_primary[less_than]20,has_subject_secondary==true,length_subject_secondary[less_than]20,p=4)-&gt;[titleAuthoredTwoSubjects]</li>
+    <li>titleBasic(p=6)-&gt;[randAdjective] [subject_primary]</li>
+    <li>titleBasic(p=6)-&gt;[randNoun] dan [subject_primary]</li>
+    <li>titleBasic-&gt;Pelajaran di [subject_primary]</li>
+    <li>titleBasic-&gt;Memikirkan Tentang [subject_primary]</li>
+    <li>titleBasic-&gt;Panduan untuk [subject_primary]</li>
+    <li>titleBasic-&gt;Pengantar [subject_primary]</li>
+    <li>titleBasic-&gt;Panduan Dasar tentang [subject_primary]</li>
+    <li>titleBasic-&gt;Dasar-dasar [subject_primary]</li>
+    <li>titleBasic-&gt;Penguasaan di [subject_primary]</li>
+    <li>titleBasic-&gt;Dasar-dasar [subject_primary]</li>
+    <li>titleBasic-&gt;Menavigasi [subject_primary]</li>
+    <li>titleBasic-&gt;Konsep Utama di [subject_primary]</li>
+    <li>titleBasic-&gt;Seni [subject_primary]</li>
+    <li>titleBasic-&gt;Kelas master: [subject_primary]</li>
+    <li>titleBasic-&gt;Menguraikan [subject_primary]</li>
+    <li>titleBasic-&gt;Teknik Tingkat Lanjut di [subject_primary]</li>
+    <li>titleBasic-&gt;Membuka kunci [subject_primary]</li>
+    <li>titleBasic-&gt;Panduan Praktis untuk [subject_primary]</li>
+    <li>titleBasic-&gt;Menjelajahi [subject_primary]</li>
+    <li>titleBasic-&gt;Kiat Pro: [subject_primary]</li>
+    <li>titleBasic-&gt;Memahami [subject_primary]</li>
+    <li>titleBasic-&gt;Perjalanan Melalui [subject_primary]</li>
+    <li>titleBasic-&gt;Jalan [subject_primary]</li>
+    <li>titleBasic-&gt;Wawasan tentang [subject_primary]</li>
+    <li>titleBasic-&gt;Mengungkap [subject_primary]</li>
+    <li>titleBasic-&gt;Rahasia [subject_primary]</li>
+    <li>titleBasic-&gt;Menguasai [subject_primary]</li>
+    <li>titleBasic-&gt;Studi mendalam tentang [subject_primary]</li>
+    <li>titleAuthoredNoSubject-&gt;Studi [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Studi [randAdjective] [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Buku Harian [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Kronik [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Memoar [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Jurnal [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Renungan [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Petualangan [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Refleksi [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Eksplorasi [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Kesaksian [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Pengembaraan [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Perjalanan [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Kehidupan [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Kisah [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Warisan [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Petualangan [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Buku Harian [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Pengembaraan [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Renungan [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Kesaksian [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Kronik [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Memoar [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef] dan [subject_primary]</li>
+    <li>titleAuthoredOneSubject-&gt;Panduan [ANYPAWN_nameIndef] untuk [subject_primary]</li>
+    <li>titleAuthoredOneSubject-&gt;Pengenalan [ANYPAWN_nameIndef] ke [subject_primary]</li>
+    <li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef] Menjelajahi [subject_primary]</li>
+    <li>titleAuthoredOneSubject-&gt;Wawasan [ANYPAWN_nameIndef] tentang [subject_primary]</li>
+    <li>titleAuthoredOneSubject-&gt;Panduan [ANYPAWN_nameIndef] tentang [subject_primary]</li>
+    <li>titleAuthoredOneSubject-&gt;Perspektif [ANYPAWN_nameIndef] terhadap [subject_primary]</li>
+    <li>titleAuthoredOneSubject-&gt;Buku Pegangan [ANYPAWN_nameIndef] untuk [subject_primary]</li>
+    <li>titleAuthoredOneSubject-&gt;Analisis [ANYPAWN_nameIndef] terhadap [subject_primary]</li>
+    <li>titleAuthoredOneSubject-&gt;Pendekatan [ANYPAWN_nameIndef] terhadap [subject_primary]</li>
+    <li>titleAuthoredOneSubject-&gt;Penemuan [ANYPAWN_nameIndef] di [subject_primary]</li>
+    <li>titleAuthoredOneSubject-&gt;Renungan [ANYPAWN_nameIndef] tentang [subject_primary]</li>
+    <li>titleAuthoredOneSubject-&gt;Studi [ANYPAWN_nameIndef] tentang [subject_primary]</li>
+    <li>titleAuthoredOneSubject-&gt;Investigasi [ANYPAWN_nameIndef] terhadap [subject_primary]</li>
+    <li>titleAuthoredOneSubject-&gt;Penelitian [ANYPAWN_nameIndef] pada [subject_primary]</li>
+    <li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef] dan [subjectsTuple]</li>
+    <li>titleAuthoredTwoSubjects-&gt;Panduan [ANYPAWN_nameIndef] untuk [subjectsTuple]</li>
+    <li>titleAuthoredTwoSubjects-&gt;Pengenalan [ANYPAWN_nameIndef] ke [subjectsTuple]</li>
+    <li>titleAuthoredTwoSubjects-&gt;[ANYPAWN_nameIndef] Menjelajahi [subjectsTuple]</li>
+    <li>titleAuthoredTwoSubjects-&gt;Wawasan [ANYPAWN_nameIndef] tentang [subjectsTuple]</li>
+    <li>titleAuthoredTwoSubjects-&gt;Panduan [ANYPAWN_nameIndef] tentang [subjectsTuple]</li>
+    <li>titleAuthoredTwoSubjects-&gt;Perspektif [ANYPAWN_nameIndef] terhadap [subjectsTuple]</li>
+    <li>titleAuthoredTwoSubjects-&gt;Buku Pegangan [ANYPAWN_nameIndef] untuk [subjectsTuple]</li>
+    <li>titleAuthoredTwoSubjects-&gt;Analisis [ANYPAWN_nameIndef] terhadap [subjectsTuple]</li>
+    <li>titleAuthoredTwoSubjects-&gt;Pendekatan [ANYPAWN_nameIndef] terhadap [subjectsTuple]</li>
+    <li>titleAuthoredTwoSubjects-&gt;Penemuan [ANYPAWN_nameIndef] di [subjectsTuple]</li>
+    <li>titleAuthoredTwoSubjects-&gt;Renungan [ANYPAWN_nameIndef] tentang [subjectsTuple]</li>
+    <li>titleAuthoredTwoSubjects-&gt;Studi [ANYPAWN_nameIndef] tentang [subjectsTuple]</li>
+    <li>titleAuthoredTwoSubjects-&gt;Investigasi [ANYPAWN_nameIndef] terhadap [subjectsTuple]</li>
+    <li>titleAuthoredTwoSubjects-&gt;Penelitian [ANYPAWN_nameIndef] pada [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;[subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Pengantar [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Yang Terbaik dari [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Menggabungkan [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Pelajaran tentang [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Memikirkan Tentang [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Panduan untuk [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Pengantar [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Panduan Dasar tentang [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Dasar-dasar [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Penguasaan di [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Dasar-dasar [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Menavigasi [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Konsep Utama di [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Seni [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Kelas master: [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Menguraikan [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Teknik Tingkat Lanjut di [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Membuka kunci [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Panduan Praktis untuk [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Menjelajahi [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Kiat Pro: [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Memahami [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Perjalanan Melalui [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Jalan [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Wawasan tentang [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Mengungkap [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Rahasia [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Menguasai [subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Studi mendalam tentang [subjectsTuple]</li>
+    <li>subjectsTuple(has_subject_secondary==true,p=6)-&gt;[subject_primary] dan [subject_secondary]</li>
+    <li>subjectsTuple-&gt;[subject_secondary], [subject_primary], dan [randTheme]</li>
+    <li>subjectsTuple-&gt;[subject_primary] dan [randTheme]</li>
+    <li>randNoun-&gt;Kematian</li>
+    <li>randNoun-&gt;Kehidupan</li>
+    <li>randNoun-&gt;Cinta</li>
+    <li>randNoun-&gt;Pertumbuhan</li>
+    <li>randNoun-&gt;Keberanian</li>
+    <li>randNoun-&gt;Kebijaksanaan</li>
+    <li>randNoun-&gt;Kesehatan</li>
+    <li>randNoun-&gt;Boomalope</li>
+    <li>randNoun-&gt;Bajak laut</li>
+    <li>randAdjective-&gt;Dasar</li>
+    <li>randAdjective-&gt;Efisien</li>
+    <li>randAdjective-&gt;Penuh pertimbangan</li>
+    <li>randAdjective-&gt;Spektakuler</li>
+    <li>randAdjective-&gt;Ceroboh</li>
+    <li>randAdjective-&gt;Buruk</li>
+    <li>randAdjective-&gt;Bagus</li>
+    <li>randAdjective-&gt;Dunia Berkilau</li>
+    <li>randAdjective-&gt;Pedesaan</li>
+    <li>randAdjective-&gt;Pertengahan</li>
+    <li>randAdjective-&gt;Terinspirasi</li>
+    <li>randAdjective-&gt;Sehat</li>
+    <li>randAdjective-&gt;Jahat</li>
+    <li>randAdjective-&gt;Kacau</li>
+    <li>randAdjective-&gt;Lucu</li>
+    <li>randTheme-&gt;pengetahuan</li>
+    <li>randTheme-&gt;perbaikan diri</li>
+    <li>randTheme-&gt;memahami</li>
+  </Namer_TextBook.rulePack.rulesStrings>
+  <Namer_Schematic.rulePack.rulesStrings>
+    <li>title-&gt;Desain [subject_primary]</li>
+    <li>title-&gt;Catatan tentang [subject_primary]</li>
+    <li>title-&gt;Sebuah Terobosan di [subject_primary]</li>
+    <li>title-&gt;Sebuah Studi di [subject_primary]</li>
+    <li>title-&gt;Aplikasi Baru untuk [subject_primary]</li>
+    <li>title-&gt;Memahami [subject_primary]</li>
+    <li>title-&gt;Prinsip [subject_primary]</li>
+    <li>title-&gt;Dasar-dasar [subject_primary]</li>
+    <li>title-&gt;[subject_primary]: Bagian [volNumeral]</li>
+    <li>title-&gt;[subject_primary] Vol. [volNumeral]</li>
+    <li>title-&gt;[randAdjective] [subject_primary]</li>
+    <li>title-&gt;[randAdjective] [subject_primary] Vol. [volNumeral]</li>
+    <li>title-&gt;[maybe_authored_title]</li>
+    <li>title(has_subject_secondary==true)-&gt;[studiesStart] [subject_primary] di sektor [subject_secondary]</li>
+    <li>title-&gt;[studiesStart] [subject_primary] mengikuti [lifeEvent]</li>
+    <li>title-&gt;[studiesStart] [subject_primary]: [anecdotes]</li>
+    <li>title-&gt;[studiesStart] [subject_primary]: [randAdjective] [discussionNoun]</li>
+    <li>title-&gt;[randAdjective] [subject_primary] [referenceType]</li>
+    <li>title-&gt;[referenceType] dari [randAdjective] [subject_primary], Vol. [volNumeral]</li>
+    <li>title-&gt;[studiesStart] [randAdjective] [subject_primary], Jil. [volNumeral]</li>
+    <li>title-&gt;[referenceType] dari [studiesStart] [randAdjective] [subject_primary]</li>
+    <li>title-&gt;[lifeEvent] [discussionNoun] dan [subject_primary]</li>
+    <li>studiesStart-&gt;Studi di</li>
+    <li>studiesStart-&gt;Dasar-dasar</li>
+    <li>studiesStart-&gt;Mengelola</li>
+    <li>studiesStart-&gt;Sejarah dari</li>
+    <li>studiesStart-&gt;Bekerja di</li>
+    <li>studiesStart-&gt;Representasi dari</li>
+    <li>studiesStart-&gt;Bertahan</li>
+    <li>studiesStart-&gt;Kemajuan dalam</li>
+    <li>studiesStart-&gt;Aplikasi dari</li>
+    <li>studiesStart-&gt;Membentuk masa depan</li>
+    <li>studiesStart-&gt;Mendokumentasikan</li>
+    <li>referenceType-&gt;Ensiklopedi</li>
+    <li>referenceType-&gt;Kamus</li>
+    <li>referenceType-&gt;Almanak</li>
+    <li>referenceType-&gt;Daftar</li>
+    <li>referenceType-&gt;catatan sejarah</li>
+    <li>referenceType-&gt;Catatan</li>
+    <li>referenceType-&gt;Buku panduan</li>
+    <li>referenceType-&gt;Kronik</li>
+    <li>referenceType-&gt;Mentor</li>
+    <li>referenceType-&gt;kotak peralatan</li>
+    <li>anecdotes-&gt;pikiran</li>
+    <li>anecdotes-&gt;anekdot</li>
+    <li>anecdotes-&gt;cerita rakyat</li>
+    <li>anecdotes-&gt;kabar angin</li>
+    <li>anecdotes-&gt;cerita</li>
+    <li>anecdotes-&gt;narasi</li>
+    <li>discussionNoun-&gt;diskusi</li>
+    <li>discussionNoun-&gt;perdebatan</li>
+    <li>discussionNoun-&gt;ceramah</li>
+    <li>discussionNoun-&gt;dialog</li>
+    <li>discussionNoun-&gt;dialektika</li>
+    <li>discussionNoun-&gt;penyelidikan</li>
+    <li>discussionNoun-&gt;konsultasi</li>
+    <li>discussionNoun-&gt;kontroversi</li>
+    <li>lifeEvent-&gt;cedera</li>
+    <li>lifeEvent-&gt;kloning</li>
+    <li>lifeEvent-&gt;trauma</li>
+    <li>lifeEvent-&gt;pemisahan</li>
+    <li>lifeEvent-&gt;pendaratan</li>
+    <li>lifeEvent-&gt;revolusi</li>
+    <li>lifeEvent-&gt;doa arkotek</li>
+    <li>lifeEvent-&gt;Horaks</li>
+    <li>lifeEvent-&gt;persalinan</li>
+    <li>lifeEvent-&gt;kecelakaan</li>
+    <li>lifeEvent-&gt;peleburan daging</li>
+    <li>lifeEvent-&gt;deathrest</li>
+    <li>lifeEvent-&gt;pemberontakan</li>
+    <li>lifeEvent-&gt;khayalan</li>
+    <li>lifeEvent-&gt;lamunan</li>
+    <li>lifeEvent-&gt;air terjun</li>
+    <li>lifeEvent-&gt;lobotomi</li>
+    <li>lifeEvent-&gt;infeksi arkite</li>
+    <li>volNumeral-&gt;SAYA</li>
+    <li>volNumeral-&gt;II</li>
+    <li>volNumeral-&gt;AKU AKU AKU</li>
+    <li>volNumeral-&gt;IV</li>
+    <li>volNumeral-&gt;V</li>
+    <li>title(length_subject_primary[less_than]20,has_subject_secondary==true,length_subject_secondary[less_than]20,p=2)-&gt;[titleTwoSubjects]</li>
+    <li>titleTwoSubjects-&gt;Pengantar [subjectsTuple]</li>
+    <li>titleTwoSubjects-&gt;Analisis [subjectsTuple]</li>
+    <li>maybe_authored_title-&gt;[author_gen]</li>
+    <li>author_gen-&gt;Studi [ANYPAWN_nameIndef]</li>
+    <li>author_gen-&gt;Catatan [ANYPAWN_nameIndef]</li>
+    <li>author_gen-&gt;Seminar [ANYPAWN_nameIndef]</li>
+    <li>maybe_authored_title(length_subject_primary[less_than]20,p=2)-&gt;[authored_title_gen]</li>
+    <li>maybe_authored_title(length_subject_primary[less_than]20,has_subject_secondary==true,length_subject_secondary[less_than]20,p=4)-&gt;[authored_title_gen_two]</li>
+    <li>authored_title_gen-&gt;Panduan [ANYPAWN_nameIndef] untuk [subject_primary]</li>
+    <li>authored_title_gen-&gt;Pengenalan [ANYPAWN_nameIndef] ke [subject_primary]</li>
+    <li>authored_title_gen_two-&gt;Panduan [ANYPAWN_nameIndef] untuk [subjectsTuple]</li>
+    <li>authored_title_gen_two-&gt;Pengenalan [ANYPAWN_nameIndef] ke [subjectsTuple]</li>
+    <li>subjectsTuple(has_subject_secondary==true,p=2)-&gt;[subject_primary] dan [subject_secondary]</li>
+    <li>subjectsTuple(has_subject_secondary==true)-&gt;[subject_secondary] dan [randTheme]</li>
+    <li>subjectsTuple-&gt;[subject_primary] dan [randTheme]</li>
+    <li>randAdjective-&gt;Dasar</li>
+    <li>randAdjective-&gt;Terbaik</li>
+    <li>randAdjective-&gt;Dunia Berkilau</li>
+    <li>randAdjective-&gt;Pertengahan</li>
+    <li>randAdjective-&gt;Kuno</li>
+    <li>randAdjective-&gt;Mengerikan</li>
+    <li>randAdjective-&gt;Senja</li>
+    <li>randAdjective-&gt;dunia kematian</li>
+    <li>randAdjective-&gt;Fantastis</li>
+    <li>randAdjective-&gt;Muram</li>
+    <li>randAdjective-&gt;Suci</li>
+    <li>randAdjective-&gt;Paling gelap</li>
+    <li>randAdjective-&gt;Subdunia</li>
+    <li>randAdjective-&gt;Primitif</li>
+    <li>randAdjective-&gt;Kelangsungan hidup</li>
+    <li>randAdjective-&gt;Stygian</li>
+    <li>randAdjective-&gt;Murung</li>
+    <li>randAdjective-&gt;Menghantui</li>
+    <li>randAdjective-&gt;Samar</li>
+    <li>randAdjective-&gt;Dikutuk</li>
+    <li>randTheme-&gt;rekayasa</li>
+    <li>randTheme-&gt;cerita rakyat</li>
+    <li>randTheme-&gt;fiksi ilmiah</li>
+    <li>randTheme-&gt;kiat bertahan hidup</li>
+    <li>randTheme-&gt;pelek</li>
+    <li>randTheme-&gt;autofagi</li>
+    <li>randTheme-&gt;keyakinan</li>
+    <li>randTheme-&gt;hak</li>
+    <li>randTheme-&gt;etika</li>
+  </Namer_Schematic.rulePack.rulesStrings>
+  <Namer_Novel.rulePack.rulesStrings>
+    <li>title(p=3)-&gt;[titleNaked]</li>
+    <li>title-&gt;[titleNaked] [ANYPAWN_nameIndef]</li>
+    <li>title-&gt;[story] [Character]</li>
+    <li>title-&gt;[objectAny] [Character]</li>
+    <li>title-&gt;[Character] [linkagePlace] [place]</li>
+    <li>title-&gt;[adjective] [Character]</li>
+    <li>title-&gt;[adjective] [objectAny]</li>
+    <li>titleNaked-&gt;[ConceptAny]</li>
+    <li>titleNaked-&gt;[adjective] [ConceptAny]</li>
+    <li>titleNaked-&gt;[ConceptAny] [linkage] [ConceptAny]</li>
+    <li>titleNaked-&gt;[ConceptAny] [linkagePlace] [place]</li>
+    <li>titleNaked-&gt;[objectAny] [linkage] [ConceptAny]</li>
+    <li>objectAny-&gt;[Game]</li>
+    <li>objectAny-&gt;[Weapon]</li>
+    <li>linkage-&gt;dari</li>
+    <li>linkage-&gt;oleh</li>
+    <li>linkage-&gt;untuk</li>
+    <li>linkage-&gt;tanpa</li>
+    <li>linkage-&gt;dengan</li>
+    <li>linkagePlace-&gt;di</li>
+    <li>linkagePlace-&gt;oleh</li>
+    <li>linkagePlace-&gt;di</li>
+    <li>linkagePlace-&gt;Dekat</li>
+    <li>adjective-&gt;[AdjectiveAny]</li>
+    <li>place(p=25)-&gt;[TerrainFeature]</li>
+    <li>place-&gt;Jurang yang dalam</li>
+    <li>place-&gt;Ampiteater</li>
+    <li>place-&gt;Akuarium</li>
+    <li>place-&gt;Terowongan air</li>
+    <li>place-&gt;Arena</li>
+    <li>place-&gt;Suaka</li>
+    <li>place-&gt;Barak</li>
+    <li>place-&gt;Basis</li>
+    <li>place-&gt;Bunker</li>
+    <li>place-&gt;Kabin</li>
+    <li>place-&gt;Kamp</li>
+    <li>place-&gt;Kastil</li>
+    <li>place-&gt;Katedral</li>
+    <li>place-&gt;Gua besar</li>
+    <li>place-&gt;Benteng</li>
+    <li>place-&gt;Kota</li>
+    <li>place-&gt;Stadion besar</li>
+    <li>place-&gt;Koloni</li>
+    <li>place-&gt;Kedalaman</li>
+    <li>place-&gt;Gurun</li>
+    <li>place-&gt;Lift</li>
+    <li>place-&gt;Pabrik</li>
+    <li>place-&gt;Festival</li>
+    <li>place-&gt;Benteng</li>
+    <li>place-&gt;rawa</li>
+    <li>place-&gt;Makam</li>
+    <li>place-&gt;Rumah kaca</li>
+    <li>place-&gt;Belukar</li>
+    <li>place-&gt;Pelabuhan</li>
+    <li>place-&gt;Jantung</li>
+    <li>place-&gt;Sarang lebah</li>
+    <li>place-&gt;RSUD</li>
+    <li>place-&gt;Pulau</li>
+    <li>place-&gt;Hutan</li>
+    <li>place-&gt;Kamp Kerja Paksa</li>
+    <li>place-&gt;Laboratorium</li>
+    <li>place-&gt;Labirin</li>
+    <li>place-&gt;lkamusan peluncuran</li>
+    <li>place-&gt;Perpustakaan</li>
+    <li>place-&gt;Mercu suar</li>
+    <li>place-&gt;Rumah bangsawan</li>
+    <li>place-&gt;Rumah besar</li>
+    <li>place-&gt;Pasar</li>
+    <li>place-&gt;Milikku</li>
+    <li>place-&gt;Biara</li>
+    <li>place-&gt;Gunung</li>
+    <li>place-&gt;Perhubungan</li>
+    <li>place-&gt;Oasis</li>
+    <li>place-&gt;Observatorium</li>
+    <li>place-&gt;Kebun buah-buahan</li>
+    <li>place-&gt;Pos terdepan</li>
+    <li>place-&gt;Istana</li>
+    <li>place-&gt;Dataran tinggi</li>
+    <li>place-&gt;Penjara</li>
+    <li>place-&gt;Kilang minyak</li>
+    <li>place-&gt;Resor</li>
+    <li>place-&gt;Keretakan</li>
+    <li>place-&gt;Reruntuhan</li>
+    <li>place-&gt;Suaka</li>
+    <li>place-&gt;Sekolah</li>
+    <li>place-&gt;Hunian</li>
+    <li>place-&gt;Mengirimkan</li>
+    <li>place-&gt;Jiwa</li>
+    <li>place-&gt;Stasiun Luar Angkasa</li>
+    <li>place-&gt;Lapangan kapal angkasa</li>
+    <li>place-&gt;Puncak menara</li>
+    <li>place-&gt;Rawa</li>
+    <li>place-&gt;Warung</li>
+    <li>place-&gt;Kuil</li>
+    <li>place-&gt;Kota</li>
+    <li>place-&gt;Tundra</li>
+    <li>place-&gt;Universitas</li>
+    <li>place-&gt;Desa</li>
+    <li>place-&gt;Gunung berapi</li>
+    <li>place-&gt;Gudang</li>
+    <li>place-&gt;Gurun</li>
+    <li>place-&gt;Gurun</li>
+    <li>place-&gt;Kebun binatang</li>
+    <li>story-&gt;Petualangan</li>
+    <li>story-&gt;Petualangan</li>
+    <li>story-&gt;Alegori</li>
+    <li>story-&gt;Anekdot</li>
+    <li>story-&gt;Sejarah</li>
+    <li>story-&gt;Kidung</li>
+    <li>story-&gt;Biografi</li>
+    <li>story-&gt;bab</li>
+    <li>story-&gt;Kronik</li>
+    <li>story-&gt;Kronik</li>
+    <li>story-&gt;Kronologi</li>
+    <li>story-&gt;Komedi</li>
+    <li>story-&gt;Ringkasan</li>
+    <li>story-&gt;Kompilasi</li>
+    <li>story-&gt;Dialog</li>
+    <li>story-&gt;Buku harian</li>
+    <li>story-&gt;Ceramah</li>
+    <li>story-&gt;Drama</li>
+    <li>story-&gt;Mimpi</li>
+    <li>story-&gt;teka-teki</li>
+    <li>story-&gt;Epik</li>
+    <li>story-&gt;pencerahan</li>
+    <li>story-&gt;Surat</li>
+    <li>story-&gt;Fabel</li>
+    <li>story-&gt;dongeng</li>
+    <li>story-&gt;Dongeng</li>
+    <li>story-&gt;Fantasi</li>
+    <li>story-&gt;Fantasi</li>
+    <li>story-&gt;Fantasi</li>
+    <li>story-&gt;Fiksi</li>
+    <li>story-&gt;Cerita rakyat</li>
+    <li>story-&gt;Sejarah</li>
+    <li>story-&gt;Imajinasi</li>
+    <li>story-&gt;Imajinasi</li>
+    <li>story-&gt;Wawasan</li>
+    <li>story-&gt;Catatan</li>
+    <li>story-&gt;Jurnal</li>
+    <li>story-&gt;Perjalanan</li>
+    <li>story-&gt;Warisan</li>
+    <li>story-&gt;Legenda</li>
+    <li>story-&gt;Legenda</li>
+    <li>story-&gt;Literatur</li>
+    <li>story-&gt;Catatan</li>
+    <li>story-&gt;Memoar</li>
+    <li>story-&gt;Memoar</li>
+    <li>story-&gt;Memori</li>
+    <li>story-&gt;Pikiran</li>
+    <li>story-&gt;Musikal</li>
+    <li>story-&gt;Renungan</li>
+    <li>story-&gt;Mitos</li>
+    <li>story-&gt;Mitologi</li>
+    <li>story-&gt;Mitos</li>
+    <li>story-&gt;Cerita</li>
+    <li>story-&gt;Cerita</li>
+    <li>story-&gt;Novel</li>
+    <li>story-&gt;Pengamatan</li>
+    <li>story-&gt;Syair pujian</li>
+    <li>story-&gt;Halaman</li>
+    <li>story-&gt;Dokumen</li>
+    <li>story-&gt;Perumpamaan</li>
+    <li>story-&gt;Prosa</li>
+    <li>story-&gt;Kenangan</li>
+    <li>story-&gt;Mengingat</li>
+    <li>story-&gt;Cerminan</li>
+    <li>story-&gt;Refleksi</li>
+    <li>story-&gt;Kenangan</li>
+    <li>story-&gt;Wahyu</li>
+    <li>story-&gt;Rapsodi</li>
+    <li>story-&gt;Kisah</li>
+    <li>story-&gt;coretan</li>
+    <li>story-&gt;Naskah</li>
+    <li>story-&gt;Sketsa</li>
+    <li>story-&gt;Sketsa</li>
+    <li>story-&gt;Cerita</li>
+    <li>story-&gt;Kisah</li>
+    <li>story-&gt;cerita</li>
+    <li>story-&gt;Perjanjian</li>
+    <li>story-&gt;Kesaksian</li>
+    <li>story-&gt;Tragedi</li>
+    <li>story-&gt;Upeti</li>
+    <li>story-&gt;Ayat</li>
+    <li>story-&gt;Volume</li>
+    <li>story-&gt;Tingkah</li>
+  </Namer_Novel.rulePack.rulesStrings>
+</LanguageData>

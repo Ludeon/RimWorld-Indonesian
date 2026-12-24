@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: nerve spiker -->
+  <NerveSpiker.label>penusuk saraf</NerveSpiker.label>
+  <!-- EN: A crossbow-like device that throws rough spikes embedded with a paralytic biotoxin. Low damage, but it stuns non-mechanoid targets. Large targets are more resistant to the biotoxin and will be stunned for less time. -->
+  <NerveSpiker.description>Perangkat mirip busur silang yang melemparkan duri kasar tertanam biotoksin paralitik. Kerusakan rendah, tetapi menyetrum target non-mechanoid. Target besar lebih tahan terhadap biotoksin dan akan tersetrum lebih singkat.</NerveSpiker.description>
+  <!-- EN: limb -->
+  <NerveSpiker.tools.limb.label>anggota tubuh</NerveSpiker.tools.limb.label>
+  <!-- EN: nerve spiker -->
+  <NerveSpiker.verbs.Verb_Shoot.label>penusuk saraf</NerveSpiker.verbs.Verb_Shoot.label>
+  <!-- EN: nerve spike -->
+  <NerveSpiker_Spike.label>duri saraf</NerveSpiker_Spike.label>
+</LanguageData>

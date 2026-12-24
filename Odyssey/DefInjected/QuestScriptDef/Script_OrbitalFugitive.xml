@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <OrbitalFugitive.questDescriptionRules.rulesStrings>
+    <li>questDescription(askerIsNull==true)-&gt;AI anonim telah meminta bantuanmu untuk menangani penjahat bernama [fugitive_nameDef]. AI mengklaim [fugitive_nameDef] diinginkan karena [reason_AI].\n\n[fugitive_nameDef] telah mencuri pod transportasi dan telah melarikan diri ke platform orbital yang ditinggalkan. \n\nSetelah mendengar rumor tentang gravship kamu, AI meminta kamu melakukan perjalanan ke platform yang ditinggalkan dan membunuh [fugitive_nameDef]. Sebagai imbalannya, itu akan memberi kamu hadiah perangkat teknologi gravitasi.\n\nAI memperingatkan kamu bahwa [fugitive_nameDef] mungkin ditemani bajak laut orbital yang bermusuhan.</li>
+    <li>questDescription(asker_factionLeader==true)-&gt;[asker_faction_leaderTitle] [asker_nameFull] dari [asker_faction_name] telah mengirimkan pesan kepada kami. Seorang buronan bernama [fugitive_nameDef] melarikan diri dari tahanan [asker_possessive] dan menggunakan pod transportasi untuk melarikan diri ke platform orbital yang ditinggalkan. [fugitive_nameDef] ditahan karena [reason].\n\nSetelah mendengar rumor tentang gravship kamu, [asker_faction_leaderTitle] meminta kamu melakukan perjalanan ke platform yang ditinggalkan dan membunuh [fugitive_nameDef]. Jika kamu melakukannya, [asker_nameDef] akan menghadiahi kamu perangkat teknologi gravitasi. \n\n[asker_nameDef] memperingatkan kamu bahwa [fugitive_nameDef] mungkin ditemani bajak laut orbital yang bermusuhan.</li>
+    <li>questDescription(asker_royalInCurrentFaction==true)-&gt;[asker_nameFull], [asker_royalTitleInCurrentFaction] dari [asker_faction_name], meminta kamu melacak dan membunuh buronan berbahaya yang dikenal sebagai [fugitive_nameDef]. Buronan dicari karena [reason_royal].\n\n[fugitive_nameDef] bersembunyi di platform orbital yang ditinggalkan dan mungkin dijaga oleh bajak laut orbital. Jika kamu membunuh buronan, [asker_nameDef] akan menghadiahi kamu perangkat teknologi gravitasi.</li>
+    <li>reason_AI-&gt;penghancuran beberapa inti subpersona tingkat tinggi</li>
+    <li>reason_AI-&gt;mendeorbitasi satelit AI</li>
+    <li>reason_AI-&gt;kejahatan di banyak planet yang jauh</li>
+    <li>reason_AI-&gt;perdagangan artefak psikis yang tidak berlisensi</li>
+    <li>reason_AI-&gt;[reason]</li>
+    <li>reason_royal-&gt;dalam keadaan mabuk menghina [asker_royalTitleInCurrentFaction] dalam pidato pernikahan</li>
+    <li>reason_royal-&gt;mencoba membunuh [asker_royalTitleInCurrentFaction]</li>
+    <li>reason_royal-&gt;secara tidak sengaja meledakkan paket firefoam di pesawat ulang-alik kekaisaran</li>
+    <li>reason_royal-&gt;penggunaan yang tidak tepat dari generator tornado di dekat permukiman kekaisaran</li>
+    <li>reason_royal-&gt;mencoba mengatur pemberontakan</li>
+    <li>reason_royal-&gt;pengkhianatan</li>
+    <li>reason_royal-&gt;[reason]</li>
+    <li>reason-&gt;berkolaborasi dengan komplotan rahasia sanguofag</li>
+    <li>reason-&gt;memperdagangkan artefak psikis yang berbahaya</li>
+    <li>reason-&gt;pencurian besar-besaran dan berbagai sabotase perusahaan</li>
+    <li>reason-&gt;eksperimen genetik yang tidak sah</li>
+    <li>reason-&gt;memicu konflik antar faksi</li>
+    <li>reason-&gt;dalam keadaan mabuk mencemarkan ritual perdamaian</li>
+    <li>reason-&gt;penghancuran kapal dagang orbital</li>
+  </OrbitalFugitive.questDescriptionRules.rulesStrings>
+    <!-- EN:
+    <li>questName->The Hunt for [fugitive_nameDef]</li>
+    <li>questName->A Bounty for [fugitive_nameDef]</li>
+    <li>questName->[fugitive_nameDef] the [criminal]</li>
+    <li>questName->The Orbital [criminal]</li>
+    <li>criminal->Criminal</li>
+    <li>criminal->Fugitive</li>
+    <li>criminal->Outlaw</li>
+    <li>criminal->Felon</li>
+    <li>criminal->Renegade</li>
+  -->
+  <OrbitalFugitive.questNameRules.rulesStrings>
+    <li>questName-&gt;Perburuan [fugitive_nameDef]</li>
+    <li>questName-&gt;Hadiah untuk [fugitive_nameDef]</li>
+    <li>questName-&gt;[fugitive_nameDef] dan [criminal]</li>
+    <li>questName-&gt;Orbital [criminal]</li>
+    <li>criminal-&gt;Pidana</li>
+    <li>criminal-&gt;Buronan</li>
+    <li>criminal-&gt;Penjahat</li>
+    <li>criminal-&gt;Penjahat</li>
+    <li>criminal-&gt;Pemberontak</li>
+  </OrbitalFugitive.questNameRules.rulesStrings>
+</LanguageData>

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Level>Tingkat</Level>
+  <SkillLevel>tingkat keahlian</SkillLevel>
+  <ProgressToNextLevel>Progres menuju tingkat keahlian berikutnya</ProgressToNextLevel>
+  <Experience>Pengalaman</Experience>
+  <Passion>Minat</Passion>
+  <PassionNone>Tanpa minat</PassionNone>
+  <PassionMinor>Minat</PassionMinor>
+  <PassionMajor>Minat membara</PassionMajor>
+  <LearningSpeed>Kecepatan belajar</LearningSpeed>
+  <LearnedMaxToday>Batas belajar hari ini tercapai ({0}/{1}; pembelajaran berikutnya dikalikan {2})</LearnedMaxToday>
+  <ChildrenLearn>Anak-anak mempelajari keahlian dengan mengamati orang dewasa bekerja dan mengikuti pelajaran di meja belajar.</ChildrenLearn>
+  <EffectsAtLevel>Efek pada tingkat {0}</EffectsAtLevel>
+  <SkillMax>MAKS</SkillMax>
+  <LearnedLevel>Tingkat yang dikuasai</LearnedLevel>
+  <NegativeLevelAdjustedToZero>Tingkat negatif disesuaikan menjadi nol.</NegativeLevelAdjustedToZero>
+  <LevelCappedAtMax>Tingkat dibatasi hingga {0}.</LevelCappedAtMax>
+  <GeneLabelWithDesc>gen {GENE_label}</GeneLabelWithDesc>
+  <TraitLabelWithDesc>sifat {TRAITLABEL}</TraitLabelWithDesc>
+  <Skill0>Hampir tidak mengenalnya</Skill0>
+  <Skill1>Pemula sekali</Skill1>
+  <Skill2>Pemula</Skill2>
+  <Skill3>Mengenal dasar-dasarnya</Skill3>
+  <Skill4>Cukup mengenalnya</Skill4>
+  <Skill5>Mengenal cukup baik</Skill5>
+  <Skill6>Amatir cakap</Skill6>
+  <Skill7>Profesional kurang mahir</Skill7>
+  <Skill8>Profesional siap kerja</Skill8>
+  <Skill9>Profesional andal</Skill9>
+  <Skill10>Profesional terampil</Skill10>
+  <Skill11>Profesional sangat terampil</Skill11>
+  <Skill12>Ahli</Skill12>
+  <Skill13>Ahli tingkat tinggi</Skill13>
+  <Skill14>Mahir</Skill14>
+  <Skill15>Mahir tingkat tinggi</Skill15>
+  <Skill16>Mahir yang dikenal di kawasan</Skill16>
+  <Skill17>Mahir terkemuka di kawasan</Skill17>
+  <Skill18>Mahir yang dikenal di planet</Skill18>
+  <Skill19>Mahir terkemuka di planet</Skill19>
+  <Skill20>Mahir legendaris</Skill20>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Grav engine must be inspected -->
+  <MissingGravEngineInspection>Mesin gravitasi harus diperiksa</MissingGravEngineInspection>
+  <!-- EN: Requires inspection of -->
+  <RequiresInspectionof>Membutuhkan pemeriksaan</RequiresInspectionof>
+  <!-- EN: Grav engine inspected -->
+  <RequireGravEngineInspected>Mesin gravitasi diperiksa</RequireGravEngineInspected>
+  <!-- EN: venting smoke. -->
+  <AncientSmokeVentActive>ventilasi asap.</AncientSmokeVentActive>
+  <!-- EN: creating toxic fallout. -->
+  <AncientToxVentActive>menciptakan dampak beracun.</AncientToxVentActive>
+  <!-- EN: venting heat. -->
+  <AncientHeatVentActive>melepaskan panas.</AncientHeatVentActive>
+</LanguageData>

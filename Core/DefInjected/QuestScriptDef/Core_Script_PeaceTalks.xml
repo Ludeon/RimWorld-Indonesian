@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <OpportunitySite_PeaceTalks.questNameRules.rulesStrings>
+    <li>questName-&gt;[peaceTalks] [faction_leader_nameDef]</li>
+    <li>questName-&gt;[peaceTalks] dengan [faction_leader_nameDef]</li>
+    <li>questName-&gt;[peaceTalks]</li>
+    <li>questName-&gt;[peaceTalks]</li>
+    <li>peaceTalks-&gt;Perundingan Damai</li>
+    <li>peaceTalks-&gt;Diplomasi</li>
+    <li>peaceTalks-&gt;Pertemuan</li>
+  </OpportunitySite_PeaceTalks.questNameRules.rulesStrings>
+  <OpportunitySite_PeaceTalks.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[faction_leader_nameFull], [faction_leaderTitle] dari [faction_name], telah mengirim pesan kepada kita. [faction_leader_pronoun] ingin berbicara dengan kita di lokasi terdekat.\n\nIni bisa menjadi kesempatan bagus untuk memperbaiki hubungan dengan faksi mereka dan menerima hadiah, tetapi hati-hati - negosiator yang buruk dapat menyebabkan lebih banyak kerugian daripada manfaat dan bahkan dapat membuat mereka marah.[extraLeaderPart][favorRewardDetails]</li>
+    <li>favorRewardDetails(faction_leader_royalInCurrentFaction==True,priority=1)-&gt;\n\nPerundingan damai yang berhasil dapat memberi negosiator kamu sedikit [faction_royalFavorLabel] pribadi dari [faction_name].</li>
+    <li>favorRewardDetails-&gt;</li>
+    <li>extraLeaderPart(priority=1)-&gt;\n\n[leaderRoleEffect].[leaderPawnInfo]</li>
+    <li>extraLeaderPart-&gt;</li>
+    <li>leaderRoleEffect-&gt;Faksi lain akan lebih menghormati kamu jika kamu mengirim pemimpin kamu untuk menangani perundingan</li>
+    <li>leaderPawnInfo(playerFaction_hasLeader==True,priority=1)-&gt; [playerFaction_leader_nameFull], [playerFaction_leaderTitle] kamu, akan mendapat bonus peluang keberhasilan.</li>
+    <li>leaderPawnInfo-&gt;</li>
+  </OpportunitySite_PeaceTalks.questDescriptionRules.rulesStrings>
+</LanguageData>

@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: acid spray -->
+  <AcidSpray.label>semburan asam</AcidSpray.label>
+  <!-- EN: Spray a sticky acid substance from glands in the neck up through the mouth and all over the target area. The acid will stick to targets and burn them. -->
+  <AcidSpray.description>Menyemprotkan zat asam lengket dari kelenjar di leher melalui mulut ke seluruh area target. Asam akan menempel pada target dan membakar mereka.</AcidSpray.description>
+  <!-- EN: animal warcall -->
+  <AnimalWarcall.label>panggilan hewan</AnimalWarcall.label>
+  <!-- EN: With a powerful bellow and psychic connection, call an animal to fight your enemies for a few hours. -->
+  <AnimalWarcall.description>Dengan raungan kuat dan hubungan psikis, panggil seekor hewan untuk bertarung melawan musuhmu selama beberapa jam.</AnimalWarcall.description>
+  <AnimalWarcall.verbProperties.label>panggilan perang</AnimalWarcall.verbProperties.label>
+  <AnimalWarcall.verbProperties.mouseTargetingText>Pilih hewan untuk dipanggil</AnimalWarcall.verbProperties.mouseTargetingText>
+  <!-- EN: bloodfeed -->
+  <Bloodfeed.label>hisap darah</Bloodfeed.label>
+  <!-- EN: Bite the target and extract hemogen directly from their blood. The target will lose blood and will be horrified by the interaction, but will be otherwise unharmed. A fast-acting coagulant will seal the wound to prevent bleeding.\n\nCan only target non-hemogenic humans. Hemogen gain is affected by the target's body size. -->
+  <Bloodfeed.description>Gigit target dan ekstrak hemogen langsung dari darahnya. Target akan kehilangan darah dan merasa ngeri dengan interaksi ini, tetapi tidak terluka selain itu. Koagulan cepat bekerja menutup luka untuk mencegah pendarahan.\n\nHanya dapat menargetkan manusia non-hemogenik. Perolehan hemogen dipengaruhi ukuran tubuh target.</Bloodfeed.description>
+  <!-- EN: coagulate -->
+  <Coagulate.label>koagulasi</Coagulate.label>
+  <!-- EN: Use special glands in the wrists to quickly tend someone's wounds. -->
+  <Coagulate.description>Gunakan kelenjar khusus di pergelangan tangan untuk merawat luka seseorang dengan cepat.</Coagulate.description>
+  <!-- EN: fire burst -->
+  <FireBurst.label>ledakan api</FireBurst.label>
+  <!-- EN: Emit a burst of burning fuel in all directions to form puddles of ignited liquid on the ground. -->
+  <FireBurst.description>Pancarkan semburan bahan bakar yang terbakar ke segala arah sehingga terbentuk genangan cairan menyala di tanah.</FireBurst.description>
+  <!-- EN: firefoam pop -->
+  <FirefoampopMech.label>pop busa api</FirefoampopMech.label>
+  <!-- EN: Release a fire-retardant foam in a circular area. -->
+  <FirefoampopMech.description>Lepaskan busa pemadam api di area melingkar.</FirefoampopMech.description>
+  <!-- EN: fire spew -->
+  <FireSpew.label>semburan api</FireSpew.label>
+  <!-- EN: Spit a stream of sticky, flammable bile from the mouth. The bile can ignite anything or anyone it hits, and also form flaming pools on the ground.\n\nThe bile is generated and stored by an organ in the neck, along with a separate pouch of hypergolic reactant for ignition. -->
+  <FireSpew.description>Semburkan aliran empedu lengket yang mudah terbakar dari mulut. Empedu dapat membakar apa pun atau siapa pun yang terkena, dan juga membentuk genangan menyala di tanah.\n\nEmpedu dihasilkan dan disimpan oleh organ di leher, bersama kantong terpisah berisi reaktan hipergolik untuk penyalaan.</FireSpew.description>
+  <!-- EN: foam spray -->
+  <FoamSpray.label>semburan busa</FoamSpray.label>
+  <!-- EN: Spray thick fire-retardant foam from glands in the neck up through the mouth. The foam will cover a small area and extinguish any fire it touches. -->
+  <FoamSpray.description>Semprotkan busa pemadam api tebal dari kelenjar di leher melalui mulut. Busa akan menutupi area kecil dan memadamkan api yang disentuhnya.</FoamSpray.description>
+  <!-- EN: longjump -->
+  <Longjump.label>lompat jauh</Longjump.label>
+  <!-- EN: Jump to a distant location using super-strong hemogen-powered legs. -->
+  <Longjump.description>Lompat ke lokasi yang jauh menggunakan kaki super kuat bertenaga hemogen.</Longjump.description>
+  <Longjump.verbProperties.label>lompat</Longjump.verbProperties.label>
+  <!-- EN: mech longjump -->
+  <LongjumpMech.label>lompat jauh mek</LongjumpMech.label>
+  <!-- EN: Jump to a distant location using special ultrafast mechanoid muscles. -->
+  <LongjumpMech.description>Lompat ke lokasi yang jauh menggunakan otot mekanoid super cepat.</LongjumpMech.description>
+  <LongjumpMech.verbProperties.label>lompat</LongjumpMech.verbProperties.label>
+  <!-- EN: jump launcher -->
+  <LongjumpMechLauncher.label>peluncur lompat</LongjumpMechLauncher.label>
+  <!-- EN: Jump to a distant location using a built-in jump launcher. -->
+  <LongjumpMechLauncher.description>Lompat ke lokasi jauh menggunakan peluncur lompat bawaan.</LongjumpMechLauncher.description>
+  <LongjumpMechLauncher.verbProperties.label>lompat</LongjumpMechLauncher.verbProperties.label>
+  <!-- EN: piercing spine -->
+  <PiercingSpine.label>duri penusuk</PiercingSpine.label>
+  <!-- EN: Use a hemogenic chemical reaction to launch a bony spine at the target. The spine exits through the skin from an opening between the collarbones. Given the method of launch, it is surprisingly easy to aim. -->
+  <PiercingSpine.description>Gunakan reaksi kimia hemogenik untuk meluncurkan duri tulang ke target. Duri keluar melalui kulit dari celah di antara tulang selangka. Mengingat cara peluncurannya, membidik ternyata sangat mudah.</PiercingSpine.description>
+  <!-- EN: implant genes -->
+  <ReimplantXenogerm.label>tanamkan gen</ReimplantXenogerm.label>
+  <!-- EN: Implant this person's xenogenes into a willing subject using a special injector organ. If this person's genes are currently regrowing, they will implant their xenogerm and die in the process.\n\nWhen implanted, a xenogerm will overwrite the target's xenogenes. Germline genes will be unaffected. -->
+  <ReimplantXenogerm.description>Tanamkan xenogen orang ini ke subjek yang bersedia menggunakan organ injektor khusus. Jika gen orang ini sedang tumbuh kembali, mereka akan menanamkan xenogerm mereka dan mati dalam prosesnya.\n\nSaat ditanamkan, xenogerm akan menimpa xenogen target. Gen garis keturunan tidak akan terpengaruh.</ReimplantXenogerm.description>
+  <!-- EN: resurrect -->
+  <Resurrect.label>kebangkitan</Resurrect.label>
+  <!-- EN: Use archites in the bloodstream to infuse a corpse's body with new life, repairing degenerated cell structures and kickstarting vital functions. The older and worse-preserved the corpse is, the more likely it is that they will come back with memory loss or health conditions. This ability seems to exhaust the archites somehow, so it can only be used very rarely. -->
+  <Resurrect.description>Gunakan arkite dalam aliran darah untuk mengisi mayat dengan kehidupan baru, memperbaiki struktur sel yang rusak dan memulai kembali fungsi vital. Semakin tua dan semakin buruk kondisi mayat, semakin besar kemungkinan mereka kembali dengan kehilangan ingatan atau masalah kesehatan. Kemampuan ini tampaknya menguras arkite entah bagaimana, jadi hanya dapat digunakan sangat jarang.</Resurrect.description>
+  <!-- EN: resurrect mech -->
+  <ResurrectionMech.label>kebangkitan mek</ResurrectionMech.label>
+  <!-- EN: Resurrect a recently-killed mechanoid by externally supercharging its self-repair processes. The mechanoid will come back with some but not all of its wounds healed. -->
+  <ResurrectionMech.description>Hidupkan kembali mekanoid yang baru mati dengan mengisi ulang proses perbaikan dirinya dari luar. Mekanoid akan kembali dengan sebagian, tapi tidak semua, lukanya sembuh.</ResurrectionMech.description>
+  <!-- EN: mech smokepop -->
+  <SmokepopMech.label>asap pop mek</SmokepopMech.label>
+  <!-- EN: Release compressed smoke from concealed vents. Smoke reduces the accuracy of any shot fired through it, and prevents turrets from locking on entirely. -->
+  <SmokepopMech.description>Lepaskan asap terkompresi dari ventilasi tersembunyi. Asap mengurangi akurasi setiap tembakan yang melewatinya, dan mencegah turret mengunci target sama sekali.</SmokepopMech.description>
+</LanguageData>

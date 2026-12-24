@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: low gravity adapted -->
+  <MoveSpeed_Space.label>adaptasi gravitasi rendah</MoveSpeed_Space.label>
+  <!-- EN: Carriers of this gene move and work more easily in low-gravity environments. However, they're slower and less efficient when planetside. -->
+  <MoveSpeed_Space.description>Pembawa gen ini bergerak dan bekerja lebih mudah di lingkungan dengan gravitasi rendah. Namun, mereka lebih lambat dan kurang efisien ketika berada di planet.</MoveSpeed_Space.description>
+  <!-- EN: low-gravity -->
+  <MoveSpeed_Space.labelShortAdj>gravitasi rendah</MoveSpeed_Space.labelShortAdj>
+  <!-- EN: vacuum resistant -->
+  <VacuumResistance_Partial.label>tahan vakum</VacuumResistance_Partial.label>
+  <!-- EN: Carriers of this gene have skin that releases a waxy substance when air pressure is low, preventing vacuum burns and allowing them to survive longer when exposed to vacuum. -->
+  <VacuumResistance_Partial.description>Pembawa gen ini memiliki kulit yang melepaskan zat lilin ketika tekanan udara rendah, mencegah luka bakar akibat vakum dan memungkinkan mereka bertahan lebih lama saat terkena vakum.</VacuumResistance_Partial.description>
+  <!-- EN: vacuum-resistant -->
+  <VacuumResistance_Partial.labelShortAdj>tahan vakum</VacuumResistance_Partial.labelShortAdj>
+  <!-- EN: breathless -->
+  <VacuumResistance_Total.label>sesak napas</VacuumResistance_Total.label>
+  <!-- EN: Carriers of this gene can store concentrated oxygen in their bodies. Their cells consume much less oxygen, meaning they rarely need to breathe. These adaptations make them immune to the harmful effects of space, as well as environmental toxins, tox gas, acidic smog, and rot stink. -->
+  <VacuumResistance_Total.description>Pembawa gen ini dapat menyimpan oksigen terkonsentrasi di dalam tubuhnya. Sel-sel mereka mengonsumsi lebih sedikit oksigen, yang berarti mereka jarang perlu bernapas. Adaptasi ini membuat mereka kebal terhadap efek berbahaya dari ruang angkasa, serta racun lingkungan, gas toksik, kabut asam, dan bau busuk.</VacuumResistance_Total.description>
+  <VacuumResistance_Total.customEffectDescriptions.0>kekebalan terhadap gas toksik</VacuumResistance_Total.customEffectDescriptions.0>
+  <!-- EN: breathless -->
+  <VacuumResistance_Total.labelShortAdj>sesak napas</VacuumResistance_Total.labelShortAdj>
+</LanguageData>

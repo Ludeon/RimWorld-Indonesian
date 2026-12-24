@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: ancient comms console -->
+  <AncientCommsConsole.label>konsol komunikasi kuno</AncientCommsConsole.label>
+  <!-- EN: An ancient console with an attached communications dish. Valuable parts are missing, and everything else is degraded to uselessness. -->
+  <AncientCommsConsole.description>Konsol kuno dengan piring komunikasi terpasang. Bagian berharga hilang, dan sisanya terdegradasi menjadi tidak berguna.</AncientCommsConsole.description>
+  <!-- EN: Hack to access ancient supply satellite. -->
+  <AncientCommsConsole.comps.CompHackable.notHackedInspectString>Retas untuk mengakses satelit pasokan kuno.</AncientCommsConsole.comps.CompHackable.notHackedInspectString>
+  <!-- EN: ancient enemy terminal -->
+  <AncientEnemyTerminal.label>terminal musuh kuno</AncientEnemyTerminal.label>
+  <!-- EN: An ancient computer terminal. It can be hacked to call nearby enemies. -->
+  <AncientEnemyTerminal.description>Terminal komputer kuno. Ia dapat diretas untuk memanggil musuh di dekatnya.</AncientEnemyTerminal.description>
+  <!-- EN: Hacking this {0} will alert enemies and cause them to attack. -->
+  <AncientEnemyTerminal.comps.CompHackable.autohackWarningString>Meretas {0} ini akan memperingatkan musuh dan membuat mereka menyerang.</AncientEnemyTerminal.comps.CompHackable.autohackWarningString>
+  <!-- EN: Hack to call nearby enemies. -->
+  <AncientEnemyTerminal.comps.CompHackable.notHackedInspectString>Retas untuk memanggil musuh di dekatnya.</AncientEnemyTerminal.comps.CompHackable.notHackedInspectString>
+  <!-- EN: security crate -->
+  <AncientSecurityCrate.label>peti keamanan</AncientSecurityCrate.label>
+  <!-- EN: A large self-powered hermetically-sealed crate with built-in security alarms. These can preserve their contents for a long time. If it is opened without the proper code, it will probably activate some nearby security system. -->
+  <AncientSecurityCrate.description>Peti besar bertenaga sendiri tersegel hermetis dengan alarm keamanan bawaan. Ini dapat menjaga isinya untuk waktu lama. Bila dibuka tanpa kode yang tepat, ia mungkin akan mengaktifkan sistem keamanan di dekatnya.</AncientSecurityCrate.description>
+  <!-- EN: ancient terminal -->
+  <AncientTerminal.label>terminal kuno</AncientTerminal.label>
+  <!-- EN: An ancient computer terminal. It can be hacked to reveal long-forgotten information. -->
+  <AncientTerminal.description>Terminal komputer kuno. Ia dapat diretas untuk mengungkap informasi yang telah lama terlupakan.</AncientTerminal.description>
+  <!-- EN: ancient terminal -->
+  <AncientTerminal_Worshipful.label>terminal kuno</AncientTerminal_Worshipful.label>
+  <!-- EN: An ancient computer terminal. It can be hacked to reveal long-forgotten information. -->
+  <AncientTerminal_Worshipful.description>Terminal komputer kuno. Ia dapat diretas untuk mengungkap informasi yang telah lama terlupakan.</AncientTerminal_Worshipful.description>
+</LanguageData>

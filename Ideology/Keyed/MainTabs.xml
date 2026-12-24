@@ -1,0 +1,203 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Deities -->
+  <Deities>Dewa-dewa</Deities>
+  <!-- EN: Show all ideoligions -->
+  <ButtonShowAllIdeoligions>Tampilkan semua ideologi</ButtonShowAllIdeoligions>
+  <!-- EN: Ideoligion of -->
+  <IdeoligionOf>Ideologi milik</IdeoligionOf>
+  <!-- EN: Memes -->
+  <Memes>Meme</Memes>
+  <!-- EN: Narrative -->
+  <CoreNarrative>Naratif inti</CoreNarrative>
+  <!-- EN: The core narrative of your ideoligion. This has no gameplay impact. -->
+  <CoreNarrativeDesc>Naratif inti ideologimu. Ini tidak berdampak pada gameplay.</CoreNarrativeDesc>
+  <!-- EN: Edit narrative -->
+  <EditNarrative>Edit naratif</EditNarrative>
+  <!-- EN: Lock or unlock the ideoligion's narrative. When locked, the narrative text will not auto-regenerate if the ideoligion is changed. -->
+  <LockButtonDesc>Kunci atau buka naratif ideologi. Bila terkunci, teks naratif tidak akan dibuat ulang otomatis bila ideologi diubah.</LockButtonDesc>
+  <!-- EN: {0} lock is currently on. The {1} will not auto-regenerate. -->
+  <LockInOn>Kunci {0} saat ini aktif. {1} tidak akan dibuat ulang otomatis.</LockInOn>
+  <!-- EN: {0} lock is currently off. The {1} text can auto-regenerate. -->
+  <LockInOff>Kunci {0} saat ini tidak aktif. Teks {1} dapat dibuat ulang otomatis.</LockInOff>
+  <!-- EN: Lock or unlock the name of this precept. When locked, the precept name will not auto-regenerate if the ideoligion is changed. -->
+  <LockPreceptNameButtonDesc>Kunci atau buka nama precept ini. Bila terkunci, nama precept tidak akan dibuat ulang otomatis bila ideologi diubah.</LockPreceptNameButtonDesc>
+  <!-- EN: Precepts -->
+  <Precepts>Precept</Precepts>
+  <!-- EN: Rituals -->
+  <Rituals>Ritual</Rituals>
+  <!-- EN: Roles -->
+  <IdeoRoles>Peran</IdeoRoles>
+  <!-- EN: Buildings -->
+  <IdeoBuildings>Bangunan</IdeoBuildings>
+  <!-- EN: Relics -->
+  <IdeoRelics>Relik</IdeoRelics>
+  <!-- EN: Preferred apparel -->
+  <IdeoApparel>Pakaian pilihan</IdeoApparel>
+  <!-- EN: apparel desire -->
+  <IdeoApparelDesire>keinginan pakaian</IdeoApparelDesire>
+  <!-- EN: Won't do -->
+  <UnwillingToDoIdeoAction>Tidak mau melakukan</UnwillingToDoIdeoAction>
+  <!-- EN: Stats -->
+  <PreceptStats>Statistik</PreceptStats>
+  <!-- EN: Prohibitions -->
+  <Prohibitions>Larangan</Prohibitions>
+  <!-- EN: Opinions -->
+  <Opinions>Opini</Opinions>
+  <!-- EN: Mental breaks -->
+  <MentalBreaks>Gangguan mental</MentalBreaks>
+  <!-- EN: Randomize name -->
+  <RandomizeName>Acak nama</RandomizeName>
+  <!-- EN: Randomize precepts -->
+  <RandomizePrecepts>Acak precept</RandomizePrecepts>
+  <!-- EN: Randomize deities -->
+  <RandomizeDeities>Acak dewa</RandomizeDeities>
+  <!-- EN: Add deity -->
+  <AddDeity>Tambah dewa</AddDeity>
+  <!-- EN: Choose memes -->
+  <ChooseMemes>Pilih meme</ChooseMemes>
+  <!-- EN: Choose starting meme -->
+  <ChooseStartingMeme>Pilih meme awal</ChooseStartingMeme>
+  <!-- EN: Choose structure -->
+  <ChooseStructure>Pilih struktur</ChooseStructure>
+  <!-- EN: Choose culture -->
+  <ChooseCulture>Pilih budaya</ChooseCulture>
+  <!-- EN: Culture -->
+  <Culture>Budaya</Culture>
+  <!-- EN: Culture affects names, appearances, and symbols. -->
+  <CultureTip>Budaya memengaruhi nama, penampilan, dan simbol.</CultureTip>
+  <!-- EN: Structure -->
+  <StructureMeme>Struktur</StructureMeme>
+  <!-- EN: An ideoligion's structure determines the kind of entities and forces it sees as important to the moral structure of the universe. It has no direct gameplay effects. -->
+  <StructureMemeTip>Struktur ideologi menentukan jenis entitas dan kekuatan apa yang dianggap penting bagi struktur moral alam semesta. Ini tidak berdampak langsung pada gameplay.</StructureMemeTip>
+  <!-- EN: Adjective -->
+  <Adjective>Kata sifat</Adjective>
+  <!-- EN: Ritual room -->
+  <WorshipRoom>Ruangan ritual</WorshipRoom>
+  <!-- EN: Member noun -->
+  <IdeoMembers>Kata benda anggota</IdeoMembers>
+  <!-- EN: Member plural -->
+  <IdeoMembersPlural>Jamak anggota</IdeoMembersPlural>
+  <!-- EN: Edit symbols -->
+  <EditSymbols>Edit simbol</EditSymbols>
+  <!-- EN: Edit deity -->
+  <EditDeity>Edit dewa</EditDeity>
+  <!-- EN: Edit required apparel -->
+  <EditApparelRequirement>Edit pakaian wajib</EditApparelRequirement>
+  <!-- EN: Edit name -->
+  <EditName>Edit nama</EditName>
+  <!-- EN: Any time -->
+  <StartingCondition_Anytime>Kapan saja</StartingCondition_Anytime>
+  <!-- EN: Date -->
+  <StartingCondition_Date>Tanggal</StartingCondition_Date>
+  <!-- EN: Starting condition -->
+  <StartingCondition>Kondisi awal</StartingCondition>
+  <!-- EN: Randomize symbols -->
+  <RandomizeSymbols>Acak simbol</RandomizeSymbols>
+  <!-- EN: Randomize ideoligion name, icon, narrative, leader title and any other texts like ritual names or role names. This does not affect gameplay elements like memes or precepts. -->
+  <RandomizeSymbolsTooltip>Acak nama ideologi, ikon, naratif, gelar pemimpin, dan teks lain seperti nama ritual atau nama peran. Ini tidak memengaruhi elemen gameplay seperti meme atau precept.</RandomizeSymbolsTooltip>
+  <!-- EN: Click any element to edit it -->
+  <ClickAnyElementToEditIt>Klik elemen mana pun untuk mengeditnya</ClickAnyElementToEditIt>
+  <!-- EN: Leader title -->
+  <LeaderTitle>Gelar pemimpin</LeaderTitle>
+  <!-- EN: Deity name -->
+  <DeityName>Nama dewa</DeityName>
+  <!-- EN: Deity title -->
+  <DeityTitle>Gelar dewa</DeityTitle>
+  <!-- EN: Deity gender -->
+  <DeityGender>Gender dewa</DeityGender>
+  <!-- EN: Name -->
+  <Name>Nama</Name>
+  <!-- EN: Icon -->
+  <Icon>Ikon</Icon>
+  <!-- EN: Related to meme -->
+  <RelatedToMeme>Terkait dengan meme</RelatedToMeme>
+  <!-- EN: This is a charity quest. If you don't fulfill it, believers in {0} will be unhappy due to their charitable beliefs. If you do, believers in {0} will be happy ({1}). -->
+  <IdeoCharityQuestInfo>Ini adalah misi amal. Bila kamu tidak memenuhinya, penganut {0} akan tidak senang karena keyakinan amal mereka. Bila dipenuhi, penganut {0} akan senang ({1}).</IdeoCharityQuestInfo>
+  <!-- EN: Slaves will not do this work -->
+  <WorkDisabledSlave>Budak tidak akan melakukan pekerjaan ini</WorkDisabledSlave>
+  <!-- EN: Disabled by health condition -->
+  <WorkDisabledHealth>Dinonaktifkan oleh kondisi kesehatan</WorkDisabledHealth>
+  <!-- EN: Disabled by {0} role -->
+  <WorkDisabledRole>Dinonaktifkan oleh peran {0}</WorkDisabledRole>
+  <!-- EN: Affected by traits -->
+  <AffectedByTraits>Dipengaruhi trait</AffectedByTraits>
+  <!-- EN: This is a charity quest. People with charitable beliefs will be affected by its outcome. -->
+  <CharityQuestTip>Ini adalah misi amal. Orang dengan keyakinan amal akan terpengaruh hasilnya.</CharityQuestTip>
+  <!-- EN: formerly -->
+  <Formerly>sebelumnya</Formerly>
+  <!-- EN: all -->
+  <All>semua</All>
+  <!-- EN: Relics are objects of spiritual or ideological significance. They can be discovered by completing long and dangerous quests. A relic can be installed in a reliquary to attract pilgrims, enhance rituals, and strengthen an ideoligion's ability to convert outsiders. -->
+  <RelicTip>Relik adalah objek bernilai spiritual atau ideologis. Relik dapat ditemukan dengan menyelesaikan misi panjang dan berbahaya. Relik dapat dipasang di reliquary untuk menarik peziarah, meningkatkan ritual, dan memperkuat kemampuan ideologi mengonversi orang luar.</RelicTip>
+  <!-- EN: Relics are objects of spiritual or ideological significance. They can be discovered by completing long and dangerous quests. A relic can be installed in a reliquary to attract pilgrims and enhance rituals. -->
+  <RelicTipClassic>Relik adalah objek bernilai spiritual atau ideologis. Relik dapat ditemukan dengan menyelesaikan misi panjang dan berbahaya. Relik dapat dipasang di reliquary untuk menarik peziarah dan meningkatkan ritual.</RelicTipClassic>
+  <!-- EN: animal -->
+  <Animal>hewan</Animal>
+  <!-- EN: Venerated animals -->
+  <VeneratedAnimals>Hewan dimuliakan</VeneratedAnimals>
+  <!-- EN: weapon pair -->
+  <IdeoWeapon>pasangan senjata</IdeoWeapon>
+  <!-- EN: Weapons -->
+  <IdeoWeapons>Senjata</IdeoWeapons>
+  <!-- EN: Swap noble and despised -->
+  <SwapNobleAndDespised>Tukar mulia dan dibenci</SwapNobleAndDespised>
+  <!-- EN: noble -->
+  <Noble>mulia</Noble>
+  <!-- EN: despised -->
+  <Despised>dibenci</Despised>
+  <!-- EN: Unlocked craftables -->
+  <UnlockedRecipes>Craftable terbuka</UnlockedRecipes>
+  <!-- EN: Start with research -->
+  <IdeoStartWithResearch>Mulai dengan penelitian</IdeoStartWithResearch>
+  <!-- EN: Agreeing traits -->
+  <AgreeableTraits>Trait sepakat</AgreeableTraits>
+  <!-- EN: Conflicting traits -->
+  <DisagreeableTraits>Trait bertentangan</DisagreeableTraits>
+  <!-- EN: Shooting -->
+  <Shooting>Menembak</Shooting>
+  <!-- EN: Impact -->
+  <IdeoImpact>Dampak</IdeoImpact>
+  <!-- EN: Overall impact -->
+  <IdeoImpactOverall>Dampak keseluruhan</IdeoImpactOverall>
+  <!-- EN: Some memes impact gameplay more than others. The meme's impact score gives a sense of how big of a gameplay impact it has. -->
+  <IdeoImpactOverallDesc>Beberapa meme berdampak pada gameplay lebih daripada yang lain. Skor dampak meme memberi gambaran seberapa besar dampak gameplay-nya.</IdeoImpactOverallDesc>
+  <!-- EN: low -->
+  <IdeoMemeImpactLabel_1>rendah</IdeoMemeImpactLabel_1>
+  <!-- EN: medium -->
+  <IdeoMemeImpactLabel_2>sedang</IdeoMemeImpactLabel_2>
+  <!-- EN: high -->
+  <IdeoMemeImpactLabel_3>tinggi</IdeoMemeImpactLabel_3>
+  <!-- EN: low -->
+  <IdeoImpactLabel_1>rendah</IdeoImpactLabel_1>
+  <!-- EN: low -->
+  <IdeoImpactLabel_2>rendah</IdeoImpactLabel_2>
+  <!-- EN: moderate -->
+  <IdeoImpactLabel_3>sedang</IdeoImpactLabel_3>
+  <!-- EN: moderate -->
+  <IdeoImpactLabel_4>sedang</IdeoImpactLabel_4>
+  <!-- EN: strong -->
+  <IdeoImpactLabel_5>kuat</IdeoImpactLabel_5>
+  <!-- EN: strong -->
+  <IdeoImpactLabel_6>kuat</IdeoImpactLabel_6>
+  <!-- EN: very strong -->
+  <IdeoImpactLabel_7>sangat kuat</IdeoImpactLabel_7>
+  <!-- EN: very strong -->
+  <IdeoImpactLabel_8>sangat kuat</IdeoImpactLabel_8>
+  <!-- EN: extreme -->
+  <IdeoImpactLabel_9>ekstrem</IdeoImpactLabel_9>
+  <!-- EN: This was your colony's starting ideoligion. -->
+  <InitialPlayerIdeo>Ini adalah ideologi awal kolonimu.</InitialPlayerIdeo>
+  <!-- EN: Since this ideoligion is so new and has so few followers on this planet, it is fluid. This means that it can develop over time.\n\nDeveloping the ideoligion costs development points. You can earn development points by completing rituals and quests related to this ideoligion.\n\nWith enough development points, you can reform the ideoligion with new memes, precepts, styles, and more. -->
+  <FluidIdeoTip>Karena ideologi ini sangat baru dan pengikutnya di planet ini sangat sedikit, ia bersifat fluid. Artinya ia dapat berkembang seiring waktu.\n\nMengembangkan ideologi membutuhkan poin pengembangan. Kamu dapat memperoleh poin pengembangan dengan menyelesaikan ritual dan misi terkait ideologi ini.\n\nDengan cukup poin pengembangan, kamu dapat mereformasi ideologi dengan meme, precept, gaya, dan lainnya yang baru.</FluidIdeoTip>
+  <!-- EN: How to get development points -->
+  <FluidIdeoTipGetPoints>Cara mendapatkan poin pengembangan</FluidIdeoTipGetPoints>
+  <!-- EN: Convert someone to your ideoligion -->
+  <FluidIdeoTipGetPoinsByConversion>Konversi seseorang ke ideologimu</FluidIdeoTipGetPoinsByConversion>
+  <!-- EN: {0} unlocks things which you cannot build because they require memes that none of your people believe -->
+  <ResearchProjectHasDefsWithMissingMemes>{0} membuka hal-hal yang tidak dapat kamu bangun karena memerlukan meme yang tidak dipercaya siapa pun dari orangmu</ResearchProjectHasDefsWithMissingMemes>
+  <!-- EN: Warning: This kind of work is opposed by {0_possessive} ideoligion, so it may make this person unhappy. -->
+  <SelectedWorkTypeOpposedByIdeo>Peringatan: Jenis pekerjaan ini ditentang ideologi {0_possessive}, jadi dapat membuat orang ini tidak senang.</SelectedWorkTypeOpposedByIdeo>
+  <!-- EN: Development points -->
+  <DevelopmentPoints>Poin pengembangan</DevelopmentPoints>
+</LanguageData>

@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Transition_Include.rulePack.rulesStrings>
+    <li>duetoa-&gt;karena</li>
+    <li>duetoa(p=0.5)-&gt;karena</li>
+    <li>duetoa(p=0.5)-&gt;berkat</li>
+  </Transition_Include.rulePack.rulesStrings>
+  <Transition_Downed.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[CULPRITHEDIFF_labelNoun] menyebabkan [SUBJECT_definite] [collapsemeta].</li>
+    <li>r_logentry-&gt;[CULPRITHEDIFF_labelNounPretty] menyebabkan [SUBJECT_definite] [collapsemeta].</li>
+    <li>r_logentry-&gt;[CULPRITHEDIFF_labelNoun] membuat [SUBJECT_definite] [collapsemeta].</li>
+    <li>r_logentry-&gt;[CULPRITHEDIFF_labelNounPretty] membuat [SUBJECT_definite] [collapsemeta].</li>
+    <li>r_logentry-&gt;[SUBJECT_definite] [collapsedmeta] [duetoa] [CULPRITHEDIFF_labelNoun].</li>
+    <li>r_logentry-&gt;[SUBJECT_definite] [collapsedmeta] [duetoa] [CULPRITHEDIFF_labelNounPretty].</li>
+    <li>r_logentry(p=0.1)-&gt;[SUBJECT_definite] [collapsedmeta].</li>
+    <li>collapse-&gt;ambruk</li>
+    <li>collapse-&gt;jatuh</li>
+    <li>collapse(SUBJECT_flesh!=Mechanoid)-&gt;terkulai</li>
+    <li>collapse(SUBJECT_flesh==Mechanoid)-&gt;mogok</li>
+    <li>collapse(SUBJECT_flesh==Mechanoid)-&gt;mengunci</li>
+    <li>collapse(SUBJECT_flesh==Mechanoid)-&gt;kehilangan daya utama</li>
+    <li>collapsed-&gt;ambruk</li>
+    <li>collapsed-&gt;terjatuh</li>
+    <li>collapsed(SUBJECT_flesh!=Mechanoid)-&gt;terkulai</li>
+    <li>collapsed(SUBJECT_flesh==Mechanoid)-&gt;mogok</li>
+    <li>collapsed(SUBJECT_flesh==Mechanoid)-&gt;terkunci</li>
+    <li>collapsed(SUBJECT_flesh==Mechanoid)-&gt;kehilangan daya utama</li>
+    <li>helplessly-&gt;tanpa daya</li>
+    <li>helplessly(SUBJECT_flesh!=Mechanoid)-&gt;tak sadarkan diri</li>
+    <li>helplessly(SUBJECT_flesh!=Mechanoid)-&gt;dengan lemah</li>
+    <li>helplessly(SUBJECT_flesh!=Mechanoid)-&gt;lemas</li>
+    <li>helplessly(SUBJECT_flesh==Mechanoid)-&gt;tanpa kendali</li>
+    <li>collapsemeta-&gt;[collapse]</li>
+    <li>collapsemeta(p=0.5)-&gt;[collapse] [helplessly]</li>
+    <li>collapsedmeta-&gt;[collapsed]</li>
+    <li>collapsedmeta(p=0.5)-&gt;[collapsed] [helplessly]</li>
+  </Transition_Downed.rulePack.rulesStrings>
+  <Transition_DiedInclude.rulePack.rulesStrings>
+    <li>r_logentry(p=1.5)-&gt;[CULPRITHEDIFF_labelNoun] menyebabkan [SUBJECT_definite] [die].</li>
+    <li>r_logentry(p=1.5)-&gt;[CULPRITHEDIFF_labelNounPretty] menyebabkan [SUBJECT_definite] [die].</li>
+    <li>r_logentry-&gt;[SUBJECT_definite] [died] [duetoa] [CULPRITHEDIFF_labelNoun] [flavorsuffix].</li>
+    <li>r_logentry-&gt;[SUBJECT_definite] [died] [duetoa] [CULPRITHEDIFF_labelNounPretty] [flavorsuffix].</li>
+    <li>r_logentry-&gt;[SUBJECT_definite] [died].</li>
+    <li>r_logentry-&gt;[SUBJECT_definite] [died] [flavorsuffix].</li>
+  </Transition_DiedInclude.rulePack.rulesStrings>
+  <Transition_Died.rulePack.rulesStrings>
+    <li>die(SUBJECT_flesh!=Mechanoid,p=2)-&gt;mati</li>
+    <li>die(SUBJECT_flesh!=Mechanoid)-&gt;tewas</li>
+    <li>die(SUBJECT_flesh!=Mechanoid)-&gt;meninggal</li>
+    <li>die(SUBJECT_flesh==Mechanoid)-&gt;mati</li>
+    <li>die(SUBJECT_flesh==Mechanoid)-&gt;berhenti berfungsi</li>
+    <li>die(SUBJECT_flesh==Mechanoid)-&gt;kehilangan daya</li>
+    <li>died(SUBJECT_flesh!=Mechanoid,p=2)-&gt;mati</li>
+    <li>died(SUBJECT_flesh!=Mechanoid)-&gt;tewas</li>
+    <li>died(SUBJECT_flesh!=Mechanoid)-&gt;meninggal</li>
+    <li>died(SUBJECT_flesh==Mechanoid)-&gt;mati</li>
+    <li>died(SUBJECT_flesh==Mechanoid)-&gt;berhenti berfungsi</li>
+    <li>died(SUBJECT_flesh==Mechanoid)-&gt;kehilangan daya</li>
+  </Transition_Died.rulePack.rulesStrings>
+  <Transition_DiedExplosive.rulePack.rulesStrings>
+    <li>die(p=3)-&gt;meledak [flavor]</li>
+    <li>die(p=3)-&gt;meledak [flavorsuffix]</li>
+    <li>die-&gt;meledakkan diri [flavor]</li>
+    <li>die-&gt;meledakkan diri [flavorsuffix]</li>
+    <li>die-&gt;meletus [flavor]</li>
+    <li>die-&gt;meletus [flavorsuffix]</li>
+    <li>died(p=3)-&gt;meledak [flavor]</li>
+    <li>died-&gt;meledakkan diri [flavor]</li>
+    <li>died-&gt;meletus [flavor]</li>
+    <li>flavor(p=0.2)-&gt;dalam [fireball] bahan kimia</li>
+    <li>flavor-&gt;dalam [fireball] [Color]</li>
+    <li>flavor-&gt;dalam [fireball] [AdjectiveLarge]</li>
+    <li>flavor(p=4)-&gt;dalam [fireball]</li>
+    <li>flavor(p=4)-&gt;</li>
+    <li>flavorsuffix-&gt;, menyebarkan [pieces] [everywhere]</li>
+    <li>flavorsuffix(SUBJECT_flesh!=Mechanoid,p=2)-&gt;, menyebarkan [Gore] [everywhere]</li>
+    <li>flavorsuffix(SUBJECT_flesh!=Mechanoid)-&gt;, meninggalkan tumpukan kecil [Gore]</li>
+    <li>flavorsuffix-&gt;, meninggalkan kawah kecil</li>
+    <li>flavorsuffix(p=4)-&gt;</li>
+    <li>fireball(p=3)-&gt;bola api</li>
+    <li>fireball-&gt;bola nyala</li>
+    <li>fireball-&gt;gelombang kejut</li>
+    <li>fireball-&gt;kobaran api</li>
+    <li>pieces-&gt;serpihan</li>
+    <li>pieces-&gt;kepingan</li>
+    <li>everywhere-&gt;ke mana-mana</li>
+    <li>everywhere-&gt;ke segala penjuru</li>
+  </Transition_DiedExplosive.rulePack.rulesStrings>
+</LanguageData>

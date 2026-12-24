@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: chopped stump -->
+  <ChoppedStump_Polluted.label>tunggul yang ditebang</ChoppedStump_Polluted.label>
+  <!-- EN: A stump left behind after a polluted tree has been felled. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+  <ChoppedStump_Polluted.description>Tunggul yang tersisa setelah pohon tercemar ditebang. Tunggul ini dapat diambil, tetapi hanya menghasilkan sedikit kayu berguna. Jika dibiarkan di luar, tunggul akan lapuk seiring waktu.</ChoppedStump_Polluted.description>
+  <!-- EN: gray grass -->
+  <Plant_GrayGrass.label>rumput abu-abu</Plant_GrayGrass.label>
+  <!-- EN: Gray grass refers to a variety of species of wild toxin-adapted grass. It grows anywhere there is minimally-fertile polluted ground and the climate isn't overwhelming hostile. -->
+  <Plant_GrayGrass.description>Rumput abu-abu mencakup beragam spesies rumput liar yang beradaptasi dengan toksin. Rumput ini tumbuh di tanah tercemar yang cukup subur selama iklimnya tidak terlalu keras.</Plant_GrayGrass.description>
+  <!-- EN: pebble cactus -->
+  <Plant_PebbleCactus.label>kaktus kerikil</Plant_PebbleCactus.label>
+  <!-- EN: A small cactus that resembles a cluster of pebbles. It can only grow on polluted terrain. It yields a meager amount of woody fiber when harvested. -->
+  <Plant_PebbleCactus.description>Kaktus kecil yang menyerupai kumpulan kerikil. Kaktus ini hanya dapat tumbuh di medan tercemar. Saat dipanen, hasil serat kayunya sedikit.</Plant_PebbleCactus.description>
+  <!-- EN: rat palm tree -->
+  <Plant_RatPalm.label>pohon palem tikus</Plant_RatPalm.label>
+  <!-- EN: A tree similar to a palm tree with dense surface roots. It can only grow on polluted terrain. When harvested, it yields a meager amount of wood. -->
+  <Plant_RatPalm.description>Pohon mirip palem dengan akar permukaan yang rapat. Pohon ini hanya dapat tumbuh di medan tercemar. Saat dipanen, hasil kayunya sedikit.</Plant_RatPalm.description>
+  <!-- EN: ripthorn -->
+  <Plant_Ripthorn.label>semak duri</Plant_Ripthorn.label>
+  <!-- EN: A short toxin-adapted shrub that looks like a dense, tough tangle of thorny branches. Difficult to move through, it slows down anyone moving over it. It can only grow in polluted areas. -->
+  <Plant_Ripthorn.description>Semak pendek yang beradaptasi dengan toksin dan tampak seperti jalinan ranting berduri yang rapat dan keras. Semak ini sulit dilewati dan memperlambat siapa pun yang melintasinya. Hanya dapat tumbuh di daerah tercemar.</Plant_Ripthorn.description>
+  <!-- EN: gray pine tree -->
+  <Plant_TreeGrayPine.label>pohon pinus abu-abu</Plant_TreeGrayPine.label>
+  <!-- EN: A small toxin-adapted tree with twisted branches. It can only grow on polluted terrain, and yields a meager amount of wood when harvested. -->
+  <Plant_TreeGrayPine.description>Pohon kecil yang beradaptasi dengan toksin dan memiliki cabang bengkok. Pohon ini hanya dapat tumbuh di medan tercemar dan menghasilkan sedikit kayu saat dipanen.</Plant_TreeGrayPine.description>
+  <!-- EN: witchwood tree -->
+  <Plant_Witchwood.label>pohon kayu penyihir</Plant_Witchwood.label>
+  <!-- EN: A small toxin-adapted tree with a twisted trunk. It can only grow on polluted terrain. When harvested, it yields a meager amount of wood. -->
+  <Plant_Witchwood.description>Pohon kecil yang beradaptasi dengan toksin dan memiliki batang bengkok. Pohon ini hanya dapat tumbuh di medan tercemar. Saat dipanen, hasil kayunya sedikit.</Plant_Witchwood.description>
+  <!-- EN: smashed stump -->
+  <SmashedStump_Polluted.label>tunggul hancur</SmashedStump_Polluted.label>
+  <!-- EN: The remnants of a polluted tree destroyed by damage. It's ugly. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+  <SmashedStump_Polluted.description>Sisa pohon tercemar yang hancur akibat kerusakan. Bentuknya jelek. Tunggul ini dapat diambil, tetapi hanya menghasilkan sedikit kayu berguna. Jika dibiarkan di luar, tunggul akan lapuk seiring waktu.</SmashedStump_Polluted.description>
+</LanguageData>

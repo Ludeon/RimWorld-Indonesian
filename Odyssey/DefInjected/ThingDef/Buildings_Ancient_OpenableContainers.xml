@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: component box -->
+  <AncientBox_ComponentIndustrial.label>kotak komponen</AncientBox_ComponentIndustrial.label>
+  <!-- EN: A box filled with valuable components. Some are intact and useable. -->
+  <AncientBox_ComponentIndustrial.description>Sebuah kotak berisi komponen berharga. Beberapa masih utuh dan dapat digunakan.</AncientBox_ComponentIndustrial.description>
+  <!-- EN: advanced component box -->
+  <AncientBox_ComponentSpacer.label>kotak komponen lanjutan</AncientBox_ComponentSpacer.label>
+  <!-- EN: A box of advanced components, well-preserved and potentially valuable. -->
+  <AncientBox_ComponentSpacer.description>Sekotak komponen canggih, terpelihara dengan baik dan berpotensi berharga.</AncientBox_ComponentSpacer.description>
+  <!-- EN: steel scrap box -->
+  <AncientBox_SteelSlag.label>kotak besi tua</AncientBox_SteelSlag.label>
+  <!-- EN: A box filled with steel scrap. It's heavy but might contain some recoverable metal. -->
+  <AncientBox_SteelSlag.description>Sebuah kotak berisi potongan baja. Ini berat tetapi mungkin mengandung beberapa logam yang dapat diperoleh kembali.</AncientBox_SteelSlag.description>
+  <!-- EN: chemfuel canister -->
+  <AncientChemfuelCanister.label>tabung bahan bakar kimia</AncientChemfuelCanister.label>
+  <!-- EN: A sealed canister of chemfuel. It might still contain usable fuel. -->
+  <AncientChemfuelCanister.description>Tabung bahan bakar kimia yang tersegel. Mungkin masih mengandung bahan bakar yang dapat digunakan.</AncientChemfuelCanister.description>
+  <!-- EN: steel scrap pallet -->
+  <AncientPallet_SteelSlag.label>palet besi tua</AncientPallet_SteelSlag.label>
+  <!-- EN: A pallet stacked with steel scrap. It could still hold some recoverable metal. -->
+  <AncientPallet_SteelSlag.description>Sebuah palet ditumpuk dengan potongan baja. Itu masih bisa menampung beberapa logam yang dapat diperoleh kembali.</AncientPallet_SteelSlag.description>
+  <!-- EN: rusted safe -->
+  <AncientSafe.label>aman berkarat</AncientSafe.label>
+  <!-- EN: A locked safe. It's heavily rusted, making it easy to open. It may hold valuable items inside. -->
+  <AncientSafe.description>Brankas yang terkunci. Itu sangat berkarat, membuatnya mudah untuk dibuka. Ini mungkin menyimpan barang-barang berharga di dalamnya.</AncientSafe.description>
+  <AncientSealedContainer.label>wadah tertutup</AncientSealedContainer.label>
+  <AncientSealedContainer.description>Wadah besar yang tertutup rapat. Ini mungkin berisi persediaan berharga.</AncientSealedContainer.description>
+  <AncientSealedContainer_GravshipUpgrade.label>wadah tertutup</AncientSealedContainer_GravshipUpgrade.label>
+  <AncientSealedContainer_GravshipUpgrade.description>Wadah besar yang tertutup rapat. Ini mungkin berisi persediaan berharga.</AncientSealedContainer_GravshipUpgrade.description>
+  <AncientSealedCrate.label>peti tertutup</AncientSealedCrate.label>
+  <AncientSealedCrate.description>Peti kecil yang masih tersegel. Mungkin ada barang berharga di dalamnya.</AncientSealedCrate.description>
+  <AncientSealedCrate_Gravlite.label>peti tertutup</AncientSealedCrate_Gravlite.label>
+  <AncientSealedCrate_Gravlite.description>Peti kecil yang masih tersegel. Mungkin ada barang berharga di dalamnya.</AncientSealedCrate_Gravlite.description>
+  <AncientSealedCrate_Shells.label>peti tertutup</AncientSealedCrate_Shells.label>
+  <AncientSealedCrate_Shells.description>Peti kecil yang masih tersegel. Mungkin ada barang berharga di dalamnya.</AncientSealedCrate_Shells.description>
+  <!-- EN: malfunctioning transport pod -->
+  <MalfunctioningTransportPod.label>pod transportasi tidak berfungsi</MalfunctioningTransportPod.label>
+  <!-- EN: A cargo pod with a faulty release mechanism. It's still sealed, holding unknown contents. -->
+  <MalfunctioningTransportPod.description>Pod kargo dengan mekanisme pelepasan yang salah. Masih tersegel, isinya tidak diketahui.</MalfunctioningTransportPod.description>
+  <!-- EN: medicine pallet -->
+  <Pallet_Medicine.label>palet obat</Pallet_Medicine.label>
+  <!-- EN: A pallet containing old medical supplies. Some items might still be usable. -->
+  <Pallet_Medicine.description>Sebuah palet berisi perbekalan medis bekas. Beberapa item mungkin masih dapat digunakan.</Pallet_Medicine.description>
+  <!-- EN: survival meal pallet -->
+  <Pallet_SurvivalMeals.label>palet makanan bertahan hidup</Pallet_SurvivalMeals.label>
+  <!-- EN: A pallet containing survival meals. The contents are damaged but some meals might still be salvageable. -->
+  <Pallet_SurvivalMeals.description>Sebuah palet berisi makanan untuk bertahan hidup. Isinya rusak namun beberapa makanan mungkin masih bisa diselamatkan.</Pallet_SurvivalMeals.description>
+  <!-- EN: sealed crate -->
+  <SealedCrate.label>peti tertutup</SealedCrate.label>
+  <!-- EN: A small crate that's still sealed. There may be valuables inside. -->
+  <SealedCrate.description>Peti kecil yang masih tersegel. Mungkin ada barang berharga di dalamnya.</SealedCrate.description>
+</LanguageData>

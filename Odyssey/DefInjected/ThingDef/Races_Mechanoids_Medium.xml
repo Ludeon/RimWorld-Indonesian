@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Mech_Cyclops.label>cyclops</Mech_Cyclops.label>
+  <!-- EN: A front-line combat mechanoid named for its large optical array. The cyclops specializes in counter-shield attacks. It takes a long time to lock onto a target, but once locked on, it fires a near endless barrage of shield-piercing beams. -->
+  <Mech_Cyclops.description>Mekanoid tempur garis depan dinamai berdasarkan susunan optiknya yang besar. Cyclops berspesialisasi dalam serangan balik perisai. Butuh waktu lama untuk mengunci target, tapi setelah terkunci, ia menembakkan rentetan sinar penusuk perisai yang hampir tak ada habisnya.</Mech_Cyclops.description>
+  <Mech_Cyclops.tools.front_left_leg.label>kaki kiri depan</Mech_Cyclops.tools.front_left_leg.label>
+  <Mech_Cyclops.tools.front_left_leg.labelNoLocation>kaki</Mech_Cyclops.tools.front_left_leg.labelNoLocation>
+  <Mech_Cyclops.tools.front_right_leg.label>kaki kanan depan</Mech_Cyclops.tools.front_right_leg.label>
+  <Mech_Cyclops.tools.front_right_leg.labelNoLocation>kaki</Mech_Cyclops.tools.front_right_leg.labelNoLocation>
+  <Mech_Cyclops.tools.head.label>kepala</Mech_Cyclops.tools.head.label>
+</LanguageData>

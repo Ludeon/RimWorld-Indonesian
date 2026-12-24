@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: bite -->
+  <PorcupineBite.label>menggigit</PorcupineBite.label>
+  <PorcupineBite.deathMessage>{0} telah digigit sampai mati.</PorcupineBite.deathMessage>
+  <!-- EN: scratch -->
+  <PorcupineScratch.label>menggores</PorcupineScratch.label>
+  <PorcupineScratch.deathMessage>{0} telah terkoyak sampai mati.</PorcupineScratch.deathMessage>
+</LanguageData>

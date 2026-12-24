@@ -1,0 +1,335 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <AnimalChat.label>mengobrol dengan hewan</AnimalChat.label>
+  <Breakup.label>putus hubungan</Breakup.label>
+  <BuildRapport.label>mencoba mengenal</BuildRapport.label>
+  <Chitchat.label>mengobrol ringan</Chitchat.label>
+  <DeepTalk.label>berbincang mendalam</DeepTalk.label>
+  <Insult.label>menghina</Insult.label>
+  <KindWords.label>kata-kata baik</KindWords.label>
+  <MarriageProposal.label>lamaran pernikahan</MarriageProposal.label>
+  <Nuzzle.label>bermanja</Nuzzle.label>
+  <RecruitAttempt.label>upaya merekrut</RecruitAttempt.label>
+  <ReleaseToWild.label>melepaskan ke alam liar</ReleaseToWild.label>
+  <RomanceAttempt.label>upaya merayu</RomanceAttempt.label>
+  <Slight.label>menyinggung</Slight.label>
+  <SparkJailbreak.label>memicu pelarian dari penjara</SparkJailbreak.label>
+  <TameAttempt.label>upaya menjinakkan</TameAttempt.label>
+  <TrainAttempt.label>upaya melatih</TrainAttempt.label>
+  <AnimalChat.logRulesInitiator.rulesStrings>
+    <li>r_logentry(p=5)-&gt;[INITIATOR_nameDef] [tamed] [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] duduk di dekat [RECIPIENT_nameDef] dan berbicara dengan dirinya sendiri tentang [TalkTopicAny].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] mendekati [RECIPIENT_nameDef] sambil berbisik kepada dirinya sendiri tentang [TalkTopicAny].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] mendekat ke [RECIPIENT_nameDef] sambil berbicara dengan dirinya sendiri tentang [TalkTopicAny].</li>
+    <li>tamed-&gt;mengeluarkan suara menenangkan kepada</li>
+    <li>tamed-&gt;menawarkan gerakan lambat dan ramah kepada</li>
+    <li>tamed-&gt;mengeluarkan bunyi 'sst' kepada</li>
+    <li>tamed-&gt;mengeluarkan suara klik yang gembira kepada</li>
+    <li>tamed-&gt;memberi isyarat dengan lembut lalu mendekati</li>
+    <li>tamed-&gt;perlahan-lahan mendekati</li>
+    <li>tamed-&gt;menyentuh dengan lembut</li>
+    <li>tamed-&gt;menenangkan dan menyemangati</li>
+    <li>tamed-&gt;menyamakan irama napas dengan</li>
+    <li>tamed-&gt;merendahkan tubuh perlahan sambil mendekati</li>
+    <li>tamed-&gt;tidak menunjukkan rasa takut atau marah kepada</li>
+    <li>tamed-&gt;berpura-pura tidak memperhatikan</li>
+    <li>tamed-&gt;mendendangkan lagu dengan lembut kepada</li>
+    <li>tamed-&gt;menyanyikan lagu pengantar tidur lama kepada</li>
+    <li>tamed-&gt;menyentuh dengan mantap namun lembut</li>
+    <li>tamed-&gt;menunjukkan sikap santai terhadap</li>
+    <li>tamed-&gt;duduk dengan sabar di dekat</li>
+    <li>tamed-&gt;membisikkan cerita tentang [TalkTopicAny] kepada</li>
+  </AnimalChat.logRulesInitiator.rulesStrings>
+  <Breakup.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] meminta waktu jeda kepada [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] meminta waktu untuk menyendiri kepada [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] memberi tahu [RECIPIENT_nameDef] bahwa hubungan mereka tidak akan berhasil.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] memberi tahu [RECIPIENT_nameDef] bahwa sebaiknya mereka mulai mencari orang lain.</li>
+  </Breakup.logRulesInitiator.rulesStrings>
+  <BuildRapport.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [toldastoryabout] [subject] kepada [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] memberi tahu [RECIPIENT_nameDef] tentang [subject].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] mendeskripsikan [subject] kepada [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] mendorong [RECIPIENT_nameDef] untuk [talkabout] [subject].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] menawarkan kesempatan kepada [RECIPIENT_nameDef] untuk [talkabout] [subject].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] menyatakan ketertarikan pada [PersonalCharacteristic] milik [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] bertanya kepada [RECIPIENT_nameDef] tentang [PersonalCharacteristic] miliknya.</li>
+    <li>toldastoryabout(p=2)-&gt;bercerita tentang</li>
+    <li>toldastoryabout-&gt;menceritakan kisah lucu tentang</li>
+    <li>toldastoryabout-&gt;menceritakan kisah yang menyentuh hati tentang</li>
+    <li>toldastoryabout-&gt;menceritakan kisah lama tentang</li>
+    <li>toldastoryabout-&gt;menceritakan kisah keluarga tentang</li>
+    <li>toldastoryabout-&gt;menceritakan kisah masa kecil tentang</li>
+    <li>toldastoryabout-&gt;menyebutkan anekdot tentang</li>
+    <li>talkabout-&gt;berbicara tentang</li>
+    <li>talkabout-&gt;membahas</li>
+    <li>talkabout-&gt;berdiskusi tentang</li>
+    <li>talkabout-&gt;bertanya tentang</li>
+    <li>talkabout-&gt;memikirkan</li>
+    <li>talkabout-&gt;menemukan titik temu soal</li>
+    <li>subject-&gt;koloni</li>
+    <li>subject-&gt;komunitas</li>
+    <li>subject-&gt;bergabung dengan koloni</li>
+    <li>subject-&gt;berpindah tim</li>
+    <li>subject-&gt;menemukan teman</li>
+    <li>subject-&gt;bertemu orang baru</li>
+    <li>subject-&gt;mempertimbangkan kembali gagasan [RECIPIENT_possessive]</li>
+    <li>subject-&gt;memikirkan ulang kesetiaan [RECIPIENT_possessive]</li>
+    <li>subject-&gt;kesehatan</li>
+    <li>subject-&gt;masa depan</li>
+    <li>subject-&gt;melepaskan</li>
+    <li>subject(p=4)-&gt;[ConceptPositive]</li>
+    <li>subject(p=2)-&gt;[PersonalCharacteristic] [INITIATOR_possessive]</li>
+    <li>subject(p=8)-&gt;[TalkTopicLight]</li>
+  </BuildRapport.logRulesInitiator.rulesStrings>
+  <Chitchat.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] dan [RECIPIENT_nameDef] [talkedabout] [subject].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [talkedabout] [subject] dengan [RECIPIENT_nameDef].</li>
+    <li>r_logentry(p=0.8)-&gt;[INITIATOR_nameDef] [commentedabout] [subject] kepada [RECIPIENT_nameDef].</li>
+    <li>subject(INITIATOR_cubeInterest==false)-&gt;[TalkTopicLight]</li>
+    <li>subject(INITIATOR_cubeInterest==true)-&gt;[TalkTopicCube]</li>
+    <li>talkedabout(p=4)-&gt;mengobrol tentang</li>
+    <li>talkedabout-&gt;bertukar sepatah kata tentang</li>
+    <li>talkedabout-&gt;berbicara tentang</li>
+    <li>talkedabout-&gt;mengobrol santai tentang</li>
+    <li>talkedabout-&gt;membicarakan</li>
+    <li>talkedabout-&gt;bercanda tentang</li>
+    <li>talkedabout-&gt;melontarkan candaan tentang</li>
+    <li>commentedabout-&gt;mengatakan sesuatu tentang</li>
+    <li>commentedabout-&gt;mengatakan sepatah kata tentang</li>
+    <li>commentedabout-&gt;membuat komentar tentang</li>
+    <li>commentedabout-&gt;berkomentar tentang</li>
+    <li>commentedabout-&gt;menceritakan lelucon tentang</li>
+  </Chitchat.logRulesInitiator.rulesStrings>
+  <DeepTalk.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] dan [RECIPIENT_nameDef] [talkedabout] [subject].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [talkedabout] [subject] dengan [RECIPIENT_nameDef].</li>
+    <li>talkedabout-&gt;mengutarakan pemikiran tentang</li>
+    <li>talkedabout-&gt;bertukar pemikiran tentang</li>
+    <li>talkedabout-&gt;bertukar gagasan tentang</li>
+    <li>talkedabout-&gt;berbagi pandangan tentang</li>
+    <li>talkedabout-&gt;berbagi keyakinan tentang</li>
+    <li>talkedabout-&gt;membahas topik</li>
+    <li>talkedabout-&gt;berbincang dari hati ke hati tentang</li>
+    <li>talkedabout-&gt;berbicara pelan tentang</li>
+    <li>talkedabout-&gt;berbincang mendalam tentang</li>
+    <li>talkedabout-&gt;merasa terhubung soal</li>
+    <li>subject(INITIATOR_cubeInterest==false)-&gt;[TalkTopicHeavy]</li>
+    <li>subject(INITIATOR_cubeInterest==true)-&gt;[TalkTopicCube]</li>
+  </DeepTalk.logRulesInitiator.rulesStrings>
+  <Insult.logRulesInitiator.rulesStrings>
+    <li>r_logentry(p=3)-&gt;[INITIATOR_nameDef] [insulted] [characteristic] [target].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] membandingkan [target] dengan [insultcomparison].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] menyebut [target] sebagai [insultcomparison].</li>
+    <li>r_logentry(INITIATOR_cubeInterest==false,RECIPIENT_cubeInterest==true)-&gt;[INITIATOR_nameDef] menyebut [target] sebagai penyembah berhala palsu.</li>
+    <li>r_logentry(INITIATOR_cubeInterest==false,RECIPIENT_cubeInterest==true)-&gt;[INITIATOR_nameDef] menyiratkan bahwa [target] telah menjadi gila karena kubus emas.</li>
+    <li>r_logentry(INITIATOR_cubeInterest==false,RECIPIENT_cubeInterest==true)-&gt;[INITIATOR_nameDef] [insulted] kubus emas.</li>
+    <li>characteristic(INITIATOR_cubeInterest==false)-&gt;[PersonalCharacteristic]</li>
+    <li>characteristic(INITIATOR_cubeInterest==true)-&gt;[PersonalCharacteristicCube]</li>
+    <li>target(p=4)-&gt;[RECIPIENT_nameDef]</li>
+    <li>target-&gt;[PersonFamily] [RECIPIENT_nameDef]</li>
+    <li>insulted(p=3)-&gt;menghina</li>
+    <li>insulted-&gt;secara terang-terangan menghina</li>
+    <li>insulted-&gt;dengan lantang menghina</li>
+    <li>insulted-&gt;terang-terangan menghina</li>
+    <li>insulted-&gt;langsung menghina</li>
+    <li>insulted-&gt;dengan kejam menghina</li>
+    <li>insulted-&gt;terang-terangan melecehkan</li>
+    <li>insulted-&gt;menyebar fitnah tentang</li>
+    <li>insulted-&gt;melontarkan makian tentang</li>
+    <li>insulted-&gt;mencemooh</li>
+    <li>insultcomparison(INITIATOR_cubeInterest==false,p=2)-&gt;seekor [Animal]</li>
+    <li>insultcomparison(INITIATOR_cubeInterest==false)-&gt;seorang [Enemy]</li>
+    <li>insultcomparison(INITIATOR_cubeInterest==true)-&gt;sebuah bola</li>
+    <li>insultcomparison(INITIATOR_cubeInterest==true)-&gt;sesuatu yang sama sekali tidak ada gunanya</li>
+    <li>insultcomparison(INITIATOR_cubeInterest==true)-&gt;objek platonis non-kubik</li>
+  </Insult.logRulesInitiator.rulesStrings>
+  <KindWords.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [complimented] [characteristic] [RECIPIENT_nameDef].</li>
+    <li>characteristic(INITIATOR_cubeInterest==false)-&gt;[PersonalCharacteristic]</li>
+    <li>characteristic(INITIATOR_cubeInterest==true)-&gt;[PersonalCharacteristicCube]</li>
+    <li>complimented(p=3)-&gt;memuji</li>
+    <li>complimented-&gt;memuji</li>
+    <li>complimented-&gt;menyanjung</li>
+    <li>complimented-&gt;menyanjung</li>
+    <li>complimented-&gt;mengapresiasi</li>
+    <li>complimented-&gt;merayakan</li>
+    <li>complimented-&gt;menghormati</li>
+    <li>complimented-&gt;berbicara baik tentang</li>
+    <li>complimented-&gt;mengungkapkan hal-hal baik tentang</li>
+    <li>complimented-&gt;menyampaikan kata-kata baik tentang</li>
+    <li>complimented-&gt;menghargai secara verbal</li>
+    <li>complimented-&gt;menyatakan penghargaan atas</li>
+    <li>complimented-&gt;mengatakan hal-hal baik tentang</li>
+  </KindWords.logRulesInitiator.rulesStrings>
+  <MarriageProposal.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] melamar [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] mengusulkan komitmen seumur hidup kepada [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] memberi tahu [RECIPIENT_nameDef] bahwa [INITIATOR_pronoun] ingin menghabiskan sisa hidupnya bersama [RECIPIENT_nameDef].</li>
+  </MarriageProposal.logRulesInitiator.rulesStrings>
+  <Nuzzle.logRulesInitiator.rulesStrings>
+    <li>r_logentry(p=2)-&gt;[INITIATOR_nameDef] [nuzzleadverb] [nuzzled] [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [nuzzleadverb] menggosokkan hidungnya ke [rubbedpart] [RECIPIENT_nameDef].</li>
+    <li>nuzzled(p=2)-&gt;menggosokkan hidung ke</li>
+    <li>nuzzled-&gt;merapat manja ke</li>
+    <li>nuzzleadverb(p=4)-&gt;</li>
+    <li>nuzzleadverb-&gt;dengan lembut</li>
+    <li>nuzzleadverb-&gt;dengan memberi semangat</li>
+    <li>nuzzleadverb-&gt;dengan senang hati</li>
+    <li>nuzzleadverb-&gt;dengan lembut</li>
+    <li>nuzzleadverb-&gt;dengan mendukung</li>
+    <li>nuzzleadverb-&gt;dengan ringan</li>
+    <li>nuzzleadverb-&gt;dengan hangat</li>
+    <li>nuzzleadverb-&gt;dengan sedih</li>
+    <li>nuzzleadverb-&gt;dengan penuh kasih</li>
+    <li>nuzzleadverb-&gt;dengan penuh kasih sayang</li>
+    <li>rubbedpart-&gt;kaki</li>
+    <li>rubbedpart-&gt;lutut</li>
+    <li>rubbedpart-&gt;telapak kaki</li>
+    <li>rubbedpart-&gt;siku</li>
+    <li>rubbedpart-&gt;pinggul</li>
+    <li>rubbedpart-&gt;bahu</li>
+    <li>rubbedpart-&gt;tangan</li>
+    <li>rubbedpart-&gt;sisi tubuh</li>
+    <li>rubbedpart-&gt;lengan</li>
+  </Nuzzle.logRulesInitiator.rulesStrings>
+  <RecruitAttempt.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] meminta [RECIPIENT_nameDef] untuk bergabung.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] menjanjikan [goodthing] kepada [RECIPIENT_nameDef], dan meminta [RECIPIENT_objective] untuk bergabung.</li>
+    <li>goodthing(p=15)-&gt;[ConceptPositive]</li>
+    <li>goodthing-&gt;gratis, [Vegetable] segar</li>
+  </RecruitAttempt.logRulesInitiator.rulesStrings>
+  <ReleaseToWild.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[farewell] [released]</li>
+    <li>farewell-&gt;[INITIATOR_nameDef] dengan lembut mengelus [RECIPIENT_nameDef] untuk terakhir kalinya</li>
+    <li>farewell-&gt;[INITIATOR_nameDef] mengucapkan beberapa kata hangat kepada [RECIPIENT_nameDef]</li>
+    <li>farewell-&gt;[INITIATOR_nameDef] melepas kalung [RECIPIENT_nameDef]</li>
+    <li>farewell-&gt;[INITIATOR_nameDef] mengenang masa-masa indah yang [INITIATOR_pronoun] lalui bersama [RECIPIENT_nameDef]</li>
+    <li>released-&gt;dan melepaskannya ke alam liar.</li>
+    <li>released-&gt;dan membebaskannya.</li>
+    <li>released-&gt;dan mengantarnya pergi.</li>
+    <li>released-&gt;dan membiarkannya pergi.</li>
+    <li>released-&gt;lalu berbalik dan membiarkannya meninggalkan koloni.</li>
+    <li>released-&gt;sebelum membiarkannya pergi hidup bebas.</li>
+  </ReleaseToWild.logRulesInitiator.rulesStrings>
+  <RomanceAttempt.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [wooed] [RECIPIENT_nameDef] dengan [wootactic].</li>
+    <li>wooed-&gt;mencoba menggoda</li>
+    <li>wooed-&gt;menggoda</li>
+    <li>wooed-&gt;mencoba menarik perhatian</li>
+    <li>wooed-&gt;mencoba merayu</li>
+    <li>wooed-&gt;mencoba memikat</li>
+    <li>wooed-&gt;memikat</li>
+    <li>wooed-&gt;mengejar</li>
+    <li>wooed-&gt;memukau</li>
+    <li>wooed-&gt;merayu</li>
+    <li>wootactic(p=4)-&gt;[complimenting] [PersonalCharacteristic] [RECIPIENT_possessive]</li>
+    <li>wootactic-&gt;menceritakan kisah tentang [TalkTopicAny]</li>
+    <li>wootactic-&gt;mengisahkan cerita tentang [TalkTopicAny]</li>
+    <li>wootactic-&gt;bercanda tentang [TalkTopicAny]</li>
+    <li>wootactic-&gt;membuat pengamatan tentang [TalkTopicAny]</li>
+    <li>wootactic(p=2)-&gt;[boasting] [PersonalCharacteristic] [INITIATOR_possessive] sendiri</li>
+    <li>wootactic-&gt;membandingkan [RECIPIENT_objective] dengan [romantic_noun] yang [romantic_adj]</li>
+    <li>wootactic-&gt;menggambarkan [RECIPIENT_objective] sebagai [romantic_noun] yang [romantic_adj]</li>
+    <li>boasting-&gt;membanggakan</li>
+    <li>boasting-&gt;menyebut</li>
+    <li>boasting-&gt;menyiratkan hal-hal baik tentang</li>
+    <li>boasting-&gt;melebih-lebihkan</li>
+    <li>boasting-&gt;membicarakan</li>
+    <li>boasting-&gt;menarik perhatian pada</li>
+    <li>complimenting(p=3)-&gt;memuji</li>
+    <li>complimenting-&gt;secara halus memuji</li>
+    <li>complimenting-&gt;menyanjung</li>
+    <li>complimenting-&gt;menghargai</li>
+    <li>complimenting-&gt;mengatakan hal-hal baik tentang</li>
+    <li>complimenting(p=2)-&gt;bercanda mengolok-olok</li>
+    <li>complimenting-&gt;dengan bercanda mengusik</li>
+    <li>complimenting-&gt;setengah bercanda memuji</li>
+    <li>complimenting-&gt;dengan nakal mempertanyakan</li>
+    <li>complimenting-&gt;dengan riang mengolok-olok</li>
+    <li>romantic_adj-&gt;cantik</li>
+    <li>romantic_adj-&gt;berkilau</li>
+    <li>romantic_adj-&gt;berkilau redup</li>
+    <li>romantic_adj-&gt;surgawi</li>
+    <li>romantic_adj-&gt;keemasan</li>
+    <li>romantic_adj-&gt;cerah</li>
+    <li>romantic_adj-&gt;menakjubkan</li>
+    <li>romantic_adj-&gt;menawan</li>
+    <li>romantic_adj-&gt;mempesona</li>
+    <li>romantic_adj-&gt;halus</li>
+    <li>romantic_adj-&gt;indah</li>
+    <li>romantic_adj-&gt;agung</li>
+    <li>romantic_adj-&gt;elok</li>
+    <li>romantic_adj-&gt;luar biasa</li>
+    <li>romantic_adj(p=3)-&gt;[AdjectiveBadass]</li>
+    <li>romantic_noun-&gt;bunga</li>
+    <li>romantic_noun-&gt;musim semi</li>
+    <li>romantic_noun-&gt;sungai</li>
+    <li>romantic_noun-&gt;bintang</li>
+    <li>romantic_noun-&gt;bulan</li>
+    <li>romantic_noun-&gt;matahari</li>
+    <li>romantic_noun-&gt;rumah</li>
+    <li>romantic_noun-&gt;aurora</li>
+    <li>romantic_noun-&gt;[TreeType]</li>
+    <li>romantic_noun(p=2)-&gt;[TerrainFeature]</li>
+    <li>romantic_noun(p=2)-&gt;[NaturalObject]</li>
+  </RomanceAttempt.logRulesInitiator.rulesStrings>
+  <Slight.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [madefunof] [characteristic] [target].</li>
+    <li>characteristic(INITIATOR_cubeInterest==false)-&gt;[PersonalCharacteristic]</li>
+    <li>characteristic(INITIATOR_cubeInterest==true)-&gt;[PersonalCharacteristicCube]</li>
+    <li>target(p=4)-&gt;[RECIPIENT_nameDef]</li>
+    <li>target-&gt;[PersonFamily] [RECIPIENT_nameDef]</li>
+    <li>madefunof-&gt;mengolok-olok</li>
+    <li>madefunof-&gt;tidak menghormati</li>
+    <li>madefunof-&gt;secara halus mencemooh</li>
+    <li>madefunof-&gt;secara halus mempermalukan</li>
+    <li>madefunof-&gt;berbicara buruk tentang</li>
+    <li>madefunof-&gt;berbicara negatif tentang</li>
+    <li>madefunof-&gt;menertawakan</li>
+    <li>madefunof-&gt;terkikik mengejek</li>
+    <li>madefunof-&gt;menyiratkan hal-hal negatif tentang</li>
+    <li>madefunof-&gt;meremehkan</li>
+    <li>madefunof-&gt;melontarkan komentar menghina tentang</li>
+    <li>madefunof-&gt;memberi pujian terselubung tentang</li>
+  </Slight.logRulesInitiator.rulesStrings>
+  <SparkJailbreak.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] berbicara tentang kegembiraan [freedom], dan menawarkan cara untuk melarikan diri.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] berbicara tentang betapa indahnya [TerrainFeature], dan menawarkan kebebasan.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] menunjukkan cara melarikan diri kepada [RECIPIENT_nameDef], dan menjanjikan [freedom].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] memberi tahu [RECIPIENT_nameDef] bahwa keamanannya longgar, dan mendorongnya untuk melarikan diri.</li>
+    <li>freedom-&gt;kebebasan</li>
+    <li>freedom-&gt;peluang</li>
+    <li>freedom-&gt;rumah</li>
+    <li>freedom-&gt;penentuan nasib sendiri</li>
+  </SparkJailbreak.logRulesInitiator.rulesStrings>
+  <TameAttempt.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] mencoba menjinakkan [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] mencoba mengendalikan [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] mencoba memasangkan kalung pada [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] menuntut kepatuhan dari [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] memanggil [RECIPIENT_nameDef] untuk datang kepadanya.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] mencoba membuat [RECIPIENT_nameDef] tetap duduk diam.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] mencengkeram [RECIPIENT_nameDef] dengan tegas lalu membentak perintah.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] berusaha menahan [RECIPIENT_nameDef] agar tetap diam.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] meneriakkan perintah kepada [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] menampar [RECIPIENT_nameDef] untuk menunjukkan dominasi.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] mengarahkan [RECIPIENT_nameDef] kembali ke komunitas.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] memanggil [RECIPIENT_nameDef] agar kembali ke komunitas.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] menyentuh bagian tubuh [RECIPIENT_nameDef] yang rentan, sambil menuntut kepatuhan.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] menunjuk ke tanah, menuntut agar [RECIPIENT_nameDef] datang.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] memberi [RECIPIENT_nameDef] perintah pertama.</li>
+  </TameAttempt.logRulesInitiator.rulesStrings>
+  <TrainAttempt.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [trained] [RECIPIENT_nameDef].</li>
+    <li>trained(p=2)-&gt;[tried] melatih</li>
+    <li>trained-&gt;[tried] menunjukkan trik baru kepada</li>
+    <li>trained-&gt;[tried] mendisiplinkan</li>
+    <li>trained-&gt;[tried] mengajari</li>
+    <li>trained-&gt;[tried] mengembangkan keahlian baru pada</li>
+    <li>trained-&gt;memperlihatkan keahlian kepada</li>
+    <li>trained-&gt;mendorong respons baru dari</li>
+    <li>tried-&gt;mencoba</li>
+    <li>tried-&gt;berusaha</li>
+  </TrainAttempt.logRulesInitiator.rulesStrings>
+</LanguageData>

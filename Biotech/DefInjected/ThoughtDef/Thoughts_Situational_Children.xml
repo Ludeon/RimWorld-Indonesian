@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <BabySick.stages.my_baby_is_sick.label>bayiku {BABY_nameDef} sakit</BabySick.stages.my_baby_is_sick.label>
+  <BabySick.stages.my_baby_is_sick.description>Bayiku sakit. Aku takut sesuatu yang buruk akan terjadi padanya.</BabySick.stages.my_baby_is_sick.description>
+  <BabySick.stages.my_babies_are_sick.label>bayi-bayiku sakit</BabySick.stages.my_babies_are_sick.label>
+  <BabySick.stages.my_babies_are_sick.description>Bayi-bayiku sakit. Aku takut sesuatu yang buruk akan terjadi pada mereka.</BabySick.stages.my_babies_are_sick.description>
+  <ChildInGrowthVat.stages.my_child_is_in_a_growth_vat.label>anakku ada di tabung pertumbuhan</ChildInGrowthVat.stages.my_child_is_in_a_growth_vat.label>
+  <ChildInGrowthVat.stages.my_child_is_in_a_growth_vat.description>Aku merindukan anakku. Sulit rasanya mengetahui ia mengambang di mesin itu dan melewatkan masa kecilnya.</ChildInGrowthVat.stages.my_child_is_in_a_growth_vat.description>
+  <CribQuality.stages.good_crib.label>ranjang bayi bagus</CribQuality.stages.good_crib.label>
+  <CribQuality.stages.good_crib.description>Ranjang bayi ini nyaman.</CribQuality.stages.good_crib.description>
+  <CribQuality.stages.excellent_crib.label>ranjang bayi sangat bagus</CribQuality.stages.excellent_crib.label>
+  <CribQuality.stages.excellent_crib.description>Ranjang bayi ini sangat nyaman.</CribQuality.stages.excellent_crib.description>
+  <CribQuality.stages.masterwork_crib.label>ranjang bayi hasil karya agung</CribQuality.stages.masterwork_crib.label>
+  <CribQuality.stages.masterwork_crib.description>Ranjang bayi ini luar biasa nyaman.</CribQuality.stages.masterwork_crib.description>
+  <CribQuality.stages.legendary_crib.label>ranjang bayi legendaris</CribQuality.stages.legendary_crib.label>
+  <CribQuality.stages.legendary_crib.description>Ranjang bayi ini indah dan sangat nyaman. Sempurna untuk tidur siang.</CribQuality.stages.legendary_crib.description>
+  <EnslavedChild.stages.enslaved_child.label>anak diperbudak</EnslavedChild.stages.enslaved_child.label>
+  <EnslavedChild.stages.enslaved_child.description>Hatiku hancur melihat anakku dipaksa melayani orang lain.</EnslavedChild.stages.enslaved_child.description>
+  <MyChildHappy.stages.my_child_is_happy.label>anakku {CHILD_nameDef} bahagia</MyChildHappy.stages.my_child_is_happy.label>
+  <MyChildHappy.stages.my_child_is_happy.description>Tidak ada yang membuatku lebih bahagia daripada melihat anakku senang.</MyChildHappy.stages.my_child_is_happy.description>
+  <MyChildrenHappy.stages.my_children_are_happy.label>anak-anakku bahagia</MyChildrenHappy.stages.my_children_are_happy.label>
+  <MyChildrenHappy.stages.my_children_are_happy.description>Tidak ada yang membuatku lebih bahagia daripada melihat anak-anakku senang.</MyChildrenHappy.stages.my_children_are_happy.description>
+  <MyChildrenSad.stages.my_children_are_unhappy.label>anak-anakku tidak bahagia</MyChildrenSad.stages.my_children_are_unhappy.label>
+  <MyChildrenSad.stages.my_children_are_unhappy.description>Aku mengkhawatirkan anak-anakku. Jika mereka tidak bahagia, aku juga tidak bahagia.</MyChildrenSad.stages.my_children_are_unhappy.description>
+  <MyChildSad.stages.my_child_is_unhappy.label>anakku {CHILD_nameDef} tidak bahagia</MyChildSad.stages.my_child_is_unhappy.label>
+  <MyChildSad.stages.my_child_is_unhappy.description>Aku mengkhawatirkan anakku. Jika ia tidak bahagia, aku juga tidak bahagia.</MyChildSad.stages.my_child_is_unhappy.description>
+  <MyParentHappy.stages.parent_is_happy.label>orang tua bahagia</MyParentHappy.stages.parent_is_happy.label>
+  <MyParentHappy.stages.parent_is_happy.description>Aku bahagia jika orang tuaku bahagia.</MyParentHappy.stages.parent_is_happy.description>
+  <MyParentsHappy.stages.parents_are_happy.label>orang tua bahagia</MyParentsHappy.stages.parents_are_happy.label>
+  <MyParentsHappy.stages.parents_are_happy.description>Aku bahagia jika orang tuaku bahagia.</MyParentsHappy.stages.parents_are_happy.description>
+  <YoungstersHappy.stages.happy_youngsters.label>anak-anak muda bahagia</YoungstersHappy.stages.happy_youngsters.label>
+  <YoungstersHappy.stages.happy_youngsters.description>Senang melihat anak-anak muda baik-baik saja.</YoungstersHappy.stages.happy_youngsters.description>
+  <YoungstersSad.stages.sad_youngsters.label>anak-anak muda murung</YoungstersSad.stages.sad_youngsters.label>
+  <YoungstersSad.stages.sad_youngsters.description>Sedih melihat anak-anak muda mengalami kesulitan.</YoungstersSad.stages.sad_youngsters.description>
+</LanguageData>

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: barkskin -->
+  <Barkskin.label>kulit kayu</Barkskin.label>
+  <!-- EN: A dryad caste specialized in absorbing hits during combat. Barkskin dryads are covered by a thick bark-like hide which is partly formed by the Gauranlen tree itself. Under human influence, it can act as a damage-absorbing fighter. -->
+  <Barkskin.description>Kasta dryad terspesialisasi menyerap pukulan selama pertarungan. Dryad kulit kayu ditutupi kulit tebal seperti kayu yang sebagian dibentuk oleh pohon Gauranlen itu sendiri. Di bawah pengaruh manusia, ia dapat bertindak sebagai petarung penyerap kerusakan.</Barkskin.description>
+  <!-- EN: berrymaker -->
+  <Berrymaker.label>pembuat beri</Berrymaker.label>
+  <!-- EN: A dryad caste specialized in food production. Together with its Gauranlen tree, this dryad can generate nourishing berries on an ongoing basis. However, it is slow and ineffective at work or combat. -->
+  <Berrymaker.description>Kasta dryad terspesialisasi dalam produksi makanan. Bersama pohon Gauranlen-nya, dryad ini dapat menghasilkan beri bergizi secara berkelanjutan. Namun, ia lambat dan tidak efektif dalam kerja atau pertarungan.</Berrymaker.description>
+  <!-- EN: carrier -->
+  <Carrier.label>pengangkut</Carrier.label>
+  <!-- EN: A dryad caste specialized in carrying items. Under human influence, it can help haul things where they need to go. -->
+  <Carrier.description>Kasta dryad terspesialisasi membawa barang. Di bawah pengaruh manusia, ia dapat membantu mengangkut benda ke tempat yang dibutuhkan.</Carrier.description>
+  <!-- EN: clawer -->
+  <Clawer.label>pencakar</Clawer.label>
+  <!-- EN: A dryad caste specialized in aggression and damage-dealing attacks. The clawer dryad is named for its massive claws. Though it can do tremendous damage, it is vulnerable to attacks itself. -->
+  <Clawer.description>Kasta dryad terspesialisasi dalam agresi dan serangan pemberi kerusakan. Dryad pencakar dinamai karena cakar masifnya. Meskipun dapat memberi kerusakan luar biasa, ia rentan terhadap serangan sendiri.</Clawer.description>
+  <!-- EN: gaumaker -->
+  <Gaumaker.label>gaumaker</Gaumaker.label>
+  <!-- EN: A dryad caste with the unique ability to produce new Gauranlen pods and reproduce the Gauranlen tree along with its symbiote, the dryad queen. To do this, three gaumaker dryads must slowly merge. -->
+  <Gaumaker.description>Kasta dryad dengan kemampuan unik menghasilkan pod Gauranlen baru dan mereproduksi pohon Gauranlen bersama simbionnya, ratu dryad. Untuk melakukannya, tiga dryad gaumaker harus perlahan bergabung.</Gaumaker.description>
+  <!-- EN: medicinemaker -->
+  <Medicinemaker.label>pembuat obat</Medicinemaker.label>
+  <!-- EN: A dryad caste specialized in medicine production. Together with its Gauranlen tree, this dryad can generate medicinal herbs on an ongoing basis. However, it is slow and ineffective at work or combat. -->
+  <Medicinemaker.description>Kasta dryad terspesialisasi dalam produksi obat. Bersama pohon Gauranlen-nya, dryad ini dapat menghasilkan herbal obat secara berkelanjutan. Namun, ia lambat dan tidak efektif dalam kerja atau pertarungan.</Medicinemaker.description>
+  <!-- EN: woodmaker -->
+  <Woodmaker.label>pembuat kayu</Woodmaker.label>
+  <!-- EN: A slow, bumbling caste of dryad which specializes in wood production. Together with its Gauranlen tree, this dryad can generate a wood-like material on an ongoing basis. However, it is slow and ineffective at work or combat. -->
+  <Woodmaker.description>Kasta dryad lambat dan kikuk yang terspesialisasi dalam produksi kayu. Bersama pohon Gauranlen-nya, dryad ini dapat menghasilkan material seperti kayu secara berkelanjutan. Namun, ia lambat dan tidak efektif dalam kerja atau pertarungan.</Woodmaker.description>
+</LanguageData>

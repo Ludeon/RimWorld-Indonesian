@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: worshipful village -->
+  <WorshippedTerminal.label>desa penyembah</WorshippedTerminal.label>
+  <!-- EN: A village containing an ancient terminal which the locals worship. -->
+  <WorshippedTerminal.description>Desa berisi terminal kuno yang disembah penduduk setempat.</WorshippedTerminal.description>
+  <!-- EN: Attacking {0}. -->
+  <WorshippedTerminal.approachingReportString>Menyerang {0}.</WorshippedTerminal.approachingReportString>
+  <!-- EN: Investigate {0} -->
+  <WorshippedTerminal.approachOrderString>Selidiki {0}</WorshippedTerminal.approachOrderString>
+  <!-- EN: You may stay here for {TIMER} as long as you do not violate their rules. -->
+  <WorshippedTerminal.arrivedLetter>Kamu boleh tinggal di sini selama {TIMER} selama tidak melanggar aturan mereka.</WorshippedTerminal.arrivedLetter>
+</LanguageData>

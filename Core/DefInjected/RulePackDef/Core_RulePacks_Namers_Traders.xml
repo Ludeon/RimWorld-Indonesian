@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NamerTraderGeneral.rulePack.rulesStrings>
+    <li>r_name(p=4)-&gt;[businessname] [businesstype]</li>
+    <li>r_name-&gt;[NamePerson] [businesstype]</li>
+    <li>r_name-&gt;[maybe_adjective] [Animal] [businesstype]</li>
+    <li>r_name-&gt;[Letter][Letter] [businesstype]</li>
+    <li>r_name(p=0.5)-&gt;[PersonAlly] [businesstype]</li>
+    <li>r_name(p=0.5)-&gt;[AdjectiveFriendly] [businesstype]</li>
+    <li>r_name(p=0.5)-&gt;[AdjectiveBadass] [businesstype]</li>
+    <li>r_name(p=0.3)-&gt;[PersonFamily] [businesstype]</li>
+    <li>r_name(p=0.3)-&gt;[maybe_adjective] [NaturalObject] [businesstype]</li>
+    <li>r_name(p=0.2)-&gt;[maybe_adjective] [TreeType] [businesstype]</li>
+    <li>r_name(p=0.2)-&gt;[maybe_adjective] [Vegetable] [businesstype]</li>
+    <li>r_name(p=0.2)-&gt;[Direction] [businesstype]</li>
+    <li>maybe_adjective-&gt;</li>
+    <li>maybe_adjective-&gt;[Color]</li>
+    <li>maybe_adjective-&gt;[AdjectiveFriendly]</li>
+    <li>maybe_adjective-&gt;[AdjectiveBadass]</li>
+  </NamerTraderGeneral.rulePack.rulesStrings>
+</LanguageData>

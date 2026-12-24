@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: mech cluster -->
+  <MechCluster.label>klaster mekanoid</MechCluster.label>
+  <!-- EN: Mechanoid cluster -->
+  <MechCluster.letterLabel>Klaster mekanoid</MechCluster.letterLabel>
+  <!-- EN: A mechanoid combat cluster is landing nearby. The cluster will be initially dormant, so you can take time to decide how to attack it.\n\nIt may remain dormant until disturbed, or it may have a timer or proximity activators.\n\nEven dormant mech clusters aren't harmless. A dormant cluster may assemble mechanoid attackers from time to time, or have some broader negative effect that must be dealt with eventually. -->
+  <MechCluster.letterText>Sebuah klaster tempur mekanoid sedang mendarat di dekat sini. Klaster itu pada awalnya akan dorman, jadi kamu punya waktu untuk memutuskan cara menyerangnya.\n\nKlaster itu dapat tetap dorman sampai diganggu, atau mungkin memiliki timer atau pemicu kedekatan.\n\nBahkan klaster mekanoid dorman pun tidak berbahaya. Klaster yang dorman dapat merakit penyerang mekanoid dari waktu ke waktu, atau memiliki efek negatif yang lebih luas yang pada akhirnya harus diatasi.</MechCluster.letterText>
+  <!-- EN: abasia join -->
+  <WandererJoinAbasia.label>abasia bergabung</WandererJoinAbasia.label>
+</LanguageData>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Anomaly -->
+  <DifficultyAnomalySection>Anomali</DifficultyAnomalySection>
+  <!-- EN: Anomaly threats -->
+  <Difficulty_AnomalyThreats_Label>Ancaman anomali</Difficulty_AnomalyThreats_Label>
+  <!-- EN: Adjust the percentage of major threats that will be Anomaly-related. -->
+  <Difficulty_AnomalyThreats_Info>Sesuaikan persentase ancaman besar yang akan terkait Anomali.</Difficulty_AnomalyThreats_Info>
+  <!-- EN: Anomaly threats (inactive) -->
+  <Difficulty_AnomalyThreatsInactive_Label>Ancaman anomali (nonaktif)</Difficulty_AnomalyThreatsInactive_Label>
+  <!-- EN: Adjust the percentage of major threats that will be Anomaly-related when the monolith is not active. Only certain minor Anomaly incidents can occur when the monolith is inactive. -->
+  <Difficulty_AnomalyThreatsInactive_Info>Sesuaikan persentase ancaman besar yang akan terkait Anomali ketika monolit tidak aktif. Hanya insiden Anomali kecil tertentu yang dapat terjadi ketika monolit nonaktif.</Difficulty_AnomalyThreatsInactive_Info>
+  <!-- EN: Anomaly threats (active) -->
+  <Difficulty_AnomalyThreatsActive_Label>Ancaman anomali (aktif)</Difficulty_AnomalyThreatsActive_Label>
+  <!-- EN: Adjust the percentage of major threats that will be Anomaly-related when the monolith is active. With the current settings:\n - {0} of major threats will be Anomaly-related at monolith level 1 and 5\n - {1} of major threats will be Anomaly-related at monolith levels 2-4 -->
+  <Difficulty_AnomalyThreatsActive_Info>Sesuaikan persentase ancaman besar yang akan terkait Anomali ketika monolit aktif. Dengan pengaturan saat ini:\n  - {0} ancaman besar akan terkait Anomali pada level monolit 1 dan 5\n  - {1} ancaman besar akan terkait Anomali pada level monolit 2-4</Difficulty_AnomalyThreatsActive_Info>
+  <!-- EN: Study efficiency -->
+  <Difficulty_StudyEfficiency_Label>Efisiensi studi</Difficulty_StudyEfficiency_Label>
+  <!-- EN: Add a multiplier to how much research is gained when studying unnatural entities. -->
+  <Difficulty_StudyEfficiency_Info>Tambahkan pengali seberapa banyak penelitian diperoleh ketika mempelajari entitas tak alami.</Difficulty_StudyEfficiency_Info>
+  <!-- EN: Child shamblers -->
+  <Difficulty_ChildShamblersAllowed_Label>Shambler anak</Difficulty_ChildShamblersAllowed_Label>
+  <!-- EN: Reanimated child shamblers will sometimes appear. -->
+  <Difficulty_ChildShamblersAllowed_Info>Shambler anak yang dihidupkan kembali kadang akan muncul.</Difficulty_ChildShamblersAllowed_Info>
+  <!-- EN: Anomaly settings -->
+  <AnomalySettings>Pengaturan Anomaly</AnomalySettings>
+  <!-- EN: Choose how you'd like to integrate Anomaly horror into your game: -->
+  <ChooseAnomalyPlaystyle>Pilih cara kamu ingin mengintegrasikan horor Anomaly ke dalam gamenmu:</ChooseAnomalyPlaystyle>
+  <!-- EN: Update Anomaly storyteller settings. These can be modified during the game -->
+  <CanBeEditedInStorytellerSettings>Perbarui pengaturan storyteller Anomaly. Ini dapat diubah selama game</CanBeEditedInStorytellerSettings>
+  <!-- EN: Set to standard playstyle -->
+  <SetToStandardPlaystyle>Atur ke gaya bermain standar</SetToStandardPlaystyle>
+</LanguageData>

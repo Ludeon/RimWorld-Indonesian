@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Bond.label>ikatan</Bond.label>
+  <Parent.label>ayah</Parent.label>
+  <Parent.labelFemale>ibu</Parent.labelFemale>
+  <ChildInLaw.label>menantu laki-laki</ChildInLaw.label>
+  <ChildInLaw.labelFemale>menantu perempuan</ChildInLaw.labelFemale>
+  <ExLover.label>mantan pasangan</ExLover.label>
+  <ExSpouse.label>mantan suami</ExSpouse.label>
+  <ExSpouse.labelFemale>mantan istri</ExSpouse.labelFemale>
+  <Fiance.label>calon suami</Fiance.label>
+  <Fiance.labelFemale>calon istri</Fiance.labelFemale>
+  <Lover.label>pasangan</Lover.label>
+  <ParentInLaw.label>ayah mertua</ParentInLaw.label>
+  <ParentInLaw.labelFemale>ibu mertua</ParentInLaw.labelFemale>
+  <Spouse.label>suami</Spouse.label>
+  <Spouse.labelFemale>istri</Spouse.labelFemale>
+  <Stepchild.label>anak tiri laki-laki</Stepchild.label>
+  <Stepchild.labelFemale>anak tiri perempuan</Stepchild.labelFemale>
+  <Stepparent.label>bapak tiri</Stepparent.label>
+  <Stepparent.labelFemale>ibu tiri</Stepparent.labelFemale>
+  <Child.label>anak laki-laki</Child.label>
+  <Child.labelFemale>anak perempuan</Child.labelFemale>
+  <Sibling.label>saudara laki-laki</Sibling.label>
+  <Sibling.labelFemale>saudara perempuan</Sibling.labelFemale>
+  <HalfSibling.label>saudara laki-laki</HalfSibling.label>
+  <HalfSibling.labelFemale>saudara perempuan</HalfSibling.labelFemale>
+  <Grandparent.label>kakek</Grandparent.label>
+  <Grandparent.labelFemale>nenek</Grandparent.labelFemale>
+  <Grandchild.label>cucu laki-laki</Grandchild.label>
+  <Grandchild.labelFemale>cucu perempuan</Grandchild.labelFemale>
+  <NephewOrNiece.label>keponakan laki-laki</NephewOrNiece.label>
+  <NephewOrNiece.labelFemale>keponakan perempuan</NephewOrNiece.labelFemale>
+  <UncleOrAunt.label>paman</UncleOrAunt.label>
+  <UncleOrAunt.labelFemale>bibi</UncleOrAunt.labelFemale>
+  <Cousin.label>sepupu</Cousin.label>
+  <GreatGrandparent.label>kakek buyut</GreatGrandparent.label>
+  <GreatGrandparent.labelFemale>nenek buyut</GreatGrandparent.labelFemale>
+  <GreatGrandchild.label>cicit laki-laki</GreatGrandchild.label>
+  <GreatGrandchild.labelFemale>cicit perempuan</GreatGrandchild.labelFemale>
+  <GranduncleOrGrandaunt.label>paman kakek</GranduncleOrGrandaunt.label>
+  <GranduncleOrGrandaunt.labelFemale>bibi nenek</GranduncleOrGrandaunt.labelFemale>
+  <GrandnephewOrGrandniece.label>keponakan cucu</GrandnephewOrGrandniece.label>
+  <GrandnephewOrGrandniece.labelFemale>keponakan cucu perempuan</GrandnephewOrGrandniece.labelFemale>
+  <CousinOnceRemoved.label>sepupu sekali diangkat</CousinOnceRemoved.label>
+  <SecondCousin.label>sepupu kedua</SecondCousin.label>
+  <Kin.label>kerabat</Kin.label>
+</LanguageData>

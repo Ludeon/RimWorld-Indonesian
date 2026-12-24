@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <OpportunitySite_AlphaThrumbo_Giver.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[discoveryMethod] lokasi alpha thrumbo.\n\nAlpha thrumbo adalah makhluk yang sangat langka, diyakini oleh banyak orang hanyalah fiksi belaka. Terlalu liar untuk dijinakkan oleh kebanyakan orang dan terlalu kuat untuk diburu oleh kebanyakan orang, tanduk mereka bernilai lebih dari bobot emasnya.</li>
+  </OpportunitySite_AlphaThrumbo_Giver.questDescriptionRules.rulesStrings>
+    <!-- EN:
+    <li>questName->alpha thrumbo</li>
+  -->
+  <OpportunitySite_AlphaThrumbo_Giver.questNameRules.rulesStrings>
+    <li>questName-&gt;alfa thrumbo</li>
+  </OpportunitySite_AlphaThrumbo_Giver.questNameRules.rulesStrings>
+    <!-- EN:
+    <li>subject->alpha thrumbos</li>
+    <li>subject->thrumbos</li>
+    <li>subject->rare thrumbos</li>
+    <li>subject->rare animals</li>
+    <li>subject->legendary creatures</li>
+    <li>questMapFeature->drawing of a thrumbo</li>
+    <li>questMapFeature->sketch of an odd-looking thrumbo</li>
+    <li>questMapText->thrumbo habitat</li>
+    <li>questMapText->alpha thrumbo</li>
+    <li>questMapText->found the beast</li>
+    <li>questMapText->they are real</li>
+  -->
+  <OpportunitySite_AlphaThrumbo_Giver.questSubjectRules.rulesStrings>
+    <li>subject-&gt;alfa thrumbo</li>
+    <li>subject-&gt;trombo</li>
+    <li>subject-&gt;trombo yang langka</li>
+    <li>subject-&gt;hewan langka</li>
+    <li>subject-&gt;makhluk legendaris</li>
+    <li>questMapFeature-&gt;menggambar thrumbo</li>
+    <li>questMapFeature-&gt;sketsa thrumbo yang tampak aneh</li>
+    <li>questMapText-&gt;habitat trombo</li>
+    <li>questMapText-&gt;alfa thrumbo</li>
+    <li>questMapText-&gt;menemukan binatang itu</li>
+    <li>questMapText-&gt;mereka nyata</li>
+  </OpportunitySite_AlphaThrumbo_Giver.questSubjectRules.rulesStrings>
+  <OpportunitySite_AlphaThrumbo_Giver.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>Kamu telah menemukan</OpportunitySite_AlphaThrumbo_Giver.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+  <OpportunitySite_AlphaThrumbo_Giver.LetterLabelQuestExpired.slateRef>Quest kedaluwarsa: [resolvedQuestName]</OpportunitySite_AlphaThrumbo_Giver.LetterLabelQuestExpired.slateRef>
+  <OpportunitySite_AlphaThrumbo_Giver.LetterTextQuestExpired.slateRef>Komunikasi yang disadap menunjukkan alpha thrumbo telah berpindah. Misi [resolvedQuestName] telah kedaluwarsa.</OpportunitySite_AlphaThrumbo_Giver.LetterTextQuestExpired.slateRef>
+</LanguageData>

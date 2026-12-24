@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: 200km -->
+  <Orbit.elevationString>200 km</Orbit.elevationString>
+  <Orbit.gerundLabel>di dalam</Orbit.gerundLabel>
+  <!-- EN: View locations that are orbiting the planet. -->
+  <Orbit.viewGizmoTooltip>Lihat lokasi yang mengorbit planet ini.</Orbit.viewGizmoTooltip>
+  <Orbit.label>orbit</Orbit.label>
+</LanguageData>

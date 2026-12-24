@@ -1,0 +1,192 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: alligator -->
+  <Alligator.label>buaya</Alligator.label>
+  <!-- EN: A large semi-aquatic reptile with a powerful bite. Alligators are slow on land, but deadly in the water. -->
+  <Alligator.description>Reptil semi akuatik berukuran besar dengan gigitan yang kuat. Aligator lambat di darat, namun mematikan di air.</Alligator.description>
+  <Alligator.tools.left_claw.label>cakar kiri</Alligator.tools.left_claw.label>
+  <Alligator.tools.left_claw.labelNoLocation>cakar</Alligator.tools.left_claw.labelNoLocation>
+  <Alligator.tools.right_claw.label>cakar kanan</Alligator.tools.right_claw.label>
+  <Alligator.tools.right_claw.labelNoLocation>cakar</Alligator.tools.right_claw.labelNoLocation>
+  <Alligator.tools.head.label>kepala</Alligator.tools.head.label>
+  <!-- EN: alpha thrumbo -->
+  <AlphaThrumbo.label>alfa thrumbo</AlphaThrumbo.label>
+  <!-- EN: A gigantic, graceful creature of unknown origin. Alpha thrumbos are even rarer and more dangerous than the typical thrumbo. Their hide is nearly impossible to pierce and their razor-sharp horn is worth more than its weight in gold.\n\nAlpha thrumbos are some of the longest-lived moving creatures in the known universe. Some tribes believe they remember and psychically pass on everything they ever experience to their young, so each one has a memory going back thousands of years. -->
+  <AlphaThrumbo.description>Makhluk raksasa dan anggun yang asal usulnya tidak diketahui. Thrumbo alfa bahkan lebih langka dan lebih berbahaya daripada thrumbo pada umumnya. Kulit mereka hampir mustahil untuk ditembus dan tanduk mereka yang setajam silet bernilai lebih dari bobot emasnya. \n\nThrumbo alfa adalah salah satu makhluk bergerak yang berumur paling lama di alam semesta. Beberapa suku percaya bahwa mereka mengingat dan secara psikis mewariskan segala sesuatu yang pernah mereka alami kepada anak-anak mereka, sehingga masing-masing suku memiliki kenangan ribuan tahun yang lalu.</AlphaThrumbo.description>
+  <AlphaThrumbo.tools.horn.label>klakson</AlphaThrumbo.tools.horn.label>
+  <AlphaThrumbo.tools.left_foot.label>kaki kiri</AlphaThrumbo.tools.left_foot.label>
+  <AlphaThrumbo.tools.left_foot.labelNoLocation>kaki</AlphaThrumbo.tools.left_foot.labelNoLocation>
+  <AlphaThrumbo.tools.right_foot.label>kaki kanan</AlphaThrumbo.tools.right_foot.label>
+  <AlphaThrumbo.tools.right_foot.labelNoLocation>kaki</AlphaThrumbo.tools.right_foot.labelNoLocation>
+  <AlphaThrumbo.tools.head.label>kepala</AlphaThrumbo.tools.head.label>
+  <!-- EN: A small mammal with leathery armor all over its body. It is surprisingly quick for a creature with such stubby legs. -->
+  <Armadillo.description>Mamalia kecil dengan baju besi kasar di sekujur tubuhnya. Kecepatannya sangat mengejutkan untuk makhluk berkaki gemuk seperti itu.</Armadillo.description>
+  <Armadillo.tools.left_claw.label>cakar kiri</Armadillo.tools.left_claw.label>
+  <Armadillo.tools.left_claw.labelNoLocation>cakar</Armadillo.tools.left_claw.labelNoLocation>
+  <Armadillo.tools.right_claw.label>cakar kanan</Armadillo.tools.right_claw.label>
+  <Armadillo.tools.right_claw.labelNoLocation>cakar</Armadillo.tools.right_claw.labelNoLocation>
+  <Armadillo.tools.head.label>kepala</Armadillo.tools.head.label>
+  <!-- EN: badger -->
+  <Badger.label>luak</Badger.label>
+  <!-- EN: A stocky omnivorous mammal. Badgers are surprisingly tough for their size. -->
+  <Badger.description>Mamalia omnivora yang kekar. Luak ternyata sangat tangguh untuk ukurannya.</Badger.description>
+  <Badger.tools.left_claw.label>cakar kiri</Badger.tools.left_claw.label>
+  <Badger.tools.left_claw.labelNoLocation>cakar</Badger.tools.left_claw.labelNoLocation>
+  <Badger.tools.right_claw.label>cakar kanan</Badger.tools.right_claw.label>
+  <Badger.tools.right_claw.labelNoLocation>cakar</Badger.tools.right_claw.labelNoLocation>
+  <Badger.tools.head.label>kepala</Badger.tools.head.label>
+  <!-- EN: bog hound -->
+  <BogHound.label>anjing rawa</BogHound.label>
+  <!-- EN: Descended from domesticated dogs, these canines have grown unaccustomed to human company. They're skilled scavengers, able to survive in extremely toxic environments. Bog hounds are harder to tame than their domesticated cousins, and much more dangerous. -->
+  <BogHound.description>Berasal dari anjing peliharaan, gigi taring ini sudah tidak terbiasa bergaul dengan manusia. Mereka adalah pemulung yang terampil, mampu bertahan hidup di lingkungan yang sangat beracun. Anjing rawa lebih sulit dijinakkan dibandingkan sepupu mereka yang dijinakkan, dan jauh lebih berbahaya.</BogHound.description>
+  <BogHound.tools.left_claw.label>cakar kiri</BogHound.tools.left_claw.label>
+  <BogHound.tools.left_claw.labelNoLocation>cakar</BogHound.tools.left_claw.labelNoLocation>
+  <BogHound.tools.right_claw.label>cakar kanan</BogHound.tools.right_claw.label>
+  <BogHound.tools.right_claw.labelNoLocation>cakar</BogHound.tools.right_claw.labelNoLocation>
+  <BogHound.tools.head.label>kepala</BogHound.tools.head.label>
+  <!-- EN: bullfrog -->
+  <Bullfrog.label>katak</Bullfrog.label>
+  <!-- EN: A large frog known for its loud croak. Bullfrog legs are a delicacy on some planets. -->
+  <Bullfrog.description>Seekor katak besar yang terkenal dengan suara seraknya yang keras. Kaki katak merupakan makanan lezat di beberapa planet.</Bullfrog.description>
+  <Bullfrog.tools.head.label>kepala</Bullfrog.tools.head.label>
+  <!-- EN: scimitar cat -->
+  <Cat_Scimitar.label>kucing pedang</Cat_Scimitar.label>
+  <!-- EN: A bioengineered predator that resembles its long-extinct namesake. Originally bred to populate iceworld hunting reserves, these animals are now common pets among glitterworld socialites. Their ferocity should not be underestimated. -->
+  <Cat_Scimitar.description>Predator hasil rekayasa hayati yang mirip dengan hewan yang sudah lama punah. Awalnya dibiakkan untuk mengisi cagar perburuan dunia es, hewan-hewan ini sekarang menjadi hewan peliharaan umum di kalangan sosialita dunia berkilauan. Keganasan mereka tidak boleh dianggap remeh.</Cat_Scimitar.description>
+  <Cat_Scimitar.tools.left_claw.label>cakar kiri</Cat_Scimitar.tools.left_claw.label>
+  <Cat_Scimitar.tools.left_claw.labelNoLocation>cakar</Cat_Scimitar.tools.left_claw.labelNoLocation>
+  <Cat_Scimitar.tools.right_claw.label>cakar kanan</Cat_Scimitar.tools.right_claw.label>
+  <Cat_Scimitar.tools.right_claw.labelNoLocation>cakar</Cat_Scimitar.tools.right_claw.labelNoLocation>
+  <Cat_Scimitar.tools.head.label>kepala</Cat_Scimitar.tools.head.label>
+  <!-- EN: colossus toad -->
+  <ColossusToad.label>katak raksasa</ColossusToad.label>
+  <!-- EN: A massive frog bioengineered for industrial farms. While safe to eat, its thick skin secretes an unpleasant slime. -->
+  <ColossusToad.description>Seekor katak besar yang direkayasa secara hayati untuk industri peternakan. Meskipun aman untuk dimakan, kulitnya yang tebal mengeluarkan lendir yang tidak sedap.</ColossusToad.description>
+  <ColossusToad.tools.head.label>kepala</ColossusToad.tools.head.label>
+  <!-- EN: gorilla -->
+  <Gorilla.label>gorila</Gorilla.label>
+  <!-- EN: A massive and intelligent great ape. While generally peaceful, gorillas are terrifying when enraged. -->
+  <Gorilla.description>Kera besar yang besar dan cerdas. Meski umumnya damai, gorila menakutkan saat marah.</Gorilla.description>
+  <Gorilla.tools.left_fist.label>tinju kiri</Gorilla.tools.left_fist.label>
+  <Gorilla.tools.left_fist.labelNoLocation>tinju</Gorilla.tools.left_fist.labelNoLocation>
+  <Gorilla.tools.right_fist.label>tinju kanan</Gorilla.tools.right_fist.label>
+  <Gorilla.tools.right_fist.labelNoLocation>tinju</Gorilla.tools.right_fist.labelNoLocation>
+  <Gorilla.tools.head.label>kepala</Gorilla.tools.head.label>
+  <!-- EN: hippo -->
+  <Hippo.label>kuda nil</Hippo.label>
+  <!-- EN: An enormous semi-aquatic mammal with short stocky legs. While it is a herbivore, it can attack with devastating force if provoked. Its powerful jaw can crush bone and armor. -->
+  <Hippo.description>Mamalia semi-akuatik raksasa dengan kaki kekar pendek. Meskipun ia adalah hewan herbivora, ia dapat menyerang dengan kekuatan dahsyat jika diprovokasi. Rahangnya yang kuat mampu menghancurkan tulang dan baju besi.</Hippo.description>
+  <Hippo.tools.head.label>kepala</Hippo.tools.head.label>
+  <!-- EN: lava snail -->
+  <LavaSnail.label>siput lava</LavaSnail.label>
+  <!-- EN: A large slow-moving mollusk. Originating from the volcanic planet Nuchadus, lava snails were bred as farm animals. Their skin secretes a thick slime that protects them from extreme temperatures. -->
+  <LavaSnail.description>Moluska besar yang bergerak lambat. Berasal dari planet vulkanik Nuchadus, siput lava dibiakkan sebagai hewan ternak. Kulit mereka mengeluarkan lendir kental yang melindungi mereka dari suhu ekstrem.</LavaSnail.description>
+  <LavaSnail.tools.head.label>kepala</LavaSnail.tools.head.label>
+  <!-- EN: A massive elephant-like mammal. While briefly extinct, the mastodon now roams countless worlds due to its resilience to bitter cold. Its thick hide makes excellent cold-weather clothing. However, hunting the animal is a dangerous proposition even for skilled hunters. -->
+  <Mastodon.description>Mamalia besar yang mirip gajah. Meski sempat punah, mastodon kini menjelajahi dunia yang tak terhitung jumlahnya karena ketahanannya terhadap cuaca dingin yang menggigit. Kulitnya yang tebal sangat cocok dijadikan pakaian cuaca dingin. Namun, berburu hewan tersebut adalah hal yang berbahaya bahkan bagi pemburu yang terampil.</Mastodon.description>
+  <Mastodon.tools.tusk.label>gading</Mastodon.tools.tusk.label>
+  <Mastodon.tools.left_foot.label>kaki kiri</Mastodon.tools.left_foot.label>
+  <Mastodon.tools.left_foot.labelNoLocation>kaki</Mastodon.tools.left_foot.labelNoLocation>
+  <Mastodon.tools.right_foot.label>kaki kanan</Mastodon.tools.right_foot.label>
+  <Mastodon.tools.right_foot.labelNoLocation>kaki</Mastodon.tools.right_foot.labelNoLocation>
+  <Mastodon.tools.head.label>kepala</Mastodon.tools.head.label>
+  <!-- EN: A massive burrowing rodent, bred for its size and strength. It's almost completely blind but can be surprisingly aggressive when cornered. On some low-tech worlds, these creatures are trained to dig for valuable minerals. -->
+  <Megavole.description>Hewan pengerat penggali berukuran besar, dibiakkan karena ukuran dan kekuatannya. Ia hampir sepenuhnya buta tetapi bisa menjadi sangat agresif ketika terpojok. Di beberapa dunia berteknologi rendah, makhluk-makhluk ini dilatih untuk menggali mineral berharga.</Megavole.description>
+  <Megavole.tools.left_claw.label>cakar kiri</Megavole.tools.left_claw.label>
+  <Megavole.tools.left_claw.labelNoLocation>cakar</Megavole.tools.left_claw.labelNoLocation>
+  <Megavole.tools.right_claw.label>cakar kanan</Megavole.tools.right_claw.label>
+  <Megavole.tools.right_claw.labelNoLocation>cakar</Megavole.tools.right_claw.labelNoLocation>
+  <Megavole.tools.head.label>kepala</Megavole.tools.head.label>
+  <!-- EN: mink -->
+  <Mink.label>cerpelai</Mink.label>
+  <!-- EN: A small semi-aquatic mammal. The high value of its fur has resulted in mink being farmed on numerous planets. -->
+  <Mink.description>Mamalia semi-akuatik kecil. Tingginya nilai bulunya menyebabkan cerpelai diternakkan di banyak planet.</Mink.description>
+  <Mink.tools.left_claw.label>cakar kiri</Mink.tools.left_claw.label>
+  <Mink.tools.left_claw.labelNoLocation>cakar</Mink.tools.left_claw.labelNoLocation>
+  <Mink.tools.right_claw.label>cakar kanan</Mink.tools.right_claw.label>
+  <Mink.tools.right_claw.labelNoLocation>cakar</Mink.tools.right_claw.labelNoLocation>
+  <Mink.tools.head.label>kepala</Mink.tools.head.label>
+  <!-- EN: monitor lizard -->
+  <MonitorLizard.label>biawak</MonitorLizard.label>
+  <!-- EN: A large venomous lizard. They secrete toxins from venom glands in their lower jaw to neutralize their prey. -->
+  <MonitorLizard.description>Kadal besar yang berbisa. Mereka mengeluarkan racun dari kelenjar racun di rahang bawah untuk menetralisir mangsanya.</MonitorLizard.description>
+  <MonitorLizard.tools.left_claw.label>cakar kiri</MonitorLizard.tools.left_claw.label>
+  <MonitorLizard.tools.left_claw.labelNoLocation>cakar</MonitorLizard.tools.left_claw.labelNoLocation>
+  <MonitorLizard.tools.right_claw.label>cakar kanan</MonitorLizard.tools.right_claw.label>
+  <MonitorLizard.tools.right_claw.labelNoLocation>cakar</MonitorLizard.tools.right_claw.labelNoLocation>
+  <MonitorLizard.tools.head.label>kepala</MonitorLizard.tools.head.label>
+  <!-- EN: moose -->
+  <Moose.label>rusa besar</Moose.label>
+  <!-- EN: One of the largest members of the deer family, adapted to extremely cold climates. Its long legs allow it to travel easily through deep snow. -->
+  <Moose.description>Salah satu anggota keluarga rusa terbesar, beradaptasi dengan iklim yang sangat dingin. Kakinya yang panjang memungkinkannya melakukan perjalanan dengan mudah melewati salju tebal.</Moose.description>
+  <Moose.tools.left_hoof.label>kuku kiri</Moose.tools.left_hoof.label>
+  <Moose.tools.left_hoof.labelNoLocation>menerjang</Moose.tools.left_hoof.labelNoLocation>
+  <Moose.tools.right_hoof.label>kuku kanan</Moose.tools.right_hoof.label>
+  <Moose.tools.right_hoof.labelNoLocation>menerjang</Moose.tools.right_hoof.labelNoLocation>
+  <Moose.tools.head.label>kepala</Moose.tools.head.label>
+  <!-- EN: A shaggy hoofed mammal found in colder climates. Muskox wool is known for being scratchy, but offers good protection against the cold. -->
+  <Muskox.description>Mamalia berkuku berbulu lebat yang ditemukan di daerah beriklim dingin. Wol Muskox dikenal mudah gatal, tetapi memberikan perlindungan yang baik terhadap hawa dingin.</Muskox.description>
+  <Muskox.tools.left_hoof.label>kuku kiri</Muskox.tools.left_hoof.label>
+  <Muskox.tools.left_hoof.labelNoLocation>menerjang</Muskox.tools.left_hoof.labelNoLocation>
+  <Muskox.tools.right_hoof.label>kuku kanan</Muskox.tools.right_hoof.label>
+  <Muskox.tools.right_hoof.labelNoLocation>menerjang</Muskox.tools.right_hoof.labelNoLocation>
+  <Muskox.tools.head.label>kepala</Muskox.tools.head.label>
+  <!-- EN: A slow lumbering herbivore. Pandas are admired by many for their clumsy charm, making them common pets on urbworlds. On the rim, pandas are rarely seen outside of captivity. -->
+  <Panda.description>Herbivora yang berjalan lamban. Panda dikagumi oleh banyak orang karena pesonanya yang kikuk, menjadikannya hewan peliharaan yang umum di dunia perkotaan. Di tepian, panda jarang terlihat di luar penangkaran.</Panda.description>
+  <Panda.tools.left_claw.label>cakar kiri</Panda.tools.left_claw.label>
+  <Panda.tools.left_claw.labelNoLocation>cakar</Panda.tools.left_claw.labelNoLocation>
+  <Panda.tools.right_claw.label>cakar kanan</Panda.tools.right_claw.label>
+  <Panda.tools.right_claw.labelNoLocation>cakar</Panda.tools.right_claw.labelNoLocation>
+  <Panda.tools.head.label>kepala</Panda.tools.head.label>
+  <!-- EN: porcupine -->
+  <Porcupine.label>landak</Porcupine.label>
+  <!-- EN: A large rodent. While slow moving, it has a cloak of sharp quills which protect it from predators. -->
+  <Porcupine.description>Seekor hewan pengerat besar. Meski bergerak lambat, ia memiliki jubah duri tajam yang melindunginya dari pemangsa.</Porcupine.description>
+  <Porcupine.tools.left_claw.label>cakar kiri</Porcupine.tools.left_claw.label>
+  <Porcupine.tools.left_claw.labelNoLocation>cakar</Porcupine.tools.left_claw.labelNoLocation>
+  <Porcupine.tools.right_claw.label>cakar kanan</Porcupine.tools.right_claw.label>
+  <Porcupine.tools.right_claw.labelNoLocation>cakar</Porcupine.tools.right_claw.labelNoLocation>
+  <Porcupine.tools.head.label>kepala</Porcupine.tools.head.label>
+  <!-- EN: prairie dog -->
+  <PrairieDog.label>anjing padang rumput</PrairieDog.label>
+  <!-- EN: A burrowing rodent with a short tail and sharp claws used for digging. They are social animals, often living in large colonies. -->
+  <PrairieDog.description>Hewan pengerat yang menggali dengan ekor pendek dan cakar tajam yang digunakan untuk menggali. Mereka adalah hewan sosial, seringkali hidup dalam koloni besar.</PrairieDog.description>
+  <PrairieDog.tools.left_claw.label>cakar kiri</PrairieDog.tools.left_claw.label>
+  <PrairieDog.tools.left_claw.labelNoLocation>cakar</PrairieDog.tools.left_claw.labelNoLocation>
+  <PrairieDog.tools.right_claw.label>cakar kanan</PrairieDog.tools.right_claw.label>
+  <PrairieDog.tools.right_claw.labelNoLocation>cakar</PrairieDog.tools.right_claw.labelNoLocation>
+  <PrairieDog.tools.head.label>kepala</PrairieDog.tools.head.label>
+  <!-- EN: tiger -->
+  <Tiger.label>harimau</Tiger.label>
+  <!-- EN: A solitary and dangerous apex predator. Tigers make quick work of their prey, using a mix of stealth and razor-sharp claws. -->
+  <Tiger.description>Predator puncak yang menyendiri dan berbahaya. Harimau memburu mangsanya dengan cepat, menggunakan kombinasi cakar yang tajam dan sembunyi-sembunyi.</Tiger.description>
+  <Tiger.tools.left_claw.label>cakar kiri</Tiger.tools.left_claw.label>
+  <Tiger.tools.left_claw.labelNoLocation>cakar</Tiger.tools.left_claw.labelNoLocation>
+  <Tiger.tools.right_claw.label>cakar kanan</Tiger.tools.right_claw.label>
+  <Tiger.tools.right_claw.labelNoLocation>cakar</Tiger.tools.right_claw.labelNoLocation>
+  <Tiger.tools.head.label>kepala</Tiger.tools.head.label>
+  <!-- EN: greatwolf -->
+  <Wolf_Great.label>serigala besar</Wolf_Great.label>
+  <!-- EN: A genetically engineered canine modeled on long-extinct dire wolves. These fearsome predators were created as pets for the glitterworld elite. Wild greatwolves now populate many planets, due to their tendency to escape confinement. -->
+  <Wolf_Great.description>Seekor anjing hasil rekayasa genetika meniru serigala mengerikan yang telah lama punah. Predator menakutkan ini diciptakan sebagai hewan peliharaan bagi para elit dunia gemerlap. Serigala besar liar kini menghuni banyak planet karena kecenderungan mereka untuk melarikan diri dari kurungan.</Wolf_Great.description>
+  <Wolf_Great.race.meatLabel>daging serigala besar</Wolf_Great.race.meatLabel>
+  <Wolf_Great.tools.left_claw.label>cakar kiri</Wolf_Great.tools.left_claw.label>
+  <Wolf_Great.tools.left_claw.labelNoLocation>cakar</Wolf_Great.tools.left_claw.labelNoLocation>
+  <Wolf_Great.tools.right_claw.label>cakar kanan</Wolf_Great.tools.right_claw.label>
+  <Wolf_Great.tools.right_claw.labelNoLocation>cakar</Wolf_Great.tools.right_claw.labelNoLocation>
+  <Wolf_Great.tools.head.label>kepala</Wolf_Great.tools.head.label>
+  <!-- EN: wolverine -->
+  <Wolverine.label>serigala</Wolverine.label>
+  <!-- EN: A small but ferocious predator. Wolverines are solitary animals that prefer to eat carrion but can kill animals many times their size if needed. -->
+  <Wolverine.description>Predator kecil namun ganas. Serigala adalah hewan soliter yang lebih suka memakan bangkai tetapi dapat membunuh hewan berkali-kali lipat ukurannya jika diperlukan.</Wolverine.description>
+  <Wolverine.tools.left_claw.label>cakar kiri</Wolverine.tools.left_claw.label>
+  <Wolverine.tools.left_claw.labelNoLocation>cakar</Wolverine.tools.left_claw.labelNoLocation>
+  <Wolverine.tools.right_claw.label>cakar kanan</Wolverine.tools.right_claw.label>
+  <Wolverine.tools.right_claw.labelNoLocation>cakar</Wolverine.tools.right_claw.labelNoLocation>
+  <Wolverine.tools.head.label>kepala</Wolverine.tools.head.label>
+  <Mastodon.label>mastodon</Mastodon.label>
+  <Muskox.label>muskox</Muskox.label>
+  <Panda.label>pkamu</Panda.label>
+  <Megavole.label>megavole</Megavole.label>
+  <Armadillo.label>armadillo</Armadillo.label>
+</LanguageData>

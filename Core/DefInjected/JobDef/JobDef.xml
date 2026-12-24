@@ -1,0 +1,199 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <BuildSnowman.reportString>membangun manusia salju.</BuildSnowman.reportString>
+  <ExitMapFlying.reportString>melarikan diri.</ExitMapFlying.reportString>
+  <GiveSpeech.reportString>berpidato.</GiveSpeech.reportString>
+  <GoForWalk.reportString>berjalan-jalan.</GoForWalk.reportString>
+  <HaulToCell.reportString>mengangkut TargetA.</HaulToCell.reportString>
+  <IdleWhileDespawned.reportString>menganggur.</IdleWhileDespawned.reportString>
+  <LayEgg.reportString>bertelur.</LayEgg.reportString>
+  <Maintain.reportString>merawat TargetA.</Maintain.reportString>
+  <MarryAdjacentPawn.reportString>menikahi TargetA.</MarryAdjacentPawn.reportString>
+  <Mate.reportString>kawin dengan TargetA.</Mate.reportString>
+  <Meditate.reportString>bermeditasi.</Meditate.reportString>
+  <Nuzzle.reportString>bermanja dengan TargetA.</Nuzzle.reportString>
+  <Play_Billiards.reportString>bermain biliar.</Play_Billiards.reportString>
+  <Play_Chess.reportString>bermain catur.</Play_Chess.reportString>
+  <Play_GameOfUr.reportString>bermain permainan Ur.</Play_GameOfUr.reportString>
+  <Play_Hoopstone.reportString>bermain hoopstone.</Play_Hoopstone.reportString>
+  <Play_Horseshoes.reportString>bermain lempar tapal kuda.</Play_Horseshoes.reportString>
+  <Play_MusicalInstrument.reportString>memainkan TargetA.</Play_MusicalInstrument.reportString>
+  <Play_Poker.reportString>bermain poker.</Play_Poker.reportString>
+  <Pray.reportString>berdoa.</Pray.reportString>
+  <PredatorHunt.reportString>memburu TargetA.</PredatorHunt.reportString>
+  <PrepareCaravan_CollectAnimals.reportString>menuntun TargetA ke pintu keluar.</PrepareCaravan_CollectAnimals.reportString>
+  <PrepareCaravan_GatherAnimals.reportString>menuntun TargetA ke titik karavan.</PrepareCaravan_GatherAnimals.reportString>
+  <PrepareCaravan_GatherDownedPawns.reportString>bersiap untuk berangkat.</PrepareCaravan_GatherDownedPawns.reportString>
+  <PrepareCaravan_GatherItems.reportString>mengumpulkan perbekalan.</PrepareCaravan_GatherItems.reportString>
+  <ReturnedCaravan_PenAnimals.reportString>membawa TargetA kembali ke kandang.</ReturnedCaravan_PenAnimals.reportString>
+  <Skygaze.reportString>mengamati langit.</Skygaze.reportString>
+  <SocialRelax.reportString>bersantai bersama.</SocialRelax.reportString>
+  <SpectateCeremony.reportString>menonton upacara.</SpectateCeremony.reportString>
+  <StandAndBeSociallyActive.reportString>bersantai sambil bersosialisasi.</StandAndBeSociallyActive.reportString>
+  <TriggerObject.reportString>memicu TargetA.</TriggerObject.reportString>
+  <UseTelescope.reportString>menggunakan teleskop.</UseTelescope.reportString>
+  <ViewArt.reportString>melihat karya seni.</ViewArt.reportString>
+  <VisitGrave.reportString>mengunjungi makam.</VisitGrave.reportString>
+  <VisitSickPawn.reportString>menghibur pasien TargetA.</VisitSickPawn.reportString>
+  <WatchTelevision.reportString>menonton televisi.</WatchTelevision.reportString>
+  <ApplyTechprint.reportString>menerapkan TargetB.</ApplyTechprint.reportString>
+  <AttackMelee.reportString>menyerang TargetA dengan senjata jarak dekat.</AttackMelee.reportString>
+  <AttackStatic.reportString>menyerang TargetA.</AttackStatic.reportString>
+  <BeatFire.reportString>memukuli api.</BeatFire.reportString>
+  <ClearSnow.reportString>membersihkan salju.</ClearSnow.reportString>
+  <DeliverToBed.reportString>mengantarkan TargetA.</DeliverToBed.reportString>
+  <DeliverToCell.reportString>mengantarkan TargetA.</DeliverToCell.reportString>
+  <DismissTrader.reportString>memulangkan pedagang.</DismissTrader.reportString>
+  <DropEquipment.reportString>menjatuhkan TargetA.</DropEquipment.reportString>
+  <EjectFuel.reportString>mengeluarkan bahan bakar dari TargetA.</EjectFuel.reportString>
+  <EmptyThingContainer.reportString>mengosongkan TargetA.</EmptyThingContainer.reportString>
+  <EnterCryptosleepCasket.reportString>memasuki peti kriptosleep.</EnterCryptosleepCasket.reportString>
+  <EnterPortal.reportString>memasuki TargetA.</EnterPortal.reportString>
+  <EnterTransporter.reportString>memasuki TargetA.</EnterTransporter.reportString>
+  <Equip.reportString>mengenakan TargetA.</Equip.reportString>
+  <ExtinguishFiresNearby.reportString>memadamkan api di sekitar.</ExtinguishFiresNearby.reportString>
+  <ExtinguishSelf.reportString>memadamkan api pada diri sendiri.</ExtinguishSelf.reportString>
+  <FillFermentingBarrel.reportString>mengisi TargetA.</FillFermentingBarrel.reportString>
+  <Flee.reportString>melarikan diri.</Flee.reportString>
+  <FleeAndCower.reportString>melarikan diri.</FleeAndCower.reportString>
+  <Flick.reportString>menekan sakelar.</Flick.reportString>
+  <Follow.reportString>mengikuti TargetA.</Follow.reportString>
+  <FollowClose.reportString>mengikuti TargetA.</FollowClose.reportString>
+  <FollowRoper.reportString>mengikuti TargetA.</FollowRoper.reportString>
+  <ForceTargetWear.reportString>menyuruh TargetA mengenakan TargetB.</ForceTargetWear.reportString>
+  <GiveToPackAnimal.reportString>mengambil TargetA.</GiveToPackAnimal.reportString>
+  <Goto.reportString>bergerak.</Goto.reportString>
+  <GotoMindControlled.reportString>bergerak.</GotoMindControlled.reportString>
+  <GotoSafeTemperature.reportString>mencari suhu yang aman.</GotoSafeTemperature.reportString>
+  <GotoWander.reportString>berjalan-jalan.</GotoWander.reportString>
+  <HaulCorpseToPublicPlace.reportString>mengangkut TargetA.</HaulCorpseToPublicPlace.reportString>
+  <HaulToPortal.reportString>mengangkut TargetA.</HaulToPortal.reportString>
+  <HaulToTransporter.reportString>mengangkut TargetA.</HaulToTransporter.reportString>
+  <Ignite.reportString>membakar TargetA.</Ignite.reportString>
+  <InducePrisonerToEscape.reportString>mendorong TargetA untuk melarikan diri.</InducePrisonerToEscape.reportString>
+  <Ingest.reportString>mengonsumsi TargetA.</Ingest.reportString>
+  <InstallImplant.reportString>memasang TargetB pada TargetA.</InstallImplant.reportString>
+  <Insult.reportString>menghina TargetA.</Insult.reportString>
+  <InteractThing.reportString>mengaktifkan TargetA.</InteractThing.reportString>
+  <LayDown.reportString>berbaring.</LayDown.reportString>
+  <LayDownAwake.reportString>berbaring.</LayDownAwake.reportString>
+  <LayDownResting.reportString>berbaring.</LayDownResting.reportString>
+  <Lovin.reportString>bercinta.</Lovin.reportString>
+  <ManTurret.reportString>mengoperasikan turret.</ManTurret.reportString>
+  <OfferHelp.reportString>menolong TargetA.</OfferHelp.reportString>
+  <Open.reportString>membuka TargetA.</Open.reportString>
+  <PickupToHold.reportString>mengambil TargetA.</PickupToHold.reportString>
+  <Reading.reportString>membaca TargetA</Reading.reportString>
+  <RearmTurret.reportString>mengisi ulang TargetA.</RearmTurret.reportString>
+  <RearmTurretAtomic.reportString>mengisi ulang TargetA.</RearmTurretAtomic.reportString>
+  <Refuel.reportString>mengisi bahan bakar TargetA.</Refuel.reportString>
+  <RefuelAtomic.reportString>mengisi bahan bakar TargetA.</RefuelAtomic.reportString>
+  <Reload.reportString>memuat ulang TargetA.</Reload.reportString>
+  <RemoveApparel.reportString>melepas TargetA.</RemoveApparel.reportString>
+  <Resurrect.reportString>membangkitkan TargetA.</Resurrect.reportString>
+  <SocialFight.reportString>berkelahi dengan TargetA.</SocialFight.reportString>
+  <StandAndStare.reportString>menatap.</StandAndStare.reportString>
+  <Strip.reportString>menjarah TargetA.</Strip.reportString>
+  <TakeBeerOutOfFermentingBarrel.reportString>mengambil bir dari TargetA.</TakeBeerOutOfFermentingBarrel.reportString>
+  <TakeCountToInventory.reportString>memasukkan TargetA ke inventaris.</TakeCountToInventory.reportString>
+  <TakeFromOtherInventory.reportString>mengambil TargetA dari TargetB.</TakeFromOtherInventory.reportString>
+  <TakeInventory.reportString>memasukkan TargetA ke inventaris.</TakeInventory.reportString>
+  <TradeWithPawn.reportString>berdagang dengan TargetA.</TradeWithPawn.reportString>
+  <UnloadInventory.reportString>membongkar muatan TargetA.</UnloadInventory.reportString>
+  <UnloadYourInventory.reportString>membongkar inventaris.</UnloadYourInventory.reportString>
+  <UseArtifact.reportString>mengaktifkan artefak.</UseArtifact.reportString>
+  <UseItem.reportString>menggunakan TargetA.</UseItem.reportString>
+  <UseNeurotrainer.reportString>menggunakan neurotrainer.</UseNeurotrainer.reportString>
+  <Vomit.reportString>muntah.</Vomit.reportString>
+  <Wait.reportString>berdiri.</Wait.reportString>
+  <Wait_Asleep.reportString>tidur.</Wait_Asleep.reportString>
+  <Wait_AsleepDormancy.reportString>tidur.</Wait_AsleepDormancy.reportString>
+  <Wait_Combat.reportString>mengawasi target.</Wait_Combat.reportString>
+  <Wait_Downed.reportString>terjatuh.</Wait_Downed.reportString>
+  <Wait_MaintainPosture.reportString>berdiri.</Wait_MaintainPosture.reportString>
+  <Wait_SafeTemperature.reportString>menunggu di suhu yang aman.</Wait_SafeTemperature.reportString>
+  <Wait_Wander.reportString>berjalan-jalan.</Wait_Wander.reportString>
+  <Wear.reportString>mengenakan TargetA.</Wear.reportString>
+  <AnalyzeItem.reportString>menganalisis TargetA.</AnalyzeItem.reportString>
+  <Arrest.reportString>menangkap TargetA.</Arrest.reportString>
+  <BuildRoof.reportString>membangun atap.</BuildRoof.reportString>
+  <Capture.reportString>menangkap TargetA.</Capture.reportString>
+  <CarryDownedPawnDrafted.reportString>membawa TargetA.</CarryDownedPawnDrafted.reportString>
+  <CarryDownedPawnToExit.reportString>membawa TargetA.</CarryDownedPawnToExit.reportString>
+  <CarryDownedPawnToPortal.reportString>membawa TargetA.</CarryDownedPawnToPortal.reportString>
+  <CarryToCryptosleepCasket.reportString>membawa TargetA ke peti kriptosleep.</CarryToCryptosleepCasket.reportString>
+  <CarryToCryptosleepCasketDrafted.reportString>membawa TargetA ke peti kriptosleep.</CarryToCryptosleepCasketDrafted.reportString>
+  <CarryToPrisonerBedDrafted.reportString>menangkap TargetA.</CarryToPrisonerBedDrafted.reportString>
+  <Clean.reportString>membersihkan TargetA.</Clean.reportString>
+  <CutPlant.reportString>memotong TargetA.</CutPlant.reportString>
+  <CutPlantDesignated.reportString>memotong TargetA.</CutPlantDesignated.reportString>
+  <Deconstruct.reportString>membongkar TargetA.</Deconstruct.reportString>
+  <DeconstructForBlueprint.reportString>membongkar TargetA.</DeconstructForBlueprint.reportString>
+  <DeliverFood.reportString>memberi makan TargetA kepada TargetB.</DeliverFood.reportString>
+  <DoBill.reportString>mengerjakan pesanan di TargetA.</DoBill.reportString>
+  <EscortPrisonerToBed.reportString>mengawal tahanan TargetA.</EscortPrisonerToBed.reportString>
+  <ExtractSkull.reportString>mengambil tengkorak dari TargetA.</ExtractSkull.reportString>
+  <ExtractTree.reportString>mengekstrak TargetA.</ExtractTree.reportString>
+  <FeedPatient.reportString>memberi makan TargetA kepada TargetB.</FeedPatient.reportString>
+  <FillIn.reportString>menguruk TargetA.</FillIn.reportString>
+  <FinishFrame.reportString>membangun TargetA.</FinishFrame.reportString>
+  <FixBrokenDownBuilding.reportString>mengganti komponen rusak di TargetA.</FixBrokenDownBuilding.reportString>
+  <GuiltyColonistExecution.reportString>mengeksekusi TargetA.</GuiltyColonistExecution.reportString>
+  <Hack.reportString>meretas TargetA.</Hack.reportString>
+  <Harvest.reportString>memanen TargetA.</Harvest.reportString>
+  <HarvestDesignated.reportString>memanen TargetA.</HarvestDesignated.reportString>
+  <HaulToContainer.reportString>mengangkut TargetA.</HaulToContainer.reportString>
+  <Hunt.reportString>memburu TargetA.</Hunt.reportString>
+  <Kidnap.reportString>menculik TargetA.</Kidnap.reportString>
+  <Milk.reportString>memerah TargetA.</Milk.reportString>
+  <Mine.reportString>menggali di TargetA.</Mine.reportString>
+  <OperateDeepDrill.reportString>mengebor di TargetA.</OperateDeepDrill.reportString>
+  <OperateScanner.reportString>memindai di TargetA.</OperateScanner.reportString>
+  <PaintBuilding.reportString>mengecat TargetA.</PaintBuilding.reportString>
+  <PaintFloor.reportString>mengecat TargetA.</PaintFloor.reportString>
+  <PlaceNoCostFrame.reportString>membangun TargetA.</PlaceNoCostFrame.reportString>
+  <PlantSeed.reportString>menanam TargetA.</PlantSeed.reportString>
+  <PrisonerAttemptRecruit.reportString>mencoba merekrut TargetA.</PrisonerAttemptRecruit.reportString>
+  <PrisonerExecution.reportString>mengeksekusi TargetA.</PrisonerExecution.reportString>
+  <ReleaseAnimalToWild.reportString>melepaskan TargetA ke alam liar.</ReleaseAnimalToWild.reportString>
+  <ReleasePrisoner.reportString>membebaskan TargetA.</ReleasePrisoner.reportString>
+  <RemoveFloor.reportString>melepas lantai.</RemoveFloor.reportString>
+  <RemoveFoundation.reportString>melepas jembatan.</RemoveFoundation.reportString>
+  <RemovePaintBuilding.reportString>menghapus cat dari TargetA.</RemovePaintBuilding.reportString>
+  <RemovePaintFloor.reportString>menghapus cat dari TargetA.</RemovePaintFloor.reportString>
+  <RemoveRoof.reportString>melepas atap.</RemoveRoof.reportString>
+  <Repair.reportString>memperbaiki TargetA.</Repair.reportString>
+  <Replant.reportString>menanam ulang TargetA.</Replant.reportString>
+  <Rescue.reportString>menyelamatkan TargetA.</Rescue.reportString>
+  <Research.reportString>meneliti.</Research.reportString>
+  <RopeRoamerToHitchingPost.reportString>menuntun TargetA ke tempat tambat.</RopeRoamerToHitchingPost.reportString>
+  <RopeRoamerToUnenclosedPen.reportString>menuntun TargetA ke TargetC.</RopeRoamerToUnenclosedPen.reportString>
+  <RopeToPen.reportString>menuntun TargetA ke TargetC.</RopeToPen.reportString>
+  <Shear.reportString>mencukur TargetA.</Shear.reportString>
+  <Slaughter.reportString>menyembelih TargetA.</Slaughter.reportString>
+  <SmoothFloor.reportString>menghaluskan lantai.</SmoothFloor.reportString>
+  <SmoothWall.reportString>menghaluskan dinding.</SmoothWall.reportString>
+  <Sow.reportString>menabur TargetA.</Sow.reportString>
+  <Steal.reportString>mencuri TargetA.</Steal.reportString>
+  <StudyInteract.reportString>mempelajari TargetA.</StudyInteract.reportString>
+  <StudyItem.reportString>mempelajari TargetA.</StudyItem.reportString>
+  <TakeDownedPawnToBedDrafted.reportString>membawa TargetA ke tempat tidur.</TakeDownedPawnToBedDrafted.reportString>
+  <TakeToBedToOperate.reportString>membawa TargetA ke tempat tidur.</TakeToBedToOperate.reportString>
+  <TakeWoundedPrisonerToBed.reportString>membawa tahanan terluka TargetA.</TakeWoundedPrisonerToBed.reportString>
+  <Tame.reportString>menjinakkan TargetA.</Tame.reportString>
+  <TendPatient.reportString>merawat TargetA.</TendPatient.reportString>
+  <Train.reportString>melatih TargetA.</Train.reportString>
+  <Uninstall.reportString>melepas TargetA.</Uninstall.reportString>
+  <Unrope.reportString>melepaskan tali TargetA.</Unrope.reportString>
+  <UseCommsConsole.reportString>menggunakan konsol komunikasi.</UseCommsConsole.reportString>
+  <UseVerbOnThing.reportString>Melakukan sesuatu.</UseVerbOnThing.reportString>
+  <UseVerbOnThingStatic.reportString>Melakukan sesuatu.</UseVerbOnThingStatic.reportString>
+  <UseVerbOnThingStaticReserve.reportString>Melakukan sesuatu.</UseVerbOnThingStaticReserve.reportString>
+  <CastJump.reportString>Melakukan sesuatu.</CastJump.reportString>
+  <CastAbilityOnThing.reportString>Melakukan sesuatu.</CastAbilityOnThing.reportString>
+  <CastAbilityTouch.reportString>Melakukan sesuatu.</CastAbilityTouch.reportString>
+  <CastAbilityOnThingUninterruptible.reportString>Melakukan sesuatu.</CastAbilityOnThingUninterruptible.reportString>
+  <CastAbilityOnThingMelee.reportString>Melakukan sesuatu.</CastAbilityOnThingMelee.reportString>
+  <CastAbilityOnWorldTile.reportString>Melakukan sesuatu.</CastAbilityOnWorldTile.reportString>
+  <Carried.reportString>Melakukan sesuatu.</Carried.reportString>
+</LanguageData>

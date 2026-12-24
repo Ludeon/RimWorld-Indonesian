@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: blinding -->
+  <BlindingCeremony.label>pembuatan buta</BlindingCeremony.label>
+  <!-- EN: A cutter will ritualistically blind a target. The audience will watch as the cutter gives a speech, cuts out both of the target's eyes, and says some closing words. The target will be left bleeding and need immediate medical care. -->
+  <BlindingCeremony.description>Seorang pemotong secara ritual membutakan target. Penonton akan menyaksikan saat pemotong memberi pidato, mencungkil kedua mata target, dan mengucapkan kata penutup. Target akan ditinggalkan berdarah dan membutuhkan perawatan medis segera.</BlindingCeremony.description>
+  <!-- EN: dance party -->
+  <Classic_DanceParty.label>pesta dansa</Classic_DanceParty.label>
+  <!-- EN: A celebratory gathering for your colonists to have fun. A leader will give an encouraging speech, then everyone will socialize for a while. -->
+  <Classic_DanceParty.description>Perkumpulan perayaan agar kolonistamu bersenang-senang. Pemimpin akan memberi pidato penyemangat, lalu semua orang bersosialisasi sebentar.</Classic_DanceParty.description>
+  <!-- EN: drum party -->
+  <Classic_DrumParty.label>pesta drum</Classic_DrumParty.label>
+  <!-- EN: A celebratory gathering for your colonists to have fun. A leader will give an encouraging speech, then everyone will socialize for a while. -->
+  <Classic_DrumParty.description>Perkumpulan perayaan agar kolonistamu bersenang-senang. Pemimpin akan memberi pidato penyemangat, lalu semua orang bersosialisasi sebentar.</Classic_DrumParty.description>
+  <!-- EN: conversion ritual -->
+  <Conversion.label>ritual konversi</Conversion.label>
+  <!-- EN: Try to persuade someone into joining your ideoligion. -->
+  <Conversion.description>Cobalah membujuk seseorang bergabung ke ideologimu.</Conversion.description>
+  <!-- EN: christmas tree party -->
+  <DateRitualConsumable.label>pesta pohon natal</DateRitualConsumable.label>
+  <!-- EN: A celebratory gathering for your colonists to have fun. A leader will give an encouraging speech, then everyone will socialize for a while. -->
+  <DateRitualConsumable.description>Perkumpulan perayaan agar kolonistamu bersenang-senang. Pemimpin akan memberi pidato penyemangat, lalu semua orang bersosialisasi sebentar.</DateRitualConsumable.description>
+  <!-- EN: public execution -->
+  <Execution.label>eksekusi publik</Execution.label>
+  <!-- EN: An executioner will publicly execute a prisoner. The executioner will give a short speech, execute the prisoner by cutting, and say some closing words. Spectating slaves will become afraid and intimidated, and colonists will feel exhilarated or disgusted depending on their beliefs. -->
+  <Execution.description>Algojo akan mengeksekusi tahanan secara publik. Algojo akan memberi pidato singkat, mengeksekusi tahanan dengan pemotongan, dan mengucapkan kata penutup. Budak penonton akan menjadi takut dan terintimidasi, dan kolonis akan merasa gembira atau jijik tergantung keyakinan mereka.</Execution.description>
+  <!-- EN: Public execution -->
+  <Execution.tipLabelOverride>Eksekusi publik</Execution.tipLabelOverride>
+  <!-- EN: social festival -->
+  <Festival.label>festival sosial</Festival.label>
+  <!-- EN: A celebratory gathering for your colonists to have fun. A leader will give an encouraging speech, then everyone will socialize for a while. -->
+  <Festival.description>Perkumpulan perayaan agar kolonistamu bersenang-senang. Pemimpin akan memberi pidato penyemangat, lalu semua orang bersosialisasi sebentar.</Festival.description>
+  <!-- EN: funeral -->
+  <Funeral.label>pemakaman</Funeral.label>
+  <!-- EN: A gathering that occurs around a believer's grave after they die and are buried. If the body is destroyed, an empty grave can be used. Slaves don't get funerals. -->
+  <Funeral.description>Perkumpulan yang terjadi di sekitar grave penganut setelah mereka mati dan dikuburkan. Bila tubuh hancur, grave kosong dapat digunakan. Budak tidak mendapat pemakaman.</Funeral.description>
+  <!-- EN: {PAWN_nameDef} should be buried and given a funeral so {PAWN_possessive} friends and family can say farewell. -->
+  <Funeral.extraTextPawnDeathLetter>{PAWN_nameDef} seharusnya dikuburkan dan diberi pemakaman agar teman dan keluarga {PAWN_possessive} dapat mengucapkan perpisahan.</Funeral.extraTextPawnDeathLetter>
+  <!-- EN: funeral (no corpse) -->
+  <FuneralNoCorpse.label>pemakaman (tanpa mayat)</FuneralNoCorpse.label>
+  <!-- EN: A gathering that occurs around a believer's grave after they die and are buried. If the body is destroyed, an empty grave can be used. Slaves don't get funerals. -->
+  <FuneralNoCorpse.description>Perkumpulan yang terjadi di sekitar grave penganut setelah mereka mati dan dikuburkan. Bila tubuh hancur, grave kosong dapat digunakan. Budak tidak mendapat pemakaman.</FuneralNoCorpse.description>
+  <!-- EN: gladiator duel -->
+  <GladiatorDuel.label>duel gladiator</GladiatorDuel.label>
+  <!-- EN: A duel between prisoners or slaves. The organizer will give a speech to excite the crowd, then the duelists will fight until one of them falls or time runs out. If weapons are in the arena, the duelists will pick up and use them. -->
+  <GladiatorDuel.description>Duel antara tahanan atau budak. Penyelenggara akan memberi pidato untuk menggairahkan penonton, lalu para petarung akan bertarung sampai salah satu jatuh atau waktu habis. Bila senjata ada di arena, para petarung akan mengambil dan menggunakannya.</GladiatorDuel.description>
+  <!-- EN: Prisoner/slave gladiator duel -->
+  <GladiatorDuel.tipLabelOverride>Duel gladiator tahanan/budak</GladiatorDuel.tipLabelOverride>
+  <!-- EN: leader speech -->
+  <LeaderSpeech.label>pidato pemimpin</LeaderSpeech.label>
+  <!-- EN: A rousing speech intended to improve morale. Colonists will gather, and the leader will speak for a few hours. If all goes well, listeners will feel inspired, and gain respect for the leader. If it goes poorly, the speech will do social damage. -->
+  <LeaderSpeech.description>Pidato menggebu yang dimaksudkan meningkatkan moral. Kolonis akan berkumpul, dan pemimpin akan berbicara beberapa jam. Bila berjalan baik, pendengar akan merasa terinspirasi, dan memperoleh rasa hormat kepada pemimpin. Bila berjalan buruk, pidato akan menimbulkan kerusakan sosial.</LeaderSpeech.description>
+  <!-- EN: role change -->
+  <RoleChange.label>ganti peran</RoleChange.label>
+  <!-- EN: A ceremony for changing social roles. The person changing roles will give a speech while others gather around. The required number of spectators must attend. -->
+  <RoleChange.description>Upacara untuk mengganti peran sosial. Orang yang mengganti peran akan memberi pidato selagi orang lain berkumpul di sekitar. Jumlah penonton yang diperlukan harus hadir.</RoleChange.description>
+  <!-- EN: scarification -->
+  <ScarificationCeremony.label>skarifikasi</ScarificationCeremony.label>
+  <!-- EN: A ritualistic scarring where a cutter carves ideoligious symbols into a target. The audience will watch as the cutter gives a speech, performs the cutting, then says some finishing words. -->
+  <ScarificationCeremony.description>Skarifikasi ritualistik, saat seorang pemotong mengukir simbol ideologis ke target. Penonton akan menyaksikan saat pemotong memberi pidato, melakukan pemotongan, lalu mengucapkan kata penutup.</ScarificationCeremony.description>
+  <!-- EN: tree connection ritual -->
+  <TreeConnection.label>ritual koneksi pohon</TreeConnection.label>
+  <!-- EN: A connector will connect with a Gauranlen tree. The connector will touch the Gauranlen tree and speak to it, forming a permanent link. Others gather in a circle to watch and add force to the ritual. -->
+  <TreeConnection.description>Konektor akan terhubung dengan pohon Gauranlen. Konektor akan menyentuh pohon Gauranlen dan berbicara kepadanya, membentuk tautan permanen. Orang lain berkumpul melingkar untuk menyaksikan dan menambah kekuatan ritual.</TreeConnection.description>
+  <!-- EN: trial -->
+  <Trial.label>sidang</Trial.label>
+  <!-- EN: A trial over some heinous accusation. The initiator will accuse someone of terrible wrongdoing and gather people for a trial. Spectators will listen as the accuser and accused argue back and forth, then decide if the accusation is true. If the accused is convicted, you can freely banish, arrest or execute them and nobody will mind. The chance of a conviction depends on the social abilities of the accused and accuser, and the number of spectators. -->
+  <Trial.description>Sidang atas tuduhan keji. Inisiator akan menuduh seseorang melakukan kesalahan mengerikan dan mengumpulkan orang-orang untuk sidang. Penonton akan mendengarkan saat penuduh dan tertuduh berargumen bolak-balik, lalu memutuskan apakah tuduhan benar. Bila tertuduh terbukti bersalah, kamu dapat bebas mengasingkan, menangkap, atau mengeksekusi mereka dan tidak ada yang keberatan. Peluang vonis bersalah tergantung kemampuan sosial tertuduh dan penuduh, dan jumlah penonton.</Trial.description>
+  <!-- EN: trial -->
+  <TrialMentalState.label>sidang</TrialMentalState.label>
+  <!-- EN: A trial over some heinous accusation. The initiator will accuse someone of terrible wrongdoing and gather people for a trial. Spectators will listen as the accuser and accused argue back and forth, then decide if the accusation is true. If the accused is convicted, you can freely banish, arrest or execute them and nobody will mind. The chance of a conviction depends on the social abilities of the accused and accuser, and the number of spectators. -->
+  <TrialMentalState.description>Sidang atas tuduhan keji. Inisiator akan menuduh seseorang melakukan kesalahan mengerikan dan mengumpulkan orang-orang untuk sidang. Penonton akan mendengarkan saat penuduh dan tertuduh berargumen bolak-balik, lalu memutuskan apakah tuduhan benar. Bila tertuduh terbukti bersalah, kamu dapat bebas mengasingkan, menangkap, atau mengeksekusi mereka dan tidak ada yang keberatan. Peluang vonis bersalah tergantung kemampuan sosial tertuduh dan penuduh, dan jumlah penonton.</TrialMentalState.description>
+  <!-- EN: trial -->
+  <TrialPrisoner.label>sidang</TrialPrisoner.label>
+  <!-- EN: A trial over some heinous accusation. The initiator will accuse someone of terrible wrongdoing and gather people for a trial. Spectators will listen as the accuser and accused argue back and forth, then decide if the accusation is true. If the accused is convicted, you can freely banish, arrest or execute them and nobody will mind. The chance of a conviction depends on the social abilities of the accused and accuser, and the number of spectators. -->
+  <TrialPrisoner.description>Sidang atas tuduhan keji. Inisiator akan menuduh seseorang melakukan kesalahan mengerikan dan mengumpulkan orang-orang untuk sidang. Penonton akan mendengarkan saat penuduh dan tertuduh berargumen bolak-balik, lalu memutuskan apakah tuduhan benar. Bila tertuduh terbukti bersalah, kamu dapat bebas mengasingkan, menangkap, atau mengeksekusi mereka dan tidak ada yang keberatan. Peluang vonis bersalah tergantung kemampuan sosial tertuduh dan penuduh, dan jumlah penonton.</TrialPrisoner.description>
+</LanguageData>

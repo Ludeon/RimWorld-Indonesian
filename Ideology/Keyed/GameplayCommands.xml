@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: For slaves -->
+  <CommandBedSetForSlavesLabel>Untuk budak</CommandBedSetForSlavesLabel>
+  <!-- EN: For colonists -->
+  <CommandBedSetForColonistsLabel>Untuk kolonis</CommandBedSetForColonistsLabel>
+  <!-- EN: Whether beds in this room should be used by colonists, prisoners or slaves. -->
+  <CommandBedSetForOwnerTypeDesc>Apakah tempat tidur di ruangan ini harus digunakan kolonis, tahanan, atau budak.</CommandBedSetForOwnerTypeDesc>
+  <!-- EN: No auto-use -->
+  <CommandNeuralSuperchargerNoAutoUse>Tanpa penggunaan otomatis</CommandNeuralSuperchargerNoAutoUse>
+  <!-- EN: None of your people will use this neural supercharger automatically. -->
+  <CommandNeuralSuperchargerNoAutoUseDescription>Tidak ada orangmu yang akan menggunakan supercharger neural ini secara otomatis.</CommandNeuralSuperchargerNoAutoUseDescription>
+  <!-- EN: Auto-use with desire -->
+  <CommandNeuralSuperchargerAutoUseWithDesire>Penggunaan otomatis bila diinginkan</CommandNeuralSuperchargerAutoUseWithDesire>
+  <!-- EN: Your people may use this neural supercharger automatically, if they want to because of their beliefs. -->
+  <CommandNeuralSuperchargerAutoUseWithDesireDescription>Orangmu dapat menggunakan supercharger neural ini secara otomatis, bila mereka menginginkannya karena keyakinan mereka.</CommandNeuralSuperchargerAutoUseWithDesireDescription>
+  <!-- EN: Auto-use for everyone -->
+  <CommandNeuralSuperchargerAutoForEveryone>Penggunaan otomatis untuk semua orang</CommandNeuralSuperchargerAutoForEveryone>
+  <!-- EN: All of your people will use this neural supercharger if they get the chance. -->
+  <CommandNeuralSuperchargerAutoForEveryoneDescription>Semua orangmu akan menggunakan supercharger neural ini bila ada kesempatan.</CommandNeuralSuperchargerAutoForEveryoneDescription>
+  <!-- EN: Allow guests -->
+  <CommandNeuralSuperchargerAllowGuests>Izinkan tamu</CommandNeuralSuperchargerAllowGuests>
+  <!-- EN: Allow this neural supercharger to be used by temporary faction members. -->
+  <CommandNeuralSuperchargerAllowGuestsDescription>Izinkan supercharger neural ini digunakan anggota faksi sementara.</CommandNeuralSuperchargerAllowGuestsDescription>
+  <!-- EN: Select connected tree -->
+  <CommandSelectConnectedTree>Pilih pohon terhubung</CommandSelectConnectedTree>
+  <!-- EN: Create healing pod -->
+  <CommandHealInHealingPod>Buat pod penyembuh</CommandHealInHealingPod>
+  <!-- EN: If this creature is injured, it will return to its connected Gauranlen tree and enter a woody healing pod. After {DAYS} days, the dryad will emerge with its wounds healed. -->
+  <CommandHealInHealingPodDesc>Bila makhluk ini terluka, ia akan kembali ke pohon Gauranlen terhubungnya dan memasuki pod penyembuh kayu. Setelah {DAYS} hari, dryad akan muncul dengan lukanya sembuh.</CommandHealInHealingPodDesc>
+</LanguageData>

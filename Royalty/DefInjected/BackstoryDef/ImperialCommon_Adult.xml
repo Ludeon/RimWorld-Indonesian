@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: [PAWN_nameDef] worked on factory assembly lines, putting together products with the help of robots. -->
+  <Assembler69.description>[PAWN_nameDef] bekerja di jalur perakitan pabrik, menyusun produk dengan bantuan robot.</Assembler69.description>
+  <!-- EN: assembler -->
+  <Assembler69.title>perakit</Assembler69.title>
+  <!-- EN: assembler -->
+  <Assembler69.titleShort>perakit</Assembler69.titleShort>
+  <!-- EN: [PAWN_nameDef] was a dancer in a traditional ballet troupe. [PAWN_pronoun] mastered the ancient motions and entertained thousands. -->
+  <BalletDancer81.description>[PAWN_nameDef] adalah seorang penari dalam rombongan balet tradisional. [PAWN_pronoun] menguasai gerakan kuno dan menghibur ribuan orang.</BalletDancer81.description>
+  <!-- EN: ballet dancer -->
+  <BalletDancer81.title>penari balet</BalletDancer81.title>
+  <!-- EN: dancer -->
+  <BalletDancer81.titleShort>penari</BalletDancer81.titleShort>
+  <!-- EN: ballerina -->
+  <BalletDancer81.titleShortFemale>penari balet</BalletDancer81.titleShortFemale>
+  <!-- EN: [PAWN_nameDef] worked on construction sites, building everyday structures according to [PAWN_possessive] boss' instructions. -->
+  <Builder96.description>[PAWN_nameDef] bekerja di lokasi konstruksi, membangun struktur sehari-hari sesuai dengan instruksi bos [PAWN_possessive].</Builder96.description>
+  <!-- EN: builder -->
+  <Builder96.title>pembangun</Builder96.title>
+  <!-- EN: builder -->
+  <Builder96.titleShort>pembangun</Builder96.titleShort>
+  <!-- EN: [PAWN_nameDef] was a psychic in the imperial church's psychic school.\n\n[PAWN_nameDef] trained [PAWN_possessive] mind to sense the collective emotions and impressions of the people. It was a way to touch the spirit of the empire. It was also a way to root out heretical trends in thought. -->
+  <ChurchPsychic98.description>[PAWN_nameDef] adalah seorang paranormal di sekolah psikis gereja kekaisaran. \n\n[PAWN_nameDef] melatih pikiran [PAWN_possessive] untuk merasakan emosi dan kesan kolektif orang-orang. Itu adalah cara untuk menyentuh semangat kekaisaran. Ini juga merupakan cara untuk menghilangkan kecenderungan pemikiran yang sesat.</ChurchPsychic98.description>
+  <!-- EN: church psychic -->
+  <ChurchPsychic98.title>paranormal gereja</ChurchPsychic98.title>
+  <!-- EN: psychic -->
+  <ChurchPsychic98.titleShort>cenayang</ChurchPsychic98.titleShort>
+  <!-- EN: [PAWN_nameDef] worked in a very large office complex along with thousands of other suited drones.\n\nThe work itself consisted of endless organizational drudgery and pointless meetings, punctuated by the occasional performance review. -->
+  <CorporateDrone10.description>[PAWN_nameDef] bekerja di kompleks perkantoran yang sangat besar bersama dengan ribuan drone lain yang sesuai. \n\nPekerjaan itu sendiri terdiri dari pekerjaan organisasi yang membosankan tanpa akhir dan pertemuan yang tidak ada gunanya, diselingi dengan tinjauan kinerja sesekali.</CorporateDrone10.description>
+  <!-- EN: corporate drone -->
+  <CorporateDrone10.title>drone perusahaan</CorporateDrone10.title>
+  <!-- EN: drone -->
+  <CorporateDrone10.titleShort>dengung</CorporateDrone10.titleShort>
+  <!-- EN: [PAWN_nameDef] was a fixer for an energy corporation. [PAWN_pronoun] work required knowing when to push, when to pull, when to back down and when to strike. The job fit [PAWN_possessive] natural lack of empathy.\n\nWhile violence was unusual, [PAWN_nameDef] stayed prepared for anything. -->
+  <CorporateFixer36.description>[PAWN_nameDef] adalah pemecah masalah bagi perusahaan energi. Pekerjaan [PAWN_pronoun] memerlukan mengetahui kapan harus mendorong, kapan harus menarik, kapan harus mundur dan kapan harus menyerang. Pekerjaan itu sesuai dengan kurangnya empati yang wajar bagi [PAWN_possessive]. \n\nMeskipun kekerasan merupakan hal yang tidak biasa, [PAWN_nameDef] tetap siap menghadapi apa pun.</CorporateFixer36.description>
+  <!-- EN: corporate fixer -->
+  <CorporateFixer36.title>pemecah masalah perusahaan</CorporateFixer36.title>
+  <!-- EN: fixer -->
+  <CorporateFixer36.titleShort>tukang suap</CorporateFixer36.titleShort>
+  <!-- EN: [PAWN_nameDef] was the head servant in a royal house.\n\n[PAWN_pronoun] managed the other servants to ensure the lord's will was done, even before the lord knew what it was. -->
+  <HeadButler50.description>[PAWN_nameDef] adalah kepala pelayan di rumah kerajaan. \n\n[PAWN_pronoun] mengelola pelayan lainnya untuk memastikan kehendak tuan terlaksana, bahkan sebelum tuan mengetahui apa itu.</HeadButler50.description>
+  <!-- EN: head butler -->
+  <HeadButler50.title>kepala pelayan</HeadButler50.title>
+  <!-- EN: butler -->
+  <HeadButler50.titleShort>kepala pelayan</HeadButler50.titleShort>
+  <!-- EN: [PAWN_nameDef] was a low-level servant in a royal house.\n\n[PAWN_pronoun] cleaned rooms and moved items as directed by the senior staff, while attempting to remain invisible to the lords and ladies of the house. -->
+  <HouseServant86.description>[PAWN_nameDef] adalah pelayan tingkat rendah di rumah kerajaan. \n\n[PAWN_pronoun] membersihkan kamar dan memindahkan barang seperti yang diarahkan oleh staf senior, sambil berusaha untuk tetap tidak terlihat oleh tuan dan nyonya rumah.</HouseServant86.description>
+  <!-- EN: house servant -->
+  <HouseServant86.title>pelayan rumah</HouseServant86.title>
+  <!-- EN: servant -->
+  <HouseServant86.titleShort>pelayan</HouseServant86.titleShort>
+  <!-- EN: [PAWN_nameDef] was an inquisitor in the imperial church's anti-heresy school.\n\n[PAWN_nameDef] hunted unorthodox thoughts wherever they could be found - art, music, code, even private conversations. Upon finding deviance, [PAWN_pronoun] exposed it to bring on the punishment of the collective. And [PAWN_pronoun] could always find the deviance if [PAWN_pronoun] looked hard enough. -->
+  <ImperialInquisitor53.description>[PAWN_nameDef] adalah seorang inkuisitor di sekolah anti-bid'ah gereja kekaisaran.\n\n[PAWN_nameDef] memburu pemikiran-pemikiran yang tidak ortodoks di mana pun mereka dapat ditemukan - seni, musik, kode, bahkan percakapan pribadi. Setelah menemukan penyimpangan, [PAWN_pronoun] membeberkannya untuk menjatuhkan hukuman kolektif. Dan [PAWN_pronoun] selalu dapat menemukan penyimpangan jika [PAWN_pronoun] terlihat cukup keras.</ImperialInquisitor53.description>
+  <!-- EN: imperial inquisitor -->
+  <ImperialInquisitor53.title>inkuisitor kekaisaran</ImperialInquisitor53.title>
+  <!-- EN: inquisitor -->
+  <ImperialInquisitor53.titleShort>jaksa pengadilan</ImperialInquisitor53.titleShort>
+  <!-- EN: inquisitress -->
+  <ImperialInquisitor53.titleShortFemale>penyelidik</ImperialInquisitor53.titleShortFemale>
+  <!-- EN: [PAWN_nameDef] was a priest in the imperial church.\n\n[PAWN_pronoun] spent half [PAWN_possessive] time studying books to understand the relationship between God's aspects and the facets of [PAWN_possessive] society. The other half was spent preaching the evils of sloth and drink. -->
+  <ImperialPriest24.description>[PAWN_nameDef] adalah seorang pendeta di gereja kekaisaran.\n\n[PAWN_pronoun] menghabiskan separuh waktu [PAWN_possessive] mempelajari buku untuk memahami hubungan antara aspek Tuhan dan aspek masyarakat [PAWN_possessive]. Separuh sisanya dihabiskan untuk memberitakan kejahatan kemalasan dan minuman keras.</ImperialPriest24.description>
+  <!-- EN: imperial priest -->
+  <ImperialPriest24.title>pendeta kekaisaran</ImperialPriest24.title>
+  <!-- EN: priest -->
+  <ImperialPriest24.titleShort>pendeta</ImperialPriest24.titleShort>
+  <!-- EN: priestess -->
+  <ImperialPriest24.titleShortFemale>pendeta wanita</ImperialPriest24.titleShortFemale>
+  <!-- EN: [PAWN_nameDef] carried mail on [PAWN_possessive] assigned routes. Sometimes [PAWN_pronoun] was even sent to deliver special packages to stylish corporate offices or mansions.\n\n[PAWN_nameDef] got pretty good at avoiding and fighting off angry dogs. -->
+  <Mailman2.description>[PAWN_nameDef] membawa surat pada rute yang ditentukan [PAWN_possessive]. Kadang-kadang [PAWN_pronoun] bahkan dikirim untuk mengirimkan paket khusus ke kantor perusahaan atau rumah mewah yang bergaya. \n\n[PAWN_nameDef] cukup pandai menghindari dan melawan anjing yang sedang marah.</Mailman2.description>
+  <!-- EN: mailman -->
+  <Mailman2.title>pengantar pos</Mailman2.title>
+  <!-- EN: mail carrier -->
+  <Mailman2.titleFemale>pengantar pos</Mailman2.titleFemale>
+  <!-- EN: mailman -->
+  <Mailman2.titleShort>pengantar pos</Mailman2.titleShort>
+  <!-- EN: mailwoman -->
+  <Mailman2.titleShortFemale>wanita tukang pos</Mailman2.titleShortFemale>
+  <!-- EN: [PAWN_nameDef] managed the royal menagerie of a powerful family at their estate.\n\n[PAWN_nameDef]'s job saw [PAWN_pronoun] feeding elephants, tranquilizing lions, and training birds to display their plumage to titled visitors. -->
+  <MenagerieKeeper1.description>[PAWN_nameDef] mengelola kebun binatang kerajaan milik keluarga berkuasa di perkebunan mereka.\n\nTugas [PAWN_nameDef] adalah membuat [PAWN_pronoun] memberi makan gajah, menenangkan singa, dan melatih burung untuk memperlihatkan bulunya kepada pengunjung bergelar.</MenagerieKeeper1.description>
+  <!-- EN: menagerie keeper -->
+  <MenagerieKeeper1.title>penjaga kebun binatang</MenagerieKeeper1.title>
+  <!-- EN: zookeeper -->
+  <MenagerieKeeper1.titleShort>penjaga kebun binatang</MenagerieKeeper1.titleShort>
+  <!-- EN: [PAWN_nameDef] crafted watches, medals, machined jewelry and other complex curios for royal patrons. -->
+  <OrnamentMaker56.description>[PAWN_nameDef] membuat jam tangan, medali, perhiasan mesin, dan barang antik rumit lainnya untuk pelanggan kerajaan.</OrnamentMaker56.description>
+  <!-- EN: ornament maker -->
+  <OrnamentMaker56.title>pembuat ornamen</OrnamentMaker56.title>
+  <!-- EN: ornamenter -->
+  <OrnamentMaker56.titleShort>penghias</OrnamentMaker56.titleShort>
+  <!-- EN: [PAWN_nameDef] was a mining engineer for a major planetary mining corporation. [PAWN_pronoun] work kept [PAWN_objective] underground for weeks at a time, and [PAWN_pronoun] grew to appreciate the darkness. -->
+  <PlanetaryMiner64.description>[PAWN_nameDef] adalah seorang insinyur pertambangan untuk sebuah perusahaan pertambangan planet besar. Pekerjaan [PAWN_pronoun] membuat [PAWN_objective] tetap berada di bawah tanah selama berminggu-minggu, dan [PAWN_pronoun] semakin menghargai kegelapan.</PlanetaryMiner64.description>
+  <!-- EN: planetary miner -->
+  <PlanetaryMiner64.title>penambang planet</PlanetaryMiner64.title>
+  <!-- EN: miner -->
+  <PlanetaryMiner64.titleShort>buruh tambang</PlanetaryMiner64.titleShort>
+  <!-- EN: [PAWN_nameDef] made meals for [PAWN_possessive] aristocratic patrons.\n\nOnly the finest food was acceptable, so [PAWN_nameDef] tended a small garden on the mansion grounds to get the freshest herbs and vegetables. [PAWN_pronoun] fell in love with the food [PAWN_objective]self. -->
+  <RoyalCook18.description>[PAWN_nameDef] membuat makanan untuk pelanggan bangsawan [PAWN_possessive]. \n\nHanya makanan terbaik yang dapat diterima, jadi [PAWN_nameDef] merawat taman kecil di halaman rumah untuk mendapatkan tanaman dan sayuran segar. [PAWN_pronoun] jatuh cinta dengan makanan [PAWN_objective]dirinya.</RoyalCook18.description>
+  <!-- EN: royal cook -->
+  <RoyalCook18.title>juru masak kerajaan</RoyalCook18.title>
+  <!-- EN: cook -->
+  <RoyalCook18.titleShort>memasak</RoyalCook18.titleShort>
+  <!-- EN: [PAWN_nameDef] was a massage artist for an extended royal house. [PAWN_pronoun] serviced many members of the royal family, and their guests.\n\n[PAWN_nameDef] occasionally offered something extra, if the lord or lady was in the mood. Advancing in this line of work meant having refined social skills. -->
+  <RoyalMasseuse43.description>[PAWN_nameDef] adalah seniman pijat untuk keluarga kerajaan yang luas. [PAWN_pronoun] melayani banyak anggota keluarga kerajaan, dan tamu-tamu mereka. \n\n[PAWN_nameDef] sesekali menawarkan sesuatu yang ekstra, jika tuan atau nyonya sedang berminat. Maju dalam bidang pekerjaan ini berarti memiliki keahlian sosial yang baik.</RoyalMasseuse43.description>
+  <!-- EN: royal masseuse -->
+  <RoyalMasseuse43.title>tukang pijat kerajaan</RoyalMasseuse43.title>
+  <!-- EN: masseuse -->
+  <RoyalMasseuse43.titleShort>tukang pijat</RoyalMasseuse43.titleShort>
+</LanguageData>

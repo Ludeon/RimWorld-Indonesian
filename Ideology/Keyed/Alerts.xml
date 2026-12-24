@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Need slave beds -->
+  <NeedSlaveBeds>Butuh tempat tidur budak</NeedSlaveBeds>
+  <!-- EN: You have more slaves than you have slave beds. Someone will lack a place to sleep.\n\nEither make more beds, or change a colonist or prisoner bed to a slave bed.\n\nIf you have no resources, sleeping spots are free and can be placed instantly. -->
+  <NeedSlaveBedsDesc>Kamu punya lebih banyak budak daripada tempat tidur budak yang tersedia. Seseorang akan kekurangan tempat tidur.\n\nBuat tempat tidur tambahan, atau ubah tempat tidur kolonis atau tahanan menjadi tempat tidur budak.\n\nTanpa sumber daya, tikar tidur gratis dan bisa langsung dipasang.</NeedSlaveBedsDesc>
+  <!-- EN: Slave unsuppressed -->
+  <SlavesUnsuppressedLabel>Penekanan budak lemah</SlavesUnsuppressedLabel>
+  <!-- EN: {0_nameDef}'s suppression level is dangerously low. There is a good chance {0_pronoun} will rebel.\n\nMake sure there is a colonist assigned to warden work. Wardens will suppress slaves periodically to stop them from rebelling. -->
+  <SlavesUnsuppressedDesc>Tingkat penekanan {0_nameDef} sangat rendah dan berbahaya. Ada kemungkinan besar {0_pronoun} akan memberontak.\n\nPastikan ada kolonis yang ditugaskan untuk pekerjaan sipir. Sipir akan menekan budak secara berkala untuk mencegah pemberontakan.</SlavesUnsuppressedDesc>
+  <!-- EN: Slave unattended -->
+  <SlaveUnattendedLabel>Budak tanpa pengawasan</SlaveUnattendedLabel>
+  <!-- EN: Slaves unattended -->
+  <SlaveUnattendedMultipleLabel>Budak tanpa pengawasan</SlaveUnattendedMultipleLabel>
+  <!-- EN: Some slaves are alone on a map with no able-bodied colonists around.\n\nSlaves left unattended like this are very likely to rebel within days or hours. -->
+  <SlavesUnattendedDesc>Beberapa budak sendirian di peta tanpa kolonis yang mampu di sekitar mereka.\n\nBudak yang dibiarkan tanpa pengawasan seperti ini sangat mungkin memberontak dalam hitungan hari atau jam.</SlavesUnattendedDesc>
+  <!-- EN: {0} opportunity -->
+  <RitualOpportunity>Kesempatan {0}</RitualOpportunity>
+  <!-- EN: {0} opportunity for {1} -->
+  <RitualOpportunityFor>Kesempatan {0} untuk {1}</RitualOpportunityFor>
+  <!-- EN: Expires in {0}, on {1}. -->
+  <RitualExpiresIn>Berakhir dalam {0}, pada {1}.</RitualExpiresIn>
+  <!-- EN: To begin the ritual, select a {FOCUS} and click the 'Begin {RITUAL_label}' command. -->
+  <RitualSingleTargetDesc>Untuk memulai ritual, pilih {FOCUS} dan klik perintah 'Mulai {RITUAL_label}'.</RitualSingleTargetDesc>
+  <!-- EN: To begin the ritual, select one of the following and click the 'Begin {RITUAL_label}' command -->
+  <RitualMultiTargetDesc>Untuk memulai ritual, pilih salah satu berikut dan klik perintah 'Mulai {RITUAL_label}'</RitualMultiTargetDesc>
+  <!-- EN: To begin the ritual, select a focus object and click the 'Begin {RITUAL_label}' command. The following are valid focus objects:\n{1} -->
+  <RitualTargetsExplanation>Untuk memulai ritual, pilih objek fokus dan klik perintah 'Mulai {RITUAL_label}'. Berikut adalah objek fokus yang valid:\n{1}</RitualTargetsExplanation>
+  <!-- EN: Click to jump to targets -->
+  <RitualJumpToTargets>Klik untuk melompat ke target</RitualJumpToTargets>
+  <!-- EN: In order to perform {0} you need to fill these roles -->
+  <RitualUnfilledRoles>Agar dapat menjalankan {0}, kamu harus mengisi peran-peran berikut</RitualUnfilledRoles>
+  <!-- EN: {0} desired -->
+  <IdeoBuildingMissing>{0} yang diinginkan</IdeoBuildingMissing>
+  <!-- EN: {IDEO_name} requires that you have a {0} in your colony as long as {2} or higher.\n\n{0} is a variant of {BASEBUILDING_label}.{BUILDINGINFO}\n\nThis requirement is only active if {IDEO_name} is your faction's primary ideoligion, or there are {MINBELIEVERS} believers in your faction.{4}\n\nIf the requirement isn't met, these believers will become unhappy:\n{3} -->
+  <IdeoBuildingMissingDesc>{IDEO_name} mengharuskan kamu memiliki {0} di kolonimu selama {2} atau lebih tinggi.\n\n{0} adalah varian dari {BASEBUILDING_label}.{BUILDINGINFO}\n\nPersyaratan ini hanya aktif bila {IDEO_name} adalah ideologi utama faksimu, atau ada {MINBELIEVERS} penganut dalam faksimu.{4}\n\nBila persyaratan tidak terpenuhi, penganut berikut akan tidak senang:\n{3}</IdeoBuildingMissingDesc>
+  <!-- EN: You can find it by opening the '{TABNAME}' tab of the architect menu. -->
+  <IdeoBuildingArchitectTabDesc> Kamu bisa menemukannya dengan membuka tab '{TABNAME}' pada menu arsitek.</IdeoBuildingArchitectTabDesc>
+  <!-- EN: It can be created at:\n{0}. -->
+  <IdeoBuildingCanBeCraftedAt> Ini dapat dibuat di:\n{0}.</IdeoBuildingCanBeCraftedAt>
+  <!-- EN: In order to dignify {0}, these room requirements must be met -->
+  <IdeoBuildingRoomRequirementsDesc>Agar dapat memuliakan {0}, persyaratan ruangan berikut harus terpenuhi</IdeoBuildingRoomRequirementsDesc>
+  <!-- EN: expectations are -->
+  <IdeoBuildingExpectations>ekspektasi adalah</IdeoBuildingExpectations>
+  <!-- EN: {0} disrespected -->
+  <IdeoBuildingDisrespected>{0} tidak dihormati</IdeoBuildingDisrespected>
+  <!-- EN: {0} requires that {1} be in a dignified room. These room requirements must be met:\n{2}\n\nIf the {1}'s room requirements are not met, these believers will become unhappy:\n{3} -->
+  <IdeoBuildingDisrespectedDesc>{0} mengharuskan {1} berada di ruangan yang bermartabat. Persyaratan ruangan berikut harus terpenuhi:\n{2}\n\nBila persyaratan ruangan {1} tidak terpenuhi, penganut berikut akan tidak senang:\n{3}</IdeoBuildingDisrespectedDesc>
+  <!-- EN: Raids arriving in {0} -->
+  <QuestPartRaidsDelay>Serbuan tiba dalam {0}</QuestPartRaidsDelay>
+  <!-- EN: Raids will start arriving in {0}.\n\nThe raiders will target the spacedrone and attempt to destroy it. Protect the spacedrone so your colonists can hack its computer and retrieve the data. -->
+  <QuestPartRaidsDelayDesc>Serbuan akan mulai tiba dalam {0}.\n\nPara penyerbu akan menargetkan spacedrone dan berusaha menghancurkannya. Lindungi spacedrone agar kolonistamu dapat meretas komputernya dan mengambil datanya.</QuestPartRaidsDelayDesc>
+  <!-- EN: {0} role unfilled -->
+  <IdeoRoleEmpty>peran {0} belum terisi</IdeoRoleEmpty>
+  <!-- EN: {0} roles unfilled -->
+  <IdeoRolesEmpty>{0} peran belum terisi</IdeoRolesEmpty>
+  <!-- EN: These roles are not filled:\n{0}\n\nYou can assign someone a role on their Social tab. You can also select a ritual spot or an altar and click 'Begin role change'. \n\nIf these roles remain empty, the following people will be unhappy -->
+  <IdeoRolesEmptyDesc>Peran-peran berikut belum terisi:\n{0}\n\nKamu dapat menetapkan seseorang untuk suatu peran di tab Sosial mereka. Kamu juga dapat memilih tempat ritual atau altar dan klik 'Mulai ganti peran'. \n\nBila peran-peran ini tetap kosong, orang-orang berikut akan tidak senang</IdeoRolesEmptyDesc>
+  <!-- EN: Security threats activated in {0} -->
+  <AncientAltarThreatsWaking>Ancaman keamanan aktif dalam {0}</AncientAltarThreatsWaking>
+  <!-- EN: Security threats will activate in {0}. They will attack any who may threaten the relic. -->
+  <AncientAltarThreatsWakingDesc>Ancaman keamanan akan aktif dalam {0}. Mereka akan menyerang siapa pun yang mungkin mengancam relik tersebut.</AncientAltarThreatsWakingDesc>
+  <!-- EN: Ritual opportunity soon -->
+  <AlertRitualComing>Kesempatan ritual segera tiba</AlertRitualComing>
+  <!-- EN: A ritual opportunity is coming soon for following rituals -->
+  <AlertRitualComingDesc>Kesempatan ritual akan segera datang untuk ritual berikut</AlertRitualComingDesc>
+  <!-- EN: Opportunities expire after {0} days, and reoccur on the same day each year. -->
+  <AlertRitualComingExtra>Kesempatan berakhir setelah {0} hari, dan muncul kembali pada hari yang sama setiap tahun.</AlertRitualComingExtra>
+  <!-- EN: {0} on {1}, {2} before opportunity arises -->
+  <AlertRitualComingEntry>{0} pada {1}, {2} sebelum kesempatan muncul</AlertRitualComingEntry>
+  <!-- EN: Age reversal demanded -->
+  <AlertAgeReversalDemandNear>Pembalikan usia dituntut</AlertAgeReversalDemandNear>
+  <!-- EN: Because of their beliefs, some of your colonists demand regular age reversal treatments in a biosculpter pod. If they don't get the treatments, they will be displeased.\n\nThe following people demand age reversal treatment -->
+  <AlertAgeReversalDemandDesc>Karena keyakinan mereka, beberapa kolonistamu menuntut perawatan pembalikan usia secara teratur di pod bioskulptor. Bila tidak mendapatkannya, mereka akan tidak senang.\n\nOrang-orang berikut menuntut perawatan pembalikan usia</AlertAgeReversalDemandDesc>
+  <!-- EN: {PAWN} joined {FACTION} recently, and wants to begin age reversal treatments in {DURATION}. -->
+  <AlertAgeReversalDemandDesc_Recruit>{PAWN} baru bergabung dengan {FACTION}, dan ingin memulai perawatan pembalikan usia dalam {DURATION}.</AlertAgeReversalDemandDesc_Recruit>
+  <!-- EN: {PAWN} wants their next treatment in {DURATION}. -->
+  <AlertAgeReversalDemandDesc_Next>{PAWN} menginginkan perawatan berikutnya dalam {DURATION}.</AlertAgeReversalDemandDesc_Next>
+  <!-- EN: {PAWN} wants their first treatment in {DURATION}. -->
+  <AlertAgeReversalDemandDesc_Initial>{PAWN} menginginkan perawatan pertamanya dalam {DURATION}.</AlertAgeReversalDemandDesc_Initial>
+  <!-- EN: {PAWN}'s treatment is overdue by {DURATION}. -->
+  <AlertAgeReversalDemandDesc_Overdue>Perawatan {PAWN} terlambat selama {DURATION}.</AlertAgeReversalDemandDesc_Overdue>
+  <!-- EN: {PAWN_nameDef}'s belief in {IDEO_name} prevents {PAWN_objective} from eating the meat of {ANIMALS}. -->
+  <AlertRoyalTitleNoVeneratedAnimalMeat>Keyakinan {PAWN_nameDef} kepada {IDEO_name} mencegah {PAWN_objective} memakan daging {ANIMALS}.</AlertRoyalTitleNoVeneratedAnimalMeat>
+  <!-- EN: Dryad caste not set -->
+  <AlertGauranlenTreeWithoutDryadTypeLabel>Kasta dryad belum diatur</AlertGauranlenTreeWithoutDryadTypeLabel>
+  <!-- EN: One or more Gauranlen trees do not have their dryad caste set.\n\nSelect the tree and click the '{0}' button to set produced dryad caste. -->
+  <AlertGauranlenTreeWithoutDryadTypeDesc>Satu atau beberapa pohon Gauranlen belum diatur kasta dryadnya.\n\nPilih pohonnya dan klik tombol '{0}' untuk mengatur kasta dryad yang dihasilkan.</AlertGauranlenTreeWithoutDryadTypeDesc>
+  <!-- EN: Connector not assigned to plant cutting -->
+  <AlertConnectedPawnNotAssignedToPlantCuttingLabel>Konektor tidak ditugaskan memangkas tanaman</AlertConnectedPawnNotAssignedToPlantCuttingLabel>
+  <!-- EN: You have Gauranlen trees which are set to be pruned, but their connectors are not assigned to plant cutting.\n\nYou should assign plant cutting work to the following people -->
+  <AlertConnectedPawnNotAssignedToPlantCuttingDesc>Kamu punya pohon Gauranlen yang diatur untuk dipangkas, tetapi konektornya tidak ditugaskan untuk memangkas tanaman.\n\nKamu sebaiknya menugaskan pekerjaan pemangkasan tanaman kepada orang-orang berikut</AlertConnectedPawnNotAssignedToPlantCuttingDesc>
+  <!-- EN: Fuel node explodes in {0} -->
+  <AlertFuelNodeIgniting>Node bahan bakar meledak dalam {0}</AlertFuelNodeIgniting>
+  <!-- EN: A fuel node has ignited! It will melt down and explode very soon.\n\nGet away and be ready to fight or escape the fires. -->
+  <AlertFuelNodeIgnitingDesc>Node bahan bakar telah menyala! Ia akan meleleh dan meledak sebentar lagi.\n\nMenjauhlah dan bersiaplah bertarung atau melarikan diri dari api.</AlertFuelNodeIgnitingDesc>
+  <!-- EN: Insects arriving in {0} -->
+  <AlertInfestationArriving>Serangga tiba dalam {0}</AlertInfestationArriving>
+  <!-- EN: Giant insects have sensed your activity and are burrowing up from underground to attack. Infestations are about to begin. -->
+  <AlertInfestationArrivingDesc>Serangga raksasa telah merasakan aktivitasmu dan menggali dari bawah tanah untuk menyerang. Serbuan serangga akan segera dimulai.</AlertInfestationArrivingDesc>
+  <!-- EN: {0_pawnsPlural} waking in {1} -->
+  <AlertHostilesWakingUp>{0_pawnsPlural} bangun dalam {1}</AlertHostilesWakingUp>
+  <!-- EN: One or more {0_pawnsPlural} are waking up.\n\nThey will attack if they find you. -->
+  <AlertHostilesWakingUpDesc>Satu atau beberapa {0_pawnsPlural} sedang bangun.\n\nMereka akan menyerang bila menemukanmu.</AlertHostilesWakingUpDesc>
+  <!-- EN: Cryptosleep caskets opening in {0} -->
+  <AlertCasketOpening>Petikriopod terbuka dalam {0}</AlertCasketOpening>
+  <!-- EN: Cryptosleep caskets containing unknown threats are opening soon. -->
+  <AlertCasketOpeningDesc>Petikriopod berisi ancaman tak dikenal akan segera terbuka.</AlertCasketOpeningDesc>
+  <!-- EN: Slave rebellion likely -->
+  <AlertSlaveRebellionLikely>Pemberontakan budak mungkin terjadi</AlertSlaveRebellionLikely>
+  <!-- EN: There are {REBELLIOUSCOUNT} slaves that are likely to initiate a rebellion. -->
+  <AlertSlaveRebellionLikelyRebelliousCount>Ada {REBELLIOUSCOUNT} budak yang mungkin memulai pemberontakan.</AlertSlaveRebellionLikelyRebelliousCount>
+  <!-- EN: A slave rebellion is expected to happen roughly once every {COMBINEDTIME}. Note that each slave's rebellion chance is independent, so if any one of them rebels they can take others with them.\n\n{REBEL_labelShort} is the most rebellious slave and is expected to initiate a rebellion roughly once every {INDIVIDUALTIME}. The following factors are affecting how often they will rebel: -->
+  <AlertSlaveRebellionLikelyMostRebellious>Pemberontakan budak diperkirakan terjadi kira-kira sekali setiap {COMBINEDTIME}. Perlu dicatat bahwa peluang pemberontakan tiap budak bersifat independen, jadi bila salah satu dari mereka memberontak, mereka dapat membawa yang lain ikut serta.\n\n{REBEL_labelShort} adalah budak yang paling mudah memberontak dan diperkirakan akan memulai pemberontakan kira-kira sekali setiap {INDIVIDUALTIME}. Faktor-faktor berikut memengaruhi seberapa sering mereka memberontak:</AlertSlaveRebellionLikelyMostRebellious>
+</LanguageData>

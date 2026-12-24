@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: call laborer gang -->
+  <CallLaborerGang.label>panggil geng pekerja</CallLaborerGang.label>
+  <!-- EN: Call a group of 8 laborers to assist you for 4 days. These workers can only do general labor tasks. You can control them as though they were your own colonists. You are required to keep them safe. -->
+  <CallLaborerGang.description>Panggil sekelompok 8 pekerja untuk membantumu selama 4 hari. Pekerja ini hanya dapat melakukan tugas fisik umum. Kamu dapat mengendalikan mereka seolah-olah kolonismu sendiri. Kamu wajib menjaga keselamatan mereka.</CallLaborerGang.description>
+  <!-- EN: call laborer team -->
+  <CallLaborerTeam.label>panggil tim pekerja</CallLaborerTeam.label>
+  <!-- EN: Call a group of 4 laborers to assist you for 4 days. These workers can only do general labor tasks. You can control them as though they were your own colonists. You are required to keep them safe. -->
+  <CallLaborerTeam.description>Panggil sekelompok 4 pekerja untuk membantumu selama 4 hari. Pekerja ini hanya dapat melakukan tugas fisik umum. Kamu dapat mengendalikan mereka seolah-olah kolonismu sendiri. Kamu wajib menjaga keselamatan mereka.</CallLaborerTeam.description>
+  <!-- EN: call cataphract squad -->
+  <CallMilitaryAidGrand.label>panggil regu kataprak</CallMilitaryAidGrand.label>
+  <!-- EN: Call a group of 4 heavy cataphracts to aid you in battle. -->
+  <CallMilitaryAidGrand.description>Panggil sekelompok 4 kataprak berat untuk membantumu dalam pertempuran.</CallMilitaryAidGrand.description>
+  <!-- EN: call janissary squad -->
+  <CallMilitaryAidLarge.label>panggil regu janissary</CallMilitaryAidLarge.label>
+  <!-- EN: Call a group of 4 professional janissaries to aid you in battle. -->
+  <CallMilitaryAidLarge.description>Panggil sekelompok 4 janissary profesional untuk membantumu dalam pertempuran.</CallMilitaryAidLarge.description>
+  <!-- EN: call trooper squad -->
+  <CallMilitaryAidSmall.label>panggil regu prajurit</CallMilitaryAidSmall.label>
+  <!-- EN: Call a group of 4 light troopers to aid you in battle. -->
+  <CallMilitaryAidSmall.description>Panggil sekelompok 4 prajurit ringan untuk membantumu dalam pertempuran.</CallMilitaryAidSmall.description>
+  <!-- EN: call aerodrone salvo -->
+  <CallOrbitalSalvo.label>panggil salvo aerodrone</CallOrbitalSalvo.label>
+  <!-- EN: Call a salvo of aerodrone strikes around a target position. -->
+  <CallOrbitalSalvo.description>Panggil salvo serangan aerodrone di sekitar posisi target.</CallOrbitalSalvo.description>
+  <!-- EN: call aerodrone strike -->
+  <CallOrbitalStrike.label>panggil serangan aerodrone</CallOrbitalStrike.label>
+  <!-- EN: Call a single-impact aerodrone strike at a target position. -->
+  <CallOrbitalStrike.description>Panggil satu serangan aerodrone berdampak tunggal pada posisi target.</CallOrbitalStrike.description>
+  <!-- EN: call transport shuttle -->
+  <CallTransportShuttle.label>panggil pesawat ulang alik transportasi</CallTransportShuttle.label>
+  <!-- EN: Call a shuttle for your own use. It will transport colonists, items, and animals anywhere you like within 70 world tiles. -->
+  <CallTransportShuttle.description>Panggil sebuah pesawat ulang alik untuk penggunaanmu sendiri. Pesawat itu akan mengangkut kolonis, barang, dan hewan ke mana pun yang kamu inginkan dalam 70 petak dunia.</CallTransportShuttle.description>
+  <!-- EN: food drop -->
+  <FoodDrop.label>jatuhkan makanan</FoodDrop.label>
+  <!-- EN: Call for a drop of 20 packaged survival meals. -->
+  <FoodDrop.description>Minta penurunan 20 makanan bertahan kemasan.</FoodDrop.description>
+  <!-- EN: glitter med drop -->
+  <GlitterMedDrop.label>jatuhkan obat berkilau</GlitterMedDrop.label>
+  <!-- EN: Call for a drop of 5 glitterworld medicine. -->
+  <GlitterMedDrop.description>Minta penurunan 5 obat berkilau dunia.</GlitterMedDrop.description>
+  <!-- EN: silver drop -->
+  <SilverDrop.label>jatuhkan perak</SilverDrop.label>
+  <!-- EN: Call for a drop of 500 silver. -->
+  <SilverDrop.description>Minta penurunan 500 perak.</SilverDrop.description>
+  <!-- EN: steel drop -->
+  <SteelDrop.label>jatuhkan baja</SteelDrop.label>
+  <!-- EN: Call for a drop of 250 steel. -->
+  <SteelDrop.description>Minta penurunan 250 baja.</SteelDrop.description>
+  <!-- EN: trade with caravans -->
+  <TradeCaravan.label>berdagang dengan karavan</TradeCaravan.label>
+  <!-- EN: trade with orbital traders -->
+  <TradeOrbital.label>berdagang dengan pedagang orbit</TradeOrbital.label>
+  <!-- EN: trade with settlements -->
+  <TradeSettlement.label>berdagang dengan permukiman</TradeSettlement.label>
+</LanguageData>

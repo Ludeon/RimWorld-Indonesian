@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: blood rain -->
+  <BloodRain.label>hujan darah</BloodRain.label>
+  <!-- EN: Anyone exposed to the blood rain for long enough will be driven into a berserk rage. Certain traits and psychic sensitivity influence the berserk effect. -->
+  <BloodRain.description>Siapa pun yang terpapar hujan darah cukup lama akan didorong ke amukan mengamuk. Sifat tertentu dan sensitivitas psikis memengaruhi efek mengamuk.</BloodRain.description>
+  <!-- EN: gray pall -->
+  <GrayPall.label>selubung kelabu</GrayPall.label>
+  <!-- EN: A gritty fog clings to the air. The smell is rotten and acidic. This unnatural weather creates feelings of dread. -->
+  <GrayPall.description>Kabut berpasir menempel di udara. Baunya busuk dan asam. Cuaca gaib ini menimbulkan rasa ngeri.</GrayPall.description>
+  <!-- EN: metal hell -->
+  <MetalHell.label>neraka logam</MetalHell.label>
+  <!-- EN: There is no weather underground. -->
+  <MetalHell.description>Tidak ada cuaca di bawah tanah.</MetalHell.description>
+  <!-- EN: undercave -->
+  <Undercave.label>bawah gua</Undercave.label>
+  <!-- EN: There is no weather underground. -->
+  <Undercave.description>Tidak ada cuaca di bawah tanah.</Undercave.description>
+  <!-- EN: unnatural darkness -->
+  <UnnaturalDarkness_Stage1.label>kegelapan gaib</UnnaturalDarkness_Stage1.label>
+  <!-- EN: A psychic phenomenon affecting your colonists. The sky is cracking and dissolving, immersing the world in an unnatural darkness. This darkness will deepen and become dangerous over time. -->
+  <UnnaturalDarkness_Stage1.description>Fenomena psikis yang memengaruhi pemukimmu. Langit retak dan larut, merendam dunia dalam kegelapan gaib. Kegelapan ini akan mendalam dan menjadi berbahaya seiring waktu.</UnnaturalDarkness_Stage1.description>
+  <!-- EN: unnatural darkness -->
+  <UnnaturalDarkness_Stage2.label>kegelapan gaib</UnnaturalDarkness_Stage2.label>
+  <!-- EN: A psychic phenomenon affecting your colonists. The sky itself appears to have collapsed, immersing the world in an unnatural darkness. Stay in the light. -->
+  <UnnaturalDarkness_Stage2.description>Fenomena psikis yang memengaruhi pemukimmu. Langit itu sendiri tampak runtuh, merendam dunia dalam kegelapan gaib. Tetaplah di tempat terang.</UnnaturalDarkness_Stage2.description>
+  <!-- EN: death pall -->
+  <UnnaturalFog.label>selubung kematian</UnnaturalFog.label>
+  <!-- EN: A death-gray cloud of black dust has descended on this area. The smell is ancient and putrid as the diffuse dust enters every crack and crevice.\n\nThe dust is made of corrupted archites that will enter corpses and reanimate them into a twisted imitation of life.\n\nThe dead will rise! Burn, bury, destroy, or move corpses indoors to prevent them from resurrecting. -->
+  <UnnaturalFog.description>Awan kelabu kematian berisi debu hitam telah turun ke area ini. Baunya kuno dan busuk saat debu menyebar memasuki setiap retakan dan celah.\n\nDebu terbuat dari arkite korup yang akan memasuki mayat dan menghidupkannya kembali menjadi tiruan kehidupan yang bengkok.\n\nOrang mati akan bangkit! Bakar, kubur, hancurkan, atau pindahkan mayat ke dalam ruangan untuk mencegah mereka bangkit kembali.</UnnaturalFog.description>
+</LanguageData>

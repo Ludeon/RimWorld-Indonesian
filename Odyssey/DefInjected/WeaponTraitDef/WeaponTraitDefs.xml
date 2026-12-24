@@ -1,0 +1,314 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: aim assistance -->
+  <AimAssistance.label>bantuan sasaran</AimAssistance.label>
+  <!-- EN: This weapon contains a rudimentary aim assistant computer which helps track targets, increasing accuracy at all ranges. The device can account for environmental challenges, allowing the weapon to ignore the accuracy penalty from bad weather and smoke. -->
+  <AimAssistance.description>Senjata ini berisi komputer asisten bidik dasar yang membantu melacak target, meningkatkan akurasi di semua jarak. Perangkat ini dapat memperhitungkan tantangan lingkungan, sehingga senjata dapat mengabaikan penalti akurasi akibat cuaca buruk dan asap.</AimAssistance.description>
+  <AimAssistance.traitAdjectives.0>pencarian</AimAssistance.traitAdjectives.0>
+  <AimAssistance.traitAdjectives.1>tepat</AimAssistance.traitAdjectives.1>
+  <AimAssistance.traitAdjectives.2>tepat</AimAssistance.traitAdjectives.2>
+  <AimAssistance.traitAdjectives.3>bidik otomatis</AimAssistance.traitAdjectives.3>
+  <AimAssistance.traitAdjectives.4>membidik diri sendiri</AimAssistance.traitAdjectives.4>
+  <!-- EN: birdshot pellets -->
+  <BirdshotPellets.label>pelet tembakan burung</BirdshotPellets.label>
+  <!-- EN: This weapon fires shells containing smaller pellets than normal. It's much more accurate at close range, but less effective at long range. -->
+  <BirdshotPellets.description>Senjata ini menembakkan peluru yang mengandung pelet lebih kecil dari biasanya. Ini jauh lebih akurat pada jarak dekat, tetapi kurang efektif pada jarak jauh.</BirdshotPellets.description>
+  <BirdshotPellets.traitAdjectives.0>tembakan burung</BirdshotPellets.traitAdjectives.0>
+  <BirdshotPellets.traitAdjectives.1>jarak dekat</BirdshotPellets.traitAdjectives.1>
+  <!-- EN: broadhead arrows -->
+  <BroadheadArrows.label>panah broadhead</BroadheadArrows.label>
+  <!-- EN: This bow shoots arrows tipped with sharp blades, increasing its damage. -->
+  <BroadheadArrows.description>Busur ini menembakkan anak panah yang berujung tajam, meningkatkan kerusakannya.</BroadheadArrows.description>
+  <BroadheadArrows.traitAdjectives.0>kuat</BroadheadArrows.traitAdjectives.0>
+  <!-- EN: charge capacitor -->
+  <ChargeCapacitor.label>mengisi kapasitor</ChargeCapacitor.label>
+  <!-- EN: This weapon amplifies pulse-charge technology with a massive capacitor, increasing damage and armor penetration. -->
+  <ChargeCapacitor.description>Senjata ini memperkuat teknologi pengisian pulsa dengan kapasitor besar, meningkatkan kerusakan dan penetrasi armor.</ChargeCapacitor.description>
+  <ChargeCapacitor.traitAdjectives.0>ditagih berlebihan</ChargeCapacitor.traitAdjectives.0>
+  <!-- EN: cumbersome -->
+  <Cumbersome.label>rumit</Cumbersome.label>
+  <!-- EN: This weapon is unwieldy to use, making it slower to aim. -->
+  <Cumbersome.description>Senjata ini sulit digunakan sehingga lebih lambat dalam membidik.</Cumbersome.description>
+  <Cumbersome.traitAdjectives.0>rumit</Cumbersome.traitAdjectives.0>
+  <Cumbersome.traitAdjectives.1>tebal</Cumbersome.traitAdjectives.1>
+  <Cumbersome.traitAdjectives.2>canggung</Cumbersome.traitAdjectives.2>
+  <!-- EN: custom grip -->
+  <CustomGrip.label>pegangan khusus</CustomGrip.label>
+  <!-- EN: This weapon contains a customized grip that handles recoil better, improving accuracy at short range. It looks cool too. -->
+  <CustomGrip.description>Senjata ini memiliki pegangan khusus yang menangani recoil dengan lebih baik, meningkatkan akurasi dalam jarak dekat. Itu terlihat keren juga.</CustomGrip.description>
+  <CustomGrip.traitAdjectives.0>kebiasaan</CustomGrip.traitAdjectives.0>
+  <CustomGrip.traitAdjectives.1>disesuaikan</CustomGrip.traitAdjectives.1>
+  <CustomGrip.traitAdjectives.2>dicengkeram</CustomGrip.traitAdjectives.2>
+  <CustomGrip.traitAdjectives.3>hai-pegangan</CustomGrip.traitAdjectives.3>
+  <!-- EN: EMP cannon -->
+  <EMPLauncher.label>meriam EMP</EMPLauncher.label>
+  <!-- EN: This weapon has an attached EMP shell launcher. The shell emits a burst of electromagnetic energy that stuns electronic targets like turrets and mechanoids. Once fired, it must be reloaded using steel. -->
+  <EMPLauncher.description>Senjata ini memiliki peluncur cangkang EMP yang terpasang. Cangkangnya memancarkan ledakan energi elektromagnetik yang melumpuhkan target elektronik seperti menara dan mekanoid. Setelah ditembakkan, harus diisi ulang menggunakan baja.</EMPLauncher.description>
+  <EMPLauncher.abilityProps.chargeNoun>kerang</EMPLauncher.abilityProps.chargeNoun>
+  <EMPLauncher.abilityProps.cooldownGerund>pada waktu cooldown</EMPLauncher.abilityProps.cooldownGerund>
+  <EMPLauncher.traitAdjectives.1>menonaktifkan</EMPLauncher.traitAdjectives.1>
+  <EMPLauncher.traitAdjectives.2>memukau</EMPLauncher.traitAdjectives.2>
+  <!-- EN: EMP pulser -->
+  <EMPPulser.label>pulsa EMP</EMPPulser.label>
+  <!-- EN: This weapon can emit a burst of energy centered on the user. The burst will stun nearby electronic targets like mechanoids or turrets. Once used, the pulser takes some time to recharge. -->
+  <EMPPulser.description>Senjata ini dapat mengeluarkan semburan energi yang berpusat pada penggunanya. Ledakan tersebut akan menyebabkan efek stun pada target elektronik di dekatnya seperti mekanoid atau turret. Setelah digunakan, pulser membutuhkan waktu untuk diisi ulang.</EMPPulser.description>
+  <EMPPulser.abilityProps.chargeNoun>mengenakan biaya</EMPPulser.abilityProps.chargeNoun>
+  <EMPPulser.abilityProps.cooldownGerund>pada waktu cooldown</EMPPulser.abilityProps.cooldownGerund>
+  <EMPPulser.traitAdjectives.0>detak</EMPPulser.traitAdjectives.0>
+  <!-- EN: EMP rounds -->
+  <EMPRounds.label>putaran EMP</EMPRounds.label>
+  <!-- EN: This weapon fires rounds with embedded EMP capacitors, which will temporarily disable electronics and mechanoids. -->
+  <EMPRounds.description>Senjata ini menembakkan peluru dengan kapasitor EMP tertanam, yang untuk sementara akan menonaktifkan perangkat elektronik dan mekanoid.</EMPRounds.description>
+  <EMPRounds.traitAdjectives.1>listrik</EMPRounds.traitAdjectives.1>
+  <EMPRounds.traitAdjectives.2>mengejutkan</EMPRounds.traitAdjectives.2>
+  <EMPRounds.traitAdjectives.3>berkilau</EMPRounds.traitAdjectives.3>
+  <EMPRounds.traitAdjectives.4>sengatan listrik</EMPRounds.traitAdjectives.4>
+  <!-- EN: extended barrel -->
+  <ExtendedBarrel.label>barel diperpanjang</ExtendedBarrel.label>
+  <!-- EN: This weapon has a longer range than normal. -->
+  <ExtendedBarrel.description>Senjata ini memiliki jangkauan yang lebih jauh dari biasanya.</ExtendedBarrel.description>
+  <ExtendedBarrel.traitAdjectives.0>panjang</ExtendedBarrel.traitAdjectives.0>
+  <ExtendedBarrel.traitAdjectives.1>diperpanjang</ExtendedBarrel.traitAdjectives.1>
+  <!-- EN: extended magazine -->
+  <ExtendedMagazine.label>majalah diperpanjang</ExtendedMagazine.label>
+  <!-- EN: This weapon fires 50% more shots in a single burst than normal. -->
+  <ExtendedMagazine.description>Senjata ini menembakkan 50% lebih banyak tembakan dalam satu ledakan dibandingkan biasanya.</ExtendedMagazine.description>
+  <ExtendedMagazine.traitAdjectives.0>berkapasitas tinggi</ExtendedMagazine.traitAdjectives.0>
+  <ExtendedMagazine.traitAdjectives.1>klip ekstensi</ExtendedMagazine.traitAdjectives.1>
+  <!-- EN: frequency amplifier -->
+  <FrequencyAmplifier.label>penguat frekuensi</FrequencyAmplifier.label>
+  <!-- EN: This weapon passes the beam through a crystal amplifier, dramatically increasing the weapon's damage and range. The weapon needs to cool down between uses. -->
+  <FrequencyAmplifier.description>Senjata ini meneruskan sinarnya melalui penguat kristal, secara dramatis meningkatkan kerusakan dan jangkauan senjata. Senjata perlu didinginkan saat digunakan.</FrequencyAmplifier.description>
+  <FrequencyAmplifier.traitAdjectives.0>diperkuat</FrequencyAmplifier.traitAdjectives.0>
+  <!-- EN: gold inlay -->
+  <GoldInlay.label>tatahan emas</GoldInlay.label>
+  <!-- EN: This weapon is inlaid with gold. Traders will pay more for it. -->
+  <GoldInlay.description>Senjata ini bertatahkan emas. Pedagang akan membayar lebih untuk itu.</GoldInlay.description>
+  <GoldInlay.traitAdjectives.0>emas</GoldInlay.traitAdjectives.0>
+  <GoldInlay.traitAdjectives.1>keemasan</GoldInlay.traitAdjectives.1>
+  <!-- EN: grenade launcher -->
+  <GrenadeLauncher.label>peluncur granat</GrenadeLauncher.label>
+  <!-- EN: This weapon has an attached frag grenade launcher. Once fired, it must be reloaded using steel. -->
+  <GrenadeLauncher.description>Senjata ini memiliki frag Grenade Launcher yang terpasang. Setelah ditembakkan, harus diisi ulang menggunakan baja.</GrenadeLauncher.description>
+  <GrenadeLauncher.abilityProps.chargeNoun>granat</GrenadeLauncher.abilityProps.chargeNoun>
+  <GrenadeLauncher.abilityProps.cooldownGerund>pada waktu cooldown</GrenadeLauncher.abilityProps.cooldownGerund>
+  <GrenadeLauncher.traitAdjectives.0>eksplosif</GrenadeLauncher.traitAdjectives.0>
+  <!-- EN: high-power rounds -->
+  <HighPowerRounds.label>putaran kekuatan tinggi</HighPowerRounds.label>
+  <!-- EN: Special ammunition makes this weapon more powerful than normal. The heavy recoil makes it less accurate. -->
+  <HighPowerRounds.description>Amunisi khusus membuat senjata ini lebih kuat dari biasanya. Recoil yang besar membuatnya kurang akurat.</HighPowerRounds.description>
+  <HighPowerRounds.traitAdjectives.1>kekuatan tinggi</HighPowerRounds.traitAdjectives.1>
+  <HighPowerRounds.traitAdjectives.2>tembakan keras</HighPowerRounds.traitAdjectives.2>
+  <HighPowerRounds.traitAdjectives.3>pukulan keras</HighPowerRounds.traitAdjectives.3>
+  <HighPowerRounds.traitAdjectives.4>terkena pukulan berat</HighPowerRounds.traitAdjectives.4>
+  <!-- EN: hollow-point rounds -->
+  <HollowPointRounds.label>putaran titik berongga</HollowPointRounds.label>
+  <!-- EN: This weapon fires bullets that expand on impact, dealing more damage than normal. -->
+  <HollowPointRounds.description>Senjata ini menembakkan peluru yang memperluas dampaknya, menghasilkan kerusakan yang lebih besar dari biasanya.</HollowPointRounds.description>
+  <HollowPointRounds.traitAdjectives.0>merobek-robek</HollowPointRounds.traitAdjectives.0>
+  <HollowPointRounds.traitAdjectives.1>titik berlubang</HollowPointRounds.traitAdjectives.1>
+  <HollowPointRounds.traitAdjectives.2>pukulan keras</HollowPointRounds.traitAdjectives.2>
+  <HollowPointRounds.traitAdjectives.3>perjalanan daging</HollowPointRounds.traitAdjectives.3>
+  <HollowPointRounds.traitAdjectives.4>penggiling</HollowPointRounds.traitAdjectives.4>
+  <!-- EN: tactical sight -->
+  <ImprovedSights.label>pemandangan taktis</ImprovedSights.label>
+  <!-- EN: This weapon has a custom sight, increasing its accuracy at long range. -->
+  <ImprovedSights.description>Senjata ini memiliki pembidik khusus yang meningkatkan akurasinya dalam jarak jauh.</ImprovedSights.description>
+  <ImprovedSights.traitAdjectives.0>tepat</ImprovedSights.traitAdjectives.0>
+  <ImprovedSights.traitAdjectives.1>tepat</ImprovedSights.traitAdjectives.1>
+  <ImprovedSights.traitAdjectives.2>penembak jitu</ImprovedSights.traitAdjectives.2>
+  <!-- EN: incendiary launcher -->
+  <IncendiaryLauncher.label>peluncur pembakar</IncendiaryLauncher.label>
+  <!-- EN: This weapon has an attached incendiary shell launcher. The shell creates a small flame explosion that ignites everything nearby. Once fired, it must be reloaded using chemfuel. -->
+  <IncendiaryLauncher.description>Senjata ini memiliki peluncur cangkang pembakar yang terpasang. Cangkangnya menciptakan ledakan api kecil yang membakar segala sesuatu di sekitarnya. Setelah ditembakkan, harus diisi ulang menggunakan chemfuel.</IncendiaryLauncher.description>
+  <IncendiaryLauncher.abilityProps.chargeNoun>kerang</IncendiaryLauncher.abilityProps.chargeNoun>
+  <IncendiaryLauncher.abilityProps.cooldownGerund>pada waktu cooldown</IncendiaryLauncher.abilityProps.cooldownGerund>
+  <IncendiaryLauncher.traitAdjectives.0>berapi</IncendiaryLauncher.traitAdjectives.0>
+  <IncendiaryLauncher.traitAdjectives.1>api</IncendiaryLauncher.traitAdjectives.1>
+  <IncendiaryLauncher.traitAdjectives.2>menyala</IncendiaryLauncher.traitAdjectives.2>
+  <IncendiaryLauncher.traitAdjectives.3>pembakaran</IncendiaryLauncher.traitAdjectives.3>
+  <!-- EN: incendiary pellets -->
+  <IncendiaryPellets.label>pelet pembakar</IncendiaryPellets.label>
+  <!-- EN: This weapon fires phosphorus pellets that have a chance to ignite targets. -->
+  <IncendiaryPellets.description>Senjata ini menembakkan pelet fosfor yang berpeluang membakar target.</IncendiaryPellets.description>
+  <IncendiaryPellets.traitAdjectives.0>merah</IncendiaryPellets.traitAdjectives.0>
+  <IncendiaryPellets.traitAdjectives.1>berapi</IncendiaryPellets.traitAdjectives.1>
+  <IncendiaryPellets.traitAdjectives.2>menyala</IncendiaryPellets.traitAdjectives.2>
+  <IncendiaryPellets.traitAdjectives.3>pembakaran</IncendiaryPellets.traitAdjectives.3>
+  <IncendiaryPellets.traitAdjectives.4>panas</IncendiaryPellets.traitAdjectives.4>
+  <IncendiaryPellets.traitAdjectives.5>vulkanik</IncendiaryPellets.traitAdjectives.5>
+  <!-- EN: incendiary rounds -->
+  <IncendiaryRounds.label>putaran pembakar</IncendiaryRounds.label>
+  <!-- EN: This weapon fires ammunition that contains a flammable chemical. It has a chance to ignite targets. -->
+  <IncendiaryRounds.description>Senjata ini menembakkan amunisi yang mengandung bahan kimia yang mudah terbakar. Ia memiliki peluang untuk membakar target.</IncendiaryRounds.description>
+  <IncendiaryRounds.traitAdjectives.0>merah</IncendiaryRounds.traitAdjectives.0>
+  <IncendiaryRounds.traitAdjectives.1>berapi</IncendiaryRounds.traitAdjectives.1>
+  <IncendiaryRounds.traitAdjectives.2>menyala</IncendiaryRounds.traitAdjectives.2>
+  <IncendiaryRounds.traitAdjectives.3>pembakaran</IncendiaryRounds.traitAdjectives.3>
+  <IncendiaryRounds.traitAdjectives.4>panas</IncendiaryRounds.traitAdjectives.4>
+  <IncendiaryRounds.traitAdjectives.5>menyala</IncendiaryRounds.traitAdjectives.5>
+  <!-- EN: jade inlay -->
+  <JadeInlay.label>tatahan batu giok</JadeInlay.label>
+  <!-- EN: This weapon is adorned with jade. Traders will pay more for it. -->
+  <JadeInlay.description>Senjata ini dihiasi dengan batu giok. Pedagang akan membayar lebih untuk itu.</JadeInlay.description>
+  <JadeInlay.traitAdjectives.0>giok</JadeInlay.traitAdjectives.0>
+  <!-- EN: lightweight -->
+  <Lightweight.label>ringan</Lightweight.label>
+  <!-- EN: This weapon is much lighter than normal, lowering its aiming time. -->
+  <Lightweight.description>Senjata ini jauh lebih ringan dari biasanya, sehingga mengurangi waktu membidiknya.</Lightweight.description>
+  <Lightweight.traitAdjectives.0>lampu</Lightweight.traitAdjectives.0>
+  <Lightweight.traitAdjectives.1>penarikan cepat</Lightweight.traitAdjectives.1>
+  <!-- EN: lightweight arrows -->
+  <LightweightArrows.label>panah ringan</LightweightArrows.label>
+  <!-- EN: This bow is adept at firing lightweight arrows. They fly farther but deal less damage. -->
+  <LightweightArrows.description>Busur ini mahir menembakkan anak panah ringan. Mereka terbang lebih jauh tetapi menimbulkan lebih sedikit kerusakan.</LightweightArrows.description>
+  <LightweightArrows.traitAdjectives.0>lampu</LightweightArrows.traitAdjectives.0>
+  <LightweightArrows.traitAdjectives.1>jangkauan panjang</LightweightArrows.traitAdjectives.1>
+  <!-- EN: ornamental -->
+  <Ornamental.label>hias</Ornamental.label>
+  <!-- EN: This weapon was crafted for aesthetics over functionality. It deals less damage but looks great. -->
+  <Ornamental.description>Senjata ini dibuat untuk estetika dibandingkan fungsionalitas. Ini menghasilkan lebih sedikit kerusakan tetapi tampak hebat.</Ornamental.description>
+  <Ornamental.traitAdjectives.0>cantik</Ornamental.traitAdjectives.0>
+  <Ornamental.traitAdjectives.1>anggun</Ornamental.traitAdjectives.1>
+  <Ornamental.traitAdjectives.2>hias</Ornamental.traitAdjectives.2>
+  <!-- EN: heavy rounds -->
+  <OversizedRounds.label>putaran yang berat</OversizedRounds.label>
+  <!-- EN: This weapon deals more damage and has a much higher stopping power than normal. -->
+  <OversizedRounds.description>Senjata ini menghasilkan kerusakan yang lebih besar dan daya henti yang jauh lebih tinggi dari biasanya.</OversizedRounds.description>
+  <OversizedRounds.traitAdjectives.0>tempa</OversizedRounds.traitAdjectives.0>
+  <OversizedRounds.traitAdjectives.1>kuat</OversizedRounds.traitAdjectives.1>
+  <OversizedRounds.traitAdjectives.2>terlalu besar</OversizedRounds.traitAdjectives.2>
+  <OversizedRounds.traitAdjectives.3>pukulan knockout</OversizedRounds.traitAdjectives.3>
+  <!-- EN: paralytic arrows -->
+  <ParalyticArrows.label>panah lumpuh</ParalyticArrows.label>
+  <!-- EN: This bow shoots arrows embedded with a paralytic biotoxin, which briefly stuns targets. -->
+  <ParalyticArrows.description>Busur ini menembakkan anak panah yang tertanam dengan biotoksin lumpuh, yang membuat target pingsan sebentar.</ParalyticArrows.description>
+  <ParalyticArrows.traitAdjectives.0>melumpuhkan</ParalyticArrows.traitAdjectives.0>
+  <ParalyticArrows.traitAdjectives.1>orang lumpuh</ParalyticArrows.traitAdjectives.1>
+  <ParalyticArrows.traitAdjectives.2>memukau</ParalyticArrows.traitAdjectives.2>
+  <!-- EN: piercing arrows -->
+  <PiercingArrows.label>panah yang menusuk</PiercingArrows.label>
+  <!-- EN: This bow shoots bodkin-tipped arrows, making it more effective against armored targets. -->
+  <PiercingArrows.description>Busur ini menembakkan anak panah berujung bodkin, membuatnya lebih efektif terhadap sasaran lapis baja.</PiercingArrows.description>
+  <PiercingArrows.traitAdjectives.0>tajam</PiercingArrows.traitAdjectives.0>
+  <PiercingArrows.traitAdjectives.1>tajam</PiercingArrows.traitAdjectives.1>
+  <PiercingArrows.traitAdjectives.2>tembus</PiercingArrows.traitAdjectives.2>
+  <PiercingArrows.traitAdjectives.3>pisau belati</PiercingArrows.traitAdjectives.3>
+  <!-- EN: piercing rounds -->
+  <PiercingRounds.label>putaran yang menusuk</PiercingRounds.label>
+  <!-- EN: This weapon fires rounds designed to penetrate thick armor. -->
+  <PiercingRounds.description>Senjata ini menembakkan peluru yang dirancang untuk menembus baju besi tebal.</PiercingRounds.description>
+  <PiercingRounds.traitAdjectives.0>tajam</PiercingRounds.traitAdjectives.0>
+  <PiercingRounds.traitAdjectives.1>tajam</PiercingRounds.traitAdjectives.1>
+  <PiercingRounds.traitAdjectives.3>tembus</PiercingRounds.traitAdjectives.3>
+  <!-- EN: tracking scope -->
+  <PrecisionScope.label>ruang lingkup pelacakan</PrecisionScope.label>
+  <!-- EN: This weapon's scope uses target recognition software to automate target tracking, making it faster to fire. -->
+  <PrecisionScope.description>Lingkup senjata ini menggunakan perangkat lunak pengenalan target untuk mengotomatiskan pelacakan target, sehingga menembak lebih cepat.</PrecisionScope.description>
+  <PrecisionScope.traitAdjectives.1>api cepat</PrecisionScope.traitAdjectives.1>
+  <!-- EN: pulse charger -->
+  <PulseCharger.label>pengisi daya pulsa</PulseCharger.label>
+  <!-- EN: This weapon is retrofitted with pulse-charge technology, imbuing bullets with unstable energy. The weapon was clearly not designed for this, dramatically lowering its accuracy. -->
+  <PulseCharger.description>Senjata ini dilengkapi dengan teknologi pulse-charge, yang memberikan energi tidak stabil pada peluru. Senjata itu jelas tidak dirancang untuk ini, sehingga menurunkan akurasinya secara drastis.</PulseCharger.description>
+  <PulseCharger.traitAdjectives.0>tembakan bermuatan</PulseCharger.traitAdjectives.0>
+  <PulseCharger.traitAdjectives.1>dibebankan</PulseCharger.traitAdjectives.1>
+  <PulseCharger.traitAdjectives.2>bermuatan pulsa</PulseCharger.traitAdjectives.2>
+  <!-- EN: quick reload -->
+  <QuickReload.label>isi ulang cepat</QuickReload.label>
+  <!-- EN: This weapon has a quick release-and-replace mechanism that makes it faster to reload. -->
+  <QuickReload.description>Senjata ini memiliki mekanisme pelepasan dan penggantian cepat yang membuatnya lebih cepat untuk mengisi ulang.</QuickReload.description>
+  <QuickReload.traitAdjectives.0>cepat</QuickReload.traitAdjectives.0>
+  <QuickReload.traitAdjectives.1>gesit</QuickReload.traitAdjectives.1>
+  <QuickReload.traitAdjectives.2>memuat cepat</QuickReload.traitAdjectives.2>
+  <QuickReload.traitAdjectives.3>tembakan cepat</QuickReload.traitAdjectives.3>
+  <QuickReload.traitAdjectives.4>beban cepat</QuickReload.traitAdjectives.4>
+  <!-- EN: rangefinder -->
+  <RangefinderScope.label>pengintai</RangefinderScope.label>
+  <!-- EN: This weapon's scope contains an advanced rangefinder, allowing it to fire further. -->
+  <RangefinderScope.description>Lingkup senjata ini berisi pengintai canggih, yang memungkinkannya menembak lebih jauh.</RangefinderScope.description>
+  <RangefinderScope.traitAdjectives.0>burung rajawali</RangefinderScope.traitAdjectives.0>
+  <RangefinderScope.traitAdjectives.1>penglihatan jauh</RangefinderScope.traitAdjectives.1>
+  <!-- EN: rapid fire -->
+  <RapidFire.label>api cepat</RapidFire.label>
+  <!-- EN: This weapon contains an improved self-loading mechanism. When firing bursts of multiple rounds, the time between each round is dramatically reduced. -->
+  <RapidFire.description>Senjata ini memiliki mekanisme pemuatan mandiri yang ditingkatkan. Saat menembakkan beberapa putaran, waktu antara setiap putaran berkurang drastis.</RapidFire.description>
+  <RapidFire.traitAdjectives.0>cepat</RapidFire.traitAdjectives.0>
+  <RapidFire.traitAdjectives.1>meletus</RapidFire.traitAdjectives.1>
+  <RapidFire.traitAdjectives.2>tembakan cepat</RapidFire.traitAdjectives.2>
+  <!-- EN: reinforced bow limbs -->
+  <ReinforcedLimbs.label>anggota badan busur yang diperkuat</ReinforcedLimbs.label>
+  <!-- EN: The limbs of this bow have been strengthened, allowing it to shoot further. -->
+  <ReinforcedLimbs.description>Anggota badan busur ini telah diperkuat, memungkinkannya menembak lebih jauh.</ReinforcedLimbs.description>
+  <ReinforcedLimbs.traitAdjectives.0>diperkuat</ReinforcedLimbs.traitAdjectives.0>
+  <!-- EN: shoddy sights -->
+  <ShoddySights.label>pemandangan jelek</ShoddySights.label>
+  <!-- EN: Defects in this weapon's sights decrease its accuracy at long ranges. -->
+  <ShoddySights.description>Cacat pada alat bidik senjata ini menurunkan akurasinya pada jarak jauh.</ShoddySights.description>
+  <ShoddySights.traitAdjectives.0>tidak akurat</ShoddySights.traitAdjectives.0>
+  <ShoddySights.traitAdjectives.1>tidak tepat</ShoddySights.traitAdjectives.1>
+  <!-- EN: shortened barrel -->
+  <ShortenedBarrel.label>barel yang diperpendek</ShortenedBarrel.label>
+  <!-- EN: This weapon's barrel has been sawn off, reducing its range but making it quicker to aim and fire. -->
+  <ShortenedBarrel.description>Laras senjata ini telah digergaji, mengurangi jangkauannya namun membuatnya lebih cepat dalam membidik dan menembak.</ShortenedBarrel.description>
+  <ShortenedBarrel.traitAdjectives.0>dipersingkat</ShortenedBarrel.traitAdjectives.0>
+  <ShortenedBarrel.traitAdjectives.1>digergaji</ShortenedBarrel.traitAdjectives.1>
+  <!-- EN: smoke launcher -->
+  <SmokeLauncher.label>peluncur asap</SmokeLauncher.label>
+  <!-- EN: This weapon has an attached smoke shell launcher. The shell releases smoke that obscures incoming shots and prevents turrets from locking on. Once fired, it must be reloaded using steel. -->
+  <SmokeLauncher.description>Senjata ini memiliki peluncur cangkang asap yang terpasang. Cangkangnya mengeluarkan asap yang mengaburkan tembakan masuk dan mencegah menara terkunci. Setelah ditembakkan, harus diisi ulang menggunakan baja.</SmokeLauncher.description>
+  <SmokeLauncher.abilityProps.chargeNoun>kerang</SmokeLauncher.abilityProps.chargeNoun>
+  <SmokeLauncher.abilityProps.cooldownGerund>pada waktu cooldown</SmokeLauncher.abilityProps.cooldownGerund>
+  <SmokeLauncher.traitAdjectives.0>merokok</SmokeLauncher.traitAdjectives.0>
+  <SmokeLauncher.traitAdjectives.1>menyembunyikan</SmokeLauncher.traitAdjectives.1>
+  <SmokeLauncher.traitAdjectives.2>berkabut</SmokeLauncher.traitAdjectives.2>
+  <!-- EN: pistol brace -->
+  <StabilizerBrace.label>penahan pistol</StabilizerBrace.label>
+  <!-- EN: This weapon has a stabilizing brace that connects to the user's arm, increasing its accuracy. -->
+  <StabilizerBrace.description>Senjata ini memiliki penahan penstabil yang terhubung ke lengan penggunanya sehingga meningkatkan akurasinya.</StabilizerBrace.description>
+  <StabilizerBrace.traitAdjectives.0>stabil</StabilizerBrace.traitAdjectives.0>
+  <StabilizerBrace.traitAdjectives.1>tepat</StabilizerBrace.traitAdjectives.1>
+  <StabilizerBrace.traitAdjectives.2>tepat</StabilizerBrace.traitAdjectives.2>
+  <StabilizerBrace.traitAdjectives.3>bersiap</StabilizerBrace.traitAdjectives.3>
+  <!-- EN: toxic pellets -->
+  <ToxPellets.label>pelet beracun</ToxPellets.label>
+  <!-- EN: This weapon fires chemical pellets which cause toxic buildup. -->
+  <ToxPellets.description>Senjata ini menembakkan pelet kimia yang menyebabkan penumpukan racun.</ToxPellets.description>
+  <ToxPellets.traitAdjectives.0>hijau</ToxPellets.traitAdjectives.0>
+  <ToxPellets.traitAdjectives.1>beracun</ToxPellets.traitAdjectives.1>
+  <ToxPellets.traitAdjectives.2>beracun</ToxPellets.traitAdjectives.2>
+  <ToxPellets.traitAdjectives.3>racun</ToxPellets.traitAdjectives.3>
+  <!-- EN: tox rounds -->
+  <ToxRounds.label>putaran racun</ToxRounds.label>
+  <!-- EN: This weapon fires rounds coated with toxic chemicals, which sicken wounded targets. -->
+  <ToxRounds.description>Senjata ini menembakkan peluru yang dilapisi bahan kimia beracun, yang membuat sasaran yang terluka menjadi sakit.</ToxRounds.description>
+  <ToxRounds.traitAdjectives.0>hijau</ToxRounds.traitAdjectives.0>
+  <ToxRounds.traitAdjectives.1>racun</ToxRounds.traitAdjectives.1>
+  <ToxRounds.traitAdjectives.2>bisa ular</ToxRounds.traitAdjectives.2>
+  <ToxRounds.traitAdjectives.3>berbisa</ToxRounds.traitAdjectives.3>
+  <ToxRounds.traitAdjectives.4>gigitan ular</ToxRounds.traitAdjectives.4>
+  <!-- EN: ugly -->
+  <Ugly.label>jelek</Ugly.label>
+  <!-- EN: This weapon was crafted with no respect for aesthetics. It looks like junk but gets the job done. Traders will pay less for it. -->
+  <Ugly.description>Senjata ini dibuat tanpa memperhatikan estetika. Itu terlihat seperti sampah tetapi menyelesaikan pekerjaan. Pedagang akan membayar lebih sedikit untuk itu.</Ugly.description>
+  <Ugly.traitAdjectives.0>raksasa</Ugly.traitAdjectives.0>
+  <Ugly.traitAdjectives.1>mentah</Ugly.traitAdjectives.1>
+  <Ugly.traitAdjectives.2>jelek</Ugly.traitAdjectives.2>
+  <PiercingRounds.traitAdjectives.2>sabot</PiercingRounds.traitAdjectives.2>
+  <IncendiaryRounds.traitAdjectives.6>napalm</IncendiaryRounds.traitAdjectives.6>
+  <EMPRounds.traitAdjectives.0>EMP</EMPRounds.traitAdjectives.0>
+  <HighPowerRounds.traitAdjectives.0>atlas</HighPowerRounds.traitAdjectives.0>
+  <IncendiaryPellets.traitAdjectives.6>promethean</IncendiaryPellets.traitAdjectives.6>
+  <PiercingArrows.traitAdjectives.4>anti-armor</PiercingArrows.traitAdjectives.4>
+  <BroadheadArrows.traitAdjectives.1>broadhead</BroadheadArrows.traitAdjectives.1>
+  <PrecisionScope.traitAdjectives.0>trackscope</PrecisionScope.traitAdjectives.0>
+  <EMPPulser.traitAdjectives.1>EMP</EMPPulser.traitAdjectives.1>
+  <EMPLauncher.traitAdjectives.0>EMP</EMPLauncher.traitAdjectives.0>
+  <BioferriteBurner.label>pembakar bioferrit</BioferriteBurner.label>
+  <BioferriteBurner.description>Senjata ini memiliki unit penyembur api bertenaga bioferrit. Pembakarnya menghasilkan semburan api dari muatan bioferrit bertekanan. Setelah digunakan, senjata harus dimuat ulang menggunakan bioferrit.</BioferriteBurner.description>
+  <BioferriteBurner.abilityProps.chargeNoun>muatan burner</BioferriteBurner.abilityProps.chargeNoun>
+  <BioferriteBurner.abilityProps.cooldownGerund>dalam pendinginan</BioferriteBurner.abilityProps.cooldownGerund>
+  <BioferriteBurner.traitAdjectives.0>menyala</BioferriteBurner.traitAdjectives.0>
+  <BioferriteBurner.traitAdjectives.1>api</BioferriteBurner.traitAdjectives.1>
+  <BioferriteBurner.traitAdjectives.2>berapi-api</BioferriteBurner.traitAdjectives.2>
+  <BioferriteBurner.traitAdjectives.3>terbakar</BioferriteBurner.traitAdjectives.3>
+</LanguageData>

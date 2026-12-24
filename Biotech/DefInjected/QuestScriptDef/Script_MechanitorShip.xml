@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MechanitorShip.questContentRules.rulesStrings>
+    <li>mechanitorShuttleCrashedLetterLabel-&gt;kapal mekanitor</li>
+    <li>mechanitorShuttleCrashedLetterText-&gt;Kapal mekanitor yang membawa mekanoid liar jatuh di dekat sini. Mekanoid akan keluar dari kapal yang jatuh dan bersiap bertempur.</li>
+    <li>assaultBeginLetterLabel-&gt;serangan mekanoid</li>
+    <li>assaultBeginLetterText-&gt;Mekanoid liar bergerak menyerang koloni!</li>
+    <li>mechlinkAvailableLetterLabel-&gt;mechlink milik [mechanitor_nameDef] tersedia</li>
+    <li>mechlinkAvailableLetterText-&gt;Kapal yang jatuh itu membawa jasad mekanitor kuno.\n\nEkstrak mechlink [mechanitor_possessive] dengan memilih seorang kolonis lalu mengeklik kanan jasad itu.</li>
+  </MechanitorShip.questContentRules.rulesStrings>
+  <MechanitorShip.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Kamu telah mendekripsi transponder kuno yang menunjukkan lokasi kapal mekanoid di orbit. Kapal itu rusak parah, tetapi kamu dapat mengirim sinyal untuk membuatnya mendarat di dekat sini.\n\nKapal itu berisi jasad mekanitor yang telah lama meninggal. Mekanitor dapat membuat dan mengendalikan mekanoid untuk bekerja dan bertempur. Dengan mengekstrak mechlink mekanitor yang telah meninggal, kamu dapat menjadikan salah satu kolonis sebagai mekanitor.\n\nWaspada—kapal itu juga berisi mekanoid bermusuhan. Kelompok mekanoid terdiri atas:\n\n[mechList]</li>
+  </MechanitorShip.questDescriptionRules.rulesStrings>
+    <!-- EN:
+    <li>questName->[shipAdjective] [shipNoun]</li>
+    <li>shipAdjective->mechanitor</li>
+    <li>shipAdjective->the overseer's</li>
+    <li>shipAdjective->ancient</li>
+    <li>shipAdjective->mechanoid</li>
+    <li>shipNoun->ship</li>
+    <li>shipNoun->shuttle</li>
+    <li>shipNoun->craft</li>
+    <li>shipNoun->wreck</li>
+    <li>shipNoun->wreckage</li>
+    <li>shipNoun->transport</li>
+  -->
+  <MechanitorShip.questNameRules.rulesStrings>
+    <li>questName-&gt;[shipAdjective] [shipNoun]</li>
+    <li>shipAdjective-&gt;mekanitor</li>
+    <li>shipAdjective-&gt;milik pengawas</li>
+    <li>shipAdjective-&gt;kuno</li>
+    <li>shipAdjective-&gt;mekanoid</li>
+    <li>shipNoun-&gt;kapal</li>
+    <li>shipNoun-&gt;pesawat ulang-alik</li>
+    <li>shipNoun-&gt;wahana</li>
+    <li>shipNoun-&gt;bangkai kapal</li>
+    <li>shipNoun-&gt;reruntuhan kapal</li>
+    <li>shipNoun-&gt;pengangkut</li>
+  </MechanitorShip.questNameRules.rulesStrings>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: convert -->
+  <Convert.label>konversi</Convert.label>
+  <!-- EN: Wardens will attempt to convert the prisoner to their ideoligion. -->
+  <Convert.description>Sipir akan mencoba mengonversi tahanan ke ideologi mereka.</Convert.description>
+  <!-- EN: enslave -->
+  <Enslave.label>perbudak</Enslave.label>
+  <!-- EN: Wardens will threaten the prisoner to reduce their will. Once they have no will left, the warden will enslave them. -->
+  <Enslave.description>Sipir akan mengancam tahanan untuk mengurangi kemauannya. Begitu tidak ada kemauan tersisa, sipir akan memperbudak mereka.</Enslave.description>
+  <!-- EN: reduce will only -->
+  <ReduceWill.label>hanya kurangi kemauan</ReduceWill.label>
+  <!-- EN: Wardens will threaten the prisoner to reduce their will, but won't enslave them. -->
+  <ReduceWill.description>Sipir akan mengancam tahanan untuk mengurangi kemauannya, tetapi tidak akan memperbudak mereka.</ReduceWill.description>
+</LanguageData>

@@ -1,0 +1,178 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <ManualPriorities>Prioritas manual</ManualPriorities>
+  <HigherPriority>prioritas lebih tinggi</HigherPriority>
+  <LowerPriority>prioritas lebih rendah</LowerPriority>
+  <RelevantSkills>Keahlian terkait: {0}\nRata-rata keahlian terkait: {1}</RelevantSkills>
+  <ClickToJumpTo>Klik untuk menuju:</ClickToJumpTo>
+  <CannotDoThisWork>{1_labelShort} tidak bisa mengerjakan jenis pekerjaan ini.</CannotDoThisWork>
+  <NoneBrackets>(tidak ada)</NoneBrackets>
+  <IncapableOfWorkTypeBecauseOfCapacities>Kolonis ini tidak dapat melakukan pekerjaan jenis ini karena kondisi kesehatannya.</IncapableOfWorkTypeBecauseOfCapacities>
+  <EmergencyWorkMarker>D</EmergencyWorkMarker>
+  <SelectedWorkTypeWithVeryBadSkill>Peringatan: Rata-rata keahlian terkait sangat rendah.</SelectedWorkTypeWithVeryBadSkill>
+  <PriorityOneDoneFirst>Prioritas 1 dikerjakan lebih dahulu. Prioritas 4 dikerjakan terakhir.</PriorityOneDoneFirst>
+  <Priority0>Tidak dikerjakan</Priority0>
+  <Priority1>Prioritas tertinggi</Priority1>
+  <Priority2>Prioritas tinggi</Priority2>
+  <Priority3>Prioritas normal</Priority3>
+  <Priority4>Prioritas rendah</Priority4>
+  <PawnFactionInfo>{0}\n\nFaksi yang saat ini menjadi bagian dari {1_nameDef}.\n\nKlik untuk melihat faksi.</PawnFactionInfo>
+  <WorkDisabledByBackstory>Dinonaktifkan oleh latar belakang {0}</WorkDisabledByBackstory>
+  <WorkDisabledByTrait>Dinonaktifkan oleh sifat {0}</WorkDisabledByTrait>
+  <WorkDisabledByQuest>Dinonaktifkan oleh misi “{0}”</WorkDisabledByQuest>
+  <Unchangeable>Tidak dapat diubah</Unchangeable>
+  <ClearForcedApparel>Hapus paksaan</ClearForcedApparel>
+  <ApparelForcedLower>dipaksakan</ApparelForcedLower>
+  <ApparelLockedLower>dikunci</ApparelLockedLower>
+  <ForcedApparel>Pakaian wajib</ForcedApparel>
+  <AssignTabEdit>Ubah</AssignTabEdit>
+  <ManageApparelPolicies>Kelola kebijakan pakaian</ManageApparelPolicies>
+  <ManageDrugPolicies>Kelola kebijakan obat</ManageDrugPolicies>
+  <ManageFoodPolicies>Kelola kebijakan makanan</ManageFoodPolicies>
+  <ManageReadingPolicies>Kelola kebijakan membaca</ManageReadingPolicies>
+  <Copy>Salin</Copy>
+  <Paste>Tempel</Paste>
+  <AllowedArea>Area yang diizinkan</AllowedArea>
+  <Master>Pemilik</Master>
+  <PregnantIconDesc>Hamil ({0} / {1})</PregnantIconDesc>
+  <BondedTo>Terikat dengan</BondedTo>
+  <SterilizeAnimal>Sterilkan hewan.</SterilizeAnimal>
+  <AnimalAlreadySterile>Hewan sudah steril.</AnimalAlreadySterile>
+  <IsPredator>Makhluk ini adalah pemangsa. Saat lapar, ia akan memburu makhluk yang lebih kecil, mungkin termasuk manusia.</IsPredator>
+  <IsInMentalState>Makhluk ini sedang mengalami kondisi mental: {0}</IsInMentalState>
+  <Hostile>Bermusuhan</Hostile>
+  <Ally>Sekutu</Ally>
+  <HostileLower>bermusuhan</HostileLower>
+  <AllyLower>sekutu</AllyLower>
+  <DefeatedLower>dikalahkan</DefeatedLower>
+  <HostileTo>Musuh {0}</HostileTo>
+  <EnemyOf>Musuh dari: </EnemyOf>
+  <RecentEvents>Peristiwa terbaru</RecentEvents>
+  <OngoingEvents>Peristiwa berlangsung</OngoingEvents>
+  <CurrentGoodwillTip_PermanentEnemy>Faksi ini selamanya bermusuhan. Mereka akan menyerang permukiman dan karavanmu. Hubungan dengan mereka tidak akan pernah membaik karena alasan apa pun.</CurrentGoodwillTip_PermanentEnemy>
+  <CurrentGoodwillTip_Ally>Faksi ini adalah sekutu. Mereka akan mengirim petarung untuk membantumu jika mampu. Jika hubungan turun di bawah {0}, mereka akan menjadi netral.</CurrentGoodwillTip_Ally>
+  <CurrentGoodwillTip_Neutral>Faksi ini netral. Mereka akan berdagang dan berbicara denganmu dengan bebas. Jika hubungan turun di bawah {0}, mereka akan bermusuhan. Jika hubungan naik di atas {1}, mereka akan menjadi sekutu dan aktif membantumu.</CurrentGoodwillTip_Neutral>
+  <CurrentGoodwillTip_Hostile>Faksi ini bermusuhan. Mereka akan menyerang permukiman dan karavanmu. Jika hubungan naik di atas {0}, mereka akan menjadi netral.</CurrentGoodwillTip_Hostile>
+  <Friend>Teman</Friend>
+  <Rival>Saingan</Rival>
+  <Acquaintance>Kenalan</Acquaintance>
+  <Graph>Grafik</Graph>
+  <Messages>Pesan</Messages>
+  <Statistics>Statistik</Statistics>
+  <SelectGraph>Pilih grafik</SelectGraph>
+  <Last30Days>30 hari terakhir</Last30Days>
+  <Last100Days>100 hari terakhir</Last100Days>
+  <Last300Days>300 hari terakhir</Last300Days>
+  <AllDays>Semua</AllDays>
+  <Value>Nilai</Value>
+  <External>Eksternal</External>
+  <ShowLetters>Tampilkan surat</ShowLetters>
+  <ShowMessages>Tampilkan pesan</ShowMessages>
+  <PinArchivableTip>Sematkan atau lepaskan sematan pesan ini.\n\nPesan tanpa sematan yang paling lama akan dihapus otomatis dari daftar setelah mencapai batas {0} pesan.</PinArchivableTip>
+  <NoMessages>tidak ada pesan</NoMessages>
+  <Playtime>Waktu bermain</Playtime>
+  <Storyteller>Pencerita</Storyteller>
+  <ThisMapColonyWealthTotal>Kekayaan koloni (peta ini)</ThisMapColonyWealthTotal>
+  <ThisMapColonyWealthItems>Kekayaan koloni (barang) (peta ini)</ThisMapColonyWealthItems>
+  <ThisMapColonyWealthBuildings>Kekayaan koloni (bangunan) (peta ini)</ThisMapColonyWealthBuildings>
+  <ThisMapColonyWealthColonistsAndTameAnimals>Kekayaan koloni (orang dan hewan jinak) (peta ini)</ThisMapColonyWealthColonistsAndTameAnimals>
+  <NumThreatBigs>Ancaman besar</NumThreatBigs>
+  <NumEnemyRaids>Serangan musuh</NumEnemyRaids>
+  <ThisMapDamageTaken>Kerusakan yang diterima (peta ini)</ThisMapDamageTaken>
+  <ColonistsKilled>Kolonis terbunuh</ColonistsKilled>
+  <ColonistsLaunched>Kolonis diluncurkan ke luar angkasa</ColonistsLaunched>
+  <Research>Penelitian</Research>
+  <Study>Pelajari</Study>
+  <StudyThing>Pelajari {0}</StudyThing>
+  <Unresearched>Belum diteliti</Unresearched>
+  <Finished>Selesai</Finished>
+  <InProgress>Sedang berlangsung</InProgress>
+  <Locked>Terkunci</Locked>
+  <Prerequisites>Prasyarat</Prerequisites>
+  <ResearchTechprintRequirement>Cetak teknologi dibutuhkan {0} / {1}</ResearchTechprintRequirement>
+  <InsufficientTechprintsApplied>Cetak teknologi yang diterapkan belum cukup ({0} / {1})</InsufficientTechprintsApplied>
+  <PrerequisitesNotCompleted>Prasyarat belum dipenuhi</PrerequisitesNotCompleted>
+  <NoProjectSelected>Tidak ada proyek aktif.</NoProjectSelected>
+  <ActiveProjectPlural>Proyek aktif</ActiveProjectPlural>
+  <ActiveProject>Proyek aktif</ActiveProject>
+  <StopResearch>Hentikan penelitian</StopResearch>
+  <MissingRequiredResearchFacilities>Fasilitas penelitian yang diperlukan belum tersedia</MissingRequiredResearchFacilities>
+  <RequiredResearchBench>Meja penelitian yang diperlukan</RequiredResearchBench>
+  <RequiredResearchBenchFacilities>Fasilitas meja penelitian yang diperlukan</RequiredResearchBenchFacilities>
+  <ResearchCostComparison>Biaya dasar proyek {0} menjadi {1} bagimu karena tingkat teknologimu.</ResearchCostComparison>
+  <ResearchTechprintsFromFactions>Cetak teknologi tersedia dari faksi-faksi berikut melalui perdagangan dan misi:</ResearchTechprintsFromFactions>
+  <TechLevelTooLow>Tingkat teknologi faksimu adalah {0}, sedangkan proyek ini membutuhkan tingkat {1}. Kecepatan penelitian dikalikan {2}.</TechLevelTooLow>
+  <UnlockedWith>Terbuka dengan</UnlockedWith>
+  <UnknownResearchDescription>Teliti satu atau beberapa prasyarat proyek ini untuk menemukannya.</UnknownResearchDescription>
+  <UnknownResearch>tidak diketahui</UnknownResearch>
+  <FactionsTab>Faksi</FactionsTab>
+  <NoFactions>Tidak ada faksi yang diketahui</NoFactions>
+  <AvailableQuests>Tersedia</AvailableQuests>
+  <ActiveQuests>Aktif</ActiveQuests>
+  <HistoricalQuests>Riwayat</HistoricalQuests>
+  <NoQuestSelected>tidak ada misi yang dipilih</NoQuestSelected>
+  <AppearedDaysAgo>Muncul {0} hari lalu</AppearedDaysAgo>
+  <AppearedOn>Muncul pada {0}</AppearedOn>
+  <AcceptedAgo>Diterima {0} lalu</AcceptedAgo>
+  <AcceptedOn>Diterima pada {0}</AcceptedOn>
+  <AcceptedAgoBy>Diterima {0} lalu oleh {1}</AcceptedAgoBy>
+  <AcceptedOnBy>Diterima pada {0} oleh {1}</AcceptedOnBy>
+  <QuestExpiresIn>Kedaluwarsa dalam {0}</QuestExpiresIn>
+  <QuestExpiresOn>Kedaluwarsa pada {0}</QuestExpiresOn>
+  <QuestAveragePawnMood>Rata-rata suasana hati tamu (sebelumnya {0}): {1}</QuestAveragePawnMood>
+  <QuestAveragePawnMoodTargets>Rata-rata suasana hati {0} selama {1} sebelumnya</QuestAveragePawnMoodTargets>
+  <ShuttleArrivesIn>Pesawat ulang-alik tiba dalam {0}</ShuttleArrivesIn>
+  <ShuttleArrivesOn>Pesawat ulang-alik tiba pada {0}</ShuttleArrivesOn>
+  <ShuttleDepartsIn>Pesawat ulang-alik berangkat dalam {0}</ShuttleDepartsIn>
+  <ShuttleDepartsOn>Pesawat ulang-alik berangkat pada {0}</ShuttleDepartsOn>
+  <GuestsDepartsIn>Tamu berangkat dalam {0}</GuestsDepartsIn>
+  <GuestsDepartsOn>Tamu berangkat pada {0}</GuestsDepartsOn>
+  <QuestFinishedAgo>Selesai {0} lalu</QuestFinishedAgo>
+  <AcceptQuest>Terima misi</AcceptQuest>
+  <AcceptWith>Terima dengan {0_labelShort}</AcceptWith>
+  <AcceptQuestFor>Terima untuk</AcceptQuestFor>
+  <AcceptQuestForTip>Klik untuk menerima misi ini demi hadiah tersebut.</AcceptQuestForTip>
+  <QuestOutcomeInfo_OfferExpired>Tawaran telah kedaluwarsa.</QuestOutcomeInfo_OfferExpired>
+  <QuestOutcomeInfo_UnknownOrSuccess>Kamu menyelesaikan misi ini.</QuestOutcomeInfo_UnknownOrSuccess>
+  <QuestOutcomeInfo_Failed>Kamu gagal menyelesaikan misi ini.</QuestOutcomeInfo_Failed>
+  <QuestOutcomeInfo_Invalid>Misi ini menjadi tidak valid sebelum diterima.</QuestOutcomeInfo_Invalid>
+  <JumpToTargetCustom>Lompat ke {0}</JumpToTargetCustom>
+  <SelectHiveTargets>Pilih sarang</SelectHiveTargets>
+  <QuestChallengeRatingTip>Tingkat tantangan. Ini adalah perkiraan umum kesulitan misi dibandingkan dengan kekuatanmu saat ini. Misi yang lebih menantang memberikan hadiah lebih besar.\n\n1: Normal\n2: Sulit\n3: Ekstrem\n4: Maksimum</QuestChallengeRatingTip>
+  <QuestAcceptanceRequirementsDescription>Untuk menerima misi ini, kamu membutuhkan</QuestAcceptanceRequirementsDescription>
+  <QuestBedroomRequirementsUnsatisfied>kamar tidur kosong yang memenuhi persyaratan gelar</QuestBedroomRequirementsUnsatisfied>
+  <QuestBedroomRequirementsUnsatisfiedSingle>sebuah kamar tidur kosong yang memenuhi persyaratan gelar</QuestBedroomRequirementsUnsatisfiedSingle>
+  <QuestThroneRoomRequirementsUnsatisfied>ruang takhta yang memenuhi persyaratan {PAWN_definite} untuk gelar {TITLE}</QuestThroneRoomRequirementsUnsatisfied>
+  <QuestNoThroneRoom>tetapkan takhta untuk {PAWN_definite}</QuestNoThroneRoom>
+  <QuestNoColonistWithTitle>kolonis dengan gelar {0}</QuestNoColonistWithTitle>
+  <QuestPawnNotOnColonyMap>{PAWN_definite} berada di koloni rumahmu</QuestPawnNotOnColonyMap>
+  <QuestRequiresNoDangerOnMap>peta bebas dari musuh faksi pemberi</QuestRequiresNoDangerOnMap>
+  <QuestRequiresResearch>{PROJECT_label} telah diteliti.</QuestRequiresResearch>
+  <QuestCanNotStartUntilBestowingCeremonyFinished>selesaikan misi upacara penganugerahan yang sedang berlangsung</QuestCanNotStartUntilBestowingCeremonyFinished>
+  <ChooseRewards>Pilihan hadiah</ChooseRewards>
+  <ChooseRewardsDesc>Beri tahu faksi lain jenis hadiah yang kamu inginkan untuk misi mendatang. Ini tidak memengaruhi misi yang sudah ditawarkan.</ChooseRewardsDesc>
+  <AcceptRoyalFavor>Terima {FACTION_royalFavorLabel}</AcceptRoyalFavor>
+  <AcceptRoyalFavorDesc>Tentukan apakah kamu ingin menerima hadiah {FACTION_royalFavorLabel} dari {FACTION_name}.\n\nJika dinonaktifkan, {FACTION_name} akan menawarkan jenis hadiah lain.\n\nPengaturan ini hanya memengaruhi misi yang baru ditawarkan.</AcceptRoyalFavorDesc>
+  <AcceptGoodwill>Terima niat baik</AcceptGoodwill>
+  <AcceptGoodwillDesc>Tentukan apakah kamu ingin menerima hadiah berupa peningkatan hubungan dengan {FACTION_name}.\n\nJika dinonaktifkan, {FACTION_name} akan menawarkan jenis hadiah lain.\n\nPengaturan ini hanya memengaruhi misi yang baru dibuat.</AcceptGoodwillDesc>
+  <RoyalFavorOn>Kamu saat ini memilih untuk menerima {FACTION_royalFavorLabel}.</RoyalFavorOn>
+  <RoyalFavorOff>Kamu saat ini memilih untuk tidak menerima {FACTION_royalFavorLabel}.</RoyalFavorOff>
+  <GoodwillTip>Niat baik {0_name} akan meningkat sebesar {1}.\n\nNiat baik saat ini: {4} ({5}).\n\nNiat baik mengukur hubungan umum antar-faksi. Jika turun di bawah {2}, faksi itu akan bermusuhan dan menyerang permukiman serta karavanmu. Jika naik di atas {3}, faksi itu akan menjadi sekutumu dan mengirim petarung untuk membantu jika mampu. Jika tidak, faksi itu tetap netral dan akan berdagang serta berbicara denganmu dengan bebas.</GoodwillTip>
+  <PawnQuestReward>{0_labelShort} bergabung</PawnQuestReward>
+  <QuestBetrayalOffer>Tawaran pengkhianatan: tersisa {0} sasaran</QuestBetrayalOffer>
+  <QuestBetrayalOfferTip>{0} akan memberimu hadiah jika semua anggota {1} dibunuh.</QuestBetrayalOfferTip>
+  <QuestRequiredPlayerWealth>kekayaan koloni setidaknya {0}</QuestRequiredPlayerWealth>
+  <QuestAlliedTo>bersekutu dengan {0}</QuestAlliedTo>
+  <QuestHostileTo>bermusuhan dengan {0}</QuestHostileTo>
+  <QuestNeutralTo>netral terhadap {0}</QuestNeutralTo>
+  <QuestRequiredThingStudied>telah mempelajari {0_labelShort}</QuestRequiredThingStudied>
+  <QuestRequiredLayer>tidak dapat menerima {GERUND} {LAYER}</QuestRequiredLayer>
+  <QuestNotSpace>tidak dapat menerima di luar angkasa</QuestNotSpace>
+  <CreatesNeed>Menimbulkan kebutuhan</CreatesNeed>
+  <ChangeDefaults>Ubah nilai bawaan...</ChangeDefaults>
+  <ClickToEdit>Klik untuk mengedit</ClickToEdit>
+  <AssignButton>Tetapkan</AssignButton>
+  <UnassignButton>Batalkan penetapan</UnassignButton>
+  <BookMentalBreakChance>Peluang gangguan mental</BookMentalBreakChance>
+  <BookJoyFactor>Pengali peningkatan rekreasi</BookJoyFactor>
+</LanguageData>

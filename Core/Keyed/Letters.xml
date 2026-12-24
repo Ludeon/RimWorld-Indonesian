@@ -1,0 +1,243 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <JumpToLocation>Lompat ke lokasi</JumpToLocation>
+  <PostponeLetter>Tunda</PostponeLetter>
+  <RejectLetter>Tolak</RejectLetter>
+  <ReadMore>Baca selengkapnya</ReadMore>
+  <MoreLetters>Ada {0} surat lagi</MoreLetters>
+  <LetterLabelFirstSummerWarning>Musim panas</LetterLabelFirstSummerWarning>
+  <FirstSummerWarning>Musim panas telah tiba! Namun, musim dingin akan datang.\n\nTanaman panganmu tidak akan tumbuh dalam dinginnya musim dingin. Pastikan persediaan makananmu cukup untuk bertahan hidup. Kamu bisa membangun lemari pendingin agar makanan tidak membusuk.\n\nUntuk bersiap menghadapi musim dingin, beli, curi, atau buat parka; jika tidak, kamu akan kedinginan saat keluar.</FirstSummerWarning>
+  <LetterRelationsChange_Hostile>Hubungan dengan {0} memburuk sepenuhnya. Kini mereka memusuhimu.</LetterRelationsChange_Hostile>
+  <LetterRelationsChange_HostileGoodwillDescription>Mereka akan berkala menyerang koloni dan karavanmu serta menolak berdagang denganmu. Untuk memperbaiki hubungan, kamu masih bisa memberi mereka hadiah melalui karavan atau kapsul pengangkut.\n\nIni terjadi karena niat baik ({0}) turun di bawah {1}. Untuk memulihkan hubungan netral, niat baik harus kembali mencapai {2}.</LetterRelationsChange_HostileGoodwillDescription>
+  <LetterRelationsChange_HostileGoodwillDescription_NoGifting>Mereka akan berkala menyerang koloni dan karavanmu serta menolak berdagang denganmu.\n\nIni terjadi karena niat baik ({0}) turun di bawah {1}. Untuk memulihkan hubungan netral, niat baik harus kembali mencapai {2}.</LetterRelationsChange_HostileGoodwillDescription_NoGifting>
+  <LetterRelationsChange_NeutralFromHostile>Hubungan dengan {0} membaik. Kini mereka menganggapmu netral dan tidak akan menyerangmu lagi.</LetterRelationsChange_NeutralFromHostile>
+  <LetterRelationsChange_NeutralFromHostileGoodwillDescription>Ini terjadi karena niat baik ({1}) naik melewati {2}. Jika niat baik turun di bawah {3}, {0} akan kembali bermusuhan. Jika niat baik naik di atas {4}, mereka akan menjadi sekutumu dan berperang untukmu.</LetterRelationsChange_NeutralFromHostileGoodwillDescription>
+  <LetterRelationsChange_NeutralFromAlly>Hubungan dengan {0} memburuk. Kini mereka menganggapmu netral, bukan sekutu.</LetterRelationsChange_NeutralFromAlly>
+  <LetterRelationsChange_NeutralFromAllyGoodwillDescription>Mereka masih akan berinteraksi denganmu secara damai, tetapi tidak lagi mengirim petarung untuk membantumu saat terancam.\n\nIni terjadi karena niat baik ({1}) turun di bawah {2}. Jika turun di bawah {3}, {0} akan bermusuhan. Jika naik di atas {4}, mereka akan kembali menjadi sekutumu.</LetterRelationsChange_NeutralFromAllyGoodwillDescription>
+  <LetterRelationsChange_Ally>Hubungan dengan {0} menjadi sangat erat. Kini mereka menganggapmu sekutu.</LetterRelationsChange_Ally>
+  <LetterRelationsChange_AllyGoodwillDescription>Sekutu terkadang datang untuk membantumu melawan musuh saat kamu diserang. Kamu juga bisa meminta bantuan mereka kapan saja dengan membayar niat baik.\n\nKalian menjadi sekutu karena niat baikmu ({0}) naik melewati {1}. Jika turun di bawah {2}, hubungan akan kembali netral.</LetterRelationsChange_AllyGoodwillDescription>
+  <goodwill>niat baik</goodwill>
+  <Neutral>Netral</Neutral>
+  <NeutralLower>netral</NeutralLower>
+  <Death>Kematian</Death>
+  <ShortCircuitRain>{1_label} mengalami korsleting akibat hujan dan memicu kebakaran.</ShortCircuitRain>
+  <LetterLabelAreaRevealed>Area ditemukan</LetterLabelAreaRevealed>
+  <AreaRevealed>Sebuah area baru telah ditemukan.</AreaRevealed>
+  <AreaRevealedWithMechanoids>Sebuah area baru telah ditemukan. Di dalamnya terdapat mekanoid kuno yang bermusuhan.</AreaRevealedWithMechanoids>
+  <RoofCollapsed>Atap runtuh karena terlalu jauh dari penyangga mana pun.</RoofCollapsed>
+  <TheseThingsCrushed>Benda-benda ini tertimpa:</TheseThingsCrushed>
+  <NothingCrushed>Tidak ada yang tertimpa.</NothingCrushed>
+  <LetterLabelRoofCollapsed>Atap runtuh</LetterLabelRoofCollapsed>
+  <RecruitSuccess>{0} berhasil merekrut {1} (peluang {2}).</RecruitSuccess>
+  <RecruitFail>{0} gagal merekrut {1} (peluang {2}).</RecruitFail>
+  <RelatedPawnInvolvedInQuest>Hubungan {PAWN_nameDef} dengan {RELATIVE_labelShort}: {1}. Jika {PAWN_nameDef} meninggal, {RELATIVE_labelShort} akan berduka lama. Namun, jika kamu berhasil menyelamatkan {PAWN_nameDef}, {RELATIVE_labelShort} akan sangat bahagia untuk waktu yang lama.</RelatedPawnInvolvedInQuest>
+  <LetterLabelBirthday>Ulang tahun</LetterLabelBirthday>
+  <BirthdayChronological>Hari ini ulang tahun kronologis {0}! Secara biologis, usia {1} adalah {3} tahun.\n\nSecara kronologis, usia {1} baru saja mencapai {2}.\n\nPerlu diketahui, orang tidak bertambah tua selama tidur krio; karena itu, ulang tahun kronologis berbeda dari ulang tahun biologis.</BirthdayChronological>
+  <LetterBirthdayBiological>{0_nameFull} telah mencapai usia biologis {1}.</LetterBirthdayBiological>
+  <BirthdayBiologicalAgeInjuries>Sayangnya, {0_nameFull} mengalami penyakit berikut akibat penuaan</BirthdayBiologicalAgeInjuries>
+  <LetterLabelNewDisease>Penyakit</LetterLabelNewDisease>
+  <NewDisease>{PAWN} jatuh sakit akibat {1}.\n\nPastikan tersedia tempat tidur medis dan dokter. Pastikan {PAWN_definite} mendapat perawatan yang tepat dan menghabiskan waktu sebanyak mungkin di tempat tidur.</NewDisease>
+  <NewPartDisease>{PAWN} jatuh sakit akibat {3}. Infeksi berada di bagian tubuh {PAWN_possessive} {1}.\n\nPastikan tersedia tempat tidur medis dan dokter. Pastikan {PAWN_definite} mendapat perawatan yang tepat dan menghabiskan waktu sebanyak mungkin di tempat tidur.</NewPartDisease>
+  <NewDiseaseAnimal>{PAWN_labelShort} terserang penyakit: {1}</NewDiseaseAnimal>
+  <NewPartDiseaseAnimal>{PAWN_labelShort} terserang penyakit: {3} pada bagian tubuh {PAWN_possessive} {1}</NewPartDiseaseAnimal>
+  <PawnWasFormerlyColonist>{0} dahulu merupakan anggota faksimu.</PawnWasFormerlyColonist>
+  <PawnWasFormerlyLodger>Kamu pernah menampung {0}.</PawnWasFormerlyLodger>
+  <PawnHasTheseRelationshipsWithColonists>{1_labelShort} memiliki hubungan berikut dengan kolonis-kolonismu:</PawnHasTheseRelationshipsWithColonists>
+  <LetterLabelAncientShrineWarning>Bahaya kuno</LetterLabelAncientShrineWarning>
+  <AncientShrineWarning>Saat {PAWN_nameDef} mendekati tembok kuno, perasaan tidak enak menyelimuti {PAWN_objective}. {PAWN_pronoun} tidak tahu sebabnya, tetapi {PAWN_pronoun} merasa bangunan berdebu ini mungkin menyimpan bahaya besar.</AncientShrineWarning>
+  <StruckMineable>Kita menemukan {0}!</StruckMineable>
+  <LetterLabelAnimalManhunterRevenge>Balas dendam {0}</LetterLabelAnimalManhunterRevenge>
+  <AnimalManhunterFromDamage>{1_indefinite} menyerang setelah terluka!\n\nIa akan memburu makhluk humanoid yang dapat dijangkaunya. Ia akan tenang kembali setelah tidur.</AnimalManhunterFromDamage>
+  <AnimalManhunterFromTaming>{1_indefinite} menyerang karena upaya penjinakan gagal!</AnimalManhunterFromTaming>
+  <AnimalManhunterOthers>{1_kindBasePlural} lain di dekatnya juga menjadi murka!</AnimalManhunterOthers>
+  <LetterFriendlyTrapSprungLabel>{1_labelShort} terkena jebakan</LetterFriendlyTrapSprungLabel>
+  <LetterFriendlyTrapSprung>{1_labelShort} tidak sengaja mengaktifkan jebakan dan terluka karenanya.</LetterFriendlyTrapSprung>
+  <LetterHealthComplications>{PAWN_labelShort} mengalami kondisi kesehatan:\n\n  {1}\n\nPenyebabnya:\n\n  {2}</LetterHealthComplications>
+  <LetterHealthComplicationsLabel>{PAWN_labelShort}: {1}</LetterHealthComplicationsLabel>
+  <LetterHediffFromRandomHediffGiver>{PAWN_labelShort} mengalami kondisi kesehatan: {1}.</LetterHediffFromRandomHediffGiver>
+  <LetterHediffFromRandomHediffGiverLabel>{PAWN_labelShort}: {1}</LetterHediffFromRandomHediffGiverLabel>
+  <LetterLeadersDeathLabel>{1} meninggal: {0}</LetterLeadersDeathLabel>
+  <LetterLeadersDeath>{OLDLEADER_nameFull}, {1} dari {0}, telah meninggal.</LetterLeadersDeath>
+  <LetterLeaderChangedLabel>{1} baru: {0}</LetterLeaderChangedLabel>
+  <LetterLeaderChanged>{OLDLEADER_nameFull} bukan lagi {1} dari {0}.</LetterLeaderChanged>
+  <LetterNewLeader>{0} yang baru adalah {NEWLEADER_nameFull}.</LetterNewLeader>
+  <FinalStraw>Penyebab terakhirnya: {0}</FinalStraw>
+  <MentalStateReason_Mood>Ini terjadi karena suasana hati yang buruk.</MentalStateReason_Mood>
+  <MentalStateReason_Trait>Ini terjadi karena sifat: {0}.</MentalStateReason_Trait>
+  <MentalStateReason_Hediff>Ini terjadi karena: {0}.</MentalStateReason_Hediff>
+  <MentalStateReason_BondedHumanDeath>Ini terjadi karena {0_definite} meninggal.</MentalStateReason_BondedHumanDeath>
+  <LastFactionRelationsEvent>Peristiwa terakhir adalah</LastFactionRelationsEvent>
+  <ViewRelatedQuest>Lihat misi terkait</ViewRelatedQuest>
+  <ViewQuest>Lihat misi</ViewQuest>
+  <LastEventsInLife>Peristiwa terakhir dalam hidup {PAWN_definite}</LastEventsInLife>
+  <LetterInspirationBeginThanksToHighMoodPart>Berkat suasana hati yang baik, [PAWN_nameIndef] mendapat inspirasi!</LetterInspirationBeginThanksToHighMoodPart>
+  <LetterLabelNoticedRelatedPawns>Hubungan</LetterLabelNoticedRelatedPawns>
+  <LetterRelatedPawnsRaidEnemy>Ada orang yang memiliki hubungan dengan {0} atau tahananmu di antara kelompok {1} yang datang menyerang.\n\nIngat, meskipun mereka memiliki hubungan, mereka tetap akan saling menyerang karena faksi mereka bermusuhan.\n\nOrang-orang tersebut:</LetterRelatedPawnsRaidEnemy>
+  <LetterRelatedPawnsRaidFriendly>Ada orang yang memiliki hubungan dengan {0} atau tahananmu di antara kelompok sekutu {1} yang datang:</LetterRelatedPawnsRaidFriendly>
+  <LetterRelatedPawnsNeutralGroup>Ada orang yang memiliki hubungan dengan {0} atau tahananmu di antara kelompok yang datang:</LetterRelatedPawnsNeutralGroup>
+  <LetterRelatedPawnsTradeShip>Pedagang orbit menjual orang-orang yang memiliki hubungan dengan {0} atau tahananmu:</LetterRelatedPawnsTradeShip>
+  <LetterRelatedPawnsTradingWithSettlement>Permukiman ini menjual orang-orang yang memiliki hubungan dengan {0} atau tahananmu:</LetterRelatedPawnsTradingWithSettlement>
+  <LetterRelatedPawnsTradingWithOtherCaravan>Karavan ini menjual orang-orang yang memiliki hubungan dengan {0} atau tahananmu:</LetterRelatedPawnsTradingWithOtherCaravan>
+  <LetterRelatedPawnsGroupGeneric>Ada orang yang memiliki hubungan dengan {0} atau tahananmu di dalam kelompok ini:</LetterRelatedPawnsGroupGeneric>
+  <LetterRelatedPawnsInMapWherePlayerLanded>Ada orang yang memiliki hubungan dengan {0} atau tahananmu di area tempat {0} mendarat.</LetterRelatedPawnsInMapWherePlayerLanded>
+  <LetterRelatedPawnsSettlement>Ada orang yang memiliki hubungan dengan {0} atau tahananmu di permukiman ini:</LetterRelatedPawnsSettlement>
+  <LetterRelatedPawnsSite>Ada orang yang memiliki hubungan dengan {0} atau tahananmu di area ini:</LetterRelatedPawnsSite>
+  <RelationshipAppendedLetterSuffix>hubungan</RelationshipAppendedLetterSuffix>
+  <RelationshipAppendedLetterTextColonist>{PAWN_nameDef} memiliki hubungan dengan seorang kolonis. {PAWN_pronoun} adalah {RELATIVE_labelShort} yang berstatus {1}.</RelationshipAppendedLetterTextColonist>
+  <RelationshipAppendedLetterTextPrisoner>{PAWN_nameDef} memiliki hubungan dengan salah satu tahananmu. {PAWN_pronoun} adalah {RELATIVE_labelShort} yang berstatus {1}.</RelationshipAppendedLetterTextPrisoner>
+  <LetterLabelAffair>Perselingkuhan</LetterLabelAffair>
+  <LetterAffair>{PAWN1_labelShort}, yang menikah dengan {SPOUSE_labelShort}, mulai berselingkuh dengan {PAWN2_labelShort}.</LetterAffair>
+  <LetterLabelNewLovers>Pasangan baru</LetterLabelNewLovers>
+  <LetterNewLovers>{PAWN1_labelShort} dan {PAWN2_labelShort} kini ingin tidur bersama. Pertimbangkan untuk memberi mereka tempat tidur ganda.</LetterNewLovers>
+  <LetterNoLongerLovers>{PAWN1_labelShort} dan {PAWN2_labelShort} tidak lagi menjalin hubungan.</LetterNoLongerLovers>
+  <LetterNoLongerLovers_BackToBirthName>{PAWN_labelShort} akan mengembalikan nama belakang {PAWN_possessive} ke nama lahir {PAWN_possessive}.</LetterNoLongerLovers_BackToBirthName>
+  <LetterLabelBreakup>Putus hubungan</LetterLabelBreakup>
+  <LetterLabelAcceptedProposal>Lamaran diterima!</LetterLabelAcceptedProposal>
+  <LetterLabelRejectedProposal>Lamaran ditolak</LetterLabelRejectedProposal>
+  <LetterAcceptedProposal>Dalam beberapa hari atau kuadrum mendatang, mereka akan mengadakan upacara pernikahan dan mengundang semua kolonis. Tempatkan titik pernikahan jika ingin menentukan lokasi upacaranya.</LetterAcceptedProposal>
+  <LetterAcceptedProposal_NameChange>{PAWN_label} akan mengubah nama belakang {PAWN_possessive} menjadi {1}.</LetterAcceptedProposal_NameChange>
+  <LetterRejectedProposal>{INITIATOR_nameFull} akan kecewa karena ini.</LetterRejectedProposal>
+  <LetterLabelRelationsChange_Hostile>Bermusuhan: {0}</LetterLabelRelationsChange_Hostile>
+  <LetterLabelRelationsChange_Ally>Bersekutu: {0}</LetterLabelRelationsChange_Ally>
+  <LetterLabelRelationsChange_NeutralFromHostile>Musuh kini netral: {0}</LetterLabelRelationsChange_NeutralFromHostile>
+  <LetterLabelRelationsChange_NeutralFromAlly>Sekutu kini netral: {0}</LetterLabelRelationsChange_NeutralFromAlly>
+  <LetterLabelShortCircuit>Zzztt...</LetterLabelShortCircuit>
+  <LetterLabelSuffixBondedAnimalDied>terikat</LetterLabelSuffixBondedAnimalDied>
+  <LetterPartBondedAnimalDied>{ANIMAL_definite} terikat dengan {HUMAN_labelShort}. Hal ini akan memengaruhi suasana hati {HUMAN_labelShort}.</LetterPartBondedAnimalDied>
+  <LetterPartBondedAnimalDiedMulti>Hal ini akan memengaruhi suasana hati orang-orang berikut:\n\n{0}</LetterPartBondedAnimalDiedMulti>
+  <LetterLabelPrisonBreak>Pelarian penjara</LetterLabelPrisonBreak>
+  <LetterPrisonBreak>Para tahanan memberontak dan melarikan diri! Entah bagaimana mereka berhasil mengalahkan kunci pintu dan sedang berusaha keluar. Mereka mungkin mencari senjata, melawan, atau mencoba kabur. Tahanan yang terlibat:\n\n{0}\n\nTahanan lebih mungkin mencoba kabur jika jumlah mereka banyak dan kondisi mereka sehat.</LetterPrisonBreak>
+  <LetterLabelNewlyAddicted>Kecanduan {0}</LetterLabelNewlyAddicted>
+  <LetterNewlyAddicted>{PAWN_labelShort} kecanduan {1}.\n\n{PAWN_pronoun} kini memiliki kebutuhan akan {1}, yang terlihat di tab Kebutuhan {PAWN_possessive}. {PAWN_pronoun} akan otomatis mengonsumsi obat itu untuk memenuhi kebutuhan {PAWN_possessive}. Jika {PAWN_pronoun} tidak bisa mendapatkan {1}, {PAWN_pronoun} akan mengalami putus zat.</LetterNewlyAddicted>
+  <LetterLabelDrugBinge>Pesta obat {0}</LetterLabelDrugBinge>
+  <LetterDrugBinge>{2_label} sedang berpesta mengonsumsi {1}.</LetterDrugBinge>
+  <LetterLabelAllCaravanColonistsDied>Karavan hancur</LetterLabelAllCaravanColonistsDied>
+  <LetterAllCaravanColonistsDied>Semua anggota {0} telah meninggal.</LetterAllCaravanColonistsDied>
+  <LetterLabelCaravanEnteredMap>Karavan tiba di {0_label}</LetterLabelCaravanEnteredMap>
+  <LetterCaravanEnteredMap>{0} telah tiba di {1_definite}.</LetterCaravanEnteredMap>
+  <LetterLabelCaravanEnteredEnemyBase>Serangan dimulai</LetterLabelCaravanEnteredEnemyBase>
+  <LetterCaravanEnteredEnemyBase>{0} telah tiba di {1} dan siap memulai serangan.</LetterCaravanEnteredEnemyBase>
+  <LetterLabelTransportPodsLandedInEnemyBase>Serangan dimulai</LetterLabelTransportPodsLandedInEnemyBase>
+  <LetterTransportPodsLandedInEnemyBase>Kapsul pengangkutmu telah tiba di {0}.</LetterTransportPodsLandedInEnemyBase>
+  <LetterShuttleLandedInEnemyBase>Pesawat ulang-alik telah tiba di {0}.</LetterShuttleLandedInEnemyBase>
+  <LetterLabelFactionBaseDefeated>Pangkalan dihancurkan</LetterLabelFactionBaseDefeated>
+  <LetterFactionBaseDefeated>Permukiman musuh {0} telah dihancurkan.\n\nDalam {1}, karavanmu akan diserang musuh. Mereka akan mulai mengirim pasukan untuk menyerang karavan kecuali karavan itu dibentuk ulang dan pergi.</LetterFactionBaseDefeated>
+  <LetterFactionBaseDefeatedNoRaids>Permukiman musuh {0} telah dihancurkan.</LetterFactionBaseDefeatedNoRaids>
+  <LetterFactionBaseDefeated_FactionDestroyed>Karena ini permukiman terakhir mereka, {0} telah dikalahkan.</LetterFactionBaseDefeated_FactionDestroyed>
+  <LetterLabelDefeatAllEnemiesQuestCompleted>Misi selesai</LetterLabelDefeatAllEnemiesQuestCompleted>
+  <LetterDefeatAllEnemiesQuestCompleted>Kamu telah mengalahkan pos terdepan musuh!\n\nPembayaran dari {0} telah tiba dan hubungan faksi meningkat sebesar {1}.</LetterDefeatAllEnemiesQuestCompleted>
+  <LetterLabelFoundPreciousLump>Sumber daya jauh terdeteksi</LetterLabelFoundPreciousLump>
+  <LetterFoundPreciousLump>Dengan pemindai mineral jarak jauh, {WORKER_labelShort} menemukan bongkahan {0} cukup jauh dari sini.\n\nSayangnya, sumber daya itu tidak akan bertahan lama — pihak lain akan menambangnya lebih dahulu dalam {1} hari jika kita tidak segera bertindak.\n\n{2}.</LetterFoundPreciousLump>
+  <LetterLabelDeepScannerFoundLump>Hasil pemindaian bawah tanah</LetterLabelDeepScannerFoundLump>
+  <LetterDeepScannerFoundLump>{FINDER_nameDef} menemukan bongkahan {0} yang terkubur menggunakan pemindai penetrasi tanah!</LetterDeepScannerFoundLump>
+  <LetterLabelAmbushInExistingMap>Penyergapan</LetterLabelAmbushInExistingMap>
+  <LetterAmbushInExistingMap>{0} disergap!</LetterAmbushInExistingMap>
+  <LetterLabelPeaceTalks_Disaster>Perundingan damai berakhir buruk</LetterLabelPeaceTalks_Disaster>
+  <LetterPeaceTalks_Disaster>Perundingan berakhir buruk. Para delegasi bahkan belum melewati salam pembuka sebelum diskusi berubah menjadi hinaan dan saling menyalahkan.\n\nSetelah karavanmu berangkat lebih awal, {0} dari {1} menyusul dan menyerangnya!\n\nHubungan dengan {1}: {2}.</LetterPeaceTalks_Disaster>
+  <LetterLabelPeaceTalks_Backfire>Perundingan damai berbalik merugikan</LetterLabelPeaceTalks_Backfire>
+  <LetterPeaceTalks_Backfire>Perundingan berbalik merugikan. Meski sempat bertukar basa-basi, para delegasi tidak mencapai kemajuan dalam persoalan penting dan beberapa pernyataan dianggap sebagai hinaan.\n\nHubungan dengan {0}: {1}.</LetterPeaceTalks_Backfire>
+  <LetterLabelPeaceTalks_TalksFlounder>Perundingan damai mandek</LetterLabelPeaceTalks_TalksFlounder>
+  <LetterPeaceTalks_TalksFlounder>Perundingan mandek. Para delegasi berhasil berkomunikasi dengan jelas dan saling menghormati, tetapi tidak mencapai kemajuan dalam persoalan yang berarti.\n\nHubungan dengan {0} tidak berubah.</LetterPeaceTalks_TalksFlounder>
+  <LetterLabelPeaceTalks_Success>Perundingan damai berhasil</LetterLabelPeaceTalks_Success>
+  <LetterPeaceTalks_Success>Perundingan berhasil. Para delegasi mencapai pemahaman bersama yang baru tentang beberapa persoalan penting.\n\nHubungan dengan {0} meningkat sebesar {1}.</LetterPeaceTalks_Success>
+  <LetterLabelPeaceTalks_Triumph>Perundingan damai sukses besar</LetterLabelPeaceTalks_Triumph>
+  <LetterPeaceTalks_Triumph>Perundingan sukses besar! Para delegasi segera akrab dan benar-benar memahami sudut pandang satu sama lain tentang persoalan paling sulit saat ini.\n\nHubungan dengan {0} meningkat sebesar {1}.\n\nSaat karavanmu berangkat, {0} memberimu hadiah:\n\n{2}</LetterPeaceTalks_Triumph>
+  <PeaceTalksSocialXPGain>{PAWN_labelShort}, negosiatormu, memperoleh {1} pengalaman sosial.</PeaceTalksSocialXPGain>
+  <LetterRunWildMentalBreak>{0} muak dengan peradaban.\n\n{PAWN_pronoun} menyadari bahwa makhluk liar selalu bebas. Karena itu, {PAWN_pronoun} memutuskan meninggalkan faksimu dan hidup bersama hewan.\n\nKamu dapat mencoba menjinakkan {PAWN_objective} atau menangkap {PAWN_objective} agar kembali.</LetterRunWildMentalBreak>
+  <LetterCatatonicMentalBreak>{0} mengalami gangguan mental total dan memasuki kondisi katatonik. {PAWN_pronoun} akan pulih dalam beberapa hari.</LetterCatatonicMentalBreak>
+  <LetterLabelAICoreOffer>Tawaran inti persona</LetterLabelAICoreOffer>
+  <LetterAICoreOffer>{PAWN_definite} dari {1} menghubungimu dan menawarkan informasi: lokasi inti persona yang kamu perlukan untuk membangun kapal antariksa. Mereka memberitahumu bahwa benda ini sangat langka dan biasanya dijaga ketat oleh pemiliknya.\n\nHubungi mereka melalui konsol komunikasi jika tertarik.</LetterAICoreOffer>
+  <LetterCraftedLegendaryLabel>Karya legendaris</LetterCraftedLegendaryLabel>
+  <LetterCraftedLegendaryMessage>{WORKER_labelShort} telah membuat {CRAFTED_labelShort}.\n\nKabar tentang artefak berharga ini akan tersebar ke seluruh dunia.</LetterCraftedLegendaryMessage>
+  <LetterCraftedLegendaryMessageArt>{WORKER_labelShort} telah membuat {CRAFTED_labelShort}.\n\n{0}\n\nKabar tentang artefak berharga ini akan tersebar ke seluruh dunia.</LetterCraftedLegendaryMessageArt>
+  <LetterCraftedMasterworkLabel>Karya agung</LetterCraftedMasterworkLabel>
+  <LetterCraftedMasterworkMessage>{WORKER_labelShort} telah membuat {CRAFTED_labelShort}.</LetterCraftedMasterworkMessage>
+  <LetterCraftedMasterworkMessageArt>{WORKER_labelShort} telah membuat {CRAFTED_labelShort}.\n\n{0}</LetterCraftedMasterworkMessageArt>
+  <LetterLabelPawnsLostBecauseMapClosed_Caravan>Karavan hilang</LetterLabelPawnsLostBecauseMapClosed_Caravan>
+  <LetterPawnsLostBecauseMapClosed_Caravan>Karavanmu hilang. Orang dan hewan berikut ikut hilang bersamanya</LetterPawnsLostBecauseMapClosed_Caravan>
+  <LetterLabelPawnsLostBecauseMapClosed_Home>Penghuni ditinggalkan</LetterLabelPawnsLostBecauseMapClosed_Home>
+  <LetterPawnsLostBecauseMapClosed_Home>Orang dan hewan berikut telah ditinggalkan</LetterPawnsLostBecauseMapClosed_Home>
+  <LetterLabelHibernateComplete>Reaktor siap</LetterLabelHibernateComplete>
+  <LetterHibernateComplete>(*Name)Charlon Whitestone(/Name) telah menyelesaikan rangkaian pemulihan hibernasi reaktor. Kini reaktor siap digunakan untuk lepas landas.</LetterHibernateComplete>
+  <LetterHibernateCompleteStandalone>Rangkaian penyalaan reaktor selesai. Kini reaktor siap digunakan untuk lepas landas.</LetterHibernateCompleteStandalone>
+  <LetterLabelVisitorsGaveGift>Hadiah dari {0}</LetterLabelVisitorsGaveGift>
+  <LetterVisitorsGaveGift>{0} dari {PAWN_factionName} meninggalkan hadiah:\n\n{1}</LetterVisitorsGaveGift>
+  <LetterLabelFactionBaseProximity>Pangkalan faksi di dekatmu</LetterLabelFactionBaseProximity>
+  <LetterFactionBaseProximity>Karena kamu sangat dekat dengan faksi lain, mereka merasa wilayahnya sedang kamu masuki.\n\nSelama kuadrum terakhir, hubungan faksi berkurang sebesar:</LetterFactionBaseProximity>
+  <LetterLabelCaravansBattlefieldVictory>Karavan menang dalam pertempuran</LetterLabelCaravansBattlefieldVictory>
+  <LetterCaravansBattlefieldVictory>Karavanmu memenangkan pertempuran.\n\nKamu bisa membentuk ulang karavan sekarang di layar Dunia dengan memilih medan pertempuran lalu memilih opsi “Bentuk ulang karavan”.\n\nKamu tidak perlu mengumpulkan barang secara manual; perintah bentuk ulang karavan dapat melakukannya seketika.\n\nDalam {0}, karavanmu akan diserang musuh. Mereka akan mulai mengirim pasukan untuk menyerang karavan kecuali karavan itu dibentuk ulang dan pergi.</LetterCaravansBattlefieldVictory>
+  <LetterLabelRescueQuestFinished>Orang yang diselamatkan bergabung</LetterLabelRescueQuestFinished>
+  <LetterRescueQuestFinished>Kamu telah menyelamatkan {PAWN_nameDef} dan {PAWN_pronoun} bergabung dengan kelompokmu.</LetterRescueQuestFinished>
+  <LetterRescueQuestFinishedCaravanExtra>\n\nKini kamu dapat membawa {PAWN_objective}. Untuk melakukannya, buka layar Dunia, pilih lokasi ini, lalu pilih perintah “Bentuk ulang karavan”.</LetterRescueQuestFinishedCaravanExtra>
+  <LetterLabelPredatorHuntingColonist>{PREDATOR_labelShort} memburu {PREY_definite}</LetterLabelPredatorHuntingColonist>
+  <LetterPredatorHuntingColonist>{PREDATOR} sedang memburu {PREY_definite} untuk dimakan!</LetterPredatorHuntingColonist>
+  <LetterDisease_Blocked>{0} menghalangi {1} pada</LetterDisease_Blocked>
+  <LetterLabelTraitDisease>Penyakit: {0}</LetterLabelTraitDisease>
+  <LetterTraitDisease>{PAWN_label} jatuh sakit akibat {1}.\n\nPastikan tersedia tempat tidur medis dan dokter. Pastikan {PAWN_pronoun} mendapat perawatan yang tepat dan menghabiskan waktu sebanyak mungkin di tempat tidur.</LetterTraitDisease>
+  <LetterLabelQuestAvailableTitle>Misi tersedia: {0}</LetterLabelQuestAvailableTitle>
+  <LetterLabelQuestAutomaticallyAcceptedTitle>Misi aktif: {0}</LetterLabelQuestAutomaticallyAcceptedTitle>
+  <LetterNewQuest>{DISCOVEREDFROM} misi baru.</LetterNewQuest>
+  <LetterNewQuestFromUnknown>Misi baru tersedia.</LetterNewQuestFromUnknown>
+  <LetterQuestIsNamed>Misi ini bernama “{0}”.</LetterQuestIsNamed>
+  <LetterQuestActiveNowTime>Misi akan kedaluwarsa dalam {0}.</LetterQuestActiveNowTime>
+  <LetterQuestRequiresAcceptance>Jika tidak menerima misi dalam {0}, misi akan kedaluwarsa.</LetterQuestRequiresAcceptance>
+  <QuestDiscoveredFromBook>Saat membaca {BOOK_labelNoParenthesis}, {READER_nameDef} menemukan</QuestDiscoveredFromBook>
+  <QuestDiscoveredFromTrader>Saat berbicara dengan pedagang {TRADER_nameDef}, {NEGOTIATOR_nameDef} mengetahui tentang</QuestDiscoveredFromTrader>
+  <QuestDiscoveredFromBeggar>Sebagai tanda terima kasih {RECEIVER_possessive} atas kemurahan hatimu, pengemis {RECEIVER_nameDef} membagikan rahasia kepada {GIVER_nameDef}.\n\nKamu mengetahui tentang</QuestDiscoveredFromBeggar>
+  <QuestDiscoveredFromDebug>Kamu menemukan</QuestDiscoveredFromDebug>
+  <LetterLabelQuestDropPodsArrived>Kapsul telah tiba</LetterLabelQuestDropPodsArrived>
+  <LetterQuestDropPodsArrived>Kapsul pengangkut berisi barang-barang berikut telah tiba:\n\n{0}</LetterQuestDropPodsArrived>
+  <LetterLabelQuestItemsAddedToCaravanInventory>{CARAVAN_label} menerima barang</LetterLabelQuestItemsAddedToCaravanInventory>
+  <LetterQuestItemsAddedToCaravanInventory>{CARAVAN_label} telah menerima barang-barang berikut:\n\n{THINGS}</LetterQuestItemsAddedToCaravanInventory>
+  <LetterLabelRefugeeJoins>{PAWN_nameDef} bergabung</LetterLabelRefugeeJoins>
+  <LetterRefugeeJoins>Seorang {PAWN_title} bernama {PAWN_nameDef} tiba dan bergabung dengan koloni.</LetterRefugeeJoins>
+  <LetterLabelRescueeJoins>{PAWN_nameDef} bergabung</LetterLabelRescueeJoins>
+  <LetterRescueeJoins>{PAWN_nameDef} berterima kasih karena kamu menyelamatkan {PAWN_objective}. {PAWN_pronoun} memutuskan bahwa {PAWN_pronoun} lebih baik tinggal daripada pergi, lalu bergabung dengan kolonimu.</LetterRescueeJoins>
+  <LetterLabelPawnsArriveAndJoin>Orang-orang bergabung</LetterLabelPawnsArriveAndJoin>
+  <LetterPawnsArriveAndJoin>Orang-orang berikut telah tiba dan bergabung dengan koloni:\n\n{0}</LetterPawnsArriveAndJoin>
+  <LetterLabelPawnsArrive>Orang-orang tiba</LetterLabelPawnsArrive>
+  <LetterPawnsArrive>Orang-orang berikut telah tiba:\n\n{0}</LetterPawnsArrive>
+  <LetterLabelPawnLeaving>{0} pergi</LetterLabelPawnLeaving>
+  <LetterPawnLeaving>{0} sedang pergi.</LetterPawnLeaving>
+  <LetterLabelPawnsLeaving>{0} pergi</LetterLabelPawnsLeaving>
+  <LetterPawnsLeaving>{0} sedang pergi.</LetterPawnsLeaving>
+  <LetterLabelPawnsKidnapped>{PAWN_nameDef} diculik</LetterLabelPawnsKidnapped>
+  <LetterPawnsKidnapped>{PAWN_nameDef} telah diculik oleh {FACTION_name}!\nNamun, {PAWN_pronoun} belum hilang selamanya. Kesempatan untuk menyelamatkan {PAWN_objective} mungkin muncul dalam beberapa hari atau tahun mendatang.</LetterPawnsKidnapped>
+  <LetterTechprintAppliedLabel>Cetak teknologi diterapkan: {PROJECT_label}</LetterTechprintAppliedLabel>
+  <LetterTechprintAppliedPartIntro>Cetak teknologi telah diterapkan pada proyek penelitian: {PROJECT_label}.</LetterTechprintAppliedPartIntro>
+  <LetterTechprintAppliedPartJustUnlocked>Persyaratan cetak teknologi proyek ini telah terpenuhi! Penelitimu kini dapat mulai meneliti cara menggunakan teknologi tersebut di meja penelitian.</LetterTechprintAppliedPartJustUnlocked>
+  <LetterTechprintAppliedPartNotUnlockedYet>Persyaratan cetak teknologi proyek ini belum terpenuhi. Sejauh ini {0} cetak teknologi telah diterapkan. Total yang dibutuhkan: {1}.</LetterTechprintAppliedPartNotUnlockedYet>
+  <LetterTechprintAppliedPartAlreadyUnlocked>Persyaratan cetak teknologi proyek ini sudah terpenuhi. Cetak teknologi tambahan itu memajukan penelitianmu tentang {PROJECT_label}. Setengah dari sisa pekerjaan penelitian, yaitu {0} poin, telah diselesaikan.</LetterTechprintAppliedPartAlreadyUnlocked>
+  <LetterTechprintAppliedPartAlreadyResearched>Proyek ini sudah selesai diteliti, jadi cetak teknologi itu tidak menambah pengetahuanmu.</LetterTechprintAppliedPartAlreadyResearched>
+  <LetterTechprintAppliedPartExpAwarded>Dengan menerapkan cetak teknologi, {PAWN_labelShort} memperoleh {0} pengalaman dalam keahlian {1}.</LetterTechprintAppliedPartExpAwarded>
+  <LetterQuestCompletedLabel>Misi selesai</LetterQuestCompletedLabel>
+  <LetterQuestFailedLabel>Misi gagal</LetterQuestFailedLabel>
+  <LetterQuestConcludedLabel>Misi berakhir</LetterQuestConcludedLabel>
+  <LetterQuestCompletedSuccess>Kamu berhasil menyelesaikan misi “{0}”!</LetterQuestCompletedSuccess>
+  <LetterQuestCompletedFail>Kamu gagal menyelesaikan misi “{0}”.</LetterQuestCompletedFail>
+  <LetterQuestCompletedConcluded>Kamu mengakhiri misi “{0}”.</LetterQuestCompletedConcluded>
+  <LetterBladelinkWeaponBondedLabel>Ikatan persona: {PAWN_labelShort}</LetterBladelinkWeaponBondedLabel>
+  <LetterBladelinkWeaponBonded>{PAWN_labelShort} telah menjalin ikatan dengan persona {WEAPON_labelShort}.\nMulai sekarang, {WEAPON_labelShort} hanya bersedia digunakan oleh {PAWN_labelShort}.</LetterBladelinkWeaponBonded>
+  <LetterLabelMechClusterArrived>Mekanoid tiba</LetterLabelMechClusterArrived>
+  <LetterMechClusterArrived>Mekanoid telah tiba.</LetterMechClusterArrived>
+  <LetterLabelSiteCountdownStarted>Karavan terdeteksi</LetterLabelSiteCountdownStarted>
+  <LetterTextSiteCountdownStarted>Karavanmu telah terdeteksi. Dalam {0}, pasukan bantuan untuk {1} dari {2} akan mulai tiba di area ini.\n\nBentuk ulang karavan dan segera bergerak untuk menghindari {1}. Penghitung waktu mundur menuju kedatangan mereka kini terlihat.</LetterTextSiteCountdownStarted>
+  <LetterLabelUnrecruitablePawnCaptured>Tahanan sangat setia</LetterLabelUnrecruitablePawnCaptured>
+  <LetterTextUnrecruitablePawnCaptured>{PAWN_nameDef} sangat setia kepada tempat asalnya dan sama sekali menolak untuk direkrut.\n\nKamu dapat mengetahui apakah seseorang memiliki kesetiaan yang tak tergoyahkan dengan memilihnya.</LetterTextUnrecruitablePawnCaptured>
+  <OptionalEnslaveDesc>perbudak {PAWN_objective}</OptionalEnslaveDesc>
+  <LetterTextLungRot>{PAWN} jatuh sakit akibat {1} karena terpapar gas busuk bangkai dalam waktu lama (gas yang dilepaskan oleh mayat yang membusuk).\n\nPastikan tersedia tempat tidur medis dan dokter. Pastikan {PAWN_definite} mendapat perawatan yang tepat.</LetterTextLungRot>
+  <LetterJoinOfferLabel>Tawaran bergabung: {PAWN_nameDef}</LetterJoinOfferLabel>
+  <LetterJoinOfferTitle>{PAWN_nameDef} ingin bergabung dengan faksimu.</LetterJoinOfferTitle>
+  <LetterJoinOfferText>{PAWN_nameDef} merasa {PAWN_pronoun} bahagia di {MAP_definite}. {PAWN_pronoun} ingin bergabung denganmu secara permanen.</LetterJoinOfferText>
+  <LetterJoinOfferAccept>Terima</LetterJoinOfferAccept>
+  <LetterFinishedSpeech>{ORGANIZER_labelShort} telah menyelesaikan pidato {ORGANIZER_possessive}.</LetterFinishedSpeech>
+  <LetterTerribleSpeech>Pidatonya benar-benar buruk — tersendat-sendat, penuh lelucon canggung dan cerita menyedihkan.</LetterTerribleSpeech>
+  <LetterUninspiringSpeech>Pidatonya tidak menginspirasi — tidak orisinal, monoton, dan tanpa semangat.</LetterUninspiringSpeech>
+  <LetterEncouragingSpeech>Pidatonya membesarkan hati dan disampaikan dengan baik.</LetterEncouragingSpeech>
+  <LetterInspirationalSpeech>Pidatonya sangat menginspirasi, penuh semangat dan tujuan.</LetterInspirationalSpeech>
+  <LetterSpeechInspiredListeners>Orang-orang berikut sangat tersentuh oleh pidato itu dan kini mendapat inspirasi:</LetterSpeechInspiredListeners>
+  <LetterSpeechInspiration>Berkat pidato luar biasa {SPEAKER_nameIndef}, {PAWN_nameIndef} mendapat inspirasi!</LetterSpeechInspiration>
+  <LetterSpeechInterrupted>Karena pidato terhenti setelah hanya {0} selesai, dampaknya tidak maksimal.</LetterSpeechInterrupted>
+  <LetterSpeechCancelled>Pidato {0} dibatalkan sebelum mencapai penyelesaian 50%. Pidato itu tidak berdampak.</LetterSpeechCancelled>
+  <LetterLabelSpeechCancelled>Pidato dibatalkan</LetterLabelSpeechCancelled>
+</LanguageData>

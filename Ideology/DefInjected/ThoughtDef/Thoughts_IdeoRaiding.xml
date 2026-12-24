@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: participated in raid -->
+  <ParticipatedInRaid_Required.stages.participated_in_raid.label>ikut serta dalam serbuan</ParticipatedInRaid_Required.stages.participated_in_raid.label>
+  <!-- EN: I participated in a raid! Now they'll all know me! -->
+  <ParticipatedInRaid_Required.stages.participated_in_raid.description>Aku ikut serta dalam serbuan! Kini mereka semua akan mengenaliku!</ParticipatedInRaid_Required.stages.participated_in_raid.description>
+  <!-- EN: participated in raid -->
+  <ParticipatedInRaid_Respected.stages.participated_in_raid.label>ikut serta dalam serbuan</ParticipatedInRaid_Respected.stages.participated_in_raid.label>
+  <!-- EN: I participated in a raid! That's how we do it! -->
+  <ParticipatedInRaid_Respected.stages.participated_in_raid.description>Aku ikut serta dalam serbuan! Begitulah cara kami melakukannya!</ParticipatedInRaid_Respected.stages.participated_in_raid.description>
+  <!-- EN: recent conquest -->
+  <RecentConquest_Required.stages.recent_conquest.label>penaklukan terkini</RecentConquest_Required.stages.recent_conquest.label>
+  <!-- EN: We recently raided another faction. Their suffering will be their teacher. -->
+  <RecentConquest_Required.stages.recent_conquest.description>Kami baru-baru ini menyerbu faksi lain. Penderitaan mereka akan menjadi guru mereka.</RecentConquest_Required.stages.recent_conquest.description>
+  <!-- EN: no recent conquest -->
+  <RecentConquest_Required.stages.no_recent_conquest.label>tidak ada penaklukan terkini</RecentConquest_Required.stages.no_recent_conquest.label>
+  <!-- EN: We haven't raided anyone for so long. We're despicable - helpless worms like the rest. -->
+  <RecentConquest_Required.stages.no_recent_conquest.description>Kami sudah sangat lama tidak menyerbu siapa pun. Kami mengerikan — cacing tak berdaya seperti yang lain.</RecentConquest_Required.stages.no_recent_conquest.description>
+  <!-- EN: recent conquest -->
+  <RecentConquest_Respected.stages.recent_conquest.label>penaklukan terkini</RecentConquest_Respected.stages.recent_conquest.label>
+  <!-- EN: We recently raided another faction. That'll show them who's boss. -->
+  <RecentConquest_Respected.stages.recent_conquest.description>Kami baru-baru ini menyerbu faksi lain. Itu akan menunjukkan kepada mereka siapa bosnya.</RecentConquest_Respected.stages.recent_conquest.description>
+  <!-- EN: no recent conquest -->
+  <RecentConquest_Respected.stages.no_recent_conquest.label>tidak ada penaklukan terkini</RecentConquest_Respected.stages.no_recent_conquest.label>
+  <!-- EN: It's been far too long since we raided anyone. They might stop fearing and respecting us. -->
+  <RecentConquest_Respected.stages.no_recent_conquest.description>Sudah terlalu lama sejak kami menyerbu siapa pun. Mereka mungkin berhenti takut dan menghormati kami.</RecentConquest_Respected.stages.no_recent_conquest.description>
+</LanguageData>

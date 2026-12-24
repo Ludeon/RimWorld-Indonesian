@@ -1,0 +1,318 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <BasicReleasePrisoner.gerund>membebaskan</BasicReleasePrisoner.gerund>
+  <BasicReleasePrisoner.label>bebaskan tahanan</BasicReleasePrisoner.label>
+  <BasicReleasePrisoner.verb>membebaskan</BasicReleasePrisoner.verb>
+  <BuildRoofs.gerund>membangun atap</BuildRoofs.gerund>
+  <BuildRoofs.label>bangun atap</BuildRoofs.label>
+  <BuildRoofs.verb>membangun atap</BuildRoofs.verb>
+  <ChatWithPrisoner.gerund>berbincang dengan</ChatWithPrisoner.gerund>
+  <ChatWithPrisoner.label>berbincang dengan tahanan</ChatWithPrisoner.label>
+  <ChatWithPrisoner.verb>berbincang dengan</ChatWithPrisoner.verb>
+  <CleanClearSnow.gerund>membersihkan salju</CleanClearSnow.gerund>
+  <CleanClearSnow.label>bersihkan salju</CleanClearSnow.label>
+  <CleanClearSnow.verb>membersihkan salju</CleanClearSnow.verb>
+  <CleanFilth.gerund>membersihkan</CleanFilth.gerund>
+  <CleanFilth.label>bersihkan kotoran</CleanFilth.label>
+  <CleanFilth.verb>membersihkan</CleanFilth.verb>
+  <ConstructDeliverResourcesToBlueprints.gerund>mengerjakan</ConstructDeliverResourcesToBlueprints.gerund>
+  <ConstructDeliverResourcesToBlueprints.label>antarkan bahan ke cetak biru</ConstructDeliverResourcesToBlueprints.label>
+  <ConstructDeliverResourcesToBlueprints.verb>mengerjakan</ConstructDeliverResourcesToBlueprints.verb>
+  <ConstructDeliverResourcesToFrames.gerund>mengerjakan</ConstructDeliverResourcesToFrames.gerund>
+  <ConstructDeliverResourcesToFrames.label>antarkan bahan ke rangka</ConstructDeliverResourcesToFrames.label>
+  <ConstructDeliverResourcesToFrames.verb>mengerjakan</ConstructDeliverResourcesToFrames.verb>
+  <ConstructFinishFrames.gerund>membangun</ConstructFinishFrames.gerund>
+  <ConstructFinishFrames.label>selesaikan rangka yang sudah dipasang</ConstructFinishFrames.label>
+  <ConstructFinishFrames.verb>membangun</ConstructFinishFrames.verb>
+  <ConstructRemoveFloors.gerund>menghapus lantai</ConstructRemoveFloors.gerund>
+  <ConstructRemoveFloors.label>hapus lantai</ConstructRemoveFloors.label>
+  <ConstructRemoveFloors.verb>menghapus lantai</ConstructRemoveFloors.verb>
+  <ConstructRemoveFoundations.gerund>membongkar jembatan</ConstructRemoveFoundations.gerund>
+  <ConstructRemoveFoundations.label>bongkar jembatan</ConstructRemoveFoundations.label>
+  <ConstructRemoveFoundations.verb>membongkar jembatan</ConstructRemoveFoundations.verb>
+  <ConstructSmoothFloors.gerund>menghaluskan</ConstructSmoothFloors.gerund>
+  <ConstructSmoothFloors.label>haluskan lantai</ConstructSmoothFloors.label>
+  <ConstructSmoothFloors.verb>menghaluskan</ConstructSmoothFloors.verb>
+  <ConstructSmoothWalls.gerund>menghaluskan</ConstructSmoothWalls.gerund>
+  <ConstructSmoothWalls.label>haluskan dinding</ConstructSmoothWalls.label>
+  <ConstructSmoothWalls.verb>menghaluskan</ConstructSmoothWalls.verb>
+  <CookFillHopper.gerund>mengisi</CookFillHopper.gerund>
+  <CookFillHopper.label>isi corong makanan</CookFillHopper.label>
+  <CookFillHopper.verb>mengisi</CookFillHopper.verb>
+  <Deconstruct.gerund>membongkar</Deconstruct.gerund>
+  <Deconstruct.label>bongkar bangunan</Deconstruct.label>
+  <Deconstruct.verb>membongkar</Deconstruct.verb>
+  <DeconstructForBlueprint.gerund>membongkar</DeconstructForBlueprint.gerund>
+  <DeconstructForBlueprint.label>bongkar bangunan untuk cetak biru</DeconstructForBlueprint.label>
+  <DeconstructForBlueprint.verb>membongkar</DeconstructForBlueprint.verb>
+  <DeliverFoodToPrisoner.gerund>mengantarkan makanan untuk</DeliverFoodToPrisoner.gerund>
+  <DeliverFoodToPrisoner.label>antarkan makanan untuk tahanan</DeliverFoodToPrisoner.label>
+  <DeliverFoodToPrisoner.verb>mengantarkan makanan untuk</DeliverFoodToPrisoner.verb>
+  <DeliverResourcesToBlueprints.gerund>mengantarkan ke</DeliverResourcesToBlueprints.gerund>
+  <DeliverResourcesToBlueprints.label>antarkan bahan ke cetak biru</DeliverResourcesToBlueprints.label>
+  <DeliverResourcesToBlueprints.verb>mengantarkan ke</DeliverResourcesToBlueprints.verb>
+  <DeliverResourcesToFrames.gerund>mengantarkan ke</DeliverResourcesToFrames.gerund>
+  <DeliverResourcesToFrames.label>antarkan bahan ke rangka</DeliverResourcesToFrames.label>
+  <DeliverResourcesToFrames.verb>mengantarkan ke</DeliverResourcesToFrames.verb>
+  <DoBillsBrew.gerund>meracik di</DoBillsBrew.gerund>
+  <DoBillsBrew.label>buat minuman beralkohol</DoBillsBrew.label>
+  <DoBillsBrew.verb>meracik di</DoBillsBrew.verb>
+  <DoBillsButcherFlesh.gerund>menyembelih di</DoBillsButcherFlesh.gerund>
+  <DoBillsButcherFlesh.label>sembelih makhluk</DoBillsButcherFlesh.label>
+  <DoBillsButcherFlesh.verb>menyembelih di</DoBillsButcherFlesh.verb>
+  <DoBillsCook.gerund>memasak di</DoBillsCook.gerund>
+  <DoBillsCook.label>masak makanan di kompor</DoBillsCook.label>
+  <DoBillsCook.verb>memasak di</DoBillsCook.verb>
+  <DoBillsCookCampfire.gerund>memasak di</DoBillsCookCampfire.gerund>
+  <DoBillsCookCampfire.label>masak makanan di api unggun</DoBillsCookCampfire.label>
+  <DoBillsCookCampfire.verb>memasak di</DoBillsCookCampfire.verb>
+  <DoBillsCremate.gerund>mengkremasi di</DoBillsCremate.gerund>
+  <DoBillsCremate.label>lakukan kremasi</DoBillsCremate.label>
+  <DoBillsCremate.verb>mengkremasi di</DoBillsCremate.verb>
+  <DoBillsFabricationBench.gerund>memfabrikasi barang di</DoBillsFabricationBench.gerund>
+  <DoBillsFabricationBench.label>fabrikasi barang</DoBillsFabricationBench.label>
+  <DoBillsFabricationBench.verb>memfabrikasi barang di</DoBillsFabricationBench.verb>
+  <DoBillsHaulCampfire.gerund>bekerja di</DoBillsHaulCampfire.gerund>
+  <DoBillsHaulCampfire.label>kerjakan pesanan produksi di api unggun</DoBillsHaulCampfire.label>
+  <DoBillsHaulCampfire.verb>bekerja di</DoBillsHaulCampfire.verb>
+  <DoBillsMachiningTable.gerund>bekerja di</DoBillsMachiningTable.gerund>
+  <DoBillsMachiningTable.label>buat barang di meja pemesinan</DoBillsMachiningTable.label>
+  <DoBillsMachiningTable.verb>bekerja di</DoBillsMachiningTable.verb>
+  <DoBillsMakeApparel.gerund>menjahit di</DoBillsMakeApparel.gerund>
+  <DoBillsMakeApparel.label>buat pakaian</DoBillsMakeApparel.label>
+  <DoBillsMakeApparel.verb>menjahit di</DoBillsMakeApparel.verb>
+  <DoBillsMakeWeapons.gerund>menempa di</DoBillsMakeWeapons.gerund>
+  <DoBillsMakeWeapons.label>buat senjata</DoBillsMakeWeapons.label>
+  <DoBillsMakeWeapons.verb>menempa di</DoBillsMakeWeapons.verb>
+  <DoBillsMedicalAnimalOperation.gerund>mengoperasi</DoBillsMedicalAnimalOperation.gerund>
+  <DoBillsMedicalAnimalOperation.label>operasi pada hewan</DoBillsMedicalAnimalOperation.label>
+  <DoBillsMedicalAnimalOperation.verb>mengoperasi</DoBillsMedicalAnimalOperation.verb>
+  <DoBillsMedicalHumanOperation.gerund>mengoperasi</DoBillsMedicalHumanOperation.gerund>
+  <DoBillsMedicalHumanOperation.label>operasi pada manusia</DoBillsMedicalHumanOperation.label>
+  <DoBillsMedicalHumanOperation.verb>mengoperasi</DoBillsMedicalHumanOperation.verb>
+  <DoBillsProduceDrugs.gerund>memproduksi obat di</DoBillsProduceDrugs.gerund>
+  <DoBillsProduceDrugs.label>sintesis obat</DoBillsProduceDrugs.label>
+  <DoBillsProduceDrugs.verb>memproduksi obat di</DoBillsProduceDrugs.verb>
+  <DoBillsRefinery.gerund>memurnikan bahan kimia di</DoBillsRefinery.gerund>
+  <DoBillsRefinery.label>bekerja di kilang</DoBillsRefinery.label>
+  <DoBillsRefinery.verb>memurnikan bahan kimia di</DoBillsRefinery.verb>
+  <DoBillsSculpt.gerund>memahat di</DoBillsSculpt.gerund>
+  <DoBillsSculpt.label>buat barang di meja seni</DoBillsSculpt.label>
+  <DoBillsSculpt.verb>memahat di</DoBillsSculpt.verb>
+  <DoBillsSmelter.gerund>melebur di</DoBillsSmelter.gerund>
+  <DoBillsSmelter.label>lebur barang</DoBillsSmelter.label>
+  <DoBillsSmelter.verb>melebur di</DoBillsSmelter.verb>
+  <DoBillsStonecut.gerund>memotong blok batu di</DoBillsStonecut.gerund>
+  <DoBillsStonecut.label>buat blok batu</DoBillsStonecut.label>
+  <DoBillsStonecut.verb>memotong blok batu di</DoBillsStonecut.verb>
+  <DoBillsUseCraftingSpot.gerund>membuat di</DoBillsUseCraftingSpot.gerund>
+  <DoBillsUseCraftingSpot.label>buat barang di area kerajinan</DoBillsUseCraftingSpot.label>
+  <DoBillsUseCraftingSpot.verb>membuat di</DoBillsUseCraftingSpot.verb>
+  <DoExecution.gerund>mengeksekusi</DoExecution.gerund>
+  <DoExecution.label>eksekusi tahanan</DoExecution.label>
+  <DoExecution.verb>mengeksekusi</DoExecution.verb>
+  <DoctorFeedAnimals.gerund>memberi makan</DoctorFeedAnimals.gerund>
+  <DoctorFeedAnimals.label>beri makan hewan</DoctorFeedAnimals.label>
+  <DoctorFeedAnimals.verb>memberi makan</DoctorFeedAnimals.verb>
+  <DoctorFeedHumanlikes.gerund>memberi makan</DoctorFeedHumanlikes.gerund>
+  <DoctorFeedHumanlikes.label>beri makan pasien</DoctorFeedHumanlikes.label>
+  <DoctorFeedHumanlikes.verb>memberi makan</DoctorFeedHumanlikes.verb>
+  <DoctorRescue.gerund>menyelamatkan</DoctorRescue.gerund>
+  <DoctorRescue.label>selamatkan sekutu yang pingsan ke ranjang</DoctorRescue.label>
+  <DoctorRescue.verb>menyelamatkan</DoctorRescue.verb>
+  <DoctorTendEmergency.gerund>merawat</DoctorTendEmergency.gerund>
+  <DoctorTendEmergency.label>rawat pasien yang membutuhkan penanganan darurat</DoctorTendEmergency.label>
+  <DoctorTendEmergency.verb>merawat</DoctorTendEmergency.verb>
+  <DoctorTendToAnimals.gerund>merawat</DoctorTendToAnimals.gerund>
+  <DoctorTendToAnimals.label>rawat hewan</DoctorTendToAnimals.label>
+  <DoctorTendToAnimals.verb>merawat</DoctorTendToAnimals.verb>
+  <DoctorTendToHumanlikes.gerund>merawat</DoctorTendToHumanlikes.gerund>
+  <DoctorTendToHumanlikes.label>rawat pasien</DoctorTendToHumanlikes.label>
+  <DoctorTendToHumanlikes.verb>merawat</DoctorTendToHumanlikes.verb>
+  <DoctorTendToSelf.gerund>merawat diri sendiri</DoctorTendToSelf.gerund>
+  <DoctorTendToSelf.label>rawat diri sendiri</DoctorTendToSelf.label>
+  <DoctorTendToSelf.verb>merawat diri sendiri</DoctorTendToSelf.verb>
+  <DoctorTendToSelfEmergency.gerund>merawat diri sendiri</DoctorTendToSelfEmergency.gerund>
+  <DoctorTendToSelfEmergency.label>rawat diri sendiri saat darurat</DoctorTendToSelfEmergency.label>
+  <DoctorTendToSelfEmergency.verb>merawat diri sendiri</DoctorTendToSelfEmergency.verb>
+  <Drill.gerund>mengebor</Drill.gerund>
+  <Drill.label>gunakan bor dalam</Drill.label>
+  <Drill.verb>mengebor</Drill.verb>
+  <EjectFuel.gerund>mengeluarkan bahan bakar dari</EjectFuel.gerund>
+  <EjectFuel.label>keluarkan bahan bakar</EjectFuel.label>
+  <EjectFuel.verb>mengeluarkan bahan bakar</EjectFuel.verb>
+  <EmptyEggBox.gerund>mengosongkan</EmptyEggBox.gerund>
+  <EmptyEggBox.label>kosongkan kotak telur</EmptyEggBox.label>
+  <EmptyEggBox.verb>mengosongkan</EmptyEggBox.verb>
+  <ExecuteGuiltyColonist.gerund>mengeksekusi</ExecuteGuiltyColonist.gerund>
+  <ExecuteGuiltyColonist.label>eksekusi kolonis yang bersalah</ExecuteGuiltyColonist.label>
+  <ExecuteGuiltyColonist.verb>mengeksekusi</ExecuteGuiltyColonist.verb>
+  <ExtractSkull.gerund>mengambil tengkorak dari</ExtractSkull.gerund>
+  <ExtractSkull.label>ambil tengkorak</ExtractSkull.label>
+  <ExtractSkull.verb>mengambil</ExtractSkull.verb>
+  <ExtractTree.gerund>mengambil</ExtractTree.gerund>
+  <ExtractTree.label>ambil pohon</ExtractTree.label>
+  <ExtractTree.verb>mengambil</ExtractTree.verb>
+  <FeedPrisoner.gerund>memberi makan</FeedPrisoner.gerund>
+  <FeedPrisoner.label>beri makan tahanan</FeedPrisoner.label>
+  <FeedPrisoner.verb>memberi makan</FeedPrisoner.verb>
+  <FightFires.gerund>memadamkan</FightFires.gerund>
+  <FightFires.label>padamkan api</FightFires.label>
+  <FightFires.verb>memadamkan</FightFires.verb>
+  <FillFermentingBarrel.gerund>mengisi</FillFermentingBarrel.gerund>
+  <FillFermentingBarrel.label>isi tong fermentasi</FillFermentingBarrel.label>
+  <FillFermentingBarrel.verb>mengisi</FillFermentingBarrel.verb>
+  <FillIn.gerund>menimbun</FillIn.gerund>
+  <FillIn.label>timbun</FillIn.label>
+  <FillIn.verb>menimbun</FillIn.verb>
+  <FixBrokenDownBuilding.gerund>mengganti komponen rusak di</FixBrokenDownBuilding.gerund>
+  <FixBrokenDownBuilding.label>perbaiki bangunan rusak</FixBrokenDownBuilding.label>
+  <FixBrokenDownBuilding.verb>mengganti komponen rusak di</FixBrokenDownBuilding.verb>
+  <Flick.gerund>mengubah status sakelar</Flick.gerund>
+  <Flick.label>ganti status sakelar</Flick.label>
+  <Flick.verb>mengubah status sakelar</Flick.verb>
+  <GroundPenetratingScan.gerund>memindai di</GroundPenetratingScan.gerund>
+  <GroundPenetratingScan.label>gunakan pemindai penembus tanah</GroundPenetratingScan.label>
+  <GroundPenetratingScan.verb>memindai di</GroundPenetratingScan.verb>
+  <GrowerHarvest.gerund>memanen</GrowerHarvest.gerund>
+  <GrowerHarvest.label>panen tanaman</GrowerHarvest.label>
+  <GrowerHarvest.verb>memanen</GrowerHarvest.verb>
+  <GrowerSow.gerund>menabur</GrowerSow.gerund>
+  <GrowerSow.label>tabur benih</GrowerSow.label>
+  <GrowerSow.verb>menabur</GrowerSow.verb>
+  <Hack.gerund>meretas</Hack.gerund>
+  <Hack.label>retas bangunan</Hack.label>
+  <Hack.verb>meretas</Hack.verb>
+  <HandlingFeedPatientAnimals.gerund>memberi makan</HandlingFeedPatientAnimals.gerund>
+  <HandlingFeedPatientAnimals.label>beri makan hewan</HandlingFeedPatientAnimals.label>
+  <HandlingFeedPatientAnimals.verb>memberi makan</HandlingFeedPatientAnimals.verb>
+  <HaulCorpses.gerund>mengangkut</HaulCorpses.gerund>
+  <HaulCorpses.label>angkut mayat</HaulCorpses.label>
+  <HaulCorpses.verb>mengangkut</HaulCorpses.verb>
+  <HaulGeneral.gerund>mengangkut</HaulGeneral.gerund>
+  <HaulGeneral.label>angkut barang umum</HaulGeneral.label>
+  <HaulGeneral.verb>mengangkut</HaulGeneral.verb>
+  <HaulMerge.gerund>menggabungkan</HaulMerge.gerund>
+  <HaulMerge.label>gabungkan barang</HaulMerge.label>
+  <HaulMerge.verb>menggabungkan</HaulMerge.verb>
+  <HaulToPortal.gerund>memuat</HaulToPortal.gerund>
+  <HaulToPortal.label>angkut ke peta</HaulToPortal.label>
+  <HaulToPortal.verb>memuat</HaulToPortal.verb>
+  <HelpGatheringItemsForCaravan.gerund>memuat</HelpGatheringItemsForCaravan.gerund>
+  <HelpGatheringItemsForCaravan.label>muat karavan</HelpGatheringItemsForCaravan.label>
+  <HelpGatheringItemsForCaravan.verb>memuat</HelpGatheringItemsForCaravan.verb>
+  <HunterHunt.gerund>berburu</HunterHunt.gerund>
+  <HunterHunt.label>berburu</HunterHunt.label>
+  <HunterHunt.verb>berburu</HunterHunt.verb>
+  <LoadTransporters.gerund>memuat</LoadTransporters.gerund>
+  <LoadTransporters.label>muat kapsul angkut</LoadTransporters.label>
+  <LoadTransporters.verb>memuat</LoadTransporters.verb>
+  <LongRangeScan.gerund>memindai di</LongRangeScan.gerund>
+  <LongRangeScan.label>gunakan pemindai jarak jauh</LongRangeScan.label>
+  <LongRangeScan.verb>memindai di</LongRangeScan.verb>
+  <Milk.gerund>memerah</Milk.gerund>
+  <Milk.label>perah hewan</Milk.label>
+  <Milk.verb>memerah</Milk.verb>
+  <Mine.gerund>menambang</Mine.gerund>
+  <Mine.label>menambang</Mine.label>
+  <Mine.verb>menambang</Mine.verb>
+  <Open.gerund>membuka</Open.gerund>
+  <Open.label>buka wadah</Open.label>
+  <Open.verb>membuka</Open.verb>
+  <PaintBuilding.gerund>mengecat</PaintBuilding.gerund>
+  <PaintBuilding.label>cat bangunan</PaintBuilding.label>
+  <PaintBuilding.verb>mengecat</PaintBuilding.verb>
+  <PaintFloor.gerund>mengecat</PaintFloor.gerund>
+  <PaintFloor.label>cat lantai</PaintFloor.label>
+  <PaintFloor.verb>mengecat</PaintFloor.verb>
+  <PatientGoToBedEmergencyTreatment.gerund>menerima perawatan di</PatientGoToBedEmergencyTreatment.gerund>
+  <PatientGoToBedEmergencyTreatment.label>pergi ke ranjang untuk penanganan darurat</PatientGoToBedEmergencyTreatment.label>
+  <PatientGoToBedEmergencyTreatment.verb>menerima perawatan di</PatientGoToBedEmergencyTreatment.verb>
+  <PatientGoToBedRecuperate.gerund>beristirahat di ranjang</PatientGoToBedRecuperate.gerund>
+  <PatientGoToBedRecuperate.label>istirahat di ranjang untuk pulih</PatientGoToBedRecuperate.label>
+  <PatientGoToBedRecuperate.verb>beristirahat di ranjang</PatientGoToBedRecuperate.verb>
+  <PatientGoToBedTreatment.gerund>menerima perawatan di</PatientGoToBedTreatment.gerund>
+  <PatientGoToBedTreatment.label>pergi ke ranjang untuk perawatan</PatientGoToBedTreatment.label>
+  <PatientGoToBedTreatment.verb>menerima perawatan di</PatientGoToBedTreatment.verb>
+  <PlantSeed.gerund>menanam</PlantSeed.gerund>
+  <PlantSeed.label>tanam benih</PlantSeed.label>
+  <PlantSeed.verb>menanam</PlantSeed.verb>
+  <PlantsCut.gerund>memotong</PlantsCut.gerund>
+  <PlantsCut.label>potong tanaman</PlantsCut.label>
+  <PlantsCut.verb>memotong</PlantsCut.verb>
+  <RearmTurrets.gerund>mengisi ulang</RearmTurrets.gerund>
+  <RearmTurrets.label>isi ulang turret</RearmTurrets.label>
+  <RearmTurrets.verb>mengisi ulang</RearmTurrets.verb>
+  <RebalanceAnimalsInPens.gerund>menggiring dengan tali</RebalanceAnimalsInPens.gerund>
+  <RebalanceAnimalsInPens.label>atur kembali hewan di kandang</RebalanceAnimalsInPens.label>
+  <RebalanceAnimalsInPens.verb>menggiring dengan tali</RebalanceAnimalsInPens.verb>
+  <Refuel.gerund>mengisi bahan bakar</Refuel.gerund>
+  <Refuel.label>isi bahan bakar bangunan</Refuel.label>
+  <Refuel.verb>mengisi bahan bakar</Refuel.verb>
+  <ReleasePrisoner.gerund>membebaskan</ReleasePrisoner.gerund>
+  <ReleasePrisoner.label>bebaskan tahanan</ReleasePrisoner.label>
+  <ReleasePrisoner.verb>membebaskan</ReleasePrisoner.verb>
+  <ReleaseToWild.gerund>melepas</ReleaseToWild.gerund>
+  <ReleaseToWild.label>lepaskan ke alam liar</ReleaseToWild.label>
+  <ReleaseToWild.verb>melepas</ReleaseToWild.verb>
+  <RemovePaintBuilding.gerund>menghapus cat dari</RemovePaintBuilding.gerund>
+  <RemovePaintBuilding.label>hapus cat bangunan</RemovePaintBuilding.label>
+  <RemovePaintBuilding.verb>menghapus cat</RemovePaintBuilding.verb>
+  <RemovePaintFloor.gerund>menghapus cat dari</RemovePaintFloor.gerund>
+  <RemovePaintFloor.label>hapus cat lantai</RemovePaintFloor.label>
+  <RemovePaintFloor.verb>menghapus cat</RemovePaintFloor.verb>
+  <RemoveRoofs.gerund>membongkar atap</RemoveRoofs.gerund>
+  <RemoveRoofs.label>bongkar atap</RemoveRoofs.label>
+  <RemoveRoofs.verb>membongkar atap</RemoveRoofs.verb>
+  <Repair.gerund>memperbaiki</Repair.gerund>
+  <Repair.label>perbaiki barang rusak</Repair.label>
+  <Repair.verb>memperbaiki</Repair.verb>
+  <Replant.gerund>menanam kembali</Replant.gerund>
+  <Replant.label>tanam ulang pohon</Replant.label>
+  <Replant.verb>menanam kembali</Replant.verb>
+  <Research.gerund>meneliti di</Research.gerund>
+  <Research.label>lakukan penelitian</Research.label>
+  <Research.verb>meneliti di</Research.verb>
+  <Shear.gerund>mencukur</Shear.gerund>
+  <Shear.label>cukur bulu hewan</Shear.label>
+  <Shear.verb>mencukur</Shear.verb>
+  <Slaughter.gerund>menyembelih</Slaughter.gerund>
+  <Slaughter.label>sembelih hewan</Slaughter.label>
+  <Slaughter.verb>menyembelih</Slaughter.verb>
+  <Strip.gerund>melepaskan pakaian</Strip.gerund>
+  <Strip.label>lepaskan pakaian dari mayat</Strip.label>
+  <Strip.verb>melepaskan pakaian</Strip.verb>
+  <StudyArchotechStructures.gerund>mempelajari</StudyArchotechStructures.gerund>
+  <StudyArchotechStructures.label>pelajari struktur arkotek</StudyArchotechStructures.label>
+  <StudyArchotechStructures.verb>mempelajari</StudyArchotechStructures.verb>
+  <TakeBeerOutOfFermentingBarrel.gerund>mengambil bir dari</TakeBeerOutOfFermentingBarrel.gerund>
+  <TakeBeerOutOfFermentingBarrel.label>keluarkan bir dari tong fermentasi</TakeBeerOutOfFermentingBarrel.label>
+  <TakeBeerOutOfFermentingBarrel.verb>mengambil bir</TakeBeerOutOfFermentingBarrel.verb>
+  <TakePrisonerToBed.gerund>membawa ke ranjang</TakePrisonerToBed.gerund>
+  <TakePrisonerToBed.label>bawa tahanan ke ranjang</TakePrisonerToBed.label>
+  <TakePrisonerToBed.verb>membawa ke ranjang</TakePrisonerToBed.verb>
+  <TakeRoamingAnimalsToPen.gerund>menggiring dengan tali</TakeRoamingAnimalsToPen.gerund>
+  <TakeRoamingAnimalsToPen.label>tuntun hewan yang berkeliaran ke kandang</TakeRoamingAnimalsToPen.label>
+  <TakeRoamingAnimalsToPen.verb>menggiring dengan tali</TakeRoamingAnimalsToPen.verb>
+  <TakeToBedToOperate.gerund>membawa untuk dioperasi</TakeToBedToOperate.gerund>
+  <TakeToBedToOperate.label>bawa pasien ke ranjang untuk operasi</TakeToBedToOperate.label>
+  <TakeToBedToOperate.verb>membawa untuk dioperasi</TakeToBedToOperate.verb>
+  <TakeToPen.gerund>menggiring dengan tali</TakeToPen.gerund>
+  <TakeToPen.label>giring hewan dengan tali</TakeToPen.label>
+  <TakeToPen.verb>menggiring dengan tali</TakeToPen.verb>
+  <Tame.gerund>menjinakkan</Tame.gerund>
+  <Tame.label>jinakkan hewan</Tame.label>
+  <Tame.verb>menjinakkan</Tame.verb>
+  <Train.gerund>melatih</Train.gerund>
+  <Train.label>latih hewan</Train.label>
+  <Train.verb>melatih</Train.verb>
+  <Uninstall.gerund>melepas</Uninstall.gerund>
+  <Uninstall.label>lepas bangunan</Uninstall.label>
+  <Uninstall.verb>melepas</Uninstall.verb>
+  <UnloadCarriers.gerund>mengosongkan</UnloadCarriers.gerund>
+  <UnloadCarriers.label>kosongkan alat pengangkut</UnloadCarriers.label>
+  <UnloadCarriers.verb>mengosongkan</UnloadCarriers.verb>
+  <VisitSickPawn.gerund>menjenguk</VisitSickPawn.gerund>
+  <VisitSickPawn.label>jenguk orang sakit</VisitSickPawn.label>
+  <VisitSickPawn.verb>menjenguk</VisitSickPawn.verb>
+</LanguageData>

@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>r_ideoRelicName(p=2)-&gt;[first][second]</li>
+    <li>r_ideoRelicName-&gt;[thingLabel] of [memeConcept]</li>
+    <li>r_ideoRelicName-&gt;[memeAdjective] [thingLabel]</li>
+    <li>r_ideoRelicName-&gt;[memeHyphenPrefix]-[thingLabel]</li>
+    <li>r_ideoRelicName-&gt;[memeAdjective] [relic]</li>
+    <li>r_ideoRelicName-&gt;[relic] of [memeConcept]</li>
+    <li>r_ideoRelicName-&gt;[memeHyphenPrefix]-[relic]</li>
+    <li>relic-&gt;relic</li>
+    <li>relic-&gt;artifact</li>
+    <li>relic-&gt;keepsake</li>
+    <li>relic-&gt;memento</li>
+    <li>relic-&gt;remnant</li>
+    <li>relic-&gt;heirloom</li>
+    <li>relic-&gt;remembrance</li>
+    <li>first(p=5)-&gt;[memeHyphenPrefix]</li>
+    <li>first-&gt;long</li>
+    <li>first-&gt;sky</li>
+    <li>first-&gt;star</li>
+    <li>first-&gt;deep</li>
+    <li>first-&gt;far</li>
+    <li>first-&gt;dead</li>
+    <li>first-&gt;life</li>
+    <li>first-&gt;light</li>
+    <li>first-&gt;dark</li>
+    <li>first-&gt;end</li>
+    <li>first-&gt;hor</li>
+    <li>first-&gt;an</li>
+    <li>first-&gt;ex</li>
+    <li>first-&gt;ton</li>
+    <li>first-&gt;dow</li>
+    <li>first-&gt;bor</li>
+    <li>first-&gt;ven</li>
+    <li>first-&gt;xan</li>
+    <li>first-&gt;arl</li>
+    <li>first-&gt;hex</li>
+    <li>first-&gt;bax</li>
+    <li>first-&gt;cel</li>
+    <li>first-&gt;loc</li>
+    <li>first-&gt;pole</li>
+    <li>first-&gt;lode</li>
+    <li>second-&gt;caller</li>
+    <li>second-&gt;bringer</li>
+    <li>second-&gt;speaker</li>
+    <li>second-&gt;lier</li>
+    <li>second-&gt;link</li>
+    <li>second-&gt;bond</li>
+    <li>second-&gt;loop</li>
+    <li>second-&gt;nexus</li>
+    <li>second-&gt;core</li>
+    <li>second-&gt;crux</li>
+    <li>second-&gt;mass</li>
+    <li>second-&gt;corpus</li>
+    <li>second-&gt;focus</li>
+    <li>second-&gt;lens</li>
+    <li>second-&gt;light</li>
+    <li>second-&gt;shadow</li>
+    <li>second-&gt;sure</li>
+    <li>second-&gt;locus</li>
+    <li>second-&gt;form</li>
+    <li>second-&gt;finger</li>
+    <li>second-&gt;lash</li>
+    <li>second-&gt;krome</li>
+  -->
+  <NamerIdeoRelic.rulePack.rulesStrings>
+    <li>r_ideoRelicName(p=2)-&gt;[first][second]</li>
+    <li>r_ideoRelicName-&gt;[thingLabel] dari [memeConcept]</li>
+    <li>r_ideoRelicName-&gt;[memeAdjective] [thingLabel]</li>
+    <li>r_ideoRelicName-&gt;[memeHyphenPrefix]-[thingLabel]</li>
+    <li>r_ideoRelicName-&gt;[memeAdjective] [relic]</li>
+    <li>r_ideoRelicName-&gt;[relic] dari [memeConcept]</li>
+    <li>r_ideoRelicName-&gt;[memeHyphenPrefix]-[relic]</li>
+    <li>relic-&gt;relik</li>
+    <li>relic-&gt;artefak</li>
+    <li>relic-&gt;kenang-kenangan</li>
+    <li>relic-&gt;memento</li>
+    <li>relic-&gt;sisa</li>
+    <li>relic-&gt;pusaka</li>
+    <li>relic-&gt;kenangan</li>
+    <li>first(p=5)-&gt;[memeHyphenPrefix]</li>
+    <li>first-&gt;panjang</li>
+    <li>first-&gt;langit</li>
+    <li>first-&gt;bintang</li>
+    <li>first-&gt;dalam</li>
+    <li>first-&gt;jauh</li>
+    <li>first-&gt;mati</li>
+    <li>first-&gt;hidup</li>
+    <li>first-&gt;cahaya</li>
+    <li>first-&gt;gelap</li>
+    <li>first-&gt;akhir</li>
+    <li>first-&gt;hor</li>
+    <li>first-&gt;an</li>
+    <li>first-&gt;eks</li>
+    <li>first-&gt;ton</li>
+    <li>first-&gt;bawah</li>
+    <li>first-&gt;bor</li>
+    <li>first-&gt;ven</li>
+    <li>first-&gt;xan</li>
+    <li>first-&gt;arl</li>
+    <li>first-&gt;heks</li>
+    <li>first-&gt;baks</li>
+    <li>first-&gt;sel</li>
+    <li>first-&gt;lok</li>
+    <li>first-&gt;pol</li>
+    <li>first-&gt;lod</li>
+    <li>second-&gt;pemanggil</li>
+    <li>second-&gt;pembawa</li>
+    <li>second-&gt;penutur</li>
+    <li>second-&gt;pembohong</li>
+    <li>second-&gt;tautan</li>
+    <li>second-&gt;ikatan</li>
+    <li>second-&gt;lingkaran</li>
+    <li>second-&gt;nexus</li>
+    <li>second-&gt;inti</li>
+    <li>second-&gt;crux</li>
+    <li>second-&gt;massa</li>
+    <li>second-&gt;korpus</li>
+    <li>second-&gt;fokus</li>
+    <li>second-&gt;lensa</li>
+    <li>second-&gt;cahaya</li>
+    <li>second-&gt;bayangan</li>
+    <li>second-&gt;pasti</li>
+    <li>second-&gt;lokus</li>
+    <li>second-&gt;wujud</li>
+    <li>second-&gt;jari</li>
+    <li>second-&gt;cambuk</li>
+    <li>second-&gt;krom</li>
+  </NamerIdeoRelic.rulePack.rulesStrings>
+</LanguageData>

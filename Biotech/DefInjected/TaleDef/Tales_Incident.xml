@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: acidic smog -->
+  <NoxiousHaze.label>kabut asam</NoxiousHaze.label>
+    <!-- EN:
+    <li>tale_noun->acidic smog sweeping over [PAWN_nameDef]'s [Community]</li>
+    <li>tale_noun->the atmosphere near [PAWN_nameDef]'s [Community] becoming noxious</li>
+    <li>image->an ominous sky, [circumstance_group]</li>
+    <li>image->the air becoming thick and [circumstance_group]</li>
+    <li>circumstance_phrase->with no life in sight</li>
+    <li>circumstance_phrase->waiting for the acidic smog to clear</li>
+    <li>circumstance_phrase->watching the animals flee</li>
+    <li>desc_sentence->[PAWN_nameDef] hides near a [TerrainFeature], gazing out with a [AdjectiveAngsty] look.</li>
+    <li>desc_sentence->[PAWN_nameDef] looks on with a cloth wrapped around [PAWN_possessive] face.</li>
+    <li>desc_sentence->[Quantity_adjphrase] dead [Animal]s lay on the ground.</li>
+    <li>desc_sentence->[Quantity_adjphrase] dying [Animal]s lay on the ground.</li>
+    <li>desc_sentence->[Quantity_adjphrase] suffocating [Animal]s lay on the ground.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal]s flee.</li>
+  -->
+  <NoxiousHaze.rulePack.rulesStrings>
+    <li>tale_noun-&gt;kabut asam menyelimuti [Community] milik [PAWN_nameDef]</li>
+    <li>tale_noun-&gt;udara di sekitar [Community] milik [PAWN_nameDef] berubah beracun</li>
+    <li>image-&gt;langit muram, [circumstance_group]</li>
+    <li>image-&gt;udara menebal dan [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;tanpa kehidupan yang terlihat</li>
+    <li>circumstance_phrase-&gt;menunggu kabut asam menghilang</li>
+    <li>circumstance_phrase-&gt;menyaksikan hewan-hewan melarikan diri</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] bersembunyi di dekat [TerrainFeature], menatap jauh dengan raut [AdjectiveAngsty].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] menatap keadaan dengan kain terbalut di wajah [PAWN_possessive].</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] mati tergeletak di tanah.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] sekarat tergeletak di tanah.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] tercekik tergeletak di tanah.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] melarikan diri.</li>
+  </NoxiousHaze.rulePack.rulesStrings>
+</LanguageData>

@@ -1,0 +1,295 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: agony pulse -->
+  <AgonyPulse.label>denyut siksaan</AgonyPulse.label>
+  <!-- EN: Pure projected mental pain caused by a shock-pulse of suffering. It is overwhelming, but dissipates relatively quickly. -->
+  <AgonyPulse.description>Rasa sakit mental murni yang diproyeksikan akibat denyut kejut penderitaan. Sangat dahsyat, tetapi surut relatif cepat.</AgonyPulse.description>
+  <!-- EN: acute -->
+  <AgonyPulse.stages.acute.label>akut</AgonyPulse.stages.acute.label>
+  <!-- EN: lingering -->
+  <AgonyPulse.stages.lingering.label>berlangsung</AgonyPulse.stages.lingering.label>
+  <!-- EN: awoken hypnosis -->
+  <AwokenHypnosis.label>hipnosis bangkit</AwokenHypnosis.label>
+  <!-- EN: This person has been hypnotized by an awoken unnatural corpse. The trance is absolute, but if the awoken corpse breaks its gaze then the hypnosis will end. -->
+  <AwokenHypnosis.description>Orang ini telah dihipnotis oleh mayat gaib yang bangkit. Ketakjubannya mutlak, tetapi jika mayat bangkit itu memutus tatapannya maka hipnosis akan berakhir.</AwokenHypnosis.description>
+  <!-- EN: bioferrite extracted -->
+  <BioferriteExtracted.label>bioferrit dikeluarkan</BioferriteExtracted.label>
+  <!-- EN: Bioferrite has been surgically removed from this entity. It will regenerate, but the process takes days. -->
+  <BioferriteExtracted.description>Bioferrit telah dikeluarkan secara bedah dari entitas ini. Akan beregenerasi kembali, tetapi prosesnya memakan waktu berhari-hari.</BioferriteExtracted.description>
+  <!-- EN: bliss lobotomy -->
+  <BlissLobotomy.label>lobotomi nikmat</BlissLobotomy.label>
+  <!-- EN: This person has been psychically lobotomized, placing them in a state of bliss but limiting their cognitive function. -->
+  <BlissLobotomy.description>Orang ini telah dilobotomi secara psikis, menempatkannya dalam keadaan nikmat tetapi membatasi fungsi kognitifnya.</BlissLobotomy.description>
+  <!-- EN: blood rage -->
+  <BloodRage.label>amukan darah</BloodRage.label>
+  <!-- EN: This creature has been exposed to blood rain, a psychofluid that induces rage. This rage will continue to grow as long as they're exposed to the blood rain, eventually resulting in a violent mental break. The effect grows quicker in some individuals, depending on their traits, psychic sensitivity, and random individual differences. -->
+  <BloodRage.description>Makhluk ini telah terpapar hujan darah, cairan psikis yang memicu amarah. Amarah ini akan terus tumbuh selama mereka terpapar hujan darah, hingga akhirnya berujung pada gangguan mental yang kejam. Efeknya tumbuh lebih cepat pada individu tertentu, tergantung sifat, sensitivitas psikis, dan perbedaan individu yang acak.</BloodRage.description>
+  <!-- EN: very mild -->
+  <BloodRage.stages.very_mild.label>sangat ringan</BloodRage.stages.very_mild.label>
+  <!-- EN: mild -->
+  <BloodRage.stages.mild.label>ringan</BloodRage.stages.mild.label>
+  <!-- EN: moderate -->
+  <BloodRage.stages.moderate.label>sedang</BloodRage.stages.moderate.label>
+  <!-- EN: severe -->
+  <BloodRage.stages.severe.label>parah</BloodRage.stages.severe.label>
+  <!-- EN: brainwipe coma -->
+  <BrainwipeComa.label>koma penghapusan ingatan</BrainwipeComa.label>
+  <!-- EN: This person has had their memories erased. The violent nature of the process has put them into a coma. -->
+  <BrainwipeComa.description>Ingatan orang ini telah dihapus. Sifat kejam dari proses itu telah membuatnya koma.</BrainwipeComa.description>
+  <!-- EN: corpse torment -->
+  <CorpseTorment.label>siksaan mayat</CorpseTorment.label>
+  <!-- EN: This person shares a psychic link with a corpse that appears to be their exact duplicate. They have done something to anger it, causing them to fall unconscious. -->
+  <CorpseTorment.description>Orang ini berbagi tautan psikis dengan mayat yang tampak persis seperti dirinya. Ia telah melakukan sesuatu yang membuatnya marah, menyebabkan ia pingsan.</CorpseTorment.description>
+  <!-- EN: crumbled mind -->
+  <CrumbledMind.label>pikiran runtuh</CrumbledMind.label>
+  <!-- EN: This person has lost most of their cognitive ability, preventing them from doing complex tasks. They are a husk of their former self.\n\nThe condition is incurable. -->
+  <CrumbledMind.description>Orang ini telah kehilangan sebagian besar kemampuan kognitifnya, mencegahnya melakukan tugas-tugas rumit. Ia hanya cangkang dari dirinya yang dulu.\n\nKondisi ini tidak dapat disembuhkan.</CrumbledMind.description>
+  <!-- EN: crumbling mind -->
+  <CrumblingMind.label>pikiran meruntuh</CrumblingMind.label>
+  <!-- EN: This person is experiencing a rapidly decaying mental state. Within a few days, they will be incapable of most work. With sufficient technology, like a healer mech serum, the condition can still be reversed. However, it will soon become permanent. -->
+  <CrumblingMind.description>Orang ini mengalami keadaan mental yang membusuk dengan cepat. Dalam beberapa hari, ia tidak akan mampu melakukan sebagian besar pekerjaan. Dengan teknologi yang cukup, seperti serum mech penyembuh, kondisi ini masih bisa dibalikkan. Namun, kondisinya akan segera menjadi permanen.</CrumblingMind.description>
+  <!-- EN: {PAWN_nameDef}'s cognitive condition has become permanent. -->
+  <CrumblingMind.comps.HediffComp_ReplaceHediff.message>Kondisi kognitif {PAWN_nameDef} telah menjadi permanen.</CrumblingMind.comps.HediffComp_ReplaceHediff.message>
+  <!-- EN: mild -->
+  <CrumblingMind.stages.mild.label>ringan</CrumblingMind.stages.mild.label>
+  <!-- EN: moderate -->
+  <CrumblingMind.stages.moderate.label>sedang</CrumblingMind.stages.moderate.label>
+  <!-- EN: extreme -->
+  <CrumblingMind.stages.extreme.label>ekstrem</CrumblingMind.stages.extreme.label>
+  <!-- EN: crumbling mind -->
+  <CrumblingMindUndiagnosedCreepjoiner.label>pikiran meruntuh</CrumblingMindUndiagnosedCreepjoiner.label>
+  <!-- EN: This person is showing early signs of a condition which will cause severe mental degradation. They will begin to display symptoms within a matter of days. -->
+  <CrumblingMindUndiagnosedCreepjoiner.description>Orang ini menunjukkan tanda-tanda awal kondisi yang akan menyebabkan degradasi mental parah. Ia akan mulai menunjukkan gejala dalam beberapa hari.</CrumblingMindUndiagnosedCreepjoiner.description>
+  <!-- EN: {PAWN_nameDef} is showing early signs of a severe condition which will soon cause severe mental degradation. {SURGEON_nameDef} can't yet tell exactly what is causing this, but {PAWN_nameDef} will become very ill within the next few days. -->
+  <CrumblingMindUndiagnosedCreepjoiner.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>{PAWN_nameDef} menunjukkan tanda-tanda awal kondisi parah yang segera akan menyebabkan degradasi mental parah. {SURGEON_nameDef} belum bisa memastikan persis apa penyebabnya, tetapi {PAWN_nameDef} akan menjadi sangat sakit dalam beberapa hari ke depan.</CrumblingMindUndiagnosedCreepjoiner.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>
+  <!-- EN: {PAWN_nameDef} has begun experiencing pounding headaches and begs for help. {PAWN_pronoun} can't think straight and is losing {PAWN_possessive} cognitive function. {PAWN_nameDef} claims that {PAWN_pronoun} has seen a vision of the future. Within a matter of days, {PAWN_possessive} mind will crumble and {PAWN_pronoun} will become incapable of most tasks.\n\nThe condition is currently reversible with sufficient technology, like a healer mech serum, but will soon become permanent. -->
+  <CrumblingMindUndiagnosedCreepjoiner.comps.HediffComp_ReplaceHediff.letterDesc>{PAWN_nameDef} mulai mengalami sakit kepala hebat dan memohon bantuan. {PAWN_pronoun} tidak bisa berpikir jernih dan kehilangan fungsi kognitif {PAWN_possessive}. {PAWN_nameDef} mengaku bahwa {PAWN_pronoun} telah melihat penglihatan masa depan. Dalam beberapa hari, pikiran {PAWN_possessive} akan runtuh dan {PAWN_pronoun} tidak akan mampu melakukan sebagian besar tugas.\n\nKondisi ini saat ini masih bisa dibalikkan dengan teknologi yang cukup, seperti serum mech penyembuh, tetapi akan segera menjadi permanen.</CrumblingMindUndiagnosedCreepjoiner.comps.HediffComp_ReplaceHediff.letterDesc>
+  <!-- EN: Crumbling mind: {PAWN_nameDef} -->
+  <CrumblingMindUndiagnosedCreepjoiner.comps.HediffComp_ReplaceHediff.letterLabel>Pikiran meruntuh: {PAWN_nameDef}</CrumblingMindUndiagnosedCreepjoiner.comps.HediffComp_ReplaceHediff.letterLabel>
+  <!-- EN: diagnosed -->
+  <CrumblingMindUndiagnosedCreepjoiner.stages.diagnosed.label>terdiagnosis</CrumblingMindUndiagnosedCreepjoiner.stages.diagnosed.label>
+  <!-- EN: crumbling mind -->
+  <CrumblingMindUndiagnosedDuplication.label>pikiran meruntuh</CrumblingMindUndiagnosedDuplication.label>
+  <!-- EN: This person is showing early signs of a condition which will cause severe mental degradation. They will begin to display symptoms within a matter of days. -->
+  <CrumblingMindUndiagnosedDuplication.description>Orang ini menunjukkan tanda-tanda awal kondisi yang akan menyebabkan degradasi mental parah. Ia akan mulai menunjukkan gejala dalam beberapa hari.</CrumblingMindUndiagnosedDuplication.description>
+  <!-- EN: {PAWN_nameDef} is showing early signs of a severe condition which will soon cause severe mental degradation. {SURGEON_nameDef} can't yet tell exactly what is causing this, but {PAWN_nameDef} will become very ill within the next few days. -->
+  <CrumblingMindUndiagnosedDuplication.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>{PAWN_nameDef} menunjukkan tanda-tanda awal kondisi parah yang segera akan menyebabkan degradasi mental parah. {SURGEON_nameDef} belum bisa memastikan persis apa penyebabnya, tetapi {PAWN_nameDef} akan menjadi sangat sakit dalam beberapa hari ke depan.</CrumblingMindUndiagnosedDuplication.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>
+  <!-- EN: {PAWN_nameDef} has begun experiencing pounding headaches. {PAWN_pronoun} can't seem to think straight and is quickly losing {PAWN_possessive} cognitive function. Something has gone wrong in the duplication process.\n\nWith sufficient technology, like a healer mech serum, the condition can still be reversed. However, if not treated, it will soon become permanent. -->
+  <CrumblingMindUndiagnosedDuplication.comps.HediffComp_ReplaceHediff.letterDesc>{PAWN_nameDef} mulai mengalami sakit kepala hebat. {PAWN_pronoun} tidak bisa berpikir jernih dan dengan cepat kehilangan fungsi kognitif {PAWN_possessive}. Sesuatu telah salah dalam proses duplikasi.\n\nDengan teknologi yang cukup, seperti serum mech penyembuh, kondisi ini masih bisa dibalikkan. Namun, jika tidak diobati, kondisinya akan segera menjadi permanen.</CrumblingMindUndiagnosedDuplication.comps.HediffComp_ReplaceHediff.letterDesc>
+  <!-- EN: Crumbling mind: {PAWN_nameDef} -->
+  <CrumblingMindUndiagnosedDuplication.comps.HediffComp_ReplaceHediff.letterLabel>Pikiran meruntuh: {PAWN_nameDef}</CrumblingMindUndiagnosedDuplication.comps.HediffComp_ReplaceHediff.letterLabel>
+  <!-- EN: diagnosed -->
+  <CrumblingMindUndiagnosedDuplication.stages.diagnosed.label>terdiagnosis</CrumblingMindUndiagnosedDuplication.stages.diagnosed.label>
+  <!-- EN: cube coma -->
+  <CubeComa.label>koma kubus</CubeComa.label>
+  <!-- EN: This person was connected to a golden cube and then separated from it. Severing the link this way has put them in a coma. -->
+  <CubeComa.description>Orang ini terhubung ke kubus emas lalu diputuskan darinya. Pemutusan tautan dengan cara itu telah membuatnya koma.</CubeComa.description>
+  <!-- EN: cube interest -->
+  <CubeInterest.label>ketertarikan pada kubus</CubeInterest.label>
+  <!-- EN: This person is drawn to the golden cube. If separated from the cube for too long, they'll start to experience negative effects. -->
+  <CubeInterest.description>Orang ini tertarik pada kubus emas. Jika terpisah dari kubus terlalu lama, ia akan mulai mengalami efek negatif.</CubeInterest.description>
+  <!-- EN: Wandering and thinking about the cube. -->
+  <CubeInterest.reportStringOverrides.0.reportString>Mengembara dan memikirkan kubus.</CubeInterest.reportStringOverrides.0.reportString>
+  <!-- EN: Wandering and thinking about the cube. -->
+  <CubeInterest.reportStringOverrides.1.reportString>Mengembara dan memikirkan kubus.</CubeInterest.reportStringOverrides.1.reportString>
+  <!-- EN: Asleep, dreaming about the cube. -->
+  <CubeInterest.reportStringOverrides.2.reportString>Tertidur, bermimpi tentang kubus.</CubeInterest.reportStringOverrides.2.reportString>
+  <!-- EN: Meditating on the cube. -->
+  <CubeInterest.reportStringOverrides.3.reportString>Bermeditasi tentang kubus.</CubeInterest.reportStringOverrides.3.reportString>
+  <!-- EN: Praying for the cube. -->
+  <CubeInterest.reportStringOverrides.4.reportString>Berdoa untuk kubus.</CubeInterest.reportStringOverrides.4.reportString>
+  <!-- EN: Praying for the cube. -->
+  <CubeInterest.reportStringOverrides.5.reportString>Berdoa untuk kubus.</CubeInterest.reportStringOverrides.5.reportString>
+  <!-- EN: curious -->
+  <CubeInterest.stages.curious.label>penasaran</CubeInterest.stages.curious.label>
+  <!-- EN: fascinated -->
+  <CubeInterest.stages.fascinated.label>terpesona</CubeInterest.stages.fascinated.label>
+  <!-- EN: obsessed -->
+  <CubeInterest.stages.obsessed.label>terobsesi</CubeInterest.stages.obsessed.label>
+  <!-- EN: cube anger -->
+  <CubeRage.label>kemarahan kubus</CubeRage.label>
+  <!-- EN: This person is upset that their cube sculptures have been destroyed. Continuing to destroy their sculptures may cause them to become violent. -->
+  <CubeRage.description>Orang ini kesal karena patung kubusnya telah dihancurkan. Terus menghancurkan patung-patungnya dapat membuatnya menjadi kejam.</CubeRage.description>
+  <!-- EN: {PAWN_nameDef} can no longer control {PAWN_possessive} anger. Too many of {PAWN_possessive} precious cube sculptures have been destroyed.\n\n{PAWN_nameDef} has flown into a berserk rage! -->
+  <CubeRage.comps.HediffComp_CauseMentalState.overrideLetterDesc>{PAWN_nameDef} tidak lagi bisa mengendalikan kemarahan {PAWN_possessive}. Terlalu banyak patung kubus berharga {PAWN_possessive} telah dihancurkan.\n\n{PAWN_nameDef} mengamuk!</CubeRage.comps.HediffComp_CauseMentalState.overrideLetterDesc>
+  <!-- EN: Cube rage: {PAWN_nameDef} -->
+  <CubeRage.comps.HediffComp_CauseMentalState.overrideLetterLabel>Amukan kubus: {PAWN_nameDef}</CubeRage.comps.HediffComp_CauseMentalState.overrideLetterLabel>
+  <!-- EN: cube withdrawal -->
+  <CubeWithdrawal.label>sakau kubus</CubeWithdrawal.label>
+  <!-- EN: This person obsessively wants to find their golden cube. Their skin itches and their mind races, thinking of ways to get closer to the cube. Their symptoms will get worse until they play with the cube. -->
+  <CubeWithdrawal.description>Orang ini sangat terobsesi ingin menemukan kubus emasnya. Kulitnya gatal dan pikirannya berpacu, memikirkan cara untuk mendekati kubus. Gejalanya akan memburuk sampai ia bermain dengan kubus.</CubeWithdrawal.description>
+  <!-- EN: inital -->
+  <CubeWithdrawal.stages.inital.label>awal</CubeWithdrawal.stages.inital.label>
+  <!-- EN: moderate -->
+  <CubeWithdrawal.stages.moderate.label>sedang</CubeWithdrawal.stages.moderate.label>
+  <!-- EN: extreme -->
+  <CubeWithdrawal.stages.extreme.label>ekstrem</CubeWithdrawal.stages.extreme.label>
+  <!-- EN: darkness exposure -->
+  <DarknessExposure.label>paparan kegelapan</DarknessExposure.label>
+  <!-- EN: This person is immersed in the unnatural darkness. Creatures or influences in the darkness will harm them if they stay too long. -->
+  <DarknessExposure.description>Orang ini tenggelam dalam kegelapan gaib. Makhluk atau pengaruh dalam kegelapan akan menyakitinya jika ia tinggal terlalu lama.</DarknessExposure.description>
+  <!-- EN: dark psychic shock -->
+  <DarkPsychicShock.label>kejut psikis gelap</DarkPsychicShock.label>
+  <!-- EN: Part of this person's neural pattern has been disrupted by a dark psychic power. The shock from this process has left them in a temporary coma. -->
+  <DarkPsychicShock.description>Sebagian pola saraf orang ini telah terganggu oleh kekuatan psikis gelap. Kejutan dari proses itu telah membuatnya koma sementara.</DarkPsychicShock.description>
+  <!-- EN: death refusal -->
+  <DeathRefusal.label>penolakan kematian</DeathRefusal.label>
+  <!-- EN: This person is infused with a seed of nanoscale archotech machines that can recreate life. After they die, the archites will sustain their mind and, when they choose, rebuild their body. The flesh will rapidly reform, replacing missing organs and healing wounds. The process is not perfect and may cause scarring or other health complications. This can only be done a certain number of times. -->
+  <DeathRefusal.description>Orang ini diinfuskan benih mesin arkotek berskala nano yang dapat menciptakan ulang kehidupan. Setelah ia mati, para arkite akan menopang pikirannya dan, ketika mereka memilih, membangun kembali tubuhnya. Daging akan dengan cepat terbentuk kembali, mengganti organ yang hilang dan menyembuhkan luka. Prosesnya tidak sempurna dan dapat menyebabkan jaringan parut atau komplikasi kesehatan lainnya. Hal ini hanya dapat dilakukan sejumlah kali tertentu.</DeathRefusal.description>
+  <!-- EN: death refusal -->
+  <DeathRefusalCreepJoiner.label>penolakan kematian</DeathRefusalCreepJoiner.label>
+  <!-- EN: This person is infused with a seed of nanoscale archotech machines that can recreate life. After they die, the archites will sustain their mind and, when they choose, rebuild their body. The flesh will rapidly reform, replacing missing organs and healing wounds. The process is not perfect and may cause scarring or other health complications. This can only be done a certain number of times. -->
+  <DeathRefusalCreepJoiner.description>Orang ini diinfuskan benih mesin arkotek berskala nano yang dapat menciptakan ulang kehidupan. Setelah ia mati, para arkite akan menopang pikirannya dan, ketika mereka memilih, membangun kembali tubuhnya. Daging akan dengan cepat terbentuk kembali, mengganti organ yang hilang dan menyembuhkan luka. Prosesnya tidak sempurna dan dapat menyebabkan jaringan parut atau komplikasi kesehatan lainnya. Hal ini hanya dapat dilakukan sejumlah kali tertentu.</DeathRefusalCreepJoiner.description>
+  <!-- EN: death refusal sickness -->
+  <DeathRefusalSickness.label>penyakit penolakan kematian</DeathRefusalSickness.label>
+  <!-- EN: After-effects of death refusal. This person has returned from the dead. -->
+  <DeathRefusalSickness.description>Efek lanjutan dari penolakan kematian. Orang ini telah kembali dari kematian.</DeathRefusalSickness.description>
+  <!-- EN: disruptor flash -->
+  <DisruptorFlash.label>kilat pengganggu</DisruptorFlash.label>
+  <!-- EN: The initial psychic burst from a disruptor flare has left this creature dazed. -->
+  <DisruptorFlash.description>Ledakan psikis awal dari suar pengganggu telah membuat makhluk ini linglung.</DisruptorFlash.description>
+  <!-- EN: duplicate sickness -->
+  <DuplicateSickness.label>penyakit duplikat</DuplicateSickness.label>
+  <!-- EN: Psychic interference between this person and their duplicate is causing slow mental deterioration. As long as multiple copies of this person are alive, the condition will keep getting worse. However, the condition will not be lethal. -->
+  <DuplicateSickness.description>Interferensi psikis antara orang ini dan duplikatnya menyebabkan kemunduran mental yang lambat. Selama beberapa salinan orang ini hidup, kondisi ini akan terus memburuk. Namun, kondisi ini tidak akan mematikan.</DuplicateSickness.description>
+  <!-- EN: {0_nameDef} is now suffering from duplicate sickness. -->
+  <DuplicateSickness.comps.HediffComp_MessageAboveSeverity.message>{0_nameDef} sekarang menderita penyakit duplikat.</DuplicateSickness.comps.HediffComp_MessageAboveSeverity.message>
+  <!-- EN: {PAWN_nameDef} is suffering from duplicate sickness. Psychic interference between this person and their duplicate is causing slow mental deterioration. As long as multiple copies of this person are alive, the condition will keep getting worse. -->
+  <DuplicateSickness.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>{PAWN_nameDef} menderita penyakit duplikat. Interferensi psikis antara orang ini dan duplikatnya menyebabkan kemunduran mental yang lambat. Selama beberapa salinan orang ini hidup, kondisi ini akan terus memburuk.</DuplicateSickness.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>
+  <!-- EN: moderate -->
+  <DuplicateSickness.stages.moderate.label>sedang</DuplicateSickness.stages.moderate.label>
+  <!-- EN: extreme -->
+  <DuplicateSickness.stages.extreme.label>ekstrem</DuplicateSickness.stages.extreme.label>
+  <!-- EN: debilitating -->
+  <DuplicateSickness.stages.debilitating.label>melemahkan</DuplicateSickness.stages.debilitating.label>
+  <!-- EN: frenzy field -->
+  <FrenzyField.label>medan kegilaan</FrenzyField.label>
+  <!-- EN: This person is under the influence of a psychic field which sharpens their mental energy. They're channeling the nervous anger to move and work faster. However, any mental breaks will be violent. -->
+  <FrenzyField.description>Orang ini berada di bawah pengaruh medan psikis yang mempertajam energi mentalnya. Ia menyalurkan kemarahan gugup untuk bergerak dan bekerja lebih cepat. Namun, gangguan mental apa pun akan bersifat kejam.</FrenzyField.description>
+  <!-- EN: very mild -->
+  <FrenzyField.stages.very_mild.label>sangat ringan</FrenzyField.stages.very_mild.label>
+  <!-- EN: mild -->
+  <FrenzyField.stages.mild.label>ringan</FrenzyField.stages.mild.label>
+  <!-- EN: moderate -->
+  <FrenzyField.stages.moderate.label>sedang</FrenzyField.stages.moderate.label>
+  <!-- EN: extreme -->
+  <FrenzyField.stages.extreme.label>ekstrem</FrenzyField.stages.extreme.label>
+  <!-- EN: dark psychic invisibility -->
+  <HoraxianInvisibility.label>ketakterlihatan psikis gelap</HoraxianInvisibility.label>
+  <!-- EN: This creature is psychically twisting the perceptions of humans, animals, and machines in the vicinity in such a way as to seem invisible. The eye receives their image as normal but the mind cannot perceive it. -->
+  <HoraxianInvisibility.description>Makhluk ini secara psikis memutarbalikkan persepsi manusia, hewan, dan mesin di sekitarnya sehingga tampak tidak terlihat. Mata menerima gambarnya secara normal tetapi pikiran tidak dapat mempersepsikannya.</HoraxianInvisibility.description>
+  <!-- EN: inhumanization -->
+  <Inhumanized.label>dehumanisasi</Inhumanized.label>
+  <!-- EN: This person's mind is dominated by the psychic patterns of the void. They are completely disconnected from human concerns of family, friendship, and love. Their experience of reality is distant and muted, guided by the psychic rhythm of a dark hyperintelligence. -->
+  <Inhumanized.description>Pikiran orang ini didominasi oleh pola psikis kehampaan. Ia sepenuhnya terputus dari keprihatinan manusia tentang keluarga, persahabatan, dan cinta. Pengalaman realitasnya jauh dan teredam, dipandu oleh ritme psikis kecerdasan super gelap.</Inhumanized.description>
+  <!-- EN: juggernaut serum -->
+  <JuggernautSerum.label>serum juggernaut</JuggernautSerum.label>
+  <!-- EN: A serum is super-powering this person's musculature, making them stronger and faster, but reducing their mood due to discomfort. -->
+  <JuggernautSerum.description>Serum memberikan kekuatan super pada otot orang ini, membuatnya lebih kuat dan lebih cepat, tetapi mengurangi suasana hatinya karena ketidaknyamanan.</JuggernautSerum.description>
+  <!-- EN: light exposure -->
+  <LightExposure.label>paparan cahaya</LightExposure.label>
+  <!-- EN: Even the slightest exposure to light causes great discomfort to this creature, slowing it and weakening its attacks. -->
+  <LightExposure.description>Paparan cahaya sekecil apa pun menyebabkan ketidaknyamanan besar pada makhluk ini, memperlambatnya dan melemahkan serangannya.</LightExposure.description>
+  <!-- EN: initial -->
+  <LightExposure.stages.initial.label>awal</LightExposure.stages.initial.label>
+  <!-- EN: moderate -->
+  <LightExposure.stages.moderate.label>sedang</LightExposure.stages.moderate.label>
+  <!-- EN: serious -->
+  <LightExposure.stages.serious.label>serius</LightExposure.stages.serious.label>
+  <!-- EN: extreme -->
+  <LightExposure.stages.extreme.label>ekstrem</LightExposure.stages.extreme.label>
+  <!-- EN: metalblood -->
+  <Metalblood.label>darah logam</Metalblood.label>
+  <!-- EN: This creature has the metalblood compound in their bloodstream. This substance can rapidly harden the flesh when it anticipates a blow, making the user more resistant to damage. However, the bioferrite-based chemistry of this serum also makes the user particularly vulnerable to fire. -->
+  <Metalblood.description>Makhluk ini memiliki senyawa metalblood dalam aliran darahnya. Zat ini dapat dengan cepat mengeraskan daging ketika mengantisipasi pukulan, membuat penggunanya lebih tahan terhadap kerusakan. Namun, kimia berbasis bioferrit dari serum ini juga membuat penggunanya sangat rentan terhadap api.</Metalblood.description>
+  <!-- EN: metalhorror implantation -->
+  <MetalhorrorImplant.label>implantasi metalhorror</MetalhorrorImplant.label>
+  <!-- EN: A gestating creature of metallic horror. Starting from a tiny archometallic seed, it will quickly take control of the nervous system, grow, and extend throughout the host's body until it is ready to reveal itself. Once discovered, you can use the surgical inspection operation to cause a metalhorror to emerge from its host. Be prepared for a fight. -->
+  <MetalhorrorImplant.description>Makhluk kengerian logam yang sedang berkembang. Dimulai dari benih arkhometalik kecil, ia akan dengan cepat mengambil alih sistem saraf, tumbuh, dan menyebar ke seluruh tubuh inang sampai siap menunjukkan dirinya. Setelah ditemukan, kamu dapat menggunakan operasi inspeksi bedah untuk menyebabkan metalhorror muncul dari inangnya. Bersiaplah untuk bertarung.</MetalhorrorImplant.description>
+  <!-- EN: Implanted before arrival at your colony -->
+  <MetalhorrorImplant.possiblePathways.0.explanation>Diimplantasikan sebelum tiba di kolonimu</MetalhorrorImplant.possiblePathways.0.explanation>
+  <!-- EN: Implanted through {SOURCEKIND_label} attack -->
+  <MetalhorrorImplant.possiblePathways.1.explanation>Diimplantasikan melalui serangan {SOURCEKIND_label}</MetalhorrorImplant.possiblePathways.1.explanation>
+  <!-- EN: Implanted by revenant during hypnosis -->
+  <MetalhorrorImplant.possiblePathways.2.explanation>Diimplantasikan oleh revenant saat hipnosis</MetalhorrorImplant.possiblePathways.2.explanation>
+  <!-- EN: machine speed -->
+  <MetalhorrorSpeedBoost.label>kecepatan mesin</MetalhorrorSpeedBoost.label>
+  <!-- EN: Rapid movement driven by a surge of unnatural archotechnological strength. This burst of speed cannot last long. -->
+  <MetalhorrorSpeedBoost.description>Gerakan cepat yang didorong oleh lonjakan kekuatan arkoteknologis gaib. Semburan kecepatan ini tidak dapat bertahan lama.</MetalhorrorSpeedBoost.description>
+  <!-- EN: mind-numb serum -->
+  <MindNumbSerum.label>serum mati rasa</MindNumbSerum.label>
+  <!-- EN: This person's neural patterns are being moderated by an exotic serum. They're unaffected by the highs and lows of human emotion. They will never have a mental break but they will also never feel inspired. -->
+  <MindNumbSerum.description>Pola saraf orang ini sedang dimoderasi oleh serum eksotik. Ia tidak terpengaruh oleh pasang surut emosi manusia. Ia tidak akan pernah mengalami gangguan mental tetapi juga tidak akan pernah merasa terinspirasi.</MindNumbSerum.description>
+  <!-- EN: neurosis pulse -->
+  <NeurosisPulse.label>denyut neurosis</NeurosisPulse.label>
+  <!-- EN: This person has been affected by a psychic pulse of motivated, neurotic emotions. This makes them irritable, but also motivates them to work faster. -->
+  <NeurosisPulse.description>Orang ini telah terpengaruh oleh denyut psikis berupa emosi neurotik yang termotivasi. Hal ini membuatnya mudah tersinggung, tetapi juga memotivasi untuk bekerja lebih cepat.</NeurosisPulse.description>
+  <!-- EN: pain field -->
+  <PainField.label>medan nyeri</PainField.label>
+  <!-- EN: A searing pain caused by the presence of a psychically active entity nearby. The effect intensifies when the entity is more active. -->
+  <PainField.description>Rasa sakit yang membakar akibat kehadiran entitas aktif secara psikis di dekatnya. Efeknya meningkat ketika entitas itu lebih aktif.</PainField.description>
+  <!-- EN: pleasure pulse -->
+  <PleasurePulse.label>denyut kenikmatan</PleasurePulse.label>
+  <!-- EN: This person has been impacted by a psychic pulse of pleasurable sensations and emotions. They feel unnaturally happy, distracting them from their work. -->
+  <PleasurePulse.description>Orang ini telah terdampak denyut psikis berupa sensasi dan emosi menyenangkan. Ia merasa bahagia secara tidak wajar, mengganggu pekerjaannya.</PleasurePulse.description>
+  <!-- EN: psychically dead -->
+  <PsychicallyDead.label>mati secara psikis</PsychicallyDead.label>
+  <!-- EN: This person's psychic presence has been consumed and burned away, leaving them cut off from psychic phenomena. -->
+  <PsychicallyDead.description>Kehadiran psikis orang ini telah dikonsumsi dan terbakar habis, meninggalkannya terputus dari fenomena psikis.</PsychicallyDead.description>
+  <!-- EN: psychic trance -->
+  <PsychicTrance.label>trans psikis</PsychicTrance.label>
+  <!-- EN: This person's mind is linked with an ambient psychic field from a distant archotech. They have been placed in a trance-like state. The unnatural influence sustains them - they have almost no need for food or rest. -->
+  <PsychicTrance.description>Pikiran orang ini terhubung dengan medan psikis ambien dari arkotek yang jauh. Ia telah ditempatkan dalam keadaan seperti trans. Pengaruh gaib itu menopangnya - ia hampir tidak membutuhkan makanan atau istirahat.</PsychicTrance.description>
+  <!-- EN: psychophage -->
+  <Psychophage.label>psikofag</Psychophage.label>
+  <!-- EN: This person has devoured the psychic presence of another, making them more psychically sensitive for a period of time. -->
+  <Psychophage.description>Orang ini telah melahap kehadiran psikis orang lain, membuatnya lebih sensitif secara psikis untuk sementara waktu.</Psychophage.description>
+  <!-- EN: rage speed -->
+  <RageSpeed.label>kecepatan amarah</RageSpeed.label>
+  <!-- EN: This creature has been enraged by its wounds and is moving faster. -->
+  <RageSpeed.description>Makhluk ini dibuat marah oleh lukanya dan bergerak lebih cepat.</RageSpeed.description>
+  <!-- EN: regeneration -->
+  <Regeneration.label>regenerasi</Regeneration.label>
+  <!-- EN: This creature is experiencing an impossibly fast rate of regeneration supported by a distant archotechnological engine. They will heal nearly any wound in a short time. -->
+  <Regeneration.description>Makhluk ini mengalami laju regenerasi yang mustahil cepat didukung oleh mesin arkoteknologis yang jauh. Ia akan menyembuhkan hampir semua luka dalam waktu singkat.</Regeneration.description>
+  <!-- EN: unnatural -->
+  <Regeneration.stages.unnatural.label>gaib</Regeneration.stages.unnatural.label>
+  <!-- EN: impossible -->
+  <Regeneration.stages.impossible.label>mustahil</Regeneration.stages.impossible.label>
+  <!-- EN: revenant hypnosis -->
+  <RevenantHypnosis.label>hipnosis revenant</RevenantHypnosis.label>
+  <!-- EN: This person has been hypnotized by a revenant and remains linked to it. They ramble about nightmarish creatures while their unblinking eyes stare at invisible horrors.\n\nAfter hypnotizing a victim, the revenant will hibernate somewhere on the same map as its victim.\n\nKilling the revenant will end the hypnosis. A hidden revenant can be revealed by disruptor flares, explosives, EMP, firefoam, or fire. -->
+  <RevenantHypnosis.description>Orang ini telah dihipnotis oleh revenant dan tetap terhubung dengannya. Ia mengoceh tentang makhluk mimpi buruk sementara matanya yang tidak berkedip menatap kengerian tak terlihat.\n\nSetelah menghipnotis korban, revenant akan berhibernasi di suatu tempat di peta yang sama dengan korbannya.\n\nMembunuh revenant akan mengakhiri hipnosis. Revenant yang tersembunyi dapat diungkap oleh suar pengganggu, bahan peledak, EMP, busa pemadam, atau api.</RevenantHypnosis.description>
+  <!-- EN: shard holder -->
+  <ShardHolder.label>pemegang pecahan</ShardHolder.label>
+  <!-- EN: This creature will drop a shard when defeated. This text is visible in dev mode only. -->
+  <ShardHolder.description>Makhluk ini akan menjatuhkan pecahan ketika dikalahkan. Teks ini hanya terlihat dalam mode dev.</ShardHolder.description>
+  <!-- EN: sleep suppression -->
+  <SleepSuppression.label>penekanan tidur</SleepSuppression.label>
+  <!-- EN: This person's brain chemistry is being affected by a psychic pulsation, preventing the buildup of fatigue toxins. This reduces their need for sleep. -->
+  <SleepSuppression.description>Kimia otak orang ini sedang terpengaruh oleh denyutan psikis, mencegah penumpukan toksin kelelahan. Hal ini mengurangi kebutuhannya akan tidur.</SleepSuppression.description>
+  <!-- EN: very mild -->
+  <SleepSuppression.stages.very_mild.label>sangat ringan</SleepSuppression.stages.very_mild.label>
+  <!-- EN: mild -->
+  <SleepSuppression.stages.mild.label>ringan</SleepSuppression.stages.mild.label>
+  <!-- EN: moderate -->
+  <SleepSuppression.stages.moderate.label>sedang</SleepSuppression.stages.moderate.label>
+  <!-- EN: extreme -->
+  <SleepSuppression.stages.extreme.label>ekstrem</SleepSuppression.stages.extreme.label>
+  <!-- EN: void shock -->
+  <VoidShock.label>kejut kehampaan</VoidShock.label>
+  <!-- EN: This individual has witnessed the void. Their mind reels from the shock, overflowing with visions of infinite roiling, squirming, searing darkness stretching into the bottomless abyss from every surface and every screaming face. -->
+  <VoidShock.description>Individu ini telah menyaksikan kehampaan. Pikirannya terguncang oleh kejutan itu, meluap dengan penglihatan kegelapan tak terbatas yang berputar, menggeliat, membakar membentang ke jurang tak berdasar dari setiap permukaan dan setiap wajah yang menjerit.</VoidShock.description>
+  <!-- EN: voidsight -->
+  <Voidsight.label>penglihatan kehampaan</Voidsight.label>
+  <!-- EN: This person has ingested a drug which enhanced their perception of dark psychic phenomena. They will gain more knowledge when studying dark psychic phenomena and entities. Their psychic sensitivity is also increased. -->
+  <Voidsight.description>Orang ini telah menelan obat yang meningkatkan persepsinya terhadap fenomena psikis gelap. Ia akan memperoleh lebih banyak pengetahuan ketika mempelajari fenomena dan entitas psikis gelap. Sensitivitas psikisnya juga meningkat.</Voidsight.description>
+  <!-- EN: void touched -->
+  <VoidTouched.label>tersentuh kehampaan</VoidTouched.label>
+  <!-- EN: This person has seen the depths of the void and drank from its essence. It lives inside them still, guiding their actions and twisting their flesh. It has turned their hair brittle and white. They no longer need sleep or comfort. The void provides for them. -->
+  <VoidTouched.description>Orang ini telah melihat kedalaman kehampaan dan meminum esensinya. Ia masih hidup di dalamnya, memandu tindakannya dan memutarbalikkan dagingnya. Ia telah membuat rambutnya rapuh dan putih. Ia tidak lagi membutuhkan tidur atau kenyamanan. Kehampaan menyediakan untuknya.</VoidTouched.description>
+  <BloodRage.stages.extreme-0.label>ekstrem</BloodRage.stages.extreme-0.label>
+  <BloodRage.stages.extreme-1.label>ekstrem</BloodRage.stages.extreme-1.label>
+  <DuplicateSickness.stages.initial-0.label>awal</DuplicateSickness.stages.initial-0.label>
+  <DuplicateSickness.stages.initial-1.label>awal</DuplicateSickness.stages.initial-1.label>
+</LanguageData>

@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <AncientConcrete.description>Lantai beton kuno.</AncientConcrete.description>
+  <AncientConcrete.label>beton kuno</AncientConcrete.label>
+  <AncientTile.description>Ubin logam kuno.</AncientTile.description>
+  <AncientTile.label>ubin kuno</AncientTile.label>
+  <AncientWoodPlankFloor.label>lantai kayu kuno</AncientWoodPlankFloor.label>
+  <Bridge.description>Permukaan kayu datar di atas balok penyangga yang dapat dibangun di atas air. Kamu dapat membangun struktur ringan di atas jembatan, tetapi berhati-hatilah—jembatan mudah rusak. Jika jembatan runtuh, bangunan di atasnya ikut runtuh.</Bridge.description>
+  <Bridge.label>jembatan</Bridge.label>
+  <BrokenAsphalt.label>aspal rusak</BrokenAsphalt.label>
+  <BurnedCarpet.description>Karpet yang hangus terbakar.</BurnedCarpet.description>
+  <BurnedCarpet.label>karpet terbakar</BurnedCarpet.label>
+  <BurnedStrawMatting.description>Alas jerami yang terbakar.</BurnedStrawMatting.description>
+  <BurnedStrawMatting.label>alas jerami terbakar</BurnedStrawMatting.label>
+  <BurnedWoodPlankFloor.description>Lantai papan kayu yang hangus terbakar.</BurnedWoodPlankFloor.description>
+  <BurnedWoodPlankFloor.label>lantai kayu terbakar</BurnedWoodPlankFloor.label>
+  <Marsh.label>rawa</Marsh.label>
+  <Marsh.tools.0.label>lumpur</Marsh.tools.0.label>
+  <PackedDirt.label>tanah padat</PackedDirt.label>
+  <Soil.label>tanah</Soil.label>
+  <Soil.tools.0.label>dirt</Soil.tools.0.label>
+  <Underwall.label>di bawah tembok</Underwall.label>
+  <WaterDeep.label>air dalam</WaterDeep.label>
+  <WaterDeep.tools.0.label>air</WaterDeep.tools.0.label>
+  <WaterMovingChestDeep.label>air mengalir setinggi dada</WaterMovingChestDeep.label>
+  <WaterMovingChestDeep.tools.0.label>air</WaterMovingChestDeep.tools.0.label>
+  <WaterMovingShallow.label>air dangkal yang mengalir</WaterMovingShallow.label>
+  <WaterMovingShallow.tools.0.label>air</WaterMovingShallow.tools.0.label>
+  <WaterOceanDeep.label>air laut dalam</WaterOceanDeep.label>
+  <WaterOceanDeep.tools.0.label>air</WaterOceanDeep.tools.0.label>
+  <WaterOceanShallow.label>air laut dangkal</WaterOceanShallow.label>
+  <WaterOceanShallow.tools.0.label>air</WaterOceanShallow.tools.0.label>
+  <WaterShallow.label>air dangkal</WaterShallow.label>
+  <WaterShallow.tools.0.label>air</WaterShallow.tools.0.label>
+  <Gravel.label>tanah berbatuan</Gravel.label>
+  <Gravel.tools.0.label>kerikil</Gravel.tools.0.label>
+  <Ice.label>Es</Ice.label>
+  <MarshyTerrain.label>tanah rawa</MarshyTerrain.label>
+  <MarshyTerrain.tools.0.label>lumpur</MarshyTerrain.tools.0.label>
+  <MossyTerrain.label>tanah yang ditutupi renik</MossyTerrain.label>
+  <Mud.label>lumpur</Mud.label>
+  <Mud.tools.0.label>lumpur</Mud.tools.0.label>
+  <Riverbank.label>tepi sungai</Riverbank.label>
+  <Riverbank.tools.0.label>tanah</Riverbank.tools.0.label>
+  <Sand.label>pasir</Sand.label>
+  <Sand.tools.0.label>pasir</Sand.tools.0.label>
+  <SoftSand.label>pasir lembut</SoftSand.label>
+  <SoftSand.tools.0.label>pasir</SoftSand.tools.0.label>
+  <SoilRich.label>tanah subur</SoilRich.label>
+  <SoilRich.tools.0.label>tanah</SoilRich.tools.0.label>
+  <StrawMatting.description>Tirai jerami kasar untuk digunakan di kandang hewan. Murah dan hanya menerima sedikit kotoran.</StrawMatting.description>
+  <StrawMatting.label>tirai jerami</StrawMatting.label>
+  <Concrete.description>Beton kasar. Murah dan cepat dibangun, tetapi juga cukup jelek.</Concrete.description>
+  <Concrete.label>beton</Concrete.label>
+  <PavedTile.description>Tegel beton. Murah, namun netral dari segi penampilan dan lambat dibangun.</PavedTile.description>
+  <PavedTile.label>tegel beton</PavedTile.label>
+  <WoodPlankFloor.description>Lantai papan kayu untuk perasaan hangat dan nyaman. Sambil cepat dipasang, sangat mudah terbakar.</WoodPlankFloor.description>
+  <WoodPlankFloor.label>lantai kayu</WoodPlankFloor.label>
+  <MetalTile.description>Tegel baja, untuk penampilan kapal angkasa. Cepat dibersihkan dan mendapatkan bonus kebersihan untuk penggunaan.</MetalTile.description>
+  <MetalTile.label>tegel baja</MetalTile.label>
+  <SilverTile.description>Untuk penampilan futuristik namun mewah, tegel perak pas sempurna di kamar mewah. Cepat dibersihkan dan mendapatkan bonus kebersihan.</SilverTile.description>
+  <SilverTile.label>tegel perak</SilverTile.label>
+  <GoldTile.description>Untuk kelebihan mewah yang berlebihan, tidak ada yang mengalahkan tegel emas. Sangat mahal, sangat indah, dan orang akan mengira kamu sangat sombong jika benar-benar tinggal di atasnya.</GoldTile.description>
+  <GoldTile.label>tegel emas</GoldTile.label>
+  <SterileTile.description>Tegel steril dengan properti peningkat kebersihan khusus. Kamar yang sangat bersih meningkatkan hasil di rumah sakit dan laboratorium penelitian. Tegel ini sangat lambat dibangun, tetapi cepat dibersihkan.</SterileTile.description>
+  <SterileTile.label>tegel steril</SterileTile.label>
+  <TileSandstone.description>Tegel batu yang dipotong dan dipasang dengan hati-hati untuk nuansa kastel. Indah dipandang, tetapi memakan waktu lama untuk dipasang.</TileSandstone.description>
+  <TileSandstone.label>tegel batu pasir</TileSandstone.label>
+  <TileGranite.description>Tegel batu yang dipotong dan dipasang dengan hati-hati untuk nuansa kastel. Indah dipandang, tetapi memakan waktu lama untuk dipasang.</TileGranite.description>
+  <TileGranite.label>tegel granit</TileGranite.label>
+  <TileLimestone.description>Tegel batu yang dipotong dan dipasang dengan hati-hati untuk nuansa kastel. Indah dipandang, tetapi memakan waktu lama untuk dipasang.</TileLimestone.description>
+  <TileLimestone.label>tegel kapur</TileLimestone.label>
+  <TileSlate.description>Tegel batu yang dipotong dan dipasang dengan hati-hati untuk nuansa kastel. Indah dipandang, tetapi memakan waktu lama untuk dipasang.</TileSlate.description>
+  <TileSlate.label>tegel batu arang</TileSlate.label>
+  <TileMarble.description>Tegel batu yang dipotong dan dipasang dengan hati-hati untuk nuansa kastel. Indah dipandang, tetapi memakan waktu lama untuk dipasang.</TileMarble.description>
+  <TileMarble.label>tegel marmer</TileMarble.label>
+  <FlagstoneSandstone.description>Tegel batu yang dipotong kasar. Tidak indah, tetapi membuat permukaan yang baik untuk jalan dan ruangan luar.</FlagstoneSandstone.description>
+  <FlagstoneSandstone.label>flagstone batu pasir</FlagstoneSandstone.label>
+  <FlagstoneGranite.description>Tegel batu yang dipotong kasar. Tidak indah, tetapi membuat permukaan yang baik untuk jalan dan ruangan luar.</FlagstoneGranite.description>
+  <FlagstoneGranite.label>flagstone granit</FlagstoneGranite.label>
+  <FlagstoneLimestone.description>Tegel batu yang dipotong kasar. Tidak indah, tetapi membuat permukaan yang baik untuk jalan dan ruangan luar.</FlagstoneLimestone.description>
+  <FlagstoneLimestone.label>flagstone batu kapur</FlagstoneLimestone.label>
+  <FlagstoneSlate.description>Tegel batu yang dipotong kasar. Tidak indah, tetapi membuat permukaan yang baik untuk jalan dan ruangan luar.</FlagstoneSlate.description>
+  <FlagstoneSlate.label>flagstone slate</FlagstoneSlate.label>
+  <FlagstoneMarble.description>Tegel batu yang dipotong kasar. Tidak indah, tetapi membuat permukaan yang baik untuk jalan dan ruangan luar.</FlagstoneMarble.description>
+  <FlagstoneMarble.label>flagstone marmer</FlagstoneMarble.label>
+  <Marsh.tools.mud.label>lumpur</Marsh.tools.mud.label>
+</LanguageData>

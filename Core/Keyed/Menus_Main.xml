@@ -1,0 +1,373 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Tutorial>Tutorial</Tutorial>
+  <NewColony>Koloni baru</NewColony>
+  <BackToGame>Kembali ke permainan</BackToGame>
+  <ReviewScenario>Tinjau skenario</ReviewScenario>
+  <Save>Simpan</Save>
+  <LoadGame>Muat permainan</LoadGame>
+  <Options>Opsi</Options>
+  <Mod>Mod</Mod>
+  <Mods>Mod</Mods>
+  <SaveTranslationReport>Simpan laporan terjemahan</SaveTranslationReport>
+  <GeneratingTranslationReport>Membuat laporan terjemahan</GeneratingTranslationReport>
+  <CleanupTranslationFiles>Bersihkan berkas terjemahan</CleanupTranslationFiles>
+  <TranslationFilesTKeyUpdate>Perbarui berkas terjemahan (TKey)</TranslationFilesTKeyUpdate>
+  <CleaningTranslationFiles>Membersihkan berkas terjemahan</CleaningTranslationFiles>
+  <DevQuickTest>Uji cepat pengembang</DevQuickTest>
+  <Credits>Kredit</Credits>
+  <QuitToMainMenu>Keluar ke menu utama</QuitToMainMenu>
+  <SaveAndQuitToMainMenu>Simpan dan keluar ke menu</SaveAndQuitToMainMenu>
+  <QuitToOS>Keluar dari permainan</QuitToOS>
+  <SaveAndQuitToOS>Simpan dan keluar dari permainan</SaveAndQuitToOS>
+  <FictionPrimer>Pengantar cerita</FictionPrimer>
+  <LudeonBlog>Blog Ludeon</LudeonBlog>
+  <Subreddit>Subreddit</Subreddit>
+  <OfficialWiki>Wiki resmi</OfficialWiki>
+  <TynansX>X milik Tynan</TynansX>
+  <TynansDesignBook>Buku desain Tynan</TynansDesignBook>
+  <HelpTranslate>Bantu menerjemahkan RimWorld</HelpTranslate>
+  <CreateWorld>Buat dunia</CreateWorld>
+  <BuySoundtrack>Beli lagu tema</BuySoundtrack>
+  <BuySoundtrack_Classic>Lagu Tema RimWorld</BuySoundtrack_Classic>
+  <BuySoundtrack_Royalty>Lagu Tema RimWorld - Royalty</BuySoundtrack_Royalty>
+  <BuySoundtrack_Anomaly>Lagu Tema RimWorld - Anomaly</BuySoundtrack_Anomaly>
+  <BuySoundtrack_Odyssey>Lagu Tema RimWorld - Odyssey</BuySoundtrack_Odyssey>
+  <TranslationThanks>Semua terjemahan RimWorld dibuat oleh penggemar. Terjemahan buatan penggemar ini dibuat oleh para sukarelawan hebat berikut:\n\n{0}</TranslationThanks>
+  <TranslationHowToContribute>Kamu juga bisa berkontribusi. Klik di bawah untuk mengetahui caranya (membuka peramban web).</TranslationHowToContribute>
+  <LearnMore>Pelajari selengkapnya</LearnMore>
+  <DevBuildWarning>Peringatan: Ini adalah build pengembangan yang tidak stabil. Kami sedang melakukan eksperimen desain dan pengembangan teknis.\n\nBeberapa hal sengaja dibuat tidak seimbang untuk sementara. Ini metode desain permainan klasik: kami sengaja membuat perubahan keseimbangan secara berlebihan agar batas-batas keseimbangan lebih mudah dipahami. Informasi itu kemudian digunakan untuk menentukan keseimbangan akhir.\n\nAkan ada bug, termasuk bug yang merusak permainan. Kompatibilitas simpanan dapat rusak kapan saja.\n\nTerima kasih telah menguji jika kamu bersedia menghadapi semua ini! Jika tidak ingin menjadi bagian dari eksperimen, mainkan versi stabil terbaru.</DevBuildWarning>
+  <ReviewWorld>Tinjau dunia</ReviewWorld>
+  <WorldGenerate>Buat</WorldGenerate>
+  <WorldSaveAndFinish>Simpan dan selesai</WorldSaveAndFinish>
+  <ResetFactions>Atur ulang faksi</ResetFactions>
+  <PlanetCoverage>Cakupan globe</PlanetCoverage>
+  <PlanetRainfall>Curah hujan keseluruhan</PlanetRainfall>
+  <PlanetTemperature>Suhu keseluruhan</PlanetTemperature>
+  <PlanetPopulation>Populasi</PlanetPopulation>
+  <PlanetRainfall_Low>Rendah</PlanetRainfall_Low>
+  <PlanetRainfall_Normal>Normal</PlanetRainfall_Normal>
+  <PlanetRainfall_High>Tinggi</PlanetRainfall_High>
+  <PlanetTemperature_Low>Rendah</PlanetTemperature_Low>
+  <PlanetTemperature_Normal>Normal</PlanetTemperature_Normal>
+  <PlanetTemperature_High>Tinggi</PlanetTemperature_High>
+  <PlanetPopulation_Low>Jarang</PlanetPopulation_Low>
+  <PlanetPopulation_Normal>Normal</PlanetPopulation_Normal>
+  <PlanetPopulation_High>Padat</PlanetPopulation_High>
+  <WorldSeed>Benih dunia</WorldSeed>
+  <RandomizeSeed>Acak benih</RandomizeSeed>
+  <PlanetCoverageTip>Diameter planet selalu sama, tetapi karena ukurannya jauh lebih besar daripada yang dibutuhkan untuk bermain, seluruh permukaan tidak dibuat karena prosesnya bisa sangat lama. Ini adalah persentase permukaan yang ingin kamu buat.</PlanetCoverageTip>
+  <WorldFactionsTab>Faksi</WorldFactionsTab>
+  <AdvancedSettings>Pengaturan lanjutan</AdvancedSettings>
+  <SelectWorld>Pilih dunia</SelectWorld>
+  <WorldChooseButton>Pilih</WorldChooseButton>
+  <NoWorldsFilesFound>Tidak ada berkas dunia. Buat dunia terlebih dahulu.</NoWorldsFilesFound>
+  <BuildNowAvailable>Versi {0} kini tersedia. Kunjungi ludeon.com untuk informasi lebih lanjut.</BuildNowAvailable>
+  <BuildUpToDate>Ini versi terbaru.</BuildUpToDate>
+  <ErrorGettingVersionInfo>Gagal mendapatkan informasi versi: {0}</ErrorGettingVersionInfo>
+  <LoadingVersionInfo>Memuat informasi versi...</LoadingVersionInfo>
+  <GenerateWorld>Buat dunia</GenerateWorld>
+  <OpenSteamWorkshop>Buka Steam Workshop</OpenSteamWorkshop>
+  <GetModsFromForum>Dapatkan mod dari forum</GetModsFromForum>
+  <OpenModsDataFolder>Buka folder data mod</OpenModsDataFolder>
+  <ShowModsDataLocation>Tampilkan lokasi data mod</ShowModsDataLocation>
+  <ConfirmDisableCoreMod>Yakin ingin menonaktifkan mod Core? Permainan tidak akan berfungsi kecuali ada mod lain yang menggantikan semua fungsi inti.\n\nIngat, mod lain dapat mengganti Def di mod Core dengan menggunakan defName yang sama.</ConfirmDisableCoreMod>
+  <ConfirmDeleteMod>Yakin ingin menghapus semua konten {0}?</ConfirmDeleteMod>
+  <ResolveModOrder>Urutkan mod otomatis</ResolveModOrder>
+  <SaveModChanges>Simpan dan terapkan perubahan</SaveModChanges>
+  <DiscardModChanges>Perubahan mod belum disimpan. Yakin ingin melanjutkan?</DiscardModChanges>
+  <ModReorderConflict_MustLoadAfter>Tidak dapat memindahkan {0}: Mod ini harus dimuat setelah {1}.</ModReorderConflict_MustLoadAfter>
+  <ModReorderConflict_MustLoadBefore>Tidak dapat memindahkan {0}: Mod ini harus dimuat sebelum {1}.</ModReorderConflict_MustLoadBefore>
+  <Unsubscribe>Berhenti berlangganan</Unsubscribe>
+  <ConfirmUnsubscribe>Yakin ingin berhenti berlangganan?</ConfirmUnsubscribe>
+  <ConfirmUnsubscribeFrom>Yakin ingin berhenti berlangganan dari {0}?</ConfirmUnsubscribeFrom>
+  <ConfirmUnsubscribeFromMultiple>Yakin ingin berhenti berlangganan dari:\n\n{0}</ConfirmUnsubscribeFromMultiple>
+  <Author>Pembuat</Author>
+  <Enabled>Aktif</Enabled>
+  <Disabled>Nonaktif</Disabled>
+  <Enable>Aktifkan</Enable>
+  <Disable>Nonaktifkan</Disable>
+  <GetMods>Dapatkan mod dari...</GetMods>
+  <UnsubscribeMultiple>Berhenti berlangganan dari...</UnsubscribeMultiple>
+  <SaveLoadList>Simpan / muat daftar...</SaveLoadList>
+  <SaveModList>Simpan daftar mod</SaveModList>
+  <LoadModList>Muat daftar mod</LoadModList>
+  <AddedModsList>Mod ditambahkan</AddedModsList>
+  <MissingModsList>Mod tidak ditemukan</MissingModsList>
+  <SharedModsList>Mod dibagikan</SharedModsList>
+  <ModWebsite>Situs web</ModWebsite>
+  <ModFolder>Buka folder</ModFolder>
+  <ModOptions>Opsi mod</ModOptions>
+  <FromWorkshop>Workshop</FromWorkshop>
+  <FromForum>Forum</FromForum>
+  <MoreActions>Lanjutan...</MoreActions>
+  <AllSelectedMods>Semua mod terpilih</AllSelectedMods>
+  <AllDisabledMods>Semua mod nonaktif</AllDisabledMods>
+  <AllIncompatibleMods>Semua mod tidak kompatibel</AllIncompatibleMods>
+  <WorkshopPage>Halaman Workshop</WorkshopPage>
+  <UploadToSteamWorkshop>Unggah ke Steam Workshop</UploadToSteamWorkshop>
+  <UpdateOnSteamWorkshop>Perbarui di Steam Workshop</UpdateOnSteamWorkshop>
+  <UploadAlreadyInProgress>Pengunggahan sedang berlangsung.</UploadAlreadyInProgress>
+  <WorkshopSubmissionFailed>Pengiriman ke Workshop gagal.\n\nAlasan: {0}</WorkshopSubmissionFailed>
+  <WorkshopUploadSucceeded>Berhasil mengunggah {0}.</WorkshopUploadSucceeded>
+  <Downloading>Mengunduh</Downloading>
+  <WorkshopId>ID Workshop</WorkshopId>
+  <ModDisplayFulfilledRequirements>Tampilkan persyaratan yang terpenuhi</ModDisplayFulfilledRequirements>
+  <ModClickToSelect>Klik untuk memilih.</ModClickToSelect>
+  <ModClickToGoToWebsite>Klik untuk membuka situs web.</ModClickToGoToWebsite>
+  <Source>Sumber</Source>
+  <ModTargetVersion>Versi permainan</ModTargetVersion>
+  <ModVersion>Versi mod</ModVersion>
+  <ModPackageId>ID</ModPackageId>
+  <ModMustLoadBefore>Harus dimuat sebelum: {0}.</ModMustLoadBefore>
+  <ModMustLoadAfter>Harus dimuat setelah: {0}.</ModMustLoadAfter>
+  <ModDependsOn>Bergantung pada: {0}</ModDependsOn>
+  <ModIncompatibleWith>Tidak kompatibel dengan: {0}</ModIncompatibleWith>
+  <ModIncompatibleWithTip>Mod ini tidak kompatibel dengan: {0}.</ModIncompatibleWithTip>
+  <ModOrderingWarning>Urutan pemuatan mod ini keliru dibandingkan dengan mod lain. Gunakan tombol “urutkan otomatis” atau atur urutannya secara manual.</ModOrderingWarning>
+  <ModWithSameIdAlreadyActive>Mod aktif lain menggunakan ID yang sama: {0}.</ModWithSameIdAlreadyActive>
+  <ModCyclicDependency>Ada ketergantungan siklik pada mod yang dimulai dari {0}.</ModCyclicDependency>
+  <ModUnsatisfiedDependency>Mod ini membutuhkan mod berikut agar berfungsi: {0}.</ModUnsatisfiedDependency>
+  <ModNotMadeForThisVersion>Mod ini tidak dibuat untuk versi RimWorld ini dan mungkin tidak berfungsi dengan benar.</ModNotMadeForThisVersion>
+  <ModNotMadeForThisVersionShort>Mod ini tidak dibuat untuk versi RimWorld ini.</ModNotMadeForThisVersionShort>
+  <ModNotMadeForThisVersion_Newer>Mod ini dibuat untuk versi RimWorld yang lebih baru dan mungkin tidak berfungsi dengan benar.</ModNotMadeForThisVersion_Newer>
+  <MessageModNeedsWellFormattedTargetVersion>Mod memerlukan informasi versi yang didukung dengan format benar di About.xml. Contoh: &lt;supportedVersions&gt;&lt;li&gt;{0}&lt;/li&gt;&lt;/supportedVersions&gt; - &lt;targetVersion&gt; sudah usang. Periksa log untuk informasi lebih lanjut.</MessageModNeedsWellFormattedTargetVersion>
+  <MessageModNeedsWellFormattedPackageId>Mod memerlukan packageId unik dengan format benar di About.xml. Persyaratannya:\n\n  - Hanya karakter alfanumerik dan titik.\n  - Tanpa spasi.\n  - Setidaknya satu titik.\n  - Tidak boleh ada titik berulang atau titik di awal/akhir.\n  - Maksimal 60 karakter.\n  - Tidak boleh memuat kata “Ludeon”.\n\nContoh:\n&lt;packageId&gt;AuthorName.ModName&lt;/packageId&gt;\n&lt;packageId&gt;AuthorName.ModName.Specific&lt;/packageId&gt;</MessageModNeedsWellFormattedPackageId>
+  <ModHadLoadFolderIssues>Mod ini memiliki masalah di LoadFolders.xml yang harus diselesaikan sebelum diunggah:</ModHadLoadFolderIssues>
+  <ModLoadFolderDoesntExist>Folder {0} yang ditentukan untuk versi {1} tidak ada.</ModLoadFolderDoesntExist>
+  <ModLoadFolderMalformedVersion>Format string versi “{0}” salah. Format yang benar adalah Mayor.Minor (misalnya 1.1)</ModLoadFolderMalformedVersion>
+  <ModLoadFolderListEmpty>Daftar folder pemuatan untuk versi {0} kosong.</ModLoadFolderListEmpty>
+  <ModLoadFolderRepeatingFolder>Versi {0} mencantumkan folder yang sama lebih dari sekali: {1}.</ModLoadFolderRepeatingFolder>
+  <ModLoadFolderOutOfOrder>Urutan versi tidak valid: {0} harus dicantumkan sebelum {1}.</ModLoadFolderOutOfOrder>
+  <ModLoadFolderOutOfOrderDefault>Urutan versi tidak valid: “default” harus didefinisikan pertama.</ModLoadFolderOutOfOrderDefault>
+  <ModLoadFolderDefaultDeprecated>Penggunaan “default” di folder pemuatan sudah usang. Definisikan folder untuk tiap versi menggunakan tag &lt;v...&gt;.</ModLoadFolderDefaultDeprecated>
+  <ModLoadFolderDefinesUnsupportedGameVersion>Versi {0} didefinisikan di folder pemuatan, tetapi tidak tercantum dalam “supportedVersions” di About.xml mod.</ModLoadFolderDefinesUnsupportedGameVersion>
+  <DragToReorder>Seret untuk mengurutkan</DragToReorder>
+  <ChooseScenario>Pilih skenario</ChooseScenario>
+  <ScenariosCustom>Kustom</ScenariosCustom>
+  <ScenariosSteamWorkshop>Steam Workshop</ScenariosSteamWorkshop>
+  <ScenarioEditor>Editor skenario</ScenarioEditor>
+  <Delete>Hapus</Delete>
+  <Seed>benih</Seed>
+  <Load>Muat</Load>
+  <EditMode>mode edit</EditMode>
+  <Summary>Ringkasan</Summary>
+  <AddPart>Tambah bagian</AddPart>
+  <TextFieldsMustBeFilled>Semua kolom teks harus diisi.</TextFieldsMustBeFilled>
+  <ConfirmSteamWorkshopUpload>Yakin ingin mengunggah ini ke Steam Workshop?\n\nKamu harus menyetujui ketentuan layanan Steam Workshop. Baca ketentuan lengkapnya di sini:\n\nhttp://steamcommunity.com/sharedfiles/workshoplegalagreement</ConfirmSteamWorkshopUpload>
+  <ConfirmContentAuthor>Kamu hanya boleh mengunggah konten yang kamu buat sendiri.\n\nApakah kamu membuat konten ini sendiri?</ConfirmContentAuthor>
+  <Incompatible>Tidak kompatibel</Incompatible>
+  <TagAsTranslation>Tandai sebagai terjemahan</TagAsTranslation>
+  <TooMany>Terlalu banyak (maks. {0}): </TooMany>
+  <CanBeUpdatedOnWorkshop>Dapat diperbarui di Workshop karena kamu adalah pembuatnya.</CanBeUpdatedOnWorkshop>
+  <ScenarioChangedSavePrompt>Skenario ini telah diedit.\n\nSimpan sebelum melanjutkan?</ScenarioChangedSavePrompt>
+  <ChooseAIStoryteller>Pilih Pencerita AI</ChooseAIStoryteller>
+  <HowStorytellersWork>Pencerita AI membuat peristiwa seperti serangan perompak, jatuhan sumber daya, atau serangan hewan. Pilihan mereka memengaruhi kisah kolonimu. Pengaturan ini dapat diubah kapan saja.</HowStorytellersWork>
+  <MustChooseDifficulty>Pilih tingkat kesulitan.</MustChooseDifficulty>
+  <Difficulty>Kesulitan</Difficulty>
+  <CommitmentMode>Mode komitmen</CommitmentMode>
+  <ReloadAnytimeMode>Mode dapat memuat ulang kapan saja</ReloadAnytimeMode>
+  <MustChoosePermadeath>Pilih mode komitmen atau mode dapat memuat ulang kapan saja.</MustChoosePermadeath>
+  <ReloadAnytimeModeInfo>Kamu dapat menyimpan dan memuat permainan kapan saja.\n\nIni pilihan yang baik jika kamu masih belajar, sesuai dengan gaya bermainmu, menggunakan mod yang mungkin merusak permainan, atau ingin menerapkan mode komitmen dengan aturan sendiri.</ReloadAnytimeModeInfo>
+  <PermadeathModeInfo>Kamu hanya dapat menyimpan saat keluar dari permainan.\n\nKarena RimWorld adalah generator cerita, kehilangan semua orang kecuali satu bukanlah akhir permainan — itu bagian dari cerita. Permainan dirancang agar kamu dapat pulih setelah mengalami kerugian.\n\nMenjalani situasi buruk ini akan menghasilkan kisah tragedi sekaligus kemenangan. Memang begitulah RimWorld dirancang untuk dimainkan.\n\nAda alasan Luke Skywalker tidak keluar lalu memuat ulang saat keluarganya terbunuh — kehilangan dan pemulihan membuat cerita dramatis.</PermadeathModeInfo>
+  <CanChangeStorytellerSettingsDuringPlay>Pencerita dan gaya bermain dapat diubah kapan saja.</CanChangeStorytellerSettingsDuringPlay>
+  <DifficultyCustomSectionLabel>Pengaturan gaya bermain kustom</DifficultyCustomSectionLabel>
+  <DifficultyReset>Atur ke gaya bermain standar...</DifficultyReset>
+  <DifficultyThreatSection>Ancaman</DifficultyThreatSection>
+  <Difficulty_ThreatScale_Label>Skala ancaman</Difficulty_ThreatScale_Label>
+  <Difficulty_ThreatScale_Info>Atur besar ancaman seperti serangan dan infestasi, serta tingkat kesulitan misi.</Difficulty_ThreatScale_Info>
+  <Difficulty_AllowBigThreats_Label>Ancaman besar</Difficulty_AllowBigThreats_Label>
+  <Difficulty_AllowBigThreats_Info>Izinkan ancaman besar seperti serangan, infestasi, kawanan pemburu manusia, kapal mekanoid yang jatuh, dan lainnya.</Difficulty_AllowBigThreats_Info>
+  <Difficulty_AllowViolentQuests_Label>Ancaman misi</Difficulty_AllowViolentQuests_Label>
+  <Difficulty_AllowViolentQuests_Info>Izinkan misi menghadirkan ancaman dan tantangan penuh kekerasan. Jika dinonaktifkan, misi akan diubah agar tidak mengandung kekerasan.</Difficulty_AllowViolentQuests_Info>
+  <Difficulty_AllowIntroThreats_Label>Ancaman pembuka</Difficulty_AllowIntroThreats_Label>
+  <Difficulty_AllowIntroThreats_Info>Aktifkan ancaman pembuka tetap yang muncul di awal permainan.</Difficulty_AllowIntroThreats_Info>
+  <Difficulty_PredatorsHuntHumanlikes_Label>Pemangsa memburu manusia</Difficulty_PredatorsHuntHumanlikes_Label>
+  <Difficulty_PredatorsHuntHumanlikes_Info>Izinkan pemangsa liar memburu manusia.</Difficulty_PredatorsHuntHumanlikes_Info>
+  <Difficulty_AllowExtremeWeatherIncidents_Label>Cuaca ekstrem</Difficulty_AllowExtremeWeatherIncidents_Label>
+  <Difficulty_AllowExtremeWeatherIncidents_Info>Izinkan peristiwa cuaca ekstrem seperti hujan rontok beracun, musim dingin vulkanik, dan badai kilat.</Difficulty_AllowExtremeWeatherIncidents_Info>
+  <DifficultyEconomySection>Ekonomi</DifficultyEconomySection>
+  <Difficulty_TradePriceFactorLoss_Label>Kerugian harga dagang</Difficulty_TradePriceFactorLoss_Label>
+  <Difficulty_TradePriceFactorLoss_Info>Saat berdagang, harga beli naik sebesar nilai ini dan harga jual turun sebesar nilai ini.</Difficulty_TradePriceFactorLoss_Info>
+  <Difficulty_CropYieldFactor_Label>Hasil panen</Difficulty_CropYieldFactor_Label>
+  <Difficulty_CropYieldFactor_Info>Atur jumlah bahan yang dihasilkan saat memanen tanaman dan hasil pertanian, termasuk menebang pohon.</Difficulty_CropYieldFactor_Info>
+  <Difficulty_MineYieldFactor_Label>Hasil penambangan</Difficulty_MineYieldFactor_Label>
+  <Difficulty_MineYieldFactor_Info>Atur jumlah bahan yang dihasilkan saat menambang.</Difficulty_MineYieldFactor_Info>
+  <Difficulty_ButcherYieldFactor_Label>Hasil penyembelihan</Difficulty_ButcherYieldFactor_Label>
+  <Difficulty_ButcherYieldFactor_Info>Atur jumlah bahan yang dihasilkan saat menyembelih, termasuk daging, kulit, dan hasil penghancuran mekanoid.</Difficulty_ButcherYieldFactor_Info>
+  <Difficulty_ResearchSpeedFactor_Label>Kecepatan penelitian</Difficulty_ResearchSpeedFactor_Label>
+  <Difficulty_ResearchSpeedFactor_Info>Atur kecepatan penelitian.</Difficulty_ResearchSpeedFactor_Info>
+  <Difficulty_QuestRewardValueFactor_Label>Hadiah misi</Difficulty_QuestRewardValueFactor_Label>
+  <Difficulty_QuestRewardValueFactor_Info>Atur nilai hadiah dari misi.\n\nCatatan: Nilai hadiah misi juga otomatis disesuaikan dengan skala ancaman. Jika pengaturan ini diubah, kamu menambahkan pengali tambahan.</Difficulty_QuestRewardValueFactor_Info>
+  <Difficulty_RaidLootPointsFactor_Label>Barang rampasan serangan</Difficulty_RaidLootPointsFactor_Label>
+  <Difficulty_RaidLootPointsFactor_Info>Atur nilai barang rampasan yang dibawa penyerang.\n\nCatatan: Nilai barang rampasan serangan juga otomatis disesuaikan dengan skala ancaman. Jika pengaturan ini diubah, kamu menambahkan pengali tambahan.</Difficulty_RaidLootPointsFactor_Info>
+  <Difficulty_MaintenanceCostFactor_Label>Biaya memasang ulang menara</Difficulty_MaintenanceCostFactor_Label>
+  <Difficulty_MaintenanceCostFactor_Info>Atur biaya untuk memasang ulang menara senjata.</Difficulty_MaintenanceCostFactor_Info>
+  <Difficulty_ScariaRotChance_Label>Peluang pembusukan skaria</Difficulty_ScariaRotChance_Label>
+  <Difficulty_ScariaRotChance_Info>Peluang mayat langsung membusuk setelah mati jika makhluk tersebut terjangkit skaria.\n\nCatatan: Pengaturan bawaan dirancang untuk mengimbangi peningkatan jumlah hewan pada kesulitan tinggi, sehingga semua pemain memperoleh hasil daging yang sama.</Difficulty_ScariaRotChance_Info>
+  <Difficulty_EnemyDeathOnDownedChanceFactor_Label>Musuh mati saat tumbang</Difficulty_EnemyDeathOnDownedChanceFactor_Label>
+  <Difficulty_EnemyDeathOnDownedChanceFactor_Info>Atur peluang tambahan musuh langsung mati saat tumbang. Ini memengaruhi peluang menangkap tahanan dan pertumbuhan populasi koloni.</Difficulty_EnemyDeathOnDownedChanceFactor_Info>
+  <DifficultyGeneralSection>Umum</DifficultyGeneralSection>
+  <Difficulty_ColonistMoodOffset_Label>Suasana hati kolonis</Difficulty_ColonistMoodOffset_Label>
+  <Difficulty_ColonistMoodOffset_Info>Penyesuaian suasana hati permanen untuk setiap kolonis dan tahanan. Suasana hati dasar kolonis adalah 50%.</Difficulty_ColonistMoodOffset_Info>
+  <Difficulty_FoodPoisonChanceFactor_Label>Peluang keracunan makanan</Difficulty_FoodPoisonChanceFactor_Label>
+  <Difficulty_FoodPoisonChanceFactor_Info>Atur peluang seseorang mengalami keracunan makanan setelah memakan hidangan yang mungkin beracun.</Difficulty_FoodPoisonChanceFactor_Info>
+  <Difficulty_ManhunterChanceOnDamageFactor_Label>Peluang hewan membalas</Difficulty_ManhunterChanceOnDamageFactor_Label>
+  <Difficulty_ManhunterChanceOnDamageFactor_Info>Atur peluang hewan liar menyerang saat terluka.</Difficulty_ManhunterChanceOnDamageFactor_Info>
+  <Difficulty_FriendlyFireChanceFactor_Label>Tembakan kawan</Difficulty_FriendlyFireChanceFactor_Label>
+  <Difficulty_FriendlyFireChanceFactor_Info>Atur peluang tembakan kawan.\n\nCatatan: Pengaturan ini hanya memengaruhi tembakan langsung yang seharusnya mengenai sasaran. Ini tidak mencegah kerusakan akibat ledakan atau tembakan yang seharusnya meleset.</Difficulty_FriendlyFireChanceFactor_Info>
+  <Difficulty_AllowInstantKillChance_Label>Kolonis mati seketika</Difficulty_AllowInstantKillChance_Label>
+  <Difficulty_AllowInstantKillChance_Info>Atur peluang kolonis langsung mati akibat serangan. Kerusakan yang diterima akan disesuaikan agar kolonis tumbang saja.\n\nPengaturan ini hanya mencegah beberapa jenis kematian seketika — kolonis tetap bisa tumbang lalu kehabisan darah, mati terbakar, terkena ledakan, penyakit, dan sebagainya.</Difficulty_AllowInstantKillChance_Info>
+  <Difficulty_PlayerPawnInfectionChanceFactor_Label>Peluang infeksi</Difficulty_PlayerPawnInfectionChanceFactor_Label>
+  <Difficulty_PlayerPawnInfectionChanceFactor_Info>Atur peluang luka mengalami infeksi.</Difficulty_PlayerPawnInfectionChanceFactor_Info>
+  <Difficulty_DiseaseIntervalFactor_Inverted_Label>Frekuensi penyakit</Difficulty_DiseaseIntervalFactor_Inverted_Label>
+  <Difficulty_DiseaseIntervalFactor_Inverted_Info>Atur frekuensi munculnya peristiwa penyakit acak.</Difficulty_DiseaseIntervalFactor_Inverted_Info>
+  <Difficulty_EnemyReproductionRateFactor_Label>Laju kemunculan serangga</Difficulty_EnemyReproductionRateFactor_Label>
+  <Difficulty_EnemyReproductionRateFactor_Info>Atur laju sarang serangga yang ada menghasilkan serangga baru. Nilai lebih rendah berarti jeda antar-kemunculan lebih lama.\n\nIni tidak memengaruhi kemungkinan infestasi terjadi, hanya kecepatan sarang aktif menghasilkan serangga.</Difficulty_EnemyReproductionRateFactor_Info>
+  <Difficulty_DeepDrillInfestationChanceFactor_Label>Infestasi dari pengeboran dalam</Difficulty_DeepDrillInfestationChanceFactor_Label>
+  <Difficulty_DeepDrillInfestationChanceFactor_Info>Atur peluang pengeboran dalam memicu infestasi.</Difficulty_DeepDrillInfestationChanceFactor_Info>
+  <Difficulty_PeacefulTemples_Inverted_Label>Ancaman kuno saat pembuatan peta</Difficulty_PeacefulTemples_Inverted_Label>
+  <Difficulty_PeacefulTemples_Inverted_Info>Bangunan kuno mungkin menyimpan ancaman berbahaya.</Difficulty_PeacefulTemples_Inverted_Info>
+  <Difficulty_AllowCaveHives_Label>Sarang alami saat pembuatan peta</Difficulty_AllowCaveHives_Label>
+  <Difficulty_AllowCaveHives_Info>Sarang serangga dorman dapat muncul di gua alami.\n\nPengaturan ini hanya berlaku saat peta dibuat dan tidak memengaruhi serangga aktif yang mungkin menggali masuk selama permainan.</Difficulty_AllowCaveHives_Info>
+  <Difficulty_UnwaveringPrisoners_Label>Tambahkan tahanan berloyalitas teguh</Difficulty_UnwaveringPrisoners_Label>
+  <Difficulty_UnwaveringPrisoners_Info>Opsi ini menambahkan tahanan yang dapat ditangkap tetapi tidak dapat direkrut karena loyalitasnya tak tergoyahkan.\n\nTahanan berloyalitas teguh ditambahkan di luar jumlah tahanan normal. Menonaktifkan opsi ini tidak menambah jumlah tahanan yang dapat direkrut; opsi ini hanya menghapus tahanan berloyalitas teguh.\n\nTahanan berloyalitas teguh tetap dapat dibebaskan untuk memperoleh keuntungan diplomatik, dijual, diperbudak, diambil organnya, atau dimanfaatkan dengan cara lain. Secara umum, mereka memberi lebih banyak pilihan dan sumber daya serta membuat permainan sedikit lebih kaya dan mudah.</Difficulty_UnwaveringPrisoners_Info>
+  <Difficulty_NomadicMineableResourcesFactor_Label>Sumber daya tambang saat berpindah</Difficulty_NomadicMineableResourcesFactor_Label>
+  <Difficulty_NomadicMineableResourcesFactor_Info>Atur jumlah sumber daya tambang yang dihasilkan di peta setelah peta koloni pertamamu.\n\nCatatan: Peta koloni pertama selalu menghasilkan sumber daya dalam jumlah standar.</Difficulty_NomadicMineableResourcesFactor_Info>
+  <DifficultyPlayerToolsSection>Peralatan pemain</DifficultyPlayerToolsSection>
+  <Difficulty_AllowTraps_Label>Pemain dapat membangun jebakan</Difficulty_AllowTraps_Label>
+  <Difficulty_AllowTraps_Info>Pemain dapat membangun jebakan seperti jebakan paku dan jebakan peledak rakitan.</Difficulty_AllowTraps_Info>
+  <Difficulty_AllowTurrets_Label>Pemain dapat membangun menara senjata</Difficulty_AllowTurrets_Label>
+  <Difficulty_AllowTurrets_Info>Pemain dapat membangun menara senjata statis seperti menara mini, meriam otomatis, dan menara pelontar slug uranium.\n\nMenara senjata yang ditangkap tetap dapat digunakan meskipun opsi ini dinonaktifkan.</Difficulty_AllowTurrets_Info>
+  <Difficulty_AllowMortars_Label>Pemain dapat membangun mortir</Difficulty_AllowMortars_Label>
+  <Difficulty_AllowMortars_Info>Pemain dapat membangun mortir.\n\nMortir yang ditangkap tetap dapat digunakan meskipun opsi ini dinonaktifkan.</Difficulty_AllowMortars_Info>
+  <Difficulty_ClassicMortars_Label>Mortir klasik</Difficulty_ClassicMortars_Label>
+  <Difficulty_ClassicMortars_Info>Mortir tidak memerlukan laras yang diperkuat untuk dibuat atau diisi ulang, dan diseimbangkan berdasarkan kemudahan ini.</Difficulty_ClassicMortars_Info>
+  <DifficultyAdaptationSection>Adaptasi</DifficultyAdaptationSection>
+  <Difficulty_AdaptationGrowthRateFactorOverZero_Label>Laju peningkatan adaptasi</Difficulty_AdaptationGrowthRateFactorOverZero_Label>
+  <Difficulty_AdaptationGrowthRateFactorOverZero_Info>Adaptasi berarti pencerita membuat permainan lebih menantang saat kamu bermain dengan baik. Skor adaptasi meningkat seiring waktu dan turun saat kamu mengalami kerusakan.\n\nPengaturan ini menentukan seberapa cepat skor adaptasi meningkat.</Difficulty_AdaptationGrowthRateFactorOverZero_Info>
+  <Difficulty_AdaptationEffectFactor_Label>Dampak adaptasi</Difficulty_AdaptationEffectFactor_Label>
+  <Difficulty_AdaptationEffectFactor_Info>Adaptasi berarti pencerita membuat permainan lebih menantang saat kamu bermain dengan baik. Skor adaptasi meningkat seiring waktu dan turun saat kamu mengalami kerusakan.\n\nPengaturan ini menentukan seberapa besar skor adaptasi memengaruhi kesulitan.</Difficulty_AdaptationEffectFactor_Info>
+  <Difficulty_FixedWealthMode_Label>Mode progres tanpa pengaruh kekayaan</Difficulty_FixedWealthMode_Label>
+  <Difficulty_FixedWealthMode_Info>Mainkan dengan mode progres yang tidak dipengaruhi kekayaan.\n\nDalam mode normal, pencerita menyesuaikan ancaman berdasarkan jumlah kolonis, kekayaan pemain, dan berbagai faktor lainnya. Mode tanpa pengaruh kekayaan menghapus faktor kekayaan dan menggantinya dengan kurva progres tetap berdasarkan waktu sejak setiap koloni didirikan.\n\nMode ini hanya disarankan bagi mereka yang menginginkan tantangan keahlian ketat. Dalam mode ini, memulihkan diri dari kerugian besar mungkin hampir mustahil kecuali kamu mendirikan permukiman baru. Kamu juga bisa terlalu unggul dari kurva progres sehingga permainan menjadi terlalu mudah.</Difficulty_FixedWealthMode_Info>
+  <Difficulty_FixedWealthTimeFactor_Label>Tahun hingga ancaman maksimum</Difficulty_FixedWealthTimeFactor_Label>
+  <Difficulty_FixedWealthTimeFactor_Info>Jumlah tahun permainan hingga mode tanpa pengaruh kekayaan mencapai tingkat ancaman maksimum.\n\nPencerita tetap menyesuaikan ancaman berdasarkan jumlah kolonis dan berbagai faktor lainnya.</Difficulty_FixedWealthTimeFactor_Info>
+  <DifficultyIdeologySection>Ideologi</DifficultyIdeologySection>
+  <Difficulty_LowPopConversionBoost_Label>Bonus konversi populasi rendah</Difficulty_LowPopConversionBoost_Label>
+  <Difficulty_LowPopConversionBoost_Info>Jika hanya ada satu kolonis dengan ideologi awal pemain, peluang mengonversi orang ke ideologi tersebut dikalikan sebesar nilai ini. Dampak upaya konversi terhadap kolonis itu dibagi dengan nilai yang sama.\n\nDengan dua kolonis berideologi awal pemain, efeknya menjadi setengah.\n\nDengan tiga kolonis atau lebih, pengaturan ini tidak berpengaruh.</Difficulty_LowPopConversionBoost_Info>
+  <SelectStartingSite>Pilih lokasi awal</SelectStartingSite>
+  <SelectRandomSite>Pilih lokasi acak</SelectRandomSite>
+  <SelectSite>Pilih lokasi</SelectSite>
+  <MustSelectStartingSite>Pilih sebuah lokasi.</MustSelectStartingSite>
+  <CannotLandBiome>Kamu tidak dapat mendarat di bioma ini: {0}</CannotLandBiome>
+  <BiomeNotImplemented>Bioma belum diterapkan</BiomeNotImplemented>
+  <CannotLandImpassableMountains>Kamu tidak dapat mendarat di pegunungan yang tidak dapat dilalui.</CannotLandImpassableMountains>
+  <BaseAlreadyThere>{0} sudah memiliki pangkalan di sana.</BaseAlreadyThere>
+  <YourBaseAlreadyThere>Kamu sudah memiliki pangkalan di sana.</YourBaseAlreadyThere>
+  <TileOccupied>Petak ini sudah ditempati.</TileOccupied>
+  <FactionBaseAdjacent>Permukiman tidak dapat bersebelahan langsung.</FactionBaseAdjacent>
+  <Biome>Bioma</Biome>
+  <Terrain>Medan</Terrain>
+  <Road>Jalan</Road>
+  <River>Sungai</River>
+  <Elevation>Ketinggian</Elevation>
+  <TileMutators>Fitur</TileMutators>
+  <Fertility>Kesuburan</Fertility>
+  <FertilityLower>kesuburan</FertilityLower>
+  <AvgTemp>Suhu rata-rata</AvgTemp>
+  <Rainfall>Curah hujan</Rainfall>
+  <SpecialFeatures>Fitur khusus</SpecialFeatures>
+  <HasCoast0>pantai utara</HasCoast0>
+  <HasCoast1>pantai timur</HasCoast1>
+  <HasCoast2>pantai selatan</HasCoast2>
+  <HasCoast3>pantai barat</HasCoast3>
+  <HasCaves>gua</HasCaves>
+  <FactionBase>Pangkalan faksi</FactionBase>
+  <StoneTypesHere>Jenis batu</StoneTypesHere>
+  <TimeZone>Zona waktu</TimeZone>
+  <MovementDifficulty>Kesulitan pergerakan</MovementDifficulty>
+  <AnimalsCanGrazeNow>Hewan dapat merumput sekarang</AnimalsCanGrazeNow>
+  <AverageDiseaseFrequency>Frekuensi penyakit rata-rata</AverageDiseaseFrequency>
+  <PerYear>per tahun</PerYear>
+  <Forageability>Ketersediaan makanan liar</Forageability>
+  <ConfirmRequiredWorkTypeDisabledForEveryone>Tak satu pun orang yang dipilih dapat melakukan pekerjaan berikut:\n\n{0}\n\nIni dapat membuat permainan lebih sulit dari biasanya. Yakin ingin melanjutkan?</ConfirmRequiredWorkTypeDisabledForEveryone>
+  <TemperatureLower>suhu</TemperatureLower>
+  <LightLower>cahaya</LightLower>
+  <CreateCharacters>Buat karakter</CreateCharacters>
+  <FirstNameDesc>Nama depan karakter.\n\nNama ini hanya ditampilkan di menu tertentu.</FirstNameDesc>
+  <ShortIdentifierDesc>Nama singkat karakter.\n\nNama ini selalu ditampilkan. Bisa berupa nama depan, nama belakang, atau nama panggilan lain.</ShortIdentifierDesc>
+  <LastNameDesc>Nama belakang karakter.\n\nNama ini hanya ditampilkan di menu tertentu.</LastNameDesc>
+  <Randomize>Acak</Randomize>
+  <AgeIndicator>usia {0}</AgeIndicator>
+  <PawnSummary>{PAWN_race}, usia {PAWN_ageFull}</PawnSummary>
+  <PawnSummaryWithGender>{PAWN_gender} {PAWN_race}, usia {PAWN_ageFull}</PawnSummaryWithGender>
+  <Backstory>Latar belakang</Backstory>
+  <IncapableOf>Tidak mampu</IncapableOf>
+  <Abilities>Kemampuan</Abilities>
+  <IncapableOfTooltipHediff>Disebabkan oleh</IncapableOfTooltipHediff>
+  <IncapableOfTooltipWorkTypes>Jenis pekerjaan nonaktif:</IncapableOfTooltipWorkTypes>
+  <IncapableOfTooltipBackstory>Disebabkan oleh latar belakang</IncapableOfTooltipBackstory>
+  <IncapableOfTooltipTitle>Disebabkan oleh gelar</IncapableOfTooltipTitle>
+  <IncapableOfTooltipTrait>Disebabkan oleh sifat</IncapableOfTooltipTrait>
+  <IncapableOfTooltipQuest>Disebabkan oleh status misi</IncapableOfTooltipQuest>
+  <IncapableOfTooltipRole>Disebabkan oleh peran</IncapableOfTooltipRole>
+  <IncapableOfTooltipGene>Disebabkan oleh gen</IncapableOfTooltipGene>
+  <IncapableOfTooltipMutant>Disebabkan oleh</IncapableOfTooltipMutant>
+  <Traits>Sifat</Traits>
+  <PermanentMoodEffect>Efek suasana hati permanen</PermanentMoodEffect>
+  <Skills>Keahlian</Skills>
+  <NoneLower>tidak ada</NoneLower>
+  <Adulthood>Masa dewasa</Adulthood>
+  <Childhood>Masa kanak-kanak</Childhood>
+  <Male>laki-laki</Male>
+  <Female>perempuan</Female>
+  <MaleAndFemale>laki-laki dan perempuan</MaleAndFemale>
+  <MaleAnimal>jantan</MaleAnimal>
+  <FemaleAnimal>betina</FemaleAnimal>
+  <Pain>Rasa sakit</Pain>
+  <Health>Kesehatan</Health>
+  <Relations>Hubungan</Relations>
+  <Possessions>Kepemilikan</Possessions>
+  <TeamSkills>Keahlian tim</TeamSkills>
+  <StartingPawnsSelected>Dipilih</StartingPawnsSelected>
+  <StartingPawnsLeftBehind>Ditinggalkan</StartingPawnsLeftBehind>
+  <GuiltyDesc>Orang ini dianggap bersalah. Orang lain tidak akan terganggu jika kamu mengusir, mengeksekusi, atau menangkapnya.\n\nStatus bersalah berakhir pada</GuiltyDesc>
+  <Start>Mulai</Start>
+  <Advanced>Lanjutan</Advanced>
+  <Next>Berikutnya</Next>
+  <Back>Kembali</Back>
+  <ShowMaterials>Ubah bahan...</ShowMaterials>
+  <Gameplay>Permainan</Gameplay>
+  <ConfirmQuit>Yakin ingin keluar? Progres yang belum disimpan akan hilang.</ConfirmQuit>
+  <EveryoneNeedsValidName>Setiap orang harus memiliki nama yang valid.</EveryoneNeedsValidName>
+  <RequiredWorkTypeDisabledForEveryone>Tak satu pun orang yang dipilih dapat melakukan pekerjaan berikut</RequiredWorkTypeDisabledForEveryone>
+  <Quit>Keluar</Quit>
+  <Ignore>Abaikan</Ignore>
+  <GeneratingWorld>Membuat dunia</GeneratingWorld>
+  <GeneratingPlanet>Membuat planet</GeneratingPlanet>
+  <GeneratingMap>Membuat peta</GeneratingMap>
+  <GeneratingMapForNewEncounter>Membuat peta untuk pertemuan baru</GeneratingMapForNewEncounter>
+  <ClickForMoreInfo>Klik untuk informasi lebih lanjut.</ClickForMoreInfo>
+  <NoMoreInfoAvailable>Tidak ada informasi tambahan.</NoMoreInfoAvailable>
+  <BestSkillLabel>Keahlian terbaik</BestSkillLabel>
+  <BestSkillLetterLabel>Statistik terbaik {PAWN_nameDef}</BestSkillLetterLabel>
+  <BestSkillInfoLevel>tingkat keahlian {0}</BestSkillInfoLevel>
+  <Factions>Faksi</Factions>
+  <TotalFactionsAllowed>maks. {0} faksi dasar diizinkan</TotalFactionsAllowed>
+  <MaxFactionsForType>maks. {0}</MaxFactionsForType>
+  <FactionSelectionDesc>Pilih faksi di dunia. Kamu dapat memilih hingga {0} faksi.</FactionSelectionDesc>
+  <FactionDisabledContentWarning>Menonaktifkan {0} berarti variasi misi dan konten lainnya berkurang.</FactionDisabledContentWarning>
+  <InsectsDisabledContentWarning>Menonaktifkan {0} berarti variasi ancaman spontan berkurang.</InsectsDisabledContentWarning>
+  <MechanoidsDisabledContentWarning>Menonaktifkan {0} berarti variasi misi dan ancaman spontan berkurang.</MechanoidsDisabledContentWarning>
+  <FactionsDisabledWarning>Tanpa faksi lain, serangan, perdagangan, dan misi tidak akan berlangsung seperti biasa.</FactionsDisabledWarning>
+  <FactionRemovalDisabled>Tidak dapat dihapus untuk skenario ini.</FactionRemovalDisabled>
+  <UploadBuildAssetPack>Bangun paket aset</UploadBuildAssetPack>
+  <UploadBuildAssetPackTip>Mengemas tekstur dan suara ke dalam paket aset di setiap load folder sebelum mengunggah, untuk mempercepat waktu unduh dan muat. Lepaskan centang untuk mengunggah folder mod apa adanya.</UploadBuildAssetPackTip>
+  <UploadSkipSourceTextures>Jangan unggah tekstur sumber</UploadSkipSourceTextures>
+  <UploadSkipSourceTexturesTip>Melewati pengunggahan gambar dan suara asli yang termasuk dalam paket aset. Biarkan tidak tercentang jika kamu butuh kompatibilitas dengan RimWorld 1.6 atau lebih lama.</UploadSkipSourceTexturesTip>
+  <BakingModAssetPacks>Membuat paket aset</BakingModAssetPacks>
+  <BakingModAssetPacksFor>Membuat paket aset untuk {0}</BakingModAssetPacksFor>
+  <ModAssetPackBakeFailed>Pembuatan paket aset untuk {0} gagal, mod tidak diunggah:</ModAssetPackBakeFailed>
+  <PreparingWorkshopUpload>Menyiapkan unggahan</PreparingWorkshopUpload>
+  <WorkshopUploadStagingFailed>Gagal menyiapkan {0} untuk diunggah, mod tidak diunggah:</WorkshopUploadStagingFailed>
+</LanguageData>

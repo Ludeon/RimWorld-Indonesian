@@ -1,0 +1,609 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Customize ideoligion -->
+  <CustomizeIdeoligion>Sesuaikan ideologi</CustomizeIdeoligion>
+  <!-- EN: Choose your ideoligion -->
+  <ChooseYourIdeoligion>Pilih ideologimu</ChooseYourIdeoligion>
+  <!-- EN: A random structure will be used for your ideoligion. -->
+  <RandomStructureTip>Struktur acak akan digunakan untuk ideologimu.</RandomStructureTip>
+  <!-- EN: A random style will be used for your ideoligion. -->
+  <RandomStyleTip>Gaya acak akan digunakan untuk ideologimu.</RandomStyleTip>
+  <!-- EN: Ideology system inactive -->
+  <PlayClassic>Sistem Ideology tidak aktif</PlayClassic>
+  <!-- EN: Create custom\n(fluid) -->
+  <CreateCustomFluid>Buat khusus\n(fluid)</CreateCustomFluid>
+  <!-- EN: Create custom\n(fixed) -->
+  <CreateCustomFixed>Buat khusus\n(fixed)</CreateCustomFixed>
+  <!-- EN: Custom ideoligions -->
+  <CustomIdeoligions>Ideologi khusus</CustomIdeoligions>
+  <!-- EN: Load saved -->
+  <LoadSaved>Muat tersimpan</LoadSaved>
+  <!-- EN: Structure -->
+  <Structure>Struktur</Structure>
+  <!-- EN: What should your starting colonists believe? These beliefs affect gameplay and visuals. You'll be able to recruit others to your beliefs, or take on their beliefs. -->
+  <ChooseYourIdeoligionDesc>Apa yang harus dipercayai kolonis awalmu? Keyakinan ini memengaruhi gameplay dan visual. Kamu akan dapat merekrut orang lain ke keyakinanmu, atau mengambil keyakinan mereka.</ChooseYourIdeoligionDesc>
+  <!-- EN: Create custom -->
+  <CreateCustom>Buat khusus</CreateCustom>
+  <!-- EN: Delete custom -->
+  <DeleteCustom>Hapus khusus</DeleteCustom>
+  <!-- EN: Create new -->
+  <CreateNew>Buat baru</CreateNew>
+  <!-- EN: Create fluid -->
+  <CreateFluid>Buat fluid</CreateFluid>
+  <!-- EN: Load existing -->
+  <LoadExisting>Muat yang ada</LoadExisting>
+  <!-- EN: Create custom ideoligion -->
+  <CreateCustomIdeoligion>Buat ideologi khusus</CreateCustomIdeoligion>
+  <!-- EN: Custom ideoligion -->
+  <CustomIdeoligionSectionHeader>Ideologi khusus</CustomIdeoligionSectionHeader>
+  <!-- EN: Faction ideoligions -->
+  <FactionIdeoligionSectionHeader>Ideologi faksi</FactionIdeoligionSectionHeader>
+  <!-- EN: Load saved ideoligion -->
+  <LoadExistingIdeoligion>Muat ideologi tersimpan</LoadExistingIdeoligion>
+  <!-- EN: Select an ideoligion for your faction on the left, or -->
+  <SelectAnIdeo>Pilih ideologi untuk faksimu di sebelah kiri, atau</SelectAnIdeo>
+  <!-- EN: ideoligion -->
+  <Ideo>ideologi</Ideo>
+  <!-- EN: Randomize all -->
+  <RandomizeAll>Acak semua</RandomizeAll>
+  <!-- EN: Appearance -->
+  <Appearance>Penampilan</Appearance>
+  <!-- EN: Done -->
+  <DoneButton>Selesai</DoneButton>
+  <!-- EN: Belief in -->
+  <BeliefInIdeo>Keyakinan kepada</BeliefInIdeo>
+  <!-- EN: Information about {0} -->
+  <Reward_RelicInfo>Info tentang {0}</Reward_RelicInfo>
+  <!-- EN: Info about {0} -->
+  <Reward_RelicInfoLabel>Info tentang {0}</Reward_RelicInfoLabel>
+  <!-- EN: Relic of {IDEO_name} -->
+  <RelicOf>Relik dari {IDEO_name}</RelicOf>
+  <!-- EN: altar -->
+  <Altar>altar</Altar>
+  <!-- EN: base -->
+  <Base>dasar</Base>
+  <!-- EN: min expectation -->
+  <MinExpectation>ekspektasi min</MinExpectation>
+  <!-- EN: {0} to {1} -->
+  <PreceptThoughtMoodRange>{0} sampai {1}</PreceptThoughtMoodRange>
+  <!-- EN: Comes from ideo -->
+  <ComesFromIdeo>Berasal dari ideologi</ComesFromIdeo>
+  <!-- EN: Current total animal bodysize per colonist -->
+  <CurrentTotalAnimalBodySizePerColonist>Total ukuran tubuh hewan per kolonis saat ini</CurrentTotalAnimalBodySizePerColonist>
+  <!-- EN: total bodysize per colonist -->
+  <AnimalsBodySizePerColonist>total ukuran tubuh per kolonis</AnimalsBodySizePerColonist>
+  <!-- EN: total nearby bodysize per colonist -->
+  <VeneratedAnimalsBodySizePerColonist>total ukuran tubuh di dekatnya per kolonis</VeneratedAnimalsBodySizePerColonist>
+  <!-- EN: Expecting at least {0} body size per colonist. -->
+  <MinAnimalBodySizePerColonist>Mengharapkan setidaknya {0} ukuran tubuh per kolonis.</MinAnimalBodySizePerColonist>
+  <!-- EN: Disables -->
+  <Disables>Menonaktifkan</Disables>
+  <!-- EN: Requires one of precepts -->
+  <RequiresOnePrecept>Memerlukan salah satu precept</RequiresOnePrecept>
+  <!-- EN: Required precepts -->
+  <RequiredPrecepts>Precept diperlukan</RequiredPrecepts>
+  <!-- EN: Required rituals -->
+  <RequiredRituals>Ritual diperlukan</RequiredRituals>
+  <!-- EN: Prevents precepts -->
+  <PreventsPrecepts>Mencegah precept</PreventsPrecepts>
+  <!-- EN: Styles -->
+  <Styles>Gaya</Styles>
+  <!-- EN: Chance to have precept -->
+  <ChanceToHavePrecept>Peluang memiliki precept</ChanceToHavePrecept>
+  <!-- EN: {PAWN_labelShort}'s favorite color: {COLOR}\nHaving more than {PERCENTAGE} of {PAWN_possessive} apparel in this color{ORIDEO} will make {PAWN_objective} slightly happier.\n\nYou can alter apparel colors at the styling station using tinctoria dye. -->
+  <FavoriteColorTooltip>Warna favorit {PAWN_labelShort}: {COLOR}\nMemiliki lebih dari {PERCENTAGE} pakaian {PAWN_possessive} dengan warna ini{ORIDEO} akan membuat {PAWN_objective} sedikit lebih senang.\n\nKamu dapat mengubah warna pakaian di stasiun penataan menggunakan pewarna tinctoria.</FavoriteColorTooltip>
+  <!-- EN: , or the color of {PAWN_possessive} ideoligion, -->
+  <OrIdeoColor>, atau warna ideologi {PAWN_possessive},</OrIdeoColor>
+  <!-- EN: Set ideo color -->
+  <SetIdeoColor>Atur warna ideologi</SetIdeoColor>
+  <!-- EN: Set to favorite color -->
+  <SetFavoriteColor>Atur ke warna favorit</SetFavoriteColor>
+  <!-- EN: {PAWN_nameDef}'s favorite color. Having more than 60% of {PAWN_possessive} apparel in this color, or the color of {PAWN_possessive} ideoligion, will make {PAWN_objective} slightly happier. -->
+  <FavoriteColorPickerTip>Warna favorit {PAWN_nameDef}. Memiliki lebih dari 60% pakaian {PAWN_possessive} dengan warna ini, atau warna ideologi {PAWN_possessive}, akan membuat {PAWN_objective} sedikit lebih senang.</FavoriteColorPickerTip>
+  <!-- EN: {PAWN_nameDef}'s ideoligion color. Having more than 60% of {PAWN_possessive} apparel in this color, or {PAWN_possessive} favorite color, will make {PAWN_objective} slightly happier. -->
+  <IdeoColorPickerTip>Warna ideologi {PAWN_nameDef}. Memiliki lebih dari 60% pakaian {PAWN_possessive} dengan warna ini, atau warna favorit {PAWN_possessive}, akan membuat {PAWN_objective} sedikit lebih senang.</IdeoColorPickerTip>
+  <!-- EN: Configure your faction's ideoligion -->
+  <ConfigureIdeoligion>Konfigurasi ideologi faksimu</ConfigureIdeoligion>
+  <!-- EN: Not enough dye. -->
+  <NotEnoughDye>Pewarna tidak cukup.</NotEnoughDye>
+  <!-- EN: {PAWN_nameDef} is unwilling to recolor {PAWN_possessive} {APPAREL_labelShort}. -->
+  <ApparelLockedCannotRecolor>{PAWN_nameDef} tidak mau mewarnai ulang {APPAREL_labelShort} {PAWN_possessive}.</ApparelLockedCannotRecolor>
+  <!-- EN: The colonist will recolor the apparel when dye becomes available. -->
+  <NotEnoughDyeWillRecolorApparel>Kolonis akan mewarnai ulang pakaian bila pewarna tersedia.</NotEnoughDyeWillRecolorApparel>
+  <!-- EN: The colonist will recolor their hair when dye becomes available. -->
+  <NotEnoughDyeWillRecolorHair>Kolonis akan mewarnai ulang rambutnya bila pewarna tersedia.</NotEnoughDyeWillRecolorHair>
+  <!-- EN: {PAWN_labelShort}'s certainty in {IDEO} is at {PERCENTAGE} -->
+  <IdeoCertaintyTooltip>Keyakinan {PAWN_labelShort} kepada {IDEO} berada di {PERCENTAGE}</IdeoCertaintyTooltip>
+  <!-- EN: Disabled by precept {0} -->
+  <DisabledByPrecept>Dinonaktifkan oleh precept {0}</DisabledByPrecept>
+  <!-- EN: Everyone -->
+  <Everyone>Semua orang</Everyone>
+  <!-- EN: Narrative -->
+  <Narrative>Naratif</Narrative>
+  <!-- EN: narrative -->
+  <NarrativeLower>naratif</NarrativeLower>
+  <!-- EN: Precept name -->
+  <PreceptName>Nama precept</PreceptName>
+  <!-- EN: precept name -->
+  <PreceptNameLower>nama precept</PreceptNameLower>
+  <!-- EN: Changing {0} -->
+  <Changing>Mengubah {0}</Changing>
+  <!-- EN: structures -->
+  <StructuresLower>struktur</StructuresLower>
+  <!-- EN: memes -->
+  <MemesLower>meme</MemesLower>
+  <!-- EN: Development points -->
+  <Reward_DevelopmentPointsLabel>Poin pengembangan</Reward_DevelopmentPointsLabel>
+  <!-- EN: Your development points for {0} will increase by {1}.\n\nYou currently have {2} development points. Once you have {3} development points you can reform the ideoligion.\n\nEarn additional development points by completing other quests and rituals. -->
+  <Reward_DevelopmentPoints>Poin pengembanganmu untuk {0} akan bertambah {1}.\n\nKamu saat ini memiliki {2} poin pengembangan. Bila telah memiliki {3} poin pengembangan, kamu dapat mereformasi ideologi.\n\nPeroleh poin pengembangan tambahan dengan menyelesaikan misi dan ritual lain.</Reward_DevelopmentPoints>
+  <!-- EN: Current points -->
+  <CurrentDevelopmentPoints>Poin saat ini</CurrentDevelopmentPoints>
+  <!-- EN: Points needed to reform -->
+  <ReformDevelopmentPoints>Poin dibutuhkan untuk reformasi</ReformDevelopmentPoints>
+  <!-- EN: quest -->
+  <QuestLower>misi</QuestLower>
+  <!-- EN: Vegetarian -->
+  <MealKindVegetarian>Vegetarian</MealKindVegetarian>
+  <!-- EN: Contains meat -->
+  <MealKindMeat>Mengandung daging</MealKindMeat>
+  <!-- EN: Acceptable food for everyone -->
+  <MealKindAny>Makanan diterima semua orang</MealKindAny>
+  <!-- EN: this outfit -->
+  <WearingDesiredApparelMulti>pakaian ini</WearingDesiredApparelMulti>
+  <!-- EN: Could not load ideoligion -->
+  <UnableToLoadIdeoTitle>Tidak dapat memuat ideologi</UnableToLoadIdeoTitle>
+  <!-- EN: Could not load the selected ideoligion due to the requirements of the factions that will be following this ideoligion. The violated requirements are: -->
+  <UnableToLoadIdeoDescription>Tidak dapat memuat ideologi yang dipilih karena persyaratan faksi-faksi yang akan mengikuti ideologi ini. Persyaratan yang dilanggar adalah:</UnableToLoadIdeoDescription>
+  <!-- EN: Meme {MEME} is not allowed for {FACTIONTYPE} factions -->
+  <UnableToLoadIdeoMemeNotAllowed>Meme {MEME} tidak diizinkan untuk faksi {FACTIONTYPE}</UnableToLoadIdeoMemeNotAllowed>
+  <!-- EN: Meme {MEME} is required for {FACTIONTYPE} factions -->
+  <UnableToLoadIdeoMemeRequired>Meme {MEME} diperlukan untuk faksi {FACTIONTYPE}</UnableToLoadIdeoMemeRequired>
+  <!-- EN: Precept {PRECEPT} is not allowed for non-player factions -->
+  <UnableToLoadIdeoPreceptNotAllowed>Precept {PRECEPT} tidak diizinkan untuk faksi non-pemain</UnableToLoadIdeoPreceptNotAllowed>
+  <!-- EN: Grave containing {PAWN_labelShort}'s corpse -->
+  <RitualTargetGraveInfo>Grave berisi mayat {PAWN_labelShort}</RitualTargetGraveInfo>
+  <!-- EN: Empty grave to mourn {PAWN_labelShort}'s passing -->
+  <RitualTargetEmptyGraveInfo>Grave kosong untuk meratapi wafatnya {PAWN_labelShort}</RitualTargetEmptyGraveInfo>
+  <!-- EN: Grave containing {IDEO_memberNameIndef}'s corpse -->
+  <RitualTargetGraveInfoAbstract>Grave berisi mayat {IDEO_memberNameIndef}</RitualTargetGraveInfoAbstract>
+  <!-- EN: Grave containing a corpse -->
+  <RitualTargetGraveInfoAbstractNoIdeo>Grave berisi mayat</RitualTargetGraveInfoAbstractNoIdeo>
+  <!-- EN: Empty grave to mourn {IDEO_memberNameIndef}'s passing -->
+  <RitualTargetEmptyGraveInfoAbstract>Grave kosong untuk meratapi wafatnya {IDEO_memberNameIndef}</RitualTargetEmptyGraveInfoAbstract>
+  <!-- EN: {PAWN_labelShort}'s body must be buried first -->
+  <RitualTargetGraveInfoMustBeBuried>Mayat {PAWN_labelShort} harus dikuburkan dulu</RitualTargetGraveInfoMustBeBuried>
+  <!-- EN: Any gathering spot, like a table -->
+  <RitualTargetGatherSpotInfo>Tempat berkumpul mana pun, seperti meja</RitualTargetGatherSpotInfo>
+  <!-- EN: Altar or any ritual spot. -->
+  <RitualTargetGatherAltarOrRitualSpotInfo>Altar atau tempat ritual mana pun.</RitualTargetGatherAltarOrRitualSpotInfo>
+  <!-- EN: Altar, ideogram or any ritual spot. -->
+  <RitualTargetGatherAltarIdeogramOrRitualSpotInfo>Altar, ideogram, atau tempat ritual mana pun.</RitualTargetGatherAltarIdeogramOrRitualSpotInfo>
+  <!-- EN: Lightball is not powered. -->
+  <RitualTargetLightBallIsNotPowered>Lightball tidak teraliri daya.</RitualTargetLightBallIsNotPowered>
+  <!-- EN: No powered speakers. -->
+  <RitualTargetNoPoweredSpeakers>Tidak ada speaker berdaya.</RitualTargetNoPoweredSpeakers>
+  <!-- EN: Campfire is not fueled. -->
+  <RitualTargetCampfireNoFuel>Api unggun tidak berbahan bakar.</RitualTargetCampfireNoFuel>
+  <!-- EN: Campfire must be unroofed. -->
+  <RitualTargetCampfireMustBeUnroofed>Api unggun harus tanpa atap.</RitualTargetCampfireMustBeUnroofed>
+  <!-- EN: No nearby drum. -->
+  <RitualTargetNoDrum>Tidak ada drum di dekatnya.</RitualTargetNoDrum>
+  <!-- EN: Need at least {0} unroofed cells nearby. -->
+  <RitualTargetNeedUnroofedCells>Butuh setidaknya {0} sel tanpa atap di dekatnya.</RitualTargetNeedUnroofedCells>
+  <!-- EN: a lit campfire -->
+  <RitualTargetCampfirePartyInfo>api unggun menyala</RitualTargetCampfirePartyInfo>
+  <!-- EN: an unconnected Gauranlen tree -->
+  <RitualTargetUnconnectedGaruanlenTreeInfo>pohon Gauranlen yang belum terhubung</RitualTargetUnconnectedGaruanlenTreeInfo>
+  <!-- EN: Already connected to {PAWN_nameDef} -->
+  <RitualTargetConnectedGauranlenTree>Sudah terhubung ke {PAWN_nameDef}</RitualTargetConnectedGauranlenTree>
+  <!-- EN: {TREE_definite} has had its connection torn recently. It can connect again in {1}. -->
+  <RitualTargetConnectionTornGauranlenTree>Koneksi {TREE_definite} baru-baru ini terputus. Ia dapat terhubung lagi dalam {1}.</RitualTargetConnectionTornGauranlenTree>
+  <!-- EN: You need {0} wood for each participant ({1} total). -->
+  <RitualTargetWoodInfo>Kamu membutuhkan {0} kayu untuk tiap peserta ({1} total).</RitualTargetWoodInfo>
+  <!-- EN: A participant cannot reach enough wood. -->
+  <RitualTargetWoodInfoAppend>Peserta tidak dapat menjangkau cukup kayu.</RitualTargetWoodInfoAppend>
+  <!-- EN: {0} participants cannot reach enough wood. -->
+  <RitualTargetWoodInfoAppendMultiple>{0} peserta tidak dapat menjangkau cukup kayu.</RitualTargetWoodInfoAppendMultiple>
+  <!-- EN: {PAWN_labelShort} cannot reach enough wood. -->
+  <RitualTargetWoodInfoWarning>{PAWN_labelShort} tidak dapat menjangkau cukup kayu.</RitualTargetWoodInfoWarning>
+  <!-- EN: {0} must be able to reach ritual target. -->
+  <RitualTargetUnreachable>{0} harus dapat menjangkau target ritual.</RitualTargetUnreachable>
+  <!-- EN: Accuse -->
+  <Accuse>Tuduh</Accuse>
+  <!-- EN: {PAWN_labelShort} does not believe in ideoligious scarification and will not like being scarified. -->
+  <RitualScarificationWarnNonScarificationIdeo>{PAWN_labelShort} tidak percaya pada skarifikasi ideologis dan tidak akan suka diskarifikasi.</RitualScarificationWarnNonScarificationIdeo>
+  <!-- EN: {PAWN_labelShort} is a wimp and will not like being scarified. -->
+  <RitualScarificationWarnWimp>{PAWN_labelShort} penakut dan tidak akan suka diskarifikasi.</RitualScarificationWarnWimp>
+  <!-- EN: {PAWN_labelShort} is a wimp and will not like being blinded. -->
+  <RitualBlindingWarnWimp>{PAWN_labelShort} penakut dan tidak akan suka dibutakan.</RitualBlindingWarnWimp>
+  <!-- EN: Scarification is expected for {IDEOMEMBERPLURAL} as long as there are fewer than {0} scarified {IDEOMEMBERPLURAL}. -->
+  <RitualScarificationTriggerExtraDesc>Skarifikasi diharapkan untuk {IDEOMEMBERPLURAL} selama ada kurang dari {0} {IDEOMEMBERPLURAL} yang terskarifikasi.</RitualScarificationTriggerExtraDesc>
+  <!-- EN: Blinding is expected for each current and joining {IDEOMEMBER} colonist. -->
+  <RitualBlindingTriggerExtraDesc>Pembuatan buta diharapkan untuk setiap kolonis {IDEOMEMBER} saat ini dan yang bergabung.</RitualBlindingTriggerExtraDesc>
+  <!-- EN: Everyone participating in the ritual gained a one-day work focus buff ({PERCENTAGE} global work speed)! -->
+  <RitualOutcomeExtraDesc_DancePartyWorkFocus>Semua peserta ritual mendapatkan buff fokus kerja satu hari (kecepatan kerja global {PERCENTAGE})!</RitualOutcomeExtraDesc_DancePartyWorkFocus>
+  <!-- EN: Thanks to a satisfying blinding ritual, {PAWN_labelShort} gained a psylink level! -->
+  <RitualOutcomeExtraDesc_BlindingPsylink>Berkat ritual pembuatan buta yang memuaskan, {PAWN_labelShort} mendapatkan satu tingkat psilink!</RitualOutcomeExtraDesc_BlindingPsylink>
+  <!-- EN: With a new pyslink level {PAWN_pronoun} gained a {0} psycast. -->
+  <RitualOutcomeExtraDesc_BlindingPsylinkAbility>Dengan tingkat psilink baru {PAWN_pronoun} mendapatkan psycast {0}.</RitualOutcomeExtraDesc_BlindingPsylinkAbility>
+  <!-- EN: Thanks to a satisfying {RITUAL}, {PAWN_labelShort} gained {INSPIRATION}! -->
+  <RitualOutcomeExtraDesc_ConsumableInspiration>Berkat {RITUAL} yang memuaskan, {PAWN_labelShort} mendapatkan {INSPIRATION}!</RitualOutcomeExtraDesc_ConsumableInspiration>
+  <!-- EN: Your skylanterns have attracted some friendly travelers. They will visit and leave a gift. -->
+  <RitualOutcomeExtraDesc_SkylanternWanderers>Lentera langitmu telah menarik beberapa pelancong ramah. Mereka akan berkunjung dan meninggalkan hadiah.</RitualOutcomeExtraDesc_SkylanternWanderers>
+  <!-- EN: All participating slaves were shaken by the sight of death. Their suppression has been raised to its maximum level. -->
+  <RitualOutcomeExtraDesc_Execution>Semua budak peserta terguncang oleh pemandangan kematian. Penekanan mereka telah dinaikkan ke tingkat maksimum.</RitualOutcomeExtraDesc_Execution>
+  <!-- EN: Due to the quality of the ritual, your development points have increased by {2} (from {0} to {1}). -->
+  <RitualOutcomeExtraDesc_DevelopmentPointsAwarded>Karena kualitas ritual, poin pengembanganmu bertambah {2} (dari {0} menjadi {1}).</RitualOutcomeExtraDesc_DevelopmentPointsAwarded>
+  <!-- EN: Can't award development points beyond {0}. -->
+  <RitualOutcomeExtraDesc_DevelopmentPointsAwardedCapped>Tidak dapat memberikan poin pengembangan melebihi {0}.</RitualOutcomeExtraDesc_DevelopmentPointsAwardedCapped>
+  <!-- EN: Due to the poor quality of the ritual, no development points were gained. -->
+  <RitualOutcomeExtraDesc_NoDevelopmentPointsAwarded>Karena kualitas ritual yang buruk, tidak ada poin pengembangan yang diperoleh.</RitualOutcomeExtraDesc_NoDevelopmentPointsAwarded>
+  <!-- EN: Additional reward -->
+  <RitualAttachedReward>Hadiah tambahan</RitualAttachedReward>
+  <!-- EN: Choose -->
+  <RitualAttachedRewardChoose>Pilih</RitualAttachedRewardChoose>
+  <!-- EN: Can't use {0} with {1}. -->
+  <RitualAttachedRewardCantUseWithRitual>Tidak dapat menggunakan {0} dengan {1}.</RitualAttachedRewardCantUseWithRitual>
+  <!-- EN: Requires any of memes -->
+  <RitualAttachedRewardRequiredMemeAny>Memerlukan salah satu meme</RitualAttachedRewardRequiredMemeAny>
+  <!-- EN: Requires {0} faction -->
+  <RitualAttachedRewardRequiredFaction>Memerlukan faksi {0}</RitualAttachedRewardRequiredFaction>
+  <!-- EN: positive -->
+  <RitualAttachedOutcomes_Positive>positif</RitualAttachedOutcomes_Positive>
+  <!-- EN: negative -->
+  <RitualAttachedOutcomes_Negative>negatif</RitualAttachedOutcomes_Negative>
+  <!-- EN: If the {0} is {1} -->
+  <RitualAttachedOutcomesInfo>Bila {0} adalah {1}</RitualAttachedOutcomesInfo>
+  <!-- EN: Upon any {0} outcome -->
+  <RitualAttachedApplliesForOutcome>Pada hasil {0} apa pun</RitualAttachedApplliesForOutcome>
+  <!-- EN: Upon any {0} outcome -->
+  <RitualAttachedApplliesForOutcomes>Pada hasil {0} apa pun</RitualAttachedApplliesForOutcomes>
+  <!-- EN: The commotion from the {0} has attracted some curious animals!\n\nThey seem accustomed to human contact and are joining the colony. -->
+  <RitualAttachedOutcome_FarmAnimalsWanderIn_Desc>Kegaduhan dari {0} telah menarik beberapa hewan penasaran!\n\nMereka tampak terbiasa kontak dengan manusia dan bergabung ke koloni.</RitualAttachedOutcome_FarmAnimalsWanderIn_Desc>
+  <!-- EN: The {0} has induced a Gauranlen pod to sprout nearby. -->
+  <RitualAttachedOutcome_GauranlenTreePod_ExtraDesc>{0} telah memicu pod Gauranlen tumbuh di dekatnya.</RitualAttachedOutcome_GauranlenTreePod_ExtraDesc>
+  <!-- EN: Can't apply reward -->
+  <RitualAttachedOutcomeCantApply>Tidak dapat menerapkan hadiah</RitualAttachedOutcomeCantApply>
+  <!-- EN: No valid spot -->
+  <RitualAttachedOutcomeCantApply_NoValidSpot>Tidak ada tempat valid</RitualAttachedOutcomeCantApply_NoValidSpot>
+  <!-- EN: Extreme biome -->
+  <RitualAttachedOutcomeCantApply_ExtremeBiome>Bioma ekstrem</RitualAttachedOutcomeCantApply_ExtremeBiome>
+  <!-- EN: There is already a known ancient complex to explore. -->
+  <RitualAttachedOutcomeCantApply_AncientComplexIsPresent>Sudah ada kompleks kuno yang diketahui untuk dijelajahi.</RitualAttachedOutcomeCantApply_AncientComplexIsPresent>
+  <!-- EN: Not available right now. -->
+  <RitualAttachedOutcomeCantApply_NotAvailableRightNow>Tidak tersedia saat ini.</RitualAttachedOutcomeCantApply_NotAvailableRightNow>
+  <!-- EN: This building is a variation of -->
+  <IdeoBuildingVariationOf>Bangunan ini adalah varian dari</IdeoBuildingVariationOf>
+  <!-- EN: Minimum expectations -->
+  <IdeoBuildingMinimumExpectations>Ekspektasi minimum</IdeoBuildingMinimumExpectations>
+  <!-- EN: optional -->
+  <Optional>opsional</Optional>
+  <!-- EN: expectations -->
+  <Expectations>ekspektasi</Expectations>
+  <!-- EN: Repeating a ritual within {0} days reduces its quality. {1} days have passed since the last ritual, so the current quality reduction is {2}. This penalty will fall to zero {3} days from now. -->
+  <RitualRepeatPenaltyTip>Mengulang ritual dalam {0} hari mengurangi kualitasnya. {1} hari telah berlalu sejak ritual terakhir, jadi pengurangan kualitas saat ini adalah {2}. Penalti ini akan menjadi nol {3} hari dari sekarang.</RitualRepeatPenaltyTip>
+  <!-- EN: For best quality, start the {0} at {1}. -->
+  <RitualOutcomeCompTip_RitualTargetDefsPart1>Untuk kualitas terbaik, mulai {0} di {1}.</RitualOutcomeCompTip_RitualTargetDefsPart1>
+  <!-- EN: Currently, the {0} is being started at {1_labelShortIndef}. -->
+  <RitualOutcomeCompTip_RitualTargetDefsPart2>Saat ini, {0} sedang dimulai di {1_labelShortIndef}.</RitualOutcomeCompTip_RitualTargetDefsPart2>
+  <!-- EN: Development points -->
+  <RitualDevelopmentPoints>Poin pengembangan</RitualDevelopmentPoints>
+  <!-- EN: Completing this ritual gives {0}-{1} development points depending on quality. -->
+  <RitualDevelopmentPointsTip>Menyelesaikan ritual ini memberikan {0}-{1} poin pengembangan tergantung kualitas.</RitualDevelopmentPointsTip>
+  <!-- EN: {0} needs to be powered. -->
+  <RitualOutcomeBlockedNoPower>{0} harus teraliri daya.</RitualOutcomeBlockedNoPower>
+  <!-- EN: For slave use -->
+  <ForSlaveUse>Untuk penggunaan budak</ForSlaveUse>
+  <!-- EN: If you sell someone to any faction besides their own, they become slaves. -->
+  <SellingAsSlave>Bila kamu menjual seseorang ke faksi mana pun selain faksinya sendiri, mereka menjadi budak.</SellingAsSlave>
+  <!-- EN: If you sell someone to their own faction, they are ransomed and not enslaved. -->
+  <SellingAsRansom>Bila kamu menjual seseorang ke faksinya sendiri, mereka ditebus dan tidak diperbudak.</SellingAsRansom>
+  <!-- EN: We are {0} -->
+  <MemeGoodwillImpact_Player>Kami adalah {0}</MemeGoodwillImpact_Player>
+  <!-- EN: They are {0} -->
+  <MemeGoodwillImpact_Other>Mereka adalah {0}</MemeGoodwillImpact_Other>
+  <!-- EN: Slave suppression: {0} -->
+  <TextMote_SuppressionIncreased>Penekanan budak: {0}</TextMote_SuppressionIncreased>
+  <!-- EN: Requirements -->
+  <RoleRequirementsLabel>Persyaratan</RoleRequirementsLabel>
+  <!-- EN: Passive effects -->
+  <RoleEffectsLabel>Efek pasif</RoleEffectsLabel>
+  <!-- EN: Must be {0} -->
+  <RoleRequirementLabelSameIdeo>Harus {0}</RoleRequirementLabelSameIdeo>
+  <!-- EN: Must be {0} -->
+  <RoleRequirementLabelSupremeGender>Harus {0}</RoleRequirementLabelSupremeGender>
+  <!-- EN: Cannot be child -->
+  <RoleRequirementCannotBe>Tidak boleh anak</RoleRequirementCannotBe>
+  <!-- EN: Abilities -->
+  <RoleGrantedAbilitiesLabel>Kemampuan</RoleGrantedAbilitiesLabel>
+  <!-- EN: Required apparel -->
+  <RoleRequiredApparelLabel>Pakaian wajib</RoleRequiredApparelLabel>
+  <!-- EN: Has role in rituals -->
+  <RoleRitualsLabel>Berperan dalam ritual</RoleRitualsLabel>
+  <!-- EN: This role becomes active when your faction has {1} {0}. It becomes inactive when your faction has only {3} {2}. -->
+  <RoleBelieverCountDesc>Peran ini menjadi aktif bila faksimu memiliki {1} {0}. Ia menjadi tidak aktif bila faksimu hanya memiliki {3} {2}.</RoleBelieverCountDesc>
+  <!-- EN: Raised by {0} levels. -->
+  <RoleExpectationOffset>Naik {0} tingkat.</RoleExpectationOffset>
+  <!-- EN: The {0} has higher expectations. -->
+  <RoleRaisedExpectation>{0} memiliki ekspektasi lebih tinggi.</RoleRaisedExpectation>
+  <!-- EN: The {0} will have higher expectations in {1}. -->
+  <RoleRaisedExpectationGracePeriod>{0} akan memiliki ekspektasi lebih tinggi dalam {1}.</RoleRaisedExpectationGracePeriod>
+  <!-- EN: Led by {0} -->
+  <IdeoLeaderDifferentIdeoThoughtLabel>Dipimpin oleh {0}</IdeoLeaderDifferentIdeoThoughtLabel>
+  <!-- EN: {PAWN_nameDef} will not do {1} work. -->
+  <AbilityDisabled_IncapableOfWorkTag>{PAWN_nameDef} tidak akan melakukan pekerjaan {1}.</AbilityDisabled_IncapableOfWorkTag>
+  <!-- EN: No reachable altar or ritual spot. -->
+  <AbilityDisabledNoAltarOrRitualsSpot>Tidak ada altar atau tempat ritual terjangkau.</AbilityDisabledNoAltarOrRitualsSpot>
+  <!-- EN: No reachable altar, ideogram or ritual spot. -->
+  <AbilityDisabledNoAltarIdeogramOrRitualsSpot>Tidak ada altar, ideogram, atau tempat ritual terjangkau.</AbilityDisabledNoAltarIdeogramOrRitualsSpot>
+  <!-- EN: No reachable ritual spot. -->
+  <AbilityDisabledNoRitualSpot>Tidak ada tempat ritual terjangkau.</AbilityDisabledNoRitualSpot>
+  <!-- EN: Will\n{0} to {1} -->
+  <TextMote_WillReduced>Kemauan\n{0} menjadi {1}</TextMote_WillReduced>
+  <!-- EN: Accepting this join offer is an act of charity. If you refuse, the following people will be unhappy due to their pro-charity beliefs:\n{0}\n\nAre you sure you want to reject this join offer? -->
+  <ConfirmationCharityJoiner>Menerima tawaran bergabung ini adalah tindakan amal. Bila kamu menolak, orang-orang berikut akan tidak senang karena keyakinan pro-amal mereka:\n{0}\n\nApakah kamu yakin ingin menolak tawaran bergabung ini?</ConfirmationCharityJoiner>
+  <!-- EN: Believers in {0} ({1}) -->
+  <BelieversIn>Penganut {0} ({1})</BelieversIn>
+  <!-- EN: add {0} -->
+  <AddPrecept>tambah {0}</AddPrecept>
+  <!-- EN: precept -->
+  <Precept>precept</Precept>
+  <!-- EN: building -->
+  <IdeoBuilding>bangunan</IdeoBuilding>
+  <!-- EN: relic -->
+  <IdeoRelic>relik</IdeoRelic>
+  <!-- EN: Give {0} to {1_nameDef} -->
+  <GiveItemsTo>Berikan {0} ke {1_nameDef}</GiveItemsTo>
+  <!-- EN: Cannot give {0} to {1_nameDef} -->
+  <CannotGiveItemsTo>Tidak dapat memberikan {0} ke {1_nameDef}</CannotGiveItemsTo>
+  <!-- EN: No item found -->
+  <NoItemFound>Tidak ada item ditemukan</NoItemFound>
+  <!-- EN: Slave -->
+  <OutfitSlave>Budak</OutfitSlave>
+  <!-- EN: Relic info found -->
+  <RelicInfoFound>Info relik ditemukan</RelicInfoFound>
+  <!-- EN: inactive, requires at least {0} {1}s (have {2}) -->
+  <InactiveRoleRequiresMoreBelievers>tidak aktif, memerlukan setidaknya {0} {1} (punya {2})</InactiveRoleRequiresMoreBelievers>
+  <!-- EN: certainty -->
+  <Certainty>keyakinan</Certainty>
+  <!-- EN: The slave will leave the map on foot and return to their home faction, {0}. -->
+  <EmancipateNonCololonistWithFactionTooltip>Budak akan meninggalkan peta dengan berjalan kaki dan kembali ke faksi asalnya, {0}.</EmancipateNonCololonistWithFactionTooltip>
+  <!-- EN: The slave will leave on foot and exit the map. -->
+  <EmancipateNonCololonistWithoutFactionTooltip>Budak akan pergi dengan berjalan kaki dan keluar peta.</EmancipateNonCololonistWithoutFactionTooltip>
+  <!-- EN: The slave will return to being a colonist. -->
+  <EmancipateCololonistTooltip>Budak akan kembali menjadi kolonis.</EmancipateCololonistTooltip>
+  <!-- EN: You've stayed in the village too long. The people of {FACTION_name} are attacking! -->
+  <WorshippedTerminalFactionBecameHostileTimed>Kamu terlalu lama tinggal di desa. Orang-orang {FACTION_name} menyerang!</WorshippedTerminalFactionBecameHostileTimed>
+  <!-- EN: Villagers are returning from nearby to protect the venerated terminal! -->
+  <WorshippedTerminalRaidIncoming>Para penduduk desa kembali dari dekat untuk melindungi terminal yang dimuliakan!</WorshippedTerminalRaidIncoming>
+  <!-- EN: The relic is housed in an ancient structure protected by a multi-unit security system.\n\nYou can defeat the security forces one unit at a time, or grab the relic and try to flee before they get you. -->
+  <RelicHuntFoundRelicSite>Relik itu disimpan dalam struktur kuno yang dilindungi sistem keamanan multi-unit.\n\nKamu dapat mengalahkan pasukan keamanan satu unit pada satu waktu, atau menyambar relik dan mencoba kabur sebelum mereka menangkapmu.</RelicHuntFoundRelicSite>
+  <!-- EN: The relic rests in an ancient structure nearby. -->
+  <RelicHuntFoundRelicSitePeaceful>Relik itu berada dalam struktur kuno di dekatnya.</RelicHuntFoundRelicSitePeaceful>
+  <!-- EN: relic -->
+  <Relic>relik</Relic>
+  <!-- EN: Ritual seat -->
+  <RitualSeat>Kursi ritual</RitualSeat>
+  <!-- EN: Active loudspeakers -->
+  <RitualPredictedOutcomeDescNumActiveLoudspeakers>Speaker aktif</RitualPredictedOutcomeDescNumActiveLoudspeakers>
+  <!-- EN: Drums -->
+  <RitualPredictedOutcomeDescNumDrums>Drum</RitualPredictedOutcomeDescNumDrums>
+  <!-- EN: Using ritual spot causes {0} mood bonus reduction for all participants. -->
+  <RitualPredictedOutcomeDescEffectRitualSpotMoodReduction>Menggunakan tempat ritual menyebabkan pengurangan bonus suasana hati {0} untuk semua peserta.</RitualPredictedOutcomeDescEffectRitualSpotMoodReduction>
+  <!-- EN: Any of these -->
+  <RitualOutcomeLabelAnyOfThese>Salah satu dari ini</RitualOutcomeLabelAnyOfThese>
+  <!-- EN: Replace with -->
+  <PreceptReplaceWith>Ganti dengan</PreceptReplaceWith>
+  <!-- EN: Ritual seat of {IDEOS} -->
+  <RitualSeatOf>Kursi ritual milik {IDEOS}</RitualSeatOf>
+  <!-- EN: Starting quality -->
+  <StartingQuality>Kualitas awal</StartingQuality>
+  <!-- EN: Conviction chance -->
+  <ExpectedConvictionChance>Peluang conviction</ExpectedConvictionChance>
+  <!-- EN: Must be placed indoors. -->
+  <MustBePlacedIndoors>Harus ditempatkan di dalam ruangan.</MustBePlacedIndoors>
+  <!-- EN: Connected to -->
+  <ConnectedPawn>Terhubung ke</ConnectedPawn>
+  <!-- EN: Nobody -->
+  <Nobody>Tidak seorang pun</Nobody>
+  <!-- EN: The person this {TREE_label} is connected to. If the connected person dies, this {TREE_label} will be unable to connect to another for {DURATION}. -->
+  <ConnectedPawnDesc>Orang yang terhubung dengan {TREE_label} ini. Bila orang terhubung mati, {TREE_label} ini tidak akan dapat terhubung ke yang lain selama {DURATION}.</ConnectedPawnDesc>
+  <!-- EN: Connection torn. Can connect in {0}. -->
+  <ConnectionTorn>Koneksi terputus. Dapat terhubung dalam {0}.</ConnectionTorn>
+  <!-- EN: {PAWN_nameDef} is too far away -->
+  <ConnectedPawnAway>{PAWN_nameDef} terlalu jauh</ConnectedPawnAway>
+  <!-- EN: Planting {PLANT_definite} near artificial buildings will cause its connection strength to decay over time. Connection strength determines the maximum number of dryads {PLANT_definite} can support at once.\n\nAre you sure you wish to plant here? -->
+  <TreeBlockedByNearbyBuildingsDesc>Menanam {PLANT_definite} di dekat bangunan buatan akan menyebabkan kekuatan koneksinya menurun seiring waktu. Kekuatan koneksi menentukan jumlah maksimum dryad yang dapat ditopang {PLANT_definite} sekaligus.\n\nApakah kamu yakin ingin menanam di sini?</TreeBlockedByNearbyBuildingsDesc>
+  <!-- EN: Changing {TREE_definite}'s dryad caste takes time and energy.\n\nAfter the connected person interacts with the tree, all dryads will spend {DURATION} days inside cocoons while they morph to the selected caste.\n\nExisting cocoons will cancel their transformation so they can morph to the current caste. -->
+  <GauranlenModeChangeDescFull>Mengubah kasta dryad {TREE_definite} membutuhkan waktu dan energi.\n\nSetelah orang terhubung berinteraksi dengan pohon, semua dryad akan menghabiskan {DURATION} hari di dalam kepompong selagi bermetamorfosis ke kasta yang dipilih.\n\nKepompong yang ada akan membatalkan transformasinya agar dapat bermetamorfosis ke kasta saat ini.</GauranlenModeChangeDescFull>
+  <!-- EN: Change the type of dryads created by {TREE_definite}. -->
+  <ChangeModeDesc>Ubah tipe dryad yang dibuat {TREE_definite}.</ChangeModeDesc>
+  <!-- EN: Connection strength fall -->
+  <ConnectionStrengthFall>Penurunan kekuatan koneksi</ConnectionStrengthFall>
+  <!-- EN: Connection strength -->
+  <ConnectionStrength>Kekuatan koneksi</ConnectionStrength>
+  <!-- EN: {0} strength -->
+  <ConnectionStrengthDisplay>kekuatan {0}</ConnectionStrengthDisplay>
+  <!-- EN: Determines how many dryads this tree can support. -->
+  <ConnectionStrengthDesc>Menentukan berapa dryad yang dapat ditopang pohon ini.</ConnectionStrengthDesc>
+  <!-- EN: Max dryads -->
+  <MaximumDryads>Dryad maks</MaximumDryads>
+  <!-- EN: The maximum number of dryads this tree can support. -->
+  <MaximumDryadsDesc>Jumlah maksimum dryad yang dapat ditopang pohon ini.</MaximumDryadsDesc>
+  <!-- EN: Max dryads based on connection strength -->
+  <MaxDryadsBasedOnConnectionStrength>Dryad maks berdasarkan kekuatan koneksi</MaxDryadsBasedOnConnectionStrength>
+  <!-- EN: Pruning connection strength gain -->
+  <PruningConnectionStrength>Perolehan kekuatan koneksi dari pemangkasan</PruningConnectionStrength>
+  <!-- EN: Hours per day to maintain -->
+  <PruningHoursToMaintain>Jam per hari untuk memelihara</PruningHoursToMaintain>
+  <!-- EN: Desired -->
+  <DesiredConnectionStrength>Yang diinginkan</DesiredConnectionStrength>
+  <!-- EN: {CONNECTEDPAWN_nameDef} will prune {TREE_definite} often enough to keep connection strength above this level.\n\nHigher connection strength allows supporting more dryads, but also falls faster and thus takes more frequent pruning to maintain.\n\nYou can click on the bar to adjust the desired target connection strength.\n\nConnection strength fall per day: {FALL}\n\nConnection strength is affected by nearby buildings. -->
+  <DesiredConnectionStrengthDesc>{CONNECTEDPAWN_nameDef} akan memangkas {TREE_definite} cukup sering untuk menjaga kekuatan koneksi di atas tingkat ini.\n\nKekuatan koneksi yang lebih tinggi memungkinkan menopang lebih banyak dryad, tetapi juga menurun lebih cepat sehingga memerlukan pemangkasan lebih sering untuk dipelihara.\n\nKamu dapat klik bilahnya untuk menyesuaikan target kekuatan koneksi yang diinginkan.\n\nPenurunan kekuatan koneksi per hari: {FALL}\n\nKekuatan koneksi dipengaruhi bangunan di dekatnya.</DesiredConnectionStrengthDesc>
+  <!-- EN: Waiting for {CONNECTEDPAWN_nameDef} to change dryad caste. -->
+  <WaitingForConnectorToChangeCaste>Menunggu {CONNECTEDPAWN_nameDef} mengubah kasta dryad.</WaitingForConnectorToChangeCaste>
+  <!-- EN: Dryad caste -->
+  <GauranlenTreeMode>Kasta dryad</GauranlenTreeMode>
+  <!-- EN: no caste -->
+  <NoCaste>tanpa kasta</NoCaste>
+  <!-- EN: Determines the currently created dryad caste. -->
+  <GauranlenTreeModeDesc>Menentukan kasta dryad yang sedang dibuat.</GauranlenTreeModeDesc>
+  <!-- EN: Spawning {DRYAD_label} in {TIME} -->
+  <SpawningDryadIn>Memunculkan {DRYAD_label} dalam {TIME}</SpawningDryadIn>
+  <!-- EN: Morphing {DRYAD_labelShort} into {TYPE_label}. -->
+  <ChangingDryadIntoType>Bermetamorfosis {DRYAD_labelShort} menjadi {TYPE_label}.</ChangingDryadIntoType>
+  <!-- EN: {0} hours every day -->
+  <HoursEveryDay>{0} jam setiap hari</HoursEveryDay>
+  <!-- EN: {0} hours every other day -->
+  <HoursEveryOtherDay>{0} jam setiap dua hari</HoursEveryOtherDay>
+  <!-- EN: {DRYAD_labelPlural} produce {RESOURCES} every {DURATION}. -->
+  <DryadProducesResourcesDesc>{DRYAD_labelPlural} menghasilkan {RESOURCES} setiap {DURATION}.</DryadProducesResourcesDesc>
+  <!-- EN: {ANIMAL_nameDef} is connected to {MASTER_nameDef} through {ANIMAL_possessive} Gauranlen tree. {ANIMAL_possessive} master cannot be changed. -->
+  <DryadCannotChangeMaster>{ANIMAL_nameDef} terhubung ke {MASTER_nameDef} melalui pohon Gauranlen {ANIMAL_possessive}. Tuan {ANIMAL_possessive} tidak dapat diubah.</DryadCannotChangeMaster>
+  <!-- EN: Connection strength too low to create Gauranlen pod. -->
+  <ConnectionStrengthTooWeakForGaumakerPod>Kekuatan koneksi terlalu rendah untuk membuat pod Gauranlen.</ConnectionStrengthTooWeakForGaumakerPod>
+  <!-- EN: Unconnected -->
+  <Unconnected>Belum terhubung</Unconnected>
+  <!-- EN: Dryads -->
+  <DryadPlural>Dryad</DryadPlural>
+  <!-- EN: Connection strength affected by -->
+  <ConnectionStrengthAffectedBy>Kekuatan koneksi dipengaruhi oleh</ConnectionStrengthAffectedBy>
+  <!-- EN: Currently affected by -->
+  <CurrentlyAffectedBy>Saat ini dipengaruhi oleh</CurrentlyAffectedBy>
+  <!-- EN: {0} connection strength needed to support a dryad. -->
+  <NotEnoughConnectionStrengthForSingleDryad>Butuh {0} kekuatan koneksi untuk menopang satu dryad.</NotEnoughConnectionStrengthForSingleDryad>
+  <!-- EN: Cannot assign allowed area -->
+  <CannotAssignAllowedAreaToDryad>Tidak dapat menetapkan area izin</CannotAssignAllowedAreaToDryad>
+  <!-- EN: Target outdoors and night-time -->
+  <TargetNightOutdoors>Target luar ruangan dan malam hari</TargetNightOutdoors>
+  <!-- EN: Target indoors and dark -->
+  <TargetDarkIndoors>Target dalam ruangan dan gelap</TargetDarkIndoors>
+  <!-- EN: Target outdoors and daytime -->
+  <TargetDayOutdoors>Target luar ruangan dan siang hari</TargetDayOutdoors>
+  <!-- EN: Target indoors and lit -->
+  <TargetLitIndoors>Target dalam ruangan dan terang</TargetLitIndoors>
+  <!-- EN: Charging -->
+  <RechargeableCharging>Mengisi daya</RechargeableCharging>
+  <!-- EN: Ready -->
+  <RechargeableReady>Siap</RechargeableReady>
+  <!-- EN: Skill -->
+  <RoleRequirementSkill>Keahlian</RoleRequirementSkill>
+  <!-- EN: Any of skills -->
+  <RoleRequirementSkillAny>Salah satu keahlian</RoleRequirementSkillAny>
+  <!-- EN: Won't use ranged weapons -->
+  <RoleEffectWontUseRangedWeapons>Tidak akan menggunakan senjata jarak jauh</RoleEffectWontUseRangedWeapons>
+  <!-- EN: Won't use melee weapons -->
+  <RoleEffectWontUseMeleeWeapons>Tidak akan menggunakan senjata melee</RoleEffectWontUseMeleeWeapons>
+  <!-- EN: {0} quality to crafting or construction -->
+  <RoleEffectProductionQualityOffset>kualitas {0} pada crafting atau konstruksi</RoleEffectProductionQualityOffset>
+  <!-- EN: Hunting revenge chance {0} -->
+  <RoleEffectHuntingRevengeChance>Peluang balas dendam berburu {0}</RoleEffectHuntingRevengeChance>
+  <!-- EN: Give thought -->
+  <RoleEffectGiveThoughtOnTended>Memberi thought</RoleEffectGiveThoughtOnTended>
+  <!-- EN: Assign colonists to your ideoligion -->
+  <AssignColonists>Tetapkan kolonis ke ideologimu</AssignColonists>
+  <!-- EN: Remove new ideoligion -->
+  <RemoveNewIdeoligion>Hapus ideologi baru</RemoveNewIdeoligion>
+  <!-- EN: Make this your primary ideoligion -->
+  <MakeIdeoligionPrimary>Jadikan ini ideologi utamamu</MakeIdeoligionPrimary>
+  <!-- EN: You've invoked the archonexus core. The world fills with a blinding light and time seems to slow...\n\n -->
+  <GameOverArchotechInvokedIntro>Kamu telah memanggil inti archonexus. Dunia dipenuhi cahaya menyilaukan dan waktu terasa melambat...\n\n</GameOverArchotechInvokedIntro>
+  <!-- EN: The machine god has noticed you. Nobody can predict what happens next. It may destroy you, or communicate with you directly, or transport your consciousness to another plane of reality.\n\nYou sense a vast, inhuman structure of infinite fractal complexity flowing into your mind. Time and scale begin to dissolve. It's terrifying. It's beautiful... -->
+  <GameOverArchotechInvokedEnding>Dewa mesin telah memperhatikamu. Tidak ada yang dapat memprediksi apa yang terjadi selanjutnya. Ia mungkin menghancurkanmu, atau berkomunikasi langsung denganmu, atau memindahkan kesadaranmu ke dimensi realitas lain.\n\nKamu merasakan struktur  tak manusiawi dengan kompleksitas fraktal tak terbatas mengalir ke pikiranmu. Waktu dan skala mulai larut. Ini menakutkan. Ini indah...</GameOverArchotechInvokedEnding>
+  <!-- EN: These colonists have transcended:\n\n{0} -->
+  <GameOverColonistsTranscended>Kolonis-kolonis berikut telah transenden:\n\n{0}</GameOverColonistsTranscended>
+  <!-- EN: An archonexus map part -->
+  <Reward_ArchonexusMapPart>Bagian peta archonexus</Reward_ArchonexusMapPart>
+  <!-- EN: Archonexus map part {0}/{1} -->
+  <Reward_ArchonexusMapPartLabel>Bagian peta archonexus {0}/{1}</Reward_ArchonexusMapPartLabel>
+  <!-- EN: relics -->
+  <RelicsLower>relik</RelicsLower>
+  <!-- EN: relic -->
+  <RelicLower>relik</RelicLower>
+  <!-- EN: Linked to -->
+  <LinkedTo>Terhubung ke</LinkedTo>
+  <!-- EN: Supply satellite -->
+  <SupplySatellite>Satelit pasokan</SupplySatellite>
+  <!-- EN: Colonist is not willing to extract skull from corpse (missing pro-skullspike precept) -->
+  <CannotExtractSkull>Kolonis tidak bersedia mencabut tengkorak dari mayat (precept pro-skullspike tidak ada)</CannotExtractSkull>
+  <!-- EN: Preview the ritual ambience sound -->
+  <TipPreviewRitualAmbienceSound>Pratinjau suara ambiens ritual</TipPreviewRitualAmbienceSound>
+  <!-- EN: Choose -->
+  <ChooseStuffForRelic>Pilih</ChooseStuffForRelic>
+  <!-- EN: Made from stuff -->
+  <RelicStuff>Terbuat dari bahan</RelicStuff>
+  <!-- EN: Cycle -->
+  <BiosculpterPodCycleLabel>Siklus</BiosculpterPodCycleLabel>
+  <!-- EN: loading ingredients -->
+  <BiosculpterPodCycleLabelLoading>memuat bahan</BiosculpterPodCycleLabelLoading>
+  <!-- EN: (and biotuning) -->
+  <BiosculpterPodCycleWillBiotune>(dan biotuning)</BiosculpterPodCycleWillBiotune>
+  <!-- EN: Begin {0} cycle -->
+  <BiosculpterPodCycleCommand>Mulai siklus {0}</BiosculpterPodCycleCommand>
+  <!-- EN: Duration -->
+  <BiosculpterPodCycleDuration>Durasi</BiosculpterPodCycleDuration>
+  <!-- EN: Duration (transhumanists) -->
+  <BiosculpterPodCycleDurationTranshumanists>Durasi (transhumanis)</BiosculpterPodCycleDurationTranshumanists>
+  <!-- EN: Ready for cycle selection -->
+  <BiosculpterPodCycleSelection>Siap untuk pemilihan siklus</BiosculpterPodCycleSelection>
+  <!-- EN: On standby for {CYCLE} cycle with {PAWN_labelShort} -->
+  <BiosculpterPodCycleStandby>Siaga untuk siklus {CYCLE} dengan {PAWN_labelShort}</BiosculpterPodCycleStandby>
+  <!-- EN: Nutrition loaded, no power -->
+  <BiosculpterPodCycleSelectionNoPower>Nutrisi dimuat, tanpa daya</BiosculpterPodCycleSelectionNoPower>
+  <!-- EN: Ends in -->
+  <BiosculpterCycleTimeRemaining>Berakhir dalam</BiosculpterCycleTimeRemaining>
+  <!-- EN: accelerated for transhumanists -->
+  <BiosculpterCycleAccelerated>dipercepat untuk transhumanis</BiosculpterCycleAccelerated>
+  <!-- EN: Paused: No power (interrupt in {TIME}) -->
+  <BiosculpterCycleNoPowerInterrupt>Jeda: Tanpa daya (terganggu dalam {TIME})</BiosculpterCycleNoPowerInterrupt>
+  <!-- EN: Biotuned to -->
+  <BiosculpterBiotunedTo>Terbiotune ke</BiosculpterBiotunedTo>
+  <!-- EN: Interrupt cycle -->
+  <BiosculpterInteruptCycle>Ganggu siklus</BiosculpterInteruptCycle>
+  <!-- EN: Interrupt the current cycle. The occupant will be ejected without benefiting from the effects of the cycle, and will suffer from short-term biosculpter sickness. -->
+  <BiosculpterInteruptCycleDesc>Ganggu siklus saat ini. Penghuni akan dikeluarkan tanpa manfaat efek siklus, dan akan menderita penyakit bioskulptor jangka pendek.</BiosculpterInteruptCycleDesc>
+  <!-- EN: {PAWN_labelShort} will enter biosculpter and begin a {CYCLE} cycle. -->
+  <BiosculpterEnteringMessage>{PAWN_labelShort} akan memasuki bioskulptor dan memulai siklus {CYCLE}.</BiosculpterEnteringMessage>
+  <!-- EN: {PAWN_labelShort} will collect {INGREDIENTS}, and begin a {CYCLE} cycle. -->
+  <BiosculpterLoadingStartedMessage>{PAWN_labelShort} akan mengumpulkan {INGREDIENTS}, dan memulai siklus {CYCLE}.</BiosculpterLoadingStartedMessage>
+  <!-- EN: {PAWN_labelShort} will collect {INGREDIENTS}, place {DOWNED_labelShort} inside the biosculpter, and begin a {CYCLE} cycle. -->
+  <BiosculpterCarryStartedMessage>{PAWN_labelShort} akan mengumpulkan {INGREDIENTS}, menempatkan {DOWNED_labelShort} di dalam bioskulptor, dan memulai siklus {CYCLE}.</BiosculpterCarryStartedMessage>
+  <!-- EN: {0} nutrition -->
+  <NumNutrition>{0} nutrisi</NumNutrition>
+  <!-- EN: {PAWN_labelShort} was ejected from a biosculpter pod due to lack of power. -->
+  <BiosculpterNoPowerEjectedMessage>{PAWN_labelShort} dikeluarkan dari pod bioskulptor karena kekurangan daya.</BiosculpterNoPowerEjectedMessage>
+  <!-- EN: {PAWN_labelShort} completed healing cycle. -->
+  <BiosculpterHealCompletedMessage>{PAWN_labelShort} telah menyelesaikan siklus penyembuhan.</BiosculpterHealCompletedMessage>
+  <!-- EN: {PAWN_labelShort} completed healing cycle, and {PAWN_possessive} {HEDIFF_label} was cured. -->
+  <BiosculpterHealCompletedWithCureMessage>{PAWN_labelShort} telah menyelesaikan siklus penyembuhan, dan {HEDIFF_label} milik {PAWN_possessive} sembuh.</BiosculpterHealCompletedWithCureMessage>
+  <!-- EN: {PAWN_labelShort} completed {PAWN_possessive} age reversal cycle. -->
+  <BiosculpterAgeReversalCompletedMessage>{PAWN_labelShort} telah menyelesaikan siklus pembalikan usia {PAWN_possessive}.</BiosculpterAgeReversalCompletedMessage>
+  <!-- EN: {PAWN_pronoun} expects the next age reversal in {DEADLINE} days. -->
+  <AgeReversalExpectationDeadline>{PAWN_pronoun} mengharapkan pembalikan usia berikutnya dalam {DEADLINE} hari.</AgeReversalExpectationDeadline>
+  <!-- EN: {PAWN_labelShort}'s pleasure cycle is complete. -->
+  <BiosculpterPleasureCompletedMessage>Siklus kesenangan {PAWN_labelShort} selesai.</BiosculpterPleasureCompletedMessage>
+  <!-- EN: Cleanliness speed factor -->
+  <BiosculpterCleanlinessSpeedFactor>Faktor kecepatan kebersihan</BiosculpterCleanlinessSpeedFactor>
+  <!-- EN: Biotuned speed factor -->
+  <BiosculpterBiotunedSpeedFactor>Faktor kecepatan biotune</BiosculpterBiotunedSpeedFactor>
+  <!-- EN: These conditions will be healed -->
+  <HealingCycleWillHeal>Kondisi-kondisi berikut akan sembuh</HealingCycleWillHeal>
+  <!-- EN: One of these conditions will be healed -->
+  <HealingCycleOneWillHeal>Salah satu kondisi berikut akan sembuh</HealingCycleOneWillHeal>
+  <!-- EN: Missing required research -->
+  <MissingRequiredResearch>Penelitian yang dibutuhkan belum ada</MissingRequiredResearch>
+  <!-- EN: Requires -->
+  <BiosculpterRequiresIngredients>Memerlukan</BiosculpterRequiresIngredients>
+  <!-- EN: On completion of the {CYCLE} cycle, the following will occur -->
+  <OnCompletionOfCycle>Setelah siklus {CYCLE} selesai, hal berikut akan terjadi</OnCompletionOfCycle>
+  <!-- EN: {PAWN_nameDef} does not have any conditions that can be healed by a {CYCLE} cycle.\n\nDo you want to continue? -->
+  <BiosculpterNoCoditionsToHeal>{PAWN_nameDef} tidak memiliki kondisi apa pun yang dapat disembuhkan siklus {CYCLE}.\n\nApakah kamu ingin melanjutkan?</BiosculpterNoCoditionsToHeal>
+  <!-- EN: basic -->
+  <Basic>dasar</Basic>
+  <!-- EN: Change the style this will be built in. This is purely visual and has no gameplay impact. -->
+  <ChangeStyleDesc>Ubah gaya pembuatan ini. Ini murni visual dan tidak berdampak pada gameplay.</ChangeStyleDesc>
+  <!-- EN: No available styles. -->
+  <ChangeStyleDisabledNoCategories>Tidak ada gaya tersedia.</ChangeStyleDisabledNoCategories>
+  <!-- EN: Spacedrone self-destructs in {0} -->
+  <SpacedroneSelfDestructsIn>Spacedrone menghancurkan diri dalam {0}</SpacedroneSelfDestructsIn>
+</LanguageData>

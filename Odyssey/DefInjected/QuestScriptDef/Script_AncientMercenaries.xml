@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <OpportunitySite_AncientMercenaries.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[discoveryMethod] lokasi perusahaan tentara bayaran yang terkenal. Para prajurit kuno ini berasal dari era yang telah lama terlupakan dalam sejarah planet ini. Mereka baru saja terbangun dari cryptosleep dan menyebabkan masalah di area tersebut. \n\nPerusahaan ini dipimpin oleh [LEADER_nameDef], yang memiliki senjata [WEAPON_quality] yang unik. Grup berisi:\n\n[mercenaryList]\n\nJika kamu dapat menangkap atau membunuh pemimpin, kamu dapat mengambil senjata unik.\n\n[location]</li>
+    <li>location(atLandmark==true)-&gt;Para prajurit bersembunyi di sebuah bangunan kuno di [landmarkName].</li>
+    <li>location(atLandmark==false)-&gt;Para prajurit bersembunyi di sebuah bangunan kuno.</li>
+  </OpportunitySite_AncientMercenaries.questDescriptionRules.rulesStrings>
+    <!-- EN:
+    <li>questName->The [ancient] [mercenaries]</li>
+    <li>questName->[ancient] [mercenaries]</li>
+    <li>ancient->Ancient</li>
+    <li>ancient->Awoken</li>
+    <li>ancient->Cryptosleep</li>
+    <li>mercenaries->Mercenaries</li>
+    <li>mercenaries->Soldiers</li>
+    <li>mercenaries->Warriors</li>
+    <li>mercenaries->Fighters</li>
+  -->
+  <OpportunitySite_AncientMercenaries.questNameRules.rulesStrings>
+    <li>questName-&gt;[mercenaries] [ancient]</li>
+    <li>questName-&gt;[mercenaries] [ancient]</li>
+    <li>ancient-&gt;kuno</li>
+    <li>ancient-&gt;terbangun</li>
+    <li>ancient-&gt;tidur kripto</li>
+    <li>mercenaries-&gt;Tentara bayaran</li>
+    <li>mercenaries-&gt;Tentara</li>
+    <li>mercenaries-&gt;Prajurit</li>
+    <li>mercenaries-&gt;Pejuang</li>
+  </OpportunitySite_AncientMercenaries.questNameRules.rulesStrings>
+    <!-- EN:
+    <li>subject->ancient mercenaries</li>
+    <li>subject->ancient soldiers</li>
+    <li>subject->ancients</li>
+    <li>questMapFeature->military garrison</li>
+    <li>questMapFeature->drawing of an ancient soldier</li>
+    <li>questMapFeature->sketch of a man from another time</li>
+    <li>questMapText->they're awake</li>
+    <li>questMapText->dangerous ancients</li>
+    <li>questMapText->ancient weapons</li>
+  -->
+  <OpportunitySite_AncientMercenaries.questSubjectRules.rulesStrings>
+    <li>subject-&gt;tentara bayaran kuno</li>
+    <li>subject-&gt;tentara kuno</li>
+    <li>subject-&gt;kuno</li>
+    <li>questMapFeature-&gt;garnisun militer</li>
+    <li>questMapFeature-&gt;gambar seorang prajurit kuno</li>
+    <li>questMapFeature-&gt;sketsa seorang pria dari waktu lain</li>
+    <li>questMapText-&gt;mereka sudah bangun</li>
+    <li>questMapText-&gt;zaman dahulu yang berbahaya</li>
+    <li>questMapText-&gt;senjata kuno</li>
+  </OpportunitySite_AncientMercenaries.questSubjectRules.rulesStrings>
+</LanguageData>

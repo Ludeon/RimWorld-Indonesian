@@ -1,0 +1,145 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: warped obelisk -->
+  <WarpedObelisk_Abductor.label>obelisk bengkok</WarpedObelisk_Abductor.label>
+  <!-- EN: A large metallic pillar that emanates a putrid psychic energy. The pillar hums ominously and appears to be increasing in activity. It's not clear what will happen when it reaches its full capacity.\n\nYou can send colonists to suppress the obelisk to prevent it from activating. You can also mark the obelisk for study to try to learn its purpose and perhaps make use of it.\n\nYou can attack the obelisk to destroy it, but doing so may unleash unnatural and dangerous phenomena. -->
+  <WarpedObelisk_Abductor.description>Pilar metalik besar yang memancarkan energi psikis busuk. Pilar berdengung mengancam dan tampak meningkat aktivitasnya. Tidak jelas apa yang akan terjadi ketika mencapai kapasitas penuhnya.\n\nKamu dapat mengirim pemukim untuk menekan obelisk untuk mencegahnya aktif. Kamu juga dapat menandai obelisk untuk dipelajari untuk mencoba memahami tujuannya dan mungkin memanfaatkannya.\n\nKamu dapat menyerang obelisk untuk menghancurkannya, tetapi melakukannya dapat melepaskan fenomena gaib dan berbahaya.</WarpedObelisk_Abductor.description>
+  <!-- EN: Obelisk study progress -->
+  <WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.0.label>Kemajuan studi obelisk</WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.0.label>
+  <!-- EN: Investigation of the obelisk has revealed some information. It is an archotechnological device that seems to interact with organic creatures at a distance. It is probably a piece of a much larger archotech structure that was destroyed or broken apart long ago. The machinery at its core is inhumanly complex and frighteningly powerful. Its purpose and method of action remain totally mysterious.\n\nIf not suppressed, its activity level will increase over time. You can't tell what will happen when the device fully activates. -->
+  <WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.0.text>Investigasi obelisk telah mengungkapkan beberapa informasi. Ia adalah perangkat arkoteknologis yang tampaknya berinteraksi dengan makhluk organik dari jarak jauh. Mungkin ia adalah potongan struktur arkotek yang jauh lebih besar yang dihancurkan atau terpecah lama dahulu. Mesin di intinya sangat kompleks tak manusiawi dan sangat kuat menakutkan. Tujuan dan metode kerjanya tetap sepenuhnya misterius.\n\nJika tidak ditekan, level aktivitasnya akan meningkat seiring waktu. Kamu tidak bisa tahu apa yang akan terjadi ketika perangkat sepenuhnya aktif.</WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.0.text>
+  <!-- EN: Obelisk study complete -->
+  <WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.1.label>Studi obelisk selesai</WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.1.label>
+  <!-- EN: You've completed your investigation of the obelisk. It creates a bridge to a point in a spacetime void separated from ours along usually inaccessible spatial dimensions.\n\nThe void plane is filled with a gray labyrinthine structure of astronomical scale. Someone trapped there could return by finding the obelisk's mirror version inside the gray rooms and hallways.\n\nThe gray structures seem to have been created by an archotech superintelligence, but there's no way to know their purpose, age, or spatial limits.\n\nThe obelisk is damaged and unstable, so its energy level rises unless suppressed. If it were to fully activate, it could begin to abduct individuals at random.\n\nYou can now intentionally provoke a response from the warped obelisk. -->
+  <WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.1.text>Kamu telah menyelesaikan investigasimu tentang obelisk. Ia menciptakan jembatan ke titik dalam kehampaan ruang-waktu terpisah dari milik kita di sepanjang dimensi spasial yang biasanya tidak dapat diakses.\n\nBidang kehampaan dipenuhi struktur labirin kelabu berskala astronomi. Seseorang yang terjebak di sana dapat kembali dengan menemukan versi cermin obelisk di dalam ruangan dan lorong kelabu.\n\nStruktur kelabu tampaknya diciptakan oleh kecerdasan super arkotek, tetapi tidak ada cara mengetahui tujuan, usia, atau batas spasialnya.\n\nObelisk rusak dan tidak stabil, sehingga level energinya naik kecuali ditekan. Jika sepenuhnya aktif, ia dapat mulai menculik individu secara acak.\n\nKamu sekarang dapat sengaja memancing respons dari obelisk bengkok.</WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.1.text>
+  <!-- EN: Transport a willing person to a distant spatial dimension. It may be difficult for them to return. -->
+  <WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.activateDescString>Teleportasikan orang bersedia ke dimensi spasial jauh. Mungkin sulit bagi mereka untuk kembali.</WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.activateDescString>
+  <!-- EN: Teleport... -->
+  <WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.activateLabelString>Teleportasi...</WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.activateLabelString>
+  <!-- EN: triggering obelisk teleportation: {1}s -->
+  <WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.activatingString>memicu teleportasi obelisk: {1}d</WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.activatingString>
+  <!-- EN: triggering obelisk teleportation -->
+  <WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.activatingStringPending>memicu teleportasi obelisk</WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.activatingStringPending>
+  <!-- EN: Choose who should do this -->
+  <WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.guiLabelString>Pilih siapa yang harus melakukan ini</WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.guiLabelString>
+  <!-- EN: Trigger teleportation -->
+  <WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.jobString>Picu teleportasi</WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.jobString>
+  <!-- EN: {PAWN_nameDef} has successfully triggered obelisk teleportation. -->
+  <WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.messageCompletedString>{PAWN_nameDef} telah berhasil memicu teleportasi obelisk.</WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.messageCompletedString>
+  <!-- EN: The warped obelisk is ready to use again. -->
+  <WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.messageCooldownEnded>Obelisk bengkok siap digunakan lagi.</WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.messageCooldownEnded>
+  <!-- EN: Teleportation cooldown -->
+  <WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.onCooldownString>Cooldown teleportasi</WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.onCooldownString>
+  <!-- EN: corrupted obelisk -->
+  <WarpedObelisk_Duplicator.label>obelisk terkontaminasi</WarpedObelisk_Duplicator.label>
+  <!-- EN: A large metallic pillar that emanates a putrid psychic energy. The pillar hums ominously and appears to be increasing in activity. It's not clear what will happen when it reaches its full capacity.\n\nYou can send colonists to suppress the obelisk to prevent it from activating. You can also mark the obelisk for study to try to learn its purpose and perhaps make use of it.\n\nYou can attack the obelisk to destroy it, but doing so may unleash unnatural and dangerous phenomena. -->
+  <WarpedObelisk_Duplicator.description>Pilar metalik besar yang memancarkan energi psikis busuk. Pilar berdengung mengancam dan tampak meningkat aktivitasnya. Tidak jelas apa yang akan terjadi ketika mencapai kapasitas penuhnya.\n\nKamu dapat mengirim pemukim untuk menekan obelisk untuk mencegahnya aktif. Kamu juga dapat menandai obelisk untuk dipelajari untuk mencoba memahami tujuannya dan mungkin memanfaatkannya.\n\nKamu dapat menyerang obelisk untuk menghancurkannya, tetapi melakukannya dapat melepaskan fenomena gaib dan berbahaya.</WarpedObelisk_Duplicator.description>
+  <!-- EN: Obelisk study progress -->
+  <WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.0.label>Kemajuan studi obelisk</WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.0.label>
+  <!-- EN: Investigation of the obelisk has revealed some information. It is an archotechnological device that seems to interact with organic creatures at a distance. It is probably a piece of a much larger archotech structure that was destroyed or broken apart long ago. The machinery at its core is inhumanly complex and frighteningly powerful. Its purpose and method of action remain totally mysterious.\n\nIf not suppressed, its activity level will increase over time. You can't tell what will happen when the device fully activates. -->
+  <WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.0.text>Investigasi obelisk telah mengungkapkan beberapa informasi. Ia adalah perangkat arkoteknologis yang tampaknya berinteraksi dengan makhluk organik dari jarak jauh. Mungkin ia adalah potongan struktur arkotek yang jauh lebih besar yang dihancurkan atau terpecah lama dahulu. Mesin di intinya sangat kompleks tak manusiawi dan sangat kuat menakutkan. Tujuan dan metode kerjanya tetap sepenuhnya misterius.\n\nJika tidak ditekan, level aktivitasnya akan meningkat seiring waktu. Kamu tidak bisa tahu apa yang akan terjadi ketika perangkat sepenuhnya aktif.</WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.0.text>
+  <!-- EN: Obelisk study progress -->
+  <WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.1.label>Kemajuan studi obelisk</WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.1.label>
+  <!-- EN: You've learned more about the obelisk. The device has the power to duplicate intelligent creatures. In theory, it can produce duplicates without limit.\n\nThe obelisk appears damaged and unstable, so its energy level rises unless suppressed. If it were to fully activate, it would go into a duplication loop, chaotically pumping out a large number of flawed human duplicates.\n\n{PAWN_nameDef} thinks that it may be possible to safely shut down the obelisk but this will need significantly more study.\n\nYou can now intentionally provoke a response from the corrupted obelisk. -->
+  <WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.1.text>Kamu telah belajar lebih banyak tentang obelisk. Perangkat memiliki kekuatan menduplikasi makhluk cerdas. Secara teori, ia dapat menghasilkan duplikat tanpa batas.\n\nObelisk tampak rusak dan tidak stabil, sehingga level energinya naik kecuali ditekan. Jika sepenuhnya aktif, ia akan masuk loop duplikasi, secara kacau memompa keluar sejumlah besar duplikat manusia cacat.\n\n{PAWN_nameDef} berpikir mungkin dapat mematikan obelisk dengan aman tetapi ini akan memerlukan studi jauh lebih banyak.\n\nKamu sekarang dapat sengaja memancing respons dari obelisk terkontaminasi.</WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.1.text>
+  <!-- EN: Obelisk study complete -->
+  <WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.label>Studi obelisk selesai</WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.label>
+  <!-- EN: {PAWN_nameDef} has completed {PAWN_possessive} investigation of the corrupted obelisk. {PAWN_pronoun} has discovered a method for safely deactivating the obelisk using shards of archotechnology.\n\nYou can no longer study the obelisk after deactivating it. -->
+  <WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.text>{PAWN_nameDef} telah menyelesaikan investigasi {PAWN_possessive} tentang obelisk terkontaminasi. {PAWN_pronoun} telah menemukan metode menonaktifkan obelisk dengan aman menggunakan pecahan arkoteknologi.\n\nKamu tidak lagi dapat mempelajari obelisk setelah menonaktifkannya.</WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.text>
+  <!-- EN: Provoke the obelisk into duplicating a willing person. -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activateDescString>Pancing obelisk menduplikasi orang bersedia.</WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activateDescString>
+  <!-- EN: Duplicate... -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activateLabelString>Duplikasi...</WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activateLabelString>
+  <!-- EN: triggering obelisk duplication: {1}s -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activatingString>memicu duplikasi obelisk: {1}d</WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activatingString>
+  <!-- EN: triggering obelisk duplication -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activatingStringPending>memicu duplikasi obelisk</WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activatingStringPending>
+  <!-- EN: Choose who should do this -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.guiLabelString>Pilih siapa yang harus melakukan ini</WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.guiLabelString>
+  <!-- EN: Trigger duplication -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.jobString>Picu duplikasi</WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.jobString>
+  <!-- EN: The corrupted obelisk is ready to use again. -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.messageCooldownEnded>Obelisk terkontaminasi siap digunakan lagi.</WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.messageCooldownEnded>
+  <!-- EN: Duplication cooldown -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.onCooldownString>Cooldown duplikasi</WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.onCooldownString>
+  <!-- EN: Permanently and safely disable the corrupted obelisk. This will prevent it from activating, and from being studied further.\n\nRequires 2 shards. -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activateDescString>Nonaktifkan obelisk terkontaminasi secara permanen dan aman. Hal ini akan mencegahnya aktif, dan dari dipelajari lebih lanjut.\n\nMemerlukan 2 pecahan.</WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activateDescString>
+  <!-- EN: Deactivate... -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activateLabelString>Nonaktifkan...</WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activateLabelString>
+  <!-- EN: deactivating obelisk: {1}s -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activatingString>menonaktifkan obelisk: {1}d</WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activatingString>
+  <!-- EN: deactivating obelisk -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activatingStringPending>menonaktifkan obelisk</WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activatingStringPending>
+  <!-- EN: Choose who should do this -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.guiLabelString>Pilih siapa yang harus melakukan ini</WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.guiLabelString>
+  <!-- EN: Deactivate obelisk -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.jobString>Nonaktifkan obelisk</WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.jobString>
+  <!-- EN: {PAWN_nameDef} has successfully deactivated the obelisk. -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.messageCompletedString>{PAWN_nameDef} telah berhasil menonaktifkan obelisk.</WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.messageCompletedString>
+  <!-- EN: warped obelisk -->
+  <WarpedObelisk_Labyrinth.label>obelisk bengkok</WarpedObelisk_Labyrinth.label>
+  <!-- EN: A large metallic pillar that emanates a psychic energy. It can be activated to return home. -->
+  <WarpedObelisk_Labyrinth.description>Pilar metalik besar yang memancarkan energi psikis. Dapat diaktifkan untuk kembali pulang.</WarpedObelisk_Labyrinth.description>
+  <!-- EN: Activate the obelisk. -->
+  <WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.activateDescString>Aktifkan obelisk.</WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.activateDescString>
+  <!-- EN: Activate... -->
+  <WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.activateLabelString>Aktifkan...</WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.activateLabelString>
+  <!-- EN: activating obelisk: {1}s -->
+  <WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.activatingString>mengaktifkan obelisk: {1}d</WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.activatingString>
+  <!-- EN: activating obelisk -->
+  <WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.activatingStringPending>mengaktifkan obelisk</WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.activatingStringPending>
+  <!-- EN: Choose who should do this -->
+  <WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.guiLabelString>Pilih siapa yang harus melakukan ini</WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.guiLabelString>
+  <!-- EN: Activate obelisk -->
+  <WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.jobString>Aktifkan obelisk</WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.jobString>
+  <!-- EN: The obelisk has begun to activate. -->
+  <WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.messageActivating>Obelisk telah mulai aktif.</WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.messageActivating>
+  <!-- EN: twisted obelisk -->
+  <WarpedObelisk_Mutator.label>obelisk bengkok</WarpedObelisk_Mutator.label>
+  <!-- EN: A large metallic pillar that emanates a putrid psychic energy. The pillar hums ominously and appears to be increasing in activity. It's not clear what will happen when it reaches its full capacity.\n\nYou can send colonists to suppress the obelisk to prevent it from activating. You can also mark the obelisk for study to try to learn its purpose and perhaps make use of it.\n\nYou can attack the obelisk to destroy it, but doing so may unleash unnatural and dangerous phenomena. -->
+  <WarpedObelisk_Mutator.description>Pilar metalik besar yang memancarkan energi psikis busuk. Pilar berdengung mengancam dan tampak meningkat aktivitasnya. Tidak jelas apa yang akan terjadi ketika mencapai kapasitas penuhnya.\n\nKamu dapat mengirim pemukim untuk menekan obelisk untuk mencegahnya aktif. Kamu juga dapat menandai obelisk untuk dipelajari untuk mencoba memahami tujuannya dan mungkin memanfaatkannya.\n\nKamu dapat menyerang obelisk untuk menghancurkannya, tetapi melakukannya dapat melepaskan fenomena gaib dan berbahaya.</WarpedObelisk_Mutator.description>
+  <!-- EN: Obelisk study progress -->
+  <WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.0.label>Kemajuan studi obelisk</WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.0.label>
+  <!-- EN: Investigation of the obelisk has revealed some information. It is an archotechnological device that seems to interact with organic creatures at a distance. It is probably a piece of a much larger archotech structure that was destroyed or broken apart long ago. The machinery at its core is inhumanly complex and frighteningly powerful. Its purpose and method of action remain totally mysterious.\n\nIf not suppressed, its activity level will increase over time. You can't tell what will happen when the device fully activates. -->
+  <WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.0.text>Investigasi obelisk telah mengungkapkan beberapa informasi. Ia adalah perangkat arkoteknologis yang tampaknya berinteraksi dengan makhluk organik dari jarak jauh. Mungkin ia adalah potongan struktur arkotek yang jauh lebih besar yang dihancurkan atau terpecah lama dahulu. Mesin di intinya sangat kompleks tak manusiawi dan sangat kuat menakutkan. Tujuan dan metode kerjanya tetap sepenuhnya misterius.\n\nJika tidak ditekan, level aktivitasnya akan meningkat seiring waktu. Kamu tidak bisa tahu apa yang akan terjadi ketika perangkat sepenuhnya aktif.</WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.0.text>
+  <!-- EN: Obelisk study progress -->
+  <WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.1.label>Kemajuan studi obelisk</WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.1.label>
+  <!-- EN: You've learned more about the obelisk. It is an archotech machine that transforms flesh creatures into different forms. The device is damaged, so the new forms would be chaotic and unstable - a person or animal so transformed would become something totally unrecognizable.\n\nThe obelisk's energy level rises unless suppressed. If it fully activates, it could transform an endless number of creatures, creating a nightmarish horde of flesh mutants.\n\n{PAWN_nameDef} thinks that it may be possible to safely shut down the obelisk but this will need significantly more study.\n\nYou can now intentionally provoke a response from the twisted obelisk. -->
+  <WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.1.text>Kamu telah belajar lebih banyak tentang obelisk. Ia adalah mesin arkotek yang mentransformasi makhluk daging menjadi bentuk berbeda. Perangkat rusak, sehingga bentuk barunya akan kacau dan tidak stabil - orang atau hewan yang ditransformasi begitu akan menjadi sesuatu yang sama sekali tidak dikenali.\n\nLevel energi obelisk naik kecuali ditekan. Jika sepenuhnya aktif, ia dapat mentransformasi makhluk tak berujung, menciptakan gerombolan mutan daging mimpi buruk.\n\n{PAWN_nameDef} berpikir mungkin dapat mematikan obelisk dengan aman tetapi ini akan memerlukan studi jauh lebih banyak.\n\nKamu sekarang dapat sengaja memancing respons dari obelisk bengkok.</WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.1.text>
+  <!-- EN: Obelisk study complete -->
+  <WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.label>Studi obelisk selesai</WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.label>
+  <!-- EN: {PAWN_nameDef} has completed {PAWN_possessive} investigation of the twisted obelisk. {PAWN_pronoun} has discovered a method for safely deactivating the obelisk using shards of archotechnology.\n\nYou can no longer study the obelisk after deactivating it. -->
+  <WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.text>{PAWN_nameDef} telah menyelesaikan investigasi {PAWN_possessive} tentang obelisk bengkok. {PAWN_pronoun} telah menemukan metode menonaktifkan obelisk dengan aman menggunakan pecahan arkoteknologi.\n\nKamu tidak lagi dapat mempelajari obelisk setelah menonaktifkannya.</WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.text>
+  <!-- EN: Induce rapid cellular growth in a person causing them to grow a tentacle or fleshmass organ. -->
+  <WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activateDescString>Induksi pertumbuhan sel cepat pada seseorang menyebabkan mereka menumbuhkan tentakel atau organ fleshmass.</WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activateDescString>
+  <!-- EN: Mutate... -->
+  <WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activateLabelString>Mutasi...</WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activateLabelString>
+  <!-- EN: triggering obelisk mutation: {1}s -->
+  <WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activatingString>memicu mutasi obelisk: {1}d</WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activatingString>
+  <!-- EN: triggering obelisk mutation -->
+  <WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activatingStringPending>memicu mutasi obelisk</WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activatingStringPending>
+  <!-- EN: Choose who should do this -->
+  <WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.guiLabelString>Pilih siapa yang harus melakukan ini</WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.guiLabelString>
+  <!-- EN: Trigger mutation -->
+  <WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.jobString>Picu mutasi</WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.jobString>
+  <!-- EN: {PAWN_nameDef} has successfully triggered obelisk mutation. -->
+  <WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.messageCompletedString>{PAWN_nameDef} telah berhasil memicu mutasi obelisk.</WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.messageCompletedString>
+  <!-- EN: The twisted obelisk is ready to use again. -->
+  <WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.messageCooldownEnded>Obelisk bengkok siap digunakan lagi.</WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.messageCooldownEnded>
+  <!-- EN: Mutation cooldown -->
+  <WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.onCooldownString>Cooldown mutasi</WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.onCooldownString>
+  <!-- EN: Permanently and safely disable the twisted obelisk. This will prevent it from activating and being studied further.\n\nRequires 2 shards. -->
+  <WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activateDescString>Nonaktifkan obelisk bengkok secara permanen dan aman. Hal ini akan mencegahnya aktif dan dipelajari lebih lanjut.\n\nMemerlukan 2 pecahan.</WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activateDescString>
+  <!-- EN: Deactivate... -->
+  <WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activateLabelString>Nonaktifkan...</WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activateLabelString>
+  <!-- EN: deactivating obelisk: {1}s -->
+  <WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activatingString>menonaktifkan obelisk: {1}d</WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activatingString>
+  <!-- EN: deactivating obelisk -->
+  <WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activatingStringPending>menonaktifkan obelisk</WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activatingStringPending>
+  <!-- EN: Choose who should do this -->
+  <WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.guiLabelString>Pilih siapa yang harus melakukan ini</WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.guiLabelString>
+  <!-- EN: Deactivate obelisk -->
+  <WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.jobString>Nonaktifkan obelisk</WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.jobString>
+  <!-- EN: {PAWN_nameDef} has successfully deactivated the obelisk. -->
+  <WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.messageCompletedString>{PAWN_nameDef} telah berhasil menonaktifkan obelisk.</WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.messageCompletedString>
+</LanguageData>

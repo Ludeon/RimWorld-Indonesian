@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>r_ritualName(p=2)-&gt;[memeAdjective] [sacrifice]</li>
+    <li>r_ritualName-&gt;[sacrifice] of [chosenTheme]</li>
+    <li>r_ritualName-&gt;[chosenAdjective] [sacrifice]</li>
+    <li>r_ritualName-&gt;[keyDeity]'s [sacrifice]</li>
+    <li>r_ritualName-&gt;[sacrifice] of [keyDeity]</li>
+    <li>r_ritualName-&gt;[sacrifice] of [memeConcept]</li>
+    <li>r_ritualName-&gt;[sacrifice] of [chosenIdeoName]</li>
+    <li>sacrifice-&gt;sacrifice</li>
+    <li>sacrifice-&gt;offering</li>
+    <li>sacrifice-&gt;immolation</li>
+    <li>sacrifice-&gt;oblation</li>
+    <li>sacrifice-&gt;slaughtering</li>
+  -->
+  <NamerRitualSacrifice.rulePack.rulesStrings>
+    <li>r_ritualName(p=2)-&gt;[memeAdjective] [sacrifice]</li>
+    <li>r_ritualName-&gt;[sacrifice] dari [chosenTheme]</li>
+    <li>r_ritualName-&gt;[chosenAdjective] [sacrifice]</li>
+    <li>r_ritualName-&gt;[sacrifice] milik [keyDeity]</li>
+    <li>r_ritualName-&gt;[sacrifice] dari [keyDeity]</li>
+    <li>r_ritualName-&gt;[sacrifice] dari [memeConcept]</li>
+    <li>r_ritualName-&gt;[sacrifice] dari [chosenIdeoName]</li>
+    <li>sacrifice-&gt;pengorbanan</li>
+    <li>sacrifice-&gt;persembahan</li>
+    <li>sacrifice-&gt;pembakaran korban</li>
+    <li>sacrifice-&gt;oblasi</li>
+    <li>sacrifice-&gt;penyembelihan</li>
+  </NamerRitualSacrifice.rulePack.rulesStrings>
+</LanguageData>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: chassis -->
+  <DroneChassis.label>casis</DroneChassis.label>
+  <!-- EN: core -->
+  <DroneCore.label>inti</DroneCore.label>
+  <!-- EN: visual sensor -->
+  <DroneEye.label>sensor visual</DroneEye.label>
+  <!-- EN: shell -->
+  <DroneShell.label>kerang</DroneShell.label>
+  <!-- EN: shell section -->
+  <DroneShellSection.label>bagian cangkang</DroneShellSection.label>
+  <!-- EN: spiked shell section -->
+  <DroneShellSectionWithSpike.label>bagian cangkang berduri</DroneShellSectionWithSpike.label>
+  <!-- EN: tread -->
+  <DroneTreads.label>tapak</DroneTreads.label>
+</LanguageData>

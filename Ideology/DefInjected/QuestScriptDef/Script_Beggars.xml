@@ -1,0 +1,151 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>letterLabelBeggarsBetrayed-&gt;[groupLabelSingleOrPlural] harmed</li>
+    <li>letterTextBeggarsBetrayed-&gt;The [groupLabelSingleOrPlural] who [wasWere] seeking your charity [hasHave] been harmed. Colonists with charitable beliefs will be unhappy.</li>
+    <li>hasHave(beggarCount==1)-&gt;has</li>
+    <li>hasHave(beggarCount&gt;=2)-&gt;have</li>
+    <li>wasWere(beggarCount==1)-&gt;was</li>
+    <li>wasWere(beggarCount&gt;=2)-&gt;were</li>
+    <li>groupLabelSingleOrPlural(beggarCount==1)-&gt;traveler</li>
+    <li>groupLabelSingleOrPlural(beggarCount&gt;=2)-&gt;travelers</li>
+  -->
+  <Beggars.questContentRules.rulesStrings>
+    <li>letterLabelBeggarsBetrayed-&gt;[groupLabelSingleOrPlural] disakiti</li>
+    <li>letterTextBeggarsBetrayed-&gt;[groupLabelSingleOrPlural] yang mencari amalmu telah disakiti. Kolonis berkeyakinan amal akan tidak senang.</li>
+    <li>hasHave(beggarCount==1)-&gt;telah</li>
+    <li>hasHave(beggarCount&gt;=2)-&gt;telah</li>
+    <li>wasWere(beggarCount==1)-&gt;sedang</li>
+    <li>wasWere(beggarCount&gt;=2)-&gt;sedang</li>
+    <li>groupLabelSingleOrPlural(beggarCount==1)-&gt;pengelana</li>
+    <li>groupLabelSingleOrPlural(beggarCount&gt;=2)-&gt;para pengelana</li>
+  </Beggars.questContentRules.rulesStrings>
+  <!-- EN:
+    <li>groupLabelPlural-&gt;travelers</li>
+    <li>groupLabelPlural(allChildren==true,priority=1)-&gt;children</li>
+    <li>groupLabelSingle-&gt;traveler</li>
+    <li>groupLabelSingle(childCount&gt;=1,priority=1)-&gt;child</li>
+    <li>travelerInfo(beggarCount==1)-&gt;This [groupLabelSingle] is</li>
+    <li>travelerInfo(beggarCount&gt;=2)-&gt;These [groupLabelPlural] are</li>
+    <li>beggingForInfo-&gt;for x[requestedThingCount] [requestedThing_label]</li>
+    <li>traverObjective(beggarCount==1)-&gt;[beggars0_objective]</li>
+    <li>traverObjective(beggarCount&gt;=2)-&gt;them</li>
+    <li>questDescription-&gt;[approachInfo]. [requestInfo]. [claimInfo].\n\n[interactionInfo].\n\n[moveOnInfo].\n\n[travelerInfo] not part of any faction. If you wish, you can choose to kill, arrest, sell, or harvest [traverObjective], without diplomatic consequences.</li>
+    <li>approachInfo(beggarCount==1)-&gt;A poor [groupLabelSingle] named [beggars0_nameDef] is approaching looking for help</li>
+    <li>approachInfo(beggarCount&gt;=2)-&gt;A group of poor [groupLabelPlural] are approaching looking for help</li>
+    <li>approachInfo(beggarCount&gt;=2,childCount==1,priority=1)-&gt;A group of poor [groupLabelPlural] including a child are approaching looking for help</li>
+    <li>approachInfo(beggarCount&gt;=2,childCount&gt;=2,allChildren==false,priority=1)-&gt;A group of poor [groupLabelPlural] including some children are approaching looking for help</li>
+    <li>requestInfo(beggarCount==1)-&gt;[beggars0_nameDef] is begging [beggingForInfo]</li>
+    <li>requestInfo(beggarCount&gt;=2)-&gt;The [groupLabelPlural] are begging [beggingForInfo]</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Silver)-&gt;[beggars0_nameDef] wants the silver to pay off a debt to a gang of pirates who are hunting [beggars0_objective]</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Silver,childCount==1,priority=1)-&gt;[beggars0_nameDef] wants the silver to help buy the freedom of [beggars0_possessive] big sister who was enslaved by pirates</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==MedicineHerbal)-&gt;[beggars0_nameDef] needs the medicine to help a traveler who is injured nearby</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==MedicineHerbal,childCount==1,priority=1)-&gt;[beggars0_nameDef] needs the medicine to help [beggars0_possessive] baby brother who is injured nearby</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==MedicineIndustrial)-&gt;[beggars0_nameDef] wants the medicine to save [beggars0_possessive] loyal pet who was injured on the road</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Penoxycyline)-&gt;[beggars0_nameDef] needs [requestedThing_label] to inoculate a sickly friend against deadly diseases</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Beer)-&gt;[beggars0_nameDef] wants it to drown [beggars0_possessive] sorrows after losing a fellow traveler in a terrible accident</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Beer,childCount==1,priority=1)-&gt;[beggars0_nameDef] wants the [requestedThing_label] to help ease the suffering of a painfully sick uncle</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==Silver)-&gt;They want the silver so they can buy back a friend who was recently kidnapped</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==MedicineHerbal)-&gt;They need the medicine to attempt a life-saving operation on a fellow traveler who was attacked by mechanoids</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==MedicineHerbal,allChildren==true,priority=1)-&gt;They need the medicine to concoct an herbalist's remedy for a friend who is bedridden with intense fever</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==MedicineIndustrial)-&gt;They need the medicine to help their friends at a nearby settlement that was devastated by raiders</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==Penoxycyline)-&gt;They want [requestedThing_label] so they can travel safely while looking for a new place to call home</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==Beer)-&gt;They want [requestedThing_label] to help them drown their sorrows after losing their home in a terrible attack</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==Beer,allChildren==true,priority=1)-&gt;They hope to use the [requestedThing_label] to free their friend from slavers by getting the slavers intoxicated before staging a breakout</li>
+    <li>interactionInfo(beggarCount==1)-&gt;You can give items to [beggars0_nameDef] by selecting a colonist and right-clicking on [beggars0_objective]</li>
+    <li>interactionInfo(beggarCount&gt;=2)-&gt;You can give items to the [groupLabelPlural] by selecting a colonist and right-clicking on [beggars0_nameDef]</li>
+    <li>moveOnInfo(beggarCount==1)-&gt;[beggars0_nameDef] will move on after [visitDurationTicks_duration]</li>
+    <li>moveOnInfo(beggarCount&gt;=2)-&gt;The [groupLabelPlural] will move on after [visitDurationTicks_duration]</li>
+  -->
+  <Beggars.questDescriptionRules.rulesStrings>
+    <li>groupLabelPlural-&gt;para pengelana</li>
+    <li>groupLabelPlural(allChildren==true,priority=1)-&gt;anak-anak</li>
+    <li>groupLabelSingle-&gt;pengelana</li>
+    <li>groupLabelSingle(childCount&gt;=1,priority=1)-&gt;anak</li>
+    <li>travelerInfo(beggarCount==1)-&gt;[groupLabelSingle] ini adalah</li>
+    <li>travelerInfo(beggarCount&gt;=2)-&gt;[groupLabelPlural] ini adalah</li>
+    <li>beggingForInfo-&gt;untuk x[requestedThingCount] [requestedThing_label]</li>
+    <li>traverObjective(beggarCount==1)-&gt;[beggars0_objective]</li>
+    <li>traverObjective(beggarCount&gt;=2)-&gt;mereka</li>
+    <li>questDescription-&gt;[approachInfo]. [requestInfo]. [claimInfo].\n\n[interactionInfo].\n\n[moveOnInfo].\n\n[travelerInfo] bukan bagian fac mana pun. Bila kamu mau, kamu dapat memilih membunuh, menangkap, menjual, atau memanen [traverObjective], tanpa konsekuensi diplomatik.</li>
+    <li>approachInfo(beggarCount==1)-&gt;Seorang [groupLabelSingle] miskin bernama [beggars0_nameDef] mendekat mencari bantuan</li>
+    <li>approachInfo(beggarCount&gt;=2)-&gt;Sekelompok [groupLabelPlural] miskin mendekat mencari bantuan</li>
+    <li>approachInfo(beggarCount&gt;=2,childCount==1,priority=1)-&gt;Sekelompok [groupLabelPlural] miskin termasuk seorang anak mendekat mencari bantuan</li>
+    <li>approachInfo(beggarCount&gt;=2,childCount&gt;=2,allChildren==false,priority=1)-&gt;Sekelompok [groupLabelPlural] miskin termasuk beberapa anak mendekat mencari bantuan</li>
+    <li>requestInfo(beggarCount==1)-&gt;[beggars0_nameDef] memohon [beggingForInfo]</li>
+    <li>requestInfo(beggarCount&gt;=2)-&gt;[groupLabelPlural] memohon [beggingForInfo]</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Silver)-&gt;[beggars0_nameDef] menginginkan perak untuk membayar utang kepada geng perompak yang memburu [beggars0_objective]</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Silver,childCount==1,priority=1)-&gt;[beggars0_nameDef] menginginkan perak untuk membantu membeli kebebasan kakak perempuan [beggars0_possessive] yang diperbudak perompak</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==MedicineHerbal)-&gt;[beggars0_nameDef] membutuhkan obat untuk membantu pengelana yang terluka di dekatnya</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==MedicineHerbal,childCount==1,priority=1)-&gt;[beggars0_nameDef] membutuhkan obat untuk membantu adik bayi [beggars0_possessive] yang terluka di dekatnya</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==MedicineIndustrial)-&gt;[beggars0_nameDef] menginginkan obat untuk menyelamatkan hewan peliharaan setia [beggars0_possessive] yang terluka di jalan</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Penoxycyline)-&gt;[beggars0_nameDef] membutuhkan [requestedThing_label] untuk memvaksinasi teman sakit melawan penyakit mematikan</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Beer)-&gt;[beggars0_nameDef] menginginkannya untuk menenggelamkan kesedihan [beggars0_possessive] setelah kehilangan sesama pengelana dalam kecelakaan mengerikan</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Beer,childCount==1,priority=1)-&gt;[beggars0_nameDef] menginginkan [requestedThing_label] untuk membantu meringankan penderitaan paman yang sangat sakit</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==Silver)-&gt;Mereka menginginkan perak agar dapat membeli kembali teman yang baru saja diculik</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==MedicineHerbal)-&gt;Mereka membutuhkan obat untuk mencoba operasi penyelamat hidup pada sesama pengelana yang diserang mekanoid</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==MedicineHerbal,allChildren==true,priority=1)-&gt;Mereka membutuhkan obat untuk meracik obat herbal bagi teman yang terbaring dengan demam hebat</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==MedicineIndustrial)-&gt;Mereka membutuhkan obat untuk membantu teman-teman mereka di permukiman terdekat yang hancur oleh penyerbu</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==Penoxycyline)-&gt;Mereka menginginkan [requestedThing_label] agar dapat bepergian dengan aman selagi mencari tempat baru untuk disebut rumah</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==Beer)-&gt;Mereka menginginkan [requestedThing_label] untuk membantu menenggelamkan kesedihan mereka setelah kehilangan rumah dalam serangan mengerikan</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==Beer,allChildren==true,priority=1)-&gt;Mereka berharap menggunakan [requestedThing_label] untuk membebaskan teman mereka dari pedagang budak dengan membuat pedagang itu mabuk sebelum melancarkan pelarian</li>
+    <li>interactionInfo(beggarCount==1)-&gt;Kamu dapat memberikan item kepada [beggars0_nameDef] dengan memilih kolonis dan klik kanan pada [beggars0_objective]</li>
+    <li>interactionInfo(beggarCount&gt;=2)-&gt;Kamu dapat memberikan item kepada [groupLabelPlural] dengan memilih kolonis dan klik kanan pada [beggars0_nameDef]</li>
+    <li>moveOnInfo(beggarCount==1)-&gt;[beggars0_nameDef] akan pergi setelah [visitDurationTicks_duration]</li>
+    <li>moveOnInfo(beggarCount&gt;=2)-&gt;[groupLabelPlural] akan pergi setelah [visitDurationTicks_duration]</li>
+  </Beggars.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName(beggarCount==1)-&gt;[beggarSingle] [seekingSingle] [alms]</li>
+    <li>questName(beggarCount==1,childCount==1,priority=1)-&gt;young [beggarSingle] [seekingSingle] [alms]</li>
+    <li>questName(beggarCount&gt;=2)-&gt;[beggarPlural] [seekingPlural] [alms]</li>
+    <li>questName(beggarCount&gt;=2,allChildren==true,priority=1)-&gt;young [beggarPlural] [seekingPlural] [alms]</li>
+    <li>beggarSingle-&gt;beggar</li>
+    <li>beggarSingle-&gt;vagabond</li>
+    <li>beggarSingle-&gt;drifter</li>
+    <li>beggarSingle-&gt;traveler</li>
+    <li>beggarPlural-&gt;[beggarSingle]s</li>
+    <li>seekingSingle-&gt;seeks</li>
+    <li>seekingSingle-&gt;requests</li>
+    <li>seekingSingle-&gt;wishes for</li>
+    <li>seekingSingle-&gt;desires</li>
+    <li>seekingSingle-&gt;needs</li>
+    <li>seekingSingle-&gt;hopes for</li>
+    <li>seekingPlural-&gt;seek</li>
+    <li>seekingPlural-&gt;request</li>
+    <li>seekingPlural-&gt;wish for</li>
+    <li>seekingPlural-&gt;hope for</li>
+    <li>seekingPlural-&gt;desire</li>
+    <li>seekingPlural-&gt;need</li>
+    <li>alms-&gt;alms</li>
+    <li>alms-&gt;aid</li>
+    <li>alms-&gt;charity</li>
+    <li>alms-&gt;resources</li>
+  -->
+  <Beggars.questNameRules.rulesStrings>
+    <li>questName(beggarCount==1)-&gt;[beggarSingle] [seekingSingle] [alms]</li>
+    <li>questName(beggarCount==1,childCount==1,priority=1)-&gt;[beggarSingle] muda [seekingSingle] [alms]</li>
+    <li>questName(beggarCount&gt;=2)-&gt;[beggarPlural] [seekingPlural] [alms]</li>
+    <li>questName(beggarCount&gt;=2,allChildren==true,priority=1)-&gt;[beggarPlural] muda [seekingPlural] [alms]</li>
+    <li>beggarSingle-&gt;pengemis</li>
+    <li>beggarSingle-&gt;gelandangan</li>
+    <li>beggarSingle-&gt;pengembara</li>
+    <li>beggarSingle-&gt;pengelana</li>
+    <li>beggarPlural-&gt;[beggarSingle]s</li>
+    <li>seekingSingle-&gt;mencari</li>
+    <li>seekingSingle-&gt;meminta</li>
+    <li>seekingSingle-&gt;menginginkan</li>
+    <li>seekingSingle-&gt;berharap</li>
+    <li>seekingSingle-&gt;membutuhkan</li>
+    <li>seekingSingle-&gt;mengharap</li>
+    <li>seekingPlural-&gt;mencari</li>
+    <li>seekingPlural-&gt;meminta</li>
+    <li>seekingPlural-&gt;menginginkan</li>
+    <li>seekingPlural-&gt;mengharap</li>
+    <li>seekingPlural-&gt;berharap</li>
+    <li>seekingPlural-&gt;membutuhkan</li>
+    <li>alms-&gt;sedekah</li>
+    <li>alms-&gt;bantuan</li>
+    <li>alms-&gt;amal</li>
+    <li>alms-&gt;sumber daya</li>
+  </Beggars.questNameRules.rulesStrings>
+</LanguageData>

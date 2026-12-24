@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>r_ritualName-&gt;[ritNoun] of [keyDeity]</li>
+    <li>r_ritualName-&gt;[ritNoun] of [chosenTheme]</li>
+    <li>r_ritualName-&gt;[ritNoun] of [memeConcept]</li>
+    <li>r_ritualName-&gt;[memeAdjective] [ritNoun]</li>
+    <li>ritNoun-&gt;mutilation</li>
+    <li>ritNoun-&gt;cutting</li>
+    <li>ritNoun-&gt;slicing</li>
+    <li>ritNoun-&gt;peeling</li>
+    <li>ritNoun-&gt;bladerip</li>
+    <li>ritNoun-&gt;ripping</li>
+    <li>ritNoun-&gt;mangling</li>
+    <li>ritNoun-&gt;fleshcarving</li>
+    <li>ritNoun-&gt;gashing</li>
+    <li>ritNoun-&gt;rend</li>
+  -->
+  <NamerRitualMutilation.rulePack.rulesStrings>
+    <li>r_ritualName-&gt;[ritNoun] dari [keyDeity]</li>
+    <li>r_ritualName-&gt;[ritNoun] dari [chosenTheme]</li>
+    <li>r_ritualName-&gt;[ritNoun] dari [memeConcept]</li>
+    <li>r_ritualName-&gt;[memeAdjective] [ritNoun]</li>
+    <li>ritNoun-&gt;mutilasi</li>
+    <li>ritNoun-&gt;pemotongan</li>
+    <li>ritNoun-&gt;pengirisan</li>
+    <li>ritNoun-&gt;pengelupasan</li>
+    <li>ritNoun-&gt;robekan bilah</li>
+    <li>ritNoun-&gt;perobekan</li>
+    <li>ritNoun-&gt;pemotongan kasar</li>
+    <li>ritNoun-&gt;ukiran daging</li>
+    <li>ritNoun-&gt;sayatan</li>
+    <li>ritNoun-&gt;robekan</li>
+  </NamerRitualMutilation.rulePack.rulesStrings>
+</LanguageData>

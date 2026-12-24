@@ -1,0 +1,139 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: fleshmass neural lump -->
+  <FleshmassNeuralLump.label>benjolan saraf fleshmass</FleshmassNeuralLump.label>
+  <!-- EN: A clump of fleshmass nervous tissue and fibres. You can analyze it to find a way to kill the fleshmass heart itself. -->
+  <FleshmassNeuralLump.description>Gumpalan jaringan saraf dan serat fleshmass. Kamu dapat menganalisisnya untuk menemukan cara membunuh jantung fleshmass itu sendiri.</FleshmassNeuralLump.description>
+  <!-- EN: Analyze the fleshmass neural sample. Once enough neural samples are collected and analyzed, you should be able to figure out a way to kill the heart. -->
+  <FleshmassNeuralLump.comps.CompAnalyzableBiosignature.activateDescString>Analisis sampel saraf fleshmass. Begitu cukup banyak sampel saraf terkumpul dan dianalisis, kamu seharusnya dapat menemukan cara membunuh jantung.</FleshmassNeuralLump.comps.CompAnalyzableBiosignature.activateDescString>
+  <!-- EN: Analyze... -->
+  <FleshmassNeuralLump.comps.CompAnalyzableBiosignature.activateLabelString>Analisis...</FleshmassNeuralLump.comps.CompAnalyzableBiosignature.activateLabelString>
+  <!-- EN: While analyzing the fleshmass neural tissue, {PAWN_nameDef} made a breakthrough!\n\nThis biosignature responds strongly when stimulated by a specific electric pulse. If used on the fleshmass heart itself, an electric signal could cause a tachycardiac overload and kill the heart.\n\nYou can now destroy the {BIOSIGNATURE} fleshmass heart by interacting with it directly. -->
+  <FleshmassNeuralLump.comps.CompAnalyzableBiosignature.completedLetter>Saat menganalisis jaringan saraf fleshmass, {PAWN_nameDef} membuat terobosan!\n\nBiosignature ini merespons kuat ketika dirangsang oleh denyut elektrik spesifik. Jika digunakan pada jantung fleshmass itu sendiri, sinyal elektrik dapat menyebabkan overloaded takikardia dan membunuh jantung.\n\nKamu sekarang dapat menghancurkan jantung fleshmass {BIOSIGNATURE} dengan berinteraksi langsung dengannya.</FleshmassNeuralLump.comps.CompAnalyzableBiosignature.completedLetter>
+  <!-- EN: Analysis complete -->
+  <FleshmassNeuralLump.comps.CompAnalyzableBiosignature.completedLetterLabel>Analisis selesai</FleshmassNeuralLump.comps.CompAnalyzableBiosignature.completedLetterLabel>
+  <!-- EN: Choose who should analyze this -->
+  <FleshmassNeuralLump.comps.CompAnalyzableBiosignature.guiLabelString>Pilih siapa yang harus menganalisis ini</FleshmassNeuralLump.comps.CompAnalyzableBiosignature.guiLabelString>
+  <!-- EN: Can be analyzed by a colonist. -->
+  <FleshmassNeuralLump.comps.CompAnalyzableBiosignature.inspectString>Dapat dianalisis oleh pemukim.</FleshmassNeuralLump.comps.CompAnalyzableBiosignature.inspectString>
+  <!-- EN: Analyze neural lump -->
+  <FleshmassNeuralLump.comps.CompAnalyzableBiosignature.jobString>Analisis benjolan saraf</FleshmassNeuralLump.comps.CompAnalyzableBiosignature.jobString>
+  <!-- EN: Analysis progress -->
+  <FleshmassNeuralLump.comps.CompAnalyzableBiosignature.progressedLetterLabel>Kemajuan analisis</FleshmassNeuralLump.comps.CompAnalyzableBiosignature.progressedLetterLabel>
+  <!-- EN: {PAWN_nameDef} has finished analyzing the fleshmass neural lump. The sample carries the biosignature {BIOSIGNATURE}.\n\n{PAWN_nameDef} is convinced that {PAWN_pronoun} can find a way to kill the fleshmass heart, but {PAWN_pronoun} needs to study more neural samples first. -->
+  <FleshmassNeuralLump.comps.CompAnalyzableBiosignature.progressedLetters.0>{PAWN_nameDef} telah selesai menganalisis benjolan saraf fleshmass. Sampel membawa biosignature {BIOSIGNATURE}.\n\n{PAWN_nameDef} yakin {PAWN_pronoun} dapat menemukan cara membunuh jantung fleshmass, tetapi {PAWN_pronoun} perlu mempelajari lebih banyak sampel saraf terlebih dahulu.</FleshmassNeuralLump.comps.CompAnalyzableBiosignature.progressedLetters.0>
+  <!-- EN: {PAWN_nameDef} has finished analyzing the fleshmass neural tissue. This tissue belongs to the previously studied biosignature {BIOSIGNATURE}, so you didn't gain any new knowledge.\n\nYou can destroy the {BIOSIGNATURE} fleshmass heart by interacting with it directly and inducing a tachycardiac overload. -->
+  <FleshmassNeuralLump.comps.CompAnalyzableBiosignature.repeatCompletedLetter>{PAWN_nameDef} telah selesai menganalisis jaringan saraf fleshmass. Jaringan ini milik biosignature {BIOSIGNATURE} yang sebelumnya dipelajari, jadi kamu tidak memperoleh pengetahuan baru.\n\nKamu dapat menghancurkan jantung fleshmass {BIOSIGNATURE} dengan berinteraksi langsung dengannya dan menginduksi overloaded takikardia.</FleshmassNeuralLump.comps.CompAnalyzableBiosignature.repeatCompletedLetter>
+  <!-- EN: Analysis complete -->
+  <FleshmassNeuralLump.comps.CompAnalyzableBiosignature.repeatCompletedLetterLabel>Analisis selesai</FleshmassNeuralLump.comps.CompAnalyzableBiosignature.repeatCompletedLetterLabel>
+  <!-- EN: golden cube -->
+  <GoldenCube.label>kubus emas</GoldenCube.label>
+  <!-- EN: A cube that fits snugly in the hand. Golden in color, it is always invitingly warm to the touch, like a trusted pet or a hug from a good friend. Those that look closely are rewarded for their attention by the delightful way light plays across its welcoming surface.\n\nThe cube seems impervious to most damage. -->
+  <GoldenCube.description>Kubus yang pas nyaman di tangan. Warna emas, selalu hangat mengundang saat disentuh, seperti hewan peliharaan tepercaya atau pelukan teman baik. Mereka yang melihat dari dekat dihargai atas perhatiannya oleh cara menyenangkan cahaya bermain di permukaan ramahnya.\n\nKubus tampak kebal terhadap sebagian besar kerusakan.</GoldenCube.description>
+  <!-- EN: Golden cube study progress -->
+  <GoldenCube.comps.CompStudyUnlocks.studyNotes.0.label>Kemajuan studi kubus emas</GoldenCube.comps.CompStudyUnlocks.studyNotes.0.label>
+  <!-- EN: {PAWN_nameDef}'s investigation of the golden cube has revealed more. It is able to psychically influence anyone who interacts with it. Those under the cube's influence will experience extreme withdrawal if they're separated from it.\n\n{PAWN_nameDef} thinks that there may be a way to deactivate the cube, but {PAWN_pronoun} will need to study it further. -->
+  <GoldenCube.comps.CompStudyUnlocks.studyNotes.0.text>Investigasi {PAWN_nameDef} tentang kubus emas telah mengungkapkan lebih. Ia mampu memengaruhi secara psikis siapa pun yang berinteraksi dengannya. Mereka di bawah pengaruh kubus akan mengalami sakau ekstrem jika terpisah darinya.\n\n{PAWN_nameDef} berpikir mungkin ada cara menonaktifkan kubus, tetapi {PAWN_pronoun} perlu mempelajarinya lebih lanjut.</GoldenCube.comps.CompStudyUnlocks.studyNotes.0.text>
+  <!-- EN: Golden cube study complete -->
+  <GoldenCube.comps.CompStudyUnlocks.studyNotes.1.label>Studi kubus emas selesai</GoldenCube.comps.CompStudyUnlocks.studyNotes.1.label>
+  <!-- EN: {PAWN_nameDef}'s investigation of the golden cube has revealed that it can be deactivated using an archotech shard. Doing so will destroy the cube, breaking its psychic hold over your colonists.\n\nHowever, the psychic whiplash from the cube's destruction will send any cube-interested people into a berserk rage. Those in caravans will abandon your colony entirely.\n\nSelect the golden cube to deactivate it. -->
+  <GoldenCube.comps.CompStudyUnlocks.studyNotes.1.text>Investigasi {PAWN_nameDef} tentang kubus emas mengungkapkan bahwa ia dapat dinonaktifkan menggunakan pecahan arkotek. Melakukannya akan menghancurkan kubus, memutus pegangan psikisnya atas pemukimmu.\n\nNamun, cambuk psikis dari kehancuran kubus akan mengirim orang-orang tertarik kubus ke amukan mengamuk. Mereka dalam karavan akan meninggalkan kolonimu sepenuhnya.\n\nPilih kubus emas untuk menonaktifkannya.</GoldenCube.comps.CompStudyUnlocks.studyNotes.1.text>
+  <!-- EN: Destroy the golden cube, breaking its psychic hold. This will cause any cube-interested people to enter a temporary berserk rage. If they're in a caravan, they will be permanently lost.\n\nRequires 1 shard. -->
+  <GoldenCube.comps.CompGoldenCube.activateDescString>Hancurkan kubus emas, putus pegangan psikisnya. Hal ini akan menyebabkan orang-orang tertarik kubus masuk ke amukan mengamuk sementara. Jika dalam karavan, mereka akan hilang permanen.\n\nMemerlukan 1 pecahan.</GoldenCube.comps.CompGoldenCube.activateDescString>
+  <!-- EN: Deactivate golden cube -->
+  <GoldenCube.comps.CompGoldenCube.activateLabelString>Nonaktifkan kubus emas</GoldenCube.comps.CompGoldenCube.activateLabelString>
+  <!-- EN: deactivating {0}: {1}s -->
+  <GoldenCube.comps.CompGoldenCube.activatingString>menonaktifkan {0}: {1}d</GoldenCube.comps.CompGoldenCube.activatingString>
+  <!-- EN: deactivating {0} -->
+  <GoldenCube.comps.CompGoldenCube.activatingStringPending>menonaktifkan {0}</GoldenCube.comps.CompGoldenCube.activatingStringPending>
+  <!-- EN: Choose who should deactivate this. -->
+  <GoldenCube.comps.CompGoldenCube.guiLabelString>Pilih siapa yang harus menonaktifkan ini.</GoldenCube.comps.CompGoldenCube.guiLabelString>
+  <!-- EN: deactivate -->
+  <GoldenCube.comps.CompGoldenCube.jobString>nonaktifkan</GoldenCube.comps.CompGoldenCube.jobString>
+  <!-- EN: gray flesh sample -->
+  <GrayFleshSample.label>sampel daging kelabu</GrayFleshSample.label>
+  <!-- EN: This strip of human flesh is stained with a dark and gritty ferrous material. Tiny threads of metallic filament run throughout, interspersed with tiny silvery beads. Its form suggests that it sloughed off someone's body during some unnatural liquification process. -->
+  <GrayFleshSample.description>Strip daging manusia ini ternoda material ferus gelap dan berpasir. Benang filamen metalik kecil mengalir di seluruhnya, diselingi manik-manik keperakan kecil. Bentuknya menunjukkan ia terlepas dari tubuh seseorang selama proses pencairan gaib tertentu.</GrayFleshSample.description>
+  <!-- EN: Analyze the gray flesh sample. Once enough flesh samples are collected and analyzed, the threat's biosignature will be detectable using a surgical inspection operation, allowing you to identify its host. -->
+  <GrayFleshSample.comps.CompAnalyzableBiosignature.activateDescString>Analisis sampel daging kelabu. Begitu cukup banyak sampel daging terkumpul dan dianalisis, biosignature ancaman akan dapat dideteksi menggunakan operasi inspeksi bedah, memungkinkanmu mengidentifikasi inangnya.</GrayFleshSample.comps.CompAnalyzableBiosignature.activateDescString>
+  <!-- EN: Analyze... -->
+  <GrayFleshSample.comps.CompAnalyzableBiosignature.activateLabelString>Analisis...</GrayFleshSample.comps.CompAnalyzableBiosignature.activateLabelString>
+  <!-- EN: While analyzing the gray flesh sample, {PAWN_nameDef} finally isolated the biosignature {BIOSIGNATURE}!\n\nThe signature emerges from the fusing of human tissue and metallic bioferrite filaments which spider through the flesh and take control of the nervous system.\n\nYou can now use the surgical inspection operation to detect {BIOSIGNATURE} in living subjects. -->
+  <GrayFleshSample.comps.CompAnalyzableBiosignature.completedLetter>Saat menganalisis sampel daging kelabu, {PAWN_nameDef} akhirnya mengisolasi biosignature {BIOSIGNATURE}!\n\nTanda tangan muncul dari peleburan jaringan manusia dan filamen bioferrit metalik yang menyebar melalui daging dan mengambil alih sistem saraf.\n\nKamu sekarang dapat menggunakan operasi inspeksi bedah untuk mendeteksi {BIOSIGNATURE} pada subjek hidup.</GrayFleshSample.comps.CompAnalyzableBiosignature.completedLetter>
+  <!-- EN: Analysis complete -->
+  <GrayFleshSample.comps.CompAnalyzableBiosignature.completedLetterLabel>Analisis selesai</GrayFleshSample.comps.CompAnalyzableBiosignature.completedLetterLabel>
+  <!-- EN: Choose who should analyze this -->
+  <GrayFleshSample.comps.CompAnalyzableBiosignature.guiLabelString>Pilih siapa yang harus menganalisis ini</GrayFleshSample.comps.CompAnalyzableBiosignature.guiLabelString>
+  <!-- EN: Can be analyzed by a colonist. -->
+  <GrayFleshSample.comps.CompAnalyzableBiosignature.inspectString>Dapat dianalisis oleh pemukim.</GrayFleshSample.comps.CompAnalyzableBiosignature.inspectString>
+  <!-- EN: Analyze gray flesh sample -->
+  <GrayFleshSample.comps.CompAnalyzableBiosignature.jobString>Analisis sampel daging kelabu</GrayFleshSample.comps.CompAnalyzableBiosignature.jobString>
+  <!-- EN: Analysis progress -->
+  <GrayFleshSample.comps.CompAnalyzableBiosignature.progressedLetterLabel>Kemajuan analisis</GrayFleshSample.comps.CompAnalyzableBiosignature.progressedLetterLabel>
+  <!-- EN: {PAWN_nameDef} has finished analyzing the gray flesh sample. The sample carried the biosignature {BIOSIGNATURE}.\n\n{PAWN_nameDef} made progress in learning to identify this biosignature in living subjects, but needs more samples to complete the work. Until then, your surgical inspections will not detect {BIOSIGNATURE}.\n\nCollect and analyze more gray flesh samples. -->
+  <GrayFleshSample.comps.CompAnalyzableBiosignature.progressedLetters.0>{PAWN_nameDef} telah selesai menganalisis sampel daging kelabu. Sampel membawa biosignature {BIOSIGNATURE}.\n\n{PAWN_nameDef} membuat kemajuan dalam belajar mengidentifikasi biosignature ini pada subjek hidup, tetapi membutuhkan lebih banyak sampel untuk menyelesaikan pekerjaan. Sampai saat itu, inspeksi bedahmu tidak akan mendeteksi {BIOSIGNATURE}.\n\nKumpulkan dan analisis lebih banyak sampel daging kelabu.</GrayFleshSample.comps.CompAnalyzableBiosignature.progressedLetters.0>
+  <!-- EN: {PAWN_nameDef} has completed {PAWN_possessive} analysis of the gray flesh sample. It carries the previously discovered biosignature {BIOSIGNATURE}.\n\nYour colonists now understand this biosignature well enough to detect it with the surgical inspection operation. -->
+  <GrayFleshSample.comps.CompAnalyzableBiosignature.repeatCompletedLetter>{PAWN_nameDef} telah menyelesaikan analisis {PAWN_possessive} tentang sampel daging kelabu. Ia membawa biosignature {BIOSIGNATURE} yang sebelumnya ditemukan.\n\nPemukimmu sekarang cukup memahami biosignature ini untuk mendeteksinya dengan operasi inspeksi bedah.</GrayFleshSample.comps.CompAnalyzableBiosignature.repeatCompletedLetter>
+  <!-- EN: Analysis complete -->
+  <GrayFleshSample.comps.CompAnalyzableBiosignature.repeatCompletedLetterLabel>Analisis selesai</GrayFleshSample.comps.CompAnalyzableBiosignature.repeatCompletedLetterLabel>
+  <!-- EN: twisted meat -->
+  <Meat_Twisted.label>daging bengkok</Meat_Twisted.label>
+  <!-- EN: Pieces of twisted muscle and gristle, bloated with tumorous growths. These bizarre shreds of flesh must have come from a horrific creature. -->
+  <Meat_Twisted.description>Potongan otot dan urat bengkok, membengkak dengan pertumbuhan tumor. Cabikan daging aneh ini pasti berasal dari makhluk mengerikan.</Meat_Twisted.description>
+  <!-- EN: monolith fragment -->
+  <MonolithFragment.label>fragmen monolit</MonolithFragment.label>
+  <!-- EN: A broken-off fragment of the void monolith. It can be studied to learn more about void phenomena. -->
+  <MonolithFragment.description>Fragmen monolit kehampaan yang terlepas. Dapat dipelajari untuk belajar lebih banyak tentang fenomena kehampaan.</MonolithFragment.description>
+  <!-- EN: revenant flesh chunk -->
+  <RevenantFleshChunk.label>bongkahan daging revenant</RevenantFleshChunk.label>
+  <!-- EN: A strip of leathery, desiccated flesh that sloughed off a revenant when it was harmed. The tissue oozes a dark, oily liquid. -->
+  <RevenantFleshChunk.description>Strip daging kering berkulit yang terlepas dari revenant ketika ia terluka. Jaringan mengeluarkan cairan gelap berminyak.</RevenantFleshChunk.description>
+  <!-- EN: Analyze the revenant flesh chunk. Analyzing this tissue sample will give you tools to track and reveal the revenant. -->
+  <RevenantFleshChunk.comps.CompAnalyzableBiosignature.activateDescString>Analisis bongkahan daging revenant. Menganalisis sampel jaringan ini akan memberimu alat untuk melacak dan mengungkapkan revenant.</RevenantFleshChunk.comps.CompAnalyzableBiosignature.activateDescString>
+  <!-- EN: Analyze... -->
+  <RevenantFleshChunk.comps.CompAnalyzableBiosignature.activateLabelString>Analisis...</RevenantFleshChunk.comps.CompAnalyzableBiosignature.activateLabelString>
+  <!-- EN: {PAWN_nameDef} has finished analyzing the revenant flesh chunk with biosignature {BIOSIGNATURE}.\n\n{PAWN_pronoun} has learned more about this specific revenant's biology and its method of hiding from sight. Your colonists can now see this revenant when it is nearby.\n\nPerhaps you'll be able to find it and kill it while it sleeps. -->
+  <RevenantFleshChunk.comps.CompAnalyzableBiosignature.completedLetter>{PAWN_nameDef} telah selesai menganalisis bongkahan daging revenant dengan biosignature {BIOSIGNATURE}.\n\n{PAWN_pronoun} telah belajar lebih banyak tentang biologi revenant spesifik ini dan metode bersembunyinya dari pandangan. Pemukimmu sekarang dapat melihat revenant ini ketika ia di dekatnya.\n\nMungkin kamu akan dapat menemukannya dan membunuhnya saat ia tidur.</RevenantFleshChunk.comps.CompAnalyzableBiosignature.completedLetter>
+  <!-- EN: Analysis progress -->
+  <RevenantFleshChunk.comps.CompAnalyzableBiosignature.completedLetterLabel>Kemajuan analisis</RevenantFleshChunk.comps.CompAnalyzableBiosignature.completedLetterLabel>
+  <!-- EN: Choose who should analyze this -->
+  <RevenantFleshChunk.comps.CompAnalyzableBiosignature.guiLabelString>Pilih siapa yang harus menganalisis ini</RevenantFleshChunk.comps.CompAnalyzableBiosignature.guiLabelString>
+  <!-- EN: Can be analyzed by a colonist. -->
+  <RevenantFleshChunk.comps.CompAnalyzableBiosignature.inspectString>Dapat dianalisis oleh pemukim.</RevenantFleshChunk.comps.CompAnalyzableBiosignature.inspectString>
+  <!-- EN: Analyze revenant flesh chunk -->
+  <RevenantFleshChunk.comps.CompAnalyzableBiosignature.jobString>Analisis bongkahan daging revenant</RevenantFleshChunk.comps.CompAnalyzableBiosignature.jobString>
+  <!-- EN: Analysis progress -->
+  <RevenantFleshChunk.comps.CompAnalyzableBiosignature.progressedLetterLabel>Kemajuan analisis</RevenantFleshChunk.comps.CompAnalyzableBiosignature.progressedLetterLabel>
+  <!-- EN: {PAWN_nameDef} has finished analyzing the revenant flesh chunk with biosignature {BIOSIGNATURE}.\n\n{PAWN_pronoun} learned more about this particular revenant's biology and how to identify fluids it leaves behind.\n\nThis revenant will now leave a much longer trail of visible smudges when it flees.\n\nPerhaps you'll be able to find it and kill it while it sleeps. You can track it by smears it leaves behind, and reveal it with disruptor flares, explosives, EMP, firefoam, or fire. -->
+  <RevenantFleshChunk.comps.CompAnalyzableBiosignature.progressedLetters.0>{PAWN_nameDef} telah selesai menganalisis bongkahan daging revenant dengan biosignature {BIOSIGNATURE}.\n\n{PAWN_pronoun} belajar lebih banyak tentang biologi revenant tertentu ini dan cara mengidentifikasi cairan yang ditinggalkannya.\n\nRevenant ini sekarang akan meninggalkan jejak olesan terlihat jauh lebih panjang ketika ia kabur.\n\nMungkin kamu akan dapat menemukannya dan membunuhnya saat ia tidur. Kamu dapat melacaknya dari olesan yang ditinggalkannya, dan mengungkapkannya dengan suar pengganggu, bahan peledak, EMP, busa pemadam, atau api.</RevenantFleshChunk.comps.CompAnalyzableBiosignature.progressedLetters.0>
+  <!-- EN: {PAWN_nameDef} has finished analyzing the revenant flesh chunk with biosignature {BIOSIGNATURE}.\n\n{PAWN_pronoun} has learned more about this specific revenant's biology and the vocalizations it makes. Your colonists can now hear this revenant when it is nearby. If you go hunting the revenant and get close, you'll be notified which colonists can hear it.\n\nPerhaps you'll be able to find it and kill it while it sleeps. You can track it by smears it leaves behind, and reveal it with disruptor flares, explosives, EMP, firefoam, or fire. -->
+  <RevenantFleshChunk.comps.CompAnalyzableBiosignature.progressedLetters.1>{PAWN_nameDef} telah selesai menganalisis bongkahan daging revenant dengan biosignature {BIOSIGNATURE}.\n\n{PAWN_pronoun} telah belajar lebih banyak tentang biologi revenant spesifik ini dan vokalisasi yang ia buat. Pemukimmu sekarang dapat mendengar revenant ini ketika ia di dekatnya. Jika kamu pergi berburu revenant dan mendekat, kamu akan diberitahu pemukim mana yang dapat mendengarnya.\n\nMungkin kamu akan dapat menemukannya dan membunuhnya saat ia tidur. Kamu dapat melacaknya dari olesan yang ditinggalkannya, dan mengungkapkannya dengan suar pengganggu, bahan peledak, EMP, busa pemadam, atau api.</RevenantFleshChunk.comps.CompAnalyzableBiosignature.progressedLetters.1>
+  <!-- EN: {PAWN_nameDef} has finished analyzing the revenant flesh chunk with the previously studied biosignature {BIOSIGNATURE}.\n\nYour colonists can now see this revenant when it is nearby. Perhaps you'll be able to find it and kill it while it's sleeping. -->
+  <RevenantFleshChunk.comps.CompAnalyzableBiosignature.repeatCompletedLetter>{PAWN_nameDef} telah selesai menganalisis bongkahan daging revenant dengan biosignature {BIOSIGNATURE} yang sebelumnya dipelajari.\n\nPemukimmu sekarang dapat melihat revenant ini ketika ia di dekatnya. Mungkin kamu akan dapat menemukannya dan membunuhnya saat ia tidur.</RevenantFleshChunk.comps.CompAnalyzableBiosignature.repeatCompletedLetter>
+  <!-- EN: Analysis complete -->
+  <RevenantFleshChunk.comps.CompAnalyzableBiosignature.repeatCompletedLetterLabel>Analisis selesai</RevenantFleshChunk.comps.CompAnalyzableBiosignature.repeatCompletedLetterLabel>
+  <!-- EN: revenant spine -->
+  <RevenantSpine.label>tulang belakang revenant</RevenantSpine.label>
+  <!-- EN: An articulated spine-like object from a dead revenant. It is a chaotic mesh of sharpened metal spokes, twisted into a warped cage. The material appears to be rough-cast black iron smeared in a dark, slippery fluid. Anyone who peers too closely inside its jagged form is left with a skull-splitting headache.\n\nYou can destroy the spine to permanently kill the revenant.\n\nAlternatively, you can secure it on a holding platform and wait for the revenant to re-emerge, so you can study the captured entity. -->
+  <RevenantSpine.description>Objek mirip tulang belakang berartikulasi dari revenant mati. Ia adalah jaring kacau jeruji logam tajam, diputar menjadi sangkar terpelintir. Material tampaknya besi hitam tuangan kasar berlumur cairan gelap licin. Siapa pun yang mengintip terlalu dekat ke dalam bentuk bergeriginya ditinggalkan dengan sakit kepala membelah tengkorak.\n\nKamu dapat menghancurkan tulang belakang untuk membunuh revenant secara permanen.\n\nSebagai alternatif, kamu dapat mengamankannya pada platform penahan dan menunggu revenant muncul kembali, sehingga kamu dapat mempelajari entitas yang tertangkap.</RevenantSpine.description>
+  <!-- EN: Revenant reformed -->
+  <RevenantSpine.comps.CompHoldingPlatformTarget.capturedLetterLabel>Revenant terbentuk kembali</RevenantSpine.comps.CompHoldingPlatformTarget.capturedLetterLabel>
+  <!-- EN: After {PAWN_nameDef} chained the revenant spine to a holding platform, the revenant re-emerged.\n\nWhen killed, a revenant's body dissolves, leaving behind only its archotechnological spine. This cage of slick iron waits for a chance to grow a new body. -->
+  <RevenantSpine.comps.CompHoldingPlatformTarget.capturedLetterText>Setelah {PAWN_nameDef} merantai tulang belakang revenant ke platform penahan, revenant muncul kembali.\n\nKetika dibunuh, tubuh revenant larut, hanya menyisakan tulang belakang arkoteknologisnya. Sangkar besi licin ini menunggu kesempatan menumbuhkan tubuh baru.</RevenantSpine.comps.CompHoldingPlatformTarget.capturedLetterText>
+  <!-- EN: Smash {0_label} -->
+  <RevenantSpine.comps.CompUsable.useLabel>Hancurkan {0_label}</RevenantSpine.comps.CompUsable.useLabel>
+  <!-- EN: {PAWN_nameDef} smashed the revenant spine. It dissolved to reveal a shard of dark archotechnology. -->
+  <RevenantSpine.comps.CompUsable.useMessage>{PAWN_nameDef} menghancurkan tulang belakang revenant. Ia larut mengungkapkan pecahan arkoteknologi gelap.</RevenantSpine.comps.CompUsable.useMessage>
+  <!-- EN: Smash the revenant spine to prevent it reforming into a new revenant. -->
+  <RevenantSpine.comps.CompRevenantSpine.activateDescString>Hancurkan tulang belakang revenant untuk mencegahnya terbentuk kembali menjadi revenant baru.</RevenantSpine.comps.CompRevenantSpine.activateDescString>
+  <!-- EN: Smash... -->
+  <RevenantSpine.comps.CompRevenantSpine.activateLabelString>Hancurkan...</RevenantSpine.comps.CompRevenantSpine.activateLabelString>
+  <!-- EN: smashing revenant spine -->
+  <RevenantSpine.comps.CompRevenantSpine.activatingStringPending>menghancurkan tulang belakang revenant</RevenantSpine.comps.CompRevenantSpine.activatingStringPending>
+  <!-- EN: Choose who should do this -->
+  <RevenantSpine.comps.CompRevenantSpine.guiLabelString>Pilih siapa yang harus melakukan ini</RevenantSpine.comps.CompRevenantSpine.guiLabelString>
+  <!-- EN: shard -->
+  <Shard.label>pecahan</Shard.label>
+  <!-- EN: A scavenged fragment of dark archotechnology. Originally created by a hyperintelligent archotech mind, this shard is packed with technology beyond human comprehension. It is capable of manipulating psychic flows, inducing archotech influences and more esoteric outcomes. While it is useless by itself, it can be built into devices that harness its power to produce exotic effects. -->
+  <Shard.description>Fragmen arkoteknologi gelap hasil pencarian. Awalnya diciptakan oleh pikiran arkotek super cerdas, pecahan ini dikemas dengan teknologi di luar pemahaman manusia. Ia mampu memanipulasi aliran psikis, menginduksi pengaruh arkotek dan hasil lebih esoteris. Meskipun tidak berguna dengan sendirinya, ia dapat dibangun ke dalam perangkat yang memanfaatkan kekuatannya untuk menghasilkan efek eksotik.</Shard.description>
+</LanguageData>

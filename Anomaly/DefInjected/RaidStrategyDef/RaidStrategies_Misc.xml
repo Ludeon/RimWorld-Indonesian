@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: They intend to perform {RITUAL_definite} ritual. Interrupt them before they can complete it. If they aren't stopped they may invoke the ritual multiple times. -->
+  <PsychicRitualSiege.arrivalTextEnemy>Mereka bermaksud melakukan ritual {RITUAL_definite}. Interupsi mereka sebelum mereka dapat menyelesaikannya. Jika mereka tidak dihentikan mereka mungkin memanggil ritual berkali-kali.</PsychicRitualSiege.arrivalTextEnemy>
+  <!-- EN: Raid: Horax cultists -->
+  <PsychicRitualSiege.letterLabelEnemy>Serbuan: Pemuja Horax</PsychicRitualSiege.letterLabelEnemy>
+  <!-- EN: Some unnatural force is animating these lifeless corpses. They are intent on attacking your colony. As they exhaust their strange energy, they will begin to collapse within hours. -->
+  <ShamblerAssault.arrivalTextEnemy>Kekuatan gaib menghidupkan mayat-mayat tak bernyawa ini. Mereka bermaksud menyerang kolonimu. Saat mereka menghabiskan energi aneh mereka, mereka akan mulai runtuh dalam beberapa jam.</ShamblerAssault.arrivalTextEnemy>
+  <!-- EN: Shambler assault -->
+  <ShamblerAssault.letterLabelEnemy>Serangan shambler</ShamblerAssault.letterLabelEnemy>
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <ClockTime>Waktu</ClockTime>
+  <ClockDate>Tanggal</ClockDate>
+  <ClockYear>Tahun</ClockYear>
+  <DateReadoutTip>Hari berlalu sejak kedatanganmu: {0}\nKuadrum saat ini: {4}\nMusim setempat: {2}\n\nSatu tahun dibagi menjadi 4 kuadrum, masing-masing terdiri dari {3} hari. Kuadrum sama di seluruh dunia, sementara musim berbeda di tiap tempat.\n\nMusim setempat untuk setiap kuadrum:\n{5}</DateReadoutTip>
+  <FullDate>Tanggal {0} {1}, tahun {2}</FullDate>
+  <ShortDate>{0} {1} {2}</ShortDate>
+  <MonthYearDate>Kuadrum {0}, tahun {1}</MonthYearDate>
+  <DateReadout>Hari {0} pada kuadrum {1}, tahun {2}</DateReadout>
+  <SeasonFullDate>Hari {0} pada musim {1}</SeasonFullDate>
+  <WholeYear>Sepanjang tahun</WholeYear>
+</LanguageData>

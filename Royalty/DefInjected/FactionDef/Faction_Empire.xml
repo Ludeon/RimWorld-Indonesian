@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: shattered empire -->
+  <Empire.label>kekaisaran yang porak poranda</Empire.label>
+  <!-- EN: An ultratech refugee society from the planet Sophiamunda. Their culture is based on a code of honor, a strict class system, and enforced social stasis.\n\nThese are the survivors of a great calamity that tore apart Sophian society. They fled to the rimworld using the remnants of their fleet. Despite losing so much, their ships and technology still make them powerful.\n\nThey will refuse to trade with anyone who lacks the appropriate royal title. -->
+  <Empire.description>Masyarakat pengungsi ultrateknologi dari planet Sophiamunda. Budaya mereka didasarkan pada kode kehormatan, sistem kelas yang ketat, dan pembekuan sosial yang dipaksakan.\n\nMereka adalah para penyintas dari bencana besar yang merobohkan masyarakat Sophian. Mereka melarikan diri ke dunia pinggiran menggunakan sisa armada kapal mereka. Meski kehilangan begitu banyak, kapal dan teknologi mereka tetap menjadikan mereka kuat.\n\nMereka akan menolak berdagang dengan siapa pun yang tidak memiliki gelar kerajaan yang sesuai.</Empire.description>
+  <!-- EN: high stellarch -->
+  <Empire.leaderTitle>stellarch agung</Empire.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <Empire.messageDefendersAttacking>{0} dari {1} menyerang {2} milikmu.</Empire.messageDefendersAttacking>
+  <Empire.pawnSingular>imperial</Empire.pawnSingular>
+  <!-- EN: imperials -->
+  <Empire.pawnsPlural>imperial</Empire.pawnsPlural>
+  <!-- EN: honor -->
+  <Empire.royalFavorLabel>kehormatan</Empire.royalFavorLabel>
+</LanguageData>

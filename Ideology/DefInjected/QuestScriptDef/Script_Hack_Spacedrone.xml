@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>questDescription-&gt;You've detected an orbiting spacedrone that may contain information about [relic_name]. You have the code that will force it to land at [map_definite].\n\nTo get the information, hack into the drone's computer. Hacking takes time, but those strong in intellectual skill can speed up the process.[raidsDescription]\n\nAfter landing, the spacedrone will self-destruct in [destroyDelayTicks_duration].</li>
+    <li>raidsDescription(allowViolence==true)-&gt;\n\n[enemyFaction_pawnsPlural] from [enemyFaction_name] will [droneDetectionMethod]. As long as it's present, they'll send attackers approximately every [raidIntervalAvg_duration] to destroy it and steal the wealth they think it contains. You will have some time to prepare defenses around it before they arrive.</li>
+    <li>raidsDescription(allowViolence==false)-&gt;</li>
+    <li>droneDetectionMethod(enemyFactionNeolithic==true)-&gt;spot the drone during its decent</li>
+    <li>droneDetectionMethod(enemyFactionNeolithic==false)-&gt;detect the drone's energy signature</li>
+  -->
+  <Hack_Spacedrone.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Kamu telah mendeteksi spacedrone mengorbit yang mungkin berisi informasi tentang [relic_name]. Kamu memiliki kode yang akan memaksanya mendarat di [map_definite].\n\nUntuk mendapatkan informasi, retas komputer drone. Peretasan memakan waktu, tetapi mereka yang kuat dalam keahlian intelektual dapat mempercepat proses.[raidsDescription]\n\nSetelah mendarat, spacedrone akan menghancurkan diri dalam [destroyDelayTicks_duration].</li>
+    <li>raidsDescription(allowViolence==true)-&gt;\n\n[enemyFaction_pawnsPlural] dari [enemyFaction_name] akan [droneDetectionMethod]. Selama masih ada, mereka akan mengirim penyerang kira-kira setiap [raidIntervalAvg_duration] untuk menghancurkannya dan mencuri kekayaan yang mereka kira dikandungnya. Kamu akan punya waktu mempersiapkan pertahanan di sekitarnya sebelum mereka tiba.</li>
+    <li>raidsDescription(allowViolence==false)-&gt;</li>
+    <li>droneDetectionMethod(enemyFactionNeolithic==true)-&gt;melihat drone saat turun</li>
+    <li>droneDetectionMethod(enemyFactionNeolithic==false)-&gt;mendeteksi tanda energi drone</li>
+  </Hack_Spacedrone.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName-&gt;[droneAdj] [drone] hack</li>
+    <li>questName-&gt;[drone] [data] hack</li>
+    <li>droneAdj-&gt;orbital</li>
+    <li>droneAdj-&gt;data</li>
+    <li>droneAdj-&gt;ancient</li>
+    <li>drone-&gt;drone</li>
+    <li>drone-&gt;spacecraft</li>
+    <li>drone-&gt;spacedrone</li>
+    <li>drone-&gt;cryptodrone</li>
+    <li>data-&gt;data</li>
+    <li>data-&gt;intel</li>
+    <li>data-&gt;info</li>
+  -->
+  <Hack_Spacedrone.questNameRules.rulesStrings>
+    <li>questName-&gt;Peretasan [drone] [droneAdj]</li>
+    <li>questName-&gt;[drone] [data] retas</li>
+    <li>droneAdj-&gt;orbital</li>
+    <li>droneAdj-&gt;data</li>
+    <li>droneAdj-&gt;kuno</li>
+    <li>drone-&gt;drone</li>
+    <li>drone-&gt;wahana antariksa</li>
+    <li>drone-&gt;spacedrone</li>
+    <li>drone-&gt;cryptodrone</li>
+    <li>data-&gt;data</li>
+    <li>data-&gt;intel</li>
+    <li>data-&gt;info</li>
+  </Hack_Spacedrone.questNameRules.rulesStrings>
+</LanguageData>

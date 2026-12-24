@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Shuttle could not land on pad: {0} -->
+  <ShuttleBlocked>Pesawat ulang alik tidak dapat mendarat di landasan: {0}</ShuttleBlocked>
+  <!-- EN: The shuttle arrived, but since there were no colonists inside, the contents were lost. -->
+  <MessageShuttleArrivedContentsLost>Pesawat ulang alik telah tiba, tetapi karena tidak ada kolonis di dalamnya, muatannya hilang.</MessageShuttleArrivedContentsLost>
+  <!-- EN: Cannot land in undiscovered area. -->
+  <ShuttleCannotLand_Fogged>Tidak dapat mendarat di area yang belum ditemukan.</ShuttleCannotLand_Fogged>
+  <!-- EN: Area must be walkable. -->
+  <ShuttleCannotLand_Unwalkable>Area harus dapat dilalui.</ShuttleCannotLand_Unwalkable>
+  <!-- EN: Terrain does not support {0}. -->
+  <ShuttleCannotLand_Unaffordable>Medan tidak mendukung {0}.</ShuttleCannotLand_Unaffordable>
+  <!-- EN: Select {BESTOWER_definite} and click 'Begin bestowing ceremony' to commence the ceremony. -->
+  <MessageBestowerWaiting>Pilih {BESTOWER_definite} dan klik 'Mulai upacara pemberian gelar' untuk memulai upacara.</MessageBestowerWaiting>
+  <!-- EN: Cannot reach bestower! -->
+  <MessageBestowerUnreachable>Tidak dapat menjangkau pemberi gelar!</MessageBestowerUnreachable>
+  <!-- EN: {0} is busy. -->
+  <MessageBestowingTargetIsBusy>{0} sedang sibuk.</MessageBestowingTargetIsBusy>
+  <!-- EN: The bestower is annoyed with the interference and has decided to leave. -->
+  <MessageBestowingSpotUnreachable>Pemberi gelar jengkel dengan gangguan ini dan memutuskan untuk pergi.</MessageBestowingSpotUnreachable>
+  <!-- EN: The bestower is leaving due to life-threatening danger. -->
+  <MessageBestowingDanger>Pemberi gelar pergi karena bahaya yang mengancam jiwa.</MessageBestowingDanger>
+  <!-- EN: The bestower is leaving due to life-threatening temperature. -->
+  <MessageBestowingDangerTemperature>Pemberi gelar pergi karena suhu yang mengancam jiwa.</MessageBestowingDangerTemperature>
+  <!-- EN: The bestower is leaving due to dangerous gases in the area. -->
+  <MessageBestowingDangerGas>Pemberi gelar pergi karena gas berbahaya di area itu.</MessageBestowingDangerGas>
+  <!-- EN: The bestowing ceremony has been interrupted. -->
+  <MessageBestowingInterrupted>Upacara pemberian gelar telah terputus.</MessageBestowingInterrupted>
+  <!-- EN: {PAWN_definite}'s bestowing ceremony has begun. -->
+  <MessageBestowingCeremonyStarted>Upacara pemberian gelar {PAWN_definite} telah dimulai.</MessageBestowingCeremonyStarted>
+  <!-- EN: You defeated the {FACTION_pawnsPlural}! Get back on the shuttle to launch it. -->
+  <MessageMissionGetBackToShuttle>Kamu mengalahkan {FACTION_pawnsPlural}! Kembali ke pesawat ulang alik untuk meluncurkannya.</MessageMissionGetBackToShuttle>
+  <!-- EN: {FACTION_name} has dropped resources nearby. -->
+  <MessagePermitTransportDrop>{FACTION_name} telah menjatuhkan sumber daya di dekat sini.</MessagePermitTransportDrop>
+  <!-- EN: {FACTION_name} has sent resources to {PAWN_nameDef}'s caravan. -->
+  <MessagePermitTransportDropCaravan>{FACTION_name} telah mengirim sumber daya ke karavan {PAWN_nameDef}.</MessagePermitTransportDropCaravan>
+  <!-- EN: No orbiting mechanoids found. -->
+  <MessageNoFactionForVerbMechCluster>Tidak ditemukan mekanoid yang mengorbit.</MessageNoFactionForVerbMechCluster>
+</LanguageData>

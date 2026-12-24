@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: {TITLE} title lost: {PAWN_labelShort} -->
+  <LetterLabelLostRoyalTitle>Gelar {TITLE} hilang: {PAWN_labelShort}</LetterLabelLostRoyalTitle>
+  <!-- EN: {TITLE} title gained: {PAWN_labelShort} -->
+  <LetterLabelGainedRoyalTitle>Gelar {TITLE} diperoleh: {PAWN_labelShort}</LetterLabelGainedRoyalTitle>
+  <!-- EN: Permit points awarded: {0}. -->
+  <PermitPointsAwarded>Poin izin diberikan: {0}.</PermitPointsAwarded>
+  <!-- EN: This title requires apparel of {1} quality or better. -->
+  <LetterRoyalTitleApparelQualityRequirement>Gelar ini mensyaratkan pakaian berkualitas {1} atau lebih baik.</LetterRoyalTitleApparelQualityRequirement>
+  <!-- EN: This title requires apparel appropriate to {PAWN_possessive} title: -->
+  <LetterRoyalTitleApparelRequirement>Gelar ini mensyaratkan pakaian yang pantas untuk gelar {PAWN_possessive}:</LetterRoyalTitleApparelRequirement>
+  <!-- EN: {PAWN_possessive} expectations will never be less than {1}. -->
+  <LetterRoyalTitleExpectation>Ekspektasi {PAWN_possessive} tidak akan pernah kurang dari {1}.</LetterRoyalTitleExpectation>
+  <!-- EN: Because {PAWN_labelShort} is {1}, {PAWN_pronoun} will demand that this title's privileges be fully respected. {PAWN_pronoun} may refuse to do certain work types, eat low-class food and will issue decrees. -->
+  <LetterRoyalTitleConceitedTrait>Karena {PAWN_labelShort} adalah {1}, {PAWN_pronoun} akan menuntut agar hak istimewa gelar ini dihormati sepenuhnya. {PAWN_pronoun} dapat menolak melakukan jenis pekerjaan tertentu, makan makanan kelas rendah, dan akan mengeluarkan dekrit.</LetterRoyalTitleConceitedTrait>
+  <!-- EN: {PAWN_labelShort} received the title of {TITLE} from {FACTION_name}! -->
+  <LetterGainedRoyalTitle>{PAWN_labelShort} menerima gelar {TITLE} dari {FACTION_name}!</LetterGainedRoyalTitle>
+  <!-- EN: {PAWN_labelShort} no longer holds the title of {TITLE} with {FACTION_name}. -->
+  <LetterLostRoyalTitle>{PAWN_labelShort} tidak lagi memegang gelar {TITLE} dari {FACTION_name}.</LetterLostRoyalTitle>
+  <!-- EN: Title rewards -->
+  <LetterLabelRewardsForNewTitle>Hadiah gelar</LetterLabelRewardsForNewTitle>
+  <!-- EN: To honor {PAWN_labelShort} advancing to the title of {TITLE}, {FACTION_name} has sent {PAWN_objective} the following reward(s): -->
+  <LetterRewardsForNewTitle>Dalam menghormati kenaikan {PAWN_labelShort} ke gelar {TITLE}, {FACTION_name} telah mengirim {PAWN_objective} hadiah berikut:</LetterRewardsForNewTitle>
+  <!-- EN: Rewards have arrived to your colony via transport pods. -->
+  <LetterRewardsForNewTitleDeliveryBase>Hadiah telah tiba di kolonimu melalui kapsul transportasi.</LetterRewardsForNewTitleDeliveryBase>
+  <!-- EN: Rewards were delivered directly to {PAWN_labelShort}'s inventory. -->
+  <LetterRewardsForNewTitleDeliveryDirect>Hadiah diserahkan langsung ke penyimpanan {PAWN_labelShort}.</LetterRewardsForNewTitleDeliveryDirect>
+  <!-- EN: {PAWN_pronoun} has these permissions: -->
+  <LetterRoyalTitlePermits>{PAWN_pronoun} memiliki izin berikut:</LetterRoyalTitlePermits>
+  <!-- EN: {PAWN_pronoun} lost these permissions: -->
+  <LetterRoyalTitleLostPermits>{PAWN_pronoun} kehilangan izin berikut:</LetterRoyalTitleLostPermits>
+  <!-- EN: {PAWN_pronoun} is not willing to do these work types:\n{1} -->
+  <LetterRoyalTitleDisabledWorkTag>{PAWN_pronoun} tidak bersedia melakukan jenis pekerjaan berikut:\n{1}</LetterRoyalTitleDisabledWorkTag>
+  <!-- EN: {PAWN_pronoun} can now use this recreation: -->
+  <LetterRoyalTitleEnabledJoyKind>{PAWN_pronoun} kini dapat menggunakan rekreasi ini:</LetterRoyalTitleEnabledJoyKind>
+  <!-- EN: This title forbids using this recreation: -->
+  <LetterRoyalTitleDisabledJoyKind>Gelar ini melarang penggunaan rekreasi ini:</LetterRoyalTitleDisabledJoyKind>
+  <!-- EN: {PAWN_pronoun} is allowed to use these implants:{1} -->
+  <LetterRoyalTitleAllowedImplants>{PAWN_pronoun} diizinkan menggunakan implan berikut:{1}</LetterRoyalTitleAllowedImplants>
+  <!-- EN: {PAWN_pronoun} is no longer allowed to use these implants:{1} -->
+  <LetterRoyalTitleImplantsMustBeRemoved>{PAWN_pronoun} tidak lagi diizinkan menggunakan implan berikut:{1}</LetterRoyalTitleImplantsMustBeRemoved>
+  <!-- EN: The implants must be extracted within a five-day grace period to avoid diplomatic consequences. -->
+  <LetterRoyalTitleImplantGracePeriod>Implan harus dikeluarkan dalam masa tenggang lima hari untuk menghindari konsekuensi diplomatik.</LetterRoyalTitleImplantGracePeriod>
+  <!-- EN: {PAWN_pronoun} can now give speeches from the throne. If it goes well, listeners will feel inspired. If it goes poorly, the speech will do social damage. The outcome depends on {PAWN_labelShort}'s social abilities. -->
+  <LetterRoyalTitleSpeechAbilityGained>{PAWN_pronoun} kini dapat memberikan pidato dari takhta. Jika berjalan baik, para pendengar akan merasa terinspirasi. Jika berjalan buruk, pidato akan menimbulkan kerusakan sosial. Hasilnya bergantung pada keahlian sosial {PAWN_labelShort}.</LetterRoyalTitleSpeechAbilityGained>
+  <!-- EN: This title requires a throneroom that meets these requirements:{1} -->
+  <LetterRoyalTitleThroneroomRequirements>Gelar ini mensyaratkan ruang takhta yang memenuhi syarat berikut:{1}</LetterRoyalTitleThroneroomRequirements>
+  <!-- EN: This title requires a bedroom that meets these requirements:{1} -->
+  <LetterRoyalTitleBedroomRequirements>Gelar ini mensyaratkan kamar tidur yang memenuhi syarat berikut:{1}</LetterRoyalTitleBedroomRequirements>
+  <!-- EN: This title says that {PAWN_pronoun} should only eat these foods:{1} -->
+  <LetterRoyalTitleFoodRequirements>Gelar ini menyatakan bahwa {PAWN_pronoun} hanya boleh makan makanan berikut:{1}</LetterRoyalTitleFoodRequirements>
+  <!-- EN: {PAWN_pronoun} will receive the following items via transport pod:{1} -->
+  <LetterRoyalTitleRewardGranted>{PAWN_pronoun} akan menerima barang berikut melalui kapsul transportasi:{1}</LetterRoyalTitleRewardGranted>
+  <!-- EN: {PAWN_labelShort} has gained {1} {FACTION_royalFavorLabel} from {FACTION_name}. -->
+  <PeaceTalksRoyalFavorGain>{PAWN_labelShort} memperoleh {1} {FACTION_royalFavorLabel} dari {FACTION_name}.</PeaceTalksRoyalFavorGain>
+  <!-- EN: If {PAWN_pronoun} dies, this title will be inherited by {HEIR_nameFull}. -->
+  <LetterRoyalTitleHeir>Jika {PAWN_pronoun} meninggal, gelar ini akan diwariskan kepada {HEIR_nameFull}.</LetterRoyalTitleHeir>
+  <!-- EN: If {PAWN_pronoun} dies, no one will inherit this title. -->
+  <LetterRoyalTitleNoHeir>Jika {PAWN_pronoun} meninggal, tidak ada yang akan mewarisi gelar ini.</LetterRoyalTitleNoHeir>
+  <!-- EN: {PAWN_nameFull} is a member of {FACTION_name}. -->
+  <LetterRoyalTitleHeirFactionWarning>{PAWN_nameFull} adalah anggota {FACTION_name}.</LetterRoyalTitleHeirFactionWarning>
+  <!-- EN: A new heir can be chosen by contacting {FACTION_name} through a comms console. -->
+  <LetterRoyalTitleChangingHeir>Ahli waris baru dapat dipilih dengan menghubungi {FACTION_name} melalui konsol komunikasi.</LetterRoyalTitleChangingHeir>
+  <!-- EN: Heir lost -->
+  <LetterTitleHeirLostLabel>Ahli waris hilang</LetterTitleHeirLostLabel>
+  <!-- EN: {HEIR_nameFull} has died, leaving {HOLDER_labelShort} with no heir for the title received from {FACTION_name}. You can contact {FACTION_name} through a comms console to designate a new heir. -->
+  <LetterTitleHeirLost>{HEIR_nameFull} telah meninggal, meninggalkan {HOLDER_labelShort} tanpa ahli waris untuk gelar yang diterima dari {FACTION_name}. Kamu dapat menghubungi {FACTION_name} melalui konsol komunikasi untuk menetapkan ahli waris baru.</LetterTitleHeirLost>
+  <!-- EN: The title of {TITLE} cannot be inherited. -->
+  <LetterRoyalTitleCantBeInherited>Gelar {TITLE} tidak dapat diwariskan.</LetterRoyalTitleCantBeInherited>
+  <!-- EN: Title inheritance -->
+  <LetterTitleInheritance>Pewarisan gelar</LetterTitleInheritance>
+  <!-- EN: Since {PAWN_nameFull} died, {PAWN_possessive} titles will be transferred to {PAWN_possessive} heirs. -->
+  <LetterTitleInheritance_Base>Karena {PAWN_nameFull} telah meninggal, gelar {PAWN_possessive} akan dialihkan kepada ahli waris {PAWN_possessive}.</LetterTitleInheritance_Base>
+  <!-- EN: {PAWN_possessive} {TITLE} title was inherited by {HEIR_nameFull}, according to the succession laws of {FACTION_name}. It will replace {HEIR_possessive} {REPLACEDTITLE} title upon completion of a bestowing ceremony. -->
+  <LetterTitleInheritance_AsReplacement>Gelar {TITLE} {PAWN_possessive} diwarisi oleh {HEIR_nameFull}, sesuai dengan hukum suksesi {FACTION_name}. Gelar itu akan menggantikan gelar {REPLACEDTITLE} {HEIR_possessive} setelah upacara pemberian gelar selesai.</LetterTitleInheritance_AsReplacement>
+  <!-- EN: {PAWN_possessive} {TITLE} title would have been inherited by {HEIR_nameFull} according to the succession laws of {FACTION_name}, but {HEIR_pronoun} already had a {HIGHERTITLE} title. -->
+  <LetterTitleInheritance_NoEffectHigherTitle>Gelar {TITLE} {PAWN_possessive} akan diwarisi oleh {HEIR_nameFull} sesuai hukum suksesi {FACTION_name}, tetapi {HEIR_pronoun} sudah memiliki gelar {HIGHERTITLE}.</LetterTitleInheritance_NoEffectHigherTitle>
+  <!-- EN: {PAWN_possessive} {TITLE} title will be inherited by {HEIR_nameFull} upon completion of a bestowing ceremony, according to the succession laws of {FACTION_name}. -->
+  <LetterTitleInheritance_WasInherited>Gelar {TITLE} {PAWN_possessive} akan diwarisi oleh {HEIR_nameFull} setelah upacara pemberian gelar selesai, sesuai dengan hukum suksesi {FACTION_name}.</LetterTitleInheritance_WasInherited>
+  <!-- EN: {PAWN_possessive} {TITLE} title was not inherited by anyone, since {PAWN_pronoun} had no designated heir for this title. -->
+  <LetterTitleInheritance_NoHeirFound>Gelar {TITLE} {PAWN_possessive} tidak diwarisi oleh siapa pun, karena {PAWN_pronoun} tidak memiliki ahli waris yang ditetapkan untuk gelar ini.</LetterTitleInheritance_NoHeirFound>
+  <!-- EN: Lawbreaker: {PAWN_labelShort} -->
+  <LetterLawViolationDetectedLabel>Pelanggar hukum: {PAWN_labelShort}</LetterLawViolationDetectedLabel>
+  <!-- EN: {FACTION_name} has detected {PAWN_labelShort}'s illegal use of: {CULPRIT} (detection chance {CHANCE}).\n\nAccording to the laws of {FACTION_name}, only those who hold the title of {TITLE} are allowed to use {CULPRIT}.\n\nAs a penalty, your faction relations have fallen by {GOODWILL}. -->
+  <LetterLawViolationDetectedForbiddenThingUse>{FACTION_name} mendeteksi penggunaan ilegal {PAWN_labelShort} atas: {CULPRIT} (peluang deteksi {CHANCE}).\n\nMenurut hukum {FACTION_name}, hanya mereka yang memegang gelar {TITLE} yang diizinkan menggunakan {CULPRIT}.\n\nSebagai hukuman, hubungan faksimu telah turun sebesar {GOODWILL}.</LetterLawViolationDetectedForbiddenThingUse>
+  <!-- EN: Wild decree -->
+  <WildDecree>Dekrit liar</WildDecree>
+  <!-- EN: {0_nameIndef} issues decree -->
+  <LetterLabelRandomDecree>{0_nameIndef} mengeluarkan dekrit</LetterLabelRandomDecree>
+  <!-- EN: {0_nameIndef}, in an attempt to release {0_possessive} stress, has issued a wild royal decree and is now demanding that it be carried out.\n    \nIf it isn't carried out in good time, {0_nameIndef} will become very unhappy. -->
+  <LetterDecreeMentalBreak>{0_nameIndef}, dalam upaya melepaskan stres {0_possessive}, telah mengeluarkan dekrit kerajaan liar dan kini menuntut agar dekrit itu dilaksanakan.\n    \nJika tidak dilaksanakan dalam waktu yang tepat, {0_nameIndef} akan menjadi sangat tidak bahagia.</LetterDecreeMentalBreak>
+  <!-- EN: {0_nameIndef}, in order to affirm {0_possessive} title of {0_bestRoyalTitleIndef}, has issued a decree and is now demanding that it be carried out.\n    \nIf it isn't carried out in good time, {0_nameIndef} will become very unhappy. -->
+  <LetterRandomDecree>{0_nameIndef}, untuk menegaskan gelar {0_bestRoyalTitleIndef} {0_possessive}, telah mengeluarkan dekrit dan kini menuntut agar dekrit itu dilaksanakan.\n    \nJika tidak dilaksanakan dalam waktu yang tepat, {0_nameIndef} akan menjadi sangat tidak bahagia.</LetterRandomDecree>
+  <!-- EN: The decree is titled "{0}". -->
+  <LetterDecree_Quest>Dekrit berjudul "{0}".</LetterDecree_Quest>
+  <!-- EN: {PAWN_nameDef} was lent to {FACTION}. They will return the body of {PAWN_nameDef} shortly. -->
+  <LentColonistDied>{PAWN_nameDef} dipinjamkan kepada {FACTION}. Mereka akan mengembalikan mayat {PAWN_nameDef} tidak lama lagi.</LentColonistDied>
+  <!-- EN: Psylink gained -->
+  <LetterLabelPsylinkLevelGained>Psilink diperoleh</LetterLabelPsylinkLevelGained>
+  <!-- EN: {USER_labelShort} has gained {USER_possessive} first level of psylink! {USER_pronoun} is now a psycaster.\n\nTo use psychic powers, {USER_labelShort} must build up psyfocus through meditation. The effectiveness of this meditation is increased if the person can focus on a specific object while meditating.\n\nDifferent people are able to focus on different objects. This depend on the person's backstories, traits, and titles. For example:\n\n- Psycasters with royal titles meditate on their thrones.\n- Psycasters with tribal childhoods meditate to anima trees and nature shrines.\n- Ascetic psycasters meditate to blank walls.\n- Psychopathic psycasters meditate to graves, ideally with a loved one inside.\n\nYou can see someone's meditation focus types by looking at their info card with the 'i' button. -->
+  <LetterPsylinkLevelGained_First>{USER_labelShort} memperoleh level psilink pertama {USER_possessive}! {USER_pronoun} kini menjadi seorang psikaster.\n\nUntuk menggunakan kekuatan psikis, {USER_labelShort} harus membangun fokus psi melalui meditasi. Efektivitas meditasi ini meningkat jika orang tersebut dapat fokus pada objek tertentu saat bermeditasi.\n\nOrang yang berbeda dapat fokus pada objek yang berbeda. Hal ini bergantung pada latar belakang, ciri, dan gelar orang tersebut. Sebagai contoh:\n\n- Psikaster dengan gelar kerajaan bermeditasi di takhta mereka.\n- Psikaster dengan masa kanak-kanak suku bermeditasi pada pohon anima dan tempat suci alam.\n- Psikaster asketis bermeditasi pada dinding polos.\n- Psikaster psikopat bermeditasi pada kuburan, idealnya dengan orang yang dicintai di dalamnya.\n\nKamu dapat melihat jenis fokus meditasi seseorang dengan melihat kartu infonya melalui tombol 'i'.</LetterPsylinkLevelGained_First>
+  <!-- EN: {USER_labelShort} has gained a new level of psylink! {USER_pronoun} can now use psychic powers of that higher level, but {USER_pronoun} needs to learn them first. -->
+  <LetterPsylinkLevelGained_NotFirst>{USER_labelShort} memperoleh level psilink baru! {USER_pronoun} kini dapat menggunakan kekuatan psikis level lebih tinggi itu, tetapi {USER_pronoun} harus mempelajarinya terlebih dahulu.</LetterPsylinkLevelGained_NotFirst>
+  <!-- EN: Upon gaining the new psylink level, {USER_labelShort} automatically learned these psychic powers: {2} -->
+  <LetterPsylinkLevelGained_PsycastLearned>Dengan memperoleh level psilink baru, {USER_labelShort} otomatis mempelajari kekuatan psikis berikut: {2}</LetterPsylinkLevelGained_PsycastLearned>
+  <!-- EN: Thanks to {CASTER_nameIndef}'s psychic suggestion, {PAWN_nameIndef} has experienced an inspiration! -->
+  <LetterPsychicInspiration>Berkat saran psikis {CASTER_nameIndef}, {PAWN_nameIndef} mengalami inspirasi!</LetterPsychicInspiration>
+  <!-- EN: Bestowing ceremony expired -->
+  <LetterLabelBestowingCeremonyExpired>Upacara pemberian gelar kedaluwarsa</LetterLabelBestowingCeremonyExpired>
+  <!-- EN: {TARGET_definite} did not show up to the bestowing ceremony. The ceremony has been cancelled. -->
+  <LetterTextBestowingCeremonyExpired>{TARGET_definite} tidak hadir dalam upacara pemberian gelar. Upacara dibatalkan.</LetterTextBestowingCeremonyExpired>
+  <!-- EN: {TARGET_definite}'s title changed -->
+  <LetterLabelBestowingCeremonyTitleUpdated>Gelar {TARGET_definite} berubah</LetterLabelBestowingCeremonyTitleUpdated>
+  <!-- EN: {TARGET_definite} has gained new title since the bestowing ceremony was scheduled. In order for bestowing to match the new title, another ceremony will be scheduled soon.\n\nThe new bestowing ceremony will include the psylink rewards for all titles which were not yet awarded. -->
+  <LetterTextBestowingCeremonyTitleUpdated>{TARGET_definite} telah memperoleh gelar baru sejak upacara pemberian gelar dijadwalkan. Agar pemberian gelar sesuai dengan gelar baru itu, upacara lain akan segera dijadwalkan.\n\nUpacara pemberian gelar baru akan menyertakan hadiah psilink untuk semua gelar yang belum diberikan.</LetterTextBestowingCeremonyTitleUpdated>
+  <!-- EN: {PAWN_labelShort} received {1} honor as a sign of respect from {FACTION_name}, for gathering {3} spectators. -->
+  <LetterPartBestowingExtraHonor>{PAWN_labelShort} menerima {1} kehormatan sebagai tanda penghormatan dari {FACTION_name}, karena mengumpulkan {3} penonton.</LetterPartBestowingExtraHonor>
+  <!-- EN: {PAWN_labelShort} received no extra honor since there weren't many spectators. -->
+  <LetterPartNoExtraHonor>{PAWN_labelShort} tidak menerima kehormatan ekstra karena tidak banyak penonton.</LetterPartNoExtraHonor>
+  <!-- EN: All viewers of the ceremony received a mood bonus. -->
+  <LetterPartMoodBonus>Semua penonton upacara menerima bonus suasana hati.</LetterPartMoodBonus>
+  <!-- EN: Who should be credited with {0} for defeating the bandit camp? -->
+  <LetterTextHonorAward_BanditCamp>Siapa yang pantas dikreditkan dengan {0} karena mengalahkan kamp penjahat?</LetterTextHonorAward_BanditCamp>
+  <!-- EN: Shuttle crashed -->
+  <LetterLabelShuttleCrashed>Pesawat ulang alik jatuh</LetterLabelShuttleCrashed>
+  <!-- EN: A shuttle has crashed nearby -->
+  <LetterTextShuttleCrashed>Sebuah pesawat ulang alik telah jatuh di dekat sini</LetterTextShuttleCrashed>
+  <!-- EN: Transport pod crash: {0_nameDef} -->
+  <LetterLabelWandererJoinsAbasia>Kapsul transportasi jatuh: {0_nameDef}</LetterLabelWandererJoinsAbasia>
+  <!-- EN: A {0_title} named {0_nameDef} is crashing in a transport pod nearby.\n\n{0_nameDef} is suffering from {1_label} and will be unable to walk.\n\n{0_pronoun} will recover naturally after many days. There is also a chance of a lucky quick recovery. {1_label} can also be cured by a special operation which requires a large amount of glitterworld medicine.\n\n{0_pronoun} is willing to contribute once {0_pronoun} has recovered, but will not leave voluntarily. If you don't want {0_nameDef}, you can banish {0_objective}, sell {0_objective} into slavery or leave {0_objective} to die. However, your other colonists may find this disturbing. -->
+  <LetterTextWandererJoinsAbasia>Seorang {0_title} bernama {0_nameDef} jatuh dalam kapsul transportasi di dekat sini.\n\n{0_nameDef} menderita {1_label} dan tidak akan dapat berjalan.\n\n{0_pronoun} akan pulih secara alami setelah banyak hari. Ada juga peluang pemulihan cepat yang beruntung. {1_label} juga dapat disembuhkan dengan operasi khusus yang membutuhkan jumlah besar obat berkilau.\n\n{0_pronoun} bersedia membantu setelah {0_pronoun} pulih, tetapi tidak akan pergi secara sukarela. Jika kamu tidak menginginkan {0_nameDef}, kamu dapat mengasingkan {0_objective}, menjual {0_objective} menjadi budak, atau membiarkan {0_objective} mati. Namun, kolonismu yang lain mungkin menganggap hal itu mengganggu.</LetterTextWandererJoinsAbasia>
+</LanguageData>

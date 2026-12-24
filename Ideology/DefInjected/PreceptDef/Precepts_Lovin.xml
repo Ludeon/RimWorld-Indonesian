@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: free and approved -->
+  <Lovin_FreeApproved.label>bebas dan disetujui</Lovin_FreeApproved.label>
+  <!-- EN: The physical act of love is a noble thing, no matter who does it with whom. -->
+  <Lovin_FreeApproved.description>Perbuatan fisik bercinta adalah hal yang mulia, tidak peduli siapa melakukannya dengan siapa.</Lovin_FreeApproved.description>
+  <!-- EN: horrible -->
+  <Lovin_Horrible.label>mengerikan</Lovin_Horrible.label>
+  <!-- EN: The physical act of lust is vile, though within marriage it is necessary. -->
+  <Lovin_Horrible.description>Perbuatan fisik nafsu adalah keji, meskipun di dalam pernikahan itu perlu.</Lovin_Horrible.description>
+  <!-- EN: Lustful act with non-spouse -->
+  <Lovin_Horrible.comps.1.description>Perbuatan nafsu dengan non-pasangan</Lovin_Horrible.comps.1.description>
+  <!-- EN: Lustful act with spouse -->
+  <Lovin_Horrible.comps.3.description>Perbuatan nafsu dengan pasangan</Lovin_Horrible.comps.3.description>
+  <!-- EN: prohibited -->
+  <Lovin_Prohibited.label>dilarang</Lovin_Prohibited.label>
+  <!-- EN: The physical act of lust is always vile, disgusting, and wrong. -->
+  <Lovin_Prohibited.description>Perbuatan fisik nafsu selalu keji, menjijikkan, dan salah.</Lovin_Prohibited.description>
+  <!-- EN: Lustful act -->
+  <Lovin_Prohibited.comps.1.description>Perbuatan nafsu</Lovin_Prohibited.comps.1.description>
+  <!-- EN: spouse only (mild) -->
+  <Lovin_SpouseOnly_Mild.label>hanya pasangan (ringan)</Lovin_SpouseOnly_Mild.label>
+  <!-- EN: Though it's understandable to make love with another outside of marriage, it's not a good thing. -->
+  <Lovin_SpouseOnly_Mild.description>Meski dapat dimengerti bercinta dengan orang lain di luar pernikahan, itu bukan hal yang baik.</Lovin_SpouseOnly_Mild.description>
+  <!-- EN: Lustful act with non-spouse -->
+  <Lovin_SpouseOnly_Mild.comps.1.description>Perbuatan nafsu dengan non-pasangan</Lovin_SpouseOnly_Mild.comps.1.description>
+  <!-- EN: spouse only (moderate) -->
+  <Lovin_SpouseOnly_Moderate.label>hanya pasangan (sedang)</Lovin_SpouseOnly_Moderate.label>
+  <!-- EN: To make love with another outside of marriage is wrong. -->
+  <Lovin_SpouseOnly_Moderate.description>Bercinta dengan orang lain di luar pernikahan adalah salah.</Lovin_SpouseOnly_Moderate.description>
+  <!-- EN: Lustful act with non-spouse -->
+  <Lovin_SpouseOnly_Moderate.comps.1.description>Perbuatan nafsu dengan non-pasangan</Lovin_SpouseOnly_Moderate.comps.1.description>
+  <!-- EN: spouse only (strict) -->
+  <Lovin_SpouseOnly_Strict.label>hanya pasangan (ketat)</Lovin_SpouseOnly_Strict.label>
+  <!-- EN: To make love with another outside of marriage is deeply immoral. -->
+  <Lovin_SpouseOnly_Strict.description>Bercinta dengan orang lain di luar pernikahan sangat tidak bermoral.</Lovin_SpouseOnly_Strict.description>
+  <!-- EN: Lustful act with non-spouse -->
+  <Lovin_SpouseOnly_Strict.comps.1.description>Perbuatan nafsu dengan non-pasangan</Lovin_SpouseOnly_Strict.comps.1.description>
+</LanguageData>

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: animus stone -->
+  <AnimusStone.label>batu animus</AnimusStone.label>
+  <!-- EN: An ancient jade stone marked with sacred tribal carvings. Tribal psycasters can focus on these stones during meditation to increase their psyfocus gain more than a typical nature shrine.\n\nDifferent tribal cultures tell different stories about these stones, but most agree that they were crafted by an ancient world spirit during a time of great power. Since they look like natural objects to unobservant outsiders, raiders will generally ignore them. -->
+  <AnimusStone.description>Batu giok kuno yang ditandai ukiran suku yang sakral. Psikaster suku dapat fokus pada batu-batu ini selama meditasi untuk meningkatkan perolehan fokus psi mereka lebih dari tempat suci alam biasa.\n\nBudaya suku yang berbeda bercerita berbeda tentang batu-batu ini, tetapi sebagian besar setuju bahwa batu itu dibuat oleh roh dunia kuno pada masa kekuatan besar. Karena tampak seperti objek alami bagi orang luar yang tidak jeli, para penyerang umumnya mengabaikannya.</AnimusStone.description>
+  <!-- EN: meditation spot -->
+  <MeditationSpot.label>tempat meditasi</MeditationSpot.label>
+  <!-- EN: Designates a spot for meditation. Psycasters can meditate here to gain psyfocus. If a focus object like a sculpture is nearby, the psycaster will be able to focus on it to boost their psyfocus gain. However, different people are able to use different focus objects. -->
+  <MeditationSpot.description>Menetapkan sebuah tempat untuk meditasi. Psikaster dapat bermeditasi di sini untuk memperoleh fokus psi. Jika objek fokus seperti patung berada di dekatnya, psikaster akan dapat fokus ke objek itu untuk meningkatkan perolehan fokus psi. Namun, orang yang berbeda dapat menggunakan objek fokus yang berbeda.</MeditationSpot.description>
+  <!-- EN: large nature shrine -->
+  <NatureShrine_Large.label>tempat suci alam besar</NatureShrine_Large.label>
+  <!-- EN: A large shrine for honoring spiritual beings. Tribal psycasters can focus on this shrine while meditating to increase psyfocus gain. Nature shrines lose their power if they are close to artificial structures, so they are always built in nature. Since they look like natural objects to unobservant outsiders, raiders will generally ignore them. -->
+  <NatureShrine_Large.description>Tempat suci besar untuk menghormati makhluk spiritual. Psikaster suku dapat fokus pada tempat suci ini selama meditasi untuk meningkatkan perolehan fokus psi. Tempat suci alam kehilangan kekuatannya jika berada dekat struktur buatan, jadi tempat suci itu selalu dibangun di alam. Karena tampak seperti objek alami bagi orang luar yang tidak jeli, para penyerang umumnya mengabaikannya.</NatureShrine_Large.description>
+  <!-- EN: small nature shrine -->
+  <NatureShrine_Small.label>tempat suci alam kecil</NatureShrine_Small.label>
+  <!-- EN: A small shrine for honoring spiritual beings. Tribal psycasters can focus on this shrine while meditating to increase psyfocus gain. Nature shrines lose their power if they are close to artificial structures, so they are always built in nature. Since they look like natural objects to unobservant outsiders, raiders will generally ignore them. -->
+  <NatureShrine_Small.description>Tempat suci kecil untuk menghormati makhluk spiritual. Psikaster suku dapat fokus pada tempat suci ini selama meditasi untuk meningkatkan perolehan fokus psi. Tempat suci alam kehilangan kekuatannya jika berada dekat struktur buatan, jadi tempat suci itu selalu dibangun di alam. Karena tampak seperti objek alami bagi orang luar yang tidak jeli, para penyerang umumnya mengabaikannya.</NatureShrine_Small.description>
+  <!-- EN: ship landing beacon -->
+  <ShipLandingBeacon.label>beacon pendaratan kapal</ShipLandingBeacon.label>
+  <!-- EN: Marks the corner of a landing area. Four of these placed at the corners of a clear area (minimum 9x9) create a landing pad. Spacecraft usually land on pads if possible. -->
+  <ShipLandingBeacon.description>Menandai sudut sebuah area pendaratan. Empat beacon yang dipasang di sudut area bersih (minimum 9x9) menciptakan satu landasan pesawat. Pesawat luar angkasa biasanya mendarat di landasan jika memungkinkan.</ShipLandingBeacon.description>
+</LanguageData>

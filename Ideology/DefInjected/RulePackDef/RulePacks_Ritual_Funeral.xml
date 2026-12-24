@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>r_ritualName(p=2)-&gt;[memeAdjective] [funeral]</li>
+    <li>r_ritualName-&gt;[funeral] of [chosenTheme]</li>
+    <li>r_ritualName-&gt;[chosenAdjective] [funeral]</li>
+    <li>r_ritualName-&gt;[keyDeity]'s [funeral]</li>
+    <li>r_ritualName-&gt;[funeral] of [keyDeity]</li>
+    <li>r_ritualName-&gt;[funeral] of [memeConcept]</li>
+    <li>r_ritualName-&gt;[funeral] of [chosenIdeoName]</li>
+    <li>r_ritualName(p=0.01)-&gt;funeral</li>
+    <li>funeral-&gt;funeral</li>
+    <li>funeral-&gt;mourning</li>
+    <li>funeral-&gt;eulogy</li>
+    <li>funeral-&gt;burial</li>
+    <li>funeral-&gt;interment</li>
+    <li>funeral-&gt;requiem</li>
+  -->
+  <NamerRitualFuneral.rulePack.rulesStrings>
+    <li>r_ritualName(p=2)-&gt;[memeAdjective] [funeral]</li>
+    <li>r_ritualName-&gt;[funeral] dari [chosenTheme]</li>
+    <li>r_ritualName-&gt;[chosenAdjective] [funeral]</li>
+    <li>r_ritualName-&gt;[funeral] milik [keyDeity]</li>
+    <li>r_ritualName-&gt;[funeral] dari [keyDeity]</li>
+    <li>r_ritualName-&gt;[funeral] dari [memeConcept]</li>
+    <li>r_ritualName-&gt;[funeral] dari [chosenIdeoName]</li>
+    <li>r_ritualName(p=0.01)-&gt;pemakaman</li>
+    <li>funeral-&gt;pemakaman</li>
+    <li>funeral-&gt;berkabung</li>
+    <li>funeral-&gt;sanah</li>
+    <li>funeral-&gt;penguburan</li>
+    <li>funeral-&gt;pemakaman</li>
+    <li>funeral-&gt;rekuiem</li>
+  </NamerRitualFuneral.rulePack.rulesStrings>
+</LanguageData>

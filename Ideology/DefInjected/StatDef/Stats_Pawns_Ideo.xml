@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: biosculpter occupant speed -->
+  <BiosculpterOccupantSpeed.label>kecepatan penghuni bioskulptor</BiosculpterOccupantSpeed.label>
+  <!-- EN: A multiplier on how quickly this person will complete a biosculpter pod cycle. -->
+  <BiosculpterOccupantSpeed.description>Pengali seberapa cepat orang ini akan menyelesaikan siklus pod bioskulptor.</BiosculpterOccupantSpeed.description>
+  <!-- EN: global certainty loss factor -->
+  <CertaintyLossFactor.label>faktor kehilangan keyakinan global</CertaintyLossFactor.label>
+  <!-- EN: A multiplier on how much certainty this person loses when someone else tries to convert them away from their ideoligion. -->
+  <CertaintyLossFactor.description>Pengali seberapa besar keyakinan orang ini hilang ketika seseorang lain mencoba mengonversi mereka keluar dari ideologinya.</CertaintyLossFactor.description>
+  <!-- EN: conversion power -->
+  <ConversionPower.label>kekuatan konversi</ConversionPower.label>
+  <!-- EN: How effective this person is at converting others to their own ideoligion. When this person attempts to convert someone else, this value multiplies the amount of certainty the other person loses. -->
+  <ConversionPower.description>Seberapa efektif orang ini mengonversi orang lain ke ideologinya sendiri. Ketika orang ini mencoba mengonversi orang lain, nilai ini mengalikan jumlah keyakinan yang hilang dari orang lain.</ConversionPower.description>
+  <!-- EN: melee dodge chance indoors dark -->
+  <MeleeDodgeChanceIndoorsDarkOffset.label>peluang menghindar melee dalam ruangan gelap</MeleeDodgeChanceIndoorsDarkOffset.label>
+  <!-- EN: An offset on melee dodge chance if the target is indoors in the dark. -->
+  <MeleeDodgeChanceIndoorsDarkOffset.description>Offset pada peluang menghindar melee bila target di dalam ruangan dalam gelap.</MeleeDodgeChanceIndoorsDarkOffset.description>
+  <!-- EN: melee dodge chance indoors lit -->
+  <MeleeDodgeChanceIndoorsLitOffset.label>peluang menghindar melee dalam ruangan terang</MeleeDodgeChanceIndoorsLitOffset.label>
+  <!-- EN: An offset on melee dodge chance if the target is indoors and lit. -->
+  <MeleeDodgeChanceIndoorsLitOffset.description>Offset pada peluang menghindar melee bila target di dalam ruangan dan terang.</MeleeDodgeChanceIndoorsLitOffset.description>
+  <!-- EN: melee dodge chance outdoors night -->
+  <MeleeDodgeChanceOutdoorsDarkOffset.label>peluang menghindar melee luar ruangan malam</MeleeDodgeChanceOutdoorsDarkOffset.label>
+  <!-- EN: An offset on melee dodge chance if the target is outdoors at night. -->
+  <MeleeDodgeChanceOutdoorsDarkOffset.description>Offset pada peluang menghindar melee bila target di luar ruangan pada malam hari.</MeleeDodgeChanceOutdoorsDarkOffset.description>
+  <!-- EN: melee dodge chance outdoors day -->
+  <MeleeDodgeChanceOutdoorsLitOffset.label>peluang menghindar melee luar ruangan siang</MeleeDodgeChanceOutdoorsLitOffset.label>
+  <!-- EN: An offset on melee dodge chance if the target is outdoors during the day. -->
+  <MeleeDodgeChanceOutdoorsLitOffset.description>Offset pada peluang menghindar melee bila target di luar ruangan pada siang hari.</MeleeDodgeChanceOutdoorsLitOffset.description>
+  <!-- EN: melee hit chance indoors dark -->
+  <MeleeHitChanceIndoorsDarkOffset.label>peluang mengenai melee dalam ruangan gelap</MeleeHitChanceIndoorsDarkOffset.label>
+  <!-- EN: An offset on melee hit chance if the target is indoors in the dark. -->
+  <MeleeHitChanceIndoorsDarkOffset.description>Offset pada peluang mengenai melee bila target di dalam ruangan dalam gelap.</MeleeHitChanceIndoorsDarkOffset.description>
+  <!-- EN: melee hit chance indoors lit -->
+  <MeleeHitChanceIndoorsLitOffset.label>peluang mengenai melee dalam ruangan terang</MeleeHitChanceIndoorsLitOffset.label>
+  <!-- EN: An offset on melee hit chance if the target is indoors and lit. -->
+  <MeleeHitChanceIndoorsLitOffset.description>Offset pada peluang mengenai melee bila target di dalam ruangan dan terang.</MeleeHitChanceIndoorsLitOffset.description>
+  <!-- EN: melee hit chance outdoors dark -->
+  <MeleeHitChanceOutdoorsDarkOffset.label>peluang mengenai melee luar ruangan gelap</MeleeHitChanceOutdoorsDarkOffset.label>
+  <!-- EN: An offset on melee hit chance if the target is outdoors at night. -->
+  <MeleeHitChanceOutdoorsDarkOffset.description>Offset pada peluang mengenai melee bila target di luar ruangan pada malam hari.</MeleeHitChanceOutdoorsDarkOffset.description>
+  <!-- EN: melee hit chance outdoors lit -->
+  <MeleeHitChanceOutdoorsLitOffset.label>peluang mengenai melee luar ruangan terang</MeleeHitChanceOutdoorsLitOffset.label>
+  <!-- EN: An offset on melee hit chance if the target is outdoors during the day. -->
+  <MeleeHitChanceOutdoorsLitOffset.description>Offset pada peluang mengenai melee bila target di luar ruangan pada siang hari.</MeleeHitChanceOutdoorsLitOffset.description>
+  <!-- EN: shooting accuracy indoors dark -->
+  <ShootingAccuracyIndoorsDarkOffset.label>akurasi tembakan dalam ruangan gelap</ShootingAccuracyIndoorsDarkOffset.label>
+  <!-- EN: An offset on shooting accuracy if the target is indoors in the dark. -->
+  <ShootingAccuracyIndoorsDarkOffset.description>Offset pada akurasi tembakan bila target di dalam ruangan dalam gelap.</ShootingAccuracyIndoorsDarkOffset.description>
+  <!-- EN: shooting accuracy indoors lit -->
+  <ShootingAccuracyIndoorsLitOffset.label>akurasi tembakan dalam ruangan terang</ShootingAccuracyIndoorsLitOffset.label>
+  <!-- EN: An offset on shooting accuracy if the target is indoors and lit. -->
+  <ShootingAccuracyIndoorsLitOffset.description>Offset pada akurasi tembakan bila target di dalam ruangan dan terang.</ShootingAccuracyIndoorsLitOffset.description>
+  <!-- EN: shooting accuracy outdoors dark -->
+  <ShootingAccuracyOutdoorsDarkOffset.label>akurasi tembakan luar ruangan gelap</ShootingAccuracyOutdoorsDarkOffset.label>
+  <!-- EN: An offset on shooting accuracy if the target is outdoors at night. -->
+  <ShootingAccuracyOutdoorsDarkOffset.description>Offset pada akurasi tembakan bila target di luar ruangan pada malam hari.</ShootingAccuracyOutdoorsDarkOffset.description>
+  <!-- EN: shooting accuracy outdoors lit -->
+  <ShootingAccuracyOutdoorsLitOffset.label>akurasi tembakan luar ruangan siang</ShootingAccuracyOutdoorsLitOffset.label>
+  <!-- EN: An offset on shooting accuracy if the target is outdoors during the day. -->
+  <ShootingAccuracyOutdoorsLitOffset.description>Offset pada akurasi tembakan bila target di luar ruangan pada siang hari.</ShootingAccuracyOutdoorsLitOffset.description>
+  <!-- EN: ideoligion spread chance -->
+  <SocialIdeoSpreadFrequencyFactor.label>peluang penyebaran ideologi</SocialIdeoSpreadFrequencyFactor.label>
+  <!-- EN: A multiplier on the chance that this person will try to convert other people to their own ideoligion. -->
+  <SocialIdeoSpreadFrequencyFactor.description>Pengali peluang orang ini akan mencoba mengonversi orang lain ke ideologinya sendiri.</SocialIdeoSpreadFrequencyFactor.description>
+</LanguageData>

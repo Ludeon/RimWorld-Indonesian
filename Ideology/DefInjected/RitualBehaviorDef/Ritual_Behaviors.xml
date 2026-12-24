@@ -1,0 +1,205 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: target -->
+  <BlindingCeremony.roles.0.label>target</BlindingCeremony.roles.0.label>
+  <!-- EN: the person to blind -->
+  <BlindingCeremony.roles.0.missingDesc>orang yang akan dibutakan</BlindingCeremony.roles.0.missingDesc>
+  <!-- EN: cutter -->
+  <BlindingCeremony.roles.1.label>pemotong</BlindingCeremony.roles.1.label>
+  <!-- EN: the person who performs the blinding -->
+  <BlindingCeremony.roles.1.missingDesc>orang yang melakukan pembuatan buta</BlindingCeremony.roles.1.missingDesc>
+  <!-- EN: Target is not reachable. -->
+  <BlindingCeremony.stages.0.failTriggers.0.desc>Target tidak dapat dijangkau.</BlindingCeremony.stages.0.failTriggers.0.desc>
+  <!-- EN: escort asleep -->
+  <BlindingCeremony.stages.0.failTriggers.1.desc>pengawal tertidur</BlindingCeremony.stages.0.failTriggers.1.desc>
+  <!-- EN: participate -->
+  <BurnCircle.spectatorGerund>berpartisipasi</BurnCircle.spectatorGerund>
+  <!-- EN: Participants -->
+  <BurnCircle.spectatorsLabel>Peserta</BurnCircle.spectatorsLabel>
+  <!-- EN: participate -->
+  <CelebrationPartyDanceDrum.spectatorGerund>berpartisipasi</CelebrationPartyDanceDrum.spectatorGerund>
+  <!-- EN: Participants -->
+  <CelebrationPartyDanceDrum.spectatorsLabel>Peserta</CelebrationPartyDanceDrum.spectatorsLabel>
+  <!-- EN: Campfire is missing. -->
+  <CelebrationPartyDanceDrum.stages.0.failTriggers.0.desc>Api unggun hilang.</CelebrationPartyDanceDrum.stages.0.failTriggers.0.desc>
+  <!-- EN: Campfire is not lit. -->
+  <CelebrationPartyDanceDrum.stages.0.failTriggers.1.desc>Api unggun tidak menyala.</CelebrationPartyDanceDrum.stages.0.failTriggers.1.desc>
+  <!-- EN: No drums. -->
+  <CelebrationPartyDanceDrum.stages.0.failTriggers.2.desc>Tidak ada drum.</CelebrationPartyDanceDrum.stages.0.failTriggers.2.desc>
+  <!-- EN: participate -->
+  <CelebrationSkyLanterns.spectatorGerund>berpartisipasi</CelebrationSkyLanterns.spectatorGerund>
+  <!-- EN: Participants -->
+  <CelebrationSkyLanterns.spectatorsLabel>Peserta</CelebrationSkyLanterns.spectatorsLabel>
+  <!-- EN: participate -->
+  <CelebrationTree.spectatorGerund>berpartisipasi</CelebrationTree.spectatorGerund>
+  <!-- EN: Participants -->
+  <CelebrationTree.spectatorsLabel>Peserta</CelebrationTree.spectatorsLabel>
+  <!-- EN: speaker -->
+  <Conversion.roles.0.label>penutur</Conversion.roles.0.label>
+  <!-- EN: convertee -->
+  <Conversion.roles.1.label>yang dikonversi</Conversion.roles.1.label>
+  <!-- EN: Prisoner is not reachable. -->
+  <Conversion.stages.0.failTriggers.0.desc>Tahanan tidak dapat dijangkau.</Conversion.stages.0.failTriggers.0.desc>
+  <!-- EN: escort asleep -->
+  <Conversion.stages.0.failTriggers.1.desc>pengawal tertidur</Conversion.stages.0.failTriggers.1.desc>
+  <!-- EN: participate -->
+  <DancePartyTech.spectatorGerund>berpartisipasi</DancePartyTech.spectatorGerund>
+  <!-- EN: Participants -->
+  <DancePartyTech.spectatorsLabel>Peserta</DancePartyTech.spectatorsLabel>
+  <!-- EN: Lightball is missing. -->
+  <DancePartyTech.stages.0.failTriggers.0.desc>Lightball hilang.</DancePartyTech.stages.0.failTriggers.0.desc>
+  <!-- EN: Lightball is not powered. -->
+  <DancePartyTech.stages.0.failTriggers.1.desc>Lightball tidak teraliri daya.</DancePartyTech.stages.0.failTriggers.1.desc>
+  <!-- EN: No powered loudspeakers. -->
+  <DancePartyTech.stages.0.failTriggers.2.desc>Tidak ada speaker berdaya.</DancePartyTech.stages.0.failTriggers.2.desc>
+  <!-- EN: speaker -->
+  <DateRitual.roles.0.label>penutur</DateRitual.roles.0.label>
+  <!-- EN: participate -->
+  <DateRitual.spectatorGerund>berpartisipasi</DateRitual.spectatorGerund>
+  <!-- EN: Participants -->
+  <DateRitual.spectatorsLabel>Peserta</DateRitual.spectatorsLabel>
+  <!-- EN: {0}: The speech is over, and the party is beginning. -->
+  <DateRitual.stages.0.postAction.text>{0}: Pidato selesai, dan pesta dimulai.</DateRitual.stages.0.postAction.text>
+  <!-- EN: executioner -->
+  <Execution.roles.0.label>algojo</Execution.roles.0.label>
+  <!-- EN: an executioner -->
+  <Execution.roles.0.missingDesc>seorang algojo</Execution.roles.0.missingDesc>
+  <!-- EN: prisoner -->
+  <Execution.roles.1.label>tahanan</Execution.roles.1.label>
+  <!-- EN: a prisoner -->
+  <Execution.roles.1.missingDesc>seorang tahanan</Execution.roles.1.missingDesc>
+  <!-- EN: Spectators must be willing to watch the execution. -->
+  <Execution.spectatorFilter.description>Penonton harus bersedia menyaksikan eksekusi.</Execution.spectatorFilter.description>
+  <!-- EN: Prisoner is not reachable. -->
+  <Execution.stages.0.failTriggers.0.desc>Tahanan tidak dapat dijangkau.</Execution.stages.0.failTriggers.0.desc>
+  <!-- EN: escort asleep -->
+  <Execution.stages.0.failTriggers.1.desc>pengawal tertidur</Execution.stages.0.failTriggers.1.desc>
+  <!-- EN: participate -->
+  <FeastCannibal.spectatorGerund>berpartisipasi</FeastCannibal.spectatorGerund>
+  <!-- EN: Participants -->
+  <FeastCannibal.spectatorsLabel>Peserta</FeastCannibal.spectatorsLabel>
+  <!-- EN: speaker -->
+  <Funeral.roles.0.label>penutur</Funeral.roles.0.label>
+  <!-- EN: speaker -->
+  <GladiatorDuel.roles.0.label>penutur</GladiatorDuel.roles.0.label>
+  <!-- EN: duelist -->
+  <GladiatorDuel.roles.1.label>petarung</GladiatorDuel.roles.1.label>
+  <!-- EN: duelists -->
+  <GladiatorDuel.roles.1.categoryLabel>petarung</GladiatorDuel.roles.1.categoryLabel>
+  <!-- EN: prisoners / slaves (duelists) -->
+  <GladiatorDuel.roles.1.missingDesc>tahanan / budak (petarung)</GladiatorDuel.roles.1.missingDesc>
+  <!-- EN: duelist -->
+  <GladiatorDuel.roles.2.label>petarung</GladiatorDuel.roles.2.label>
+  <!-- EN: duelists -->
+  <GladiatorDuel.roles.2.categoryLabel>petarung</GladiatorDuel.roles.2.categoryLabel>
+  <!-- EN: prisoners / slaves (duelists) -->
+  <GladiatorDuel.roles.2.missingDesc>tahanan / budak (petarung)</GladiatorDuel.roles.2.missingDesc>
+  <!-- EN: duelist escort -->
+  <GladiatorDuel.roles.3.label>pengawal petarung</GladiatorDuel.roles.3.label>
+  <!-- EN: duelist escorts -->
+  <GladiatorDuel.roles.3.categoryLabel>pengawal petarung</GladiatorDuel.roles.3.categoryLabel>
+  <!-- EN: non-downed colonists capable of hauling -->
+  <GladiatorDuel.roles.3.missingDesc>kolonis tidak tumbang yang mampu mengangkut</GladiatorDuel.roles.3.missingDesc>
+  <!-- EN: duelist escort -->
+  <GladiatorDuel.roles.4.label>pengawal petarung</GladiatorDuel.roles.4.label>
+  <!-- EN: duelist escorts -->
+  <GladiatorDuel.roles.4.categoryLabel>pengawal petarung</GladiatorDuel.roles.4.categoryLabel>
+  <!-- EN: non-downed colonists capable of hauling -->
+  <GladiatorDuel.roles.4.missingDesc>kolonis tidak tumbang yang mampu mengangkut</GladiatorDuel.roles.4.missingDesc>
+  <!-- EN: participate -->
+  <GladiatorDuel.spectatorGerund>berpartisipasi</GladiatorDuel.spectatorGerund>
+  <!-- EN: Spectators -->
+  <GladiatorDuel.spectatorsLabel>Penonton</GladiatorDuel.spectatorsLabel>
+  <!-- EN: Duelist is not reachable. -->
+  <GladiatorDuel.stages.2.failTriggers.0.desc>Petarung tidak dapat dijangkau.</GladiatorDuel.stages.2.failTriggers.0.desc>
+  <!-- EN: escort asleep -->
+  <GladiatorDuel.stages.2.failTriggers.1.desc>pengawal tertidur</GladiatorDuel.stages.2.failTriggers.1.desc>
+  <!-- EN: escort asleep -->
+  <GladiatorDuel.stages.2.failTriggers.2.desc>pengawal tertidur</GladiatorDuel.stages.2.failTriggers.2.desc>
+  <!-- EN: {SPEAKER_labelShort} is giving {RITUAL_labelIndef}. \nIf all goes well, listeners will feel inspired, and gain respect for {SPEAKER_labelShort}. If it goes poorly, the speech will do social damage. Positive effects are reduced for non-{IDEOMEMBERS}. -->
+  <LeaderSpeech.letterText>{SPEAKER_labelShort} sedang memberi {RITUAL_labelIndef}.\n\nBila berjalan baik, pendengar akan merasa terinspirasi, dan memperoleh rasa hormat kepada {SPEAKER_labelShort}. Bila berjalan buruk, pidato akan menimbulkan kerusakan sosial. Efek positif berkurang untuk non-{IDEOMEMBERS}.</LeaderSpeech.letterText>
+  <!-- EN: {RITUAL_labelCap} -->
+  <LeaderSpeech.letterTitle>{RITUAL_labelCap}</LeaderSpeech.letterTitle>
+  <!-- EN: speaker -->
+  <LeaderSpeech.roles.0.label>penutur</LeaderSpeech.roles.0.label>
+  <!-- EN: role changer -->
+  <RoleChange.roles.0.label>pengganti peran</RoleChange.roles.0.label>
+  <!-- EN: a role changer -->
+  <RoleChange.roles.0.missingDesc>seorang pengganti peran</RoleChange.roles.0.missingDesc>
+  <!-- EN: spectate -->
+  <RoleChange.spectatorGerund>menyaksikan</RoleChange.spectatorGerund>
+  <!-- EN: Spectators -->
+  <RoleChange.spectatorsLabel>Penonton</RoleChange.spectatorsLabel>
+  <!-- EN: sacrifice -->
+  <SacrificeAnimal.roles.0.label>korban</SacrificeAnimal.roles.0.label>
+  <!-- EN: sacrifice -->
+  <SacrificeAnimal.roles.1.label>korban</SacrificeAnimal.roles.1.label>
+  <!-- EN: an animal with body size of at least 0.8 -->
+  <SacrificeAnimal.roles.1.missingDesc>hewan dengan ukuran tubuh setidaknya 0,8</SacrificeAnimal.roles.1.missingDesc>
+  <!-- EN: participate -->
+  <SacrificeAnimal.spectatorGerund>berpartisipasi</SacrificeAnimal.spectatorGerund>
+  <!-- EN: Participants -->
+  <SacrificeAnimal.spectatorsLabel>Peserta</SacrificeAnimal.spectatorsLabel>
+  <!-- EN: Animal is not reachable. -->
+  <SacrificeAnimal.stages.0.failTriggers.0.desc>Hewan tidak dapat dijangkau.</SacrificeAnimal.stages.0.failTriggers.0.desc>
+  <!-- EN: escort asleep -->
+  <SacrificeAnimal.stages.0.failTriggers.1.desc>pengawal tertidur</SacrificeAnimal.stages.0.failTriggers.1.desc>
+  <!-- EN: sacrifice no longer dead -->
+  <SacrificeAnimal.stages.3.failTriggers.0.desc>korban tidak lagi mati</SacrificeAnimal.stages.3.failTriggers.0.desc>
+  <!-- EN: sacrifice -->
+  <SacrificePrisoner.roles.0.label>korban</SacrificePrisoner.roles.0.label>
+  <!-- EN: sacrifice -->
+  <SacrificePrisoner.roles.1.label>korban</SacrificePrisoner.roles.1.label>
+  <!-- EN: a prisoner -->
+  <SacrificePrisoner.roles.1.missingDesc>seorang tahanan</SacrificePrisoner.roles.1.missingDesc>
+  <!-- EN: participate -->
+  <SacrificePrisoner.spectatorGerund>berpartisipasi</SacrificePrisoner.spectatorGerund>
+  <!-- EN: Participants -->
+  <SacrificePrisoner.spectatorsLabel>Peserta</SacrificePrisoner.spectatorsLabel>
+  <!-- EN: Prisoner is not reachable. -->
+  <SacrificePrisoner.stages.0.failTriggers.0.desc>Tahanan tidak dapat dijangkau.</SacrificePrisoner.stages.0.failTriggers.0.desc>
+  <!-- EN: escort asleep -->
+  <SacrificePrisoner.stages.0.failTriggers.1.desc>pengawal tertidur</SacrificePrisoner.stages.0.failTriggers.1.desc>
+  <!-- EN: sacrifice no longer dead -->
+  <SacrificePrisoner.stages.3.failTriggers.0.desc>korban tidak lagi mati</SacrificePrisoner.stages.3.failTriggers.0.desc>
+  <!-- EN: target -->
+  <ScarificationCeremony.roles.0.label>target</ScarificationCeremony.roles.0.label>
+  <!-- EN: the person to scarify -->
+  <ScarificationCeremony.roles.0.missingDesc>orang yang akan diskarifikasi</ScarificationCeremony.roles.0.missingDesc>
+  <!-- EN: cutter -->
+  <ScarificationCeremony.roles.1.label>pemotong</ScarificationCeremony.roles.1.label>
+  <!-- EN: the person who performs the scarification -->
+  <ScarificationCeremony.roles.1.missingDesc>orang yang melakukan skarifikasi</ScarificationCeremony.roles.1.missingDesc>
+  <!-- EN: Target is not reachable. -->
+  <ScarificationCeremony.stages.0.failTriggers.0.desc>Target tidak dapat dijangkau.</ScarificationCeremony.stages.0.failTriggers.0.desc>
+  <!-- EN: escort asleep -->
+  <ScarificationCeremony.stages.0.failTriggers.1.desc>pengawal tertidur</ScarificationCeremony.stages.0.failTriggers.1.desc>
+  <!-- EN: participate -->
+  <SmokeCircle.spectatorGerund>berpartisipasi</SmokeCircle.spectatorGerund>
+  <!-- EN: Participants -->
+  <SmokeCircle.spectatorsLabel>Peserta</SmokeCircle.spectatorsLabel>
+  <!-- EN: connector -->
+  <TreeConnection.roles.0.label>konektor</TreeConnection.roles.0.label>
+  <!-- EN: Only adults can connect to the Gauranlen tree. -->
+  <TreeConnection.roles.0.customChildDisallowMessage>Hanya orang dewasa yang dapat terhubung dengan pohon Gauranlen.</TreeConnection.roles.0.customChildDisallowMessage>
+  <!-- EN: spectate -->
+  <TreeConnection.spectatorGerund>menyaksikan</TreeConnection.spectatorGerund>
+  <!-- EN: Spectators -->
+  <TreeConnection.spectatorsLabel>Penonton</TreeConnection.spectatorsLabel>
+  <!-- EN: judge -->
+  <Trial.roles.0.label>hakim</Trial.roles.0.label>
+  <!-- EN: convict -->
+  <Trial.roles.1.label>terdakwa</Trial.roles.1.label>
+  <!-- EN: judge -->
+  <TrialMentalState.roles.0.label>hakim</TrialMentalState.roles.0.label>
+  <!-- EN: convict -->
+  <TrialMentalState.roles.1.label>terdakwa</TrialMentalState.roles.1.label>
+  <!-- EN: judge -->
+  <TrialPrisoner.roles.0.label>hakim</TrialPrisoner.roles.0.label>
+  <!-- EN: convict -->
+  <TrialPrisoner.roles.1.label>terdakwa</TrialPrisoner.roles.1.label>
+  <!-- EN: Convicted prisoner is not reachable. -->
+  <TrialPrisoner.stages.0.failTriggers.0.desc>Tahanan terpidana tidak dapat dijangkau.</TrialPrisoner.stages.0.failTriggers.0.desc>
+  <!-- EN: escort asleep -->
+  <TrialPrisoner.stages.0.failTriggers.1.desc>pengawal tertidur</TrialPrisoner.stages.0.failTriggers.1.desc>
+</LanguageData>

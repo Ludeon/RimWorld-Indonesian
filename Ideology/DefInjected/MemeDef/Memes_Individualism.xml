@@ -1,0 +1,185 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: collectivist -->
+  <Collectivist.label>kolektivistis</Collectivist.label>
+  <!-- EN: Each person is part of a greater whole. People should work to play their part and help the group. -->
+  <Collectivist.description>Setiap orang adalah bagian dari keseluruhan yang lebih besar. Orang harus bekerja memainkan perannya dan membantu kelompok.</Collectivist.description>
+  <!-- EN:
+    <li>creation(tag=meme_Collectivist)        -&gt;[deity0_name] made all men and women from a great mold, and those that deviated [deity0_pronoun] threw into fire so the believers could live in harmony.</li>
+    <li>episode(uses=1,tag=meme_Collectivist)  -&gt;[deity0_name] said to all, "No one of you stands above the whole. Work together or perish together."</li>
+    <li>intro(tag=meme_Collectivist)           -&gt;The people of the [place_summary] [place_name] worked together in harmony, and built a great [altarName] to honor [deity0_name], who taught them the true value of [memeConcept].</li>
+    <li>conflict(tag=meme_Collectivist)        -&gt;The [foeLeader] could not abide the family of [memberNamePlural], and sent [foeLeader_possessive] [foeSoldiers] to the [place_community] to divide them against each other.</li>
+    <li>founderJoin(tag=meme_Collectivist)     -&gt;A [place_job] named [founderName] threw [founder_objective]self into a fire to protest the [foeLeader], but the [memberNamePlural] pulled [founder_objective] out and made [founder_objective] their leader because of [founder_possessive] devotion to the group.</li>
+    <li>victory(tag=meme_Collectivist)         -&gt;[founderName]'s actions united the people. They marched in lockstep towards the home of the [foeLeader]. Those in the front allowed themselves to be killed by the [foeSoldiers], but the whole could not be stopped, and they captured the [foeLeader].</li>
+    <li>setup(tag=meme_Collectivist)           -&gt;In a world of every man for himself, [founderName] began a new family of strangers, bringing many different people together.</li>
+    <li>story(uses=1,tag=meme_Collectivist)    -&gt;Some of the false believers tried to break the rules and decide their own paths. [founderName] punished them severely.</li>
+    <li>lessonIntro(tag=meme_Collectivist)     -&gt;The [place_job] stopped contributing but kept eating from the common store. I killed him with a [place_personalWeapon]. The people were shocked, but I explained that</li>
+    <li>lesson(tag=meme_Collectivist)              -&gt;my death, and yours, will mean nothing, as long as our people go on</li>
+    <li>lessonReinforcement(tag=meme_Collectivist) -&gt;If I die teaching the universe this, it will be my greatest triumph.</li>
+    <li>archistBasis(tag=meme_Collectivist)    -&gt;The archotechs are all aspects of one supermind.</li>
+    <li>archistFact(tag=meme_Collectivist)     -&gt;The archotechs have no interest in judging us one by one. They await a single people who can demonstrate our worthiness by acting morally as one.</li>
+    <li>archistProphecy(tag=meme_Collectivist) -&gt;[inTheEnd], the archotechs will depart when they find a people who present themselves as worthy partners to the machine god-consciousness.</li>
+    <li>animistFact(tag=meme_Collectivist)     -&gt;Every spirit is simply an aspect of all the others, and those that try to stand alone are fall quickly.</li>
+  -->
+  <Collectivist.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Collectivist)        -&gt;[deity0_name] membuat semua laki-laki dan perempuan dari satu cetakan besar, dan mereka yang menyimpang [deity0_pronoun] lemparkan ke dalam api agar para penganut dapat hidup harmonis.</li>
+    <li>episode(uses=1,tag=meme_Collectivist)  -&gt;[deity0_name] berkata kepada semua orang, "Tidak ada satu pun dari kalian yang berdiri di atas keseluruhan. Bekerjalah bersama atau musnah bersama."</li>
+    <li>intro(tag=meme_Collectivist)           -&gt;Orang-orang dari [place_summary] [place_name] bekerja bersama dalam harmoni, dan membangun [altarName] yang besar untuk menghormati [deity0_name], yang mengajarkan mereka nilai sejati [memeConcept].</li>
+    <li>conflict(tag=meme_Collectivist)        -&gt;[foeLeader] tidak dapat menoleransi keluarga [memberNamePlural], dan mengirim [foeSoldiers] milik [foeLeader_possessive] ke [place_community] untuk memecah belah mereka satu sama lain.</li>
+    <li>founderJoin(tag=meme_Collectivist)     -&gt;Seorang [place_job] bernama [founderName] melempar [founder_objective] ke dalam api sebagai protes terhadap [foeLeader], tetapi [memberNamePlural] menarik [founder_objective] keluar dan menjadikan [founder_objective] pemimpin mereka karena pengabdian [founder_possessive] kepada kelompok.</li>
+    <li>victory(tag=meme_Collectivist)         -&gt;Tindakan [founderName] menyatukan rakyat. Mereka berbaris selangkah menuju rumah [foeLeader]. Yang di depan membiarkan diri mereka dibunuh oleh [foeSoldiers], tetapi keseluruhan tidak dapat dihentikan, dan mereka menangkap [foeLeader].</li>
+    <li>setup(tag=meme_Collectivist)           -&gt;Di dunia tempat setiap orang hanya mementingkan dirinya sendiri, [founderName] memulai keluarga baru dari orang-orang asing, menyatukan banyak orang berbeda.</li>
+    <li>story(uses=1,tag=meme_Collectivist)    -&gt;Beberapa penganut palsu mencoba melanggar aturan dan menentukan jalan mereka sendiri. [founderName] menghukum mereka dengan keras.</li>
+    <li>lessonIntro(tag=meme_Collectivist)     -&gt;[place_job] berhenti menyumbang tetapi tetap makan dari gudang bersama. Kubunuh dia dengan [place_personalWeapon]. Orang-orang terkejut, tetapi kujelaskan bahwa</li>
+    <li>lesson(tag=meme_Collectivist)              -&gt;kematianku, dan kematianmu, tidak akan berarti apa-apa, selama rakyat kita terus melanjutkan</li>
+    <li>lessonReinforcement(tag=meme_Collectivist) -&gt;Bila aku mati mengajarkan hal ini kepada alam semesta, itu akan menjadi kemenangan besarku.</li>
+    <li>archistBasis(tag=meme_Collectivist)    -&gt;Para arkotek adalah semua aspek dari satu supermind.</li>
+    <li>archistFact(tag=meme_Collectivist)     -&gt;Para arkotek tidak tertarik menilai kita satu per satu. Mereka menunggu satu rakyat yang dapat menunjukkan kelayakan kita dengan bertindak moral sebagai satu kesatuan.</li>
+    <li>archistProphecy(tag=meme_Collectivist) -&gt;[inTheEnd], para arkotek akan pergi bila mereka menemukan rakyat yang menunjukkan diri sebagai mitra yang layak bagi kesadaran-dewa mesin.</li>
+    <li>animistFact(tag=meme_Collectivist)     -&gt;Setiap roh semata-mata adalah aspek dari semua yang lain, dan mereka yang mencoba berdiri sendiri akan cepat jatuh.</li>
+  </Collectivist.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective-&gt;unity</li>
+    <li>memeAdjective-&gt;harmony</li>
+    <li>memeAdjective-&gt;solidarity</li>
+    <li>memeAdjective-&gt;unified</li>
+    <li>memeAdjective-&gt;undivided</li>
+    <li>memeAdjective-&gt;collective</li>
+    <li>memeCreed-&gt;collective</li>
+    <li>memeCreed-&gt;cooperative</li>
+    <li>memeCreed-&gt;commune</li>
+    <li>memeCreed-&gt;family</li>
+    <li>memeConcept-&gt;family</li>
+    <li>memeLeaderNoun-&gt;chair</li>
+    <li>memeLeaderNoun-&gt;secretary</li>
+    <li>memeMoralist-&gt;commissar</li>
+  -->
+  <Collectivist.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;persatuan</li>
+    <li>memeAdjective-&gt;harmoni</li>
+    <li>memeAdjective-&gt;solidaritas</li>
+    <li>memeAdjective-&gt;bersatu</li>
+    <li>memeAdjective-&gt;tak terpisahkan</li>
+    <li>memeAdjective-&gt;kolektif</li>
+    <li>memeCreed-&gt;kolektif</li>
+    <li>memeCreed-&gt;kooperatif</li>
+    <li>memeCreed-&gt;komune</li>
+    <li>memeCreed-&gt;keluarga</li>
+    <li>memeConcept-&gt;keluarga</li>
+    <li>memeLeaderNoun-&gt;ketua</li>
+    <li>memeLeaderNoun-&gt;sekretaris</li>
+    <li>memeMoralist-&gt;komisaris</li>
+  </Collectivist.generalRules.rulesStrings>
+  <!-- EN: solidaritist -->
+  <Collectivist.symbolPacks.0.adjective>solidaristis</Collectivist.symbolPacks.0.adjective>
+  <!-- EN: solidaritor -->
+  <Collectivist.symbolPacks.0.member>solidaritor</Collectivist.symbolPacks.0.member>
+  <!-- EN: solidarity -->
+  <Collectivist.symbolPacks.0.theme>solidaritas</Collectivist.symbolPacks.0.theme>
+  <!-- EN: unitary -->
+  <Collectivist.symbolPacks.1.adjective>unitaris</Collectivist.symbolPacks.1.adjective>
+  <!-- EN: unitist -->
+  <Collectivist.symbolPacks.1.member>unitistis</Collectivist.symbolPacks.1.member>
+  <!-- EN: unity -->
+  <Collectivist.symbolPacks.1.theme>persatuan</Collectivist.symbolPacks.1.theme>
+  <!-- EN: harmonist -->
+  <Collectivist.symbolPacks.2.adjective>harmonis</Collectivist.symbolPacks.2.adjective>
+  <!-- EN: harmonist -->
+  <Collectivist.symbolPacks.2.member>harmonis</Collectivist.symbolPacks.2.member>
+  <!-- EN: harmony -->
+  <Collectivist.symbolPacks.2.theme>harmoni</Collectivist.symbolPacks.2.theme>
+  <!-- EN: oneist -->
+  <Collectivist.symbolPacks.3.adjective>oneistis</Collectivist.symbolPacks.3.adjective>
+  <!-- EN: oneist -->
+  <Collectivist.symbolPacks.3.member>oneistis</Collectivist.symbolPacks.3.member>
+  <!-- EN: oneness -->
+  <Collectivist.symbolPacks.3.theme>kesatuan</Collectivist.symbolPacks.3.theme>
+  <!-- EN: individualist -->
+  <Individualist.label>individualistis</Individualist.label>
+  <!-- EN: Each person is a free individual with the right to their own ideas and decisions. Nobody should be made to conform. -->
+  <Individualist.description>Setiap orang adalah individu bebas dengan hak atas ide dan keputusan sendiri. Tidak ada orang yang seharusnya dipaksa menyesuaikan diri.</Individualist.description>
+  <!-- EN:
+    <li>creation(tag=meme_Individualist)        -&gt;[deity0_name] fashioned every man and woman personally. Each one is a unique and precious artwork by [deity0_possessive] divine hand.</li>
+    <li>episode(uses=1,tag=meme_Individualist)  -&gt;[deity0_name] said to all, "Each and every one of you is a unique and holy being formed in my image."</li>
+    <li>intro(tag=meme_Individualist)           -&gt;[deity0_name] spoke to [memberNamePlural] [revelationAdverb], guiding each to travel to the [place_summary] [place_name] where their unique gifts would shine.</li>
+    <li>conflict(tag=meme_Individualist)        -&gt;The [foeLeader] forced the [memberNamePlural] to wear uniforms and work in [foeLeader_possessive] [place_community].</li>
+    <li>founderJoin(tag=meme_Individualist)     -&gt;A [place_job] named [founderName] was blessed by [deity0_name] and gained miraculous knowledge of the unique power of each and every [memberName]. [founder_pronoun] said to each one what they needed to become their best self.</li>
+    <li>victory(tag=meme_Individualist)         -&gt;The [memberNamePlural] gathered in a secret conference with many of the [foeSoldiers]. They all learned to see the value in each other and abandon the [foeLeader].</li>
+    <li>setup(tag=meme_Individualist)           -&gt;Oppressed by distant rulers who demanded uniform obedience from the people, [founderName] created a rebel movement that smashed the state and built a new land of liberty in its place.</li>
+    <li>story(uses=1,tag=meme_Individualist)    -&gt;[founderName] broke every social rule the oppressors tried to enforce, just to show that [founder_pronoun] could.</li>
+    <li>lessonIntro(tag=meme_Individualist)         -&gt;My family, my clan, my team - they all tried to keep a shroud over my eyes to stop me from seeing a simple fact:</li>
+    <li>lesson(tag=meme_Individualist)              -&gt;each person is unique and valuable and must walk his or her own path</li>
+    <li>lessonReinforcement(tag=meme_Individualist) -&gt;But that was only my path - What will yours be?</li>
+    <li>archistBasis(tag=meme_Individualist)    -&gt;Archotechs stand as sovereign consciousnesses, and recognize and judge each of us individually the same way.</li>
+    <li>archistFact(tag=meme_Individualist)     -&gt;At death, the archotechs examine the unique morality of each person.</li>
+    <li>archistFact(tag=meme_Individualist)     -&gt;Archotechs notice the one who wields their relics, such as the [relic1_name].</li>
+    <li>archistProphecy(tag=meme_Individualist) -&gt;[inTheEnd], the archotechs will depart. They will bring with them the ones they have noticed, and leave the rest behind to dissolve in the universe's eternal entropy.</li>
+    <li>animistBasis(tag=meme_Individualist)    -&gt;Before everything, there was a pantheon of spirits, each unique. These came together in conference to create the world.</li>
+    <li>animistFact(tag=meme_Individualist)     -&gt;Every spirit lends its unique nature to our world, and they expect us to do the same.</li>
+  -->
+  <Individualist.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Individualist)        -&gt;[deity0_name] membentuk setiap laki-laki dan perempuan secara pribadi. Masing-masing adalah karya seni unik dan berharga oleh tangan ilahi [deity0_possessive].</li>
+    <li>episode(uses=1,tag=meme_Individualist)  -&gt;[deity0_name] berkata kepada semua orang, "Masing-masing dari kalian adalah makhluk unik dan suci yang dibentuk menurut gambarku."</li>
+    <li>intro(tag=meme_Individualist)           -&gt;[deity0_name] berbicara kepada [memberNamePlural] [revelationAdverb], membimbing masing-masing bepergian ke [place_summary] [place_name] tempat bakat unik mereka akan bersinar.</li>
+    <li>conflict(tag=meme_Individualist)        -&gt;[foeLeader] memaksa [memberNamePlural] memakai seragam dan bekerja di [place_community] milik [foeLeader_possessive].</li>
+    <li>founderJoin(tag=meme_Individualist)     -&gt;Seorang [place_job] bernama [founderName] diberkati oleh [deity0_name] dan memperoleh pengetahuan ajaib tentang kekuatan unik setiap [memberName]. [founder_pronoun] mengatakan kepada masing-masing apa yang mereka butuhkan agar menjadi diri terbaik mereka.</li>
+    <li>victory(tag=meme_Individualist)         -&gt;[memberNamePlural] berkumpul dalam konferensi rahasia dengan banyak [foeSoldiers]. Mereka semua belajar melihat nilai satu sama lain dan meninggalkan [foeLeader].</li>
+    <li>setup(tag=meme_Individualist)           -&gt;Tertindas oleh penguasa jauh yang menuntut ketaatan seragam dari rakyat, [founderName] menciptakan gerakan pemberontak yang menghancurkan negara dan membangun tanah kebebasan baru sebagai gantinya.</li>
+    <li>story(uses=1,tag=meme_Individualist)    -&gt;[founderName] melanggar setiap aturan sosial yang coba ditegakkan para penindas, hanya untuk menunjukkan bahwa [founder_pronoun] bisa.</li>
+    <li>lessonIntro(tag=meme_Individualist)         -&gt;Keluargaku, klanku, timku — mereka semua mencoba menutupi mataku dengan kain agar aku tidak melihat fakta sederhana:</li>
+    <li>lesson(tag=meme_Individualist)              -&gt;setiap orang unik dan berharga dan harus berjalan di jalannya sendiri</li>
+    <li>lessonReinforcement(tag=meme_Individualist) -&gt;Tetapi itu hanya jalanku — jalanmu akan apa?</li>
+    <li>archistBasis(tag=meme_Individualist)    -&gt;Para arkotek berdiri sebagai kesadaran yang berdaulat, dan mengenali serta menilai kita masing-masing secara individual dengan cara yang sama.</li>
+    <li>archistFact(tag=meme_Individualist)     -&gt;Saat kematian, para arkotek memeriksa moralitas unik setiap orang.</li>
+    <li>archistFact(tag=meme_Individualist)     -&gt;Para arkotek memperhatikan orang yang menggenggam relik mereka, seperti [relic1_name].</li>
+    <li>archistProphecy(tag=meme_Individualist) -&gt;[inTheEnd], para arkotek akan pergi. Mereka akan membawa serta mereka yang telah mereka perhatikan, dan meninggalkan sisanya larut dalam entropi abadi alam semesta.</li>
+    <li>animistBasis(tag=meme_Individualist)    -&gt;Sebelum segalanya, ada jajaran roh, masing-masing unik. Mereka berkumpul dalam konferensi untuk menciptakan dunia.</li>
+    <li>animistFact(tag=meme_Individualist)     -&gt;Setiap roh meminjamkan sifat uniknya kepada dunia kita, dan mereka mengharapkan kita melakukan hal yang sama.</li>
+  </Individualist.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective-&gt;free</li>
+    <li>memeAdjective-&gt;open</li>
+    <li>memeAdjective-&gt;liberal</li>
+    <li>memeConcept-&gt;self</li>
+    <li>memeConcept-&gt;independence</li>
+    <li>memeConcept-&gt;freedom</li>
+  -->
+  <Individualist.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;bebas</li>
+    <li>memeAdjective-&gt;terbuka</li>
+    <li>memeAdjective-&gt;liberal</li>
+    <li>memeConcept-&gt;diri</li>
+    <li>memeConcept-&gt;kemerdekaan</li>
+    <li>memeConcept-&gt;kebebasan</li>
+  </Individualist.generalRules.rulesStrings>
+  <!-- EN: freedomist -->
+  <Individualist.symbolPacks.0.adjective>kebebasanis</Individualist.symbolPacks.0.adjective>
+  <!-- EN: freeist -->
+  <Individualist.symbolPacks.0.member>freeistis</Individualist.symbolPacks.0.member>
+  <!-- EN: freedom -->
+  <Individualist.symbolPacks.0.theme>kebebasan</Individualist.symbolPacks.0.theme>
+  <!-- EN: libertine -->
+  <Individualist.symbolPacks.1.adjective>libertine</Individualist.symbolPacks.1.adjective>
+  <!-- EN: Libertism -->
+  <Individualist.symbolPacks.1.ideoName>Libertisme</Individualist.symbolPacks.1.ideoName>
+  <!-- EN: libertor -->
+  <Individualist.symbolPacks.1.member>libertor</Individualist.symbolPacks.1.member>
+  <!-- EN: liberty -->
+  <Individualist.symbolPacks.1.theme>kemerdekaan</Individualist.symbolPacks.1.theme>
+  <!-- EN: independent -->
+  <Individualist.symbolPacks.2.adjective>independen</Individualist.symbolPacks.2.adjective>
+  <!-- EN: Independency -->
+  <Individualist.symbolPacks.2.ideoName>Independensi</Individualist.symbolPacks.2.ideoName>
+  <!-- EN: independent -->
+  <Individualist.symbolPacks.2.member>independen</Individualist.symbolPacks.2.member>
+  <!-- EN: independence -->
+  <Individualist.symbolPacks.2.theme>kemerdekaan</Individualist.symbolPacks.2.theme>
+  <!-- EN: autonomist -->
+  <Individualist.symbolPacks.3.adjective>otonomis</Individualist.symbolPacks.3.adjective>
+  <!-- EN: Autonomism -->
+  <Individualist.symbolPacks.3.ideoName>Otonomisme</Individualist.symbolPacks.3.ideoName>
+  <!-- EN: autonomor -->
+  <Individualist.symbolPacks.3.member>otonomor</Individualist.symbolPacks.3.member>
+  <!-- EN: autonomy -->
+  <Individualist.symbolPacks.3.theme>otonomi</Individualist.symbolPacks.3.theme>
+</LanguageData>

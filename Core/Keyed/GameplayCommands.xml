@@ -1,0 +1,304 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <CommandForbid>Larang</CommandForbid>
+  <CommandAllow>Izinkan</CommandAllow>
+  <CommandForbiddenDesc>Terlarang: Kolonismu tidak boleh berinteraksi dengan benda ini. Klik untuk mengizinkan.</CommandForbiddenDesc>
+  <CommandNotForbiddenDesc>Diizinkan: Kolonismu boleh berinteraksi dengan benda ini. Klik untuk melarang.</CommandNotForbiddenDesc>
+  <CommandTogglePowerLabel>Nyalakan/matikan daya</CommandTogglePowerLabel>
+  <CommandTogglePowerDesc>Nyalakan atau matikan daya.</CommandTogglePowerDesc>
+  <CommandDesignateTogglePowerLabel>Tandai pengaturan daya</CommandDesignateTogglePowerLabel>
+  <CommandDesignateTogglePowerDesc>Tandai benda ini agar dayanya dinyalakan atau dimatikan. Seorang kolonis akan segera datang untuk mengubah sakelar.</CommandDesignateTogglePowerDesc>
+  <CommandTryReconnectLabel>Hubungkan ulang</CommandTryReconnectLabel>
+  <CommandTryReconnectDesc>Coba hubungkan ke jaringan listrik lain dalam jangkauan sambungan. Ini berguna jika benda ini terhubung ke jaringan tanpa daya padahal ada jaringan bertenaga di dekatnya.</CommandTryReconnectDesc>
+  <CommandGatherSpotToggleLabel>Titik berkumpul</CommandGatherSpotToggleLabel>
+  <CommandGatherSpotToggleDescActive>Aktif - kolonis akan berkumpul di sekitar benda ini.</CommandGatherSpotToggleDescActive>
+  <CommandGatherSpotToggleDescInactive>Nonaktif - kolonis tidak akan berkumpul di sekitar benda ini.</CommandGatherSpotToggleDescInactive>
+  <CommandDraftLabel>Perintahkan bertempur</CommandDraftLabel>
+  <CommandUndraftLabel>Hentikan perintah bertempur</CommandUndraftLabel>
+  <CommandToggleDraftDesc>Aktifkan atau hentikan perintah bertempur.\n\nOrang yang diperintah bertempur akan menerima perintah dan bertarung. Mereka tidak akan bekerja, makan, atau beristirahat.</CommandToggleDraftDesc>
+  <IsIncapped>{1_labelShort} tidak dapat berjalan.</IsIncapped>
+  <ParticipatingInRitual>{0_labelShort} sedang mengikuti {1}.</ParticipatingInRitual>
+  <CommandFireAtWillLabel>Tembak sesuka hati</CommandFireAtWillLabel>
+  <CommandFireAtWillDesc>Aktifkan atau nonaktifkan tembakan otomatis.\n\nJika dinonaktifkan, karakter ini tidak akan menembak sasaran jarak jauh secara otomatis. Ini tidak memengaruhi pertarungan jarak dekat.</CommandFireAtWillDesc>
+  <CommandClearPrioritizedWork>Hapus prioritas pekerjaan</CommandClearPrioritizedWork>
+  <CommandClearPrioritizedWorkDesc>Hapus pekerjaan yang kamu prioritaskan. Karakter akan kembali melakukan kegiatan seperti biasanya.</CommandClearPrioritizedWorkDesc>
+  <CommandCancelConstructionLabel>Batalkan</CommandCancelConstructionLabel>
+  <CommandCancelConstructionDesc>Batalkan pembangunan ini.</CommandCancelConstructionDesc>
+  <CommandGetOutOfBedLabel>Bangun dari tempat tidur</CommandGetOutOfBedLabel>
+  <CommandGetOutOfBedDesc>Bangun dari tempat tidur saat ini.</CommandGetOutOfBedDesc>
+  <CommandThingSetOwnerLabel>Tetapkan pemilik</CommandThingSetOwnerLabel>
+  <CommandBedSetOwnerDesc>Tetapkan pemilik khusus {0} untuk tempat tidur ini.</CommandBedSetOwnerDesc>
+  <CommandThroneSetOwnerDesc>Tetapkan seorang kolonis sebagai pemilik takhta ini.</CommandThroneSetOwnerDesc>
+  <CommandMeditationSpotSetOwnerDesc>Tetapkan seorang kolonis sebagai pemilik tempat meditasi ini.</CommandMeditationSpotSetOwnerDesc>
+  <CommandGraveAssignColonistLabel>Tetapkan kolonis</CommandGraveAssignColonistLabel>
+  <CommandGraveAssignColonistDesc>Tetapkan seorang kolonis sebagai pemilik makam ini.</CommandGraveAssignColonistDesc>
+  <BuildingAssign>Tetapkan</BuildingAssign>
+  <BuildingReassign>Tetapkan ulang</BuildingReassign>
+  <BuildingUnassign>Batalkan penetapan</BuildingUnassign>
+  <CommandBedSetForPrisonersLabel>Untuk tahanan</CommandBedSetForPrisonersLabel>
+  <CommandBedSetForPrisonersDesc>Tentukan apakah tempat tidur di ruangan ini digunakan oleh tahanan.</CommandBedSetForPrisonersDesc>
+  <CommandBedSetForPrisonersFailOutdoors>Hanya tempat tidur di area tertutup yang dapat ditetapkan untuk tahanan.</CommandBedSetForPrisonersFailOutdoors>
+  <CommandBedSetAsMedicalLabel>Medis</CommandBedSetAsMedicalLabel>
+  <CommandBedSetAsMedicalDesc>Tentukan apakah tempat tidur ini digunakan untuk keperluan medis.</CommandBedSetAsMedicalDesc>
+  <TurningOnPrisonerBedWarning>Mengaktifkan mode tahanan memengaruhi seluruh ruangan (karena tahanan dan kolonis tidak dapat tidur di ruangan yang sama).\n\nOrang-orang berikut akan kehilangan kepemilikan tempat tidurnya:</TurningOnPrisonerBedWarning>
+  <TurningOffPrisonerBedWarning>Menonaktifkan mode tahanan memengaruhi seluruh ruangan (karena tahanan dan kolonis tidak dapat tidur di ruangan yang sama).\n\nOrang-orang berikut akan kehilangan kepemilikan tempat tidurnya:</TurningOffPrisonerBedWarning>
+  <AreYouSure>Kamu yakin ingin melakukan ini?</AreYouSure>
+  <ChangingOwnerTypeBedWarning>Mengubah penggunaan tempat tidur memengaruhi seluruh ruangan (karena tahanan, budak, dan kolonis tidak dapat tidur di ruangan yang sama).\n\nOrang-orang berikut akan kehilangan kepemilikan tempat tidurnya:</ChangingOwnerTypeBedWarning>
+  <CommandDetonateLabel>Ledakkan</CommandDetonateLabel>
+  <CommandDetonateDesc>Mulai hitung mundur menuju ledakan.</CommandDetonateDesc>
+  <CommandHideLabel>Sembunyikan</CommandHideLabel>
+  <CommandUnhideLabel>Tampilkan</CommandUnhideLabel>
+  <CommandHidePlanDesc>Tampilkan atau sembunyikan rencana ini.\n\nKlik kanan untuk menyembunyikan atau menampilkan semua zona.</CommandHidePlanDesc>
+  <CommandHideZoneDesc>Sembunyikan atau tampilkan zona ini.\n\nKlik kanan untuk menyembunyikan atau menampilkan semua zona.</CommandHideZoneDesc>
+  <ShowAllZones>Tampilkan semua zona</ShowAllZones>
+  <HideAllZones>Sembunyikan semua zona</HideAllZones>
+  <ShowAllZoneTypes>Tampilkan semua zona {0}</ShowAllZoneTypes>
+  <HideAllZoneTypes>Sembunyikan semua zona {0}</HideAllZoneTypes>
+  <Planning>perencanaan</Planning>
+  <CommandChangeColorPlanLabel>Ubah warna</CommandChangeColorPlanLabel>
+  <CommandChangeColorPlanDesc>Ubah warna rencana ini.</CommandChangeColorPlanDesc>
+  <CommandDeletePlanLabel>Hapus</CommandDeletePlanLabel>
+  <CommandDeletePlanDesc>Hapus rencana ini.</CommandDeletePlanDesc>
+  <CommandCopyPlanLabel>Salin</CommandCopyPlanLabel>
+  <CommandCopyPlanDesc>Salin rencana ini.</CommandCopyPlanDesc>
+  <CommandCopyPlanSelectionLabel>Salin pilihan...</CommandCopyPlanSelectionLabel>
+  <CommandCopyPlanSelectionDesc>Salin semua rencana di dalam area yang dipilih.</CommandCopyPlanSelectionDesc>
+  <CommandCopyPlanSelectionMouse>Pilih area untuk disalin</CommandCopyPlanSelectionMouse>
+  <CommandCopyPlanSelectionPasteMouse>Tempel area yang dipilih</CommandCopyPlanSelectionPasteMouse>
+  <CommandDeleteZoneLabel>Hapus</CommandDeleteZoneLabel>
+  <CommandDeleteZoneDesc>Hapus zona ini.</CommandDeleteZoneDesc>
+  <CommandCopyZoneSettingsLabel>Salin pengaturan</CommandCopyZoneSettingsLabel>
+  <CommandCopyZoneSettingsDesc>Salin pengaturan penyimpanan ini ke papan klip agar dapat ditempel ke zona lain.</CommandCopyZoneSettingsDesc>
+  <CommandPasteZoneSettingsLabel>Tempel pengaturan</CommandPasteZoneSettingsLabel>
+  <CommandPasteZoneSettingsDesc>Ganti pengaturan penyimpanan ini dengan pengaturan yang sebelumnya disalin ke papan klip.</CommandPasteZoneSettingsDesc>
+  <CommandAllowSow>Izinkan penanaman</CommandAllowSow>
+  <CommandAllowSowDesc>Jika dinonaktifkan, kolonis tidak akan menanam tanaman baru di zona ini. Mereka tetap akan memanen.</CommandAllowSowDesc>
+  <CommandAllowCut>Izinkan penebangan</CommandAllowCut>
+  <CommandAllowCutDesc>Jika dinonaktifkan, kolonis tidak akan menebang tanaman di zona ini. Mereka tetap akan menanam di petak yang sudah kosong dan memanen tanaman yang sesuai dengan jenis tanaman zona tanam.</CommandAllowCutDesc>
+  <CommandSelectStoredThing>Pilih {0_label}</CommandSelectStoredThing>
+  <CommandSelectStoredThingDesc>Pilih barang yang disimpan di sini.</CommandSelectStoredThingDesc>
+  <CommandSetForceAttackTarget>Tetapkan sasaran wajib</CommandSetForceAttackTarget>
+  <CommandSetForceAttackTargetDesc>Tetapkan sasaran yang harus terus diserang menara ini selama masih bisa menyerangnya.</CommandSetForceAttackTargetDesc>
+  <CommandStopForceAttack>Hentikan serangan wajib</CommandStopForceAttack>
+  <CommandStopForceAttackDesc>Hentikan serangan wajib dan biarkan menara menembak sesuai keinginannya.</CommandStopForceAttackDesc>
+  <CommandStopAttackFailNotForceAttacking>Saat ini tidak sedang menyerang secara paksa.</CommandStopAttackFailNotForceAttacking>
+  <CommandExtractShell>Keluarkan amunisi</CommandExtractShell>
+  <CommandExtractShellDesc>Keluarkan amunisi yang sedang terpasang agar dapat diganti dengan jenis lain.</CommandExtractShellDesc>
+  <MessageTargetBeyondMaximumRange>Sasaran berada di luar jangkauan maksimum.</MessageTargetBeyondMaximumRange>
+  <MessageTargetBelowMinimumRange>Sasaran berada di bawah jangkauan minimum.</MessageTargetBelowMinimumRange>
+  <MessageTurretWontFireBecauseHoldFire>Peringatan: mortir tidak akan menembak karena diatur ke “Tahan tembakan”.</MessageTurretWontFireBecauseHoldFire>
+  <CommandShipLaunch>Luncurkan kapal</CommandShipLaunch>
+  <CommandShipLaunchDesc>Mulai rangkaian peluncuran kapal dengan konfigurasi saat ini.</CommandShipLaunchDesc>
+  <CommandShipLaunchReport>Tampilkan laporan peluncuran</CommandShipLaunchReport>
+  <CommandShipLaunchReportDesc>Tampilkan laporan kesiapan kemampuan kapal untuk diluncurkan.</CommandShipLaunchReportDesc>
+  <CommandShipStartup>Nyalakan kapal</CommandShipStartup>
+  <CommandShipStartupDesc>Bangunkan komponen kapal yang sedang hibernasi.</CommandShipStartupDesc>
+  <CommandPodEject>Bangunkan penumpang</CommandPodEject>
+  <CommandPodEjectDesc>Bangunkan orang yang tidur krio lalu keluarkan dari kapsul.</CommandPodEjectDesc>
+  <CommandPodEjectFailEmpty>Tidak berisi siapa pun.</CommandPodEjectFailEmpty>
+  <CommandToggleDoorForbid>Larang lewat</CommandToggleDoorForbid>
+  <CommandToggleDoorForbidDesc>Jika pintu dilarang, kolonis dan sekutu tidak akan melewatinya. Ini tidak memengaruhi interaksi musuh atau hewan dengan pintu.</CommandToggleDoorForbidDesc>
+  <CommandToggleDoorHoldOpen>Tahan terbuka</CommandToggleDoorHoldOpen>
+  <CommandToggleDoorHoldOpenDesc>Jika aktif, kolonis tidak akan menutup pintu setelah melewatinya.</CommandToggleDoorHoldOpenDesc>
+  <CommandResetTemp>Atur ulang</CommandResetTemp>
+  <CommandResetTempDesc>Atur ulang suhu sasaran ke suhu ruangan.</CommandResetTempDesc>
+  <CommandRaiseTempDesc>Naikkan suhu sasaran.</CommandRaiseTempDesc>
+  <CommandLowerTempDesc>Turunkan suhu sasaran.</CommandLowerTempDesc>
+  <CommandInstall>Pasang</CommandInstall>
+  <CommandInstallDesc>Benda ini sedang dikemas untuk disimpan dan diangkut. Gunakan perintah ini untuk memasangnya di lokasi akhir.</CommandInstallDesc>
+  <CommandReinstall>Pasang ulang di...</CommandReinstall>
+  <CommandReinstallDesc>Tandai benda ini untuk dilepas dan dipasang ulang di tempat lain.</CommandReinstallDesc>
+  <CommandReplant>Tanam kembali</CommandReplant>
+  <CommandReplantDesc>Pohon ini sedang dikemas untuk disimpan dan diangkut. Gunakan perintah ini untuk menanamnya di lokasi baru.</CommandReplantDesc>
+  <CommandMakeBeaconStockpileDesc>Buat zona penyimpanan di sekitar bangunan ini dengan bentuk yang sama persis seperti radius peluncuran suar.</CommandMakeBeaconStockpileDesc>
+  <CommandMakeBeaconStockpileLabel>Buat zona penyimpanan</CommandMakeBeaconStockpileLabel>
+  <CommandSunLampMakeGrowingZoneDesc>Buat zona tanam di sekitar bangunan ini dengan bentuk yang sama persis seperti radius cahaya lampu.</CommandSunLampMakeGrowingZoneDesc>
+  <CommandSunLampMakeGrowingZoneLabel>Buat zona tanam</CommandSunLampMakeGrowingZoneLabel>
+  <CommandAutoRearm>Pasang ulang otomatis</CommandAutoRearm>
+  <CommandAutoRearmDesc>Jika aktif, jebakan ini akan dipasang ulang secara otomatis setelah terpicu.</CommandAutoRearmDesc>
+  <CommandAutoRebuild_Building>Bangun ulang otomatis</CommandAutoRebuild_Building>
+  <CommandAutoRebuild_BuildingDesc>Jika aktif, {BUILDING_definite} akan dibangun ulang secara otomatis setelah meledak.</CommandAutoRebuild_BuildingDesc>
+  <CommandReleaseAnimalsLabel>Hewan menyerang</CommandReleaseAnimalsLabel>
+  <CommandReleaseAnimalsDesc>Jika aktif, hewan terlatih akan dikirim untuk menyerang sasaran yang jauh. Jika nonaktif, mereka akan tetap dekat dan menjaga pemiliknya.</CommandReleaseAnimalsDesc>
+  <CommandReleaseAnimalsFail_NoAnimals>Tidak ada hewan yang tersedia.</CommandReleaseAnimalsFail_NoAnimals>
+  <CommandSquadAttack>Serang</CommandSquadAttack>
+  <CommandSquadAttackDesc>Perintahkan kolonis terpilih untuk menyerang sasaran yang ditandai.</CommandSquadAttackDesc>
+  <CommandMeleeAttack>Serangan jarak dekat</CommandMeleeAttack>
+  <CommandMeleeAttackDesc>Perintahkan kolonis terpilih untuk menyerang sasaran hanya dengan tangan kosong dan senjata jarak dekat.</CommandMeleeAttackDesc>
+  <CommandHoldFire>Tahan tembakan</CommandHoldFire>
+  <CommandHoldFireDesc>Hentikan semua serangan yang sedang berlangsung.</CommandHoldFireDesc>
+  <CommandReload_NoCharges>Tidak ada {CHARGENOUN_plural} tersisa.</CommandReload_NoCharges>
+  <CommandReload_Cooldown>{COOLDOWNGERUND} selama {TIME}.</CommandReload_Cooldown>
+  <CommandReload_NoAmmo>Perlu diisi ulang dengan {COUNT} {AMMO_label}.</CommandReload_NoAmmo>
+  <CommandSelectPlantToGrowMulti>Pilih tanaman untuk ditanam</CommandSelectPlantToGrowMulti>
+  <CommandSelectPlantToGrow>Tanaman: {0}</CommandSelectPlantToGrow>
+  <CommandSelectPlantToGrowDesc>Tentukan tanaman yang akan ditanam di sini.</CommandSelectPlantToGrowDesc>
+  <CommandSelectMineralToScanFor>Disetel ke</CommandSelectMineralToScanFor>
+  <CommandSelectMineralToScanForDesc>Pilih jenis mineral yang akan dipindai.</CommandSelectMineralToScanForDesc>
+  <CommandBuildCopy>Bangun salinan</CommandBuildCopy>
+  <CommandBuildCopyDesc>Bangun salinan bangunan ini.</CommandBuildCopyDesc>
+  <CommandFormCaravan>Bentuk karavan</CommandFormCaravan>
+  <CommandFormCaravanDesc>Bentuk kelompok kolonis yang dapat bepergian ke area baru. Kolonis akan mengumpulkan semua perbekalan yang ditetapkan dan hewan yang menyertai, meninggalkan area saat ini, lalu menunggu perintah berikutnya.</CommandFormCaravanDesc>
+  <CommandFormCaravanDescAtSpot>Tempat ini akan menjadi titik berkumpul karavan. Semua barang dan hewan akan dibawa ke sini sebelum berangkat.</CommandFormCaravanDescAtSpot>
+  <CommandReformCaravan>Bentuk ulang karavan</CommandReformCaravan>
+  <CommandReformCaravanDesc>Bentuk ulang kelompok kolonis. Mereka akan meninggalkan area saat ini dan menunggu perintah berikutnya.</CommandReformCaravanDesc>
+  <CommandReformCaravanFailHostilePawns>Masih ada musuh di area ini.</CommandReformCaravanFailHostilePawns>
+  <CommandSendCaravan>Kirim karavan</CommandSendCaravan>
+  <CommandSendCaravanMultiple>Kirim karavan...</CommandSendCaravanMultiple>
+  <CommandSendCaravanDesc>Kirim karavan ke tujuan ini dari koloni terpilih yang memiliki jalur ke lokasi tersebut.</CommandSendCaravanDesc>
+  <CommandSendCaravanCantReach>Permukimanmu tidak memiliki jalur ke lokasi ini.</CommandSendCaravanCantReach>
+  <CommandSplitCaravan>Pisahkan</CommandSplitCaravan>
+  <CommandSplitCaravanDesc>Pisahkan karavan ini menjadi dua. Karavan dapat digabungkan kembali jika berada berdekatan.</CommandSplitCaravanDesc>
+  <CommandMergeCaravans>Gabungkan</CommandMergeCaravans>
+  <CommandMergeCaravansDesc>Gabungkan karavan yang dipilih.</CommandMergeCaravansDesc>
+  <CommandMergeCaravansFailCaravansNotSelected>Pilih semua karavan yang ingin digabungkan. Karavan harus berada berdekatan.</CommandMergeCaravansFailCaravansNotSelected>
+  <CommandJoinCaravan>Bergabung</CommandJoinCaravan>
+  <CommandSettle>Dirikan koloni</CommandSettle>
+  <CommandSettleDesc>Dirikan koloni di area ini. Kolonis akan memasuki area ini dan kamu dapat mulai membangun rumah baru.</CommandSettleDesc>
+  <CommandSettleFailAlreadyHaveBase>Faksimu hanya dapat memiliki satu pangkalan.</CommandSettleFailAlreadyHaveBase>
+  <CommandSettleFailReachedMaximumNumberOfBases>Jumlah maksimum koloni telah tercapai.</CommandSettleFailReachedMaximumNumberOfBases>
+  <CommandSettleFailNoColonists>Tidak ada siapa pun di sana untuk mengklaim area ini.</CommandSettleFailNoColonists>
+  <CommandSettleFailEnemies>Ada musuh di area ini.</CommandSettleFailEnemies>
+  <CommandSettleFailGeneric>Tidak dapat mendirikan koloni di sini.</CommandSettleFailGeneric>
+  <CommandCamp>Berkemah</CommandCamp>
+  <CommandCampDesc>Dirikan kemah sementara yang dapat ditinggalkan dengan cepat.</CommandCampDesc>
+  <CommandCampFailExistingWorldObject>Tidak dapat berkemah di sini.</CommandCampFailExistingWorldObject>
+  <CommandAbandonHome>Tinggalkan</CommandAbandonHome>
+  <CommandAbandonHomeDesc>Tinggalkan area ini. Area tersebut tidak akan dapat diakses dan kamu tidak akan pernah bisa kembali. Setelah meninggalkan rumah, kamu dapat memerintahkan salah satu karavan untuk mendirikan koloni di area baru.</CommandAbandonHomeDesc>
+  <CommandAbandonHomeFailAllColonistsThere>Semua kolonis berada di sana.</CommandAbandonHomeFailAllColonistsThere>
+  <CommandCancelFormingCaravan>Batalkan pembentukan karavan</CommandCancelFormingCaravan>
+  <CommandCancelFormingCaravanDesc>Hentikan proses pembentukan karavan.</CommandCancelFormingCaravanDesc>
+  <CommandRemoveFromCaravan>Keluarkan dari karavan</CommandRemoveFromCaravan>
+  <CommandRemoveFromCaravanDesc>Keluarkan orang atau hewan ini dari karavan.</CommandRemoveFromCaravanDesc>
+  <CommandAddToCaravan>Tambahkan ke karavan</CommandAddToCaravan>
+  <CommandAddToCaravanDesc>Tambahkan orang atau hewan ini ke karavan yang sedang dibentuk.</CommandAddToCaravanDesc>
+  <CommandForceCaravanDepart>Paksa karavan berangkat</CommandForceCaravanDepart>
+  <CommandForceCaravanDepartDesc>Paksa karavan segera berangkat hanya dengan barang yang sudah dimuat. Siapa pun yang tidak dapat bepergian akan ditinggalkan.</CommandForceCaravanDepartDesc>
+  <ConfirmForceDepartIntro>Yakin ingin berangkat?</ConfirmForceDepartIntro>
+  <ConfirmForceDepartItemsStillLoading>Barang-barang berikut masih dimuat dan akan ditinggalkan:</ConfirmForceDepartItemsStillLoading>
+  <ConfirmForceDepartPawnsNotLeaving>Orang-orang berikut tidak akan ikut dalam karavan:</ConfirmForceDepartPawnsNotLeaving>
+  <ConfirmForceDepartItemsOnPawnsNotLeaving>Barang-barang berikut dibawa oleh makhluk yang tidak ikut karavan dan akan ditinggalkan:</ConfirmForceDepartItemsOnPawnsNotLeaving>
+  <CommandShowMap>Perbesar tampilan</CommandShowMap>
+  <CommandShowMapDesc>Perbesar tampilan area ini.</CommandShowMapDesc>
+  <CommandTrade>Berdagang</CommandTrade>
+  <CommandTradeDesc>Berdagang dengan faksi ini.</CommandTradeDesc>
+  <CommandTradeFailNoNegotiator>Tidak ada negosiator yang sadar dan mampu.</CommandTradeFailNoNegotiator>
+  <CommandTradeFailNeedPermit>Tidak ada orangmu yang memiliki izin faksi yang diperlukan: {0}</CommandTradeFailNeedPermit>
+  <CommandOfferGifts>Berikan hadiah</CommandOfferGifts>
+  <CommandOfferGiftsDesc>Berikan hadiah kepada faksi ini.</CommandOfferGiftsDesc>
+  <CommandFulfillTradeOffer>Penuhi tawaran dagang</CommandFulfillTradeOffer>
+  <CommandFulfillTradeOfferDesc>Penuhi permintaan barang dari permukiman dan ambil hadiahnya.</CommandFulfillTradeOfferDesc>
+  <CommandFulfillTradeOfferFailInsufficient>Karavanmu harus membawa {0} untuk memenuhi tawaran dagang ini.</CommandFulfillTradeOfferFailInsufficient>
+  <CommandFulfillTradeOfferConfirm>Berikan {0}?</CommandFulfillTradeOfferConfirm>
+  <CommandTakeOff>Lepas landas</CommandTakeOff>
+  <CommandTakeOffDesc>Naik ke kapal dan tinggalkan planet.</CommandTakeOffDesc>
+  <CommandTakeOffConfirmation>Yakin ingin meluncurkan kapal?\n\nSemua orang di area ini akan meninggalkan planet. Yang lainnya akan ditinggalkan.</CommandTakeOffConfirmation>
+  <CommandSetTargetFuelLevel>Tetapkan tingkat bahan bakar sasaran</CommandSetTargetFuelLevel>
+  <CommandSetTargetFuelLevelDesc>Tetapkan tingkat bahan bakar sasaran. Kolonis akan berusaha mengisi hingga tingkat tersebut.</CommandSetTargetFuelLevelDesc>
+  <CommandToggleAllowAutoRefuel>Aktifkan/nonaktifkan pengisian bahan bakar otomatis</CommandToggleAllowAutoRefuel>
+  <CommandToggleAllowAutoRefuelDesc>Tentukan apakah kolonis akan mengisi bahan bakar benda ini secara otomatis. Jika aktif, kolonis akan mengisinya hingga {0}.\n\nPengisian bahan bakar otomatis saat ini {ONOFF}.</CommandToggleAllowAutoRefuelDesc>
+  <CommandToggleAllowAutoRefuelDescMult>Tentukan apakah kolonis akan mengisi bahan bakar bangunan-bangunan ini secara otomatis.\n\nPengisian bahan bakar otomatis saat ini {ONOFF}.</CommandToggleAllowAutoRefuelDescMult>
+  <CommandCancelLoad>Batalkan pemuatan</CommandCancelLoad>
+  <CommandCancelLoadDesc>Batalkan pemuatan orang atau barang dan keluarkan semua yang sudah dimuat.</CommandCancelLoadDesc>
+  <CommandUnload>Keluarkan semua</CommandUnload>
+  <CommandUnloadDesc>Keluarkan semua isi dari {0}.</CommandUnloadDesc>
+  <CommandLaunchGroup>Luncurkan</CommandLaunchGroup>
+  <CommandLaunchGroupDesc>Lepas landas dan terbang ke tujuan.</CommandLaunchGroupDesc>
+  <CommandLaunchGroupFailNotLoaded>Harus dimuat terlebih dahulu.</CommandLaunchGroupFailNotLoaded>
+  <CommandLaunchGroupFailNotConnectedToFuelingPort>Beberapa kapsul pengangkut dalam kelompok ini tidak terhubung ke port pengisian bahan bakar.</CommandLaunchGroupFailNotConnectedToFuelingPort>
+  <CommandLaunchGroupFailUnderRoof>Atap menghalangi peluncuran.</CommandLaunchGroupFailUnderRoof>
+  <CommandLaunchGroupFailNoFuel>Bahan bakar tidak cukup untuk meluncur.</CommandLaunchGroupFailNoFuel>
+  <CommandLaunchGroupFailOverMassCapacity>Melebihi kapasitas berat.</CommandLaunchGroupFailOverMassCapacity>
+  <CommandLaunchGroupCooldown>Sedang dalam masa jeda.</CommandLaunchGroupCooldown>
+  <MassUsageString>{0} / {1} kg</MassUsageString>
+  <CommandLoadTransporter>Tetapkan kelompok peluncuran untuk {0}</CommandLoadTransporter>
+  <CommandLoadTransporterDesc>Tetapkan pengangkut yang dipilih sebagai kelompok peluncuran. Dialog pemuatan akan terbuka agar kamu dapat memilih orang dan barang yang dimuat.</CommandLoadTransporterDesc>
+  <CommandLoadTransporterFailNotConnectedToFuelingPort>Kapsul pengangkut tidak terhubung ke port pengisian bahan bakar.</CommandLoadTransporterFailNotConnectedToFuelingPort>
+  <CommandLoadTransporterFailNoFuel>Peluncur kapsul tidak memiliki bahan bakar.</CommandLoadTransporterFailNoFuel>
+  <CommandLoadTransporterSingle>Muat</CommandLoadTransporterSingle>
+  <CommandLoadTransporterSingleDesc>Buka dialog pemuatan agar kamu dapat memilih orang dan barang yang dimuat.</CommandLoadTransporterSingleDesc>
+  <CommandSetToLoadTransporter>Tetapkan untuk dimuat</CommandSetToLoadTransporter>
+  <CommandSetToLoadTransporterDesc>Buka dialog pemuatan agar kamu dapat memilih orang dan barang yang dimuat.</CommandSetToLoadTransporterDesc>
+  <CommandAutoloadTransporters>Muat otomatis</CommandAutoloadTransporters>
+  <CommandAutoloadTransportersDesc>Aktifkan atau nonaktifkan pemuatan semua kargo yang diperlukan secara otomatis saat tersedia.</CommandAutoloadTransportersDesc>
+  <CommandSelectPreviousTransporter>Pilih pengangkut sebelumnya dalam kelompok peluncuran</CommandSelectPreviousTransporter>
+  <CommandSelectPreviousTransporterDesc>Pilih kapsul pengangkut sebelumnya dalam kelompok peluncuran ini.</CommandSelectPreviousTransporterDesc>
+  <CommandSelectAllTransporters>Pilih kelompok peluncuran</CommandSelectAllTransporters>
+  <CommandSelectAllTransportersDesc>Pilih semua kapsul pengangkut dalam kelompok peluncuran ini.</CommandSelectAllTransportersDesc>
+  <CommandSelectNextTransporter>Pilih pengangkut berikutnya dalam kelompok peluncuran</CommandSelectNextTransporter>
+  <CommandSelectNextTransporterDesc>Pilih kapsul pengangkut berikutnya dalam kelompok peluncuran ini.</CommandSelectNextTransporterDesc>
+  <CommandDesignateOpenCloseVentLabel>Tandai buka/tutup</CommandDesignateOpenCloseVentLabel>
+  <CommandDesignateOpenCloseVentDesc>Tandai ventilasi ini agar dibuka atau ditutup. Seorang kolonis akan segera datang untuk melakukannya.</CommandDesignateOpenCloseVentDesc>
+  <CommandRemoveWaypointLabel>Hapus</CommandRemoveWaypointLabel>
+  <CommandRemoveWaypointDesc>Hapus titik tujuan ini.</CommandRemoveWaypointDesc>
+  <CommandPauseCaravan>Istirahat</CommandPauseCaravan>
+  <CommandToggleCaravanPauseDesc>Mulai beristirahat. Manfaatnya sebagai berikut:\n\n  - Orang-orang dapat berinteraksi sosial\n  - Mencari makanan {0} kali lebih cepat\n  - Jarak terlihat dikalikan {1}</CommandToggleCaravanPauseDesc>
+  <CommandShowSellableItems>Tampilkan barang yang akan dibeli</CommandShowSellableItems>
+  <CommandShowSellableItemsDesc>Tampilkan semua barang yang ingin dibeli pedagang ini.</CommandShowSellableItemsDesc>
+  <CommandAttackSettlement>Serang</CommandAttackSettlement>
+  <CommandAttackSettlementDesc>Serang permukiman ini.</CommandAttackSettlementDesc>
+  <CommandSendShuttle>Kirim</CommandSendShuttle>
+  <CommandSendShuttleDesc>Mulai lepas landas dan kirim pesawat ulang-alik ke tujuannya.</CommandSendShuttleDesc>
+  <CommandSendShuttleFailUnderRoof>Pesawat ulang-alik berada di bawah atap.</CommandSendShuttleFailUnderRoof>
+  <CommandSendShuttleFailMissingRequiredThing>Beberapa orang atau barang yang dibutuhkan belum tersedia.</CommandSendShuttleFailMissingRequiredThing>
+  <CommandShuttleDismiss>Suruh pergi</CommandShuttleDismiss>
+  <CommandShuttleDismissDesc>Keluarkan semua isi dan suruh pesawat ulang-alik pergi.</CommandShuttleDismissDesc>
+  <CommandPlaceBlueprints>Tempatkan cetak biru</CommandPlaceBlueprints>
+  <CommandPlaceBlueprintsDesc>Tempatkan semua cetak biru yang diperlukan di lokasi yang memungkinkan.</CommandPlaceBlueprintsDesc>
+  <CommandPlaceBlueprintsSpecific>Tempatkan {0} cetak biru</CommandPlaceBlueprintsSpecific>
+  <CommandPlaceBlueprintsSpecificDesc>Tempatkan semua {0} cetak biru di lokasi yang memungkinkan.</CommandPlaceBlueprintsSpecificDesc>
+  <CommandCancelMonumentMarker>Batalkan</CommandCancelMonumentMarker>
+  <CommandCancelMonumentMarkerDesc>Hapus penanda monumen ini secara permanen.</CommandCancelMonumentMarkerDesc>
+  <CommandViewQuest>Lihat misi: {0}</CommandViewQuest>
+  <CommandViewQuestDesc>Lihat misi ini di tab Misi.</CommandViewQuestDesc>
+  <CommandOpenLinkedQuest>Buka misi tertaut</CommandOpenLinkedQuest>
+  <CommandOpenLinkedQuestDesc>Buka misi tertaut di tab Misi.</CommandOpenLinkedQuestDesc>
+  <CommandDropPawn>Jatuhkan {0_nameDef}</CommandDropPawn>
+  <CommandDropPawnDesc>Jatuhkan orang yang sedang digendong.</CommandDropPawnDesc>
+  <CommandSelectCarriedPawn>Pilih {0_nameDef}</CommandSelectCarriedPawn>
+  <CommandSelectCarriedPawnDesc>Pilih makhluk yang sedang digendong.</CommandSelectCarriedPawnDesc>
+  <CommandSelectCarriedThing>Pilih {0_label}</CommandSelectCarriedThing>
+  <CommandSelectCarriedThingDesc>Pilih barang yang sedang dibawa.</CommandSelectCarriedThingDesc>
+  <CommandSelectContainerThing>Pilih {0_label}</CommandSelectContainerThing>
+  <CommandSelectContainerThingDesc>Pilih wadahnya.</CommandSelectContainerThingDesc>
+  <CommandSelectCarryingPawn>Pilih {0_nameDef}</CommandSelectCarryingPawn>
+  <CommandSelectCarryingPawnDesc>Pilih makhluk yang membawa barang.</CommandSelectCarryingPawnDesc>
+  <CommandSelectContainedPawn>Pilih {0_nameDef}</CommandSelectContainedPawn>
+  <CommandSelectContainedPawnDesc>Pilih makhluk yang berada di dalam.</CommandSelectContainedPawnDesc>
+  <CommandSelectContainedThing>Pilih {0_label}</CommandSelectContainedThing>
+  <CommandSelectContainedThingDesc>Pilih barang yang berada di dalam.</CommandSelectContainedThingDesc>
+  <TakeDrug>Minum obat...</TakeDrug>
+  <TakeDrugDesc>Pilih obat dari inventaris untuk segera dikonsumsi.</TakeDrugDesc>
+  <BuildThing>Bangun {0}</BuildThing>
+  <CommandLeaveRitual>Tinggalkan {RITUAL_label}</CommandLeaveRitual>
+  <CommandLeaveRitualDesc>Berhenti mengikuti {RITUAL_labelDef}. Acara akan berlanjut selama masih ada setidaknya satu peserta.</CommandLeaveRitualDesc>
+  <CommandLeaveLastParticipant>Ini peserta terakhir dalam {RITUAL_labelDef}.</CommandLeaveLastParticipant>
+  <CommandCancelRitual>Batalkan {RITUAL_label}</CommandCancelRitual>
+  <CommandCancelRitualDesc>Segera akhiri {RITUAL_labelDef}. Kamu dapat memulai acara ini lagi nanti.</CommandCancelRitualDesc>
+  <CommandCancelRitualConfirm>Yakin ingin membatalkan {RITUAL_labelDef}?</CommandCancelRitualConfirm>
+  <LinkStorageSettings>Tautkan pengaturan</LinkStorageSettings>
+  <LinkStorageSettingsDesc>Tautkan pengaturan penyimpanan beberapa bangunan terpilih agar semuanya menggunakan pengaturan yang sama.\n\nKelompok ini akan menggunakan pengaturan dari bangunan yang pertama kali kamu pilih.</LinkStorageSettingsDesc>
+  <LinkStorageDisabledSelectTwo>Pilih setidaknya dua bangunan untuk menautkan pengaturan penyimpanannya.</LinkStorageDisabledSelectTwo>
+  <AlreadyLinked>Sudah tertaut.</AlreadyLinked>
+  <UnlinkStorageSettings>Lepaskan tautan pengaturan</UnlinkStorageSettings>
+  <UnlinkStorageSettingsDesc>Lepaskan tautan bangunan ini dari pengaturan penyimpanan bangunan lain agar pengaturannya dapat diubah sendiri.</UnlinkStorageSettingsDesc>
+  <LinkedStorageSettings>Pengaturan penyimpanan tertaut</LinkedStorageSettings>
+  <OneBuilding>1 bangunan</OneBuilding>
+  <NumBuildings>{0} bangunan</NumBuildings>
+  <StoresThings>Menyimpan</StoresThings>
+  <SelectAllLinked>Pilih semua yang tertaut</SelectAllLinked>
+  <SelectAllLinkedDesc>Pilih semua bangunan penyimpanan yang tertaut ke bangunan ini.</SelectAllLinkedDesc>
+  <CommandDisabledUnconscious>{0_labelShort} tidak sadar.</CommandDisabledUnconscious>
+  <CommandToggleStudy>Aktifkan/nonaktifkan belajar</CommandToggleStudy>
+  <CommandToggleStudyDesc>Tentukan apakah sipir akan mempelajari benda ini secara otomatis. Benda terlarang tidak akan pernah dipelajari.</CommandToggleStudyDesc>
+  <CommandNoUsesLeft>Tidak ada penggunaan tersisa.</CommandNoUsesLeft>
+  <CommandViewPocketMapLabel>Lihat {0}</CommandViewPocketMapLabel>
+  <CommandViewPocketMapDesc>Lihat peta {0} yang terhubung.</CommandViewPocketMapDesc>
+  <CommandViewSurface>Lihat permukaan</CommandViewSurface>
+  <CommandViewSurfaceDesc>Lihat peta permukaan yang terhubung.</CommandViewSurfaceDesc>
+  <AutoBuildTransportPod>Bangun kapsul pengangkut otomatis</AutoBuildTransportPod>
+  <AutoBuildTransportPodDesc>Jika aktif, kolonis akan otomatis membangun kapsul pengangkut baru jika memungkinkan.</AutoBuildTransportPodDesc>
+  <HackGizmo>Retas...</HackGizmo>
+  <CannotChooseHacker>Tidak dapat meretas</CannotChooseHacker>
+  <CommandChooseHacker>Pilih peretas</CommandChooseHacker>
+</LanguageData>

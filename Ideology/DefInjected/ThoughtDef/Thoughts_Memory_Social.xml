@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: failed consolation by {0} -->
+  <CounselFailed.stages.failed_consolation_by.label>penghiburan gagal oleh {0}</CounselFailed.stages.failed_consolation_by.label>
+  <!-- EN: Somehow, that attempt at helping made things even worse. -->
+  <CounselFailed.stages.failed_consolation_by.description>Entah bagaimana, upaya membantu itu membuat segalanya lebih buruk.</CounselFailed.stages.failed_consolation_by.description>
+  <!-- EN: counselled by {0} -->
+  <Counselled.stages.counselled_by.label>dinasihati oleh {0}</Counselled.stages.counselled_by.label>
+  <!-- EN: I received counseling about something that's been bothering me. -->
+  <Counselled.stages.counselled_by.description>Aku menerima konseling tentang sesuatu yang menggangguku.</Counselled.stages.counselled_by.description>
+  <!-- EN: counselled by {0} -->
+  <Counselled_MoodBoost.stages.counselled_by.label>dinasihati oleh {0}</Counselled_MoodBoost.stages.counselled_by.label>
+  <!-- EN: I received counseling from someone. It felt nice to be listened to. -->
+  <Counselled_MoodBoost.stages.counselled_by.description>Aku menerima konseling dari seseorang. Rasanya enak didengarkan.</Counselled_MoodBoost.stages.counselled_by.description>
+  <!-- EN: failed to convert {0} -->
+  <FailedConvertAbilityInitiator.stages.failed_to_convert.label>gagal mengonversi {0}</FailedConvertAbilityInitiator.stages.failed_to_convert.label>
+  <!-- EN: I tried to convert someone and it didn't work out. Awkward. -->
+  <FailedConvertAbilityInitiator.stages.failed_to_convert.description>Aku mencoba mengonversi seseorang dan itu tidak berhasil. Canggung.</FailedConvertAbilityInitiator.stages.failed_to_convert.description>
+  <!-- EN: {0} tried to convert me -->
+  <FailedConvertAbilityRecipient.stages.tried_to_convert_me.label>{0} mencoba mengonversiku</FailedConvertAbilityRecipient.stages.tried_to_convert_me.label>
+  <!-- EN: Someone tried to convert me. I wish they'd just leave me alone. -->
+  <FailedConvertAbilityRecipient.stages.tried_to_convert_me.description>Seseorang mencoba mengonversiku. Kuharap mereka meninggalkan aku sendiri.</FailedConvertAbilityRecipient.stages.tried_to_convert_me.description>
+  <!-- EN: tended by {0} -->
+  <TendedByMedicalSpecialist.stages.tended_by.label>dirawat oleh {0}</TendedByMedicalSpecialist.stages.tended_by.label>
+  <!-- EN: I received medical aid from one who carries the special healer status of my ideoligion. -->
+  <TendedByMedicalSpecialist.stages.tended_by.description>Aku menerima bantuan medis dari seseorang yang memikul status penyembuh khusus ideologiku.</TendedByMedicalSpecialist.stages.tended_by.description>
+  <!-- EN: will diminished -->
+  <WillDiminished.stages.will_diminished.label>kemauan berkurang</WillDiminished.stages.will_diminished.label>
+</LanguageData>

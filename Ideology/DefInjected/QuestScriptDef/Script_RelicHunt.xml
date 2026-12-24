@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>questDescription(classicMode==True)-&gt;You've learned that a valuable relic is nearby.\n\nThe [relic_name] is one of [relicGlobalCount] ancient objects venerated by many people. If you could collect it, you could build a reliquary to make your colonists happy and attract wealthy pilgrims.</li>
+    <li>questDescription(classicMode==False)-&gt;You've learned that a relic of [ideo_name] is nearby.\n\nThe [relic_name] is an ancient object venerated by all [ideo_memberNamePlural]. If you could collect it, you could build a great reliquary to make [ideo_memberNamePlural] happy, attract wealthy pilgrims, and bring more people to [ideo_name].</li>
+    <li>questDescriptionPartBeforeDiscovery-&gt;First, you need to find the [relic_name]. Watch for opportunities to gather information about it.</li>
+  -->
+  <RelicHunt.questDescriptionRules.rulesStrings>
+    <li>questDescription(classicMode==True)-&gt;Kamu telah mengetahui relik berharga berada di dekatnya.\n\n[relic_name] adalah salah satu dari [relicGlobalCount] objek kuno yang dimuliakan banyak orang. Bila kamu dapat mengumpulkannya, kamu dapat membangun reliquary untuk membuat kolonistamu senang dan menarik peziarah kaya.</li>
+    <li>questDescription(classicMode==False)-&gt;Kamu telah mengetahui relik milik [ideo_name] berada di dekatnya.\n\n[relic_name] adalah objek kuno yang dimuliakan semua [ideo_memberNamePlural]. Bila kamu dapat mengumpulkannya, kamu dapat membangun reliquary agung untuk membuat [ideo_memberNamePlural] senang, menarik peziarah kaya, dan membawa lebih banyak orang ke [ideo_name].</li>
+    <li>questDescriptionPartBeforeDiscovery-&gt;Pertama, kamu perlu menemukan [relic_name]. Waspadai peluang mengumpulkan informasi tentangnya.</li>
+  </RelicHunt.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName-&gt;The [hunt] for the [item]</li>
+    <li>questName-&gt;The [itemAdj] [item]</li>
+    <li>questName(classicMode==False)-&gt;The [item] of [ideo_name]</li>
+    <li>hunt-&gt;hunt</li>
+    <li>hunt-&gt;search</li>
+    <li>hunt-&gt;quest</li>
+    <li>item(p=4)-&gt;[relic_name]</li>
+    <li>item-&gt;relic</li>
+    <li>item-&gt;artifact</li>
+    <li>itemAdj-&gt;ancient</li>
+    <li>itemAdj-&gt;revered</li>
+    <li>itemAdj-&gt;venerated</li>
+  -->
+  <RelicHunt.questNameRules.rulesStrings>
+    <li>questName-&gt;[hunt] untuk [item]</li>
+    <li>questName-&gt;[item] [itemAdj]</li>
+    <li>questName(classicMode==False)-&gt;[item] dari [ideo_name]</li>
+    <li>hunt-&gt;perburuan</li>
+    <li>hunt-&gt;pencarian</li>
+    <li>hunt-&gt;misi</li>
+    <li>item(p=4)-&gt;[relic_name]</li>
+    <li>item-&gt;relik</li>
+    <li>item-&gt;artefak</li>
+    <li>itemAdj-&gt;kuno</li>
+    <li>itemAdj-&gt;dimuliakan</li>
+    <li>itemAdj-&gt;dihormati</li>
+  </RelicHunt.questNameRules.rulesStrings>
+</LanguageData>

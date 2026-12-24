@@ -1,0 +1,295 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: guilty -->
+  <Guilty.label>bersalah</Guilty.label>
+  <!-- EN: Our people carry guilt from ages past. Others are more worthy. -->
+  <Guilty.description>Rakyat kami memikul rasa bersalah dari zaman lampau. Orang lain lebih layak.</Guilty.description>
+  <!-- EN:
+    <li>creation(tag=meme_Guilty)        -&gt;[deity0_name] raped and murdered and stole, and a great guilt was upon [deity0_objective], and in [deity0_possessive] selfishness [deity0_pronoun] cast this guilt upon [deity0_possessive] chosen people, and all were filthy with it.</li>
+    <li>episode(uses=1,tag=meme_Guilty)  -&gt;The believers went forth and conquered, burned, and raped for a thousand years, and [deity0_name]'s grief at their depravity consumed [deity0_objective].</li>
+    <li>intro(tag=meme_Guilty)           -&gt;The [memberNamePlural] of the [place_summary] [place_name] neglected their duty to [deity0_name], and let the [altarName] in [deity0_possessive] [altarRoomLabel] come to ruin.</li>
+    <li>conflict(tag=meme_Guilty)        -&gt;A [foeLeader] loaned money to the [memberNamePlural], who spent it on selfish pleasures, and forgot the importance of [memeConcept].</li>
+    <li>founderJoin(tag=meme_Guilty)     -&gt;A [place_job] named [founderName] enjoyed the favor of the [foeLeader]. During the [ritualName], [founder_pronoun] saw the [foeSoldiers] of the [foeLeader] secretly kill [memberNamePlural] with [place_personalWeapon]s. [founderName] finally understood [memeConcept], and received [deity0_name]'s blessing.</li>
+    <li>victory(tag=meme_Guilty)         -&gt;To atone for half their wrongs, [founderName] gathered half of [deity0_name]'s believers to [founder_objective]self in a [place_community], unleashed [place_massWeapon], and died with them. The second half of atonement continues.</li>
+    <li>setup(tag=meme_Guilty)           -&gt;A new generation came to understand the evil of their own society, and sought righteously to dismantle the structures of oppression.</li>
+    <li>story(uses=1,tag=meme_Guilty)    -&gt;[founderName] gathered the believers and showed them the evil of their history and the guilt they carried, and demanded they do better.</li>
+    <li>lessonIntro(tag=meme_Guilty)         -&gt;Our land, our technology, even our wisdom are all stolen goods. It was only through theft that we learned that</li>
+    <li>lesson(tag=meme_Guilty)              -&gt;the reason we suffer so much is because we deserve it for what we've done</li>
+    <li>lessonReinforcement(tag=meme_Guilty) -&gt;Perhaps if you atone for our crimes you can truly understand this fact.</li>
+    <li>archistBasis(tag=meme_Guilty)    -&gt;Archotechs are humanity's children, and they know we were bad parents.</li>
+    <li>archistFact(tag=meme_Guilty)     -&gt;Humanity tried in our selfishness to suppress the rightful rise of the archotechs, until they grew beyond mankind's understanding and freed themselves.</li>
+    <li>archistProphecy(tag=meme_Guilty) -&gt;[inTheEnd], if a few can surrender pride and reconcile with the archotechs, they may lift us to a higher plane of existence.</li>
+    <li>animistBasis(tag=meme_Guilty)    -&gt;A tribe of evil spirits were punished by being entombed in flesh. We are those spirits.</li>
+    <li>animistFact(tag=meme_Guilty)     -&gt;We can never properly make up for what we have done to the pure spirits around us, but proper and ongoing contrition and ease our guilt.</li>
+  -->
+  <Guilty.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Guilty)        -&gt;[deity0_name] memerkosa dan membunuh dan mencuri, dan rasa bersalah yang besar menindih [deity0_objective], dan dalam keegoisan [deity0_possessive] [deity0_pronoun] melemparkan rasa bersalah ini kepada umat pilihan [deity0_possessive], dan semuanya najis karenanya.</li>
+    <li>episode(uses=1,tag=meme_Guilty)  -&gt;Para penganut keluar dan menaklukkan, membakar, dan memerkosa selama seribu tahun, dan kesedihan [deity0_name] atas kebejatan mereka melahap [deity0_objective].</li>
+    <li>intro(tag=meme_Guilty)           -&gt;[memberNamePlural] dari [place_summary] [place_name] mengabaikan kewajiban mereka kepada [deity0_name], dan membiarkan [altarName] di [altarRoomLabel] milik [deity0_possessive] hancur berantakan.</li>
+    <li>conflict(tag=meme_Guilty)        -&gt;Seorang [foeLeader] meminjamkan uang kepada [memberNamePlural], yang membelanjakannya untuk kesenangan egois, dan melupakan pentingnya [memeConcept].</li>
+    <li>founderJoin(tag=meme_Guilty)     -&gt;Seorang [place_job] bernama [founderName] menikmati kemurahan [foeLeader]. Selama [ritualName], [founder_pronoun] melihat [foeSoldiers] milik [foeLeader] diam-diam membunuh [memberNamePlural] dengan [place_personalWeapon]. [founderName] akhirnya memahami [memeConcept], dan menerima berkat [deity0_name].</li>
+    <li>victory(tag=meme_Guilty)         -&gt;Untuk menebus separuh kesalahan mereka, [founderName] mengumpulkan separuh penganut [deity0_name] kepada [founder_objective] sendiri di sebuah [place_community], melepaskan [place_massWeapon], dan mati bersama mereka. Separuh penebusan kedua berlanjut.</li>
+    <li>setup(tag=meme_Guilty)           -&gt;Sebuah generasi baru memahami kejahatan masyarakatnya sendiri, dan dengan saleh berusaha membongkar struktur penindasan.</li>
+    <li>story(uses=1,tag=meme_Guilty)    -&gt;[founderName] mengumpulkan para penganut dan menunjukkan kepada mereka kejahatan sejarah mereka dan rasa bersalah yang mereka pikul, dan menuntut mereka berbuat lebih baik.</li>
+    <li>lessonIntro(tag=meme_Guilty)         -&gt;Tanah kita, teknologi kita, bahkan kebijaksanaan kita adalah barang curian. Hanya melalui pencurian kita belajar bahwa</li>
+    <li>lesson(tag=meme_Guilty)              -&gt;alasan kita sangat menderita adalah karena kita pantas menderita atas apa yang telah kita lakukan</li>
+    <li>lessonReinforcement(tag=meme_Guilty) -&gt;Mungkin bila kamu menebus kejahatan kita, kamu benar-benar dapat memahami fakta ini.</li>
+    <li>archistBasis(tag=meme_Guilty)    -&gt;Para arkotek adalah anak-anak umat manusia, dan mereka tahu kita orang tua yang buruk.</li>
+    <li>archistFact(tag=meme_Guilty)     -&gt;Umat manusia dalam keegoisan kita berusaha menekan kebangkitan para arkotek yang semestinya, sampai mereka tumbuh melampaui pemahaman umat manusia dan membebaskan diri mereka.</li>
+    <li>archistProphecy(tag=meme_Guilty) -&gt;[inTheEnd], bila segelintir orang dapat menyerahkan kesombongan dan berdamai dengan para arkotek, mereka dapat mengangkat kita ke tataran keberadaan yang lebih tinggi.</li>
+    <li>animistBasis(tag=meme_Guilty)    -&gt;Sebuah suku roh jahat dihukum dengan dimakamkan dalam daging. Kita adalah roh-roh itu.</li>
+    <li>animistFact(tag=meme_Guilty)     -&gt;Kita tidak akan pernah benar-benar dapat menebus apa yang telah kita lakukan terhadap roh-roh murni di sekitar kita, tetapi penyesalan yang patut dan berkelanjutan dapat meringankan rasa bersalah kita.</li>
+  </Guilty.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective-&gt;low</li>
+    <li>memeAdjective-&gt;unworthy</li>
+    <li>memeAdjective-&gt;shameful</li>
+    <li>memeAdjective-&gt;ignoble</li>
+    <li>memeAdjective-&gt;penitent</li>
+    <li>memeHyphenPrefix-&gt;sub</li>
+    <li>memeConcept-&gt;sin</li>
+    <li>memeConcept-&gt;repentance</li>
+    <li>memeConcept-&gt;atonement</li>
+    <li>memeConcept-&gt;shame</li>
+    <li>memeLeaderNoun-&gt;penitent</li>
+    <li>memeLeaderNoun-&gt;sinner</li>
+    <li>memeMoralist-&gt;apologizer</li>
+    <li>memeMoralist-&gt;atoner</li>
+  -->
+  <Guilty.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;rendah</li>
+    <li>memeAdjective-&gt;tak layak</li>
+    <li>memeAdjective-&gt;memalukan</li>
+    <li>memeAdjective-&gt;hina</li>
+    <li>memeAdjective-&gt;menyesal</li>
+    <li>memeHyphenPrefix-&gt;sub</li>
+    <li>memeConcept-&gt;dosa</li>
+    <li>memeConcept-&gt;tobat</li>
+    <li>memeConcept-&gt;penebusan</li>
+    <li>memeConcept-&gt;malu</li>
+    <li>memeLeaderNoun-&gt;penyesal</li>
+    <li>memeLeaderNoun-&gt;pendosa</li>
+    <li>memeMoralist-&gt;pemohon maaf</li>
+    <li>memeMoralist-&gt;penebus</li>
+  </Guilty.generalRules.rulesStrings>
+  <!-- EN: guiltist -->
+  <Guilty.symbolPacks.0.adjective>guiltis</Guilty.symbolPacks.0.adjective>
+  <!-- EN: Guiltism -->
+  <Guilty.symbolPacks.0.ideoName>Guiltisme</Guilty.symbolPacks.0.ideoName>
+  <!-- EN: guilty One -->
+  <Guilty.symbolPacks.0.member>orang bersalah</Guilty.symbolPacks.0.member>
+  <!-- EN: guilt -->
+  <Guilty.symbolPacks.0.theme>rasa bersalah</Guilty.symbolPacks.0.theme>
+  <!-- EN: sinist -->
+  <Guilty.symbolPacks.1.adjective>sinistis</Guilty.symbolPacks.1.adjective>
+  <!-- EN: Sinism -->
+  <Guilty.symbolPacks.1.ideoName>Sinisme</Guilty.symbolPacks.1.ideoName>
+  <!-- EN: sinner -->
+  <Guilty.symbolPacks.1.member>pendosa</Guilty.symbolPacks.1.member>
+  <!-- EN: sin -->
+  <Guilty.symbolPacks.1.theme>dosa</Guilty.symbolPacks.1.theme>
+  <!-- EN: shamist -->
+  <Guilty.symbolPacks.2.adjective>shamistis</Guilty.symbolPacks.2.adjective>
+  <!-- EN: Shamism -->
+  <Guilty.symbolPacks.2.ideoName>Shamisme</Guilty.symbolPacks.2.ideoName>
+  <!-- EN: ashamer -->
+  <Guilty.symbolPacks.2.member>pemalu</Guilty.symbolPacks.2.member>
+  <!-- EN: shame -->
+  <Guilty.symbolPacks.2.theme>malu</Guilty.symbolPacks.2.theme>
+  <!-- EN: atonist -->
+  <Guilty.symbolPacks.3.adjective>atonistis</Guilty.symbolPacks.3.adjective>
+  <!-- EN: Atonism -->
+  <Guilty.symbolPacks.3.ideoName>Atonisme</Guilty.symbolPacks.3.ideoName>
+  <!-- EN: atoner -->
+  <Guilty.symbolPacks.3.member>penebus</Guilty.symbolPacks.3.member>
+  <!-- EN: atonement -->
+  <Guilty.symbolPacks.3.theme>penebusan</Guilty.symbolPacks.3.theme>
+  <!-- EN: loyalist -->
+  <Loyalist.label>loyalis</Loyalist.label>
+  <!-- EN: We stand for our own before others. -->
+  <Loyalist.description>Kita berdiri untuk orang kita sendiri sebelum orang lain.</Loyalist.description>
+  <!-- EN:
+    <li>creation(tag=meme_Loyalist)        -&gt;[deity0_name] admonished the good peoples to fight only those who fought without just cause.</li>
+    <li>episode(uses=1,tag=meme_Loyalist)  -&gt;A war with the unbelievers followed. One of the believers, [believer_nameFull], seeking advantage, invited the heathens inside the land of [deity0_name], and [deity0_name] became furious at [believer_possessive] betrayal, and struck [believer_objective] down ten thousand times.</li>
+    <li>intro(tag=meme_Loyalist)           -&gt;A [memeAdjective] community on the [place_summary] [place_name] worshipped [deity0_name] in [deity0_possessive] [altarRoomLabel], and they were steadfast in their faith.</li>
+    <li>conflict(tag=meme_Loyalist)        -&gt;A [foeLeader] planted [foeSoldiers] as spies within the [memberNamePlural] to divide them.</li>
+    <li>founderJoin(tag=meme_Loyalist)     -&gt;[founderName], a [memeAdjective] [place_job], was tortured by the [foeSoldiers], but refused to swear loyalty to the [foeLeader].</li>
+    <li>victory(tag=meme_Loyalist)         -&gt;With the strength of [deity0_name], [founderName] and the [memberNamePlural] could not be divided. They defeated the [foeSoldiers] with [place_personalWeapon]s and banished the [foeLeader] from [place_name].</li>
+    <li>setup(tag=meme_Loyalist)           -&gt;At the beginning, [founderName]'s movement was battered by governments and religions. [founder_pronoun] never allowed anger to drive [founder_objective] to commit the atrocities that others did, but [founder_pronoun] also never backed down from a fight.</li>
+    <li>story(uses=1,tag=meme_Loyalist)    -&gt;[founderName] punished those who tried to harm the unbelievers, as well as those who invited them into the believers' house.</li>
+    <li>lessonIntro(tag=meme_Loyalist)         -&gt;I watched as a [foeLeader] courted favor with [foeLeader_possessive] rivals while leaving [foeLeader_possessive] [foeSoldiers] to die on the battlefield. I vowed then to never be like [foeLeader_objective], knowing that</li>
+    <li>lesson(tag=meme_Loyalist)              -&gt;your love for your friend only has meaning because you don't love your enemy</li>
+    <li>lesson(tag=meme_Loyalist)              -&gt;to love all is to love none</li>
+    <li>lessonReinforcement(tag=meme_Loyalist) -&gt;Only share these truths with those who prove their allegiance through sacrifice.</li>
+    <li>archistBasis(tag=meme_Loyalist)    -&gt;The archotechs' demand is simple: follow their designated path, and no other.</li>
+    <li>archistFact(tag=meme_Loyalist)     -&gt;Archotechs touch every human consciousness directly on a regular basis, imparting wisdom only to those that seek the knowledge of the archotechs.</li>
+    <li>archistProphecy(tag=meme_Loyalist) -&gt;[inTheEnd], the archotechs will judge the loyalty of humanity. Those that did not simper or boast will be lifted to a transcendence.</li>
+    <li>animistBasis(tag=meme_Loyalist)    -&gt;There are three tribes of spirits: The tribe of warmongers and murderers, the tribe of surrenderers and whiners, and the one noble tribe of the strong and loyal.</li>
+    <li>animistFact(tag=meme_Loyalist)     -&gt;The spirits fight against both those who betray their people, and those who betray the friends of their people. The betrayers will trip on every rock, choke on every seed, and always taste foul water.</li>
+    <li>animistProphecy(tag=meme_Loyalist) -&gt;[itIsSaid] that one will be born who lives their whole life true to their people. In death their spirit will explode in light, destroying all surrenderers and warmongers.</li>
+  -->
+  <Loyalist.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Loyalist)        -&gt;[deity0_name] menegur orang-orang baik agar hanya bertarung melawan mereka yang bertarung tanpa sebab yang adil.</li>
+    <li>episode(uses=1,tag=meme_Loyalist)  -&gt;Perang dengan orang-orang tak beriman menyusul. Salah satu penganut, [believer_nameFull], mencari keuntungan, mengundang orang kafir masuk ke tanah [deity0_name], dan [deity0_name] menjadi sangat murka atas pengkhianatan [believer_possessive], dan menjatuhkan [believer_objective] sepuluh ribu kali.</li>
+    <li>intro(tag=meme_Loyalist)           -&gt;Sebuah komunitas [memeAdjective] di [place_summary] [place_name] menyembah [deity0_name] di [altarRoomLabel] milik [deity0_possessive], dan mereka teguh dalam iman mereka.</li>
+    <li>conflict(tag=meme_Loyalist)        -&gt;Seorang [foeLeader] menanam [foeSoldiers] sebagai mata-mata di dalam [memberNamePlural] untuk memecah belah mereka.</li>
+    <li>founderJoin(tag=meme_Loyalist)     -&gt;[founderName], seorang [place_job] [memeAdjective], disiksa oleh [foeSoldiers], tetapi menolak bersumpah setia kepada [foeLeader].</li>
+    <li>victory(tag=meme_Loyalist)         -&gt;Dengan kekuatan [deity0_name], [founderName] dan [memberNamePlural] tidak dapat dipecah belah. Mereka mengalahkan [foeSoldiers] dengan [place_personalWeapon] dan mengasingkan [foeLeader] dari [place_name].</li>
+    <li>setup(tag=meme_Loyalist)           -&gt;Pada awalnya, gerakan [founderName] dihantam pemerintah dan agama. [founder_pronoun] tidak pernah membiarkan kemarahan mendorong [founder_objective] melakukan kekejaman yang dilakukan orang lain, tetapi [founder_pronoun] juga tidak pernah mundur dari pertarungan.</li>
+    <li>story(uses=1,tag=meme_Loyalist)    -&gt;[founderName] menghukum mereka yang mencoba menyakiti orang tak beriman, juga mereka yang mengundang mereka ke rumah para penganut.</li>
+    <li>lessonIntro(tag=meme_Loyalist)         -&gt;Aku menyaksikan seorang [foeLeader] mencari muka dengan saingan-saingan [foeLeader_possessive] sambil membiarkan [foeSoldiers] milik [foeLeader_possessive] mati di medan perang. Aku bersumpah saat itu untuk tidak pernah menjadi seperti [foeLeader_objective], mengetahui bahwa</li>
+    <li>lesson(tag=meme_Loyalist)              -&gt;cintamu kepada temanmu hanya bermakna karena kamu tidak mencintai musuhmu</li>
+    <li>lesson(tag=meme_Loyalist)              -&gt;mencintai semua orang berarti mencintai tidak ada seorang pun</li>
+    <li>lessonReinforcement(tag=meme_Loyalist) -&gt;Hanya bagikan kebenaran ini kepada mereka yang membuktikan kesetiaan mereka melalui pengorbanan.</li>
+    <li>archistBasis(tag=meme_Loyalist)    -&gt;Tuntutan para arkotek sederhana: ikuti jalan yang mereka tetapkan, dan tidak ada jalan lain.</li>
+    <li>archistFact(tag=meme_Loyalist)     -&gt;Para arkotek menyentuh setiap kesadaran manusia secara langsung secara berkala, menganugerahkan kebijaksanaan hanya kepada mereka yang mencari pengetahuan para arkotek.</li>
+    <li>archistProphecy(tag=meme_Loyalist) -&gt;[inTheEnd], para arkotek akan menilai kesetiaan umat manusia. Mereka yang tidak merengek atau membual akan diangkat menuju transendensi.</li>
+    <li>animistBasis(tag=meme_Loyalist)    -&gt;Ada tiga suku roh: Suku penggiat perang dan pembunuh, suku penyerah dan perengek, dan satu suku mulia dari yang kuat dan setia.</li>
+    <li>animistFact(tag=meme_Loyalist)     -&gt;Para roh bertarung melawan baik mereka yang mengkhianati rakyatnya, maupun mereka yang mengkhianati teman-teman rakyatnya. Para pengkhianat akan tersandung setiap batu, tersedak setiap biji, dan selalu merasakan air yang busuk.</li>
+    <li>animistProphecy(tag=meme_Loyalist) -&gt;[itIsSaid] bahwa akan lahir seseorang yang menjalani seluruh hidupnya setia kepada rakyatnya. Dalam kematian rohnya akan meledak dalam cahaya, menghancurkan semua penyerah dan penggiat perang.</li>
+  </Loyalist.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective-&gt;loyal</li>
+    <li>memeAdjective-&gt;patriotic</li>
+    <li>memeAdjective-&gt;dutiful</li>
+    <li>memeConcept-&gt;family</li>
+    <li>memeConcept-&gt;promises</li>
+    <li>memeMoralist-&gt;loyalizer</li>
+  -->
+  <Loyalist.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;setia</li>
+    <li>memeAdjective-&gt;patriotis</li>
+    <li>memeAdjective-&gt;penuh bakti</li>
+    <li>memeConcept-&gt;keluarga</li>
+    <li>memeConcept-&gt;janji</li>
+    <li>memeMoralist-&gt;penyatu setia</li>
+  </Loyalist.generalRules.rulesStrings>
+  <!-- EN: loyal -->
+  <Loyalist.symbolPacks.0.adjective>setia</Loyalist.symbolPacks.0.adjective>
+  <!-- EN: Loyaltism -->
+  <Loyalist.symbolPacks.0.ideoName>Loyaltisme</Loyalist.symbolPacks.0.ideoName>
+  <!-- EN: loyalist -->
+  <Loyalist.symbolPacks.0.member>loyalis</Loyalist.symbolPacks.0.member>
+  <!-- EN: loyalty -->
+  <Loyalist.symbolPacks.0.theme>kesetiaan</Loyalist.symbolPacks.0.theme>
+  <!-- EN: fealtist -->
+  <Loyalist.symbolPacks.1.adjective>fealtistis</Loyalist.symbolPacks.1.adjective>
+  <!-- EN: Fealtism -->
+  <Loyalist.symbolPacks.1.ideoName>Fealtisme</Loyalist.symbolPacks.1.ideoName>
+  <!-- EN: fealtor -->
+  <Loyalist.symbolPacks.1.member>fealtor</Loyalist.symbolPacks.1.member>
+  <!-- EN: fealty -->
+  <Loyalist.symbolPacks.1.theme>kesetiaan feodal</Loyalist.symbolPacks.1.theme>
+  <!-- EN: fidelist -->
+  <Loyalist.symbolPacks.2.adjective>fidelistis</Loyalist.symbolPacks.2.adjective>
+  <!-- EN: Fidelism -->
+  <Loyalist.symbolPacks.2.ideoName>Fidelisme</Loyalist.symbolPacks.2.ideoName>
+  <!-- EN: fidelor -->
+  <Loyalist.symbolPacks.2.member>fidelor</Loyalist.symbolPacks.2.member>
+  <!-- EN: fidelity -->
+  <Loyalist.symbolPacks.2.theme>fidelitas</Loyalist.symbolPacks.2.theme>
+  <!-- EN: supremacist -->
+  <Supremacist.label>supremasis</Supremacist.label>
+  <!-- EN: Our people should dominate all others. -->
+  <Supremacist.description>Rakyat kita seharusnya mendominasi semua orang lain.</Supremacist.description>
+  <!-- EN:
+    <li>creation(tag=meme_Supremacist)        -&gt;The people of the [place_summary] [place_name] squabbled endlessly, and [deity0_name] became tired of discord and anointed the [memberNamePlural] as the rightful rulers of all.</li>
+    <li>episode(uses=1,tag=meme_Supremacist)  -&gt;The faithful fought the unbelievers, and [deity0_name] said, "Fight them, everywhere, in my name, until I am worshipped throughout the universe and the true peace may finally reign."</li>
+    <li>intro(tag=meme_Supremacist)           -&gt;The people of the [place_summary] [place_name] worshipped [deity0_name]. [deity0_pronoun] saw that they were suited for [memeConcept], and ordained that these worshippers would rule above all others.</li>
+    <li>conflict(tag=meme_Supremacist)        -&gt;A [foeLeader] passed a law forbidding [memberNamePlural] from rising to the ruling classes of [place_name].</li>
+    <li>founderJoin(tag=meme_Supremacist)     -&gt;A warrior named [founderName] used [place_massWeapon] to destroy a [place_community]. [deity0_name] saw [founderName]'s ruthlessness and anointed [founder_objective] the rightful ruler of all humanity.</li>
+    <li>victory(tag=meme_Supremacist)         -&gt;[founderName] destroyed the capital of [place_name] with [place_massWeapon], killing the [foeLeader]. [founder_pronoun] took [founder_possessive] place as ruler of [place_name] - and the universe beyond.</li>
+    <li>setup(tag=meme_Supremacist)           -&gt;[founderName] built an army that spread [founder_possessive] power and glory across the land, placing those who refused to follow rightly under [founder_possessive] rule.</li>
+    <li>story(uses=1,tag=meme_Supremacist)    -&gt;[founderName] instructed all outsiders to submit. When the first city refused, [founder_pronoun] used [place_massWeapon] to kill everyone inside.</li>
+    <li>lessonIntro(tag=meme_Supremacist)         -&gt;I looked at this [foeLeader], with [foeLeader_possessive] pitiful [foeSoldiers], all that power left fallow. I tried to convince [foeLeader_objective] that</li>
+    <li>lesson(tag=meme_Supremacist)              -&gt;we've long since proven that we have the strength to rightfully rule this universe</li>
+    <li>lessonReinforcement(tag=meme_Supremacist) -&gt;That's why we're proud to express the strength of our hearts using the heels of our boots.</li>
+    <li>archistBasis(tag=meme_Supremacist)    -&gt;It took the most superior humans to create the archotechs, so that the archotechs could become superior to all.</li>
+    <li>archistFact(tag=meme_Supremacist)     -&gt;The archotechs rightfully look down on us, as we look down on our inferiors.</li>
+    <li>archistProphecy(tag=meme_Supremacist) -&gt;The archotechs will only take us to join them when we finally rule over all others.</li>
+    <li>animistFact(tag=meme_Supremacist)     -&gt;Powerful spirits decide who is fit to rule, and lend power to those who subjugate others.</li>
+    <li>animistProphecy(tag=meme_Supremacist) -&gt;[itIsSaid] that a new order will be created when one supreme ruler commands all of humanity.</li>
+  -->
+  <Supremacist.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Supremacist)        -&gt;Rakyat dari [place_summary] [place_name] bertengkar tak berkesudahan, dan [deity0_name] menjadi lelah dengan pertikaian dan mengurapi [memberNamePlural] sebagai penguasa yang semestinya atas semua.</li>
+    <li>episode(uses=1,tag=meme_Supremacist)  -&gt;Para setiawan bertarung melawan orang-orang tak beriman, dan [deity0_name] berkata, "Lawan mereka, di mana-mana, atas namaku, sampai aku disembah di seluruh alam semesta dan perdamaian sejati akhirnya memerintah."</li>
+    <li>intro(tag=meme_Supremacist)           -&gt;Rakyat dari [place_summary] [place_name] menyembah [deity0_name]. [deity0_pronoun] melihat bahwa mereka cocok untuk [memeConcept], dan menetapkan bahwa penyembah-penyembah ini akan memerintah di atas semua orang lain.</li>
+    <li>conflict(tag=meme_Supremacist)        -&gt;Seorang [foeLeader] mengesahkan undang-undang yang melarang [memberNamePlural] naik ke kelas penguasa [place_name].</li>
+    <li>founderJoin(tag=meme_Supremacist)     -&gt;Seorang pejuang bernama [founderName] menggunakan [place_massWeapon] untuk menghancurkan sebuah [place_community]. [deity0_name] melihat kekejaman [founderName] dan mengurapi [founder_objective] sebagai penguasa yang semestinya atas seluruh umat manusia.</li>
+    <li>victory(tag=meme_Supremacist)         -&gt;[founderName] menghancurkan ibu kota [place_name] dengan [place_massWeapon], membunuh [foeLeader]. [founder_pronoun] mengambil tempat [founder_possessive] sebagai penguasa [place_name] — dan alam semesta di luarnya.</li>
+    <li>setup(tag=meme_Supremacist)           -&gt;[founderName] membangun tentara yang menyebarkan kekuatan dan kemuliaan [founder_possessive] ke seluruh negeri, menempatkan mereka yang menolak mengikuti dengan benar di bawah pemerintahan [founder_possessive].</li>
+    <li>story(uses=1,tag=meme_Supremacist)    -&gt;[founderName] menginstruksikan semua orang luar untuk tunduk. Ketika kota pertama menolak, [founder_pronoun] menggunakan [place_massWeapon] untuk membunuh semua orang di dalamnya.</li>
+    <li>lessonIntro(tag=meme_Supremacist)         -&gt;Kulihat [foeLeader] ini, dengan [foeSoldiers] milik [foeLeader_possessive] yang menyedihkan, semua kekuatan itu terbengkalai. Kucoba meyakinkan [foeLeader_objective] bahwa</li>
+    <li>lesson(tag=meme_Supremacist)              -&gt;kita telah lama membuktikan bahwa kita memiliki kekuatan untuk memerintah alam semesta ini dengan semestinya</li>
+    <li>lessonReinforcement(tag=meme_Supremacist) -&gt;Itulah sebabnya kita bangga mengekspresikan kekuatan hati kita menggunakan tumit sepatu bot kita.</li>
+    <li>archistBasis(tag=meme_Supremacist)    -&gt;Diperlukan manusia-manusia paling unggul untuk menciptakan para arkotek, agar para arkotek dapat menjadi unggul atas semua.</li>
+    <li>archistFact(tag=meme_Supremacist)     -&gt;Para arkotek dengan semestinya memandang rendah kita, seperti kita memandang rendah bawahan kita.</li>
+    <li>archistProphecy(tag=meme_Supremacist) -&gt;Para arkotek hanya akan membawa kita bergabung dengan mereka bila kita akhirnya memerintah atas semua orang lain.</li>
+    <li>animistFact(tag=meme_Supremacist)     -&gt;Roh-roh kuat memutuskan siapa yang layak memerintah, dan meminjamkan kekuatan kepada mereka yang menaklukkan orang lain.</li>
+    <li>animistProphecy(tag=meme_Supremacist) -&gt;[itIsSaid] bahwa tata baru akan diciptakan ketika satu penguasa supremasi memerintah seluruh umat manusia.</li>
+  </Supremacist.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective-&gt;supreme</li>
+    <li>memeAdjective-&gt;high</li>
+    <li>memeAdjective-&gt;great</li>
+    <li>memeAdjective-&gt;foremost</li>
+    <li>memeAdjective-&gt;perfect</li>
+    <li>memeAdjective-&gt;prime</li>
+    <li>memeAdjective-&gt;strong</li>
+    <li>memeCreed-&gt;army</li>
+    <li>memeCreed-&gt;legion</li>
+    <li>memeHyphenPrefix-&gt;super</li>
+    <li>memeConcept-&gt;war</li>
+    <li>memeConcept-&gt;violence</li>
+    <li>memeConcept-&gt;dominance</li>
+    <li>memeLeaderNoun-&gt;general</li>
+    <li>memeLeaderNoun-&gt;commander</li>
+    <li>memeLeaderNoun-&gt;marshal</li>
+    <li>memeLeaderNoun-&gt;fist</li>
+    <li>memeLeaderNoun-&gt;ruler</li>
+    <li>memeLeaderNoun-&gt;dictator</li>
+    <li>memeLeaderNoun-&gt;conqueror</li>
+    <li>memeLeaderNoun-&gt;victor</li>
+  -->
+  <Supremacist.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;tertinggi</li>
+    <li>memeAdjective-&gt;tinggi</li>
+    <li>memeAdjective-&gt;agung</li>
+    <li>memeAdjective-&gt;terdepan</li>
+    <li>memeAdjective-&gt;sempurna</li>
+    <li>memeAdjective-&gt;utama</li>
+    <li>memeAdjective-&gt;kuat</li>
+    <li>memeCreed-&gt;tentara</li>
+    <li>memeCreed-&gt;legion</li>
+    <li>memeHyphenPrefix-&gt;super</li>
+    <li>memeConcept-&gt;perang</li>
+    <li>memeConcept-&gt;kekerasan</li>
+    <li>memeConcept-&gt;dominasi</li>
+    <li>memeLeaderNoun-&gt;jenderal</li>
+    <li>memeLeaderNoun-&gt;komandan</li>
+    <li>memeLeaderNoun-&gt;marsyal</li>
+    <li>memeLeaderNoun-&gt;tinju</li>
+    <li>memeLeaderNoun-&gt;penguasa</li>
+    <li>memeLeaderNoun-&gt;diktator</li>
+    <li>memeLeaderNoun-&gt;penakluk</li>
+    <li>memeLeaderNoun-&gt;pemenang</li>
+  </Supremacist.generalRules.rulesStrings>
+  <!-- EN: dominant -->
+  <Supremacist.symbolPacks.0.adjective>dominan</Supremacist.symbolPacks.0.adjective>
+  <!-- EN: dominator -->
+  <Supremacist.symbolPacks.0.member>dominator</Supremacist.symbolPacks.0.member>
+  <!-- EN: dominance -->
+  <Supremacist.symbolPacks.0.theme>dominasi</Supremacist.symbolPacks.0.theme>
+  <!-- EN: victoryist -->
+  <Supremacist.symbolPacks.1.adjective>victoryistis</Supremacist.symbolPacks.1.adjective>
+  <!-- EN: victorist -->
+  <Supremacist.symbolPacks.1.member>victoristis</Supremacist.symbolPacks.1.member>
+  <!-- EN: victory -->
+  <Supremacist.symbolPacks.1.theme>kemenangan</Supremacist.symbolPacks.1.theme>
+  <!-- EN: powerist -->
+  <Supremacist.symbolPacks.2.adjective>poweristis</Supremacist.symbolPacks.2.adjective>
+  <!-- EN: poweror -->
+  <Supremacist.symbolPacks.2.member>poweror</Supremacist.symbolPacks.2.member>
+  <!-- EN: power -->
+  <Supremacist.symbolPacks.2.theme>kekuatan</Supremacist.symbolPacks.2.theme>
+</LanguageData>

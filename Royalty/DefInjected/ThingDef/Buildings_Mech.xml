@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: defoliator -->
+  <Defoliator.label>penghancur tanaman</Defoliator.label>
+  <!-- EN: An area-denial device which annihilates nearby plants without affecting animals.\n\nIn planetary wars, these weapons are scattered across farmlands or jungles to deny the enemy food or cover. They're usually associated with orbital-drop mechanoid swarms. -->
+  <Defoliator.description>Perangkat penolakan area yang memusnahkan tanaman di sekitar tanpa memengaruhi hewan.\n\nDalam perang planet, senjata ini tersebar di ladang pertanian atau hutan untuk menolak musuh mendapatkan makanan atau perlindungan. Senjata ini biasanya dikaitkan dengan gerombolan mekanoid turun-orbit.</Defoliator.description>
+  <!-- EN: unstable power cell -->
+  <UnstablePowerCell.label>sel daya tidak stabil</UnstablePowerCell.label>
+  <!-- EN: A mechanoid power generation unit. The vanometric power core will run forever, extracting energy from quantum foam fluctuations.\n\nAn internal amplifier system makes it unstable. If damaged, the unit will generate a massive explosion.\n\nSome brave humans steal these from mechanoids for their own use as power plants or defensive bombs. However, an unintentional detonation can be devastating. -->
+  <UnstablePowerCell.description>Unit pembangkit daya mekanoid. Inti daya vanometrik akan berjalan selamanya, mengekstraksi energi dari fluktuasi buih kuantum.\n\nSistem penguat internal membuatnya tidak stabil. Jika rusak, unit ini akan menghasilkan ledakan masif.\n\nBeberapa manusia pemberani mencuri benda ini dari mekanoid untuk penggunaan mereka sendiri sebagai pembangkit daya atau bom pertahanan. Namun, deteksi yang tidak disengaja dapat menghancurkan.</UnstablePowerCell.description>
+</LanguageData>

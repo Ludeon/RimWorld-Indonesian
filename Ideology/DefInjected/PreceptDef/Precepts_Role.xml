@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Animals specialist -->
+  <IdeoRole_AnimalsSpecialist.label>spesialis hewan</IdeoRole_AnimalsSpecialist.label>
+  <!-- EN: A special ideoligious status focusing on animals to the exclusion of all else. This specialized role gives increased taming and training efficiency. Holders of this role will refuse to perform some non-animals-related tasks. -->
+  <IdeoRole_AnimalsSpecialist.description>Status ideologis khusus yang berfokus pada hewan dengan mengesampingkan semua hal lain. Peran terspesialisasi ini memberi efisiensi penjinakan dan pelatihan yang meningkat. Pemegang peran ini akan menolak melakukan beberapa tugas yang tidak terkait hewan.</IdeoRole_AnimalsSpecialist.description>
+  <!-- EN: leader -->
+  <IdeoRole_Leader.label>pemimpin</IdeoRole_Leader.label>
+  <!-- EN: A leader who holds the group together and represents your faction in diplomatic interactions. -->
+  <IdeoRole_Leader.description>Pemimpin yang menjaga kelompok tetap bersatu dan mewakili faksimu dalam interaksi diplomatik.</IdeoRole_Leader.description>
+  <!-- EN: medical specialist -->
+  <IdeoRole_MedicalSpecialist.label>spesialis medis</IdeoRole_MedicalSpecialist.label>
+  <!-- EN: A special ideoligious status focusing on medicine to the exclusion of all else. This specialized role gives improved surgery and tending efficiency, and the ability to boost the medical abilities of nearby allies. Believers who receive care from one of this role will be happy about it. Holders of this role will refuse to do any kind of violence, and won't perform some non-medical tasks. -->
+  <IdeoRole_MedicalSpecialist.description>Status ideologis khusus yang berfokus pada kedokteran dengan mengesampingkan semua hal lain. Peran terspesialisasi ini memberi efisiensi operasi dan perawatan yang lebih baik, dan kemampuan meningkatkan kemampuan medis sekutu di dekatnya. Penganut yang mendapat perawatan dari salah satu peran ini akan senang karenanya. Pemegang peran ini akan menolak melakukan kekerasan apa pun, dan tidak akan melakukan beberapa tugas non-medis.</IdeoRole_MedicalSpecialist.description>
+  <!-- EN: melee specialist -->
+  <IdeoRole_MeleeSpecialist.label>spesialis melee</IdeoRole_MeleeSpecialist.label>
+  <!-- EN: A special ideoligious status focusing on melee combat to the exclusion of all else. This specialized role gives increased dodge and hit chance in melee combat and the ability to enter a short-term berserk trance. Holders of this role will refuse to do many kinds of non-melee-related work. -->
+  <IdeoRole_MeleeSpecialist.description>Status ideologis khusus yang berfokus pada pertarungan melee dengan mengesampingkan semua hal lain. Peran terspesialisasi ini memberi peluang menghindar dan mengenai yang meningkat dalam pertarungan melee dan kemampuan memasuki trans mengamuk jangka pendek. Pemegang peran ini akan menolak melakukan banyak jenis pekerjaan yang tidak terkait melee.</IdeoRole_MeleeSpecialist.description>
+  <!-- EN: mining specialist -->
+  <IdeoRole_MiningSpecialist.label>spesialis pertambangan</IdeoRole_MiningSpecialist.label>
+  <!-- EN: A special ideoligious status focusing on mining to the exclusion of all else. This specialized role gives increased mining speed, and the ability to boost the mining speed of nearby allies. Holders of this role will refuse to do some non-mining work. -->
+  <IdeoRole_MiningSpecialist.description>Status ideologis khusus yang berfokus pada pertambangan dengan mengesampingkan semua hal lain. Peran terspesialisasi ini memberi kecepatan menambang yang meningkat, dan kemampuan meningkatkan kecepatan menambang sekutu di dekatnya. Pemegang peran ini akan menolak melakukan beberapa pekerjaan non-tambang.</IdeoRole_MiningSpecialist.description>
+  <!-- EN: moral guide -->
+  <IdeoRole_Moralist.label>pembimbing moral</IdeoRole_Moralist.label>
+  <!-- EN: A moral/spiritual leader who heads rituals and personally counsels believers. -->
+  <IdeoRole_Moralist.description>Pemimpin moral/spiritual yang memimpin ritual dan secara pribadi menasihati para penganut.</IdeoRole_Moralist.description>
+  <!-- EN: plants specialist -->
+  <IdeoRole_PlantSpecialist.label>spesialis tanaman</IdeoRole_PlantSpecialist.label>
+  <!-- EN: A special ideoligious status focusing on planting to the exclusion of all else. This specialized role gives increased sowing and harvesting efficiency, and the ability to boost the farming speed of nearby allies. Holders of this role will refuse to perform some non-plants-related work. -->
+  <IdeoRole_PlantSpecialist.description>Status ideologis khusus yang berfokus pada penanaman dengan mengesampingkan semua hal lain. Peran terspesialisasi ini memberi efisiensi menabur dan memanen yang meningkat, dan kemampuan meningkatkan kecepatan bertani sekutu di dekatnya. Pemegang peran ini akan menolak melakukan beberapa pekerjaan yang tidak terkait tanaman.</IdeoRole_PlantSpecialist.description>
+  <!-- EN: production specialist -->
+  <IdeoRole_ProductionSpecialist.label>spesialis produksi</IdeoRole_ProductionSpecialist.label>
+  <!-- EN: A special ideoligious status focusing on crafting and construction to the exclusion of all else. This specialized role gives increased crafting and construction efficiency, and the ability to boost the production abilities of nearby allies. Holders of this role will refuse to do some non-production work. -->
+  <IdeoRole_ProductionSpecialist.description>Status ideologis khusus yang berfokus pada crafting dan konstruksi dengan mengesampingkan semua hal lain. Peran terspesialisasi ini memberi efisiensi crafting dan konstruksi yang meningkat, dan kemampuan meningkatkan kemampuan produksi sekutu di dekatnya. Pemegang peran ini akan menolak melakukan beberapa pekerjaan non-produksi.</IdeoRole_ProductionSpecialist.description>
+  <!-- EN: research specialist -->
+  <IdeoRole_ResearchSpecialist.label>spesialis penelitian</IdeoRole_ResearchSpecialist.label>
+  <!-- EN: A special ideoligious status focusing on research to the exclusion of all else. This specialized role gives increased research and hacking speed, and the ability to boost research abilities of nearby allies. Holders of this role will refuse to perform some non-research tasks. -->
+  <IdeoRole_ResearchSpecialist.description>Status ideologis khusus yang berfokus pada penelitian dengan mengesampingkan semua hal lain. Peran terspesialisasi ini memberi kecepatan penelitian dan peretasan yang meningkat, dan kemampuan meningkatkan kemampuan penelitian sekutu di dekatnya. Pemegang peran ini akan menolak melakukan beberapa tugas non-penelitian.</IdeoRole_ResearchSpecialist.description>
+  <!-- EN: shooting specialist -->
+  <IdeoRole_ShootingSpecialist.label>spesialis tembak</IdeoRole_ShootingSpecialist.label>
+  <!-- EN: A special ideoligious status focusing on ranged combat to the exclusion of all else. This specialized role gives increased accuracy and the ability to boost the shooting abilities of nearby allies. Holders of this role will refuse to do many kinds of non-shooting-related work. -->
+  <IdeoRole_ShootingSpecialist.description>Status ideologis khusus yang berfokus pada pertarungan jarak jauh dengan mengesampingkan semua hal lain. Peran terspesialisasi ini memberi akurasi yang meningkat dan kemampuan meningkatkan kemampuan menembak sekutu di dekatnya. Pemegang peran ini akan menolak melakukan banyak jenis pekerjaan yang tidak terkait tembak.</IdeoRole_ShootingSpecialist.description>
+</LanguageData>

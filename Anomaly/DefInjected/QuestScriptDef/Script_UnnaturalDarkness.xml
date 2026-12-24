@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>initialPhaseLetterLabel-&gt;Dimming sky</li>
+    <li>initialPhaseLetterText-&gt;The sky is dimming. Soon it will be hard to see anything that isn't directly lit by lamps or torches.\n\nBuild well-lit areas to survive. Craft disruptor flare packs to explore the darkness.</li>
+    <li>mainPhaseLetterLabel-&gt;Unnatural darkness</li>
+    <li>mainPhaseLetterText-&gt;An unnatural darkness is descending. Inhuman things move just outside the light.\n\nPillars of jagged, oily metal are falling from the sky. They are terrible to look upon but surely contain valuable technology. Reach them by building well-lit paths - and destroy them to end this nightmare.\n\nAlternatively, if you can survive long enough, the darkness will dissipate on its own.</li>
+    <li>darknessLiftedLetterLabel-&gt;Darkness lifting</li>
+    <li>darknessLiftedLetterText-&gt;The unnatural darkness has begun to dissipate. The metallic pillars have somehow folded into themselves and vanished. You survived!</li>
+  -->
+  <UnnaturalDarkness.questContentRules.rulesStrings>
+    <li>initialPhaseLetterLabel-&gt;Langit meredup</li>
+    <li>initialPhaseLetterText-&gt;Langit meredup. Segera akan sulit melihat apa pun yang tidak diterangi langsung oleh lampu atau obor.\n\nBangun area terang benderang untuk bertahan hidup. Buat paket suar pengganggu untuk menjelajahi kegelapan.</li>
+    <li>mainPhaseLetterLabel-&gt;Kegelapan gaib</li>
+    <li>mainPhaseLetterText-&gt;Kegelapan gaib turun. Hal-hal tak manusiawi bergerak tepat di luar cahaya.\n\nPilar-pilar logam berminyak bergerigi jatuh dari langit. Mengerikan dipandang tetapi pasti mengandung teknologi berharga. Jangkau mereka dengan membangun jalur terang benderang - dan hancurkan mereka untuk mengakhiri mimpi buruk ini.\n\nSebagai alternatif, jika kamu dapat bertahan cukup lama, kegelapan akan surut dengan sendirinya.</li>
+    <li>darknessLiftedLetterLabel-&gt;Kegelapan terangkat</li>
+    <li>darknessLiftedLetterText-&gt;Kegelapan gaib mulai surut. Pilar-pilar metalik entah bagaimana melipat ke dalam diri mereka dan lenyap. Kamu bertahan hidup!</li>
+  </UnnaturalDarkness.questContentRules.rulesStrings>
+  <!-- EN:
+    <li>questDescription-&gt;</li>
+  -->
+  <UnnaturalDarkness.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;</li>
+  </UnnaturalDarkness.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questDescription-&gt;unnatural darkness</li>
+  -->
+  <UnnaturalDarkness.questNameRules.rulesStrings>
+    <li>questDescription-&gt;kegelapan gaib</li>
+  </UnnaturalDarkness.questNameRules.rulesStrings>
+</LanguageData>

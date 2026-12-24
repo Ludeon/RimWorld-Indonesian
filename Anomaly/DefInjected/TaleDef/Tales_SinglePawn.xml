@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: closed the void node -->
+  <ClosedTheVoid.label>menutup simpul kehampaan</ClosedTheVoid.label>
+  <!-- EN:
+    <li>tale_noun-&gt;[PAWN_nameDef] closing the void node.</li>
+    <li>image-&gt;[PAWN_nameFull] sealing the connection to the void, ensuring the safety of the colony [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] standing defiantly before the void node, determined to protect the colony [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;amidst crackling energy</li>
+    <li>circumstance_phrase-&gt;as the void node emits a haunting glow</li>
+    <li>circumstance_phrase-&gt;while the void whispers in the background</li>
+    <li>desc_sentence-&gt;The gray metal presses in from all sides.</li>
+    <li>desc_sentence-&gt;The other colonists are shown [side_position], anxiously awaiting [PAWN_nameDef]'s return.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef]'s face betrays that [PAWN_pronoun] is agonising over the choice before [PAWN_objective].</li>
+  -->
+  <ClosedTheVoid.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] menutup simpul kehampaan.</li>
+    <li>image-&gt;[PAWN_nameFull] menyegel hubungan ke kehampaan, memastikan keamanan koloni [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] berdiri menantang di depan simpul kehampaan, bertekad melindungi koloni [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;di tengah energi berderak</li>
+    <li>circumstance_phrase-&gt;saat simpul kehampaan memancarkan cahaya menghantui</li>
+    <li>circumstance_phrase-&gt;sementara kehampaan berbisik di latar belakang</li>
+    <li>desc_sentence-&gt;Logam kelabu menekan dari semua sisi.</li>
+    <li>desc_sentence-&gt;Pemukim lain ditunjukkan [side_position], dengan cemas menunggu kepulangan [PAWN_nameDef].</li>
+    <li>desc_sentence-&gt;Wajah [PAWN_nameDef] mengkhianati bahwa [PAWN_pronoun] sangat menderita atas pilihan di depan [PAWN_objective].</li>
+  </ClosedTheVoid.rulePack.rulesStrings>
+  <!-- EN: embraced the void -->
+  <EmbracedTheVoid.label>memeluk kehampaan</EmbracedTheVoid.label>
+  <!-- EN:
+    <li>tale_noun-&gt;[PAWN_nameDef] embracing the void</li>
+    <li>image-&gt;[PAWN_nameFull] harnessing the forbidden knowledge of the void, transcending mortal limitations, [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] surrendering to the allure of the void [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] giving in to the sinister whispers of the void [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;as tendrils of dark energy coil around [PAWN_possessive] limbs</li>
+    <li>circumstance_phrase-&gt;amidst a swirling vortex of energy</li>
+    <li>circumstance_phrase-&gt;with an unsettling smile</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] radiates an aura of ominous power, a testament to [PAWN_possessive] pact with the void.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef]'s eyes begin to gleam with an otherworldly glow.</li>
+    <li>desc_sentence-&gt;The other colonists are shown [side_position], questioning the wisdom of [PAWN_nameDef]'s choice.</li>
+  -->
+  <EmbracedTheVoid.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] memeluk kehampaan</li>
+    <li>image-&gt;[PAWN_nameFull] memanfaatkan pengetahuan terlarang kehampaan, melampaui keterbatasan fana, [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menyerah pada daya tarik kehampaan [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menyerah pada bisikan jahat kehampaan [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;saat sulur energi gelap melilit anggota tubuh [PAWN_possessive]</li>
+    <li>circumstance_phrase-&gt;di tengah pusaran energi yang berputar</li>
+    <li>circumstance_phrase-&gt;dengan senyum mengganggu</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] memancarkan aura kekuatan mengancam, bukti perjanjian [PAWN_possessive] dengan kehampaan.</li>
+    <li>desc_sentence-&gt;Mata [PAWN_nameDef] mulai berkilau dengan cahaya dunia lain.</li>
+    <li>desc_sentence-&gt;Pemukim lain ditunjukkan [side_position], mempertanyakan kebijaksanaan pilihan [PAWN_nameDef].</li>
+  </EmbracedTheVoid.rulePack.rulesStrings>
+  <!-- EN: performed a psychic ritual -->
+  <PerformedPsychicRitual.label>melakukan ritual psikis</PerformedPsychicRitual.label>
+  <!-- EN:
+    <li>tale_noun-&gt;[PAWN_nameDef] leading a psychic ritual</li>
+    <li>image-&gt;[PAWN_nameFull] channeling energy that dances around [PAWN_objective] as [PAWN_pronoun] weaves a potent psychic ritual, [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] reciting dark incantations and tapping into mysterious forces to perform a psychic ritual, [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] focusing [PAWN_possessive] gaze as [PAWN_pronoun] performs a psychic ritual, [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] tracing intricate symbols in the air, harnessing hidden energies to manifest a psychic ritual, [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;while focusing intently on the tome in front of [PAWN_objective]</li>
+    <li>circumstance_phrase-&gt;with focused determination, showcasing [PAWN_possessive] mastery of the psychic arts</li>
+    <li>circumstance_phrase-&gt;with a cruel smile</li>
+    <li>circumstance_phrase-&gt;while [PAWN_possessive] voice fights to be heard over the roar of energy</li>
+    <li>desc_sentence-&gt;The chanters can be seen [side_position] lending their support.</li>
+    <li>desc_sentence-&gt;The air shimmers as [PAWN_nameDef] completes the psychic ritual.</li>
+    <li>desc_sentence-&gt;The monolith shimmers in the background.</li>
+    <li>desc_sentence-&gt;The surrounding candles flicker and sputter in the swirling energy.</li>
+  -->
+  <PerformedPsychicRitual.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] memimpin ritual psikis</li>
+    <li>image-&gt;[PAWN_nameFull] menyalurkan energi yang menari mengelilingi [PAWN_objective] saat [PAWN_pronoun] merajut ritual psikis yang kuat, [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] mengucapkan mantra gelap dan mengetuk kekuatan misterius untuk melakukan ritual psikis, [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] memusatkan tatapan [PAWN_possessive] saat [PAWN_pronoun] melakukan ritual psikis, [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] menelusuri simbol rumit di udara, memanfaatkan energi tersembunyi untuk mewujudkan ritual psikis, [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;sementara fokus intens pada kitab di depan [PAWN_objective]</li>
+    <li>circumstance_phrase-&gt;dengan tekad terfokus, menunjukkan penguasaan [PAWN_possessive] atas seni psikis</li>
+    <li>circumstance_phrase-&gt;dengan senyum kejam</li>
+    <li>circumstance_phrase-&gt;sementara suara [PAWN_possessive] berjuang didengar melampaui raungan energi</li>
+    <li>desc_sentence-&gt;Para penyanyi mantra dapat dilihat [side_position] memberikan dukungan mereka.</li>
+    <li>desc_sentence-&gt;Udara berkilau saat [PAWN_nameDef] menyelesaikan ritual psikis.</li>
+    <li>desc_sentence-&gt;Monolit berkilau di latar belakang.</li>
+    <li>desc_sentence-&gt;Lilin-lilin di sekitar berkelip dan berderak dalam energi yang berputar.</li>
+  </PerformedPsychicRitual.rulePack.rulesStrings>
+</LanguageData>

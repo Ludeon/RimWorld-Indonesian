@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>spokeof-&gt;spoke about</li>
+    <li>spokeof-&gt;talked about</li>
+    <li>spokeof-&gt;offered thoughts on</li>
+    <li>spokeof-&gt;discussed</li>
+    <li>spokeof-&gt;explained</li>
+    <li>spokeof-&gt;described</li>
+    <li>praised-&gt;gave a speech about</li>
+    <li>praised-&gt;spoke about</li>
+    <li>praised-&gt;talked about</li>
+    <li>praised-&gt;praised</li>
+    <li>praised-&gt;extolled the virtues of</li>
+    <li>praised-&gt;acclaimed</li>
+    <li>praised-&gt;heaped glory on</li>
+    <li>praised-&gt;raved about</li>
+  -->
+  <SpeechUtility.rulePack.rulesStrings>
+    <li>spokeof-&gt;berbicara tentang</li>
+    <li>spokeof-&gt;berbicara tentang</li>
+    <li>spokeof-&gt;menyampaikan pikiran tentang</li>
+    <li>spokeof-&gt;membahas</li>
+    <li>spokeof-&gt;menjelaskan</li>
+    <li>spokeof-&gt;menggambarkan</li>
+    <li>praised-&gt;berpidato tentang</li>
+    <li>praised-&gt;berbicara tentang</li>
+    <li>praised-&gt;berbicara tentang</li>
+    <li>praised-&gt;memuji</li>
+    <li>praised-&gt;memuliakan</li>
+    <li>praised-&gt;memasyhurkan</li>
+    <li>praised-&gt;mengagungkan</li>
+    <li>praised-&gt;memuji-muji</li>
+  </SpeechUtility.rulePack.rulesStrings>
+</LanguageData>

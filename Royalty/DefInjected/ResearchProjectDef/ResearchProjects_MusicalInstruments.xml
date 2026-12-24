@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: harp -->
+  <Harp.label>harpa</Harp.label>
+  <!-- EN: Craft the harp, a simple stationary musical instrument popular among nobility in some cultures. -->
+  <Harp.description>Merakit harpa, alat musik stasioner sederhana yang populer di kalangan bangsawan di beberapa budaya.</Harp.description>
+  <!-- EN:
+    <li>subject->harps</li>
+    <li>subject->simple string instruments</li>
+    <li>subject_story->trained in the school of music</li>
+    <li>subject_story->constructed a harp from common feral world materials</li>
+    <li>subject_story->performed a harp solo for the Imperial nobility</li>
+    <li>subject_story->practiced glissandos every day</li>
+    <li>subject_story->researched the cultural significance of stringed instrument usage</li>
+    <li>subject_gerund->playing the harp</li>
+  -->
+  <Harp.generalRules.rulesStrings>
+    <li>subject-&gt;harpa</li>
+    <li>subject-&gt;instrumen senar sederhana</li>
+    <li>subject_story-&gt;dilatih di sekolah musik</li>
+    <li>subject_story-&gt;membuat harpa dari bahan-bahan dunia liar yang umum</li>
+    <li>subject_story-&gt;menampilkan harpa solo untuk bangsawan Kekaisaran</li>
+    <li>subject_story-&gt;berlatih glissando setiap hari</li>
+    <li>subject_story-&gt;meneliti signifikansi budaya penggunaan alat musik petik</li>
+    <li>subject_gerund-&gt;memainkan harpa</li>
+  </Harp.generalRules.rulesStrings>
+  <!-- EN: harpsichord -->
+  <Harpsichord.label>harpsikord</Harpsichord.label>
+  <!-- EN: Craft the harpsichord, a complex stationary musical instrument. -->
+  <Harpsichord.description>Merakit harpsikord, alat musik stasioner yang kompleks.</Harpsichord.description>
+  <!-- EN:
+    <li>subject->harpsichord</li>
+    <li>subject_story->led a renaissance in the harpsichord in the coreworld systems</li>
+    <li>subject_story->tuned harpsichords for concert use on Glitterworlds</li>
+    <li>subject_story->took up a role as lead harpischordist for the local philharmonic</li>
+    <li>subject_story->constructed dual-keyboard harpsichords focused on harmonics</li>
+    <li>subject_gerund->playing the harpsichord</li>
+  -->
+  <Harpsichord.generalRules.rulesStrings>
+    <li>subject-&gt;piano kuno</li>
+    <li>subject_story-&gt;memimpin kebangkitan harpsichord di sistem dunia inti</li>
+    <li>subject_story-&gt;harpsichord yang disetel untuk penggunaan konser di dunia-dunia gemerlap</li>
+    <li>subject_story-&gt;mengambil peran sebagai pemain harpischordist utama untuk masyarakat philharmonic lokal</li>
+    <li>subject_story-&gt;membuat harpsichord keyboard ganda yang berfokus pada harmonik</li>
+    <li>subject_gerund-&gt;memainkan harpsichord</li>
+  </Harpsichord.generalRules.rulesStrings>
+  <Piano.label>piano</Piano.label>
+  <!-- EN: Craft the piano, an advanced stationary musical instrument. -->
+  <Piano.description>Merakit piano, alat musik stasioner yang canggih.</Piano.description>
+  <!-- EN:
+    <li>subject->piano</li>
+    <li>subject_story->was acquainted with the entire corpus of stringed instruments</li>
+    <li>subject_story->joined a music academy, where the students learned about composers as much as the piano itself</li>
+    <li>subject_story->transported pianos between the coreworlds</li>
+    <li>subject_story->recorded the techniques of several master pianists</li>
+    <li>subject_story->constructed a strange piano</li>
+    <li>subject_gerund->playing the piano</li>
+  -->
+  <Piano.generalRules.rulesStrings>
+    <li>subject-&gt;piano</li>
+    <li>subject_story-&gt;mengenal seluruh kumpulan alat musik petik</li>
+    <li>subject_story-&gt;bergabung dengan akademi musik, tempat para siswanya belajar tentang komposer dan juga piano itu sendiri</li>
+    <li>subject_story-&gt;mengangkut piano antar dunia inti</li>
+    <li>subject_story-&gt;mencatat teknik beberapa pianis ulung</li>
+    <li>subject_story-&gt;membuat piano yang aneh</li>
+    <li>subject_gerund-&gt;bermain piano</li>
+  </Piano.generalRules.rulesStrings>
+</LanguageData>

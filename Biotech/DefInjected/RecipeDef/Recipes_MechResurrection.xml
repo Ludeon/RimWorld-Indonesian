@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: resurrect heavy mechanoid -->
+  <ResurrectHeavyMech.label>bangkitkan mekanoid berat</ResurrectHeavyMech.label>
+  <!-- EN: Resurrect a friendly mechanoid of the heavy weight class. So long as the mechanoid's body is not completely destroyed, it can be resurrected. -->
+  <ResurrectHeavyMech.description>Bangkitkan mekanoid sekutu kelas berat. Selama tubuhnya belum hancur sepenuhnya, mekanoid itu dapat dibangkitkan.</ResurrectHeavyMech.description>
+  <ResurrectHeavyMech.jobString>Membangkitkan mek.</ResurrectHeavyMech.jobString>
+  <!-- EN: resurrect light mechanoid -->
+  <ResurrectLightMech.label>bangkitkan mekanoid ringan</ResurrectLightMech.label>
+  <!-- EN: Resurrect a friendly mechanoid of the light weight class. So long as the mechanoid's body is not completely destroyed, it can be resurrected. -->
+  <ResurrectLightMech.description>Bangkitkan mekanoid sekutu kelas ringan. Selama tubuhnya belum hancur sepenuhnya, mekanoid itu dapat dibangkitkan.</ResurrectLightMech.description>
+  <ResurrectLightMech.jobString>Membangkitkan mek.</ResurrectLightMech.jobString>
+  <!-- EN: resurrect medium mechanoid -->
+  <ResurrectMediumMech.label>bangkitkan mekanoid menengah</ResurrectMediumMech.label>
+  <!-- EN: Resurrect a friendly mechanoid of the medium weight class. So long as the mechanoid's body is not completely destroyed, it can be resurrected. -->
+  <ResurrectMediumMech.description>Bangkitkan mekanoid sekutu kelas menengah. Selama tubuhnya belum hancur sepenuhnya, mekanoid itu dapat dibangkitkan.</ResurrectMediumMech.description>
+  <ResurrectMediumMech.jobString>Membangkitkan mek.</ResurrectMediumMech.jobString>
+  <!-- EN: resurrect ultraheavy mechanoid -->
+  <ResurrectUltraheavyMech.label>bangkitkan mekanoid ultra berat</ResurrectUltraheavyMech.label>
+  <!-- EN: Resurrect a friendly mechanoid of the ultraheavy weight class. So long as the mechanoid's body is not completely destroyed, it can be resurrected. -->
+  <ResurrectUltraheavyMech.description>Bangkitkan mekanoid sekutu kelas ultra berat. Selama tubuhnya belum hancur sepenuhnya, mekanoid itu dapat dibangkitkan.</ResurrectUltraheavyMech.description>
+  <ResurrectUltraheavyMech.jobString>Membangkitkan mek.</ResurrectUltraheavyMech.jobString>
+</LanguageData>

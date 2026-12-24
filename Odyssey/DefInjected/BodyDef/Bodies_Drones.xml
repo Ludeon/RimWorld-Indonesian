@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: drone -->
+  <Drone.label>dengung</Drone.label>
+  <!-- EN: drone -->
+  <DroneWithThreeLegs.label>dengung</DroneWithThreeLegs.label>
+  <DroneWithThreeLegs.corePart.parts.center_leg.customLabel>kaki tengah</DroneWithThreeLegs.corePart.parts.center_leg.customLabel>
+  <DroneWithThreeLegs.corePart.parts.rear_left_leg.customLabel>kaki kiri belakang</DroneWithThreeLegs.corePart.parts.rear_left_leg.customLabel>
+  <DroneWithThreeLegs.corePart.parts.rear_right_leg.customLabel>kaki kanan belakang</DroneWithThreeLegs.corePart.parts.rear_right_leg.customLabel>
+  <!-- EN: drone -->
+  <DroneWithTreads.label>dengung</DroneWithTreads.label>
+  <DroneWithTreads.corePart.parts.front_left_tread.customLabel>tapak kiri depan</DroneWithTreads.corePart.parts.front_left_tread.customLabel>
+  <DroneWithTreads.corePart.parts.back_left_tread.customLabel>tapak kiri belakang</DroneWithTreads.corePart.parts.back_left_tread.customLabel>
+  <DroneWithTreads.corePart.parts.front_right_tread.customLabel>tapak kanan depan</DroneWithTreads.corePart.parts.front_right_tread.customLabel>
+  <DroneWithTreads.corePart.parts.back_right_tread.customLabel>tapak belakang kanan</DroneWithTreads.corePart.parts.back_right_tread.customLabel>
+</LanguageData>

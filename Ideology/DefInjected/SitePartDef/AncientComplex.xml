@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: ancient complex -->
+  <AncientComplex.label>kompleks kuno</AncientComplex.label>
+  <!-- EN: An ancient complex containing treasure. -->
+  <AncientComplex.description>Kompleks kuno berisi harta karun.</AncientComplex.description>
+  <!-- EN: Investigating {0}. -->
+  <AncientComplex.approachingReportString>Menyelidiki {0}.</AncientComplex.approachingReportString>
+  <!-- EN: Investigate {0} -->
+  <AncientComplex.approachOrderString>Selidiki {0}</AncientComplex.approachOrderString>
+</LanguageData>

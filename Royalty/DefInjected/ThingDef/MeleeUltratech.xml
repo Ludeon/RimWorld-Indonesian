@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: monosword -->
+  <MeleeWeapon_MonoSword.label>monopedang</MeleeWeapon_MonoSword.label>
+  <!-- EN: A crystal-metallic longsword infused with mechanites that maintain a mono-molecular cutting edge. It cuts through even thick armor with ease, and its light weight permits fast attacks. -->
+  <MeleeWeapon_MonoSword.description>Pedang panjang kristal-logam yang diberi mekanit yang mempertahankan tepi potong monomolekuler. Pedang ini menembus bahkan zirah tebal dengan mudah, dan bobot ringannya memungkinkan serangan cepat.</MeleeWeapon_MonoSword.description>
+  <!-- EN: handle -->
+  <MeleeWeapon_MonoSword.tools.handle.label>gagang</MeleeWeapon_MonoSword.tools.handle.label>
+  <!-- EN: point -->
+  <MeleeWeapon_MonoSword.tools.point.label>ujung</MeleeWeapon_MonoSword.tools.point.label>
+  <!-- EN: edge -->
+  <MeleeWeapon_MonoSword.tools.edge.label>tepi</MeleeWeapon_MonoSword.tools.edge.label>
+  <!-- EN: plasmasword -->
+  <MeleeWeapon_PlasmaSword.label>pedang plasma</MeleeWeapon_PlasmaSword.label>
+  <!-- EN: A metal-cored sword with a cutting edge. Plasma is wrapped around the core, held in place by an energy field. Targets are both sliced by the metal core, as well as burned or ignited by the plasma sheath. -->
+  <MeleeWeapon_PlasmaSword.description>Pedang berinti logam dengan tepi potong. Plasma dibungkus di sekitar inti, ditahan oleh medan energi. Target tidak hanya dibelah oleh inti logam, tetapi juga dibakar atau dinyalakan oleh selubung plasma.</MeleeWeapon_PlasmaSword.description>
+  <!-- EN: handle -->
+  <MeleeWeapon_PlasmaSword.tools.handle.label>gagang</MeleeWeapon_PlasmaSword.tools.handle.label>
+  <!-- EN: point -->
+  <MeleeWeapon_PlasmaSword.tools.point.label>ujung</MeleeWeapon_PlasmaSword.tools.point.label>
+  <!-- EN: edge -->
+  <MeleeWeapon_PlasmaSword.tools.edge.label>tepi</MeleeWeapon_PlasmaSword.tools.edge.label>
+  <!-- EN: zeushammer -->
+  <MeleeWeapon_Zeushammer.label>palu zeus</MeleeWeapon_Zeushammer.label>
+  <!-- EN: A warhammer with an embedded EMP capacitor. Upon impact, it blasts the target with an EMP burst in addition to the physical damage. -->
+  <MeleeWeapon_Zeushammer.description>Palu perang dengan kapasitor EMP terpasang. Saat menghantam, palu ini menyemprotkan target dengan ledakan EMP selain kerusakan fisik.</MeleeWeapon_Zeushammer.description>
+  <!-- EN: handle -->
+  <MeleeWeapon_Zeushammer.tools.handle.label>gagang</MeleeWeapon_Zeushammer.tools.handle.label>
+  <!-- EN: head -->
+  <MeleeWeapon_Zeushammer.tools.head.label>kepala</MeleeWeapon_Zeushammer.tools.head.label>
+</LanguageData>

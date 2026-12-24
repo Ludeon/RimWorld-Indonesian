@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: axe -->
+  <MeleeWeapon_Axe.label>kapak</MeleeWeapon_Axe.label>
+  <!-- EN: An advanced form of one of mankind's oldest weapons, the war axe is a short blade attached to a shaft. The simple, ancient design concentrates cutting power generated from strong overhand swings. -->
+  <MeleeWeapon_Axe.description>Bentuk canggih dari salah satu senjata tertua umat manusia, kapak perang adalah bilah pendek yang dipasang pada gagang. Desain sederhana dan kuno ini memusatkan kekuatan potong yang dihasilkan dari ayunan atas yang kuat.</MeleeWeapon_Axe.description>
+  <!-- EN: handle -->
+  <MeleeWeapon_Axe.tools.handle.label>gagang</MeleeWeapon_Axe.tools.handle.label>
+  <!-- EN: edge -->
+  <MeleeWeapon_Axe.tools.edge.label>tepi</MeleeWeapon_Axe.tools.edge.label>
+  <!-- EN: warhammer -->
+  <MeleeWeapon_Warhammer.label>palu perang</MeleeWeapon_Warhammer.label>
+  <!-- EN: A long polearm topped with a brutal hammer. The powerful blunt impacts can pulverize an enemy's insides, even through armor. -->
+  <MeleeWeapon_Warhammer.description>Tombak panjang berkepala palu brutal. Hantaman tumpul yang kuat dapat meremukkan isi tubuh musuh, bahkan menembus zirah.</MeleeWeapon_Warhammer.description>
+  <!-- EN: handle -->
+  <MeleeWeapon_Warhammer.tools.handle.label>gagang</MeleeWeapon_Warhammer.tools.handle.label>
+  <!-- EN: head -->
+  <MeleeWeapon_Warhammer.tools.head.label>kepala</MeleeWeapon_Warhammer.tools.head.label>
+</LanguageData>

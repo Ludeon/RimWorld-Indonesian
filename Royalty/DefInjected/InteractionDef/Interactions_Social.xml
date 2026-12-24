@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: word of inspiration -->
+  <WordOfInspiration.label>kata inspirasi</WordOfInspiration.label>
+  <!-- EN:
+    <li>r_logentry->[INITIATOR_nameDef] used words and psychic suggestion to inspire [RECIPIENT_nameDef].</li>
+  -->
+  <WordOfInspiration.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] menggunakan kata-kata dan sugesti psikis untuk menginspirasi [RECIPIENT_nameDef].</li>
+  </WordOfInspiration.logRulesInitiator.rulesStrings>
+  <!-- EN: word of joy -->
+  <WordOfJoy.label>kata kegembiraan</WordOfJoy.label>
+  <!-- EN:
+    <li>r_logentry->[INITIATOR_nameDef] psychically hypnotized [RECIPIENT_nameDef] into a warm, pleasant state of mind.</li>
+  -->
+  <WordOfJoy.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] secara psikis menghipnotis [RECIPIENT_nameDef] ke dalam keadaan pikiran yang hangat dan menyenangkan.</li>
+  </WordOfJoy.logRulesInitiator.rulesStrings>
+  <!-- EN: word of love -->
+  <WordOfLove.label>kata cinta</WordOfLove.label>
+  <!-- EN:
+    <li>r_logentry->[INITIATOR_nameDef] psychically suggested that [RECIPIENT_nameDef] should feel a new romantic desire.</li>
+  -->
+  <WordOfLove.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] secara psikis menyarankan agar [RECIPIENT_nameDef] merasakan hasrat romantis yang baru.</li>
+  </WordOfLove.logRulesInitiator.rulesStrings>
+  <!-- EN: word of serenity -->
+  <WordOfSerenity.label>kata ketenangan</WordOfSerenity.label>
+  <!-- EN:
+    <li>r_logentry->[INITIATOR_nameDef] psychically suggested that [RECIPIENT_nameDef] calm down, ending [RECIPIENT_possessive] mental break.</li>
+  -->
+  <WordOfSerenity.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] secara psikis menyarankan agar [RECIPIENT_nameDef] tenang, mengakhiri gangguan mental [RECIPIENT_possessive].</li>
+  </WordOfSerenity.logRulesInitiator.rulesStrings>
+  <!-- EN: word of trust -->
+  <WordOfTrust.label>kata kepercayaan</WordOfTrust.label>
+  <!-- EN:
+    <li>r_logentry->[INITIATOR_nameDef] psychically suggested that [RECIPIENT_nameDef] drop [RECIPIENT_possessive] guard.</li>
+  -->
+  <WordOfTrust.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] secara psikis menyarankan agar [RECIPIENT_nameDef] menjatuhkan penjaga [RECIPIENT_possessive].</li>
+  </WordOfTrust.logRulesInitiator.rulesStrings>
+</LanguageData>

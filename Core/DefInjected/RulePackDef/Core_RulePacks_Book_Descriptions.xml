@@ -1,0 +1,1200 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Description_SkillBook.rulePack.rulesStrings>
+    <li>subject-&gt;[subject_primary]</li>
+    <li>desc-&gt;[discussion].\n\n[anecdote]. [production].\n\n[quality_statement].</li>
+    <li>discussion-&gt;[textbook] ini menyediakan [useful_information] tentang [subject][detail]</li>
+    <li>discussion-&gt;[textbook] ini menetapkan otoritas penulis pada subjek [subject][detail]</li>
+    <li>discussion-&gt;Bagi yang mencari [understanding_synonym] [subject], kunjungi [notable_adjective] [textbook][detail] ini</li>
+    <li>discussion-&gt;[textbook] stkamur pada [subject][detail]</li>
+    <li>discussion-&gt;Edisi awal [textbook] penulis di [subject][detail]</li>
+    <li>detail-&gt;. [precis_synonym] berfokus pada aspek subjek yang lebih terampil</li>
+    <li>detail-&gt;. Ini adalah [precis_synonym] singkat dari subjek yang kompleks</li>
+    <li>detail-&gt;. [precis_synonym] mengatakan bahwa, ketika [ANYPAWN_label] menulis ini, itu adalah yang terdepan di bidangnya</li>
+    <li>detail-&gt;. Kutipan di [note_location] mengatakan, '[students] sejati dari [subject] tidak dapat mengabaikan buku [ANYPAWN_label]'</li>
+    <li>students-&gt;siswa</li>
+    <li>students-&gt;kekasih</li>
+    <li>students-&gt;praktisi</li>
+    <li>detail-&gt;. Ini membawa kamu melalui subjek langkah demi langkah</li>
+    <li>detail(quality[less_than]4)-&gt;, meskipun penulis terburu-buru membahas pokok bahasannya</li>
+    <li>detail(quality[greater_than]3)-&gt;. Ini adalah pembahasan komprehensif terhadap subjek</li>
+    <li>detail-&gt;. Penulis mengklaim di [ANYPAWN_possessive] [precis_synonym] bahwa salinan palsu dari buku ini ada tetapi ini bukan salah satunya</li>
+    <li>detail(quality[less_than]4)-&gt;, meskipun mungkin upaya untuk mengkomunikasikan ide-idenya melalui dialog khayalan adalah sebuah kesalahan</li>
+    <li>detail-&gt;. Retorika penulis dalam [precis_synonym] tidak mengalihkan perhatian dari konsep inti</li>
+    <li>production-&gt;[precis_synonym] menyatakan bahwa ini dicetak dengan tangan di [worldname]</li>
+    <li>production-&gt;[precis_synonym] mengatakan bahwa Universitas [worldname] menjadikan ini sebagai teks kumpulan</li>
+    <li>production-&gt;[precis_synonym] menyatakan bahwa, meskipun catatan ini dibuat untuk penggunaan pribadi [ANYPAWN_label], catatan tersebut telah dibagikan secara luas</li>
+    <li>production-&gt;Bagian berguna dari [textbook] ini tersembunyi di antara detail biografi</li>
+    <li>production-&gt;[note] yang ditulis tangan pada [note_location] menyatakan bahwa percetakan [worldname] ditutup setelah Kerusuhan [worldname], jadi edisi selanjutnya ini jarang ditemukan</li>
+    <li>production-&gt;[note] yang bertuliskan mengatakan bahwa sebagian besar salinan [textbook] ini hilang selama Insiden [worldname]</li>
+    <li>production-&gt;[precis_synonym] memperjelas bahwa pembaca yang memiliki pengetahuan tentang teknik penyebaran informasi arkotek cenderung menghindari seri [textbook] ini - tetapi bukan alasannya</li>
+    <li>production-&gt;Dari [note_location], jelas bahwa para penganut [subject] dari [worldname] menghabiskan banyak uang untuk mencetak buku ini, dan kemudian menyebarkannya secara luas.</li>
+    <li>production-&gt;[note_location] menjelaskan bahwa salinan awal buku ini ditulis tangan oleh [ANYPAWN_label] sendiri</li>
+    <li>production-&gt;Adipatni dari [worldname] mensponsori [textbook] ini, dengan syarat tersedia secara gratis</li>
+    <li>production-&gt;Sebuah catatan mengatakan bahwa langganan penjual buku [coreworld] memproduksi edisi pertama [textbook] ini</li>
+    <li>production-&gt;Di bagian belakang buku, penerbit mengiklankan seri yang lebih besar yang membahas semua subjek yang diperlukan untuk bertahan hidup</li>
+    <li>production-&gt;Penerbit mungkin bisa lebih berterus terang dalam tugas editorial mereka, mengingat tata bahasa yang tidak rapi</li>
+    <li>quality_statement-&gt;[exterior_quality] [page_quality]</li>
+    <li>anecdote-&gt;Mengingat kesenjangan yang besar antara tahun lahir [ANYPAWN_nameFull] dan tanggal penerbitan buku ini, kecil kemungkinan [ANYPAWN_pronoun] dapat bertahan hingga buku ini diterbitkan.</li>
+    <li>anecdote-&gt;Di [note_location], seseorang telah menempelkan review buku yang keji</li>
+    <li>anecdote-&gt;[precis_synonym] menunjukkan bahwa buku ini melewati sistem perpustakaan umum [urbworld]</li>
+    <li>anecdote-&gt;Menurut [note_location], [ANYPAWN_nameFull] dikenal sebagai master dalam banyak mata pelajaran</li>
+    <li>anecdote-&gt;Menurut [note_location], masyarakat [worldname] masih membicarakan [ANYPAWN_nameFull] dan mengenang [ANYPAWN_possessive] cinta [subject]</li>
+    <li>anecdote-&gt;Menurut [note_location], kecelakaan belitan yang aneh menewaskan penulisnya, [ANYPAWN_nameFull], tak lama setelah publikasi</li>
+    <li>anecdote-&gt;Menurut [precis_synonym], [ANYPAWN_nameFull] menghabiskan hari [ANYPAWN_possessive] mengajar di akademi pada [coreworld]. Buku ini diambil dari perkuliahan [ANYPAWN_possessive]</li>
+    <li>anecdote-&gt;Menurut [precis_synonym], pengetahuan [ANYPAWN_nameFull] tentang [subject] begitu terkenal sehingga orang-orang akan menghentikan [ANYPAWN_objective] di jalan untuk menanyakan [ANYPAWN_objective] tentangnya</li>
+    <li>anecdote-&gt;Menurut [note_location], [ANYPAWN_nameFull] dimiskinkan dan menjual hak atas seri ini dengan harga yang sangat murah</li>
+    <li>anecdote-&gt;Menurut [note_location], [ANYPAWN_nameFull] buta sejak lahir, jadi tidak pernah melihat buku [ANYPAWN_possessive]</li>
+    <li>anecdote-&gt;Menurut [note_location], draf pertama buku teks [ANYPAWN_nameFull] menampilkan lima puluh halaman penyimpangan. Itu dipotong untuk edisi kedua</li>
+    <li>anecdote-&gt;Menurut [note_location], reputasi [ANYPAWN_nameFull] sangat buruk sehingga [ANYPAWN_pronoun] menerbitkan buku ini dengan nama samaran</li>
+    <li>anecdote-&gt;Menurut [note_location], sebagai seorang anak, [ANYPAWN_nameFull] sangat menganggur sehingga orang tua [ANYPAWN_possessive] putus asa. Buku teks ini adalah pembenaran keahlian [ANYPAWN_possessive]</li>
+    <li>anecdote-&gt;Menurut [precis_synonym], pada pernikahan keempat [ANYPAWN_nameFull] itulah [ANYPAWN_pronoun] menyusun buku teks tentang [subject]. (Hal ini menyebabkan perceraian keempat [ANYPAWN_possessive])</li>
+    <li>textbook-&gt;primer</li>
+    <li>textbook-&gt;panduan</li>
+    <li>textbook-&gt;buku pelajaran</li>
+    <li>textbook(p=6)-&gt;buku</li>
+    <li>textbook-&gt;buku kerja</li>
+    <li>textbook-&gt;buku referensi</li>
+    <li>textbook-&gt;ringkasan</li>
+    <li>textbook-&gt;buku panduan</li>
+    <li>textbook-&gt;buku kecil</li>
+    <li>textbook-&gt;silabus</li>
+    <li>textbook-&gt;buku pelajaran</li>
+    <li>textbook-&gt;buku referensi</li>
+    <li>textbook-&gt;buku sekolah</li>
+    <li>textbook-&gt;ensiklopedi</li>
+    <li>textbook-&gt;buku pegangan</li>
+    <li>textbook-&gt;buku perdagangan</li>
+    <li>textbook-&gt;bekerja</li>
+    <li>precis_synonym-&gt;ikhtisar</li>
+    <li>precis_synonym-&gt;gambar muka</li>
+    <li>precis_synonym-&gt;abstrak</li>
+    <li>precis_synonym-&gt;ringkasan</li>
+    <li>precis_synonym-&gt;garis besar</li>
+    <li>precis_synonym-&gt;intisari</li>
+    <li>note_location-&gt;sampul depan</li>
+    <li>note_location-&gt;penutup belakang</li>
+    <li>note_location-&gt;penutup depan</li>
+    <li>note_location-&gt;penutup belakang</li>
+    <li>note_location-&gt;halaman pertama</li>
+    <li>note_location-&gt;halaman terakhir</li>
+    <li>note_location-&gt;margin</li>
+    <li>note_location-&gt;halaman judul</li>
+    <li>note_location-&gt;catatan kaki</li>
+    <li>note_location-&gt;catatan akhir</li>
+    <li>note_location-&gt;biografi penulis</li>
+    <li>note_location-&gt;label pengiriman</li>
+    <li>note-&gt;catatan</li>
+    <li>note-&gt;tambahan</li>
+    <li>note-&gt;nota bene</li>
+    <li>note-&gt;kata penutup</li>
+    <li>note-&gt;lampiran</li>
+    <li>note-&gt;kode</li>
+    <li>note-&gt;catatan kaki</li>
+    <li>note-&gt;catatan akhir</li>
+    <li>useful_information-&gt;informasi kecil yang berguna</li>
+    <li>useful_information-&gt;informasi yang berguna</li>
+    <li>useful_information-&gt;fakta menarik</li>
+    <li>useful_information-&gt;wawasan yang berharga</li>
+    <li>useful_information-&gt;wawasan praktis</li>
+    <li>useful_information-&gt;tips bermanfaat</li>
+    <li>useful_information-&gt;detail informatif</li>
+    <li>understanding_synonym-&gt;pengetahuan tentang</li>
+    <li>understanding_synonym-&gt;perbaikan diri dalam</li>
+    <li>understanding_synonym-&gt;pemahaman tentang</li>
+    <li>understanding_synonym-&gt;beasiswa di</li>
+    <li>understanding_synonym-&gt;pengetahuan di</li>
+    <li>understanding_synonym-&gt;keahlian di</li>
+    <li>understanding_synonym-&gt;sebuah filosofi</li>
+    <li>understanding_synonym-&gt;etika dari</li>
+    <li>notable_adjective-&gt;terkenal</li>
+    <li>notable_adjective-&gt;samar</li>
+    <li>notable_adjective-&gt;ikonik</li>
+    <li>notable_adjective-&gt;klasik</li>
+    <li>notable_adjective-&gt;umum</li>
+    <li>notable_adjective-&gt;akrab</li>
+    <li>notable_adjective-&gt;abadi</li>
+    <li>notable_adjective-&gt;miring</li>
+    <li>notable_adjective-&gt;harmonis</li>
+    <li>notable_adjective-&gt;anggun</li>
+    <li>notable_adjective-&gt;sederhana</li>
+    <li>notable_adjective-&gt;fungsional</li>
+    <li>notable_adjective-&gt;dunia perkotaan</li>
+    <li>notable_adjective-&gt;Dunia Berkilau</li>
+    <li>notable_adjective-&gt;primitif</li>
+    <li>notable_adjective-&gt;dekoratif</li>
+    <li>exterior_quality(quality[greater_than]4)-&gt;Bagian luar buku ini dijilid dengan halus dan</li>
+    <li>exterior_quality(quality[greater_than]4)-&gt;Sebuah mahakarya seni percetakan, buku ini bersinar dan</li>
+    <li>exterior_quality(quality[greater_than]4)-&gt;Cover kulitnya masih kasar</li>
+    <li>exterior_quality(quality[greater_than]4)-&gt;Meskipun sampulnya sangat polos,</li>
+    <li>exterior_quality(quality[less_than]5,quality[greater_than]1)-&gt;Buku teks ini telah mengalami hari-hari yang lebih baik, tapi</li>
+    <li>exterior_quality(quality[less_than]5,quality[greater_than]1)-&gt;Meskipun merupakan buku sekolah bekas,</li>
+    <li>exterior_quality(quality[less_than]5,quality[greater_than]1)-&gt;Buku ini memiliki banyak pemilik, tapi</li>
+    <li>exterior_quality(quality[less_than]2)-&gt;Bagian depan buku ini tampak menarik tetapi</li>
+    <li>exterior_quality(quality[less_than]2)-&gt;Seseorang telah merobek sepertiga pertama buku itu dan</li>
+    <li>exterior_quality(quality[less_than]2)-&gt;Penutupnya direndam dalam cairan berbau tajam dan</li>
+    <li>exterior_quality(quality[less_than]2)-&gt;Pada pkamungan pertama tidak ada yang salah dengan buku itu, tapi</li>
+    <li>page_quality-&gt;halaman [page_condition]</li>
+    <li>page_condition(quality[greater_than]4)-&gt;[page_excellent]</li>
+    <li>page_condition(quality[less_than]5,quality[greater_than]1)-&gt;[page_decent]</li>
+    <li>page_condition(quality[less_than]2)-&gt;[page_awful]</li>
+    <li>page_excellent-&gt;berada dalam kondisi luar biasa, seolah-olah tidak pernah disentuh</li>
+    <li>page_excellent-&gt;berada dalam kondisi bagus</li>
+    <li>page_excellent-&gt;masih asli</li>
+    <li>page_excellent-&gt;terang dan bersih</li>
+    <li>page_excellent-&gt;secara unik terpelihara dengan baik</li>
+    <li>page_decent-&gt;berada dalam kondisi yang layak</li>
+    <li>page_decent-&gt;dapat terbaca, jika kusut</li>
+    <li>page_decent-&gt;dapat dibaca dengan sempurna</li>
+    <li>page_decent-&gt;layak, jika mendapat skor sedikit</li>
+    <li>page_awful-&gt;tampaknya ditulis pada perkamen yang hancur</li>
+    <li>page_awful-&gt;rusak parah</li>
+    <li>page_awful-&gt;diwarnai dengan zat berwarna gelap</li>
+    <li>page_awful-&gt;tidak terbaca</li>
+    <li>page_awful-&gt;telah dijelaskan di tangan yang tidak dapat dibaca</li>
+    <li>worldname-&gt;[glitterworld]</li>
+    <li>worldname-&gt;[urbworld]</li>
+    <li>worldname-&gt;[deadworld]</li>
+    <li>worldname-&gt;[shellworld]</li>
+    <li>worldname-&gt;[ruinworld]</li>
+    <li>worldname-&gt;[medievalworld]</li>
+    <li>worldname-&gt;[steamworld]</li>
+    <li>worldname-&gt;[midworld]</li>
+    <li>worldname-&gt;[rimworld]</li>
+    <li>worldname-&gt;[coreworld]</li>
+    <li>worldname-&gt;[toxicworld]</li>
+    <li>worldname-&gt;[glassworld]</li>
+    <li>worldname-&gt;[transcendentworld]</li>
+    <li>worldname-&gt;[indworld]</li>
+    <li>worldname-&gt;[prisonworld]</li>
+    <li>worldname-&gt;[feudalworld]</li>
+    <li>worldname-&gt;[trashworld]</li>
+    <li>worldname-&gt;[iceworld]</li>
+    <li>worldname-&gt;[dinoworld]</li>
+    <li>worldname-&gt;[warworld]</li>
+    <li>worldname-&gt;[oceanicworld]</li>
+    <li>worldname-&gt;[mineworld]</li>
+    <li>worldname-&gt;[animalworld]</li>
+    <li>worldname-&gt;[asteroid]</li>
+    <li>worldname-&gt;[animalworld]</li>
+    <li>feralworld-&gt;[animalworld]</li>
+    <li>milworld-&gt;[warworld]</li>
+    <li>animalworld-&gt;sedih</li>
+    <li>animalworld-&gt;Rhydell</li>
+    <li>animalworld-&gt;Zoutera</li>
+    <li>animalworld-&gt;Harimau Tasmania</li>
+    <li>animalworld-&gt;Jiai</li>
+    <li>animalworld-&gt;Dunia Steller</li>
+    <li>animalworld-&gt;Aukton</li>
+    <li>asteroid-&gt;Iwamura</li>
+    <li>asteroid-&gt;Atura</li>
+    <li>asteroid-&gt;Lebih lebar</li>
+    <li>asteroid-&gt;Ranomi</li>
+    <li>asteroid-&gt;Aesh 265</li>
+    <li>asteroid-&gt;pajak</li>
+    <li>asteroid-&gt;Aryn Sigma</li>
+    <li>coreworld-&gt;Novaroma</li>
+    <li>coreworld-&gt;Lutuni</li>
+    <li>coreworld-&gt;Zeglar</li>
+    <li>coreworld-&gt;Novaroma</li>
+    <li>coreworld-&gt;Cormora Perdana</li>
+    <li>coreworld-&gt;Glossolia</li>
+    <li>coreworld-&gt;Barbaros</li>
+    <li>deadworld-&gt;Callo IX</li>
+    <li>deadworld-&gt;Haspia</li>
+    <li>deadworld-&gt;Tuhan IV</li>
+    <li>deadworld-&gt;Berimond</li>
+    <li>deadworld-&gt;Ardar</li>
+    <li>deadworld-&gt;Kremhild</li>
+    <li>deadworld-&gt;Melisandz</li>
+    <li>deathworld-&gt;Kretikon</li>
+    <li>deathworld-&gt;Zartza</li>
+    <li>deathworld-&gt;sinar</li>
+    <li>deathworld-&gt;spektrum</li>
+    <li>deathworld-&gt;JNovahex</li>
+    <li>deathworld-&gt;Kartago</li>
+    <li>deathworld-&gt;inti suram</li>
+    <li>dinoworld-&gt;Oubanyen</li>
+    <li>dinoworld-&gt;Zoutera</li>
+    <li>dinoworld-&gt;Einio</li>
+    <li>dinoworld-&gt;Baryoniks</li>
+    <li>dinoworld-&gt;Tidak</li>
+    <li>dinoworld-&gt;Venator</li>
+    <li>dinoworld-&gt;Brach</li>
+    <li>feudalworld-&gt;Aracena VI</li>
+    <li>feudalworld-&gt;Nuchadus</li>
+    <li>feudalworld-&gt;Filson</li>
+    <li>feudalworld-&gt;Fieth</li>
+    <li>feudalworld-&gt;Bloch Regis</li>
+    <li>feudalworld-&gt;Karlosfer</li>
+    <li>feudalworld-&gt;Magna Dijou</li>
+    <li>glassworld-&gt;Ceti V</li>
+    <li>glassworld-&gt;Thebes XIV</li>
+    <li>glassworld-&gt;Naga</li>
+    <li>glassworld-&gt;Merv</li>
+    <li>glassworld-&gt;Perse</li>
+    <li>glassworld-&gt;Sikhem</li>
+    <li>glassworld-&gt;Yelhazor</li>
+    <li>glitterworld-&gt;Kalthas IV</li>
+    <li>glitterworld-&gt;Amin-Ti</li>
+    <li>glitterworld-&gt;Sophiamunda</li>
+    <li>glitterworld-&gt;Rogia</li>
+    <li>glitterworld-&gt;Utmaior</li>
+    <li>glitterworld-&gt;Kaspia</li>
+    <li>glitterworld-&gt;Kenerella</li>
+    <li>iceworld-&gt;Yttak</li>
+    <li>iceworld-&gt;Dedchenko</li>
+    <li>iceworld-&gt;Baltoro</li>
+    <li>iceworld-&gt;Selanjutnya</li>
+    <li>iceworld-&gt;Jaqua</li>
+    <li>iceworld-&gt;Christensen</li>
+    <li>iceworld-&gt;Barnes</li>
+    <li>indworld-&gt;irithir</li>
+    <li>indworld-&gt;Tiongkok Baru</li>
+    <li>indworld-&gt;Hudders</li>
+    <li>indworld-&gt;Iver</li>
+    <li>indworld-&gt;sakit</li>
+    <li>indworld-&gt;Oods</li>
+    <li>indworld-&gt;Iladelf</li>
+    <li>medievalworld-&gt;Chelis</li>
+    <li>medievalworld-&gt;Vinna</li>
+    <li>medievalworld-&gt;kason</li>
+    <li>medievalworld-&gt;lelucon</li>
+    <li>medievalworld-&gt;Cochmar</li>
+    <li>medievalworld-&gt;Alin</li>
+    <li>medievalworld-&gt;Dubrognago</li>
+    <li>midworld-&gt;Khalderia</li>
+    <li>midworld-&gt;Elsin</li>
+    <li>midworld-&gt;Haihan</li>
+    <li>midworld-&gt;seolure</li>
+    <li>midworld-&gt;Panga</li>
+    <li>midworld-&gt;CXI London Baru</li>
+    <li>midworld-&gt;San Delenda</li>
+    <li>mineworld-&gt;Xanida</li>
+    <li>mineworld-&gt;Bingham</li>
+    <li>mineworld-&gt;Saarhi</li>
+    <li>mineworld-&gt;ambil</li>
+    <li>mineworld-&gt;Chuqui</li>
+    <li>mineworld-&gt;Olimpia</li>
+    <li>mineworld-&gt;Orme</li>
+    <li>oceanicworld-&gt;Wavia</li>
+    <li>oceanicworld-&gt;Wadka</li>
+    <li>oceanicworld-&gt;Gichen</li>
+    <li>oceanicworld-&gt;Pelabuhan Yam</li>
+    <li>oceanicworld-&gt;Baia</li>
+    <li>oceanicworld-&gt;Thonis</li>
+    <li>oceanicworld-&gt;Moaui</li>
+    <li>prisonworld-&gt;Yttak</li>
+    <li>prisonworld-&gt;Gerbang Ald</li>
+    <li>prisonworld-&gt;membosankan</li>
+    <li>prisonworld-&gt;Halo</li>
+    <li>prisonworld-&gt;Casmina</li>
+    <li>prisonworld-&gt;Pelabuhan Kemangi</li>
+    <li>prisonworld-&gt;Istana D'Ouen</li>
+    <li>rimworld-&gt;Filson</li>
+    <li>rimworld-&gt;La Agung</li>
+    <li>rimworld-&gt;Dalles</li>
+    <li>rimworld-&gt;Ranting Jatuh</li>
+    <li>rimworld-&gt;Boise Tua</li>
+    <li>rimworld-&gt;Gerbang Setan</li>
+    <li>rimworld-&gt;Laramiere</li>
+    <li>ruinworld-&gt;Bumi</li>
+    <li>ruinworld-&gt;Ilwaba</li>
+    <li>ruinworld-&gt;Xenoa</li>
+    <li>ruinworld-&gt;Pichu</li>
+    <li>ruinworld-&gt;Perdida</li>
+    <li>ruinworld-&gt;Hisarlik</li>
+    <li>ruinworld-&gt;Suka sekali</li>
+    <li>shellworld-&gt;Boccocarro</li>
+    <li>shellworld-&gt;Destria</li>
+    <li>shellworld-&gt;Trofik</li>
+    <li>shellworld-&gt;Matrio</li>
+    <li>shellworld-&gt;Sama</li>
+    <li>shellworld-&gt;Xintia</li>
+    <li>shellworld-&gt;Ferbin</li>
+    <li>steamworld-&gt;Corlis</li>
+    <li>steamworld-&gt;Boras</li>
+    <li>steamworld-&gt;Penyelamatan II</li>
+    <li>steamworld-&gt;Bangau</li>
+    <li>steamworld-&gt;Malmesburi</li>
+    <li>steamworld-&gt;Architonnerre</li>
+    <li>steamworld-&gt;Pelarian</li>
+    <li>toxicworld-&gt;Scylla</li>
+    <li>toxicworld-&gt;Mauro</li>
+    <li>toxicworld-&gt;Cerospor</li>
+    <li>toxicworld-&gt;Oks VI</li>
+    <li>toxicworld-&gt;Sangwine</li>
+    <li>toxicworld-&gt;Soleno</li>
+    <li>toxicworld-&gt;imbatus</li>
+    <li>transcendentworld-&gt;Xaroh</li>
+    <li>transcendentworld-&gt;Imanensi VI</li>
+    <li>transcendentworld-&gt;Qabba</li>
+    <li>transcendentworld-&gt;Einsof</li>
+    <li>transcendentworld-&gt;Mitvo</li>
+    <li>transcendentworld-&gt;Samydi</li>
+    <li>transcendentworld-&gt;Samsarr</li>
+    <li>trashworld-&gt;Bagua 5</li>
+    <li>trashworld-&gt;Puobell</li>
+    <li>trashworld-&gt;Deni IX</li>
+    <li>trashworld-&gt;Sampah</li>
+    <li>trashworld-&gt;Tra'age</li>
+    <li>trashworld-&gt;Reepsik</li>
+    <li>trashworld-&gt;Misteri</li>
+    <li>urbworld-&gt;Euterpe</li>
+    <li>urbworld-&gt;Avena</li>
+    <li>urbworld-&gt;esai</li>
+    <li>urbworld-&gt;Enik</li>
+    <li>urbworld-&gt;Adocia</li>
+    <li>urbworld-&gt;Tidak</li>
+    <li>urbworld-&gt;Barca</li>
+    <li>warworld-&gt;Kemia</li>
+    <li>warworld-&gt;Vanu</li>
+    <li>warworld-&gt;Samnium</li>
+    <li>warworld-&gt;Kyrus</li>
+    <li>warworld-&gt;Punica</li>
+    <li>warworld-&gt;Cimbria XII</li>
+    <li>warworld-&gt;Barkitos</li>
+  </Description_SkillBook.rulePack.rulesStrings>
+  <Description_Schematic.rulePack.rulesStrings>
+    <li>subject-&gt;[subject_primary]</li>
+    <li>desc(p=3)-&gt;[maybe_intro][schematic_desc].</li>
+    <li>desc-&gt;[maybe_intro][schematic_desc].\n\n[maybe_medium][author_story]. [linkage][subject_consequence].</li>
+    <li>desc(p=2)-&gt;[maybe_medium][author_story]. [linkage][subject_primary_story]. [maybe_outro]</li>
+    <li>maybe_intro(p=6)-&gt;</li>
+    <li>maybe_intro-&gt;[appearance].</li>
+    <li>maybe_intro-&gt;[subject_intro].</li>
+    <li>maybe_subject_intro(p=6)-&gt;</li>
+    <li>maybe_subject_intro-&gt;[subject_intro].</li>
+    <li>maybe_medium(p=6)-&gt;</li>
+    <li>maybe_medium-&gt;[medium].</li>
+    <li>maybe_outro(p=5)-&gt;</li>
+    <li>maybe_outro-&gt;[aftermath].</li>
+    <li>maybe_outro-&gt;[dates].</li>
+    <li>maybe_outro-&gt;[appearance].</li>
+    <li>maybe_physical_adjective-&gt;</li>
+    <li>maybe_physical_adjective-&gt;[physical_adjective]</li>
+    <li>maybe_date(p=3)-&gt;</li>
+    <li>maybe_date-&gt;[dates]</li>
+    <li>subject_intro-&gt;[schematic_synonym] [shows_synonym_verb] dan [state_adjective] [diagram_type] tentang [subject]</li>
+    <li>subject_intro-&gt;di [schematic_synonym] ini, [author] [shows_synonym_verb] [ANYPAWN_possessive] [theory_synonym_adj] dari [subject]</li>
+    <li>subject_intro-&gt;[physical_adjective] [schematic_synonym] [contain_verb] [schematic_synonym] ini berfokus pada [subject]</li>
+    <li>subject_intro-&gt;[author] telah menggunakan [notable_adjective] [image_types] untuk berkomunikasi [ANYPAWN_possessive] [theory_synonym_adj] dari [subject]</li>
+    <li>subject_intro-&gt;[device_synonym] yang terkait dengan [subject_primary] diberi [shows_synonym_verb1] dalam [maybe_physical_adjective][schematic_synonym] ini</li>
+    <li>subject_intro-&gt;[schematic_synonym] [shows_synonym_verb] dan [state_adjective] [diagram_type] tentang [subject_primary] dan [subject_secondary]</li>
+    <li>subject_intro-&gt;[device_synonym] yang dikaitkan dengan [subject_primary] dan [subject_secondary] diberi [shows_synonym_verb1] dalam [maybe_physical_adjective][schematic_synonym] ini</li>
+    <li>schematic_desc-&gt;[schematic_desc_first][schematic_desc_second]</li>
+    <li>schematic_desc_first-&gt;teknologi kuno yang dijelaskan di sini untuk [subject_primary_gerund] adalah [negative_adjective] dibandingkan dengan sistem saat ini</li>
+    <li>schematic_desc_first-&gt;ini hanya sebagian dari [schematic_synonym] lengkap untuk [subject_primary_gerund]</li>
+    <li>schematic_desc_first-&gt;[schematic_synonym] ini adalah [negative_adjective] di beberapa tempat</li>
+    <li>schematic_desc_first-&gt;[schematic_synonym] untuk [subject_primary_gerund] tidak lengkap</li>
+    <li>schematic_desc_first-&gt;[subject_primary_gerund] dengan [schematic_synonym] ini diperumit oleh anotasi yang kontradiktif</li>
+    <li>schematic_desc_first-&gt;Pemahaman [negative_adjective] penulis tentang [subject_primary_gerund] terlihat jelas di seluruh bagiannya</li>
+    <li>schematic_desc_first-&gt;bagian dari [schematic_synonym] telah dirobek</li>
+    <li>schematic_desc_first-&gt;api dan jelaga telah merusak kertas</li>
+    <li>schematic_desc_first-&gt;[schematic_synonym] untuk [subject_primary_gerund] terlalu [negative_adjective]</li>
+    <li>schematic_desc_first-&gt;[other_subject] terbatas untuk [subject_primary_gerund] mengkompromikan [schematic_synonym] ini</li>
+    <li>schematic_desc_first-&gt;detail yang tidak tepat tentang [subject_primary_gerund] membuat penerapan [schematic_synonym] ini menjadi sulit</li>
+    <li>schematic_desc_first-&gt;[negative_adjective] [schematic_synonym] ini terkadang menyebabkan error saat [subject_primary_gerund]</li>
+    <li>schematic_desc_first-&gt;[schematic_synonym] untuk [subject_primary_gerund] ini gagal secara estetika</li>
+    <li>schematic_desc_first-&gt;kurangnya imajinasi tentang [subject_primary_gerund] telah membatasi [schematic_synonym] ini</li>
+    <li>schematic_desc_first-&gt;[schematic_container] ini memberikan banyak spesifikasi yang kontradiktif untuk [subject_primary_gerund]</li>
+    <li>schematic_desc_first-&gt;ketidaksepakatan mengenai [other_subject] telah meninggalkan ambiguitas dalam [schematic_synonym] ini untuk [subject_primary_gerund]</li>
+    <li>schematic_desc_first-&gt;pengerjaan yang ceroboh merusak rencana cermat [author] untuk [subject_primary_gerund]</li>
+    <li>schematic_desc_first-&gt;kekhawatiran tentang [other_subject] untuk [subject_primary_gerund] membatasi [schematic_synonym] ini</li>
+    <li>schematic_desc_first-&gt;[schematic_synonym] untuk [subject_primary_gerund] ini telah disalin berulang kali, sehingga mengaburkan isinya</li>
+    <li>schematic_desc_first-&gt;[schematic_synonym] ini tidak membuat hubungan nyata antara [subject_primary_gerund] dan [subject_secondary_gerund]</li>
+    <li>schematic_desc_first-&gt;[subject_primary_gerund] dan [subject_secondary_gerund] tidak mudah dipasangkan</li>
+    <li>schematic_desc_first-&gt;[schematic_container] ini memiliki [schematic_synonym] di [subject_primary_gerund] dan [subject_secondary_gerund]</li>
+    <li>schematic_desc_first-&gt;[schematic_container] ini memiliki [schematic_synonym] di [subject_tertiary_gerund] dan [subject_secondary_gerund]</li>
+    <li>schematic_desc_first-&gt;[schematic_container] ini memiliki [schematic_synonym] di [subject_primary_gerund] dan [subject_tertiary_gerund]</li>
+    <li>schematic_desc_first-&gt;[schematic_container] ini memiliki [schematic_synonym] di [subject_primary_gerund], [subject_secondary_gerund] dan [subject_tertiary_gerund]</li>
+    <li>schematic_desc_second(quality[less_than]2)-&gt;. Hal ini membuat frustasi bagi mereka yang mempelajari subjek tersebut</li>
+    <li>schematic_desc_second(quality[less_than]2)-&gt;, menjadikannya tidak berharga untuk sebagian besar tujuan</li>
+    <li>schematic_desc_second(quality[less_than]2)-&gt;, merusak pelajaran yang dikomunikasikannya</li>
+    <li>schematic_desc_second(quality[less_than]2)-&gt;. Hanya pemula yang akan mendapat manfaat dari pelajarannya</li>
+    <li>schematic_desc_second(quality[less_than]2)-&gt;. Skema yang menyesatkan bisa lebih buruk daripada tidak ada skema sama sekali</li>
+    <li>schematic_desc_second(quality[less_than]2)-&gt;, menjadikannya utilitas yang dipertanyakan</li>
+    <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)-&gt;, tetapi dasar-dasarnya ada</li>
+    <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)-&gt;, namun data [contain_verb] masih cukup untuk memberikan wawasan</li>
+    <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)-&gt;. Namun, hal ini tidak mengurangi kegunaannya bagi praktisi berpengalaman</li>
+    <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)-&gt;, meskipun masih memiliki nilai bagi sebagian besar siswa</li>
+    <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)-&gt;. Pemula masih akan mendapat manfaat dari ajarannya</li>
+    <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)-&gt;. Namun, hanya para ahli yang akan mengetahui kekurangannya</li>
+    <li>schematic_desc_second(quality[greater_than]4)-&gt;. Namun, kontennya luar biasa untuk zaman ini</li>
+    <li>schematic_desc_second(quality[greater_than]4)-&gt;, namun menyampaikan konsep-konsep lanjutan dengan mudah</li>
+    <li>schematic_desc_second(quality[greater_than]4)-&gt;, namun tetap penuh hikmah bagi semua pembelajar</li>
+    <li>schematic_desc_second(quality[greater_than]4)-&gt;. Meskipun demikian, setiap siswa akan mendapat manfaat dari membacanya, tidak peduli seberapa berpengalamannya</li>
+    <li>schematic_desc_second(quality[greater_than]4)-&gt;, namun permasalahannya tidak seberapa jika dibandingkan dengan kekayaan ilmu yang dikandungnya</li>
+    <li>schematic_desc_second(quality[greater_than]4)-&gt;. Namun, pelajaran yang diajarkannya tidak lekang oleh waktu</li>
+    <li>medium-&gt;Sistem sensorik bawaan [tells_verb] untuk pendengar [schematic_origin]</li>
+    <li>medium-&gt;Di dalamnya tergulung setumpuk kertas pribadi, [tells_verb] [schematic_origin]</li>
+    <li>medium-&gt;Stiker [tells_verb] informasi terbatas tentang [schematic_origin]</li>
+    <li>medium-&gt;Pamflet informasi yang disertakan [tells_verb] [schematic_origin]</li>
+    <li>medium-&gt;Daun perkamen lepas [tells_verb] [schematic_origin]</li>
+    <li>medium-&gt;Lembar kertas kedua [tells_verb] [schematic_origin]</li>
+    <li>medium-&gt;Tablet batu bertulis [tells_verb] [schematic_origin]</li>
+    <li>medium-&gt;Sebuah plasteel [schematic_container] bertuliskan [schematic_origin]</li>
+    <li>medium-&gt;Sebuah catatan tertulis jatuh, yaitu [tells_verb] [schematic_origin]</li>
+    <li>medium-&gt;Bagian belakang dokumen [tells_verb] lebih lanjut tentang [schematic_origin]</li>
+    <li>medium-&gt;Rekaman diputar, [tells_verb] [schematic_origin]</li>
+    <li>medium-&gt;[schematic_origin] akan menjadi dugaan, jika bukan karena catatan pada dokumen</li>
+    <li>medium(p=4)-&gt;[schematic_origin] diketahui tetapi disertakan dalam catatan dokumen</li>
+    <li>medium-&gt;Buku harian terlampir memberitahu [schematic_origin]</li>
+    <li>medium-&gt;Mekanisme kuno [tells_verb] [schematic_origin]</li>
+    <li>medium-&gt;Sebuah miniatur mechanoid berputar menjadi hidup, memberitahu [schematic_origin]</li>
+    <li>tells_verb-&gt;memberi tahu</li>
+    <li>tells_verb-&gt;menyampaikan</li>
+    <li>tells_verb-&gt;mengingat</li>
+    <li>tells_verb-&gt;laporan</li>
+    <li>schematic_origin-&gt;kisah [notable_adjective] tentang pembuatan skema</li>
+    <li>schematic_origin-&gt;bagaimana penulis sampai membuat skema tersebut</li>
+    <li>schematic_origin-&gt;kehidupan [notable_adjective] dari penulis skema</li>
+    <li>schematic_origin-&gt;sebuah cerita tentang pembuatan skema ini</li>
+    <li>schematic_origin-&gt;asal usul diagram [notable_adjective] ini</li>
+    <li>schematic_origin-&gt;kisah [notable_adjective] tentang kehidupan penulis</li>
+    <li>schematic_origin-&gt;rumor tentang mengapa dokumen [notable_adjective] ini sampai ke Rim dan siapa yang menulisnya</li>
+    <li>author_story-&gt;[author_storyname][author_intent]</li>
+    <li>author_story-&gt;[author_storyname][learning_story]</li>
+    <li>author_story-&gt;[author_storyname][calltoadventure]</li>
+    <li>author_storyname(p=3)-&gt;[ANYPAWN_nameFull]</li>
+    <li>author_storyname-&gt;[authorTitle] yang tidak disebutkan namanya</li>
+    <li>author_intent-&gt; haus akan pengetahuan tentang [subject] sejak kecil dan mempertanyakan semua orang di kampung halaman [ANYPAWN_possessive]</li>
+    <li>author_intent-&gt; bermimpi meremajakan [subject], memimpin revolusi ilmiah di Kuhn[worldname]</li>
+    <li>author_intent-&gt; menjadikan [subject] [ANYPAWN_possessive] sebagai karya seumur hidup</li>
+    <li>author_intent-&gt; membagikan tampilan [ANYPAWN_possessive] di [subject] dalam buku [physical_adjective], yang ditulis [written_when]</li>
+    <li>author_intent-&gt; mengetahui tidak ada panggilan yang lebih baik daripada mempelajari [subject] dan membuat skema [written_when] ini</li>
+    <li>author_intent-&gt; terjadi di seluruh rahasia [subject] di ruang belajar [physical_adjective] ibu [ANYPAWN_possessive]</li>
+    <li>author_intent-&gt; sakit parah saat masih kecil tetapi menggunakan waktunya untuk belajar [subject]</li>
+    <li>author_intent-&gt; ingin dunia mengetahui tentang [subject] dan, [written_when], membuat skema ini</li>
+    <li>author_intent-&gt; perlu galaksi mengetahui tentang [subject]</li>
+    <li>author_intent-&gt; terpikat pada kecintaan [subject] melalui seri buku anak-anak</li>
+    <li>author_intent-&gt; tidak pernah menyukai mempelajari [subject] tetapi wajib melakukannya</li>
+    <li>author_intent-&gt; merasa [subject] adalah panggilan [ANYPAWN_possessive]</li>
+    <li>learning_story-&gt; bepergian jauh dan luas, mencari hikmah tentang [subject]</li>
+    <li>learning_story-&gt; menjalani hari yang sama setiap hari, mengerjakan [subject] di kota siklus [midworld]</li>
+    <li>learning_story-&gt; muncul melalui sekolah kumuh yang berfokus pada [subject] di [urbworld]</li>
+    <li>learning_story-&gt; lulus dengan pujian di [subject] dari Akademi [worldname]</li>
+    <li>learning_story-&gt; mengajari diri sendiri tentang [subject] di dunia liar [animalworld]</li>
+    <li>learning_story-&gt; menemukan kumpulan skema yang hilang tentang [subject] di reruntuhan [ruinworld]</li>
+    <li>learning_story-&gt; melintasi jalanan [steamworld] yang menghitam, mengejar [subject] di tengah jelaga</li>
+    <li>learning_story-&gt; entah bagaimana selamat dari rawa racun [toxicworld], tempat rumor menyebar tentang para ahli [subject]</li>
+    <li>learning_story-&gt; menjelajahi pinggiran kota yang meleleh di dunia kaca [glassworld], mencari pengetahuan tentang [subject]</li>
+    <li>learning_story-&gt; mengorbit bidang transenden [transcendentworld], mempelajari [subject] dengan mencegat lalu lintas komunikasi</li>
+    <li>learning_story-&gt; pergi bersama bagal ke kedalaman [mineworld], mendengarkan para penambang tua menceritakan kisah [subject] dan mempelajari rahasianya</li>
+    <li>learning_story-&gt; adalah ahli kontrak [subject] di dunia inti [coreworld]</li>
+    <li>learning_story-&gt; memiliki pabrik di dunia industri [indworld], menuruti cinta [ANYPAWN_possessive] pada [subject] sementara para pekerja [ANYPAWN_possessive] bekerja keras</li>
+    <li>learning_story-&gt; mengetahui tentang [subject] yang dipenjara di Cellcity V di [prisonworld], selamanya memprotes kepolosan [ANYPAWN_possessive]</li>
+    <li>learning_story-&gt; menyatukan skema [subject] ini di tumpukan sarang dunia sampah [trashworld], mengumpulkan pecahan yang dibuang oleh warga dunia gemerlap yang menganggur</li>
+    <li>learning_story-&gt; membesarkan apatovora hasil kloning di [dinoworld] dan menukar dagingnya dengan pengetahuan tentang [subject]</li>
+    <li>learning_story-&gt; tinggal di skyrippers [urbworld], tempat pengetahuan tentang [subject] adalah hal biasa</li>
+    <li>learning_story-&gt; dibesarkan di tanah mati terluar [ruinworld], mempelajari [subject] untuk bertahan hidup</li>
+    <li>calltoadventure-&gt; merasa hidup [ANYPAWN_possessive] stagnan. Lalu suatu hari, [ANYPAWN_pronoun] menemukan [subject]</li>
+    <li>calltoadventure-&gt; dipercayakan untuk memulai koloni baru, di [ANYPAWN_possessive] sendiri, fokus pada [subject]</li>
+    <li>calltoadventure-&gt;Kakak laki-lakinya meninggal dunia, meninggalkan [ANYPAWN_objective] sebagai spesialis keluarga [subject]</li>
+    <li>calltoadventure-&gt; mengetahui tentang koloni dunia gemerlap yang ditinggalkan dan berfokus pada [subject]</li>
+    <li>calltoadventure-&gt; berada di kapal penjelajah surya ketika ditangkap oleh bajak laut [feudalworld]. Sebagai ahli [subject], mereka menebusnya dengan harga tinggi</li>
+    <li>calltoadventure-&gt; terlempar ke dunia mati [deadworld], tempat [ANYPAWN_pronoun] mempelajari tentang [subject]</li>
+    <li>calltoadventure-&gt; menemukan file data tentang [subject] di mechanoid yang rusak dan mempelajarinya</li>
+    <li>calltoadventure-&gt; mengikuti tikus tanah ke dalam liangnya, tempat ia mengajarkan [ANYPAWN_objective] tentang [subject]</li>
+    <li>calltoadventure-&gt; dibesarkan oleh klan Yttakin yang menyukai [subject] di [iceworld]</li>
+    <li>calltoadventure-&gt; diciptakan oleh kloner sanguofag dan menemukan kesenangan di [subject]</li>
+    <li>calltoadventure-&gt; dibesarkan di [warworld], melarikan diri dengan pod kargo curian. Satu-satunya bacaan selama berbulan-bulan adalah manual [subject]</li>
+    <li>calltoadventure-&gt; menghabiskan seumur hidup [ANYPAWN_possessive] menjelajahi lapisan shellworld [shellworld], mengejar mechanoid [subject] yang tidak berfungsi</li>
+    <li>calltoadventure-&gt; melarikan diri dari perbudakan di dusun [medievalworld] dengan bersembunyi di kapal luar angkasa milik seorang pedagang yang ahli dalam [subject]</li>
+    <li>calltoadventure-&gt; bepergian ke tepi dan belakang, mempelajari tentang [subject] di [rimworld]</li>
+    <li>calltoadventure-&gt; mengarungi lautan [oceanicworld], mengaku mempelajari rahasia [subject] dari lautan hidup itu sendiri</li>
+    <li>calltoadventure-&gt; adalah pemulung zero-g di sabuk asteroid [worldname], menemukan rahasia [subject] di [asteroid] A3 atau [asteroid] 7DD</li>
+    <li>written_when-&gt; malam sebelum eksekusi [ANYPAWN_possessive]</li>
+    <li>written_when-&gt; di [ANYPAWN_possessive] tahun-tahun awal</li>
+    <li>written_when-&gt; selama Periode Biru [worldname]</li>
+    <li>written_when-&gt; sebagai bagian dari tesis pasca doktoral [ANYPAWN_possessive]</li>
+    <li>written_when-&gt; di [ANYPAWN_possessive] mengembara melintasi tepian</li>
+    <li>written_when-&gt; di fasilitas klon ur-[worldname]</li>
+    <li>written_when-&gt; sebagai bagian akhir dari ritual [notable_adjective] ka'[worldname]</li>
+    <li>written_when-&gt; iseng, di belakang ada secarik surat dari orang tua [ANYPAWN_possessive]</li>
+    <li>written_when-&gt; bertahun-tahun setelah mereka pertama kali memikirkannya</li>
+    <li>written_when-&gt; di usia tua [ANYPAWN_possessive]</li>
+    <li>written_when-&gt; di malam hari, pada saat terbangun dari tidur</li>
+    <li>written_when-&gt; saat tidak mengasuh anak [ANYPAWN_possessive]</li>
+    <li>written_when-&gt; terburu-buru, dalam perjalanan ke depan</li>
+    <li>written_when-&gt; di waktu senggang, sambil menyeruput minuman dingin di berkamu [ANYPAWN_possessive]</li>
+    <li>written_when-&gt; di usia muda, bekerja sendiri sementara teman-teman [ANYPAWN_possessive] bermain</li>
+    <li>subject_consequence(p=18)-&gt;[subject_primary_story]</li>
+    <li>subject_consequence-&gt;[digression]</li>
+    <li>digression-&gt;Pada satu titik, ceritanya berubah menjadi diskusi yang membingungkan tentang [digression_subject]</li>
+    <li>digression-&gt;Narasi skema kehilangan arah di sini, menyimpang ke [digression_subject]</li>
+    <li>digression-&gt;[author] telah menyisipkan catatan kaki di sini, tentang [digression_subject]</li>
+    <li>digression-&gt;Tidak jelas mengapa ceritanya beralih ke [digression_subject]</li>
+    <li>digression-&gt;Sungguh mengejutkan bahwa informasi skema [contain_verb] tentang [digression_subject]</li>
+    <li>digression-&gt;Bagian tentang [digression_subject] tidak relevan</li>
+    <li>digression_subject-&gt;cinta dan perang</li>
+    <li>digression_subject-&gt;perbedaan politik yang semakin kecil dan tidak berkesudahan</li>
+    <li>digression_subject-&gt;Tren masakan dunia gemerlap</li>
+    <li>digression_subject-&gt;pasar mode [animalworld] dan [urbworld]</li>
+    <li>digression_subject-&gt;gosip keji tentang meluasnya penggunaan obat peningkat cinta</li>
+    <li>digression_subject-&gt;disposisi militer armada [glitterworld] satu abad sebelumnya</li>
+    <li>digression_subject-&gt;hubungan dunia inti yang misterius dengan lubang hitam supermasif</li>
+    <li>digression_subject-&gt;dunia mati [deadworld] dan rumor tentang nasibnya</li>
+    <li>digression_subject-&gt;varian spesies di planet dinosaurus [dinoworld]</li>
+    <li>digression_subject-&gt;[ANYPAWN_possessive] pengalaman feodalisme di [feudalworld]</li>
+    <li>digression_subject-&gt;kurangnya mikroba di kota-kota jatuh [glassworld]</li>
+    <li>digression_subject-&gt;umur pendek orang miskin [indworld]</li>
+    <li>digression_subject-&gt;adaptasi pemulung hi-ruin di dunia perkotaan pasca perang [worldname]</li>
+    <li>digression_subject-&gt;barter neutroamine di skyripper kaya [coreworld]</li>
+    <li>aftermath-&gt;Halaman-halaman tersebut tidak lagi mengkomunikasikan cerita [author]</li>
+    <li>aftermath-&gt;[note] di tangan yang berbeda mengatakan bahwa [author] terakhir terlihat menuju [deathworld]</li>
+    <li>aftermath-&gt;Halamannya robek di sini</li>
+    <li>aftermath-&gt;Daunnya dipenuhi noda coklat</li>
+    <li>aftermath-&gt;Terlepas dari petualangan [ANYPAWN_possessive], [ANYPAWN_pronoun] berhasil membuat skema ini</li>
+    <li>aftermath-&gt;[ANYPAWN_pronoun] mengabdikan [ANYPAWN_possessive] beberapa tahun terakhir untuk skema ini</li>
+    <li>aftermath-&gt;Belakangan, [ANYPAWN_pronoun] menemukan kedamaian dalam pekerjaan ini. [subject_chat]</li>
+    <li>aftermath-&gt;Kisah [ANYPAWN_possessive] berakhir di sini, dengan deskripsi teknis pengerjaan [ANYPAWN_possessive] di [worldname]. [subject_chat]</li>
+    <li>subject_chat-&gt;karya [author] membuktikan [ANYPAWN_objective] berwibawa pada [subject]</li>
+    <li>subject_chat-&gt;Hanya sedikit yang membantah temuan dalam dokumen [subject] ini</li>
+    <li>subject_chat-&gt;Dokumen ini akan menjadi inspirasi bagi siapa pun yang tertarik dengan [subject]</li>
+    <li>subject_chat-&gt;Meskipun diagramnya memudar, pelajaran [author] tentang [subject] sangat berharga</li>
+    <li>authorTitle-&gt;pengarang</li>
+    <li>authorTitle-&gt;penulis</li>
+    <li>authorTitle-&gt;penulis</li>
+    <li>linkage-&gt;ini menginspirasi [ANYPAWN_objective] dan [ANYPAWN_pronoun]</li>
+    <li>linkage-&gt;ini terbukti berguna nantinya ketika [ANYPAWN_pronoun]</li>
+    <li>linkage-&gt;menggunakan pengetahuan ini, [ANYPAWN_pronoun]</li>
+    <li>linkage-&gt;[ANYPAWN_pronoun] menganggap ini berguna ketika [ANYPAWN_pronoun]</li>
+    <li>linkage-&gt;itu sebabnya [ANYPAWN_pronoun]</li>
+    <li>linkage-&gt;pada [worldname], [ANYPAWN_pronoun] menggunakan wawasan [ANYPAWN_possessive] dan</li>
+    <li>linkage-&gt;untuk menguasainya, [ANYPAWN_pronoun] melakukan perjalanan ke [worldname] dimana [ANYPAWN_pronoun]</li>
+    <li>notable_adjective-&gt;terkenal</li>
+    <li>notable_adjective-&gt;samar</li>
+    <li>notable_adjective-&gt;ikonik</li>
+    <li>notable_adjective-&gt;klasik</li>
+    <li>notable_adjective-&gt;umum</li>
+    <li>notable_adjective-&gt;akrab</li>
+    <li>negative_adjective-&gt;belum sempurna</li>
+    <li>negative_adjective-&gt;sederhana</li>
+    <li>negative_adjective-&gt;primitif</li>
+    <li>negative_adjective-&gt;biasa-biasa saja</li>
+    <li>negative_adjective-&gt;tidak akurat</li>
+    <li>negative_adjective-&gt;kurang</li>
+    <li>appearance(p=3)-&gt;[phys_desc]</li>
+    <li>appearance-&gt;[nonphys_desc]</li>
+    <li>phys_desc(quality[less_than]5,quality[greater_than]1)-&gt;[physical_yet_statement]</li>
+    <li>phys_desc(quality[less_than]4)-&gt;[negative_physical_statement1]</li>
+    <li>phys_desc(quality[greater_than]3)-&gt;[positive_physical_statement1]</li>
+    <li>phys_desc(p=2)-&gt;[physical_yet_statement]</li>
+    <li>phys_desc(quality[less_than]3)-&gt;dokumen ini [badsmells] dari [stink]</li>
+    <li>phys_desc(quality[greater_than]4)-&gt;dokumen ini [smells] dari [scent]</li>
+    <li>nonphys_desc-&gt;[otherwordly_nonphys_desc]</li>
+    <li>nonphys_desc-&gt;[technical_nonphys_desc]</li>
+    <li>nonphys_desc-&gt;[academic_nonphys_desc]</li>
+    <li>physical_yet_statement(quality[less_than]5,quality[greater_than]1)-&gt;[negative_physical_statement1] tapi [positive_physical_statement2]</li>
+    <li>physical_yet_statement(quality[less_than]5,quality[greater_than]1)-&gt;[positive_physical_statement1] tapi [negative_physical_statement2]</li>
+    <li>physical_yet_statement(quality[greater_than]4)-&gt;[positive_physical_statement1] dan [positive_physical_statement2]</li>
+    <li>physical_yet_statement(quality[less_than]2)-&gt;[negative_physical_statement1]. Juga, [negative_physical_statement2]</li>
+    <li>negative_physical_statement-&gt;[negative_physical_statement1]</li>
+    <li>negative_physical_statement-&gt;[negative_physical_statement2]</li>
+    <li>negative_physical_statement1-&gt;air mata bergerigi merusak penutup kulit anak sapi</li>
+    <li>negative_physical_statement1-&gt;salah satu murid [author] menkamutangani halaman depan</li>
+    <li>negative_physical_statement1-&gt;ichor yang rasanya asam melapisinya</li>
+    <li>negative_physical_statement2-&gt;sampul yang sudah lapuk menempel di tangan pembaca</li>
+    <li>negative_physical_statement2-&gt;belatung telah membuat rumah mereka di bawah penutup jendela dan lalat beterbangan saat buku dibuka</li>
+    <li>negative_physical_statement2-&gt;halaman-halamannya tampaknya ditulis di atas perkamen yang hancur</li>
+    <li>negative_physical_statement2-&gt;halamannya dipenuhi tinta merah</li>
+    <li>positive_physical_statement-&gt;[positive_physical_statement1]</li>
+    <li>positive_physical_statement-&gt;[positive_physical_statement2]</li>
+    <li>positive_physical_statement1-&gt;di dalam halamannya masih asli</li>
+    <li>positive_physical_statement1-&gt;halamannya tersusun dari turunan plasteel tipis</li>
+    <li>positive_physical_statement1-&gt;setiap halaman terbuat dari struktur fleksibel seperti berlian</li>
+    <li>positive_physical_statement1-&gt;itu hangat saat disentuh</li>
+    <li>positive_physical_statement2-&gt;itu memiliki ciri khas dari penerbit dunia inti yang dihormati - [coreworld] Schematics</li>
+    <li>positive_physical_statement2-&gt;pinggiran halamannya masih belum terpotong</li>
+    <li>positive_physical_statement2-&gt;plastik semi mulia berkilau di permukaannya</li>
+    <li>otherwordly_nonphys_desc-&gt;memegang skema [author], ruangan berenang</li>
+    <li>otherwordly_nonphys_desc-&gt;hanya melihat skemanya saja sudah menyakiti kepala pembaca</li>
+    <li>otherwordly_nonphys_desc-&gt;melihat skemanya, rune tampak bergerak di sudut mata pembaca</li>
+    <li>otherwordly_nonphys_desc-&gt;bisikan meresap ke area sekitar skema [author]</li>
+    <li>otherwordly_nonphys_desc-&gt;skema [author] mempunyai jejak psikis dari sesuatu yang sangat kuno</li>
+    <li>technical_nonphys_desc-&gt;kompleksitas skema ini melampaui pembaca rata-rata</li>
+    <li>technical_nonphys_desc-&gt;notasinya tidak biasa, diambil dari dialek Impid yang telah punah</li>
+    <li>technical_nonphys_desc-&gt;kabel melewati halaman skema, meskipun perangkat hampir mati</li>
+    <li>technical_nonphys_desc-&gt;mekanisme yang sama dijelaskan oleh [author] dalam tiga bahasa berbeda</li>
+    <li>academic_nonphys_desc-&gt;skema ini didedikasikan untuk tutor jin yang menginspirasi [author]</li>
+    <li>academic_nonphys_desc-&gt;dokumen ini ditkamui dengan lambang lembaga yang mensponsori [author]</li>
+    <li>badsmells-&gt;sangat berbau</li>
+    <li>badsmells-&gt;memiliki bau busuk</li>
+    <li>badsmells-&gt;baunya lemah</li>
+    <li>badsmells-&gt;berbau</li>
+    <li>badsmells-&gt;bau</li>
+    <li>stink-&gt;lendir mayat</li>
+    <li>stink-&gt;belerang dan telur busuk</li>
+    <li>stink-&gt;kematian yang lambat dan kuno</li>
+    <li>stink-&gt;sesuatu yang mirip dengan keringat Yttakin</li>
+    <li>stink-&gt;Napas yang sia-sia</li>
+    <li>stink-&gt;ruang ganti prajurit berkuda</li>
+    <li>smells-&gt;memiliki aroma yang memabukkan</li>
+    <li>smells-&gt;memiliki bau</li>
+    <li>smells-&gt;memiliki parfum</li>
+    <li>smells-&gt;memiliki aroma</li>
+    <li>scent-&gt;harus, seperti dasar tong anggur</li>
+    <li>scent-&gt;Feromon tingkat tinggi</li>
+    <li>scent-&gt;kemenyan</li>
+    <li>scent-&gt;kayu cendana</li>
+    <li>scent-&gt;jus boomrat manis</li>
+    <li>scent-&gt;Bumbu dunia gemerlap</li>
+    <li>scent-&gt;biji Gauranlen segar</li>
+    <li>conjunction-&gt;Dan</li>
+    <li>conjunction-&gt;Tetapi</li>
+    <li>conjunction-&gt;belum</li>
+    <li>conjunction-&gt;meskipun</li>
+    <li>conjunction-&gt;di samping itu</li>
+    <li>conjunction-&gt;. Selain itu,</li>
+    <li>author(p=4)-&gt;pengarang</li>
+    <li>author(p=4)-&gt;penulis</li>
+    <li>author-&gt;penemu</li>
+    <li>author-&gt;pencipta</li>
+    <li>author(p=2)-&gt;pengembang</li>
+    <li>author(p=4)-&gt;perancang</li>
+    <li>author-&gt;insinyur</li>
+    <li>author-&gt;pencipta</li>
+    <li>author-&gt;penyelidik</li>
+    <li>author-&gt;spesialis</li>
+    <li>author-&gt;teknisi</li>
+    <li>author-&gt;pakar</li>
+    <li>author-&gt;tukang</li>
+    <li>anAuthorDesc(p=2)-&gt;A</li>
+    <li>anAuthorDesc-&gt;seorang muda</li>
+    <li>anAuthorDesc-&gt;yang tua</li>
+    <li>anAuthorDesc-&gt;sebuah ketakutan</li>
+    <li>anAuthorDesc-&gt;yang menyedihkan</li>
+    <li>anAuthorDesc-&gt;seorang lansia</li>
+    <li>anAuthorDesc-&gt;yang bijaksana</li>
+    <li>anAuthorDesc-&gt;keras kepala</li>
+    <li>anAuthorDesc-&gt;bodoh</li>
+    <li>anAuthorDesc-&gt;seorang yang tidak bersalah</li>
+    <li>anAuthorDesc-&gt;sebuah terganggu</li>
+    <li>anAuthorDesc-&gt;seorang tua</li>
+    <li>anAuthorDesc-&gt;sebuah keterlaluan</li>
+    <li>anAuthorDesc-&gt;sebuah pola dasar</li>
+    <li>anAuthorDesc-&gt;membosankan</li>
+    <li>anAuthorDesc-&gt;orang gila</li>
+    <li>anAuthorDesc-&gt;sebuah tidak bermoral</li>
+    <li>anAuthorDesc-&gt;sebuah moral</li>
+    <li>anAuthorDesc-&gt;seorang yang tidak bermoral</li>
+    <li>anAuthorDesc-&gt;sebuah bayangan</li>
+    <li>worldname-&gt;[glitterworld]</li>
+    <li>worldname-&gt;[urbworld]</li>
+    <li>worldname-&gt;[deadworld]</li>
+    <li>worldname-&gt;[shellworld]</li>
+    <li>worldname-&gt;[ruinworld]</li>
+    <li>worldname-&gt;[medievalworld]</li>
+    <li>worldname-&gt;[steamworld]</li>
+    <li>worldname-&gt;[midworld]</li>
+    <li>worldname-&gt;[rimworld]</li>
+    <li>worldname-&gt;[coreworld]</li>
+    <li>worldname-&gt;[toxicworld]</li>
+    <li>worldname-&gt;[glassworld]</li>
+    <li>worldname-&gt;[transcendentworld]</li>
+    <li>worldname-&gt;[indworld]</li>
+    <li>worldname-&gt;[prisonworld]</li>
+    <li>worldname-&gt;[feudalworld]</li>
+    <li>worldname-&gt;[trashworld]</li>
+    <li>worldname-&gt;[iceworld]</li>
+    <li>worldname-&gt;[dinoworld]</li>
+    <li>worldname-&gt;[warworld]</li>
+    <li>worldname-&gt;[oceanicworld]</li>
+    <li>worldname-&gt;[mineworld]</li>
+    <li>worldname-&gt;[animalworld]</li>
+    <li>worldname-&gt;[asteroid]</li>
+    <li>worldname-&gt;[animalworld]</li>
+    <li>feralworld-&gt;[animalworld]</li>
+    <li>milworld-&gt;[warworld]</li>
+    <li>animalworld-&gt;sedih</li>
+    <li>animalworld-&gt;Rhydell</li>
+    <li>animalworld-&gt;Zoutera</li>
+    <li>animalworld-&gt;Harimau Tasmania</li>
+    <li>animalworld-&gt;Jiai</li>
+    <li>animalworld-&gt;Dunia Steller</li>
+    <li>animalworld-&gt;Aukton</li>
+    <li>asteroid-&gt;Iwamura</li>
+    <li>asteroid-&gt;Atura</li>
+    <li>asteroid-&gt;Lebih lebar</li>
+    <li>asteroid-&gt;Ranomi</li>
+    <li>asteroid-&gt;Aesh 265</li>
+    <li>asteroid-&gt;pajak</li>
+    <li>asteroid-&gt;Aryn Sigma</li>
+    <li>coreworld-&gt;Novaroma</li>
+    <li>coreworld-&gt;Lutuni</li>
+    <li>coreworld-&gt;Zeglar</li>
+    <li>coreworld-&gt;Novaroma</li>
+    <li>coreworld-&gt;Cormora Perdana</li>
+    <li>coreworld-&gt;Glossolia</li>
+    <li>coreworld-&gt;Barbaros</li>
+    <li>deadworld-&gt;Callo IX</li>
+    <li>deadworld-&gt;Haspia</li>
+    <li>deadworld-&gt;Tuhan IV</li>
+    <li>deadworld-&gt;Berimond</li>
+    <li>deadworld-&gt;Ardar</li>
+    <li>deadworld-&gt;Kremhild</li>
+    <li>deadworld-&gt;Melisandz</li>
+    <li>deathworld-&gt;Kretikon</li>
+    <li>deathworld-&gt;Zartza</li>
+    <li>deathworld-&gt;sinar</li>
+    <li>deathworld-&gt;spektrum</li>
+    <li>deathworld-&gt;JNovahex</li>
+    <li>deathworld-&gt;Kartago</li>
+    <li>deathworld-&gt;inti suram</li>
+    <li>dinoworld-&gt;Oubanyen</li>
+    <li>dinoworld-&gt;Zoutera</li>
+    <li>dinoworld-&gt;Einio</li>
+    <li>dinoworld-&gt;Baryoniks</li>
+    <li>dinoworld-&gt;Tidak</li>
+    <li>dinoworld-&gt;Venator</li>
+    <li>dinoworld-&gt;Brach</li>
+    <li>feudalworld-&gt;Aracena VI</li>
+    <li>feudalworld-&gt;Nuchadus</li>
+    <li>feudalworld-&gt;Filson</li>
+    <li>feudalworld-&gt;Fieth</li>
+    <li>feudalworld-&gt;Bloch Regis</li>
+    <li>feudalworld-&gt;Karlosfer</li>
+    <li>feudalworld-&gt;Magna Dijou</li>
+    <li>glassworld-&gt;Ceti V</li>
+    <li>glassworld-&gt;Thebes XIV</li>
+    <li>glassworld-&gt;Naga</li>
+    <li>glassworld-&gt;Merv</li>
+    <li>glassworld-&gt;Perse</li>
+    <li>glassworld-&gt;Sikhem</li>
+    <li>glassworld-&gt;Yelhazor</li>
+    <li>glitterworld-&gt;Kalthas IV</li>
+    <li>glitterworld-&gt;Amin-Ti</li>
+    <li>glitterworld-&gt;Sophiamunda</li>
+    <li>glitterworld-&gt;Rogia</li>
+    <li>glitterworld-&gt;Utmaior</li>
+    <li>glitterworld-&gt;Kaspia</li>
+    <li>glitterworld-&gt;Kenerella</li>
+    <li>iceworld-&gt;Yttak</li>
+    <li>iceworld-&gt;Dedchenko</li>
+    <li>iceworld-&gt;Baltoro</li>
+    <li>iceworld-&gt;Selanjutnya</li>
+    <li>iceworld-&gt;Jaqua</li>
+    <li>iceworld-&gt;Christensen</li>
+    <li>iceworld-&gt;Barnes</li>
+    <li>indworld-&gt;irithir</li>
+    <li>indworld-&gt;Tiongkok Baru</li>
+    <li>indworld-&gt;Hudders</li>
+    <li>indworld-&gt;Iver</li>
+    <li>indworld-&gt;sakit</li>
+    <li>indworld-&gt;Oods</li>
+    <li>indworld-&gt;Iladelf</li>
+    <li>medievalworld-&gt;Chelis</li>
+    <li>medievalworld-&gt;Vinna</li>
+    <li>medievalworld-&gt;kason</li>
+    <li>medievalworld-&gt;lelucon</li>
+    <li>medievalworld-&gt;Cochmar</li>
+    <li>medievalworld-&gt;Alin</li>
+    <li>medievalworld-&gt;Dubrognago</li>
+    <li>midworld-&gt;Khalderia</li>
+    <li>midworld-&gt;Elsin</li>
+    <li>midworld-&gt;Haihan</li>
+    <li>midworld-&gt;seolure</li>
+    <li>midworld-&gt;Panga</li>
+    <li>midworld-&gt;CXI London Baru</li>
+    <li>midworld-&gt;San Delenda</li>
+    <li>mineworld-&gt;Xanida</li>
+    <li>mineworld-&gt;Bingham</li>
+    <li>mineworld-&gt;Saarhi</li>
+    <li>mineworld-&gt;ambil</li>
+    <li>mineworld-&gt;Chuqui</li>
+    <li>mineworld-&gt;Olimpia</li>
+    <li>mineworld-&gt;Orme</li>
+    <li>oceanicworld-&gt;Wavia</li>
+    <li>oceanicworld-&gt;Wadka</li>
+    <li>oceanicworld-&gt;Gichen</li>
+    <li>oceanicworld-&gt;Pelabuhan Yam</li>
+    <li>oceanicworld-&gt;Baia</li>
+    <li>oceanicworld-&gt;Thonis</li>
+    <li>oceanicworld-&gt;Moaui</li>
+    <li>prisonworld-&gt;Yttak</li>
+    <li>prisonworld-&gt;Gerbang Ald</li>
+    <li>prisonworld-&gt;membosankan</li>
+    <li>prisonworld-&gt;Halo</li>
+    <li>prisonworld-&gt;Casmina</li>
+    <li>prisonworld-&gt;Pelabuhan Kemangi</li>
+    <li>prisonworld-&gt;Istana D'Ouen</li>
+    <li>rimworld-&gt;Filson</li>
+    <li>rimworld-&gt;La Agung</li>
+    <li>rimworld-&gt;Dalles</li>
+    <li>rimworld-&gt;Ranting Jatuh</li>
+    <li>rimworld-&gt;Boise Tua</li>
+    <li>rimworld-&gt;Gerbang Setan</li>
+    <li>rimworld-&gt;Laramiere</li>
+    <li>ruinworld-&gt;Bumi</li>
+    <li>ruinworld-&gt;Ilwaba</li>
+    <li>ruinworld-&gt;Xenoa</li>
+    <li>ruinworld-&gt;Pichu</li>
+    <li>ruinworld-&gt;Perdida</li>
+    <li>ruinworld-&gt;Hisarlik</li>
+    <li>ruinworld-&gt;Suka sekali</li>
+    <li>shellworld-&gt;Boccocarro</li>
+    <li>shellworld-&gt;Destria</li>
+    <li>shellworld-&gt;Trofik</li>
+    <li>shellworld-&gt;Matrio</li>
+    <li>shellworld-&gt;Sama</li>
+    <li>shellworld-&gt;Xintia</li>
+    <li>shellworld-&gt;Ferbin</li>
+    <li>steamworld-&gt;Corlis</li>
+    <li>steamworld-&gt;Boras</li>
+    <li>steamworld-&gt;Penyelamatan II</li>
+    <li>steamworld-&gt;Bangau</li>
+    <li>steamworld-&gt;Malmesburi</li>
+    <li>steamworld-&gt;Architonnerre</li>
+    <li>steamworld-&gt;Pelarian</li>
+    <li>toxicworld-&gt;Scylla</li>
+    <li>toxicworld-&gt;Mauro</li>
+    <li>toxicworld-&gt;Cerospor</li>
+    <li>toxicworld-&gt;Oks VI</li>
+    <li>toxicworld-&gt;Sangwine</li>
+    <li>toxicworld-&gt;Soleno</li>
+    <li>toxicworld-&gt;imbatus</li>
+    <li>transcendentworld-&gt;Xaroh</li>
+    <li>transcendentworld-&gt;Imanensi VI</li>
+    <li>transcendentworld-&gt;Qabba</li>
+    <li>transcendentworld-&gt;Einsof</li>
+    <li>transcendentworld-&gt;Mitvo</li>
+    <li>transcendentworld-&gt;Samydi</li>
+    <li>transcendentworld-&gt;Samsarr</li>
+    <li>trashworld-&gt;Bagua 5</li>
+    <li>trashworld-&gt;Puobell</li>
+    <li>trashworld-&gt;Deni IX</li>
+    <li>trashworld-&gt;Sampah</li>
+    <li>trashworld-&gt;Tra'age</li>
+    <li>trashworld-&gt;Reepsik</li>
+    <li>trashworld-&gt;Misteri</li>
+    <li>urbworld-&gt;Euterpe</li>
+    <li>urbworld-&gt;Avena</li>
+    <li>urbworld-&gt;esai</li>
+    <li>urbworld-&gt;Enik</li>
+    <li>urbworld-&gt;Adocia</li>
+    <li>urbworld-&gt;Tidak</li>
+    <li>urbworld-&gt;Barca</li>
+    <li>warworld-&gt;Kemia</li>
+    <li>warworld-&gt;Vanu</li>
+    <li>warworld-&gt;Samnium</li>
+    <li>warworld-&gt;Kyrus</li>
+    <li>warworld-&gt;Punica</li>
+    <li>warworld-&gt;Cimbria XII</li>
+    <li>warworld-&gt;Barkitos</li>
+    <li>schematic_container-&gt;panduan</li>
+    <li>schematic_container-&gt;ringkasan</li>
+    <li>schematic_container-&gt;bahan pengikat</li>
+    <li>schematic_container-&gt;map</li>
+    <li>schematic_container-&gt;buku kecil</li>
+    <li>schematic_container-&gt;pembungkus</li>
+    <li>schematic_container-&gt;pemegang</li>
+    <li>schematic_container-&gt;bundel</li>
+    <li>schematic_container-&gt;berkas</li>
+    <li>schematic_container-&gt;paket</li>
+    <li>schematic_container-&gt;kasus</li>
+    <li>schematic_container-&gt;wadah</li>
+    <li>physical_adjective-&gt;kotor</li>
+    <li>physical_adjective-&gt;kecil</li>
+    <li>physical_adjective-&gt;kasar</li>
+    <li>physical_adjective-&gt;sangat besar</li>
+    <li>physical_adjective-&gt;anggun</li>
+    <li>physical_adjective-&gt;sederhana</li>
+    <li>physical_adjective-&gt;baru</li>
+    <li>physical_adjective-&gt;halus</li>
+    <li>physical_adjective-&gt;kuno</li>
+    <li>physical_adjective-&gt;ditinggalkan</li>
+    <li>physical_adjective-&gt;rusak</li>
+    <li>physical_adjective-&gt;dipakai</li>
+    <li>physical_adjective-&gt;melengkung</li>
+    <li>physical_adjective-&gt;kuno</li>
+    <li>physical_adjective-&gt;berminyak</li>
+    <li>physical_adjective-&gt;hangat</li>
+    <li>physical_adjective-&gt;lumpen</li>
+    <li>physical_adjective-&gt;kayu</li>
+    <li>physical_adjective-&gt;berduri</li>
+    <li>physical_adjective-&gt;hangus</li>
+    <li>physical_adjective-&gt;mulus</li>
+    <li>physical_adjective-&gt;pedesaan</li>
+    <li>physical_adjective-&gt;fungsional</li>
+    <li>physical_adjective-&gt;usang</li>
+    <li>physical_adjective-&gt;membingungkan</li>
+    <li>physical_adjective-&gt;berharga</li>
+    <li>shows_synonym_verb-&gt;[shows_synonym_verb1]</li>
+    <li>shows_synonym_verb-&gt;[shows_synonym_verb2]</li>
+    <li>shows_synonym_verb1-&gt;menggambarkan</li>
+    <li>shows_synonym_verb1-&gt;menggambarkan</li>
+    <li>shows_synonym_verb1-&gt;hadiah</li>
+    <li>shows_synonym_verb1-&gt;pameran</li>
+    <li>shows_synonym_verb1-&gt;menampilkan</li>
+    <li>shows_synonym_verb2-&gt;menunjukkan</li>
+    <li>shows_synonym_verb2-&gt;garis besar</li>
+    <li>shows_synonym_verb2-&gt;menggambarkan</li>
+    <li>contain_verb-&gt;berisi</li>
+    <li>contain_verb-&gt;memegang</li>
+    <li>contain_verb-&gt;beruang</li>
+    <li>contain_verb-&gt;toko</li>
+    <li>contain_verb-&gt;melingkupi</li>
+    <li>schematic_synonym-&gt;skema</li>
+    <li>schematic_synonym-&gt;diagram</li>
+    <li>schematic_synonym-&gt;cetak biru</li>
+    <li>schematic_synonym-&gt;desain</li>
+    <li>schematic_synonym-&gt;prototipe</li>
+    <li>schematic_synonym-&gt;spesifikasi produk</li>
+    <li>schematic_synonym-&gt;set instruksi</li>
+    <li>state_adjective-&gt;draf</li>
+    <li>state_adjective-&gt;selesai</li>
+    <li>state_adjective-&gt;pekerjaan yang sedang berlangsung</li>
+    <li>state_adjective-&gt;menyelesaikan</li>
+    <li>diagram_type-&gt;ilustrasi</li>
+    <li>diagram_type-&gt;penggambaran</li>
+    <li>diagram_type-&gt;diagram</li>
+    <li>diagram_type-&gt;cetak biru</li>
+    <li>diagram_type-&gt;infografis</li>
+    <li>diagram_type-&gt;skema</li>
+    <li>diagram_type-&gt;potongan</li>
+    <li>diagram_type-&gt;grafik</li>
+    <li>diagram_type-&gt;bagan</li>
+    <li>theory_synonym_adj-&gt;teori</li>
+    <li>theory_synonym_adj-&gt;konsep</li>
+    <li>theory_synonym_adj-&gt;gagasan</li>
+    <li>theory_synonym_adj-&gt;hipotesa</li>
+    <li>theory_synonym_adj-&gt;ide</li>
+    <li>device_synonym-&gt;mekanisme</li>
+    <li>device_synonym-&gt;perangkat</li>
+    <li>device_synonym-&gt;penemuan</li>
+    <li>device_synonym-&gt;penemuan</li>
+    <li>device_synonym-&gt;widget</li>
+    <li>device_synonym-&gt;penciptaan</li>
+    <li>device_synonym-&gt;Gawai</li>
+    <li>device_synonym-&gt;perlengkapan</li>
+    <li>device_synonym-&gt;modul</li>
+    <li>image_types-&gt;foto</li>
+    <li>image_types-&gt;gambar</li>
+    <li>image_types-&gt;ukiran</li>
+    <li>image_types-&gt;cat air</li>
+    <li>image_types-&gt;cetak biru</li>
+    <li>image_types-&gt;sketsa</li>
+    <li>image_types-&gt;kartun</li>
+    <li>other_subject-&gt;infrastruktur</li>
+    <li>other_subject-&gt;personil</li>
+    <li>other_subject-&gt;komunikasi</li>
+    <li>other_subject-&gt;cakupan</li>
+    <li>other_subject-&gt;anggaran</li>
+    <li>other_subject-&gt;sumber daya</li>
+    <li>dates-&gt;Skema diterbitkan [date_form]</li>
+    <li>dates-&gt;Skema pertama kali dicetak [date_form]</li>
+    <li>dates-&gt;Tidak jelas kapan tepatnya skema itu dibuat</li>
+    <li>date_form-&gt;baru-baru ini</li>
+    <li>date_form-&gt;berabad-abad yang lalu</li>
+    <li>date_form-&gt;di [date]</li>
+    <li>date_form-&gt;di [date_season]</li>
+  </Description_Schematic.rulePack.rulesStrings>
+  <Description_Novel.rulePack.rulesStrings>
+    <li>desc-&gt;[writingQualityAdjective] [bookType] [follows] dan [PersonJob] sebagai [protagHe] [storyStruggles]. [writingQualitySentence]. [maybe_date]</li>
+    <li>desc-&gt;Dalam [writingQualityAdjective] [bookType] ini, [author] [tellsAStoryOf] [ANYPAWN_possessive] [storySource]. [writingQualitySentence]. [maybe_date]</li>
+    <li>follows-&gt;berikut</li>
+    <li>follows-&gt;meliputi</li>
+    <li>follows-&gt;menceritakan kisah tentang</li>
+    <li>follows-&gt;ditulis dari sudut pkamung</li>
+    <li>protagHe-&gt;Dia</li>
+    <li>protagHis-&gt;miliknya</li>
+    <li>protagHim-&gt;dia</li>
+    <li>storyStruggles-&gt;[struggles] melawan [opponent]</li>
+    <li>storyStruggles-&gt;[seeks] [seekObjective]</li>
+    <li>struggles-&gt;perjuangan</li>
+    <li>struggles-&gt;perkelahian</li>
+    <li>struggles-&gt;berusaha</li>
+    <li>opponent-&gt;ketidakadilan</li>
+    <li>opponent-&gt;takut</li>
+    <li>opponent-&gt;[Enemy] yang berbahaya</li>
+    <li>opponent-&gt;saingan [PersonJob]</li>
+    <li>opponent-&gt;ketidakberartian [ConceptPositive]</li>
+    <li>opponent-&gt;[protagHis] jahat [PersonFamily]</li>
+    <li>opponent-&gt;Norma sosial masyarakat [protagHis]</li>
+    <li>seeks-&gt;mencari</li>
+    <li>seeks-&gt;mencari alam semesta</li>
+    <li>seeks-&gt;mencoba untuk menemukan</li>
+    <li>seeks-&gt;melihat ke dalam dirinya dan ke seluruh dunia untuk menemukannya</li>
+    <li>seeks-&gt;mati-matian mencari</li>
+    <li>seeks-&gt;berjuang untuk menemukannya</li>
+    <li>seeks-&gt;menjelajahi tanah untuk mencarinya</li>
+    <li>seeks-&gt;memburu</li>
+    <li>seeks-&gt;sengaja mengejar</li>
+    <li>seeks-&gt;menghabiskan segala upaya untuk menemukannya</li>
+    <li>seeks-&gt;mengejar dengan gigih</li>
+    <li>seeks-&gt;tidak meninggalkan kebutuhan bisnis yang terlewat untuk mencari</li>
+    <li>seeks-&gt;memulai pencarian untuk</li>
+    <li>seeks-&gt;mengoyak daging [protagHis] sambil mencari</li>
+    <li>seeks-&gt;berusaha untuk menemukan</li>
+    <li>seeks-&gt;rajin mencari</li>
+    <li>seeks-&gt;mengembara untuk mencari</li>
+    <li>seeks-&gt;melanjutkan misi untuk menemukan</li>
+    <li>seekObjective-&gt;kubus emas misterius</li>
+    <li>seekObjective-&gt;iblis di dalam kepala [protagHis] sendiri</li>
+    <li>seekObjective-&gt;[Vegetable] dengan rasa terbaik di alam semesta</li>
+    <li>seekObjective-&gt;[Weapon] baru yang mengilap</li>
+    <li>seekObjective-&gt;[protagHis] kehilangan hewan peliharaan [Animal]</li>
+    <li>seekObjective-&gt;bagian untuk membangun kembali [Mechanoid] yang hancur</li>
+    <li>seekObjective-&gt;[TerrainFeature] yang [protagHe] lihat dalam mimpi</li>
+    <li>seekObjective-&gt;api tua</li>
+    <li>seekObjective-&gt;kepuasan romantis</li>
+    <li>seekObjective-&gt;ginjal baru untuk menggantikan ginjal [protagHis] yang sakit</li>
+    <li>seekObjective-&gt;makanan di gurun yang luas</li>
+    <li>seekObjective-&gt;kehangatan dan keamanan rumah</li>
+    <li>seekObjective-&gt;cinta di dunia yang penuh kebencian</li>
+    <li>seekObjective-&gt;resep keluarga yang sudah lama hilang</li>
+    <li>seekObjective-&gt;mainan masa kecil tertinggal</li>
+    <li>seekObjective-&gt;pusaka keluarga yang dicuri</li>
+    <li>seekObjective-&gt;jurnal seorang mentor yang hilang</li>
+    <li>seekObjective-&gt;koleksi langka dari seri favorit [protagHis]</li>
+    <li>seekObjective-&gt;tempat yang sempurna untuk piknik</li>
+    <li>seekObjective-&gt;bagian yang hilang dari koleksi berharga</li>
+    <li>seekObjective-&gt;permintaan maaf atas kesalahan masa lalu</li>
+    <li>seekObjective-&gt;penutupan dari hubungan masa lalu</li>
+    <li>seekObjective-&gt;peta harta karun yang hilang sejak kecil</li>
+    <li>seekObjective-&gt;kenang-kenangan penuh makna dari orang terkasih yang telah meninggal</li>
+    <li>seekObjective-&gt;resep penyembuhan suatu penyakit</li>
+    <li>seekObjective-&gt;tanaman langka untuk taman pribadi</li>
+    <li>seekObjective-&gt;surat yang ditulis tetapi tidak pernah dikirim</li>
+    <li>seekObjective-&gt;jawaban yang sulit dipahami atas pertanyaan filosofis</li>
+    <li>seekObjective-&gt;saat yang tenang jauh dari kekacauan</li>
+    <li>seekObjective-&gt;seorang teman lama di kota baru</li>
+    <li>seekObjective-&gt;sensasi hobi yang terlupakan</li>
+    <li>seekObjective-&gt;satu momen kebahagiaan murni</li>
+    <li>tellsAStoryOf-&gt;bercerita tentang</li>
+    <li>tellsAStoryOf-&gt;menjelaskan secara rinci tentang</li>
+    <li>tellsAStoryOf-&gt;mengeksplorasi cerita tentang</li>
+    <li>tellsAStoryOf-&gt;bercerita tentang</li>
+    <li>tellsAStoryOf-&gt;memutar narasi tentang</li>
+    <li>tellsAStoryOf-&gt;melukiskan gambar</li>
+    <li>tellsAStoryOf-&gt;menyelam jauh ke dalam</li>
+    <li>tellsAStoryOf-&gt;mengungkap kisah tentang</li>
+    <li>tellsAStoryOf-&gt;mengungkapkan perjalanan</li>
+    <li>tellsAStoryOf-&gt;menangkap esensi dari</li>
+    <li>tellsAStoryOf-&gt;menyoroti</li>
+    <li>tellsAStoryOf-&gt;menenun bersama</li>
+    <li>tellsAStoryOf-&gt;menggambarkan pengalaman</li>
+    <li>tellsAStoryOf-&gt;memulai narasi</li>
+    <li>tellsAStoryOf-&gt;menggambarkan kisah tentang</li>
+    <li>tellsAStoryOf-&gt;menyentuh kisah</li>
+    <li>tellsAStoryOf-&gt;menyajikan kisah tentang</li>
+    <li>tellsAStoryOf-&gt;menyampaikan perjalanan</li>
+    <li>tellsAStoryOf-&gt;menyelidiki kisah tentang</li>
+    <li>tellsAStoryOf-&gt;menerangi narasi</li>
+    <li>tellsAStoryOf-&gt;menangkap kisah</li>
+    <li>tellsAStoryOf-&gt;melukiskan gambaran yang jelas tentang</li>
+    <li>tellsAStoryOf-&gt;menenun permadani</li>
+    <li>tellsAStoryOf-&gt;mengeksplorasi kronik</li>
+    <li>author-&gt;pengarang</li>
+    <li>author-&gt;[authorTitle] [ANYPAWN_nameIndef]</li>
+    <li>author(p=2)-&gt;tidak disebutkan namanya [authorTitle]</li>
+    <li>authorTitle-&gt;pengarang</li>
+    <li>authorTitle-&gt;penulis</li>
+    <li>authorTitle-&gt;penulis</li>
+    <li>authorTitle-&gt;penyair</li>
+    <li>authorTitle-&gt;pendongeng</li>
+    <li>storySource-&gt;pengalaman pribadi</li>
+    <li>storySource-&gt;anak muda</li>
+    <li>storySource-&gt;masa kecil</li>
+    <li>storySource-&gt;bangsa</li>
+    <li>storySource-&gt;planet asal</li>
+    <li>storySource-&gt;kakek</li>
+    <li>storySource-&gt;nenek</li>
+    <li>storySource-&gt;pengalaman dalam perang</li>
+    <li>storySource-&gt;ketakutan terdalam</li>
+    <li>storySource-&gt;mimpi bepergian ke bintang-bintang</li>
+    <li>storySource-&gt;cinta [Vegetable] segar</li>
+    <li>storySource-&gt;waktu sebagai [PersonJob]</li>
+    <li>storySource-&gt;[Weapon] favorit</li>
+    <li>storySource-&gt;pengalaman bertarung melawan [Mechanoid]</li>
+    <li>storySource-&gt;remaja yang tumbuh di [Community]</li>
+    <li>storySource-&gt;[BodyPart] raksasa</li>
+    <li>storySource-&gt;kenangan tentang teman yang hilang</li>
+    <li>storySource-&gt;gairah terhadap musik</li>
+    <li>storySource-&gt;rasa ingin tahu tentang reruntuhan kuno</li>
+    <li>storySource-&gt;keterikatan pada pusaka keluarga</li>
+    <li>storySource-&gt;ketertarikan pada sosok misterius</li>
+    <li>storySource-&gt;upaya untuk melestarikan bahasa yang sekarat</li>
+    <li>storySource-&gt;mimpi menciptakan sesuatu yang inovatif</li>
+    <li>storySource-&gt;hubungan dengan makhluk mitos</li>
+    <li>storySource-&gt;kecintaan terhadap lanskap tertentu</li>
+    <li>storySource-&gt;aspirasi menjadi [PersonJob] yang terkenal</li>
+    <li>storySource-&gt;berjuang dengan kecemasan sosial</li>
+    <li>storySource-&gt;kerinduan untuk petualangan melampaui cakrawala</li>
+    <li>storySource-&gt;terikat dengan teman robot</li>
+    <li>storySource-&gt;petualangan sebagai bajak laut di masa lalu</li>
+    <li>storySource-&gt;hubungan dekat dengan perkumpulan rahasia</li>
+    <li>storySource-&gt;waktu yang dihabiskan sebagai pengembara</li>
+    <li>storySource-&gt;ketertarikan dengan perjalanan waktu</li>
+    <li>storySource-&gt;koneksi ke artefak legendaris</li>
+    <li>writingQualityAdjective(quality==6)-&gt;ditulis dengan sangat baik</li>
+    <li>writingQualityAdjective(quality==5)-&gt;cerdas dan berwawasan luas</li>
+    <li>writingQualityAdjective(quality==4)-&gt;bijaksana dan fasih</li>
+    <li>writingQualityAdjective(quality==3)-&gt;ditulis dengan baik</li>
+    <li>writingQualityAdjective(quality==2)-&gt;biasa-biasa saja</li>
+    <li>writingQualityAdjective(quality==1)-&gt;ditulis dengan buruk</li>
+    <li>writingQualityAdjective(quality==0)-&gt;hampir tidak koheren</li>
+    <li>writingQualitySentence(quality[greater_than]4)-&gt;Ini adalah [excellentDesc] [excellentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]5,quality[greater_than]1)-&gt;Ini adalah [decentDesc] [decentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]2)-&gt;Ini adalah [awfulDesc] [awfulExtra]</li>
+    <li>excellentDesc-&gt;kisah kegembiraan yang menggetarkan hati</li>
+    <li>excellentDesc-&gt;eksplorasi mendalam tentang jiwa manusia</li>
+    <li>excellentDesc-&gt;sangat berwawasan luas tentang kompleksitas dunia</li>
+    <li>excellentDesc-&gt;ditulis dengan ketat dan kaya dengan emosi</li>
+    <li>excellentDesc-&gt;kreatif dan orisinal</li>
+    <li>excellentDesc-&gt;sangat orisinal dan dibuat dengan sangat baik</li>
+    <li>excellentDesc-&gt;penuh dengan humor yang berhubungan</li>
+    <li>excellentExtra-&gt;. Setiap alur cerita mengalir secara alami ke alur cerita berikutnya</li>
+    <li>excellentExtra-&gt;. Ini adalah pembalik halaman dan sangat sulit untuk dihentikan</li>
+    <li>excellentExtra-&gt;. Ini mengejutkan pembaca setidaknya tiga kali</li>
+    <li>excellentExtra-&gt;. Plot twistnya tidak dapat diprediksi tetapi juga terasa tidak bisa dihindari</li>
+    <li>excellentExtra-&gt;. Karakternya terasa seperti orang sungguhan</li>
+    <li>decentDesc-&gt;cerita yang layak</li>
+    <li>decentDesc-&gt;menarik dan menarik</li>
+    <li>decentDesc-&gt;fokus pada satu ide menarik</li>
+    <li>decentDesc-&gt;agak lucu dari waktu ke waktu</li>
+    <li>decentDesc-&gt;mencengkeram di beberapa bagian</li>
+    <li>decentDesc-&gt;asli dan unik</li>
+    <li>decentDesc-&gt;menarik bagi tipe pembaca tertentu</li>
+    <li>decentExtra-&gt; tetapi memiliki beberapa lubang plot yang mencolok</li>
+    <li>decentExtra-&gt; namun seringkali sulit untuk diikuti</li>
+    <li>decentExtra-&gt; tetapi penuh dengan kesalahan kontinuitas</li>
+    <li>decentExtra-&gt; tetapi tidak memiliki emosi yang mendalam</li>
+    <li>decentExtra-&gt; tapi karakternya basi dan kartun</li>
+    <li>decentExtra-&gt; tetapi penulis terus-menerus menggunakan kata-kata yang tidak tepat agar terdengar cerdas</li>
+    <li>decentExtra-&gt; tapi dunia ini tidak orisinal dan membosankan</li>
+    <li>decentExtra-&gt; tapi tulisannya terlalu berbunga-bunga</li>
+    <li>decentExtra-&gt; tetapi banyak alur cerita yang tidak diperlukan dan gagal memajukan alur cerita</li>
+    <li>awfulDesc-&gt;ditulis dengan sangat buruk</li>
+    <li>awfulDesc-&gt;ditulis dengan sangat buruk</li>
+    <li>awfulDesc-&gt;sulit dibaca</li>
+    <li>awfulDesc-&gt;sulit untuk diikuti</li>
+    <li>awfulDesc-&gt;kurang dalam visi artistik</li>
+    <li>awfulDesc-&gt;diisi dengan lubang plot dan karakter generik</li>
+    <li>awfulDesc-&gt;didominasi oleh karakter yang dimasukkan sendiri oleh penulis</li>
+    <li>awfulDesc-&gt;aneh namun tidak orisinal</li>
+    <li>awfulDesc-&gt;jauh, terlalu lama</li>
+    <li>awfulExtra-&gt; dan tulisannya sangat tidak koheren</li>
+    <li>awfulExtra-&gt; dan sangat sulit untuk diikuti</li>
+    <li>awfulExtra-&gt; dan gagal menyusun plot yang koheren</li>
+    <li>awfulExtra-&gt; dan tidak memiliki tema atau makna apa pun</li>
+    <li>awfulExtra-&gt; dan tidak menyajikan ide menarik sama sekali</li>
+    <li>awfulExtra-&gt; dan setiap karakter membosankan</li>
+    <li>awfulExtra-&gt; dan tidak ada protagonis yang dapat diidentifikasi pada titik mana pun</li>
+    <li>maybe_date-&gt;</li>
+    <li>maybe_date-&gt;Buku ini diterbitkan [date_form].</li>
+    <li>maybe_date-&gt;Teks pertama kali dicetak [date_form].</li>
+    <li>maybe_date-&gt;Tidak jelas kapan tepatnya buku itu ditulis.</li>
+    <li>date_form-&gt;baru-baru ini</li>
+    <li>date_form-&gt;berabad-abad yang lalu</li>
+    <li>date_form-&gt;di [date]</li>
+    <li>date_form-&gt;di [date_season]</li>
+    <li>bookType(p=4)-&gt;novel</li>
+    <li>bookType(p=2)-&gt;novella</li>
+    <li>bookType-&gt;cerita</li>
+    <li>bookType-&gt;cerita</li>
+    <li>bookType-&gt;biografi</li>
+    <li>bookType-&gt;puisi epik</li>
+  </Description_Novel.rulePack.rulesStrings>
+</LanguageData>

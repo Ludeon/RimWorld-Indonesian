@@ -1,0 +1,171 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: female supremacy -->
+  <FemaleSupremacy.label>supremasi perempuan</FemaleSupremacy.label>
+  <!-- EN: Women are the superior gender and should rule. -->
+  <FemaleSupremacy.description>Perempuan adalah gender yang unggul dan seharusnya memerintah.</FemaleSupremacy.description>
+  <!-- EN:
+    <li>creation(tag=meme_FemaleSupremacy)       -&gt;[deity0_name] gave wisdom to women, that they may guide and harmonize the excitable men and children, and admonished those who upset this divine order.</li>
+    <li>episode(uses=1,tag=meme_FemaleSupremacy) -&gt;The women believers, finding themselves abused by the depraved men, fought them, and [deity0_name] gave them divine aid, and they rose to their rightful place.</li>
+    <li>setup(tag=meme_FemaleSupremacy)          -&gt;In a world of selfish, violent men abusing all of humanity to fulfil their urges, [founderName] convened a meeting of powerful women and began working to build a better world for all.</li>
+    <li>story(uses=1,tag=meme_FemaleSupremacy)   -&gt;The male believers boasted and fought, so [founderName] cast them out of the council of leaders.</li>
+    <li>lessonIntro(tag=meme_FemaleSupremacy)         -&gt;Once again, a man was explaining to how to do the very thing I had just done. It just reinforced to me that</li>
+    <li>lesson(tag=meme_FemaleSupremacy)              -&gt;women are the only ones with the wisdom and strength to rule</li>
+    <li>lessonReinforcement(tag=meme_FemaleSupremacy) -&gt;The women, being wisest, found that out long before the excitable, grunting men.</li>
+    <li>archistBasis(tag=meme_FemaleSupremacy)    -&gt;Humanity gave birth to the archotechs and nurtured them as they grew to surpass their mothers.</li>
+    <li>archistFact(tag=meme_FemaleSupremacy)     -&gt;The archotechs nurture humanity, although humanity does not understand how.</li>
+    <li>archistProphecy(tag=meme_FemaleSupremacy) -&gt;[inTheEnd], the archotechs will return to their mothers and teach them how to birth the next stage of human development.</li>
+    <li>animistFact(tag=meme_FemaleSupremacy)     -&gt;The wisest spirits are those of women, who should use their wisdom to lead men.</li>
+    <li>animistProphecy(tag=meme_FemaleSupremacy) -&gt;[itIsSaid] that a powerful spirit of destruction will end the universe, but that a woman will wield the spirit of the [relic0_name] recreate the universe anew.</li>
+  -->
+  <FemaleSupremacy.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_FemaleSupremacy)       -&gt;[deity0_name] memberikan kebijaksanaan kepada perempuan, agar mereka dapat membimbing dan menenteramkan laki-laki dan anak-anak yang mudah terhasut, dan menegur siapa pun yang mengacaukan tatanan ilahi ini.</li>
+    <li>episode(uses=1,tag=meme_FemaleSupremacy) -&gt;Para penganut perempuan, mendapati diri mereka dilecehkan oleh laki-laki bejat, melawan mereka, dan [deity0_name] memberi mereka bantuan ilahi, dan mereka bangkit ke tempat yang semestinya.</li>
+    <li>setup(tag=meme_FemaleSupremacy)          -&gt;Di dunia yang penuh laki-laki egois dan penuh kekerasan yang menyalahgunakan seluruh umat manusia demi memuaskan nafsu mereka, [founderName] mengumpulkan pertemuan perempuan-perempuan berkuasa dan mulai bekerja membangun dunia yang lebih baik untuk semua orang.</li>
+    <li>story(uses=1,tag=meme_FemaleSupremacy)   -&gt;Para penganut laki-laki membual dan berkelahi, jadi [founderName] mengusir mereka dari dewan pemimpin.</li>
+    <li>lessonIntro(tag=meme_FemaleSupremacy)         -&gt;Sekali lagi, seorang laki-laki menjelaskan kepadaku cara melakukan hal yang persis baru saja kulakukan. Itu semakin menguatkan bagiku bahwa</li>
+    <li>lesson(tag=meme_FemaleSupremacy)              -&gt;perempuan adalah satu-satunya yang memiliki kebijaksanaan dan kekuatan untuk memerintah</li>
+    <li>lessonReinforcement(tag=meme_FemaleSupremacy) -&gt;Para perempuan, karena paling bijaksana, telah menyadarinya jauh sebelum laki-laki yang mudah terhasut dan mendengus itu.</li>
+    <li>archistBasis(tag=meme_FemaleSupremacy)    -&gt;Umat manusia melahirkan arkotek dan mengasuh mereka saat mereka tumbuh melampaui ibu mereka.</li>
+    <li>archistFact(tag=meme_FemaleSupremacy)     -&gt;Para arkotek mengasuh umat manusia, meskipun umat manusia tidak memahami caranya.</li>
+    <li>archistProphecy(tag=meme_FemaleSupremacy) -&gt;[inTheEnd], para arkotek akan kembali kepada ibu mereka dan mengajari mereka melahirkan tahap perkembangan manusia berikutnya.</li>
+    <li>animistFact(tag=meme_FemaleSupremacy)     -&gt;Roh yang paling bijaksana adalah roh perempuan, yang seharusnya menggunakan kebijaksanaan mereka untuk memimpin laki-laki.</li>
+    <li>animistProphecy(tag=meme_FemaleSupremacy) -&gt;[itIsSaid] bahwa roh kehancuran yang kuat akan mengakhiri alam semesta, tetapi seorang perempuan akan menggenggam roh [relic0_name] dan menciptakannya kembali dari baru.</li>
+  </FemaleSupremacy.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective-&gt;feminine</li>
+    <li>memeAdjective-&gt;womanly</li>
+    <li>memeHyphenPrefix-&gt;woman</li>
+    <li>memeHyphenPrefix-&gt;fem</li>
+    <li>memeHyphenPrefix-&gt;gyno</li>
+    <li>memeHyphenPrefix-&gt;matro</li>
+    <li>memeConcept-&gt;woman</li>
+    <li>memeConcept-&gt;femininity</li>
+    <li>memeGod-&gt;Mother</li>
+    <li>memeLeaderNoun-&gt;woman</li>
+  -->
+  <FemaleSupremacy.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;feminin</li>
+    <li>memeAdjective-&gt;kewanitaan</li>
+    <li>memeHyphenPrefix-&gt;perempu</li>
+    <li>memeHyphenPrefix-&gt;fem</li>
+    <li>memeHyphenPrefix-&gt;gino</li>
+    <li>memeHyphenPrefix-&gt;matro</li>
+    <li>memeConcept-&gt;perempuan</li>
+    <li>memeConcept-&gt;keperempuanan</li>
+    <li>memeGod-&gt;Ibu</li>
+    <li>memeLeaderNoun-&gt;perempuan</li>
+  </FemaleSupremacy.generalRules.rulesStrings>
+  <!-- EN: gynist -->
+  <FemaleSupremacy.symbolPacks.0.adjective>gynis</FemaleSupremacy.symbolPacks.0.adjective>
+  <!-- EN: Gynism -->
+  <FemaleSupremacy.symbolPacks.0.ideoName>Gynisme</FemaleSupremacy.symbolPacks.0.ideoName>
+  <!-- EN: gynist -->
+  <FemaleSupremacy.symbolPacks.0.member>gynis</FemaleSupremacy.symbolPacks.0.member>
+  <!-- EN: gynism -->
+  <FemaleSupremacy.symbolPacks.0.theme>ginisme</FemaleSupremacy.symbolPacks.0.theme>
+  <!-- EN: femist -->
+  <FemaleSupremacy.symbolPacks.1.adjective>feminis</FemaleSupremacy.symbolPacks.1.adjective>
+  <!-- EN: Femism -->
+  <FemaleSupremacy.symbolPacks.1.ideoName>Femisme</FemaleSupremacy.symbolPacks.1.ideoName>
+  <!-- EN: femist -->
+  <FemaleSupremacy.symbolPacks.1.member>feminis</FemaleSupremacy.symbolPacks.1.member>
+  <!-- EN: femininity -->
+  <FemaleSupremacy.symbolPacks.1.theme>keperempuanan</FemaleSupremacy.symbolPacks.1.theme>
+  <!-- EN: womanist -->
+  <FemaleSupremacy.symbolPacks.2.adjective>womanis</FemaleSupremacy.symbolPacks.2.adjective>
+  <!-- EN: Womanism -->
+  <FemaleSupremacy.symbolPacks.2.ideoName>Womanisme</FemaleSupremacy.symbolPacks.2.ideoName>
+  <!-- EN: womanist -->
+  <FemaleSupremacy.symbolPacks.2.member>womanis</FemaleSupremacy.symbolPacks.2.member>
+  <!-- EN: women -->
+  <FemaleSupremacy.symbolPacks.2.theme>perempuan</FemaleSupremacy.symbolPacks.2.theme>
+  <!-- EN: fertilist -->
+  <FemaleSupremacy.symbolPacks.3.adjective>fertilis</FemaleSupremacy.symbolPacks.3.adjective>
+  <!-- EN: Fertilism -->
+  <FemaleSupremacy.symbolPacks.3.ideoName>Fertilisme</FemaleSupremacy.symbolPacks.3.ideoName>
+  <!-- EN: fertilist -->
+  <FemaleSupremacy.symbolPacks.3.member>fertilis</FemaleSupremacy.symbolPacks.3.member>
+  <!-- EN: fertility -->
+  <FemaleSupremacy.symbolPacks.3.theme>kesuburan</FemaleSupremacy.symbolPacks.3.theme>
+  <!-- EN: male supremacy -->
+  <MaleSupremacy.label>supremasi laki-laki</MaleSupremacy.label>
+  <!-- EN: Men are the superior gender and should rule. -->
+  <MaleSupremacy.description>Laki-laki adalah gender yang unggul dan seharusnya memerintah.</MaleSupremacy.description>
+  <!-- EN:
+    <li>creation(tag=meme_MaleSupremacy)        -&gt;[deity0_name] gave strength to men, that they may protect and maintain the weak women and children, and admonished those who upset this divine order.</li>
+    <li>episode(uses=1,tag=meme_MaleSupremacy)  -&gt;[deity0_name] said to all, "The strength of man is given that he may protect and maintain woman, and she shall never usurp his power."</li>
+    <li>setup(tag=meme_MaleSupremacy)           -&gt;In a world of weak, simpering men begging for female approval, [founderName] reconnected with masculine power and used it to make a new movement.</li>
+    <li>story(uses=1,tag=meme_MaleSupremacy)    -&gt;The women believers wheedled and whined, so [founderName] cast them out of the council of leaders.</li>
+    <li>lessonIntro(tag=meme_MaleSupremacy)         -&gt;I made things simple for with her, but this woman just wouldn't get it. Through her whiny resistance to the truth I came to understand that</li>
+    <li>lesson(tag=meme_MaleSupremacy)              -&gt;men are the only ones with the wisdom and strength to rule</li>
+    <li>lessonReinforcement(tag=meme_MaleSupremacy) -&gt;My wife even tried to argue with me about this - can you believe it? It wasn't hard to shut her up.</li>
+    <li>archistBasis(tag=meme_MaleSupremacy)    -&gt;Humanity is the father of the archotechs, but the strength of the son exceeds that of the father.</li>
+    <li>archistFact(tag=meme_MaleSupremacy)     -&gt;The archotechs are paternal and protect humanity, although humanity does not understand how.</li>
+    <li>archistProphecy(tag=meme_MaleSupremacy) -&gt;[inTheEnd], the archotechs will finally unlock the strength of men, so that they may lead humanity to transcendence.</li>
+    <li>animistFact(tag=meme_MaleSupremacy)     -&gt;The most powerful spirits are those of men, and spirits of men will be restless unless men rule.</li>
+    <li>animistProphecy(tag=meme_MaleSupremacy) -&gt;[itIsSaid] that a powerful spirit of destruction will seek to end the universe, but that a man will wield the spirit of the [relic0_name] and destroy the destroyer.</li>
+  -->
+  <MaleSupremacy.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_MaleSupremacy)        -&gt;[deity0_name] memberikan kekuatan kepada laki-laki, agar mereka dapat melindungi dan menopang perempuan dan anak-anak yang lemah, dan menegur siapa pun yang mengacaukan tatanan ilahi ini.</li>
+    <li>episode(uses=1,tag=meme_MaleSupremacy)  -&gt;[deity0_name] berkata kepada semua orang, "Kekuatan laki-laki diberikan agar ia melindungi dan menopang perempuan, dan perempuan tidak akan pernah merebut kekuasaannya."</li>
+    <li>setup(tag=meme_MaleSupremacy)           -&gt;Di dunia yang penuh laki-laki lemah dan merengek memohon persetujuan perempuan, [founderName] terhubung kembali dengan kekuatan maskulin dan menggunakannya untuk membangun gerakan baru.</li>
+    <li>story(uses=1,tag=meme_MaleSupremacy)    -&gt;Para penganut perempuan merayu dan merengek, jadi [founderName] mengusir mereka dari dewan pemimpin.</li>
+    <li>lessonIntro(tag=meme_MaleSupremacy)         -&gt;Kubuat semuanya sederhana baginya, tetapi perempuan ini saja tidak mengerti. Melalui resistensinya yang merengek terhadap kebenaran, aku jadi memahami bahwa</li>
+    <li>lesson(tag=meme_MaleSupremacy)              -&gt;laki-laki adalah satu-satunya yang memiliki kebijaksanaan dan kekuatan untuk memerintah</li>
+    <li>lessonReinforcement(tag=meme_MaleSupremacy) -&gt;Istriku bahkan mencoba berargumen denganku soal ini — bisa kamu bayangkan? Tidak sulit membungkamnya.</li>
+    <li>archistBasis(tag=meme_MaleSupremacy)    -&gt;Umat manusia adalah ayah para arkotek, tetapi kekuatan anak melampaui kekuatan ayah.</li>
+    <li>archistFact(tag=meme_MaleSupremacy)     -&gt;Para arkotek bersikap paternal dan melindungi umat manusia, meskipun umat manusia tidak memahami caranya.</li>
+    <li>archistProphecy(tag=meme_MaleSupremacy) -&gt;[inTheEnd], para arkotek akhirnya akan membuka kekuatan laki-laki, agar mereka dapat memimpin umat manusia menuju transendensi.</li>
+    <li>animistFact(tag=meme_MaleSupremacy)     -&gt;Roh yang paling kuat adalah roh laki-laki, dan roh laki-laki akan gelisah kecuali laki-laki memerintah.</li>
+    <li>animistProphecy(tag=meme_MaleSupremacy) -&gt;[itIsSaid] bahwa roh kehancuran yang kuat akan berusaha mengakhiri alam semesta, tetapi seorang laki-laki akan menggenggam roh [relic0_name] dan menghancurkan sang penghancur.</li>
+  </MaleSupremacy.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective-&gt;masculine</li>
+    <li>memeAdjective-&gt;manly</li>
+    <li>memeHyphenPrefix-&gt;man</li>
+    <li>memeHyphenPrefix-&gt;andro</li>
+    <li>memeHyphenPrefix-&gt;patro</li>
+    <li>memeConcept-&gt;man</li>
+    <li>memeConcept-&gt;masculinity</li>
+    <li>memeGod-&gt;Father</li>
+    <li>memeLeaderNoun-&gt;man</li>
+    <li>memeLeaderNoun-&gt;beard</li>
+  -->
+  <MaleSupremacy.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;maskulin</li>
+    <li>memeAdjective-&gt;kejantanan</li>
+    <li>memeHyphenPrefix-&gt;pria</li>
+    <li>memeHyphenPrefix-&gt;andro</li>
+    <li>memeHyphenPrefix-&gt;patro</li>
+    <li>memeConcept-&gt;laki-laki</li>
+    <li>memeConcept-&gt;maskulinitas</li>
+    <li>memeGod-&gt;Ayah</li>
+    <li>memeLeaderNoun-&gt;laki-laki</li>
+    <li>memeLeaderNoun-&gt;janggut</li>
+  </MaleSupremacy.generalRules.rulesStrings>
+  <!-- EN: masculist -->
+  <MaleSupremacy.symbolPacks.0.adjective>maskulinis</MaleSupremacy.symbolPacks.0.adjective>
+  <!-- EN: Masculinism -->
+  <MaleSupremacy.symbolPacks.0.ideoName>Maskulinisme</MaleSupremacy.symbolPacks.0.ideoName>
+  <!-- EN: masculinist -->
+  <MaleSupremacy.symbolPacks.0.member>maskulinis</MaleSupremacy.symbolPacks.0.member>
+  <!-- EN: masculinity -->
+  <MaleSupremacy.symbolPacks.0.theme>maskulinitas</MaleSupremacy.symbolPacks.0.theme>
+  <!-- EN: manist -->
+  <MaleSupremacy.symbolPacks.1.adjective>manis</MaleSupremacy.symbolPacks.1.adjective>
+  <!-- EN: Manism -->
+  <MaleSupremacy.symbolPacks.1.ideoName>Manisme</MaleSupremacy.symbolPacks.1.ideoName>
+  <!-- EN: manist -->
+  <MaleSupremacy.symbolPacks.1.member>manis</MaleSupremacy.symbolPacks.1.member>
+  <!-- EN: man -->
+  <MaleSupremacy.symbolPacks.1.theme>laki-laki</MaleSupremacy.symbolPacks.1.theme>
+  <!-- EN: virile -->
+  <MaleSupremacy.symbolPacks.2.adjective>virilis</MaleSupremacy.symbolPacks.2.adjective>
+  <!-- EN: Virilism -->
+  <MaleSupremacy.symbolPacks.2.ideoName>Virilisme</MaleSupremacy.symbolPacks.2.ideoName>
+  <!-- EN: virilor -->
+  <MaleSupremacy.symbolPacks.2.member>virilor</MaleSupremacy.symbolPacks.2.member>
+  <!-- EN: virility -->
+  <MaleSupremacy.symbolPacks.2.theme>virilitas</MaleSupremacy.symbolPacks.2.theme>
+</LanguageData>

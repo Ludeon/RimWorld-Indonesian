@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: enslave attempt -->
+  <EnslaveAttempt.label>upaya memperbudak</EnslaveAttempt.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] told [RECIPIENT_nameDef] that [RECIPIENT_pronoun] must work for the colony.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] informed [RECIPIENT_nameDef] that [RECIPIENT_pronoun] must obey orders and work.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] ordered [RECIPIENT_nameDef] to prepare for a life of forced labour.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] explained to [RECIPIENT_nameDef] that [RECIPIENT_pronoun] must work or face punishment.</li>
+  -->
+  <EnslaveAttempt.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] mengatakan kepada [RECIPIENT_nameDef] bahwa [RECIPIENT_pronoun] harus bekerja untuk koloni.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] memberi tahu [RECIPIENT_nameDef] bahwa [RECIPIENT_pronoun] harus mematuhi perintah dan bekerja.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] memerintahkan [RECIPIENT_nameDef] bersiap menjalani hidup kerja paksa.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] menjelaskan kepada [RECIPIENT_nameDef] bahwa [RECIPIENT_pronoun] harus bekerja atau menghadapi hukuman.</li>
+  </EnslaveAttempt.logRulesInitiator.rulesStrings>
+  <!-- EN: try to reduce will -->
+  <ReduceWill.label>mencoba mengurangi kemauan</ReduceWill.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] told [RECIPIENT_nameDef] [RECIPIENT_pronoun] [negative].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] explained that [RECIPIENT_nameDef] [negative].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] threatened [RECIPIENT_nameDef] with [threat] if [RECIPIENT_pronoun] [refused].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] informed [RECIPIENT_nameDef] that [RECIPIENT_pronoun] [disillusionment].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] demanded [RECIPIENT_nameDef] [givein] to the colony.</li>
+    <li>negative-&gt;had no future</li>
+    <li>negative-&gt;had no way to escape</li>
+    <li>negative-&gt;had no future outside of the colony</li>
+    <li>negative-&gt;didn't have the means to escape</li>
+    <li>negative-&gt;should submit immediately</li>
+    <li>negative-&gt;should forget [RECIPIENT_possessive] aspirations</li>
+    <li>negative-&gt;should submit to the colony</li>
+    <li>threat-&gt;torture</li>
+    <li>threat-&gt;punishment</li>
+    <li>threat-&gt;mutilation</li>
+    <li>threat-&gt;starvation</li>
+    <li>threat-&gt;lifetime incarceration</li>
+    <li>threat-&gt;death</li>
+    <li>threat-&gt;isolation</li>
+    <li>threat-&gt;dismemberment</li>
+    <li>threat-&gt;blunt trauma</li>
+    <li>threat-&gt;lacerations</li>
+    <li>threat-&gt;cannibalism</li>
+    <li>threat-&gt;organ harvesting</li>
+    <li>threat-&gt;long confinement</li>
+    <li>refused-&gt;tried to escape</li>
+    <li>refused-&gt;insulted the colony</li>
+    <li>refused-&gt;did not work</li>
+    <li>refused-&gt;refused a command</li>
+    <li>refused-&gt;resisted submitting</li>
+    <li>refused-&gt;refused to obey</li>
+    <li>refused-&gt;behaved impertinently</li>
+    <li>disillusionment-&gt;should accept [RECIPIENT_possessive] situation</li>
+    <li>disillusionment-&gt;had no hope for another future</li>
+    <li>disillusionment-&gt;would be best off submitting</li>
+    <li>disillusionment-&gt;would not survive on [RECIPIENT_possessive] own</li>
+    <li>disillusionment-&gt;had no option but to submit</li>
+    <li>givein-&gt;give in</li>
+    <li>givein-&gt;submit [RECIPIENT_objective]self</li>
+    <li>givein-&gt;surrender [RECIPIENT_objective]self</li>
+    <li>givein-&gt;yield [RECIPIENT_objective]self</li>
+  -->
+  <ReduceWill.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] mengatakan kepada [RECIPIENT_nameDef] bahwa [RECIPIENT_pronoun] [negative].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] menjelaskan bahwa [RECIPIENT_nameDef] [negative].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] mengancam [RECIPIENT_nameDef] dengan [threat] bila [RECIPIENT_pronoun] [refused].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] memberi tahu [RECIPIENT_nameDef] bahwa [RECIPIENT_pronoun] [disillusionment].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] menuntut [RECIPIENT_nameDef] [givein] kepada koloni.</li>
+    <li>negative-&gt;tidak memiliki masa depan</li>
+    <li>negative-&gt;tidak memiliki cara kabur</li>
+    <li>negative-&gt;tidak memiliki masa depan di luar koloni</li>
+    <li>negative-&gt;tidak memiliki sarana untuk kabur</li>
+    <li>negative-&gt;harus tunduk segera</li>
+    <li>negative-&gt;harus melupakan aspirasi [RECIPIENT_possessive]</li>
+    <li>negative-&gt;harus tunduk kepada koloni</li>
+    <li>threat-&gt;penyiksaan</li>
+    <li>threat-&gt;hukuman</li>
+    <li>threat-&gt;mutilasi</li>
+    <li>threat-&gt;kelaparan</li>
+    <li>threat-&gt;penahanan seumur hidup</li>
+    <li>threat-&gt;kematian</li>
+    <li>threat-&gt;isolasi</li>
+    <li>threat-&gt;pemotongan anggota tubuh</li>
+    <li>threat-&gt;trauma tumpul</li>
+    <li>threat-&gt;sayatan</li>
+    <li>threat-&gt;kanibalisme</li>
+    <li>threat-&gt;pemanenan organ</li>
+    <li>threat-&gt;kurungan lama</li>
+    <li>refused-&gt;mencoba kabur</li>
+    <li>refused-&gt;menghina koloni</li>
+    <li>refused-&gt;tidak bekerja</li>
+    <li>refused-&gt;menolak perintah</li>
+    <li>refused-&gt;menolak tunduk</li>
+    <li>refused-&gt;menolak mematuhi</li>
+    <li>refused-&gt;berperilaku kurang ajar</li>
+    <li>disillusionment-&gt;harus menerima situasi [RECIPIENT_possessive]</li>
+    <li>disillusionment-&gt;tidak memiliki harapan masa depan lain</li>
+    <li>disillusionment-&gt;akan lebih baik bila tunduk</li>
+    <li>disillusionment-&gt;tidak akan bertahan hidup dengan [RECIPIENT_possessive] sendiri</li>
+    <li>disillusionment-&gt;tidak punya pilihan selain tunduk</li>
+    <li>givein-&gt;menyerah</li>
+    <li>givein-&gt;menyerahkan [RECIPIENT_objective] sendiri</li>
+    <li>givein-&gt;menyerah menyerahkan [RECIPIENT_objective] sendiri</li>
+    <li>givein-&gt;tunduk menyerahkan [RECIPIENT_objective] sendiri</li>
+  </ReduceWill.logRulesInitiator.rulesStrings>
+</LanguageData>

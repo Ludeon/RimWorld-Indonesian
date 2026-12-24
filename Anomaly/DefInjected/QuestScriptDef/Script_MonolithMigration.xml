@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>questDescription-&gt;Your colonists all feel a psychic message echoing. It's a signal from an inhuman, twisted mind that was left behind somewhere far away. You can focus on the signal and echo it back, but you can't tell what will happen if you do.</li>
+  -->
+  <MonolithMigration.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Semua pemukimmu merasakan pesan psikis menggema. Itu sinyal dari pikiran tak manusiawi yang bengkok yang tertinggal di suatu tempat jauh. Kamu dapat fokus pada sinyal dan menggema balik, tetapi kamu tidak bisa tahu apa yang akan terjadi jika kamu melakukannya.</li>
+  </MonolithMigration.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName-&gt;Strange signal</li>
+  -->
+  <MonolithMigration.questNameRules.rulesStrings>
+    <li>questName-&gt;Sinyal aneh</li>
+  </MonolithMigration.questNameRules.rulesStrings>
+</LanguageData>

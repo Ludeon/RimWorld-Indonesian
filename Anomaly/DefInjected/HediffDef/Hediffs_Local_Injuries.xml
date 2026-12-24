@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: digestion -->
+  <Digested.label>pencernaan</Digested.label>
+  <!-- EN: This part has been digested. -->
+  <Digested.description>Bagian ini telah dicerna.</Digested.description>
+  <!-- EN: Digested -->
+  <Digested.injuryProps.destroyedLabel>Dicerna</Digested.injuryProps.destroyedLabel>
+  <!-- EN: a digested part -->
+  <Digested.labelNoun>bagian yang dicerna</Digested.labelNoun>
+  <!-- EN: digested {1} -->
+  <Digested.labelNounPretty>{1} yang dicerna</Digested.labelNounPretty>
+  <!-- EN: energy bolt -->
+  <EnergyBolt.label>baut energi</EnergyBolt.label>
+  <!-- EN: A wound from an energy bolt. -->
+  <EnergyBolt.description>Luka dari baut energi.</EnergyBolt.description>
+  <!-- EN: set -->
+  <EnergyBolt.comps.HediffComp_TendDuration.labelSolidTendedWell>terpasang</EnergyBolt.comps.HediffComp_TendDuration.labelSolidTendedWell>
+  <!-- EN: bandaged -->
+  <EnergyBolt.comps.HediffComp_TendDuration.labelTendedWell>diperban</EnergyBolt.comps.HediffComp_TendDuration.labelTendedWell>
+  <!-- EN: sutured -->
+  <EnergyBolt.comps.HediffComp_TendDuration.labelTendedWellInner>dijahit</EnergyBolt.comps.HediffComp_TendDuration.labelTendedWellInner>
+  <!-- EN: permanent energy bolt wound -->
+  <EnergyBolt.comps.HediffComp_GetsPermanent.instantlyPermanentLabel>luka baut energi permanen</EnergyBolt.comps.HediffComp_GetsPermanent.instantlyPermanentLabel>
+  <!-- EN: old energy bolt wound -->
+  <EnergyBolt.comps.HediffComp_GetsPermanent.permanentLabel>luka baut energi lama</EnergyBolt.comps.HediffComp_GetsPermanent.permanentLabel>
+  <!-- EN: Blasted off -->
+  <EnergyBolt.injuryProps.destroyedLabel>Meledak lepas</EnergyBolt.injuryProps.destroyedLabel>
+  <!-- EN: Blasted out -->
+  <EnergyBolt.injuryProps.destroyedOutLabel>Meledak keluar</EnergyBolt.injuryProps.destroyedOutLabel>
+  <!-- EN: an energy bolt wound -->
+  <EnergyBolt.labelNoun>luka baut energi</EnergyBolt.labelNoun>
+  <!-- EN: {0} in the {1} -->
+  <EnergyBolt.labelNounPretty>{0} di {1}</EnergyBolt.labelNounPretty>
+  <!-- EN: psychic burn -->
+  <PsychicInjury.label>luka bakar psikis</PsychicInjury.label>
+  <!-- EN: A psychic burn. -->
+  <PsychicInjury.description>Luka bakar psikis.</PsychicInjury.description>
+  <!-- EN: treated -->
+  <PsychicInjury.comps.HediffComp_TendDuration.labelSolidTendedWell>diobati</PsychicInjury.comps.HediffComp_TendDuration.labelSolidTendedWell>
+  <!-- EN: treated -->
+  <PsychicInjury.comps.HediffComp_TendDuration.labelTendedWell>diobati</PsychicInjury.comps.HediffComp_TendDuration.labelTendedWell>
+  <!-- EN: treated -->
+  <PsychicInjury.comps.HediffComp_TendDuration.labelTendedWellInner>diobati</PsychicInjury.comps.HediffComp_TendDuration.labelTendedWellInner>
+  <!-- EN: psychic scarring -->
+  <PsychicInjury.comps.HediffComp_GetsPermanent.permanentLabel>jaringan parut psikis</PsychicInjury.comps.HediffComp_GetsPermanent.permanentLabel>
+  <!-- EN: Psychically incinerated -->
+  <PsychicInjury.injuryProps.destroyedLabel>Terbakar habis secara psikis</PsychicInjury.injuryProps.destroyedLabel>
+  <!-- EN: a psychic burn -->
+  <PsychicInjury.labelNoun>luka bakar psikis</PsychicInjury.labelNoun>
+  <!-- EN: {0} in the {1} -->
+  <PsychicInjury.labelNounPretty>{0} di {1}</PsychicInjury.labelNounPretty>
+  <!-- EN: psychic burn -->
+  <PsychicInjurySkin.label>luka bakar psikis</PsychicInjurySkin.label>
+  <!-- EN: A psychic burn. -->
+  <PsychicInjurySkin.description>Luka bakar psikis.</PsychicInjurySkin.description>
+  <!-- EN: treated -->
+  <PsychicInjurySkin.comps.HediffComp_TendDuration.labelSolidTendedWell>diobati</PsychicInjurySkin.comps.HediffComp_TendDuration.labelSolidTendedWell>
+  <!-- EN: bandaged -->
+  <PsychicInjurySkin.comps.HediffComp_TendDuration.labelTendedWell>diperban</PsychicInjurySkin.comps.HediffComp_TendDuration.labelTendedWell>
+  <!-- EN: dressed -->
+  <PsychicInjurySkin.comps.HediffComp_TendDuration.labelTendedWellInner>dirawat</PsychicInjurySkin.comps.HediffComp_TendDuration.labelTendedWellInner>
+  <!-- EN: psychic scarring -->
+  <PsychicInjurySkin.comps.HediffComp_GetsPermanent.permanentLabel>jaringan parut psikis</PsychicInjurySkin.comps.HediffComp_GetsPermanent.permanentLabel>
+  <!-- EN: Psychically incinerated -->
+  <PsychicInjurySkin.injuryProps.destroyedLabel>Terbakar habis secara psikis</PsychicInjurySkin.injuryProps.destroyedLabel>
+  <!-- EN: a psychic burn -->
+  <PsychicInjurySkin.labelNoun>luka bakar psikis</PsychicInjurySkin.labelNoun>
+  <!-- EN: {0} in the {1} -->
+  <PsychicInjurySkin.labelNounPretty>{0} di {1}</PsychicInjurySkin.labelNounPretty>
+  <!-- EN: psychic burn -->
+  <PsychicInjurySolid.label>luka bakar psikis</PsychicInjurySolid.label>
+  <!-- EN: A psychic burn. -->
+  <PsychicInjurySolid.description>Luka bakar psikis.</PsychicInjurySolid.description>
+  <!-- EN: treated -->
+  <PsychicInjurySolid.comps.HediffComp_TendDuration.labelSolidTendedWell>diobati</PsychicInjurySolid.comps.HediffComp_TendDuration.labelSolidTendedWell>
+  <!-- EN: treated -->
+  <PsychicInjurySolid.comps.HediffComp_TendDuration.labelTendedWell>diobati</PsychicInjurySolid.comps.HediffComp_TendDuration.labelTendedWell>
+  <!-- EN: treated -->
+  <PsychicInjurySolid.comps.HediffComp_TendDuration.labelTendedWellInner>diobati</PsychicInjurySolid.comps.HediffComp_TendDuration.labelTendedWellInner>
+  <!-- EN: permanent psychic scarring -->
+  <PsychicInjurySolid.comps.HediffComp_GetsPermanent.permanentLabel>jaringan parut psikis permanen</PsychicInjurySolid.comps.HediffComp_GetsPermanent.permanentLabel>
+  <!-- EN: Psychically incinerated -->
+  <PsychicInjurySolid.injuryProps.destroyedLabel>Terbakar habis secara psikis</PsychicInjurySolid.injuryProps.destroyedLabel>
+  <!-- EN: a psychic burn -->
+  <PsychicInjurySolid.labelNoun>luka bakar psikis</PsychicInjurySolid.labelNoun>
+  <!-- EN: {0} in the {1} -->
+  <PsychicInjurySolid.labelNounPretty>{0} di {1}</PsychicInjurySolid.labelNounPretty>
+</LanguageData>

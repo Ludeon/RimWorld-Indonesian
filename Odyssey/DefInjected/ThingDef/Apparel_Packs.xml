@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: cerebrex node -->
+  <Apparel_CerebrexNode.label>nodus serebri</Apparel_CerebrexNode.label>
+  <!-- EN: An interlink node scavenged from the cerebrex core of a mechhive. It can be used to summon mechanoids or mechanoid transport pods from the planet-wide mechanoid satellite network. -->
+  <Apparel_CerebrexNode.description>Sebuah simpul interlink yang diambil dari inti cerebrex sebuah mechhive. Ini dapat digunakan untuk memanggil mekanoid atau pod transportasi mekanoid dari jaringan satelit mekanoid di seluruh planet.</Apparel_CerebrexNode.description>
+  <!-- EN: hunter pack -->
+  <Apparel_PackHunter.label>paket pemburu</Apparel_PackHunter.label>
+  <!-- EN: A wearable pack that deploys a hunter drone. The drone will close with the target and detonate when it is within range. -->
+  <Apparel_PackHunter.description>Paket yang dapat dikenakan yang menyebarkan drone pemburu. Drone akan mendekati target dan meledak ketika berada dalam jangkauan.</Apparel_PackHunter.description>
+  <Apparel_PackHunter.comps.CompApparelVerbOwner_Charged.chargeNoun>mengenakan biaya</Apparel_PackHunter.comps.CompApparelVerbOwner_Charged.chargeNoun>
+  <Apparel_PackHunter.verbs.deploy_hunter_drone.label>menyebarkan drone pemburu</Apparel_PackHunter.verbs.deploy_hunter_drone.label>
+  <!-- EN: hunter pack capsule -->
+  <Grenade_HunterPack.label>kapsul paket pemburu</Grenade_HunterPack.label>
+</LanguageData>

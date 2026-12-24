@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: bioferrite harvester -->
+  <BioferriteHarvester.label>pemanen bioferrit</BioferriteHarvester.label>
+  <!-- EN: When placed near a holding platform, this device draws biomass from the held entity and converts it to bioferrite. The harvester creates more bioferrite than manual extraction.\n\nLarger entities generally produce more bioferrite. However, for most creatures, the process causes extreme discomfort, making the entity harder to contain.\n\nEach holding platform can only support one harvester; however, each harvester can connect to multiple platforms. -->
+  <BioferriteHarvester.description>Ketika ditempatkan di dekat platform penahan, perangkat ini menarik biomassa dari entitas yang ditahan dan mengubahnya menjadi bioferrit. Pemanen menciptakan lebih banyak bioferrit daripada ekstraksi manual.\n\nEntitas yang lebih besar umumnya menghasilkan lebih banyak bioferrit. Namun, untuk sebagian besar makhluk, proses ini menyebabkan ketidaknyamanan ekstrem, membuat entitas lebih sulit ditahan.\n\nSetiap platform penahan hanya dapat mendukung satu pemanen; namun, setiap pemanen dapat terhubung ke banyak platform.</BioferriteHarvester.description>
+  <!-- EN: bioferrite shaper -->
+  <BioferriteShaper.label>pembentuk bioferrit</BioferriteShaper.label>
+  <!-- EN: A work bench used to craft bioferrite products. This bench uses heat and electromagnetic stimulation to temporarily coax bioferrite into a pliable state, allowing a worker to shape it into complex shapes and combine it with other materials. -->
+  <BioferriteShaper.description>Meja kerja digunakan untuk membuat produk bioferrit. Meja ini menggunakan panas dan stimulasi elektromagnetik untuk sementara melunakkan bioferrit hingga lentur, memungkinkan pekerja membentuknya menjadi bentuk rumit dan menggabungkannya dengan material lain.</BioferriteShaper.description>
+  <!-- EN: serum lab -->
+  <SerumCentrifuge.label>lab serum</SerumCentrifuge.label>
+  <!-- EN: A workbench that uses scavenged archotechnology to create single-use injectable serums. Serums produce diverse and exotic effects through the use of exotic archotech mechanites. -->
+  <SerumCentrifuge.description>Meja kerja yang menggunakan arkoteknologi hasil pencarian untuk membuat serum injektabel sekali pakai. Serum menghasilkan efek beragam dan eksotik melalui penggunaan mekanit arkotek eksotik.</SerumCentrifuge.description>
+</LanguageData>

@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: alchemist -->
+  <Alchemist.label>alkemis</Alchemist.label>
+  <!-- EN: {PAWN_nameDef} claims an extensive knowledge of alchemical practice. {PAWN_pronoun} can, using unknown archotechnological influence, transmute steel into various valuable resources. -->
+  <Alchemist.letterExtra>{PAWN_nameDef} mengaku memiliki pengetahuan luas tentang praktik alkimia. {PAWN_pronoun} dapat, menggunakan pengaruh arkoteknologis tak dikenal, mentransmutasikan baja menjadi berbagai sumber daya berharga.</Alchemist.letterExtra>
+  <!-- EN: body mastery -->
+  <BodyMastery.label>penguasaan tubuh</BodyMastery.label>
+  <!-- EN: {PAWN_nameDef}'s eyes are pure white. Using local folk knowledge, {PAWN_pronoun} has mastered {PAWN_possessive} metabolic and circadian rhythms. At least, that's what {PAWN_pronoun} claims. {PAWN_nameDef} never sleeps and doesn't need to eat, though in {PAWN_possessive} eyes you see a primal hunger. -->
+  <BodyMastery.letterExtra>Mata {PAWN_nameDef} putih murni. Menggunakan pengetahuan rakyat lokal, {PAWN_pronoun} telah menguasai ritme metabolik dan sirkadian {PAWN_possessive}. Setidaknya, itu klaim {PAWN_pronoun}. {PAWN_nameDef} tidak pernah tidur dan tidak perlu makan, meskipun dalam mata {PAWN_possessive} kamu melihat kelaparan purba.</BodyMastery.letterExtra>
+  <!-- EN: death refusal -->
+  <DeathRefusal.label>penolakan kematian</DeathRefusal.label>
+  <!-- EN: As the former subject of a cultist ritual, {PAWN_nameDef} has the ability to defy death. Black archotechnology courses throughout {PAWN_possessive} body, allowing {PAWN_objective} to self-resurrect. When {PAWN_pronoun} does, {PAWN_possessive} flesh rapidly reforms, replacing missing organs and healing wounds. The process is, however, imperfect. -->
+  <DeathRefusal.letterExtra>Sebagai subjek ritual kultus sebelumnya, {PAWN_nameDef} memiliki kemampuan menentang kematian. Arkoteknologi hitam mengalir di seluruh tubuh {PAWN_possessive}, memungkinkan {PAWN_objective} membangkitkan diri sendiri. Ketika {PAWN_pronoun} melakukannya, daging {PAWN_possessive} dengan cepat terbentuk kembali, mengganti organ hilang dan menyembuhkan luka. Prosesnya, bagaimanapun, tidak sempurna.</DeathRefusal.letterExtra>
+  <!-- EN: fleshcrafter -->
+  <Fleshcrafter.label>perajin daging</Fleshcrafter.label>
+  <!-- EN: {PAWN_nameDef} claims to be gifted with the dark art of animating dead flesh. {PAWN_pronoun} can turn corpses into hideous fleshbeasts. -->
+  <Fleshcrafter.letterExtra>{PAWN_nameDef} mengaku berbakat seni gelap menghidupkan daging mati. {PAWN_pronoun} dapat mengubah mayat menjadi fleshbeast mengerikan.</Fleshcrafter.letterExtra>
+  <!-- EN: joybringer -->
+  <Joybringer.label>pembawa sukacita</Joybringer.label>
+  <!-- EN: {PAWN_nameDef} is a bringer of joy and serenity whose abilities go beyond mere charisma. {PAWN_pronoun} lifts spirits and inspires others by telling jokes and spreading blissful thoughts. -->
+  <Joybringer.letterExtra>{PAWN_nameDef} adalah pembawa sukacita dan ketenangan yang kemampuannya melampaui karisma semata. {PAWN_pronoun} mengangkat semangat dan menginspirasi orang lain dengan menceritakan lelucon dan menyebarkan pikiran bahagia.</Joybringer.letterExtra>
+  <!-- EN: occultist -->
+  <Occultist.label>okultis</Occultist.label>
+  <!-- EN: {PAWN_pronoun} is deeply knowledgeable of all things related to the void. {PAWN_pronoun} can study unnatural phenomena faster than others and will also teach others when {PAWN_pronoun} gets the chance. -->
+  <Occultist.letterExtra>{PAWN_pronoun} sangat berpengetahuan tentang semua hal terkait kehampaan. {PAWN_pronoun} dapat mempelajari fenomena gaib lebih cepat daripada orang lain dan juga akan mengajari orang lain ketika {PAWN_pronoun} mendapat kesempatan.</Occultist.letterExtra>
+  <!-- EN: perfect human -->
+  <PerfectHuman.label>manusia sempurna</PerfectHuman.label>
+  <!-- EN: {PAWN_nameDef} is skilled in everything to an unnatural degree. Regardless of the subject, {PAWN_pronoun} has mastered it. In addition, {PAWN_possessive} work ethic is remarkable. {PAWN_pronoun} appears to be the perfect worker. -->
+  <PerfectHuman.letterExtra>{PAWN_nameDef} terampil dalam segala hal hingga tingkat yang tidak wajar. Terlepas dari subjeknya, {PAWN_pronoun} telah menguasainya. Selain itu, etos kerja {PAWN_possessive} luar biasa. {PAWN_pronoun} tampak seperti pekerja sempurna.</PerfectHuman.letterExtra>
+  <!-- EN: psychic butcher -->
+  <PsychicButcher.label>jagal psikis</PsychicButcher.label>
+  <!-- EN: Animals are skittish around {PAWN_nameDef}. {PAWN_pronoun} has the unnatural power to deform the flesh of living creatures, causing them to erupt into piles of twisted meat. {PAWN_nameDef} claims to use {PAWN_possessive} gift only to butcher animals - but it's clear {PAWN_pronoun} could just as easily butcher a person. -->
+  <PsychicButcher.letterExtra>Hewan gelisah di sekitar {PAWN_nameDef}. {PAWN_pronoun} memiliki kekuatan gaib untuk mendeformasi daging makhluk hidup, menyebabkan mereka meletus menjadi tumpukan daging bengkok. {PAWN_nameDef} mengaku hanya menggunakan bakat {PAWN_possessive} untuk menyembelih hewan - tetapi jelas {PAWN_pronoun} bisa dengan mudah menyembelih seseorang.</PsychicButcher.letterExtra>
+  <!-- EN: shambler overlord -->
+  <ShamblerOverlord.label>penguasa shambler</ShamblerOverlord.label>
+  <!-- EN: {PAWN_nameDef}'s body is riddled with corrupt archites. {PAWN_pronoun} can release them at will, creating a cloud of deadlife dust which can reanimate nearby corpses. -->
+  <ShamblerOverlord.letterExtra>Tubuh {PAWN_nameDef} dipenuhi arkite korup. {PAWN_pronoun} dapat melepaskannya sesuka hati, menciptakan awan debu deadlife yang dapat menghidupkan kembali mayat di dekatnya.</ShamblerOverlord.letterExtra>
+  <!-- EN: unnatural healing -->
+  <UnnaturalHealing.label>penyembuhan gaib</UnnaturalHealing.label>
+  <!-- EN: {PAWN_pronoun} offers to use {PAWN_possessive} healing power to help you. -->
+  <UnnaturalHealing.letterExtra>{PAWN_pronoun} menawarkan menggunakan kekuatan penyembuhan {PAWN_possessive} untuk membantumu.</UnnaturalHealing.letterExtra>
+</LanguageData>

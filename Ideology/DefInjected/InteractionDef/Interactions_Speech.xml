@@ -1,0 +1,491 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: role acceptance speech -->
+  <Speech_AcceptRole.label>pidato penerimaan peran</Speech_AcceptRole.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic-&gt;[INITIATOR_possessive] new role in the community</li>
+    <li>speechtopic-&gt;the responsibility of [INITIATOR_possessive] new role</li>
+    <li>speechtopic-&gt;the importance of [INITIATOR_possessive] new role</li>
+    <li>speechtopic-&gt;[INITIATOR_possessive] good qualities</li>
+    <li>speechtopic-&gt;[INITIATOR_possessive] strengths and how to leverage them</li>
+    <li>speechtopic-&gt;[INITIATOR_possessive] shortcomings</li>
+    <li>speechtopic-&gt;[INITIATOR_possessive] weaknesses and how to overcome them</li>
+    <li>speechtopic-&gt;[INITIATOR_possessive] desire to serve the community</li>
+    <li>speechtopic-&gt;[INITIATOR_possessive] dedication to [INITIATOR_possessive] beliefs</li>
+    <li>speechtopic-&gt;[INITIATOR_possessive] beliefs about the future</li>
+    <li>speechtopic-&gt;[INITIATOR_possessive] wish to serve a greater purpose</li>
+    <li>speechtopic-&gt;[INITIATOR_possessive] [PersonalCharacteristic] and how it relates to the role</li>
+    <li>speechtopic-&gt;how [INITIATOR_possessive] [PersonalCharacteristic] makes [INITIATOR_objective] suited for the role</li>
+    <li>speechtopic-&gt;how [INITIATOR_pronoun] will use [INITIATOR_possessive] [PersonalCharacteristic] to overcome obstacles</li>
+    <li>speechtopic-&gt;thankfulness</li>
+    <li>speechtopic-&gt;showing gratitude</li>
+    <li>speechtopic-&gt;life's purpose</li>
+    <li>speechtopic-&gt;the future of the colony</li>
+    <li>speechtopic-&gt;improving the colony</li>
+    <li>speechtopic-&gt;decision-making under stress</li>
+    <li>speechtopic-&gt;the social structure of the community</li>
+    <li>speechtopic-&gt;taking responsibility</li>
+    <li>speechtopic-&gt;putting a role above [INITIATOR_possessive] personal desires</li>
+  -->
+  <Speech_AcceptRole.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic-&gt;peran baru [INITIATOR_possessive] dalam komunitas</li>
+    <li>speechtopic-&gt;tanggung jawab peran baru [INITIATOR_possessive]</li>
+    <li>speechtopic-&gt;pentingnya peran baru [INITIATOR_possessive]</li>
+    <li>speechtopic-&gt;kualitas baik [INITIATOR_possessive]</li>
+    <li>speechtopic-&gt;kekuatan [INITIATOR_possessive] dan cara memanfaatkannya</li>
+    <li>speechtopic-&gt;kekurangan [INITIATOR_possessive]</li>
+    <li>speechtopic-&gt;kelemahan [INITIATOR_possessive] dan cara mengatasinya</li>
+    <li>speechtopic-&gt;keinginan [INITIATOR_possessive] melayani komunitas</li>
+    <li>speechtopic-&gt;dedikasi [INITIATOR_possessive] kepada keyakinan [INITIATOR_possessive]</li>
+    <li>speechtopic-&gt;keyakinan [INITIATOR_possessive] tentang masa depan</li>
+    <li>speechtopic-&gt;keinginan [INITIATOR_possessive] melayani tujuan lebih besar</li>
+    <li>speechtopic-&gt;[PersonalCharacteristic] milik [INITIATOR_possessive] dan hubungannya dengan peran</li>
+    <li>speechtopic-&gt;bagaimana [PersonalCharacteristic] milik [INITIATOR_possessive] membuat [INITIATOR_objective] cocok untuk peran</li>
+    <li>speechtopic-&gt;bagaimana [INITIATOR_pronoun] akan menggunakan [PersonalCharacteristic] milik [INITIATOR_possessive] untuk mengatasi rintangan</li>
+    <li>speechtopic-&gt;rasa terima kasih</li>
+    <li>speechtopic-&gt;menunjukkan syukur</li>
+    <li>speechtopic-&gt;tujuan hidup</li>
+    <li>speechtopic-&gt;masa depan koloni</li>
+    <li>speechtopic-&gt;memperbaiki koloni</li>
+    <li>speechtopic-&gt;pengambilan keputusan di bawah tekanan</li>
+    <li>speechtopic-&gt;struktur sosial komunitas</li>
+    <li>speechtopic-&gt;memikul tanggung jawab</li>
+    <li>speechtopic-&gt;menempatkan peran di atas keinginan pribadi [INITIATOR_possessive]</li>
+  </Speech_AcceptRole.logRulesInitiator.rulesStrings>
+  <!-- EN: blinding speech -->
+  <Speech_Blinding.label>pidato pembuatan buta</Speech_Blinding.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic-&gt;blindness</li>
+    <li>speechtopic-&gt;the purity of blindness</li>
+    <li>speechtopic-&gt;the spiritual meaning of the sightless</li>
+    <li>speechtopic-&gt;hidden worlds beyond sight</li>
+    <li>speechtopic-&gt;the falseness of our visual reality</li>
+    <li>speechtopic-&gt;the technique of blinding</li>
+    <li>speechtopic-&gt;the curse of sight</li>
+    <li>speechtopic-&gt;the jelly inside the eyeball</li>
+    <li>speechtopic-&gt;growing up sighted</li>
+    <li>speechtopic-&gt;growing up blind</li>
+    <li>speechtopic-&gt;exploring without seeing or moving</li>
+    <li>speechtopic-&gt;the true layers of reality under the visual</li>
+    <li>speechtopic-&gt;psychic connections</li>
+  -->
+  <Speech_Blinding.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic-&gt;kebutaan</li>
+    <li>speechtopic-&gt;kemurnian kebutaan</li>
+    <li>speechtopic-&gt;makna spiritual para tak berpenglihatan</li>
+    <li>speechtopic-&gt;dunia tersembunyi di luar penglihatan</li>
+    <li>speechtopic-&gt;kepalsuan realitas visual kita</li>
+    <li>speechtopic-&gt;teknik pembuatan buta</li>
+    <li>speechtopic-&gt;kutukan penglihatan</li>
+    <li>speechtopic-&gt;jeli di dalam bola mata</li>
+    <li>speechtopic-&gt;tumbuh melihat</li>
+    <li>speechtopic-&gt;tumbuh buta</li>
+    <li>speechtopic-&gt;menjelajah tanpa melihat atau bergerak</li>
+    <li>speechtopic-&gt;lapisan sejati realitas di bawah visual</li>
+    <li>speechtopic-&gt;koneksi psikis</li>
+  </Speech_Blinding.logRulesInitiator.rulesStrings>
+  <!-- EN: conversion speech -->
+  <Speech_Conversion.label>pidato konversi</Speech_Conversion.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic-&gt;uniting for the greater good</li>
+    <li>speechtopic-&gt;the wrongness of apostasy</li>
+    <li>speechtopic-&gt;choosing right beliefs</li>
+    <li>speechtopic-&gt;the moral structure of the universe</li>
+    <li>speechtopic-&gt;right and wrong</li>
+    <li>speechtopic-&gt;the purpose of life</li>
+    <li>speechtopic-&gt;the meaning of life</li>
+    <li>speechtopic-&gt;mankind's history</li>
+    <li>speechtopic-&gt;the future of mankind</li>
+    <li>speechtopic-&gt;love and hate</li>
+    <li>speechtopic-&gt;fear and safety</li>
+    <li>speechtopic-&gt;the rightness of belonging</li>
+    <li>speechtopic-&gt;joining and belonging</li>
+    <li>speechtopic-&gt;false other beliefs</li>
+    <li>speechtopic-&gt;progress towards the future</li>
+  -->
+  <Speech_Conversion.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic-&gt;bersatu demi kebaikan lebih besar</li>
+    <li>speechtopic-&gt;kesalahan kemurtadan</li>
+    <li>speechtopic-&gt;memilih keyakinan benar</li>
+    <li>speechtopic-&gt;struktur moral alam semesta</li>
+    <li>speechtopic-&gt;benar dan salah</li>
+    <li>speechtopic-&gt;tujuan hidup</li>
+    <li>speechtopic-&gt;makna hidup</li>
+    <li>speechtopic-&gt;sejarah umat manusia</li>
+    <li>speechtopic-&gt;masa depan umat manusia</li>
+    <li>speechtopic-&gt;cinta dan benci</li>
+    <li>speechtopic-&gt;takut dan aman</li>
+    <li>speechtopic-&gt;kebenaran rasa memiliki</li>
+    <li>speechtopic-&gt;bergabung dan memiliki</li>
+    <li>speechtopic-&gt;keyakinan lain yang palsu</li>
+    <li>speechtopic-&gt;kemajuan menuju masa depan</li>
+  </Speech_Conversion.logRulesInitiator.rulesStrings>
+  <!-- EN: celebration speech -->
+  <Speech_DateRitual.label>pidato perayaan</Speech_DateRitual.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [praised] [praisetopic].</li>
+    <li>praisetopic-&gt;the joy of ideological celebrations</li>
+    <li>praisetopic-&gt;correct thinking</li>
+    <li>praisetopic-&gt;the moral structure of the universe</li>
+    <li>praisetopic-&gt;[INITIATOR_possessive] beliefs</li>
+    <li>praisetopic-&gt;togetherness</li>
+    <li>praisetopic-&gt;being together</li>
+    <li>praisetopic-&gt;sharing ideas</li>
+    <li>praisetopic-&gt;[INITIATOR_possessive] own group</li>
+  -->
+  <Speech_DateRitual.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [praised] [praisetopic].</li>
+    <li>praisetopic-&gt;kegembiraan perayaan ideologis</li>
+    <li>praisetopic-&gt;pemikiran benar</li>
+    <li>praisetopic-&gt;struktur moral alam semesta</li>
+    <li>praisetopic-&gt;keyakinan [INITIATOR_possessive]</li>
+    <li>praisetopic-&gt;kebersamaan</li>
+    <li>praisetopic-&gt;bersama-sama</li>
+    <li>praisetopic-&gt;berbagi ide</li>
+    <li>praisetopic-&gt;kelompok [INITIATOR_possessive] sendiri</li>
+  </Speech_DateRitual.logRulesInitiator.rulesStrings>
+  <!-- EN: duel speech -->
+  <Speech_Duel.label>pidato duel</Speech_Duel.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [praised] [praisetopic].</li>
+    <li>praisetopic-&gt;death by blade</li>
+    <li>praisetopic-&gt;painful death</li>
+    <li>praisetopic-&gt;honorable death</li>
+    <li>praisetopic-&gt;honorable combat</li>
+    <li>praisetopic-&gt;grit and struggle</li>
+    <li>praisetopic-&gt;[AdjectiveBadass] weapons and fighters</li>
+    <li>praisetopic-&gt;the purity of physical conflict</li>
+    <li>praisetopic-&gt;love through death</li>
+    <li>praisetopic-&gt;expelling hate for health</li>
+    <li>praisetopic-&gt;strength over others</li>
+    <li>praisetopic-&gt;the conflict inherent in the universe</li>
+    <li>praisetopic-&gt;blood and dust</li>
+    <li>praisetopic-&gt;life and drama</li>
+    <li>praisetopic-&gt;anger and hope</li>
+    <li>praisetopic-&gt;rage and strength</li>
+  -->
+  <Speech_Duel.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [praised] [praisetopic].</li>
+    <li>praisetopic-&gt;kematian oleh bilah</li>
+    <li>praisetopic-&gt;kematian menyakitkan</li>
+    <li>praisetopic-&gt;kematian terhormat</li>
+    <li>praisetopic-&gt;pertarungan terhormat</li>
+    <li>praisetopic-&gt;keberanian dan perjuangan</li>
+    <li>praisetopic-&gt;senjata dan petarung [AdjectiveBadass]</li>
+    <li>praisetopic-&gt;kemurnian konflik fisik</li>
+    <li>praisetopic-&gt;cinta melalui kematian</li>
+    <li>praisetopic-&gt;mengusir benci untuk kesehatan</li>
+    <li>praisetopic-&gt;kekuatan atas orang lain</li>
+    <li>praisetopic-&gt;konflik bawaan alam semesta</li>
+    <li>praisetopic-&gt;darah dan debu</li>
+    <li>praisetopic-&gt;kehidupan dan drama</li>
+    <li>praisetopic-&gt;amarah dan harapan</li>
+    <li>praisetopic-&gt;kemarahan dan kekuatan</li>
+  </Speech_Duel.logRulesInitiator.rulesStrings>
+  <!-- EN: execution speech -->
+  <Speech_Execution.label>pidato eksekusi</Speech_Execution.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic-&gt;life and death</li>
+    <li>speechtopic-&gt;the necessity of justice</li>
+    <li>speechtopic-&gt;the methods of execution</li>
+    <li>speechtopic-&gt;death and cruelty</li>
+    <li>speechtopic-&gt;merciful killing</li>
+    <li>speechtopic-&gt;the mercy of a correct killing</li>
+    <li>speechtopic-&gt;the symbolism of death</li>
+    <li>speechtopic-&gt;capital punishment and its history</li>
+    <li>speechtopic-&gt;the reasons for the execution</li>
+  -->
+  <Speech_Execution.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic-&gt;hidup dan mati</li>
+    <li>speechtopic-&gt;keharusan keadilan</li>
+    <li>speechtopic-&gt;metode eksekusi</li>
+    <li>speechtopic-&gt;kematian dan kekejaman</li>
+    <li>speechtopic-&gt;pembunuhan belas kasihan</li>
+    <li>speechtopic-&gt;belas kasihan pembunuhan yang benar</li>
+    <li>speechtopic-&gt;simbolisme kematian</li>
+    <li>speechtopic-&gt;hukuman mati dan sejarahnya</li>
+    <li>speechtopic-&gt;alasan eksekusi</li>
+  </Speech_Execution.logRulesInitiator.rulesStrings>
+  <!-- EN: funeral speech -->
+  <Speech_Funeral.label>pidato pemakaman</Speech_Funeral.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic-&gt;the nobility of sacrifice</li>
+    <li>speechtopic-&gt;death</li>
+    <li>speechtopic-&gt;life after death</li>
+    <li>speechtopic-&gt;death and family</li>
+    <li>speechtopic-&gt;the concept of a good life</li>
+    <li>speechtopic-&gt;death as a path to dignity</li>
+    <li>speechtopic-&gt;beginnings and endings</li>
+    <li>speechtopic-&gt;what happens after death</li>
+    <li>speechtopic-&gt;celebrating the next step</li>
+    <li>speechtopic-&gt;absent friends</li>
+    <li>speechtopic-&gt;life and joy</li>
+    <li>speechtopic-&gt;carrying forward unfinished work</li>
+  -->
+  <Speech_Funeral.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic-&gt;kemuliaan pengorbanan</li>
+    <li>speechtopic-&gt;kematian</li>
+    <li>speechtopic-&gt;kehidupan setelah mati</li>
+    <li>speechtopic-&gt;kematian dan keluarga</li>
+    <li>speechtopic-&gt;konsep kehidupan yang baik</li>
+    <li>speechtopic-&gt;kematian sebagai jalan menuju martabat</li>
+    <li>speechtopic-&gt;awal dan akhir</li>
+    <li>speechtopic-&gt;apa yang terjadi setelah mati</li>
+    <li>speechtopic-&gt;merayakan langkah berikutnya</li>
+    <li>speechtopic-&gt;teman yang absen</li>
+    <li>speechtopic-&gt;kehidupan dan kegembiraan</li>
+    <li>speechtopic-&gt;melanjutkan pekerjaan yang belum selesai</li>
+  </Speech_Funeral.logRulesInitiator.rulesStrings>
+  <!-- EN: leader speech -->
+  <Speech_Leader.label>pidato pemimpin</Speech_Leader.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic-&gt;searching for [Vegetable]s</li>
+    <li>speechtopic-&gt;how to be [AdjectiveFriendly]</li>
+    <li>speechtopic-&gt;avoiding [AnimalBadass]s</li>
+    <li>speechtopic-&gt;how life is like [Game]</li>
+    <li>speechtopic-&gt;the mind as a [Weapon]</li>
+    <li>speechtopic-&gt;exploring through [TerrainFeature]s and [TerrainFeature]s</li>
+    <li>speechtopic-&gt;promises to the [Direction]</li>
+    <li>speechtopic-&gt;how to be more like [Animal]s</li>
+    <li>speechtopic-&gt;the symbolism of the [NaturalObject] and the [NaturalObject]</li>
+    <li>speechtopic-&gt;how all are [PersonFamily]s and [PersonFamily]s</li>
+    <li>speechtopic-&gt;how to be a good [PersonAlly]</li>
+    <li>speechtopic-&gt;the need for [PersonJob]s</li>
+    <li>speechtopic-&gt;avoiding [PersonBadass]s</li>
+    <li>speechtopic-&gt;defeating [Enemy]s through [ConceptPositive]</li>
+    <li>speechtopic-&gt;seeing [Gore] during combat</li>
+    <li>speechtopic-&gt;the history of the [Mechanoid]s</li>
+    <li>speechtopic-&gt;the meaning of [ConceptPositive]</li>
+    <li>speechtopic-&gt;the [ConceptPositive] of the colony</li>
+    <li>speechtopic-&gt;how to be [AdjectiveBadass] without being [AdjectiveBadass]</li>
+    <li>speechtopic-&gt;how [AdjectiveBadass] the colony is</li>
+    <li>speechtopic-&gt;[AdjectiveNatural] [TerrainFeature]s</li>
+    <li>speechtopic-&gt;the colony's [AdjectiveLarge] potential</li>
+    <li>speechtopic-&gt;the [PersonalCharacteristic] of every colonist</li>
+    <li>speechtopic-&gt;the terrible [PersonalCharacteristic] of the colony's enemies</li>
+    <li>speechtopic(p=0.25)-&gt;sticking together as group</li>
+    <li>speechtopic(p=0.25)-&gt;the path forward through tragedy</li>
+    <li>speechtopic(p=0.25)-&gt;the community and its importance</li>
+    <li>speechtopic(p=0.25)-&gt;survival versus luxury</li>
+    <li>speechtopic(p=0.25)-&gt;happiness through hardship</li>
+    <li>speechtopic(p=0.25)-&gt;satisfaction through suffering</li>
+    <li>speechtopic(p=0.25)-&gt;death as a motivator</li>
+    <li>speechtopic(p=0.25)-&gt;strong hands and hearts</li>
+    <li>speechtopic(p=0.25)-&gt;the right to survive</li>
+  -->
+  <Speech_Leader.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic-&gt;mencari [Vegetable]</li>
+    <li>speechtopic-&gt;cara menjadi [AdjectiveFriendly]</li>
+    <li>speechtopic-&gt;menghindari [AnimalBadass]</li>
+    <li>speechtopic-&gt;bagaimana hidup seperti [Game]</li>
+    <li>speechtopic-&gt;pikiran sebagai [Weapon]</li>
+    <li>speechtopic-&gt;menjelajah melalui [TerrainFeature] dan [TerrainFeature]</li>
+    <li>speechtopic-&gt;janji kepada [Direction]</li>
+    <li>speechtopic-&gt;cara menjadi lebih seperti [Animal]</li>
+    <li>speechtopic-&gt;simbolisme [NaturalObject] dan [NaturalObject]</li>
+    <li>speechtopic-&gt;bagaimana semua adalah [PersonFamily] dan [PersonFamily]</li>
+    <li>speechtopic-&gt;cara menjadi [PersonAlly] yang baik</li>
+    <li>speechtopic-&gt;kebutuhan akan [PersonJob]</li>
+    <li>speechtopic-&gt;menghindari [PersonBadass]</li>
+    <li>speechtopic-&gt;mengalahkan [Enemy] melalui [ConceptPositive]</li>
+    <li>speechtopic-&gt;melihat [Gore] selama pertarungan</li>
+    <li>speechtopic-&gt;sejarah para [Mechanoid]</li>
+    <li>speechtopic-&gt;makna [ConceptPositive]</li>
+    <li>speechtopic-&gt;[ConceptPositive] koloni</li>
+    <li>speechtopic-&gt;cara menjadi [AdjectiveBadass] tanpa menjadi [AdjectiveBadass]</li>
+    <li>speechtopic-&gt;seberapa [AdjectiveBadass] koloni ini</li>
+    <li>speechtopic-&gt;[AdjectiveNatural] [TerrainFeature]</li>
+    <li>speechtopic-&gt;potensi [AdjectiveLarge] koloni</li>
+    <li>speechtopic-&gt;[PersonalCharacteristic] setiap kolonis</li>
+    <li>speechtopic-&gt;[PersonalCharacteristic] mengerikan musuh-musuh koloni</li>
+    <li>speechtopic(p=0.25)-&gt;tetap bersatu sebagai kelompok</li>
+    <li>speechtopic(p=0.25)-&gt;jalan ke depan melalui tragedi</li>
+    <li>speechtopic(p=0.25)-&gt;komunitas dan kepentingannya</li>
+    <li>speechtopic(p=0.25)-&gt;bertahan hidup versus kemewahan</li>
+    <li>speechtopic(p=0.25)-&gt;kebahagiaan melalui kesulitan</li>
+    <li>speechtopic(p=0.25)-&gt;kepuasan melalui penderitaan</li>
+    <li>speechtopic(p=0.25)-&gt;kematian sebagai motivator</li>
+    <li>speechtopic(p=0.25)-&gt;tangan dan hati yang kuat</li>
+    <li>speechtopic(p=0.25)-&gt;hak untuk bertahan hidup</li>
+  </Speech_Leader.logRulesInitiator.rulesStrings>
+  <!-- EN: role removal speech -->
+  <Speech_RemoveRole.label>pidato pencabutan peran</Speech_RemoveRole.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic-&gt;[INITIATOR_possessive] past role in the community</li>
+    <li>speechtopic-&gt;the responsibility of [INITIATOR_possessive] old role</li>
+    <li>speechtopic-&gt;the difficulty of [INITIATOR_possessive] old role</li>
+    <li>speechtopic-&gt;[INITIATOR_possessive] shortcomings</li>
+    <li>speechtopic-&gt;[INITIATOR_possessive] weaknesses and how to overcome them</li>
+    <li>speechtopic-&gt;[INITIATOR_possessive] frustration with the community</li>
+    <li>speechtopic-&gt;[INITIATOR_possessive] dedication to [INITIATOR_possessive] beliefs</li>
+    <li>speechtopic-&gt;[INITIATOR_possessive] beliefs about the future</li>
+    <li>speechtopic-&gt;[INITIATOR_possessive] wish to pursue [INITIATOR_possessive] own goals</li>
+    <li>speechtopic-&gt;[INITIATOR_possessive] lack of [PersonalCharacteristic]</li>
+    <li>speechtopic-&gt;[INITIATOR_possessive] past</li>
+    <li>speechtopic-&gt;showing humbleness</li>
+    <li>speechtopic-&gt;life's purpose</li>
+    <li>speechtopic-&gt;the future of the colony</li>
+    <li>speechtopic-&gt;improving the colony</li>
+    <li>speechtopic-&gt;the social structure of the community</li>
+    <li>speechtopic-&gt;better candidates</li>
+    <li>speechtopic-&gt;putting community goals above [INITIATOR_possessive] personal ambitions</li>
+  -->
+  <Speech_RemoveRole.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic-&gt;peran masa lalu [INITIATOR_possessive] dalam komunitas</li>
+    <li>speechtopic-&gt;tanggung jawab peran lama [INITIATOR_possessive]</li>
+    <li>speechtopic-&gt;kesulitan peran lama [INITIATOR_possessive]</li>
+    <li>speechtopic-&gt;kekurangan [INITIATOR_possessive]</li>
+    <li>speechtopic-&gt;kelemahan [INITIATOR_possessive] dan cara mengatasinya</li>
+    <li>speechtopic-&gt;frustrasi [INITIATOR_possessive] terhadap komunitas</li>
+    <li>speechtopic-&gt;dedikasi [INITIATOR_possessive] kepada keyakinan [INITIATOR_possessive]</li>
+    <li>speechtopic-&gt;keyakinan [INITIATOR_possessive] tentang masa depan</li>
+    <li>speechtopic-&gt;keinginan [INITIATOR_possessive] mengejar tujuan [INITIATOR_possessive] sendiri</li>
+    <li>speechtopic-&gt;kurangnya [PersonalCharacteristic] milik [INITIATOR_possessive]</li>
+    <li>speechtopic-&gt;masa lalu [INITIATOR_possessive]</li>
+    <li>speechtopic-&gt;menunjukkan kerendahan hati</li>
+    <li>speechtopic-&gt;tujuan hidup</li>
+    <li>speechtopic-&gt;masa depan koloni</li>
+    <li>speechtopic-&gt;memperbaiki koloni</li>
+    <li>speechtopic-&gt;struktur sosial komunitas</li>
+    <li>speechtopic-&gt;kandidat yang lebih baik</li>
+    <li>speechtopic-&gt;menempatkan tujuan komunitas di atas ambisi pribadi [INITIATOR_possessive]</li>
+  </Speech_RemoveRole.logRulesInitiator.rulesStrings>
+  <!-- EN: sacrifice speech -->
+  <Speech_Sacrifice.label>pidato pengorbanan</Speech_Sacrifice.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>r_logentry(p=0.2)-&gt;[INITIATOR_nameDef] [crazy].</li>
+    <li>speechtopic-&gt;the meaning and true value of death</li>
+    <li>speechtopic-&gt;expressions of pain</li>
+    <li>speechtopic-&gt;controlled cruelty</li>
+    <li>speechtopic-&gt;the warmth of blood</li>
+    <li>speechtopic-&gt;the meaning of death</li>
+    <li>speechtopic-&gt;love and death</li>
+    <li>speechtopic-&gt;symbolizing pain</li>
+    <li>speechtopic-&gt;blades and flesh</li>
+    <li>speechtopic-&gt;the art of cutting</li>
+    <li>speechtopic-&gt;the seduction of blood</li>
+    <li>speechtopic-&gt;the music of screams</li>
+    <li>speechtopic-&gt;guts on the floor</li>
+    <li>crazy-&gt;screamed maniacally</li>
+    <li>crazy-&gt;broke into a chant</li>
+    <li>crazy-&gt;chanted towards the heavens</li>
+    <li>crazy-&gt;spat in the sacrifice's eye</li>
+    <li>crazy-&gt;cackled</li>
+    <li>crazy-&gt;brandished a blade</li>
+    <li>crazy-&gt;muttered repetitively</li>
+  -->
+  <Speech_Sacrifice.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>r_logentry(p=0.2)-&gt;[INITIATOR_nameDef] [crazy].</li>
+    <li>speechtopic-&gt;makna dan nilai sejati kematian</li>
+    <li>speechtopic-&gt;ekspresi rasa sakit</li>
+    <li>speechtopic-&gt;kekejaman terkendali</li>
+    <li>speechtopic-&gt;kehangatan darah</li>
+    <li>speechtopic-&gt;makna kematian</li>
+    <li>speechtopic-&gt;cinta dan kematian</li>
+    <li>speechtopic-&gt;melambangkan rasa sakit</li>
+    <li>speechtopic-&gt;bilah dan daging</li>
+    <li>speechtopic-&gt;seni memotong</li>
+    <li>speechtopic-&gt;godaan darah</li>
+    <li>speechtopic-&gt;musik jeritan</li>
+    <li>speechtopic-&gt;isi perut di lantai</li>
+    <li>crazy-&gt;berteriak maniak</li>
+    <li>crazy-&gt;pecah menjadi nyanyian</li>
+    <li>crazy-&gt;menyanyi ke arah surga</li>
+    <li>crazy-&gt;meludahi mata korban</li>
+    <li>crazy-&gt;cekikikan</li>
+    <li>crazy-&gt;menghunus bilah</li>
+    <li>crazy-&gt;bergumam berulang-ulang</li>
+  </Speech_Sacrifice.logRulesInitiator.rulesStrings>
+  <!-- EN: scarification speech -->
+  <Speech_Scarification.label>pidato skarifikasi</Speech_Scarification.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>r_logentry(p=0.2)-&gt;[INITIATOR_nameDef] [crazy].</li>
+    <li>speechtopic-&gt;recording pain on the body</li>
+    <li>speechtopic-&gt;expressions of pain</li>
+    <li>speechtopic-&gt;controlled cruelty</li>
+    <li>speechtopic-&gt;the warmth of blood</li>
+    <li>speechtopic-&gt;the meaning of the scar</li>
+    <li>speechtopic-&gt;love and pain</li>
+    <li>speechtopic-&gt;symbolizing pain</li>
+    <li>speechtopic-&gt;blades and flesh</li>
+    <li>speechtopic-&gt;the art of cutting</li>
+    <li>speechtopic-&gt;the seduction of blood</li>
+    <li>speechtopic-&gt;the music of screams</li>
+    <li>crazy-&gt;screamed maniacally</li>
+    <li>crazy-&gt;broke into a chant</li>
+    <li>crazy-&gt;chanted towards the heavens</li>
+    <li>crazy-&gt;cackled</li>
+    <li>crazy-&gt;brandished a blade</li>
+    <li>crazy-&gt;muttered repetitively</li>
+  -->
+  <Speech_Scarification.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>r_logentry(p=0.2)-&gt;[INITIATOR_nameDef] [crazy].</li>
+    <li>speechtopic-&gt;mencatat rasa sakit pada tubuh</li>
+    <li>speechtopic-&gt;ekspresi rasa sakit</li>
+    <li>speechtopic-&gt;kekejaman terkendali</li>
+    <li>speechtopic-&gt;kehangatan darah</li>
+    <li>speechtopic-&gt;makna bekas luka</li>
+    <li>speechtopic-&gt;cinta dan rasa sakit</li>
+    <li>speechtopic-&gt;melambangkan rasa sakit</li>
+    <li>speechtopic-&gt;bilah dan daging</li>
+    <li>speechtopic-&gt;seni memotong</li>
+    <li>speechtopic-&gt;godaan darah</li>
+    <li>speechtopic-&gt;musik jeritan</li>
+    <li>crazy-&gt;berteriak maniak</li>
+    <li>crazy-&gt;pecah menjadi nyanyian</li>
+    <li>crazy-&gt;menyanyi ke arah surga</li>
+    <li>crazy-&gt;cekikikan</li>
+    <li>crazy-&gt;menghunus bilah</li>
+    <li>crazy-&gt;bergumam berulang-ulang</li>
+  </Speech_Scarification.logRulesInitiator.rulesStrings>
+  <!-- EN: tree connection speech -->
+  <Speech_TreeConnection.label>pidato koneksi pohon</Speech_TreeConnection.label>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic-&gt;the trees and the people</li>
+    <li>speechtopic-&gt;the trees and psychic powers</li>
+    <li>speechtopic-&gt;dryads</li>
+    <li>speechtopic-&gt;the Gauranlen life cycle</li>
+    <li>speechtopic-&gt;the spiritual presence of Gauranlen trees</li>
+    <li>speechtopic-&gt;psychic dendro-pathy</li>
+    <li>speechtopic-&gt;how cute dryads are</li>
+    <li>speechtopic-&gt;the nobility of the dryads</li>
+    <li>speechtopic-&gt;the age of the trees</li>
+    <li>speechtopic-&gt;humanity's role below the trees</li>
+    <li>speechtopic-&gt;plant life and eternity</li>
+    <li>speechtopic-&gt;connecting with nature</li>
+  -->
+  <Speech_TreeConnection.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic-&gt;pohon-pohon dan orang-orang</li>
+    <li>speechtopic-&gt;pohon-pohon dan kekuatan psikis</li>
+    <li>speechtopic-&gt;dryad</li>
+    <li>speechtopic-&gt;siklus hidup Gauranlen</li>
+    <li>speechtopic-&gt;kehadiran spiritual pohon-pohon Gauranlen</li>
+    <li>speechtopic-&gt;dendro-pati psikis</li>
+    <li>speechtopic-&gt;seberapa lucunya dryad</li>
+    <li>speechtopic-&gt;kemuliaan dryad</li>
+    <li>speechtopic-&gt;usia pohon-pohon</li>
+    <li>speechtopic-&gt;peran umat manusia di bawah pohon-pohon</li>
+    <li>speechtopic-&gt;kehidupan tumbuhan dan keabadian</li>
+    <li>speechtopic-&gt;terhubung dengan alam</li>
+  </Speech_TreeConnection.logRulesInitiator.rulesStrings>
+</LanguageData>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: An ultratech device that generates an unstructured graviton field. It is useless by itself, but it can be used to construct gravtech buildings. -->
+  <Gravcore.description>Perangkat ultrateknologi yang menghasilkan medan graviton tidak terstruktur. Itu tidak berguna dengan sendirinya, tetapi dapat digunakan untuk membangun bangunan teknologi gravitasi.</Gravcore.description>
+  <!-- EN: gravlite panel -->
+  <GravlitePanel.label>panel gravlite</GravlitePanel.label>
+  <!-- EN: A sheet of advanced polymer used in the construction of gravships. It's lightweight and has a high graviton conductance, making it ideal for gravtech structures.\n\nRequires vacstone blocks, which can be obtained from orbital asteroids. -->
+  <GravlitePanel.description>Selembar polimer canggih yang digunakan dalam konstruksi gravship. Ringan dan memiliki konduktansi graviton yang tinggi, sehingga ideal untuk struktur teknologi gravitasi. \n\nMembutuhkan blok batu vakum, yang dapat diperoleh dari asteroid orbital.</GravlitePanel.description>
+  <!-- EN: shuttle engine -->
+  <ShuttleEngine.label>mesin antar-jemput</ShuttleEngine.label>
+  <!-- EN: An engine capable of powering a small shuttle. Shuttle engines can only be manufactured in large specialized factories, making them rare on the rim. -->
+  <ShuttleEngine.description>Mesin yang mampu menggerakkan pesawat ulang-alik kecil. Mesin antar-jemput hanya dapat diproduksi di pabrik khusus yang besar, sehingga jarang ditemukan di pelek.</ShuttleEngine.description>
+  <Gravcore.label>gravcore</Gravcore.label>
+</LanguageData>

@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: animal personhood agreement -->
+  <AnimalPersonhood_AnimalPersonhood.label>kesepakatan kesetaraan hewan</AnimalPersonhood_AnimalPersonhood.label>
+  <!-- EN: cannibalism agreement -->
+  <Cannibal_Cannibal.label>kesepakatan kanibalisme</Cannibal_Cannibal.label>
+  <!-- EN: cannibal vs flesh purity -->
+  <Cannibal_FleshPurity.label>kanibal vs kemurnian daging</Cannibal_FleshPurity.label>
+  <!-- EN: cannibal vs pain is virtue -->
+  <Cannibal_PainIsVirtue.label>kanibal vs sakit adalah kebajikan</Cannibal_PainIsVirtue.label>
+  <!-- EN: collectivist agreement -->
+  <Collectivist_Collectivist.label>kesepakatan kolektivis</Collectivist_Collectivist.label>
+  <!-- EN: collectivist vs individualist -->
+  <Collectivist_Individualist.label>kolektivistis vs individualistis</Collectivist_Individualist.label>
+  <!-- EN: female supremacy agreement -->
+  <FemaleSupremacy_FemaleSupremacy.label>kesepakatan supremasi perempuan</FemaleSupremacy_FemaleSupremacy.label>
+  <!-- EN: female supremacy vs individualist -->
+  <FemaleSupremacy_Individualist.label>supremasi perempuan vs individualistis</FemaleSupremacy_Individualist.label>
+  <!-- EN: female supremacy vs male supremacy -->
+  <FemaleSupremacy_MaleSupremacy.label>supremasi perempuan vs supremasi laki-laki</FemaleSupremacy_MaleSupremacy.label>
+  <!-- EN: flesh purity agreement -->
+  <FleshPurity_FleshPurity.label>kesepakatan kemurnian daging</FleshPurity_FleshPurity.label>
+  <!-- EN: flesh purity vs transhumanist -->
+  <FleshPurity_Transhumanist.label>kemurnian daging vs transhumanis</FleshPurity_Transhumanist.label>
+  <!-- EN: guilty -->
+  <Guilty_All.label>bersalah</Guilty_All.label>
+  <!-- EN: high life vs flesh purity -->
+  <HighLife_FleshPurity.label>hidup tinggi vs kemurnian daging</HighLife_FleshPurity.label>
+  <!-- EN: high life agreement -->
+  <HighLife_HighLife.label>kesepakatan hidup tinggi</HighLife_HighLife.label>
+  <!-- EN: human primacy vs animal personhood -->
+  <HumanPrimacy_AnimalPersonhood.label>keunggulan manusia vs kesetaraan hewan</HumanPrimacy_AnimalPersonhood.label>
+  <!-- EN: human primacy vs flesh purity -->
+  <HumanPrimacy_FleshPurity.label>keunggulan manusia vs kemurnian daging</HumanPrimacy_FleshPurity.label>
+  <!-- EN: human primacy agreement -->
+  <HumanPrimacy_HumanPrimacy.label>kesepakatan keunggulan manusia</HumanPrimacy_HumanPrimacy.label>
+  <!-- EN: human primacy vs transhumanist -->
+  <HumanPrimacy_Transhumanist.label>keunggulan manusia vs transhumanis</HumanPrimacy_Transhumanist.label>
+  <!-- EN: individualist vs cannibal -->
+  <Individualist_Cannibal.label>individualistis vs kanibal</Individualist_Cannibal.label>
+  <!-- EN: individualist agreement -->
+  <Individualist_Individualist.label>kesepakatan individualistis</Individualist_Individualist.label>
+  <!-- EN: individualist vs proselytizer -->
+  <Individualist_Proselytizer.label>individualistis vs penyebar</Individualist_Proselytizer.label>
+  <!-- EN: loyalist -->
+  <Loyalist_All.label>loyalis</Loyalist_All.label>
+  <!-- EN: male supremacy vs individualist -->
+  <MaleSupremacy_Individualist.label>supremasi laki-laki vs individualistis</MaleSupremacy_Individualist.label>
+  <!-- EN: male supremacy agreement -->
+  <MaleSupremacy_MaleSupremacy.label>kesepakatan supremasi laki-laki</MaleSupremacy_MaleSupremacy.label>
+  <!-- EN: nature primacy vs animal personhood -->
+  <NaturePrimacy_AnimalPersonhood.label>keunggulan alam vs kesetaraan hewan</NaturePrimacy_AnimalPersonhood.label>
+  <!-- EN: nature primacy vs human primacy -->
+  <NaturePrimacy_HumanPrimacy.label>keunggulan alam vs keunggulan manusia</NaturePrimacy_HumanPrimacy.label>
+  <!-- EN: nature primacy agreement -->
+  <NaturePrimacy_NaturePrimacy.label>kesepakatan keunggulan alam</NaturePrimacy_NaturePrimacy.label>
+  <!-- EN: nature primacy vs transhumanist -->
+  <NaturePrimacy_Transhumanist.label>keunggulan alam vs transhumanis</NaturePrimacy_Transhumanist.label>
+  <!-- EN: nudism agreement -->
+  <Nudism_Nudism.label>kesepakatan nudisme</Nudism_Nudism.label>
+  <!-- EN: pain is virtue agreement -->
+  <PainIsVirtue_PainIsVirtue.label>kesepakatan sakit adalah kebajikan</PainIsVirtue_PainIsVirtue.label>
+  <!-- EN: raider -->
+  <Raider_All.label>perampok</Raider_All.label>
+  <!-- EN: rancher vs animal personhood -->
+  <Rancher_AnimalPersonhood.label>peternak vs kesetaraan hewan</Rancher_AnimalPersonhood.label>
+  <!-- EN: rancher vs nature primacy -->
+  <Rancher_NaturePrimacy.label>peternak vs keunggulan alam</Rancher_NaturePrimacy.label>
+  <!-- EN: both follow {0_name} -->
+  <SameIdeo.label>keduanya mengikuti {0_name}</SameIdeo.label>
+  <!-- EN: supremacist -->
+  <Supremacist_All.label>supremasis</Supremacist_All.label>
+  <!-- EN: transhumanist agreement -->
+  <Transhumanist_Transhumanist.label>kesepakatan transhumanis</Transhumanist_Transhumanist.label>
+</LanguageData>

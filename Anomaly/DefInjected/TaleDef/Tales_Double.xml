@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: healed me -->
+  <HealedMe.label>menyembuhkanku</HealedMe.label>
+  <!-- EN: mutated my arm -->
+  <MutatedMyArm.label>memutasi lenganku</MutatedMyArm.label>
+  <!-- EN: studied an entity -->
+  <StudiedEntity.label>mempelajari entitas</StudiedEntity.label>
+  <!-- EN:
+    <li>tale_noun-&gt;[STUDIER_nameDef] studying [ENTITY_nameIndef]</li>
+    <li>image-&gt;[STUDIER_nameFull] carefully examining [ENTITY_nameDef] [circumstance_group]</li>
+    <li>image-&gt;[STUDIER_nameFull] conducting experiments, seeking to understand the secrets of [ENTITY_nameDef], [circumstance_group]</li>
+    <li>image-&gt;[STUDIER_nameFull] striving to comprehend the nature of [ENTITY_nameDef] [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;with barely concealed disgust in [STUDIER_possessive] eyes</li>
+    <li>circumstance_phrase-&gt;while scribbling in a notebook</li>
+    <li>circumstance_phrase-&gt;while consulting an ancient tome</li>
+    <li>desc_sentence-&gt;The steady work of bioferrite harvesters can be seen in the background.</li>
+    <li>desc_sentence-&gt;The colonist's deep fascination with [ENTITY_nameDef] is evident.</li>
+    <li>desc_sentence-&gt;[STUDIER_nameDef] is completely absorbed in [STUDIER_possessive] study of [ENTITY_nameDef], striving to unlock its secrets.</li>
+    <li>desc_sentence-&gt;[ENTITY_nameDef] is only just held in the place by the ceaseless work of electro-inhibitors.</li>
+    <li>desc_sentence-&gt;[ENTITY_nameDef] does not appear to react to [STUDIER_nameDef]'s efforts.</li>
+  -->
+  <StudiedEntity.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[STUDIER_nameDef] mempelajari [ENTITY_nameIndef]</li>
+    <li>image-&gt;[STUDIER_nameFull] memeriksa dengan teliti [ENTITY_nameDef] [circumstance_group]</li>
+    <li>image-&gt;[STUDIER_nameFull] melakukan eksperimen, berusaha memahami rahasia [ENTITY_nameDef], [circumstance_group]</li>
+    <li>image-&gt;[STUDIER_nameFull] berjuang memahami sifat [ENTITY_nameDef] [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;dengan jijik yang nyaris tersembunyi di mata [STUDIER_possessive]</li>
+    <li>circumstance_phrase-&gt;sambil menulis coretan di buku catatan</li>
+    <li>circumstance_phrase-&gt;sambil berkonsultasi dengan kitab kuno</li>
+    <li>desc_sentence-&gt;Kerja stabil pemanen bioferrit dapat dilihat di latar belakang.</li>
+    <li>desc_sentence-&gt;Ketertarikan mendalam pemukim pada [ENTITY_nameDef] tampak jelas.</li>
+    <li>desc_sentence-&gt;[STUDIER_nameDef] sepenuhnya terabsorpsi dalam studi [STUDIER_possessive] tentang [ENTITY_nameDef], berjuang membuka rahasianya.</li>
+    <li>desc_sentence-&gt;[ENTITY_nameDef] hanya baru dipegang di tempat oleh kerja tanpa henti elektro-inhibitor.</li>
+    <li>desc_sentence-&gt;[ENTITY_nameDef] tidak tampak bereaksi terhadap upaya [STUDIER_nameDef].</li>
+  </StudiedEntity.rulePack.rulesStrings>
+</LanguageData>

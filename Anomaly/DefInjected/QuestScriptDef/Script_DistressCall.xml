@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>questDescription-&gt;You've intercepted a distress signal from a nearby camp of [faction_name].\n\nThe frantic voice begged for immediate assistance defending against a threat, and offered everything at their camp, including recently discovered shards of archotechnology, to whoever is willing to come help.\n\nAs the speaker tried to explain the nature of the threat, the signal went dead.</li>
+  -->
+  <OpportunitySite_DistressCall.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Kamu telah mencegat sinyal darurat dari kamp terdekat milik [faction_name].\n\nSuara panik itu memohon bantuan segera untuk bertahan melawan ancaman, dan menawarkan segala yang ada di kamp mereka, termasuk pecahan arkoteknologi yang baru ditemukan, kepada siapa pun yang bersedia datang membantu.\n\nSaat pembicara mencoba menjelaskan sifat ancaman itu, sinyal mati.</li>
+  </OpportunitySite_DistressCall.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName-&gt;Distress signal</li>
+  -->
+  <OpportunitySite_DistressCall.questNameRules.rulesStrings>
+    <li>questName-&gt;Sinyal darurat</li>
+  </OpportunitySite_DistressCall.questNameRules.rulesStrings>
+</LanguageData>

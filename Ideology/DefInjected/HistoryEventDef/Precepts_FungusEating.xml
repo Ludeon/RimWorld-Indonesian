@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: ate fungus -->
+  <AteFungus.label>memakan jamur</AteFungus.label>
+  <!-- EN: ate meal with fungus -->
+  <AteFungusAsIngredient.label>memakan hidangan berisi jamur</AteFungusAsIngredient.label>
+  <!-- EN: ate non-fungus plant meal -->
+  <AteNonFungusMealWithPlants.label>memakan hidangan tumbuhan non-jamur</AteNonFungusMealWithPlants.label>
+  <!-- EN: ate non-fungus crop -->
+  <AteNonFungusPlant.label>memakan tanaman non-jamur</AteNonFungusPlant.label>
+</LanguageData>

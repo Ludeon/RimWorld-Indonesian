@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Combat_Hit.rulePack.rulesStrings>
+    <li>r_logentry(p=1.0)-&gt;[INITIATOR_definite] [damaged_past] [RECIPIENT_definite] di [recipient_part0_label].</li>
+    <li>r_logentry(p=0.4)-&gt;[INITIATOR_definite] [damaged_past] [RECIPIENT_definite] di [recipient_part0_label] [strikeAdv].</li>
+    <li>r_logentry(p=0.4)-&gt;[INITIATOR_definite] [damaged_past] [RECIPIENT_definite] di [recipient_part0_label], [flavortext_consequence].</li>
+    <li>r_logentry(p=0.4)-&gt;[INITIATOR_definite], [skillDescMelee], [damaged_past] [RECIPIENT_definite] di [recipient_part0_label].</li>
+    <li>r_logentry(p=0.2)-&gt;[INITIATOR_definite], [skillDescMelee], [damaged_past] [RECIPIENT_definite] di [recipient_part0_label] [strikeAdv].</li>
+    <li>r_logentry(p=0.4)-&gt;[INITIATOR_definite] [destroyed_past] [destroyed_targets] milik [RECIPIENT_definite].</li>
+    <li>r_logentry(p=0.4)-&gt;[INITIATOR_definite] [destroyed_past] [destroyed_targets] milik [RECIPIENT_definite] [destroyed_suffix].</li>
+    <li>r_logentry(p=0.4)-&gt;[INITIATOR_definite] [destroyed_past] [destroyed_targets] milik [RECIPIENT_definite] dengan [implement].</li>
+    <li>r_logentry(p=1,recipient_part_count==0)-&gt;[INITIATOR_definite] [damaged_past] [RECIPIENT_definite] dengan [implement].</li>
+    <li>r_logentry(p=0.4,recipient_part_count==0)-&gt;[INITIATOR_definite] [skillAdv] [damaged_past] [RECIPIENT_definite] dengan [implement].</li>
+    <li>result(p=1,recipient_part_damaged_count==0)-&gt;[destroyed_present] [destroyed_targets] [RECIPIENT_possessive]</li>
+    <li>result(p=1,recipient_part_destroyed_count==0)-&gt;[damaged_present] [damaged_targets] [RECIPIENT_possessive]</li>
+    <li>result(p=1)-&gt;[destroyed_present] [destroyed_targets] [RECIPIENT_possessive] dan [damaged_present] [damaged_targets] [RECIPIENT_possessive]</li>
+    <li>action(p=1.0)-&gt;[INITIATOR_definite] [damaged_past] [RECIPIENT_definite] dengan [implement]</li>
+    <li>action(p=0.3)-&gt;[INITIATOR_definite] [damaged_past] [RECIPIENT_definite]</li>
+    <li>action(p=0.3)-&gt;[INITIATOR_definite], [skillDescMelee], [damaged_past] [RECIPIENT_definite]</li>
+    <li>action(p=0.3)-&gt;[INITIATOR_definite] melancarkan [damaged_inf] terhadap [RECIPIENT_definite] dengan [implement]</li>
+    <li>action(p=0.3)-&gt;[INITIATOR_definite], [skillDescMelee], melancarkan [damaged_inf] terhadap [RECIPIENT_definite] dengan [implement]</li>
+    <li>action(p=0.3)-&gt;[INITIATOR_definite] menggunakan [implement] untuk melancarkan [damaged_inf] terhadap [RECIPIENT_definite]</li>
+    <li>action(p=0.3)-&gt;[INITIATOR_definite] menggunakan [implement] [skillAdv] untuk melancarkan [damaged_inf] terhadap [RECIPIENT_definite]</li>
+  </Combat_Hit.rulePack.rulesStrings>
+  <Combat_Deflect.rulePack.rulesStrings>
+    <li>r_logentry(p=0.5)-&gt;[INITIATOR_definite] [damaged_past] [atMaybe] [RECIPIENT_definite], tepat di [recipient_part0_label] [deflected_result].</li>
+    <li>r_logentry(p=0.3)-&gt;[INITIATOR_definite] [skillAdvMaybe] [damaged_past] [atMaybe] [RECIPIENT_definite] dengan [implement] [deflected_result].</li>
+    <li>r_logentry(p=0.3)-&gt;[INITIATOR_definite] [skillAdvMaybe] [damaged_past] [atMaybe] [RECIPIENT_definite] [deflected_result].</li>
+    <li>r_logentry(p=0.1)-&gt;[INITIATOR_definite], [skillDescMelee], [damaged_past] [RECIPIENT_definite] tepat di [recipient_part0_label] [deflected_result].</li>
+    <li>r_logentry(p=0.1)-&gt;[INITIATOR_definite] melancarkan [damaged_inf] terhadap [RECIPIENT_definite] dengan [implement] [deflected_result].</li>
+    <li>r_logentry(p=0.1)-&gt;[INITIATOR_definite] [skillAdvMaybe] menggunakan [implement] untuk melancarkan [damaged_inf] terhadap [RECIPIENT_definite] [deflected_result].</li>
+    <li>skillAdvMaybe-&gt;</li>
+    <li>skillAdvMaybe-&gt;[skillAdv]</li>
+    <li>atMaybe-&gt;</li>
+    <li>atMaybe-&gt;ke arah</li>
+    <li>deflected_result-&gt;, tetapi [TOOL_label] [deflected] [harmlessly_opt]</li>
+    <li>deflected_result-&gt;, [deflecting] dari armor [RECIPIENT_possessive] [harmlessly_opt]</li>
+    <li>harmlessly_opt(p=4)-&gt;</li>
+    <li>harmlessly_opt-&gt;[harmlessly]</li>
+    <li>harmlessly-&gt;tanpa melukai</li>
+    <li>harmlessly-&gt;tanpa hasil</li>
+    <li>deflected-&gt;terpental</li>
+    <li>deflected-&gt;tergores</li>
+    <li>deflected-&gt;meluncur</li>
+    <li>deflected-&gt;memantul</li>
+    <li>deflected-&gt;dibelokkan</li>
+    <li>deflected-&gt;meleset</li>
+    <li>deflecting-&gt;terpental</li>
+    <li>deflecting-&gt;menggores</li>
+    <li>deflecting-&gt;meluncur</li>
+    <li>deflecting-&gt;memantul</li>
+    <li>deflecting-&gt;melewati</li>
+    <li>deflecting-&gt;meleset</li>
+  </Combat_Deflect.rulePack.rulesStrings>
+  <Combat_Miss.rulePack.rulesStrings>
+    <li>r_logentry(p=0.3)-&gt;[RECIPIENT_definite] menghindari [damaged_inf] [WEAPON_label] [INITIATOR_definite].</li>
+    <li>r_logentry(p=0.3)-&gt;[INITIATOR_definite] melancarkan [damaged_inf] ke arah [RECIPIENT_definite] dengan [implement].</li>
+    <li>r_logentry(p=0.3)-&gt;[INITIATOR_definite] [failtype] saat mencoba melancarkan [damaged_inf] terhadap [RECIPIENT_definite] dengan [implement].</li>
+    <li>r_logentry(p=0.3)-&gt;[INITIATOR_definite] [failtype] saat mencoba melancarkan [damaged_inf] terhadap [RECIPIENT_definite].</li>
+    <li>r_logentry(p=0.3)-&gt;[INITIATOR_definite] mencoba [skillAdvMaybe] untuk melancarkan [damaged_inf] terhadap [RECIPIENT_definite], tetapi [failtype].</li>
+    <li>skillAdvMaybe-&gt;</li>
+    <li>skillAdvMaybe-&gt;[skillAdv]</li>
+    <li>failtype(p=5)-&gt;meleset</li>
+    <li>failtype-&gt;tersandung</li>
+    <li>failtype-&gt;terjerembab</li>
+    <li>failtype-&gt;gagal</li>
+    <li>failtype-&gt;kalut</li>
+    <li>result(p=4)-&gt;tapi meleset</li>
+    <li>result-&gt;tapi hanya mengenai udara</li>
+    <li>result-&gt;tapi ayunannya melebar</li>
+    <li>result-&gt;tapi tersandung pada detik terakhir</li>
+    <li>result(INITIATOR_flesh!=Mechanoid)-&gt;tapi ragu-ragu pada detik terakhir</li>
+  </Combat_Miss.rulePack.rulesStrings>
+  <Combat_Dodge.rulePack.rulesStrings>
+    <li>r_logentry(p=0.5)-&gt;[RECIPIENT_definite] [skillAdvMaybe] menghindari [damaged_inf] [INITIATOR_definite] yang datang dari [implement].</li>
+    <li>r_logentry(p=0.5)-&gt;[RECIPIENT_definite] [skillAdvMaybe] menghindari [damaged_inf] [INITIATOR_definite].</li>
+    <li>skillAdvMaybe-&gt;</li>
+    <li>skillAdvMaybe-&gt;[skillAdv]</li>
+    <li>result-&gt;tapi [RECIPIENT_definite] menyingkir</li>
+    <li>result-&gt;tapi tertipu oleh tipuan [RECIPIENT_definite]</li>
+    <li>result-&gt;tapi serangan itu dihindari dengan cerdik</li>
+  </Combat_Dodge.rulePack.rulesStrings>
+</LanguageData>

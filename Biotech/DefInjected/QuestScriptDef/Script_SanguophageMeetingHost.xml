@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SanguophageMeetingHost.questContentRules.rulesStrings>
+    <li>sanguophagesArriveLetterLabel-&gt;sanguofag tiba</li>
+    <li>sanguophagesArriveLetterText-&gt;[sanguophageCount] sanguofag tiba di [map_definite] dari berbagai arah. Mereka akan bertemu dan berdiskusi di koloni.</li>
+    <li>successLetterLabel-&gt;pertemuan selesai</li>
+    <li>successLetterText-&gt;Para sanguofag telah menyelesaikan pertemuan dan kini akan memberikan hadiahmu.</li>
+    <li>raidArrivedLetterLabel-&gt;pemburu sanguofag</li>
+    <li>raidArrivedLetterText-&gt;Sekelompok pemburu sanguofag dari [enemyFaction_name] mendekat!\n\nMereka akan menyerang para sanguofag yang berkumpul serta orang-orang yang menampung mereka.</li>
+  </SanguophageMeetingHost.questContentRules.rulesStrings>
+  <SanguophageMeetingHost.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Seorang sanguofag bernama [asker_nameDef] mencari tempat aman untuk bertemu dengan [sanguophageCountMinusOne] [sanguophageSingOrPlural] lain tanpa terlacak. Pemimpin mereka, [asker_nameDef], memintamu menjadi tuan rumah pertemuan di [map_definite].\n\nJika menerima, [sanguophageCount] sanguofag akan tiba di [map_definite] dari berbagai arah. Mereka akan menghabiskan beberapa jam membahas urusan rahasia sebelum pergi. Mereka berjanji memberikan hadiah sebelum berangkat.\n\nKamu boleh mengkhianati dan menyerang para sanguofag. Sanguofag yang pingsan dapat dipaksa mengubah salah satu kolonis menjadi sanguofag.\n\n[sanguophageInfo]</li>
+    <li>sanguophageSingOrPlural(sanguophageCountMinusOne==1)-&gt;sanguofag</li>
+    <li>sanguophageSingOrPlural(sanguophageCountMinusOne&gt;=2)-&gt;sanguofag</li>
+    <li>sanguophageInfo-&gt;(*Gray)Tentang sanguofag: Sanguofag adalah manusia super yang awet muda dan tak bisa mati, ditenagai arkite buatan arkotek di dalam aliran darahnya. Mereka rupawan dan sangat cerdas. Mereka dapat menyembuhkan luka apa pun dan tidak pernah menderita penyakit atau keracunan. Dalam pertarungan, mereka dapat meluncurkan duri mematikan dan menyembuhkan kawan yang terluka. Namun, sanguofag harus mengonsumsi hemogen dari darah manusia untuk bertahan hidup dan menjalani deathrest dalam waktu lama secara berkala. Api mudah membunuh mereka, sedangkan sinar UV memperlambat gerakan mereka.(/Gray)</li>
+  </SanguophageMeetingHost.questDescriptionRules.rulesStrings>
+    <!-- EN:
+    <li>questName->[meetAdjective] [meetNoun]</li>
+    <li>meetAdjective->sanguophage</li>
+    <li>meetAdjective->bloodthirsty</li>
+    <li>meetAdjective->blood</li>
+    <li>meetAdjective->shadow</li>
+    <li>meetAdjective->dark</li>
+    <li>meetAdjective->crimson</li>
+    <li>meetAdjective->red</li>
+    <li>meetAdjective->scab</li>
+    <li>meetAdjective->hemic</li>
+    <li>meetAdjective->sanguine</li>
+    <li>meetNoun->meeting</li>
+    <li>meetNoun->host</li>
+    <li>meetNoun->gathering</li>
+    <li>meetNoun->reunion</li>
+    <li>meetNoun->assembly</li>
+    <li>meetNoun->conclave</li>
+    <li>meetNoun->congress</li>
+    <li>meetNoun->parley</li>
+  -->
+  <SanguophageMeetingHost.questNameRules.rulesStrings>
+    <li>questName-&gt;[meetAdjective] [meetNoun]</li>
+    <li>meetAdjective-&gt;sanguofag</li>
+    <li>meetAdjective-&gt;haus darah</li>
+    <li>meetAdjective-&gt;berdarah</li>
+    <li>meetAdjective-&gt;bayangan</li>
+    <li>meetAdjective-&gt;gelap</li>
+    <li>meetAdjective-&gt;merah darah</li>
+    <li>meetAdjective-&gt;merah</li>
+    <li>meetAdjective-&gt;berkeropeng</li>
+    <li>meetAdjective-&gt;hemik</li>
+    <li>meetAdjective-&gt;sanguin</li>
+    <li>meetNoun-&gt;pertemuan</li>
+    <li>meetNoun-&gt;tuan rumah</li>
+    <li>meetNoun-&gt;perkumpulan</li>
+    <li>meetNoun-&gt;pertemuan kembali</li>
+    <li>meetNoun-&gt;sidang</li>
+    <li>meetNoun-&gt;konklaf</li>
+    <li>meetNoun-&gt;kongres</li>
+    <li>meetNoun-&gt;perundingan</li>
+  </SanguophageMeetingHost.questNameRules.rulesStrings>
+</LanguageData>

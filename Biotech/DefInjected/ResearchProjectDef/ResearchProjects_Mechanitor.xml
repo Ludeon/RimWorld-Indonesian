@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <BasicMechtech.label>teknologi mek dasar</BasicMechtech.label>
+  <BasicMechtech.description>Teknologi yang dibutuhkan mekanitor untuk membuat dan mengendalikan mekanoid tingkat dasar.</BasicMechtech.description>
+    <!-- EN:
+    <li>subject->mechanoids</li>
+    <li>subject_story->authored a children's book covering the basic types of mechanoid</li>
+    <li>subject_story->was implanted with a prototype mechlink</li>
+    <li>subject_story->replicated basic biomech techniques independently</li>
+    <li>subject_story->was mining an ancient exostrider wreck and found a mechlink preserved in the wreckage</li>
+    <li>subject_gerund->creating basic mechanoids</li>
+  -->
+  <BasicMechtech.generalRules.rulesStrings>
+    <li>subject-&gt;mekanoid</li>
+    <li>subject_story-&gt;menulis buku anak-anak tentang jenis-jenis dasar mekanoid</li>
+    <li>subject_story-&gt;ditanami prototipe mechlink</li>
+    <li>subject_story-&gt;mempelajari teknik biomedis dasar secara mandiri</li>
+    <li>subject_story-&gt;menambang reruntuhan eksostrider kuno dan menemukan mechlink yang masih utuh di dalamnya</li>
+    <li>subject_gerund-&gt;membuat mekanoid dasar</li>
+  </BasicMechtech.generalRules.rulesStrings>
+  <HighMechtech.label>teknologi mek tingkat tinggi</HighMechtech.label>
+  <HighMechtech.description>Teknologi yang dibutuhkan mekanitor untuk membuat dan mengendalikan mekanoid tingkat tinggi.\n\nKamu bisa mendapatkan chip fokus daya dengan menggunakan mekanitor untuk memanggil ancaman ratu perang.</HighMechtech.description>
+  <HighMechtech.generalRules.rulesStrings>
+    <li>subject-&gt;mekanoid tingkat tinggi</li>
+    <li>subject_story-&gt;selamat dari serangan Ratu Perang di dunia Kekaisaran</li>
+    <li>subject_story-&gt;membeli chip Powerfocus dari pedagang yang tidak tahu nilainya</li>
+    <li>subject_story-&gt;menginterogasi para mekanitor yang ditangkap dalam serangan di planet</li>
+    <li>subject_story-&gt;membuat prototipe organ mikro mekanoid untuk klien dari luar dunia</li>
+    <li>subject_gerund-&gt;membuat mekanoid tingkat tinggi</li>
+  </HighMechtech.generalRules.rulesStrings>
+  <StandardMechtech.label>teknologi mek standar</StandardMechtech.label>
+  <StandardMechtech.description>Teknologi yang dibutuhkan mekanitor untuk membuat dan mengendalikan mekanoid tingkat standar.\n\nKamu bisa mendapatkan chip sinyal dengan menggunakan mekanitor untuk memanggil ancaman diabolus.</StandardMechtech.description>
+    <!-- EN:
+    <li>subject->mechanoids</li>
+    <li>subject_story->acquired a signal chip in shady circumstances</li>
+    <li>subject_story->found an intact signal chip in a diabolus wreck</li>
+    <li>subject_story->survived a mechanoid hive assault</li>
+    <li>subject_story->collated reports of mechanoid attacks, looking for commonalities</li>
+    <li>subject_gerund->creating standard mechanoids</li>
+  -->
+  <StandardMechtech.generalRules.rulesStrings>
+    <li>subject-&gt;mekanoid</li>
+    <li>subject_story-&gt;mendapatkan chip sinyal melalui cara-cara yang mencurigakan</li>
+    <li>subject_story-&gt;menemukan chip sinyal utuh di reruntuhan diabolus</li>
+    <li>subject_story-&gt;selamat dari serangan sarang mekanoid</li>
+    <li>subject_story-&gt;mengumpulkan laporan serangan mekanoid dan mencari pola yang sama</li>
+    <li>subject_gerund-&gt;membuat mekanoid standar</li>
+  </StandardMechtech.generalRules.rulesStrings>
+  <UltraMechtech.label>teknologi mek ultra</UltraMechtech.label>
+  <UltraMechtech.description>Teknologi canggih yang dibutuhkan mekanitor untuk membuat dan mengendalikan mekanoid tingkat ultra, termasuk mek besar dan perlengkapan mekanitor tingkat ultra.\n\nKamu bisa mendapatkan chip struktur nano dengan menggunakan mekanitor untuk memanggil ancaman apocriton.</UltraMechtech.description>
+    <!-- EN:
+    <li>subject->ultra-tier mechanoids</li>
+    <li>subject_story->found a powered-down apocriton in the wreckage of a deadworld</li>
+    <li>subject_story->observed an apocriton resurrecting mechs from a safe distance</li>
+    <li>subject_story->tapped into the deep psychic hatred that the apocritons feel towards humanity</li>
+    <li>subject_story->found an ascension diary next to an inert archonexus</li>
+    <li>subject_gerund->creating ultra-tier mechanoids</li>
+  -->
+  <UltraMechtech.generalRules.rulesStrings>
+    <li>subject-&gt;mekanoid tingkat ultra</li>
+    <li>subject_story-&gt;menemukan apocriton yang mati daya di reruntuhan dunia mati</li>
+    <li>subject_story-&gt;mengamati apocriton membangkitkan mek dari jarak aman</li>
+    <li>subject_story-&gt;menyelami kebencian psikis mendalam yang dirasakan para apocriton terhadap umat manusia</li>
+    <li>subject_story-&gt;menemukan catatan kenaikan derajat di samping archonexus yang tak aktif</li>
+    <li>subject_gerund-&gt;membuat mekanoid tingkat ultra</li>
+  </UltraMechtech.generalRules.rulesStrings>
+  <WastepackAtomizer.label>atomizer paket limbah</WastepackAtomizer.label>
+  <WastepackAtomizer.description>Bangun atomizer paket limbah untuk membuang paket limbah beracun dengan aman melalui penguraian pada tingkat molekuler.</WastepackAtomizer.description>
+    <!-- EN:
+    <li>subject->toxic waste atomization</li>
+    <li>subject_story->studied safe atomic waste disposal</li>
+    <li>subject_story->recruited disposable teams for solar waste disposal missions</li>
+    <li>subject_story->devised the theory for atomic destabilization from first principles</li>
+    <li>subject_story->observed a toxicworld from orbit</li>
+    <li>subject_gerund->constructing wastepack atomizers</li>
+  -->
+  <WastepackAtomizer.generalRules.rulesStrings>
+    <li>subject-&gt;penguraian atomik limbah beracun</li>
+    <li>subject_story-&gt;mempelajari cara aman membuang limbah atomik</li>
+    <li>subject_story-&gt;merekrut tim sekali pakai untuk misi pembuangan limbah surya</li>
+    <li>subject_story-&gt;merumuskan teori destabilisasi atomik dari prinsip-prinsip dasar</li>
+    <li>subject_story-&gt;mengamati dunia beracun dari orbit</li>
+    <li>subject_gerund-&gt;membangun atomizer paket limbah</li>
+  </WastepackAtomizer.generalRules.rulesStrings>
+</LanguageData>

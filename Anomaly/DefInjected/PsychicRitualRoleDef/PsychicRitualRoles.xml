@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: target -->
+  <BrainwipeTarget.label>target</BrainwipeTarget.label>
+  <!-- EN: chanter -->
+  <Chanter.label>penyanyi mantra</Chanter.label>
+  <!-- EN: Chanters add psychic power to the ritual. -->
+  <Chanter.description>Penyanyi mantra menambahkan kekuatan psikis ke ritual.</Chanter.description>
+  <!-- EN: chanter -->
+  <ChanterAdvanced.label>penyanyi mantra</ChanterAdvanced.label>
+  <!-- EN: Chanters add psychic power to the ritual. -->
+  <ChanterAdvanced.description>Penyanyi mantra menambahkan kekuatan psikis ke ritual.</ChanterAdvanced.description>
+  <!-- EN: target -->
+  <ChronophagyTarget.label>target</ChronophagyTarget.label>
+  <!-- EN: target -->
+  <DeathRefusalTarget.label>target</DeathRefusalTarget.label>
+  <!-- EN: {PAWN_labelShort} cannot have any more death refusals stacked -->
+  <DeathRefusalTarget.psychicRitualLeaveReason_MaxDeathRefusal>{PAWN_labelShort} tidak dapat memiliki lebih banyak penolakan kematian tertumpuk</DeathRefusalTarget.psychicRitualLeaveReason_MaxDeathRefusal>
+  <!-- EN: defenders -->
+  <Defender.label>pembela</Defender.label>
+  <!-- EN: Defenders protect the ritual participants from harm. -->
+  <Defender.description>Pembela melindungi peserta ritual dari bahaya.</Defender.description>
+  <!-- EN: invoker -->
+  <Invoker.label>pemanggil</Invoker.label>
+  <!-- EN: target -->
+  <PhilophagyTarget.label>target</PhilophagyTarget.label>
+  <!-- EN: target -->
+  <PsychophagyTarget.label>target</PsychophagyTarget.label>
+</LanguageData>

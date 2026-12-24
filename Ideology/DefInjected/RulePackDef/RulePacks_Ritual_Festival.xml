@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>festivalName(p=2)-&gt;[memeAdjective] [festival]</li>
+    <li>festivalName-&gt;[festival] of [chosenTheme]</li>
+    <li>festivalName-&gt;[chosenAdjective] [festival]</li>
+    <li>festivalName-&gt;[keyDeity]'s [festival]</li>
+    <li>festivalName-&gt;[festival] of [keyDeity]</li>
+    <li>festivalName-&gt;[festival] of [memeConcept]</li>
+    <li>festivalName-&gt;[festival] of [chosenIdeoName]</li>
+    <li>festival-&gt;festival</li>
+    <li>festival-&gt;celebration</li>
+    <li>festival-&gt;party</li>
+    <li>festival-&gt;advent</li>
+    <li>festival-&gt;fair</li>
+    <li>festival-&gt;jubilee</li>
+    <li>festival-&gt;fiesta</li>
+  -->
+  <NamerFestivalGlobal.rulePack.rulesStrings>
+    <li>festivalName(p=2)-&gt;[memeAdjective] [festival]</li>
+    <li>festivalName-&gt;[festival] dari [chosenTheme]</li>
+    <li>festivalName-&gt;[chosenAdjective] [festival]</li>
+    <li>festivalName-&gt;[festival] milik [keyDeity]</li>
+    <li>festivalName-&gt;[festival] dari [keyDeity]</li>
+    <li>festivalName-&gt;[festival] dari [memeConcept]</li>
+    <li>festivalName-&gt;[festival] dari [chosenIdeoName]</li>
+    <li>festival-&gt;festival</li>
+    <li>festival-&gt;perayaan</li>
+    <li>festival-&gt;pesta</li>
+    <li>festival-&gt;adven</li>
+    <li>festival-&gt;pasar malam</li>
+    <li>festival-&gt;perayaan besar</li>
+    <li>festival-&gt;fiesta</li>
+  </NamerFestivalGlobal.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_ritualName-&gt;[festivalName]</li>
+  -->
+  <NamerRitualFestival.rulePack.rulesStrings>
+    <li>r_ritualName-&gt;[festivalName]</li>
+  </NamerRitualFestival.rulePack.rulesStrings>
+</LanguageData>

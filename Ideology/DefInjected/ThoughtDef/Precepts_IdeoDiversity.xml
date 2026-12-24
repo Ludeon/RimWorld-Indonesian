@@ -1,0 +1,173 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: false altar -->
+  <IdeoDiverity_Abhorrent_AltarSharing.stages.false_altar.label>altar palsu</IdeoDiverity_Abhorrent_AltarSharing.stages.false_altar.label>
+  <!-- EN: The altar of a false belief is in the room with our {ALTAR_labelShort}! It's a disgusting violation of our sanctity. -->
+  <IdeoDiverity_Abhorrent_AltarSharing.stages.false_altar.description>Altar keyakinan palsu berada di ruangan yang sama dengan {ALTAR_labelShort} kami! Ini adalah pelanggaran menjijikkan terhadap kesucian kami.</IdeoDiverity_Abhorrent_AltarSharing.stages.false_altar.description>
+  <!-- EN: false altar -->
+  <IdeoDiverity_Disapproved_AltarSharing.stages.false_altar.label>altar palsu</IdeoDiverity_Disapproved_AltarSharing.stages.false_altar.label>
+  <!-- EN: The altar of a false belief is in the room with our {ALTAR_labelShort}. It's wrong. -->
+  <IdeoDiverity_Disapproved_AltarSharing.stages.false_altar.description>Altar keyakinan palsu berada di ruangan yang sama dengan {ALTAR_labelShort} kami. Itu salah.</IdeoDiverity_Disapproved_AltarSharing.stages.false_altar.description>
+  <!-- EN: false altar -->
+  <IdeoDiverity_Horrible_AltarSharing.stages.false_altar.label>altar palsu</IdeoDiverity_Horrible_AltarSharing.stages.false_altar.label>
+  <!-- EN: The altar of a false belief is in the room with our {ALTAR_labelShort}. It's a violation of our sanctity. -->
+  <IdeoDiverity_Horrible_AltarSharing.stages.false_altar.description>Altar keyakinan palsu berada di ruangan yang sama dengan {ALTAR_labelShort} kami. Ini adalah pelanggaran terhadap kesucian kami.</IdeoDiverity_Horrible_AltarSharing.stages.false_altar.description>
+  <!-- EN: false ritual -->
+  <IdeoDiversity_Abhorrent_ParticipatedInOthersRitual.stages.false_ritual.label>ritual palsu</IdeoDiversity_Abhorrent_ParticipatedInOthersRitual.stages.false_ritual.label>
+  <!-- EN: I took part in a ritual based on evil beliefs. Whether I liked it or not, I should not have done it. -->
+  <IdeoDiversity_Abhorrent_ParticipatedInOthersRitual.stages.false_ritual.description>Aku ikut serta dalam ritual berdasarkan keyakinan jahat. Suka atau tidak, aku tidak seharusnya melakukannya.</IdeoDiversity_Abhorrent_ParticipatedInOthersRitual.stages.false_ritual.description>
+  <!-- EN: different ideoligion -->
+  <IdeoDiversity_Abhorrent_Social.stages.different_ideoligion.label>ideologi berbeda</IdeoDiversity_Abhorrent_Social.stages.different_ideoligion.label>
+  <!-- EN: {ADJECTIVE}-style surroundings -->
+  <IdeoDiversity_Abhorrent_StyleDominance.stages.style_surroundings.label>sekitaran gaya {ADJECTIVE}</IdeoDiversity_Abhorrent_StyleDominance.stages.style_surroundings.label>
+  <!-- EN: I am surrounded by constructions which match the style(s) that reflect my {ADJECTIVE} beliefs. My beliefs are reflected by these styles: {STYLES} -->
+  <IdeoDiversity_Abhorrent_StyleDominance.stages.style_surroundings.description>Aku dikelilingi konstruksi yang cocok dengan gaya yang mencerminkan keyakinan {ADJECTIVE}ku. Keyakinanku tercermin dalam gaya-gaya ini: {STYLES}</IdeoDiversity_Abhorrent_StyleDominance.stages.style_surroundings.description>
+  <!-- EN: Non-{ADJECTIVE}-style surroundings -->
+  <IdeoDiversity_Abhorrent_StyleDominance.stages.Nonstyle_surroundings.label>sekitaran non-gaya {ADJECTIVE}</IdeoDiversity_Abhorrent_StyleDominance.stages.Nonstyle_surroundings.label>
+  <!-- EN: I am surrounded by constructions that do not match the style(s) that reflect my {ADJECTIVE} beliefs. My beliefs are reflected by these styles: {STYLES} -->
+  <IdeoDiversity_Abhorrent_StyleDominance.stages.Nonstyle_surroundings.description>Aku dikelilingi konstruksi yang tidak cocok dengan gaya yang mencerminkan keyakinan {ADJECTIVE}ku. Keyakinanku tercermin dalam gaya-gaya ini: {STYLES}</IdeoDiversity_Abhorrent_StyleDominance.stages.Nonstyle_surroundings.description>
+  <!-- EN: uniform thoughts -->
+  <IdeoDiversity_Abhorrent_Uniform.stages.uniform_thoughts.label>pikiran seragam</IdeoDiversity_Abhorrent_Uniform.stages.uniform_thoughts.label>
+  <!-- EN: Our community is free from evil thoughts, as it should be. -->
+  <IdeoDiversity_Abhorrent_Uniform.stages.uniform_thoughts.description>Komunitas kami bebas dari pikiran jahat, sebagaimana seharusnya.</IdeoDiversity_Abhorrent_Uniform.stages.uniform_thoughts.description>
+  <!-- EN: {ADJECTIVE} surroundings -->
+  <IdeoDiversity_Approved_StyleDominance.stages.surroundings.label>sekitaran {ADJECTIVE}</IdeoDiversity_Approved_StyleDominance.stages.surroundings.label>
+  <!-- EN: My surroundings are very {ADJECTIVE}. That's fine, but a diverse environment would be better. -->
+  <IdeoDiversity_Approved_StyleDominance.stages.surroundings.description>Sekitaranku sangat {ADJECTIVE}. Itu baik-baik saja, tetapi lingkungan beragam akan lebih baik.</IdeoDiversity_Approved_StyleDominance.stages.surroundings.description>
+  <!-- EN: Non-{ADJECTIVE} surroundings -->
+  <IdeoDiversity_Approved_StyleDominance.stages.Non_surroundings.label>sekitaran non-{ADJECTIVE}</IdeoDiversity_Approved_StyleDominance.stages.Non_surroundings.label>
+  <!-- EN: My surroundings are not at all {ADJECTIVE}. I enjoy the diversity. -->
+  <IdeoDiversity_Approved_StyleDominance.stages.Non_surroundings.description>Sekitaranku sama sekali tidak {ADJECTIVE}. Aku menikmati keberagamannya.</IdeoDiversity_Approved_StyleDominance.stages.Non_surroundings.description>
+  <!-- EN: false ritual -->
+  <IdeoDiversity_Disapproved_ParticipatedInOthersRitual.stages.false_ritual.label>ritual palsu</IdeoDiversity_Disapproved_ParticipatedInOthersRitual.stages.false_ritual.label>
+  <!-- EN: I took part in a ritual based on other beliefs. Whether I liked it or not, it wasn't the best thing to do. -->
+  <IdeoDiversity_Disapproved_ParticipatedInOthersRitual.stages.false_ritual.description>Aku ikut serta dalam ritual berdasarkan keyakinan lain. Suka atau tidak, itu bukan hal terbaik untuk dilakukan.</IdeoDiversity_Disapproved_ParticipatedInOthersRitual.stages.false_ritual.description>
+  <!-- EN: different ideoligion -->
+  <IdeoDiversity_Disapproved_Social.stages.different_ideoligion.label>ideologi berbeda</IdeoDiversity_Disapproved_Social.stages.different_ideoligion.label>
+  <!-- EN: {ADJECTIVE}-style surroundings -->
+  <IdeoDiversity_Disapproved_StyleDominance.stages.style_surroundings.label>sekitaran gaya {ADJECTIVE}</IdeoDiversity_Disapproved_StyleDominance.stages.style_surroundings.label>
+  <!-- EN: I am surrounded by constructions which match the style(s) that reflect my {ADJECTIVE} beliefs. My beliefs are reflected by these styles: {STYLES} -->
+  <IdeoDiversity_Disapproved_StyleDominance.stages.style_surroundings.description>Aku dikelilingi konstruksi yang cocok dengan gaya yang mencerminkan keyakinan {ADJECTIVE}ku. Keyakinanku tercermin dalam gaya-gaya ini: {STYLES}</IdeoDiversity_Disapproved_StyleDominance.stages.style_surroundings.description>
+  <!-- EN: Non-{ADJECTIVE}-style surroundings -->
+  <IdeoDiversity_Disapproved_StyleDominance.stages.Nonstyle_surroundings.label>sekitaran non-gaya {ADJECTIVE}</IdeoDiversity_Disapproved_StyleDominance.stages.Nonstyle_surroundings.label>
+  <!-- EN: I am surrounded by constructions that do not match the style(s) that reflect my {ADJECTIVE} beliefs. My beliefs are reflected by these styles: {STYLES} -->
+  <IdeoDiversity_Disapproved_StyleDominance.stages.Nonstyle_surroundings.description>Aku dikelilingi konstruksi yang tidak cocok dengan gaya yang mencerminkan keyakinan {ADJECTIVE}ku. Keyakinanku tercermin dalam gaya-gaya ini: {STYLES}</IdeoDiversity_Disapproved_StyleDominance.stages.Nonstyle_surroundings.description>
+  <!-- EN: uniform thoughts -->
+  <IdeoDiversity_Disapproved_Uniform.stages.uniform_thoughts.label>pikiran seragam</IdeoDiversity_Disapproved_Uniform.stages.uniform_thoughts.label>
+  <!-- EN: Our community is free of foolishness, as it should be. -->
+  <IdeoDiversity_Disapproved_Uniform.stages.uniform_thoughts.description>Komunitas kami bebas dari kebodohan, sebagaimana seharusnya.</IdeoDiversity_Disapproved_Uniform.stages.uniform_thoughts.description>
+  <!-- EN: {ADJECTIVE} surroundings -->
+  <IdeoDiversity_Exalted_StyleDominance.stages.surroundings.label>sekitaran {ADJECTIVE}</IdeoDiversity_Exalted_StyleDominance.stages.surroundings.label>
+  <!-- EN: My surroundings are very {ADJECTIVE}. That's fine, but a diverse environment would be better. -->
+  <IdeoDiversity_Exalted_StyleDominance.stages.surroundings.description>Sekitaranku sangat {ADJECTIVE}. Itu baik-baik saja, tetapi lingkungan beragam akan lebih baik.</IdeoDiversity_Exalted_StyleDominance.stages.surroundings.description>
+  <!-- EN: Non-{ADJECTIVE} surroundings -->
+  <IdeoDiversity_Exalted_StyleDominance.stages.Non_surroundings.label>sekitaran non-{ADJECTIVE}</IdeoDiversity_Exalted_StyleDominance.stages.Non_surroundings.label>
+  <!-- EN: My surroundings are not at all {ADJECTIVE}. I'm very happy to be part of this diverse community. -->
+  <IdeoDiversity_Exalted_StyleDominance.stages.Non_surroundings.description>Sekitaranku sama sekali tidak {ADJECTIVE}. Aku sangat senang menjadi bagian komunitas beragam ini.</IdeoDiversity_Exalted_StyleDominance.stages.Non_surroundings.description>
+  <!-- EN: false ritual -->
+  <IdeoDiversity_Horrible_ParticipatedInOthersRitual.stages.false_ritual.label>ritual palsu</IdeoDiversity_Horrible_ParticipatedInOthersRitual.stages.false_ritual.label>
+  <!-- EN: I took part in a ritual based on false beliefs. Whether I liked it or not, I should not have done it. -->
+  <IdeoDiversity_Horrible_ParticipatedInOthersRitual.stages.false_ritual.description>Aku ikut serta dalam ritual berdasarkan keyakinan palsu. Suka atau tidak, aku tidak seharusnya melakukannya.</IdeoDiversity_Horrible_ParticipatedInOthersRitual.stages.false_ritual.description>
+  <!-- EN: different ideoligion -->
+  <IdeoDiversity_Horrible_Social.stages.different_ideoligion.label>ideologi berbeda</IdeoDiversity_Horrible_Social.stages.different_ideoligion.label>
+  <!-- EN: {ADJECTIVE}-style surroundings -->
+  <IdeoDiversity_Horrible_StyleDominance.stages.style_surroundings.label>sekitaran gaya {ADJECTIVE}</IdeoDiversity_Horrible_StyleDominance.stages.style_surroundings.label>
+  <!-- EN: I am surrounded by constructions which match the style(s) that reflect my {ADJECTIVE} beliefs. My beliefs are reflected by these styles: {STYLES} -->
+  <IdeoDiversity_Horrible_StyleDominance.stages.style_surroundings.description>Aku dikelilingi konstruksi yang cocok dengan gaya yang mencerminkan keyakinan {ADJECTIVE}ku. Keyakinanku tercermin dalam gaya-gaya ini: {STYLES}</IdeoDiversity_Horrible_StyleDominance.stages.style_surroundings.description>
+  <!-- EN: Non-{ADJECTIVE}-style surroundings -->
+  <IdeoDiversity_Horrible_StyleDominance.stages.Nonstyle_surroundings.label>sekitaran non-gaya {ADJECTIVE}</IdeoDiversity_Horrible_StyleDominance.stages.Nonstyle_surroundings.label>
+  <!-- EN: I am surrounded by constructions that do not match the style(s) that reflect my {ADJECTIVE} beliefs. My beliefs are reflected by these styles: {STYLES} -->
+  <IdeoDiversity_Horrible_StyleDominance.stages.Nonstyle_surroundings.description>Aku dikelilingi konstruksi yang tidak cocok dengan gaya yang mencerminkan keyakinan {ADJECTIVE}ku. Keyakinanku tercermin dalam gaya-gaya ini: {STYLES}</IdeoDiversity_Horrible_StyleDominance.stages.Nonstyle_surroundings.description>
+  <!-- EN: uniform thoughts -->
+  <IdeoDiversity_Horrible_Uniform.stages.uniform_thoughts.label>pikiran seragam</IdeoDiversity_Horrible_Uniform.stages.uniform_thoughts.label>
+  <!-- EN: Our community is free of filthy delusions, as it should be. -->
+  <IdeoDiversity_Horrible_Uniform.stages.uniform_thoughts.description>Komunitas kami bebas dari delusi kotor, sebagaimana seharusnya.</IdeoDiversity_Horrible_Uniform.stages.uniform_thoughts.description>
+  <!-- EN: {ADJECTIVE} surroundings -->
+  <IdeoDiversity_Respected_StyleDominance.stages.surroundings.label>sekitaran {ADJECTIVE}</IdeoDiversity_Respected_StyleDominance.stages.surroundings.label>
+  <!-- EN: My surroundings are very {ADJECTIVE}. That's fine, but a diverse environment would be better. -->
+  <IdeoDiversity_Respected_StyleDominance.stages.surroundings.description>Sekitaranku sangat {ADJECTIVE}. Itu baik-baik saja, tetapi lingkungan beragam akan lebih baik.</IdeoDiversity_Respected_StyleDominance.stages.surroundings.description>
+  <!-- EN: Non-{ADJECTIVE} surroundings -->
+  <IdeoDiversity_Respected_StyleDominance.stages.Non_surroundings.label>sekitaran non-{ADJECTIVE}</IdeoDiversity_Respected_StyleDominance.stages.Non_surroundings.label>
+  <!-- EN: My surroundings are not at all {ADJECTIVE}. I am happy to be a part of a diverse community. -->
+  <IdeoDiversity_Respected_StyleDominance.stages.Non_surroundings.description>Sekitaranku sama sekali tidak {ADJECTIVE}. Aku senang menjadi bagian komunitas beragam.</IdeoDiversity_Respected_StyleDominance.stages.Non_surroundings.description>
+  <!-- EN: {ADJECTIVE}-style surroundings -->
+  <IdeoDiversity_Standard_StyleDominance.stages.style_surroundings.label>sekitaran gaya {ADJECTIVE}</IdeoDiversity_Standard_StyleDominance.stages.style_surroundings.label>
+  <!-- EN: I am surrounded by constructions which match the style(s) that reflect my {ADJECTIVE} beliefs. My beliefs are reflected by these styles: {STYLES} -->
+  <IdeoDiversity_Standard_StyleDominance.stages.style_surroundings.description>Aku dikelilingi konstruksi yang cocok dengan gaya yang mencerminkan keyakinan {ADJECTIVE}ku. Keyakinanku tercermin dalam gaya-gaya ini: {STYLES}</IdeoDiversity_Standard_StyleDominance.stages.style_surroundings.description>
+  <!-- EN: Non-{ADJECTIVE}-style surroundings -->
+  <IdeoDiversity_Standard_StyleDominance.stages.Nonstyle_surroundings.label>sekitaran non-gaya {ADJECTIVE}</IdeoDiversity_Standard_StyleDominance.stages.Nonstyle_surroundings.label>
+  <!-- EN: I am surrounded by non-{ADJECTIVE} constructions. That's fine, but I'd prefer being in a more {ADJECTIVE} environment with constructions that match style(s) that reflect my {ADJECTIVE} beliefs. My beliefs are reflected by these styles: {STYLES} -->
+  <IdeoDiversity_Standard_StyleDominance.stages.Nonstyle_surroundings.description>Aku dikelilingi konstruksi non-{ADJECTIVE}. Itu baik-baik saja, tetapi kupilih berada di lingkungan lebih {ADJECTIVE} dengan konstruksi yang cocok dengan gaya yang mencerminkan keyakinan {ADJECTIVE}ku. Keyakinanku tercermin dalam gaya-gaya ini: {STYLES}</IdeoDiversity_Standard_StyleDominance.stages.Nonstyle_surroundings.description>
+  <!-- EN: diverse thoughts -->
+  <IdeoDiversity_Abhorrent.stages.diverse_thoughts-0.label>pikiran beragam</IdeoDiversity_Abhorrent.stages.diverse_thoughts-0.label>
+  <!-- EN: My truth is so pure and obvious, yet some of those around me are captured by evil. It's abhorrent. -->
+  <IdeoDiversity_Abhorrent.stages.diverse_thoughts-0.description>Kebenaranku begitu murni dan jelas, namun beberapa orang di sekitarku ditangkap kejahatan. Ini sangat dibenci.</IdeoDiversity_Abhorrent.stages.diverse_thoughts-0.description>
+  <!-- EN: diverse thoughts -->
+  <IdeoDiversity_Abhorrent.stages.diverse_thoughts-1.label>pikiran beragam</IdeoDiversity_Abhorrent.stages.diverse_thoughts-1.label>
+  <!-- EN: My truth is so pure and obvious, yet many of those around me are captured by evil. It's abhorrent. -->
+  <IdeoDiversity_Abhorrent.stages.diverse_thoughts-1.description>Kebenaranku begitu murni dan jelas, namun banyak orang di sekitarku ditangkap kejahatan. Ini sangat dibenci.</IdeoDiversity_Abhorrent.stages.diverse_thoughts-1.description>
+  <!-- EN: diverse thoughts -->
+  <IdeoDiversity_Abhorrent.stages.diverse_thoughts-2.label>pikiran beragam</IdeoDiversity_Abhorrent.stages.diverse_thoughts-2.label>
+  <!-- EN: My truth is so pure and obvious, yet almost all of those around me are captured by evil. It's abhorrent. -->
+  <IdeoDiversity_Abhorrent.stages.diverse_thoughts-2.description>Kebenaranku begitu murni dan jelas, namun hampir semua orang di sekitarku ditangkap kejahatan. Ini sangat dibenci.</IdeoDiversity_Abhorrent.stages.diverse_thoughts-2.description>
+  <!-- EN: diverse thoughts -->
+  <IdeoDiversity_Horrible.stages.diverse_thoughts-0.label>pikiran beragam</IdeoDiversity_Horrible.stages.diverse_thoughts-0.label>
+  <!-- EN: My truth is so obvious, yet some of those around me are so deluded. It's horrible. -->
+  <IdeoDiversity_Horrible.stages.diverse_thoughts-0.description>Kebenaranku begitu jelas, namun beberapa orang di sekitarku begitu terkecoh. Ini mengerikan.</IdeoDiversity_Horrible.stages.diverse_thoughts-0.description>
+  <!-- EN: diverse thoughts -->
+  <IdeoDiversity_Horrible.stages.diverse_thoughts-1.label>pikiran beragam</IdeoDiversity_Horrible.stages.diverse_thoughts-1.label>
+  <!-- EN: My truth is so obvious, yet many those around me are so deluded. It's horrible. -->
+  <IdeoDiversity_Horrible.stages.diverse_thoughts-1.description>Kebenaranku begitu jelas, namun banyak orang di sekitarku begitu terkecoh. Ini mengerikan.</IdeoDiversity_Horrible.stages.diverse_thoughts-1.description>
+  <!-- EN: diverse thoughts -->
+  <IdeoDiversity_Horrible.stages.diverse_thoughts-2.label>pikiran beragam</IdeoDiversity_Horrible.stages.diverse_thoughts-2.label>
+  <!-- EN: My truth is so obvious, yet almost all of those around me are so deluded. It's horrible. -->
+  <IdeoDiversity_Horrible.stages.diverse_thoughts-2.description>Kebenaranku begitu jelas, namun hampir semua orang di sekitarku begitu terkecoh. Ini mengerikan.</IdeoDiversity_Horrible.stages.diverse_thoughts-2.description>
+  <!-- EN: diverse thoughts -->
+  <IdeoDiversity_Disapproved.stages.diverse_thoughts-0.label>pikiran beragam</IdeoDiversity_Disapproved.stages.diverse_thoughts-0.label>
+  <!-- EN: My truth is clear, yet some of those around me are so foolish they can't see it. I don't like being subjected to their idiocy. -->
+  <IdeoDiversity_Disapproved.stages.diverse_thoughts-0.description>Kebenaranku jelas, namun beberapa orang di sekitarku begitu bodoh mereka tidak dapat melihatnya. Aku tidak suka tunduk pada kebodohan mereka.</IdeoDiversity_Disapproved.stages.diverse_thoughts-0.description>
+  <!-- EN: diverse thoughts -->
+  <IdeoDiversity_Disapproved.stages.diverse_thoughts-1.label>pikiran beragam</IdeoDiversity_Disapproved.stages.diverse_thoughts-1.label>
+  <!-- EN: My truth is clear, yet many of those around me are so foolish they can't see it. I don't like being subjected to their idiocy. -->
+  <IdeoDiversity_Disapproved.stages.diverse_thoughts-1.description>Kebenaranku jelas, namun banyak orang di sekitarku begitu bodoh mereka tidak dapat melihatnya. Aku tidak suka tunduk pada kebodohan mereka.</IdeoDiversity_Disapproved.stages.diverse_thoughts-1.description>
+  <!-- EN: diverse thoughts -->
+  <IdeoDiversity_Disapproved.stages.diverse_thoughts-2.label>pikiran beragam</IdeoDiversity_Disapproved.stages.diverse_thoughts-2.label>
+  <!-- EN: My truth is clear, yet almost all of those around me are so foolish they can't see it. I don't like being subjected to their idiocy. -->
+  <IdeoDiversity_Disapproved.stages.diverse_thoughts-2.description>Kebenaranku jelas, namun hampir semua orang di sekitarku begitu bodoh mereka tidak dapat melihatnya. Aku tidak suka tunduk pada kebodohan mereka.</IdeoDiversity_Disapproved.stages.diverse_thoughts-2.description>
+  <!-- EN: diverse thoughts -->
+  <IdeoDiversity_Approved.stages.diverse_thoughts-0.label>pikiran beragam</IdeoDiversity_Approved.stages.diverse_thoughts-0.label>
+  <!-- EN: Some others here have different beliefs. It's a sign of a healthy community. -->
+  <IdeoDiversity_Approved.stages.diverse_thoughts-0.description>Beberapa orang lain di sini memiliki keyakinan berbeda. Itu adalah tanda komunitas yang sehat.</IdeoDiversity_Approved.stages.diverse_thoughts-0.description>
+  <!-- EN: diverse thoughts -->
+  <IdeoDiversity_Approved.stages.diverse_thoughts-1.label>pikiran beragam</IdeoDiversity_Approved.stages.diverse_thoughts-1.label>
+  <!-- EN: Many others here have different beliefs. It's a sign of a healthy community. -->
+  <IdeoDiversity_Approved.stages.diverse_thoughts-1.description>Banyak orang lain di sini memiliki keyakinan berbeda. Itu adalah tanda komunitas yang sehat.</IdeoDiversity_Approved.stages.diverse_thoughts-1.description>
+  <!-- EN: diverse thoughts -->
+  <IdeoDiversity_Approved.stages.diverse_thoughts-2.label>pikiran beragam</IdeoDiversity_Approved.stages.diverse_thoughts-2.label>
+  <!-- EN: Almost all others here have different beliefs. It's a sign of a healthy community. -->
+  <IdeoDiversity_Approved.stages.diverse_thoughts-2.description>Hampir semua orang lain di sini memiliki keyakinan berbeda. Itu adalah tanda komunitas yang sehat.</IdeoDiversity_Approved.stages.diverse_thoughts-2.description>
+  <!-- EN: diverse thoughts -->
+  <IdeoDiversity_Respected.stages.diverse_thoughts-0.label>pikiran beragam</IdeoDiversity_Respected.stages.diverse_thoughts-0.label>
+  <!-- EN: Some others here have different beliefs. It's an important sign of a healthy community. -->
+  <IdeoDiversity_Respected.stages.diverse_thoughts-0.description>Beberapa orang lain di sini memiliki keyakinan berbeda. Itu adalah tanda penting komunitas yang sehat.</IdeoDiversity_Respected.stages.diverse_thoughts-0.description>
+  <!-- EN: diverse thoughts -->
+  <IdeoDiversity_Respected.stages.diverse_thoughts-1.label>pikiran beragam</IdeoDiversity_Respected.stages.diverse_thoughts-1.label>
+  <!-- EN: Many others here have different beliefs. It's an important sign of a healthy community. -->
+  <IdeoDiversity_Respected.stages.diverse_thoughts-1.description>Banyak orang lain di sini memiliki keyakinan berbeda. Itu adalah tanda penting komunitas yang sehat.</IdeoDiversity_Respected.stages.diverse_thoughts-1.description>
+  <!-- EN: diverse thoughts -->
+  <IdeoDiversity_Respected.stages.diverse_thoughts-2.label>pikiran beragam</IdeoDiversity_Respected.stages.diverse_thoughts-2.label>
+  <!-- EN: Almost all others here have different beliefs. It's an important sign of a healthy community. -->
+  <IdeoDiversity_Respected.stages.diverse_thoughts-2.description>Hampir semua orang lain di sini memiliki keyakinan berbeda. Itu adalah tanda penting komunitas yang sehat.</IdeoDiversity_Respected.stages.diverse_thoughts-2.description>
+  <!-- EN: diverse thoughts -->
+  <IdeoDiversity_Exalted.stages.diverse_thoughts-0.label>pikiran beragam</IdeoDiversity_Exalted.stages.diverse_thoughts-0.label>
+  <!-- EN: Some others here have different beliefs. I'm so proud to be part of such a community. -->
+  <IdeoDiversity_Exalted.stages.diverse_thoughts-0.description>Beberapa orang lain di sini memiliki keyakinan berbeda. Aku sangat bangga menjadi bagian komunitas seperti ini.</IdeoDiversity_Exalted.stages.diverse_thoughts-0.description>
+  <!-- EN: diverse thoughts -->
+  <IdeoDiversity_Exalted.stages.diverse_thoughts-1.label>pikiran beragam</IdeoDiversity_Exalted.stages.diverse_thoughts-1.label>
+  <!-- EN: Many others here have different beliefs. I'm so proud to be part of such a community. -->
+  <IdeoDiversity_Exalted.stages.diverse_thoughts-1.description>Banyak orang lain di sini memiliki keyakinan berbeda. Aku sangat bangga menjadi bagian komunitas seperti ini.</IdeoDiversity_Exalted.stages.diverse_thoughts-1.description>
+  <!-- EN: diverse thoughts -->
+  <IdeoDiversity_Exalted.stages.diverse_thoughts-2.label>pikiran beragam</IdeoDiversity_Exalted.stages.diverse_thoughts-2.label>
+  <!-- EN: Almost all others here have different beliefs. I'm so proud to be part of such a community. -->
+  <IdeoDiversity_Exalted.stages.diverse_thoughts-2.description>Hampir semua orang lain di sini memiliki keyakinan berbeda. Aku sangat bangga menjadi bagian komunitas seperti ini.</IdeoDiversity_Exalted.stages.diverse_thoughts-2.description>
+</LanguageData>

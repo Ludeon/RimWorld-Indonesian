@@ -1,0 +1,659 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Confirm>Konfirmasi</Confirm>
+  <GoBack>Kembali</GoBack>
+  <WantToContinue>Ingin melanjutkan?</WantToContinue>
+  <OK>Oke</OK>
+  <Close>Tutup</Close>
+  <Accept>Terima</Accept>
+  <Cancel>Batal</Cancel>
+  <Reset>Atur ulang</Reset>
+  <ResetAll>Atur ulang semua</ResetAll>
+  <Modify>Ubah</Modify>
+  <ConfirmSettle>Tetap bermukim di sini?</ConfirmSettle>
+  <Add>tambah</Add>
+  <CannotShoot>Tidak dapat menembak</CannotShoot>
+  <GameUpdatedToNewVersionInitial>RimWorld telah diperbarui dari versi {0} ke versi {1}.</GameUpdatedToNewVersionInitial>
+  <GameUpdatedToNewVersionSavesIncompatible>Hal ini dapat menyebabkan penyimpanan dan mod dari versi lama tidak lagi berfungsi.</GameUpdatedToNewVersionSavesIncompatible>
+  <GameUpdatedToNewVersionSavesCompatible>Penyimpanan dari versi lama seharusnya tetap kompatibel, tetapi beberapa mod mungkin tidak berfungsi.</GameUpdatedToNewVersionSavesCompatible>
+  <GameUpdatedToNewVersionNonSteam>Karena ini salinan tanpa DRM, kamu bisa memasang game dua kali di folder berbeda agar bisa memainkan versi lama dan baru.</GameUpdatedToNewVersionNonSteam>
+  <GameUpdatedToNewVersionSteam>Jika ingin melanjutkan dengan versi lama, kamu bisa memilihnya melalui fitur "Betas" Steam.\n\n  1. Di pustaka Steam, klik kanan RimWorld.\n  2. Klik Properties.\n  3. Buka tab Betas.\n  4. Pilih versi yang diinginkan dari menu tarik-turun.</GameUpdatedToNewVersionSteam>
+  <GameUpdatedToNewVersionSteamController>Jika ingin melanjutkan dengan versi lama, kamu bisa memilihnya melalui fitur "Betas" Steam.</GameUpdatedToNewVersionSteamController>
+  <RecoveredFromErrorsDialogTitle>Pemulihan dari kesalahan mod yang tidak kompatibel atau rusak</RecoveredFromErrorsDialogTitle>
+  <RecoveredFromErrorsText>Sepertinya beberapa mod aktif menyebabkan kesalahan.\n\nMod tersebut saling tidak kompatibel, dibuat untuk versi RimWorld yang berbeda, atau rusak.\n\nSemua mod telah dinonaktifkan dan dapat diaktifkan kembali melalui dialog mod.</RecoveredFromErrorsText>
+  <ErrorWhileLoadingAssetsTitle>Kesalahan saat memuat aset</ErrorWhileLoadingAssetsTitle>
+  <ErrorWhileLoadingAssets>Terjadi kesalahan saat memuat aset game. Lihat log kesalahan untuk informasi lebih lanjut.</ErrorWhileLoadingAssets>
+  <ErrorWhileLoadingAssets_ModsInfo>Game saat ini berjalan dengan mod khusus; mod tersebut mungkin menyebabkan masalah ini.</ErrorWhileLoadingAssets_ModsInfo>
+  <ErrorWhileGeneratingMapTitle>Kesalahan saat membuat peta</ErrorWhileGeneratingMapTitle>
+  <ErrorWhileGeneratingMap>Terjadi kesalahan saat membuat peta baru. Lihat log kesalahan untuk informasi lebih lanjut.</ErrorWhileGeneratingMap>
+  <ErrorWhileLoadingMapTitle>Kesalahan saat memuat peta</ErrorWhileLoadingMapTitle>
+  <ErrorWhileLoadingMap>Terjadi kesalahan saat memuat peta. Lihat log kesalahan untuk informasi lebih lanjut.</ErrorWhileLoadingMap>
+  <ModsChanged>Daftar mod telah berubah. Game akan dimulai ulang secara otomatis.</ModsChanged>
+  <FailedToRestart>Terjadi masalah saat memulai ulang game. Game tidak dapat sepenuhnya membongkar kode yang diubah dari mod yang dinonaktifkan, sehingga kodenya mungkin masih aktif.\n\nSebaiknya keluar dan mulai ulang game sekarang agar semua mod dimuat dengan bersih.</FailedToRestart>
+  <Restarting>Memulai ulang</Restarting>
+  <SteamClientMissing>Tidak dapat menginisialisasi Steam API. Kemungkinan penyebab:\n\n-Steam tidak sedang berjalan.\n-Game diluncurkan dari luar Steam tanpa steam_appid.txt.\n-Game berjalan dengan hak akses berbeda dari klien Steam (misalnya "sebagai administrator").\n\nDalam kebanyakan kasus, memulai ulang komputer akan mengatasi masalah ini.\n\nKamu tetap dapat bermain, tetapi statistik Steam tidak akan direkam dan fitur Steam tidak tersedia.</SteamClientMissing>
+  <InitializingInterface>Menyiapkan antarmuka</InitializingInterface>
+  <UnloadingUnusedAssets>Melepas aset yang tidak digunakan</UnloadingUnusedAssets>
+  <LoadingAllActiveMods>Memuat semua mod aktif</LoadingAllActiveMods>
+  <LoadingDefs>Memuat definisi</LoadingDefs>
+  <LoadingAssets>Memuat aset</LoadingAssets>
+  <Initializing>Menginisialisasi</Initializing>
+  <LoadingWorld>Memuat dunia</LoadingWorld>
+  <LoadingMap>Memuat peta</LoadingMap>
+  <InitializingGame>Menyiapkan game</InitializingGame>
+  <SpawningAllThings>Memunculkan semua objek</SpawningAllThings>
+  <SpawningColonists>Memunculkan kolonis</SpawningColonists>
+  <SaveGameButton>Simpan</SaveGameButton>
+  <LoadGameButton>Muat</LoadGameButton>
+  <OverwriteButton>Timpa</OverwriteButton>
+  <ConfirmDelete>Yakin ingin menghapus {0}?</ConfirmDelete>
+  <DeleteThisSavegame>Hapus penyimpanan ini.</DeleteThisSavegame>
+  <SavedAs>Disimpan sebagai {0}.</SavedAs>
+  <NeedAName>Masukkan nama.</NeedAName>
+  <LoadingLongEvent>Memuat</LoadingLongEvent>
+  <SavingLongEvent>Menyimpan</SavingLongEvent>
+  <PermadeathModeSaveSuffix>(Kematian permanen)</PermadeathModeSaveSuffix>
+  <SaveIsFromDifferentGameVersion>Versi yang dijalankan adalah {0}, sedangkan data simpanan berasal dari {1}, versi yang sepenuhnya berbeda.\n\nMemuat data ini kemungkinan tidak akan berhasil.</SaveIsFromDifferentGameVersion>
+  <SaveIsFromDifferentGameBuild>Versi yang dijalankan adalah {0}, sedangkan data simpanan berasal dari {1}, build yang berbeda.\n\nData ini seharusnya tetap dapat dimuat.</SaveIsFromDifferentGameBuild>
+  <SaveIsFromThisGameBuild>Data simpanan dibuat dengan versi game ini dan seharusnya berfungsi tanpa masalah.</SaveIsFromThisGameBuild>
+  <SaveIsUnknownFormat>Format data simpanan tidak dikenal dan hampir pasti tidak akan dimuat dengan benar.</SaveIsUnknownFormat>
+  <ProblemSavingFile>Terjadi masalah saat menyimpan file {0}:\n\n{1}\n\nLihat log kesalahan untuk informasi lebih lanjut.</ProblemSavingFile>
+  <LoadAnyway>Tetap muat</LoadAnyway>
+  <ChangeLoadedMods>Muat daftar mod dari penyimpanan</ChangeLoadedMods>
+  <MissingMods>Beberapa mod tidak tersedia dan perlu dipasang</MissingMods>
+  <OfficialContent>Konten resmi</OfficialContent>
+  <ContentActive>Aktif</ContentActive>
+  <ContentInstalledButNotActive>Terpasang, tetapi tidak aktif</ContentInstalledButNotActive>
+  <ContentNotInstalled>Belum terpasang</ContentNotInstalled>
+  <NamePlayerFactionMessage>Sepertinya kamu akan tinggal di sini cukup lama, jadi {0} berpikir faksimu perlu diberi nama. Apa nama faksimu?</NamePlayerFactionMessage>
+  <PlayerFactionGainsName>Faksimu kini dikenal sebagai {0}.</PlayerFactionGainsName>
+  <PlayerFactionNameIsInvalid>Nama itu tidak valid.</PlayerFactionNameIsInvalid>
+  <NamePlayerFactionBaseMessage>{0} berpikir permukiman ini perlu diberi nama. Apa nama permukiman setempat?</NamePlayerFactionBaseMessage>
+  <PlayerFactionBaseGainsName>Komunitas ini kini dikenal sebagai {0}.</PlayerFactionBaseGainsName>
+  <PlayerFactionBaseNameIsInvalid>Nama itu tidak valid.</PlayerFactionBaseNameIsInvalid>
+  <NamePlayerFactionBaseMessage_NameFactionContinuation>{0} juga berpikir permukiman ini perlu diberi nama. Apa nama permukiman setempat ini?</NamePlayerFactionBaseMessage_NameFactionContinuation>
+  <PlayerFactionAndBaseGainsName>Faksimu kini dikenal sebagai {0}, dan komunitas ini dikenal sebagai {1}.</PlayerFactionAndBaseGainsName>
+  <NameIsInvalid>Masukkan nama yang valid.</NameIsInvalid>
+  <NameIsInUse>Nama sudah digunakan.</NameIsInUse>
+  <ZoneGainsName>Zona ini kini bernama {0}.</ZoneGainsName>
+  <NameInvalid>Nama yang dipilih tidak valid.</NameInvalid>
+  <PawnGainsName>Nama panggilan orang ini kini {0}. Gelar {PAWN_possessive} adalah {PAWN_title}.</PawnGainsName>
+  <AnimalGainsName>Nama hewan ini kini {0}.</AnimalGainsName>
+  <RenamePerson>ubah nama orang</RenamePerson>
+  <Mother>ibu</Mother>
+  <Father>ayah</Father>
+  <Unknown>tidak diketahui</Unknown>
+  <FirstName>nama depan</FirstName>
+  <NickName>nama panggilan</NickName>
+  <LastName>nama belakang</LastName>
+  <Suggested>saran</Suggested>
+  <ChooseNewWanderers>Pilih pengelana baru</ChooseNewWanderers>
+  <VersionMismatch>Versi tidak cocok</VersionMismatch>
+  <SaveGameIncompatibleWarningText>Game ini disimpan dengan versi {0}\nVersi game yang dijalankan adalah {1}\n\nMemuat penyimpanan ini dapat menyebabkan bug dan crash.</SaveGameIncompatibleWarningText>
+  <WorldFileVersionMismatch>File dunia dibuat dengan versi game {0}\nVersi game yang dijalankan adalah {1}\n\nMemuat dunia ini dapat menyebabkan bug dan crash. Sebaiknya buat dunia baru dari awal.</WorldFileVersionMismatch>
+  <FileIncompatibleWarning>File ini disimpan dengan versi game {0}\nVersi game yang dijalankan adalah {1}\n\nMemuat file ini dapat menyebabkan bug dan crash.</FileIncompatibleWarning>
+  <ModsMismatchWarningTitle>Mod tidak cocok</ModsMismatchWarningTitle>
+  <ModsMismatchWarningText>File ini disimpan dengan kumpulan mod aktif yang berbeda dari mod yang sedang dijalankan. Hal ini mungkin menimbulkan masalah, tergantung fungsi mod tersebut.</ModsMismatchWarningText>
+  <ModsMismatchOrderChanged>Tidak ada mod yang ditambahkan atau dihapus, tetapi urutan daftar mod berubah.</ModsMismatchOrderChanged>
+  <ConfirmLoadSaveList>Yakin ingin memuat daftar mod dari file penyimpanan ini?</ConfirmLoadSaveList>
+  <ConfirmResolutionChange>Kamu mengubah pengaturan layar. Apakah pengaturan baru berfungsi dengan baik?\n\nDikembalikan otomatis dalam {0}...</ConfirmResolutionChange>
+  <ResolutionKeep>Pertahankan</ResolutionKeep>
+  <ResolutionRevert>Kembalikan</ResolutionRevert>
+  <ConfirmPermanentlyDisableDevMode>Yakin ingin menonaktifkan mode pengembangan secara permanen di komputer ini?\n\nPilihan ini ditujukan bagi pemain yang ingin pengalaman bermain murni tanpa godaan menggunakan alat pengembangan untuk mendapat keuntungan.\n\nMode pengembangan dapat diaktifkan kembali, tetapi harus dengan mengedit file konfigurasi secara manual. Kamu perlu mencari di internet untuk mengetahui caranya.</ConfirmPermanentlyDisableDevMode>
+  <ConfirmResetLearningHelper>Yakin ingin mengatur ulang panduan belajar?\n\nSemua catatan konsep yang telah dipelajari akan dihapus dan sistem akan mengajarkan semuanya dari awal.</ConfirmResetLearningHelper>
+  <RestartAfterImportingLegacyBackstoryTanslations>Backstory kini diterapkan sebagai def dan semua terjemahan backstory lama telah diimpor ke terjemahan def. File {0} telah diimpor dan dipindahkan ke {1}. File tersebut kini dapat dihapus.\n\nMulai ulang game agar perubahan diterapkan.</RestartAfterImportingLegacyBackstoryTanslations>
+  <SelectedCharactersMustInclude>Harus mencakup tepat {SUMMARY}</SelectedCharactersMustInclude>
+  <SelectedCharactersMustBeOfAllowedDevelopmentalStages>Semua kolonis harus berada pada tahap perkembangan {0}</SelectedCharactersMustBeOfAllowedDevelopmentalStages>
+  <SelectedCharacterMustBeCapableOf>Setidaknya satu kolonis harus mampu melakukan {0}</SelectedCharacterMustBeCapableOf>
+  <MapWinterWarning>Peringatan: Kamu akan mendarat pada musim dingin. Bertahan hidup bisa sulit atau hampir mustahil. Jika tidak berniat menghadapi tantangan ekstrem, pilih musim lain.</MapWinterWarning>
+  <MapSizePerformanceWarning>Game dirancang untuk dimainkan pada ukuran peta sedang. Ukuran ini menyediakan banyak ruang!\n\nPeta besar bukan hanya menurunkan kinerja, tetapi juga merusak rancangan permainan. AI akan membuat keputusan buruk dan keseimbangan game akan sangat terganggu. Ukuran ini disertakan hanya untuk tradisi dan pengujian; jangan gunakan tanpa alasan khusus.</MapSizePerformanceWarning>
+  <MapSize>Ukuran peta</MapSize>
+  <MapSizeDesc>{0}x{0} ({1} petak)</MapSizeDesc>
+  <MapSizeSmall>Kecil</MapSizeSmall>
+  <MapSizeMedium>Sedang</MapSizeMedium>
+  <MapSizeLarge>Besar</MapSizeLarge>
+  <MapSizeExtreme>Ekstrem (uji)</MapSizeExtreme>
+  <MapStartSeason>Musim awal</MapStartSeason>
+  <MapStartSeasonDefault>Otomatis</MapStartSeasonDefault>
+  <Notice>Pemberitahuan</Notice>
+  <Suspended>Ditangguhkan</Suspended>
+  <NotSuspended>Tidak ditangguhkan</NotSuspended>
+  <SuspendedAllCaps>DITANGGUHKAN</SuspendedAllCaps>
+  <RepeatCount>Ulangi:</RepeatCount>
+  <Forever>Selamanya</Forever>
+  <Details>Rincian</Details>
+  <IngredientSearchRadius>Radius bahan</IngredientSearchRadius>
+  <CurrentlyHave>Jumlah saat ini</CurrentlyHave>
+  <CountingProducts>Menghitung</CountingProducts>
+  <Infinite>Tak terbatas</Infinite>
+  <AllowedSkillRange>Keahlian {0} yang diizinkan</AllowedSkillRange>
+  <IncompatibleLower>tidak kompatibel</IncompatibleLower>
+  <AnyWorker>Pekerja mana saja</AnyWorker>
+  <Unlimited>Tanpa batas</Unlimited>
+  <RecipeCannotHaveTargetCount>(Resep ini tidak dapat memiliki jumlah sasaran karena hasilnya beragam atau tidak dapat diprediksi.)</RecipeCannotHaveTargetCount>
+  <WorkAmount>Jumlah pekerjaan</WorkAmount>
+  <MinimumSkills>Keahlian minimum:</MinimumSkills>
+  <BillRequires>Memerlukan</BillRequires>
+  <BillNutrition>nutrisi</BillNutrition>
+  <BillRequiresMayVary>Catatan: Bahan bervolume kecil seperti emas memerlukan jumlah {0}x lipat.</BillRequiresMayVary>
+  <ThisIsSmallVolume>Ini adalah bahan bervolume kecil. Artinya, setiap "unit" hanya sebesar 1/{0} bahan bervolume normal. Jadi, untuk memenuhi kebutuhan bahan yang sama, kamu perlu jumlah {0}x lipat dari biasanya.</ThisIsSmallVolume>
+  <UsableIngredients>bahan</UsableIngredients>
+  <BillRepeatTargetCountShort>Sampai {0}</BillRepeatTargetCountShort>
+  <PauseWhenSatisfied>Jeda jika terpenuhi</PauseWhenSatisfied>
+  <UnpauseWhenYouHave>Lanjutkan jika berjumlah</UnpauseWhenYouHave>
+  <Paused>dijeda</Paused>
+  <Unpause>Lanjutkan</Unpause>
+  <IncludeEquipped>Hitung yang dikenakan</IncludeEquipped>
+  <IncludeTainted>Hitung yang tercemar</IncludeTainted>
+  <LimitToAllowedStuff>Hanya bahan yang diizinkan</LimitToAllowedStuff>
+  <IncludeFromAll>Cari di semua tempat</IncludeFromAll>
+  <IncludeSpecific>Cari di {0}</IncludeSpecific>
+  <StockpilePlural>Gudang penyimpanan</StockpilePlural>
+  <ShelfPlural>Rak</ShelfPlural>
+  <GroupPlural>Kelompok</GroupPlural>
+  <Damage>Kerusakan</Damage>
+  <ArmorPenetration>Penetrasi zirah</ArmorPenetration>
+  <ArmorPenetrationExplanation>Penetrasi zirah adalah jumlah zirah yang diabaikan senjata ini setiap kali mengenai sasaran.\n\nJika penetrasi zirah melebihi zirah sasaran, sasaran dianggap tanpa zirah. Jika tidak, nilai penetrasi zirah dikurangi dari zirah sasaran.</ArmorPenetrationExplanation>
+  <BuildingDamageFactor>Faktor kerusakan bangunan</BuildingDamageFactor>
+  <BuildingDamageFactorExplanation>Kerusakan pada semua bangunan dikalikan dengan nilai ini.</BuildingDamageFactorExplanation>
+  <BuildingDamageFactorImpassable>Faktor kerusakan bangunan (tak dapat dilalui)</BuildingDamageFactorImpassable>
+  <BuildingDamageFactorImpassableExplanation>Kerusakan pada semua bangunan yang tak dapat dilalui dikalikan dengan nilai ini.</BuildingDamageFactorImpassableExplanation>
+  <BuildingDamageFactorPassable>Faktor kerusakan bangunan (dapat dilalui)</BuildingDamageFactorPassable>
+  <BuildingDamageFactorPassableExplanation>Kerusakan pada semua bangunan yang dapat dilalui dikalikan dengan nilai ini.</BuildingDamageFactorPassableExplanation>
+  <Accuracy>Akurasi</Accuracy>
+  <BurstShotCount>Jumlah tembakan beruntun</BurstShotCount>
+  <WarmupTime>Waktu persiapan</WarmupTime>
+  <MeleeWarmupTime>Persiapan serangan jarak dekat</MeleeWarmupTime>
+  <RangedWarmupTime>Waktu membidik</RangedWarmupTime>
+  <CooldownTime>Waktu jeda</CooldownTime>
+  <DisarmedTime>Waktu dilucuti</DisarmedTime>
+  <ChargingTime>Waktu pengisian</ChargingTime>
+  <ChargingNext>Pengisian berikutnya (untuk {1}) dalam: {0}\nSiklus pengisian: {2}</ChargingNext>
+  <ShutDown>Mati</ShutDown>
+  <BurstShotFireRate>Laju tembakan</BurstShotFireRate>
+  <Range>Jangkauan</Range>
+  <StoppingPower>Daya henti</StoppingPower>
+  <StoppingPowerExplanation>Serangan senjata ini akan membuat sasaran terhuyung dan memperlambat gerakannya selama beberapa detik.\n\nSasaran dengan ukuran tubuh lebih besar daripada daya henti tidak akan terpengaruh.</StoppingPowerExplanation>
+  <DirectHitChance>Peluang kena langsung</DirectHitChance>
+  <MissRadius>Radius meleset</MissRadius>
+  <GrowsWild>Tumbuh liar</GrowsWild>
+  <Harvestable>Dapat dipanen</Harvestable>
+  <LimitedLifespan>Umur terbatas</LimitedLifespan>
+  <GrowingTime>Waktu tumbuh</GrowingTime>
+  <HarvestYield>Hasil panen</HarvestYield>
+  <MinGrowthTemperature>Suhu tumbuh minimum</MinGrowthTemperature>
+  <MaxGrowthTemperature>Suhu tumbuh maksimum</MaxGrowthTemperature>
+  <GrowingTimeDesc>Tanaman hanya tumbuh selama sebagian hari dan hanya jika mendapat cahaya.\n\nStatistik ini mengukur waktu yang perlu dihabiskan tanaman untuk benar-benar tumbuh hingga ukuran penuh.\n\nWaktu tumbuh sebenarnya biasanya sekitar dua kali lebih lama.\nSuhu rendah juga memperlambat pertumbuhan tanaman.</GrowingTimeDesc>
+  <Days>hari</Days>
+  <MinGrowingSkillToSow>Keahlian Bertani minimum untuk menanam</MinGrowingSkillToSow>
+  <FertilityRequirement>Kebutuhan kesuburan</FertilityRequirement>
+  <FertilitySensitivity>Sensitivitas kesuburan</FertilitySensitivity>
+  <LightRequirement>Kebutuhan cahaya</LightRequirement>
+  <Attributes>Atribut</Attributes>
+  <LifeSpan>Masa hidup</LifeSpan>
+  <Nutrition>Nutrisi</Nutrition>
+  <Joy>Rekreasi</Joy>
+  <FoodQuality>Kualitas makanan</FoodQuality>
+  <WalkSpeedProperty>Kecepatan berjalan</WalkSpeedProperty>
+  <MinFoodQuality>Kualitas makanan minimum</MinFoodQuality>
+  <Diet>Pola makan</Diet>
+  <NutritationEatenPerDay>Kebutuhan nutrisi per hari</NutritationEatenPerDay>
+  <LeatherType>Jenis kulit</LeatherType>
+  <BodySize>Ukuran tubuh</BodySize>
+  <Growth>Pertumbuhan</Growth>
+  <RecruitDifficulty>Kesulitan perekrutan</RecruitDifficulty>
+  <MarketValue>Harga dasar</MarketValue>
+  <Covers>Menutupi</Covers>
+  <CreatedAt>Dibuat di</CreatedAt>
+  <Layer>Lapisan</Layer>
+  <CoverEffectiveness>Efektivitas perlindungan</CoverEffectiveness>
+  <CoverEffectivenessExplanation>Efektivitas benda ini sebagai perlindungan dalam baku tembak.\n\nPersentase lebih tinggi akan menahan lebih banyak tembakan.</CoverEffectivenessExplanation>
+  <MedicineXpGainFactor>Faktor perolehan pengalaman</MedicineXpGainFactor>
+  <MoodChange>Perubahan suasana hati</MoodChange>
+  <Wildness>Sifat liar</Wildness>
+  <WildnessExplanation>Makhluk yang lebih liar secara alami lebih sulit dijinakkan, dilatih, dan ditangani.</WildnessExplanation>
+  <TrainingDecayInterval>Interval penurunan pelatihan</TrainingDecayInterval>
+  <TamenessWillNotDecay>Kejinakan hewan dengan tingkat keliaran sangat rendah tidak akan berkurang.</TamenessWillNotDecay>
+  <TamenessWillNotDecayFenceBlocked>Kejinakan hewan yang dapat dipelihara di balik pagar tidak akan berkurang.</TamenessWillNotDecayFenceBlocked>
+  <TimeRecordsCategory>Waktu</TimeRecordsCategory>
+  <MiscRecordsCategory>Lain-lain</MiscRecordsCategory>
+  <Chemical>Zat kimia</Chemical>
+  <HighGain>Peningkatan tinggi per dosis</HighGain>
+  <HighFallRate>Laju penurunan tinggi</HighFallRate>
+  <HighDuration>Durasi tinggi per dosis</HighDuration>
+  <ToleranceGain>Peningkatan toleransi per dosis</ToleranceGain>
+  <ToleranceFallRate>Laju penurunan toleransi</ToleranceFallRate>
+  <MinimumToleranceForAddiction>Toleransi minimum untuk kecanduan baru</MinimumToleranceForAddiction>
+  <SafeDoseInterval>Jeda dosis aman untuk dewasa</SafeDoseInterval>
+  <AgeXToY>usia {0}-{1}</AgeXToY>
+  <AgePlus>usia {0}+</AgePlus>
+  <Addictiveness>Peluang kecanduan baru</Addictiveness>
+  <AddictionSeverityInitial>Tingkat keparahan awal kecanduan</AddictionSeverityInitial>
+  <AddictionSeverityPerDose>Tingkat keparahan kecanduan per dosis</AddictionSeverityPerDose>
+  <AddictionNeedOffset>Pemenuhan kebutuhan kecanduan per dosis</AddictionNeedOffset>
+  <AddictionNeedFallRate>Laju penurunan kebutuhan kecanduan</AddictionNeedFallRate>
+  <AddictionNeedDoseInterval>Jeda dosis kebutuhan kecanduan</AddictionNeedDoseInterval>
+  <AddictionRecoveryTime>Waktu pemulihan kecanduan</AddictionRecoveryTime>
+  <AddictionCost>Biaya kecanduan</AddictionCost>
+  <RandomODChance>Peluang overdosis acak</RandomODChance>
+  <AlwaysSafe>Selalu aman</AlwaysSafe>
+  <NeverSafe>Tidak pernah aman</NeverSafe>
+  <PerDay>{0} / hari</PerDay>
+  <PerHour>{0} / jam</PerHour>
+  <XpPerHour>{0} XP / jam</XpPerHour>
+  <PackAnimal>Hewan pengangkut</PackAnimal>
+  <PackAnimalExplanation>Apakah hewan ini cocok untuk membawa barang dalam karavan menempuh jarak jauh.</PackAnimalExplanation>
+  <Skill>Keahlian</Skill>
+  <SurgerySuccessChanceFactor>Pengali peluang keberhasilan</SurgerySuccessChanceFactor>
+  <SurgeryDeathOnFailChance>Peluang kematian saat gagal</SurgeryDeathOnFailChance>
+  <WorkSpeedStat>Kecepatan kerja ditentukan oleh</WorkSpeedStat>
+  <EfficiencyStat>Jumlah hasil ditentukan oleh</EfficiencyStat>
+  <SkillRequiredToBuild>Memerlukan keahlian {0}</SkillRequiredToBuild>
+  <SkillRequiredToBuildExplanation>Memerlukan tingkat {0} ini untuk membangun.</SkillRequiredToBuildExplanation>
+  <NuzzleInterval>Jeda bermanja</NuzzleInterval>
+  <NuzzleIntervalExplanation>Rata-rata seberapa sering hewan akan bermanja dengan kolonis yang bersahabat.\n\nBermanja adalah perilaku banyak spesies hewan, yaitu hewan menempelkan hidung atau moncongnya pada kawan sebagai tanda kasih sayang.\nKebanyakan manusia menganggapnya lucu dan suasana hati mereka akan membaik selama beberapa waktu.</NuzzleIntervalExplanation>
+  <HarmedRevengeChance>Peluang membalas saat terluka</HarmedRevengeChance>
+  <HarmedRevengeChanceExplanation>Peluang makhluk ini menyerang saat terluka.\n\nPeluang ini meningkat hingga tiga kali lipat jika penyerang berada lebih dekat.\n\nPeluang ini diterapkan setiap kali makhluk menerima kerusakan. Artinya, senjata dengan laju tembak lebih lambat dan kerusakan lebih tinggi cenderung lebih kecil kemungkinannya memicu serangan balasan saat berburu.</HarmedRevengeChanceExplanation>
+  <TameFailedRevengeChance>Peluang membalas saat penjinakan gagal</TameFailedRevengeChance>
+  <TerrainRequirement>Persyaratan medan</TerrainRequirement>
+  <Supports>Menopang</Supports>
+  <TrapArmorPenetration>Penetrasi zirah perangkap</TrapArmorPenetration>
+  <RearmCost>Biaya mempersenjatai ulang</RearmCost>
+  <RearmCostExplanation>Sumber daya yang dibutuhkan untuk mempersenjatai ulang meriam otomatis ini</RearmCostExplanation>
+  <RearmCostExplanationDifficulty>dipengaruhi tingkat kesulitan</RearmCostExplanationDifficulty>
+  <ShotsBeforeRearm>Tembakan sebelum mempersenjatai ulang</ShotsBeforeRearm>
+  <ShotsBeforeRearmExplanation>Jumlah tembakan yang dapat dilepaskan meriam otomatis ini sebelum harus dipersenjatai ulang.</ShotsBeforeRearmExplanation>
+  <PowerConsumption>Konsumsi daya</PowerConsumption>
+  <Target>Sasaran</Target>
+  <AbilityTargetDesc>Jenis sasaran yang dapat dikenai kemampuan ini.</AbilityTargetDesc>
+  <TargetHuman>manusia</TargetHuman>
+  <TargetAnimal>hewan</TargetAnimal>
+  <TargetSelf>diri sendiri</TargetSelf>
+  <TargetGround>tanah</TargetGround>
+  <ClickToLearnMore>Klik untuk mempelajari lebih lanjut.</ClickToLearnMore>
+  <ClickToViewFactions>Klik untuk melihat faksi.</ClickToViewFactions>
+  <MeditationFocuses>jenis fokus meditasi</MeditationFocuses>
+  <MeditationFocusesUnlocked>Membuka jenis fokus meditasi</MeditationFocusesUnlocked>
+  <MeditationFocusesPawnDesc>Jenis fokus meditasi yang dapat digunakan orang ini. Saat bermeditasi, seseorang dapat berfokus pada objek untuk meningkatkan perolehan fokus psi, tetapi hanya jika objek itu menawarkan jenis fokus yang dapat ia gunakan. Jenis meditasi setiap orang ditentukan oleh latar belakang, ciri, kedudukan sosial, dan sebagainya.</MeditationFocusesPawnDesc>
+  <MeditationFocusesDesc>Jenis fokus meditasi yang ditawarkan objek ini. Orang yang bermeditasi dapat berfokus pada objek ini untuk meningkatkan perolehan fokus psi, tetapi hanya jika ia dapat menggunakan salah satu jenis meditasinya. Setiap orang dapat menggunakan jenis meditasi yang berbeda, bergantung pada latar belakang, ciri, kedudukan sosial, dan sebagainya.</MeditationFocusesDesc>
+  <MeditationFocusCanUse>Dapat menggunakan jenis fokus {0} karena</MeditationFocusCanUse>
+  <MeditationFocusObjects>objek fokus {0}</MeditationFocusObjects>
+  <MeditationFocusEnabledByTitle>memiliki gelar: {TITLE} ({FACTION_name}).</MeditationFocusEnabledByTitle>
+  <MeditationFocusEnabledByChildhood>memiliki masa kanak-kanak</MeditationFocusEnabledByChildhood>
+  <MeditationFocusEnabledByAdulthood>memiliki masa dewasa</MeditationFocusEnabledByAdulthood>
+  <MeditationFocusEnabledByTrait>memiliki ciri</MeditationFocusEnabledByTrait>
+  <MeditationFocusEnabledByHediff>memiliki kondisi kesehatan</MeditationFocusEnabledByHediff>
+  <MeditationFocusDisabledByTrait>tidak memiliki ciri</MeditationFocusDisabledByTrait>
+  <EnablesMeditationFocusType>Mengaktifkan jenis fokus meditasi</EnablesMeditationFocusType>
+  <PositiveBuysNegativeSells>Angka positif berarti membeli.\nAngka negatif berarti menjual.</PositiveBuysNegativeSells>
+  <BuyPriceDesc>Harga yang kamu bayar untuk membeli ini.</BuyPriceDesc>
+  <SellPriceDesc>Harga yang kamu terima saat menjual ini.</SellPriceDesc>
+  <PriceTypeDesc>Untuk barang ini, harga tersebut adalah {0}.</PriceTypeDesc>
+  <ColonyCount>Jumlah barang ini yang tersedia untuk diperdagangkan di koloni.\n\nKamu hanya dapat menjual barang kepada pedagang orbital jika mereka berada dekat suar perdagangan orbital.</ColonyCount>
+  <TraderCount>Jumlah barang ini yang dimiliki pedagang untuk diperdagangkan.</TraderCount>
+  <AcceptButton>Terima</AcceptButton>
+  <LoadSelected>Muat yang dipilih</LoadSelected>
+  <ResetButton>Atur ulang</ResetButton>
+  <CancelButton>Batal</CancelButton>
+  <CloseButton>Tutup</CloseButton>
+  <YourTradeableSilver>Perak yang dapat diperdagangkan: {0}</YourTradeableSilver>
+  <YourTradeableSilverTip>Kamu hanya dapat berdagang menggunakan perak yang berada dekat suar perdagangan orbital dan tidak tertutup atap.</YourTradeableSilverTip>
+  <TraderHasNoMore>Pedagang kehabisan barang.</TraderHasNoMore>
+  <ColonyHasNoMore>Tidak ada lagi yang bisa dijual.</ColonyHasNoMore>
+  <TraderWillNotTrade>Pedagang tidak mau membeli ini.</TraderWillNotTrade>
+  <Negotiator>Negosiator</Negotiator>
+  <NegotiatorTradeDialogInfo>Negosiator: {0} (+{1})</NegotiatorTradeDialogInfo>
+  <NegotiatorTalkingImpaired>Negosiatormu {1_labelShort} tidak dapat berbicara dengan baik karena kondisi kesehatannya buruk.</NegotiatorTalkingImpaired>
+  <NegotiatorHearingImpaired>Negosiatormu {1_labelShort} tidak dapat mendengar dengan baik karena kondisi kesehatannya buruk.</NegotiatorHearingImpaired>
+  <NegotiatorCapacityImpaired>Ini akan memengaruhi harga perdagangan.\n\nPertimbangkan untuk menggunakan negosiator yang lebih sehat.</NegotiatorCapacityImpaired>
+  <ConfirmTraderShortFunds>Pedagang tidak memiliki cukup perak untuk membayar transaksi ini sepenuhnya. Tetap lanjutkan?</ConfirmTraderShortFunds>
+  <SortBy>Urutkan berdasarkan</SortBy>
+  <TraderTypePrice>jenis pedagang</TraderTypePrice>
+  <Selling>menjual</Selling>
+  <Buying>membeli</Buying>
+  <ItemSellPriceFactor>pengali harga jual barang</ItemSellPriceFactor>
+  <DifficultyLevel>tingkat kesulitan</DifficultyLevel>
+  <PostCurve>kurva pascapemrosesan global</PostCurve>
+  <YourNegotiatorBonus>Bonus negosiatormu</YourNegotiatorBonus>
+  <TradeWithFactionBaseBonus>Bonus berdagang dengan markas faksi</TradeWithFactionBaseBonus>
+  <JoinsAsSlave>Bergabung sebagai budak</JoinsAsSlave>
+  <JoinsAsColonist>Bergabung sebagai kolonis</JoinsAsColonist>
+  <JoinsAsSlaveDesc>Jika dibeli, orang ini akan bergabung dengan kolonimu sebagai budak.</JoinsAsSlaveDesc>
+  <JoinsAsColonistDesc>Jika dibeli, orang ini akan bergabung dengan kolonimu sebagai kolonis.</JoinsAsColonistDesc>
+  <TradingDrugsBonus>Bonus berdagang obat</TradingDrugsBonus>
+  <minimum>minimum</minimum>
+  <FinalPrice>Harga akhir</FinalPrice>
+  <GiftModeTip>Mode hadiah - berikan hadiah kepada {0}.</GiftModeTip>
+  <TradeModeTip>Kembali ke mode perdagangan.</TradeModeTip>
+  <TradeCaravanRequestDeniedDueTitle>{FACTION_name} tidak bersedia mengirim karavan karena {NEGOTIATOR_nameDef} tidak memiliki gelar {TITLE} yang diwajibkan.</TradeCaravanRequestDeniedDueTitle>
+  <OrbitalTradeRequestDeniedDueTitle>{FACTION_name} tidak bersedia mengirim pedagang orbital karena {NEGOTIATOR_nameDef} tidak memiliki gelar {TITLE} yang diwajibkan.</OrbitalTradeRequestDeniedDueTitle>
+  <SellableItemsTitle>Barang yang akan dibeli pedagang ini</SellableItemsTitle>
+  <TraderNotVisitedYet>Belum pernah dikunjungi - stok tidak diketahui</TraderNotVisitedYet>
+  <TraderRestockedSinceLastVisit>Stok diisi ulang sejak kunjungan terakhirmu</TraderRestockedSinceLastVisit>
+  <NextTraderRestock>Pengisian ulang berikutnya: {0} hari</NextTraderRestock>
+  <PawnsTabShort>Makhluk</PawnsTabShort>
+  <SelectCaravanOrigin>Pilih koloni untuk mengirim karavan</SelectCaravanOrigin>
+  <SelectCaravanDesc>Kirim karavan dari {0}.</SelectCaravanDesc>
+  <SelectCaravanColonists>Kolonis</SelectCaravanColonists>
+  <FormCaravan>Bentuk karavan</FormCaravan>
+  <Send>Kirim</Send>
+  <FormCaravanColonyThingCountTip>Jumlah yang tersedia untuk dibawa karavan.</FormCaravanColonyThingCountTip>
+  <TransporterColonyThingCountTip>Jumlah yang tersedia untuk diangkut.</TransporterColonyThingCountTip>
+  <TransferMapPortalColonyThingCountTip>Jumlah yang tersedia untuk dipindahkan.</TransferMapPortalColonyThingCountTip>
+  <PawnsTab>Orang dan hewan</PawnsTab>
+  <ItemsTab>Barang</ItemsTab>
+  <TravelSupplies>Perbekalan perjalanan</TravelSupplies>
+  <CaravanMustHaveAtLeastOneColonist>Kamu harus menugaskan setidaknya satu kolonis yang tidak terkapar.</CaravanMustHaveAtLeastOneColonist>
+  <CaravanCouldNotFindExitSpot>Lokasi keluar yang dipilih ({0}) tidak dapat diakses.</CaravanCouldNotFindExitSpot>
+  <CaravanCouldNotFindPackingSpot>Tidak dapat menemukan tempat pemuatan yang valid. Pastikan lokasi keluar yang dipilih ({0}) dapat diakses.</CaravanCouldNotFindPackingSpot>
+  <CaravanCouldNotFindReachableExitSpot>Peringatan: Beberapa kolonis yang ditugaskan tidak dapat mencapai lokasi keluar ({0}).</CaravanCouldNotFindReachableExitSpot>
+  <CaravanRoamerCannotReachSpots>{1_labelShort} tidak dapat mencapai tempat pemuatan atau lokasi keluar saat dituntun oleh kolonis yang ditugaskan.</CaravanRoamerCannotReachSpots>
+  <CaravanItemIsUnreachableSingle>Tidak satu pun kolonis yang ditugaskan dapat mencapai {0}.</CaravanItemIsUnreachableSingle>
+  <CaravanItemIsUnreachableMulti>Tidak satu pun kolonis yang ditugaskan dapat mencapai {0}x {1}.</CaravanItemIsUnreachableMulti>
+  <TooBigCaravanMassUsage>Karavan tidak dapat membawa beban sebanyak itu.</TooBigCaravanMassUsage>
+  <CaravanMassUsageTooltip>Termasuk barang bawaan dan barang yang dikenakan. Beban di bawah batas maksimum memberi bonus kecepatan.</CaravanMassUsageTooltip>
+  <CaravanVisibilityTip>Visibilitas menunjukkan seberapa mudah karavanmu terlihat.\n\nNilai ini mengalikan peluang karavanmu disergap musuh.\n\nVisibilitas tidak memengaruhi kemampuanmu menemukan sesuatu.\n\nVisibilitas dihitung dari total ukuran tubuh semua orang dan hewan di karavan.</CaravanVisibilityTip>
+  <DaysWorthOfFood>Persediaan makanan (hari)</DaysWorthOfFood>
+  <DaysWorthOfFoodInfoRot>membusuk dalam {0}</DaysWorthOfFoodInfoRot>
+  <InfiniteDaysWorthOfFoodInfo>Tak terbatas</InfiniteDaysWorthOfFoodInfo>
+  <DaysWorthOfFoodTooltip>Perkiraan jumlah hari hingga setidaknya satu orang atau hewan kehabisan makanan. Tiap spesies memiliki pola makan berbeda, jadi sebagian mungkin kehabisan lebih dahulu. Nilai ini dihitung lebih akurat setelah rute dipilih.\n\nDipengaruhi oleh:\n  - Inventaris makhluk saat ini\n  - Jenis dan jumlah makanan yang dibawa\n  - Anggota karavan dan pola makan mereka\n  - Laju mencari makan\n  - Kemampuan hewan merumput\n  - Waktu hingga makanan membusuk\n  - Cuaca panas mempercepat pembusukan makanan</DaysWorthOfFoodTooltip>
+  <DaysWorthOfFoodTooltip_OnlyFirstWaypoint>(hanya titik jalan pertama yang diperhitungkan)</DaysWorthOfFoodTooltip_OnlyFirstWaypoint>
+  <DaysWorthOfFoodWarningDialog>Karavanmu hanya memiliki persediaan makanan untuk {0} hari dan akan segera kelaparan.</DaysWorthOfFoodWarningDialog>
+  <DaysWorthOfFoodDietWarningDialog>Pola makan sebagian orang tidak mengizinkan sebagian besar makanan di karavanmu. Jika mereka terpaksa memakannya karena lapar, suasana hati mereka akan memburuk.</DaysWorthOfFoodDietWarningDialog>
+  <DaysWorthOfFoodWarningDialog_NoFood>Karavanmu tidak memiliki makanan dan akan segera kelaparan.</DaysWorthOfFoodWarningDialog_NoFood>
+  <ForagedFoodPerDayTip>Rata-rata jumlah makanan yang dikumpulkan orang-orangmu setiap hari. Nilai ini berubah saat kalian melewati bioma dengan hasil pengumpulan berbeda.</ForagedFoodPerDayTip>
+  <ForagedFoodPerDay>Makanan yang dikumpulkan per hari</ForagedFoodPerDay>
+  <CaravanFoodWillRotSoonWarningDialog>Sebagian besar makanan karavan akan segera membusuk.</CaravanFoodWillRotSoonWarningDialog>
+  <CaravanIncapableOfSocial>Tidak ada anggota karavanmu yang mampu berdiplomasi atau berdagang.</CaravanIncapableOfSocial>
+  <CaravanAreYouSure>Yakin ingin membentuk karavan ini?</CaravanAreYouSure>
+  <MessageMustChooseRouteFirst>Kamu harus memilih rute karavan terlebih dahulu.</MessageMustChooseRouteFirst>
+  <MessageNoValidExitTile>Karavanmu tidak dapat meninggalkan area ini. Pastikan setidaknya satu sisi dapat dilalui.</MessageNoValidExitTile>
+  <ItemWeightTip>Berat barang ini.</ItemWeightTip>
+  <MarketValueTip>Nilai pasar</MarketValueTip>
+  <DaysUntilRotTip>Jumlah hari hingga barang ini mulai membusuk berdasarkan suhu rata-rata area ini.</DaysUntilRotTip>
+  <ItemNutritionTip>Jumlah nutrisi yang diberikan makanan ini.\n\nSebagai acuan: orang dewasa membutuhkan {0} nutrisi per hari.</ItemNutritionTip>
+  <AnimalCanGrazeTip>Hewan ini dapat merumput dari lingkungan alih-alih memakan makanan yang dibawa. Merumput hanya dapat dilakukan di bioma dan rentang suhu tertentu.</AnimalCanGrazeTip>
+  <NutritionForagedPerDayTip>Nutrisi yang dikumpulkan per hari. Jumlah sebenarnya juga dipengaruhi kemampuan bioma menyediakan makanan.\n\n{0}</NutritionForagedPerDayTip>
+  <NutritionEatenPerDayTip>Nutrisi yang dimakan per hari. Sebagai acuan, makanan sederhana mengandung {0} nutrisi.</NutritionEatenPerDayTip>
+  <CanEat>Dapat dimakan</CanEat>
+  <Legend>Keterangan</Legend>
+  <MassCarriedSimple>Beban bawaan</MassCarriedSimple>
+  <MassCapacity>Kapasitas beban</MassCapacity>
+  <Mass>Massa</Mass>
+  <CaravanMass>Massa karavan</CaravanMass>
+  <EquipmentAndApparelMass>Massa perlengkapan dan pakaian</EquipmentAndApparelMass>
+  <InventoryMass>Massa inventaris</InventoryMass>
+  <CaravanFormationProcessStarted>Kolonis sekarang akan mengumpulkan barang dan meninggalkan area.</CaravanFormationProcessStarted>
+  <ReformCaravan>Bentuk ulang karavan</ReformCaravan>
+  <ColonistsSection>Kolonis</ColonistsSection>
+  <PrisonersSection>Tahanan</PrisonersSection>
+  <CaptureSection>Tangkap</CaptureSection>
+  <AnimalsSection>Hewan</AnimalsSection>
+  <ChooseRouteButton>Pilih rute</ChooseRouteButton>
+  <ChangeRouteButton>Ubah rute</ChangeRouteButton>
+  <AbandonButton>Tinggalkan</AbandonButton>
+  <CaravanMovementSpeed>Kecepatan gerak</CaravanMovementSpeed>
+  <TilesPerDay>petak/hari</TilesPerDay>
+  <TilesPerDayImmobile>Tidak ada - terlalu berat</TilesPerDayImmobile>
+  <TilesPerDayImmobileShort>Tidak ada</TilesPerDayImmobileShort>
+  <CaravanMovementSpeedTip>Kecepatan gerak bergantung pada massa bawaan, hewan tunggangan, dan tingkat kesulitan medan.</CaravanMovementSpeedTip>
+  <AnimalsWillBeAbleToGraze>Hewan dapat merumput</AnimalsWillBeAbleToGraze>
+  <AnimalsCanGraze>Hewan dapat merumput</AnimalsCanGraze>
+  <PossibleToGrazeFor>(selama {0} hari lagi)</PossibleToGrazeFor>
+  <PossibleToGrazeForever>(selamanya)</PossibleToGrazeForever>
+  <CantGrazeBecauseOfBiome>({0})</CantGrazeBecauseOfBiome>
+  <CantGrazeBecauseOfTemp>(terlalu dingin selama {0} hari lagi)</CantGrazeBecauseOfTemp>
+  <TotalNutrition>Total nutrisi</TotalNutrition>
+  <CaravanNotMoving>Tidak bergerak</CaravanNotMoving>
+  <ForagedNutritionPerDay>Nutrisi yang dikumpulkan per hari</ForagedNutritionPerDay>
+  <FactionType>Jenis faksi</FactionType>
+  <TotalBodySize>Total ukuran tubuh</TotalBodySize>
+  <AutomaticallySelectTravelSupplies>Pilih perbekalan perjalanan otomatis</AutomaticallySelectTravelSupplies>
+  <CaravanAnimalSick>Hewan ini sakit. Hewan ini menderita penyakit berikut</CaravanAnimalSick>
+  <SplitCaravan>Pisahkan karavan</SplitCaravan>
+  <SourceCaravanMustHaveAtLeastOneColonist>Kamu harus menyisakan setidaknya satu kolonis yang tidak terkapar.</SourceCaravanMustHaveAtLeastOneColonist>
+  <SplitCaravanThingCountTip>Jumlah barang ini yang siap diberikan karavan kepada karavan baru.</SplitCaravanThingCountTip>
+  <ConfirmAttackFriendlyFaction>Yakin ingin menyerang {0}?\n\nIni akan membuat {1} memusuhimu, dan mereka pada akhirnya akan menyerbu kolonimu!</ConfirmAttackFriendlyFaction>
+  <LoadTransporters>Muat {0}</LoadTransporters>
+  <TooBigTransportersMassUsage>Orang dan barang yang ditugaskan terlalu berat untuk kapsul transportasi.</TooBigTransportersMassUsage>
+  <TooBigTransporterSingleMassUsage>Orang dan barang yang ditugaskan terlalu berat untuk pesawat ulang-alik.</TooBigTransporterSingleMassUsage>
+  <CantSendEmptyTransportPods>Kamu tidak dapat mengirim kapsul transportasi kosong.</CantSendEmptyTransportPods>
+  <CantSendEmptyTransporterSingle>Kamu tidak dapat mengirim pesawat ulang-alik kosong.</CantSendEmptyTransporterSingle>
+  <PawnCantReachTransporters>{1_labelShort} tidak dapat mencapai kapsul transportasi.</PawnCantReachTransporters>
+  <PawnCantReachTransporterSingle>{1_labelShort} tidak dapat mencapai pesawat ulang-alik.</PawnCantReachTransporterSingle>
+  <TransporterItemIsUnreachableSingle>Tidak ada jalur antara kapsul transportasi dan {0}.</TransporterItemIsUnreachableSingle>
+  <TransporterSingleItemIsUnreachableSingle>Tidak ada jalur antara pesawat ulang-alik dan {0}.</TransporterSingleItemIsUnreachableSingle>
+  <TransporterItemIsUnreachableMulti>Tidak ada jalur antara kapsul transportasi dan {0}x {1}.</TransporterItemIsUnreachableMulti>
+  <TransporterSingleItemIsUnreachableMulti>Tidak ada jalur antara pesawat ulang-alik dan {0}x {1}.</TransporterSingleItemIsUnreachableMulti>
+  <TransporterSingleTooManyColonists>Maksimal hanya {0} kolonis yang diizinkan.</TransporterSingleTooManyColonists>
+  <SocialSkillIs>Keahlian Sosial: {0}</SocialSkillIs>
+  <ResearchFinished>Penelitian selesai: {0}</ResearchFinished>
+  <ResearchScreen>Layar penelitian</ResearchScreen>
+  <ResearchUnknownProjectRevealed>Dengan meneliti {0}, kamu menemukan proyek penelitian {1}.</ResearchUnknownProjectRevealed>
+  <HistoryUploadMessage>Apakah kamu ingin mengunggah catatan permainanmu ke server RimWorld untuk membantu pengembang menyeimbangkan game? Jika setuju, datamu akan diunggah setiap {0} hari (dan dalam beberapa kasus langka lainnya, seperti saat game berakhir). Preferensi privasi dapat diubah nanti di menu opsi.</HistoryUploadMessage>
+  <HistoryUploadMessagePlayerName>Meskipun riwayat dikirim secara anonim, kamu dapat menyertakan namamu.</HistoryUploadMessagePlayerName>
+  <HistoryUploadYes>Izinkan pengunggahan data permainan</HistoryUploadYes>
+  <HistoryUploadNo>Jangan izinkan pengunggahan data permainan</HistoryUploadNo>
+  <HistoryUploadYesOnce>Unggah kali ini saja</HistoryUploadYesOnce>
+  <HistoryUploadNoOnce>Jangan unggah kali ini, tanyakan lagi nanti</HistoryUploadNoOnce>
+  <AvailablePolicies>Kebijakan tersedia</AvailablePolicies>
+  <UnnamedPolicy>Tanpa nama</UnnamedPolicy>
+  <NewPolicy>Baru...</NewPolicy>
+  <InvalidName>Nama kebijakan tidak valid</InvalidName>
+  <DeletePolicyTip>Hapus kebijakan yang dipilih.</DeletePolicyTip>
+  <DuplicatePolicyTip>Buat salinan kebijakan yang dipilih.</DuplicatePolicyTip>
+  <RenamePolicyTip>Ubah nama kebijakan ini.</RenamePolicyTip>
+  <DefaultPolicyTip>Jadikan kebijakan ini sebagai kebijakan default bagi kolonis baru.</DefaultPolicyTip>
+  <DeletePolicyConfirm>Yakin ingin menghapus kebijakan: {0}?</DeletePolicyConfirm>
+  <DeletePolicyConfirmButton>Hapus</DeletePolicyConfirmButton>
+  <NoPolicySelected>Tidak ada kebijakan yang dipilih</NoPolicySelected>
+  <ApparelPolicyTitle>Kebijakan pakaian</ApparelPolicyTitle>
+  <ApparelPolicyTip>Buat dan kelola templat untuk mengatur pakaian yang boleh dikenakan anggota koloni.</ApparelPolicyTip>
+  <ApparelPolicy>Kebijakan pakaian</ApparelPolicy>
+  <OutfitInUse>Kebijakan pakaian sedang digunakan oleh {0}.</OutfitInUse>
+  <DrugPolicyTitle>Kebijakan obat</DrugPolicyTitle>
+  <DrugPolicyTip>Buat dan kelola templat untuk mengatur obat yang boleh dikonsumsi kolonis.</DrugPolicyTip>
+  <DrugPolicy>Kebijakan obat</DrugPolicy>
+  <DrugPolicyInUse>Kebijakan obat sedang digunakan oleh {0}.</DrugPolicyInUse>
+  <FoodRestrictionInUse>Pembatasan makanan sedang digunakan oleh {0}.</FoodRestrictionInUse>
+  <AddDrug>Tambah obat...</AddDrug>
+  <DrugColumnLabel>Obat</DrugColumnLabel>
+  <FrequencyColumnLabel>Frekuensi</FrequencyColumnLabel>
+  <MoodThresholdColumnLabel>Hanya jika suasana hati di bawah</MoodThresholdColumnLabel>
+  <JoyThresholdColumnLabel>Hanya jika rekreasi di bawah</JoyThresholdColumnLabel>
+  <TakeToInventoryColumnLabel>Simpan di inventaris</TakeToInventoryColumnLabel>
+  <NoDrugsBrackets>(tanpa obat)</NoDrugsBrackets>
+  <EveryDay>Setiap hari</EveryDay>
+  <TimesPerDay>{0} kali per hari</TimesPerDay>
+  <EveryDays>Setiap {0} hari</EveryDays>
+  <NoDrugUseRequirement>Apa saja</NoDrugUseRequirement>
+  <DeleteDrugTooltip>Hapus obat ini.</DeleteDrugTooltip>
+  <DrugNameColumnDesc>Nama obat.</DrugNameColumnDesc>
+  <FrequencyColumnDesc>Seberapa sering kolonis sebaiknya mencoba mengonsumsi obat ini.</FrequencyColumnDesc>
+  <MoodThresholdColumnDesc>Kolonis hanya akan mengonsumsi obat ini jika suasana hatinya di bawah ambang ini.</MoodThresholdColumnDesc>
+  <JoyThresholdColumnDesc>Kolonis hanya akan mengonsumsi obat ini jika tingkat rekreasinya di bawah ambang ini.</JoyThresholdColumnDesc>
+  <TakeToInventoryColumnDesc>Jumlah obat tambahan yang diambil saat mengumpulkan persediaan untuk konsumsi, agar tidak perlu mengunjungi stok obat setiap kali.</TakeToInventoryColumnDesc>
+  <DrugUsageTipForAddiction>Untuk kecanduan\n\nGunakan obat ini untuk memenuhi kebutuhan kecanduan yang sudah terbentuk.\n\nMeski dinonaktifkan, karakter dengan ciri tertentu atau yang sedang mengalami gangguan mental mungkin tetap menggunakannya.</DrugUsageTipForAddiction>
+  <DrugUsageTipForJoy>Untuk rekreasi\n\nGunakan obat ini untuk rekreasi dan keperluan sosial.\n\nMeski dinonaktifkan, karakter dengan ciri tertentu atau yang sedang mengalami gangguan mental mungkin tetap menggunakannya.</DrugUsageTipForJoy>
+  <DrugUsageTipScheduled>Terjadwal\n\nGunakan obat ini sesuai jadwal yang ditentukan saat kondisi tertentu terpenuhi.</DrugUsageTipScheduled>
+  <FoodPolicyTitle>Kebijakan makanan</FoodPolicyTitle>
+  <FoodPolicyTip>Buat dan kelola templat untuk mengatur makanan yang boleh dimakan anggota koloni.</FoodPolicyTip>
+  <FoodPolicy>Kebijakan makanan</FoodPolicy>
+  <AllowFood>Izinkan makanan</AllowFood>
+  <FoodRestrictionLavish>Mewah</FoodRestrictionLavish>
+  <FoodRestrictionFine>Istimewa</FoodRestrictionFine>
+  <FoodRestrictionSimple>Sederhana</FoodRestrictionSimple>
+  <FoodRestrictionPaste>Pasta</FoodRestrictionPaste>
+  <FoodRestrictionRaw>Mentah</FoodRestrictionRaw>
+  <FoodRestrictionNothing>Tidak ada</FoodRestrictionNothing>
+  <ReadingPolicyTitle>Kebijakan membaca</ReadingPolicyTitle>
+  <ReadingPolicyTip>Buat dan kelola templat untuk mengatur buku yang boleh dibaca anggota koloni.</ReadingPolicyTip>
+  <ReadingPolicy>Kebijakan membaca</ReadingPolicy>
+  <ReadingPolicyInUse>Kebijakan membaca sedang digunakan.</ReadingPolicyInUse>
+  <AllReadingPolicy>Apa saja</AllReadingPolicy>
+  <NoneReadingPolicy>Tidak ada</NoneReadingPolicy>
+  <TextbookPolicy>Buku pelajaran</TextbookPolicy>
+  <SchematicPolicy>Skema</SchematicPolicy>
+  <NovelPolicy>Novel</NovelPolicy>
+  <MapPolicy>Peta</MapPolicy>
+  <DefaultMedicineSettings>Pengaturan obat default</DefaultMedicineSettings>
+  <DefaultMedicineSettingsDesc>Pengaturan medis ini diberikan kepada makhluk saat pertama kali bergabung dengan kelompok. Kamu dapat menetapkan pengaturan untuk individu secara manual di tab kesehatan mereka.\n\nCatatan: Jika makhluk bergabung dengan kelompok baru, pengaturan kelompok tersebut akan selalu diterapkan, meskipun sebelumnya kamu menetapkan pengaturan lain.</DefaultMedicineSettingsDesc>
+  <MedGroupDefaults>Default</MedGroupDefaults>
+  <MedGroupColonists>Kolonis</MedGroupColonists>
+  <MedGroupColonistsDesc>Anggota bebas koloni</MedGroupColonistsDesc>
+  <MedGroupPrisoners>Tahanan</MedGroupPrisoners>
+  <MedGroupPrisonersDesc>Tahanan di koloni, apa pun faksinya.</MedGroupPrisonersDesc>
+  <MedGroupTamedAnimals>Hewan jinak</MedGroupTamedAnimals>
+  <MedGroupTamedAnimalsDesc>Hewan yang telah dijinakkan oleh koloni.</MedGroupTamedAnimalsDesc>
+  <MedGroupFriendlyFaction>Anggota faksi bersahabat</MedGroupFriendlyFaction>
+  <MedGroupFriendlyFactionDesc>Manusia atau hewan dari faksi yang bersahabat dengan faksimu (niat baik di atas 75).</MedGroupFriendlyFactionDesc>
+  <MedGroupNeutralFaction>Anggota faksi netral</MedGroupNeutralFaction>
+  <MedGroupNeutralFactionDesc>Manusia atau hewan dari faksi yang netral dengan faksimu (niat baik antara -75 dan 75).</MedGroupNeutralFactionDesc>
+  <MedGroupHostileFaction>Anggota faksi bermusuhan</MedGroupHostileFaction>
+  <MedGroupHostileFactionDesc>Manusia atau hewan dari faksi yang bermusuhan dengan faksimu (niat baik di bawah -75).</MedGroupHostileFactionDesc>
+  <MedGroupNoFaction>Manusia lain</MedGroupNoFaction>
+  <MedGroupNoFactionDesc>Manusia yang bukan anggota faksi mana pun.</MedGroupNoFactionDesc>
+  <MedGroupWildlife>Satwa liar</MedGroupWildlife>
+  <MedGroupWildlifeDesc>Hewan dan makhluk lain yang bukan anggota faksi mana pun.</MedGroupWildlifeDesc>
+  <NoGrowerCanPlant>{0} memerlukan keahlian Bertani {1} untuk ditanam.\n\nTidak ada petani yang tidak terkapar dengan keahlian tersebut, jadi tanaman ini tidak akan ditanam.</NoGrowerCanPlant>
+  <ConfirmAbandonHomeWithColonyPawns>Beberapa kolonis atau hewanmu berada di area ini. Yakin ingin meninggalkannya?\n\nOrang dan hewan berikut akan tertinggal:\n\n{0}</ConfirmAbandonHomeWithColonyPawns>
+  <ConfirmAbandonHomeNegativeThoughts>Meninggalkan {0} akan membuat orang-orang berikut memiliki pikiran ini:</ConfirmAbandonHomeNegativeThoughts>
+  <ConfirmAbandonHomeNegativeThoughts_Everyone>Semua orang:</ConfirmAbandonHomeNegativeThoughts_Everyone>
+  <ConfirmMoveAutoJoinableCaravan>Beberapa hewan atau tahanan sedang mencoba bergabung dengan karavan ini. Jika karavan bergerak, mereka tidak akan bisa bergabung lagi.\n\nHewan, tahanan, dan kolonis yang terkapar dan tertinggal di peta tanpa kolonis yang tidak terkapar dianggap ditinggalkan dan dapat ditangkap musuh.\n\nYakin ingin memindahkan karavan?</ConfirmMoveAutoJoinableCaravan>
+  <ConfirmBanishPawnDialog>Apa kamu yakin ingin mengusir {1_label}?</ConfirmBanishPawnDialog>
+  <ConfirmBanishPawnDialog_LeftToDie>{1_labelShort} kemungkinan besar akan mati.</ConfirmBanishPawnDialog_LeftToDie>
+  <ConfirmBanishPawnDialog_Items>{1_labelShort} akan membawa barang-barang berikut bersama {1_objective}:</ConfirmBanishPawnDialog_Items>
+  <ConfirmBanishPawnDialog_AllColonistsThoughts>Semua kolonis akan memiliki pikiran berikut:</ConfirmBanishPawnDialog_AllColonistsThoughts>
+  <ConfirmBanishPawnDialog_IndividualThoughts>Mengusir {1_labelShort} akan membuat orang-orang berikut memiliki pikiran ini:</ConfirmBanishPawnDialog_IndividualThoughts>
+  <ConfirmSendNotCompletelyLoadedLaunchable>Barang berikut masih perlu dimuat</ConfirmSendNotCompletelyLoadedLaunchable>
+  <ConfirmSendLaunchAnyway>Luncurkan juga?</ConfirmSendLaunchAnyway>
+  <ConfirmSettleNearFactionBase>Karena lokasi ini berada dalam jarak {0} petak dari markas faksi lain, mereka akan menganggapmu merambah wilayahnya dan hubungan dengan faksi-faksi tersebut akan memburuk setiap {1} hari.</ConfirmSettleNearFactionBase>
+  <ConfirmCleanupTranslationFiles>Yakin ingin membersihkan semua file terjemahan untuk bahasa {0}?\n\nTindakan ini akan:\n  - Menambahkan placeholder untuk terjemahan keyed, def-injected, dan backstory yang belum ada\n  - Menambahkan atau memperbarui komentar berisi teks asli yang belum diterjemahkan\n  - Memindahkan semua terjemahan keyed dan def-injected ke file XML yang sesuai\n  - Menerapkan pemformatan otomatis pada semua file XML\n  - Memperbarui nama def yang kompatibel dengan versi lama\n  - Menghapus semua komentar XML yang ada (kecuali pada injeksi daftar lengkap)\n\nFile non-XML tidak akan dihapus atau diubah.\n\nIngat untuk memulai ulang game setelah mengubah file bahasa sebelum menjalankan alat ini agar semua data dimuat ulang.\n\nPastikan untuk mencadangkan semua file terjemahan sebelum menggunakan alat ini.</ConfirmCleanupTranslationFiles>
+  <ConfirmCleanupTranslationFiles_Confirm>Ya, saya sudah mencadangkan</ConfirmCleanupTranslationFiles_Confirm>
+  <TransportersCaravanWillBeImmobile>Karavan tidak akan bisa bergerak jika diluncurkan ke petak kosong. Tetap lanjutkan?</TransportersCaravanWillBeImmobile>
+  <ConfirmCancelMonumentMarker>Yakin ingin menghapus penanda monumen ini?</ConfirmCancelMonumentMarker>
+  <CannotUseAbility>Tidak dapat menggunakan {0}</CannotUseAbility>
+  <AbilityRequiresLOS>Harus memiliki garis pandang</AbilityRequiresLOS>
+  <AbilityEntropyGain>Perolehan panas saraf</AbilityEntropyGain>
+  <AbilityPsyfocusCost>Biaya fokus psi</AbilityPsyfocusCost>
+  <AbilityDuration>Durasi efek</AbilityDuration>
+  <AbilityEffectRadius>Radius efek</AbilityEffectRadius>
+  <AbilityCastingTime>Waktu perapalan</AbilityCastingTime>
+  <AbilityCannotHitTarget>Tidak ada garis pandang ke sasaran.</AbilityCannotHitTarget>
+  <AbilityOutOfRange>Sasaran di luar jangkauan.</AbilityOutOfRange>
+  <AbilityCannotReachTarget>Tidak dapat mencapai sasaran.</AbilityCannotReachTarget>
+  <AbilityNotEnoughFreeSpace>Ruang kosong tidak cukup.</AbilityNotEnoughFreeSpace>
+  <AbilityOccupiedCells>Harus menargetkan area kosong.</AbilityOccupiedCells>
+  <AbilityUnwalkable>Harus menargetkan area yang dapat dilalui.</AbilityUnwalkable>
+  <AbilityRoofed>Harus menargetkan area tanpa atap.</AbilityRoofed>
+  <AbilityCantApplyToMentallyBroken>{0_labelShort} sedang mengalami gangguan mental.</AbilityCantApplyToMentallyBroken>
+  <AbilityCanOnlyApplyToMentallyBroken>{0_labelShort} tidak sedang mengalami gangguan mental.</AbilityCanOnlyApplyToMentallyBroken>
+  <AbilityCanOnlyApplyToManhunter>{0_labelShort} tidak sedang mengamuk.</AbilityCanOnlyApplyToManhunter>
+  <AbilityCantApplyToScaria>{0_labelShort} terkena skaria, yang hanya dapat ditangani secara medis.</AbilityCantApplyToScaria>
+  <AbilityDoesntWorkOnMentalState>{0} tidak berfungsi pada kondisi mental '{1}'.</AbilityDoesntWorkOnMentalState>
+  <AbilityCantApplyNoResistance>{0_labelShort} tidak memiliki resistansi.</AbilityCantApplyNoResistance>
+  <AbilityCantApplyDowned>{0_labelShort} terkapar.</AbilityCantApplyDowned>
+  <AbilityCantApplyOnAsexual>Tidak dapat digunakan: {0} aseksual.</AbilityCantApplyOnAsexual>
+  <AbilityCannotCastNoHealableInjury>{PAWN_labelShort} tidak memiliki cedera yang dapat disembuhkan.</AbilityCannotCastNoHealableInjury>
+  <AbilityCantApplyWrongAttractionGender>Jenis kelamin {1_labelShort} tidak sesuai untuk {0_labelShort}.</AbilityCantApplyWrongAttractionGender>
+  <AbilityCantApplyTooYoung>{0_labelShort} terlalu muda.</AbilityCantApplyTooYoung>
+  <AbilityCantApplyOnBaby>Tidak dapat menargetkan bayi.</AbilityCantApplyOnBaby>
+  <PsyfocusCostPerMentalBreakIntensity>Biaya fokus psi per intensitas gangguan mental</PsyfocusCostPerMentalBreakIntensity>
+  <AbilityAlreadyInspired>{0_labelShort} sudah terinspirasi.</AbilityAlreadyInspired>
+  <AbilityCantGetInspiredNow>{0_labelShort} tidak bisa mendapat inspirasi saat ini.</AbilityCantGetInspiredNow>
+  <AbilityMustBeNotSameIdeo>{0_labelShort} harus memiliki ideoligion yang berbeda dari {1_labelShort}.</AbilityMustBeNotSameIdeo>
+  <AbilityMustBeSameIdeo>{0_labelShort} harus memiliki ideoligion yang sama dengan {1_labelShort}.</AbilityMustBeSameIdeo>
+  <AbilityMustBeSickOrInjured>{0_labelShort} harus sakit atau terluka.</AbilityMustBeSickOrInjured>
+  <AbilityMustBeSameIdeoCounsel>{0} hanya dapat membimbing {1}.</AbilityMustBeSameIdeoCounsel>
+  <AbilityMustBeNotGuilty>{0_labelShort} sudah dianggap bersalah.</AbilityMustBeNotGuilty>
+  <AbilityMustBeHuman>Harus menargetkan manusia.</AbilityMustBeHuman>
+  <AbilityMustBeHumanNonWild>Harus menargetkan manusia nonliar.</AbilityMustBeHumanNonWild>
+  <AbilityMustBeAnimal>Harus menargetkan hewan.</AbilityMustBeAnimal>
+  <AbilityCantApplyUnconscious>{0_labelShort} tidak sadarkan diri.</AbilityCantApplyUnconscious>
+  <AbilityCantApplyAsleep>{0_labelShort} sedang tidur.</AbilityCantApplyAsleep>
+  <AbilityWorldTileImpassable>Petak ini tidak dapat dilalui.</AbilityWorldTileImpassable>
+  <AbilitySkipToRandomAlly>Lompat ke sekutu acak</AbilitySkipToRandomAlly>
+  <AbilitySkipToJoinCaravan>Lompat untuk bergabung dengan karavan</AbilitySkipToJoinCaravan>
+  <AbilityNeedAllyToSkip>Perlu sekutu di sasaran untuk navigasi</AbilityNeedAllyToSkip>
+  <AbilityNoChunkToSkip>Tidak ada bongkahan untuk dilompati.</AbilityNoChunkToSkip>
+  <PsychicLoveInduceIn>Bangkitkan cinta psikis pada</PsychicLoveInduceIn>
+  <PsychicLoveFor>Cinta psikis untuk</PsychicLoveFor>
+  <FarskipConfirmTeleportingLodger>Jika kamu melompatkan {PAWN_labelShort} ke peta lain atau karavan, misi terkait akan gagal dan {PAWN_pronoun} akan langsung pergi.\n\nYakin ingin memindahkan {PAWN_labelShort} lewat lompatan jauh?</FarskipConfirmTeleportingLodger>
+  <MentalBreakIntensityMinor>ringan</MentalBreakIntensityMinor>
+  <MentalBreakIntensityMajor>berat</MentalBreakIntensityMajor>
+  <MentalBreakIntensityExtreme>ekstrem</MentalBreakIntensityExtreme>
+  <AutoSlaugtherHeaderColLabel>Hewan</AutoSlaugtherHeaderColLabel>
+  <AutoSlaugtherHeaderColCurrent>Saat ini</AutoSlaugtherHeaderColCurrent>
+  <AutoSlaugtherHeaderColMax>Maks.</AutoSlaugtherHeaderColMax>
+  <AutoSlaugtherHeaderColTotal>Total</AutoSlaugtherHeaderColTotal>
+  <AutoSlaugtherHeaderColOther>Lainnya</AutoSlaugtherHeaderColOther>
+  <AutoSlaugtherTip>Kolonis pertama-tama menyembelih hewan yang tidak hamil dari yang tertua ke termuda, lalu hewan hamil dari masa kehamilan paling baru ke paling lama.</AutoSlaugtherTip>
+  <AnimalMaleAdult>Jantan dewasa</AnimalMaleAdult>
+  <AnimalMaleYoung>Jantan muda</AnimalMaleYoung>
+  <AnimalFemaleAdult>Betina dewasa</AnimalFemaleAdult>
+  <AnimalFemaleYoung>Betina muda</AnimalFemaleYoung>
+  <AnimalPregnant>Hamil</AnimalPregnant>
+  <AnimalBonded>Terikat</AnimalBonded>
+  <AllowSlaughter>Sembelih</AllowSlaughter>
+  <AutoSlaugtherHeaderTooltipLabel>Hewan yang akan disembelih otomatis.</AutoSlaugtherHeaderTooltipLabel>
+  <AutoSlaugtherHeaderTooltipCurrentTotal>Jumlah hewan saat ini di koloni, baik jantan maupun betina.</AutoSlaugtherHeaderTooltipCurrentTotal>
+  <AutoSlaugtherHeaderTooltipMaxTotal>Jumlah maksimum hewan di koloni, baik jantan maupun betina.\n\nPawang akan otomatis menyembelih hewan yang melebihi batas.</AutoSlaugtherHeaderTooltipMaxTotal>
+  <AutoSlaugtherHeaderTooltipCurrentMales>Jumlah jantan usia kawin saat ini di koloni.</AutoSlaugtherHeaderTooltipCurrentMales>
+  <AutoSlaughterHeaderTooltipCurrentMalesYoung>Jumlah bayi dan hewan muda jantan saat ini di koloni.</AutoSlaughterHeaderTooltipCurrentMalesYoung>
+  <AutoSlaugtherHeaderTooltipMaxMales>Jumlah maksimum jantan usia kawin di koloni.\n\nPawang akan otomatis menyembelih hewan yang melebihi batas.</AutoSlaugtherHeaderTooltipMaxMales>
+  <AutoSlaughterHeaderTooltipMaxMalesYoung>Jumlah maksimum bayi dan hewan muda jantan di koloni.\n\nPawang akan otomatis menyembelih hewan yang melebihi batas.</AutoSlaughterHeaderTooltipMaxMalesYoung>
+  <AutoSlaugtherHeaderTooltipCurrentFemales>Jumlah betina usia kawin saat ini di koloni.</AutoSlaugtherHeaderTooltipCurrentFemales>
+  <AutoSlaugtherHeaderTooltipCurrentFemalesYoung>Jumlah bayi dan hewan muda betina saat ini di koloni.</AutoSlaugtherHeaderTooltipCurrentFemalesYoung>
+  <AutoSlaugtherHeaderTooltipMaxFemales>Jumlah maksimum betina di koloni.\n\nPawang akan otomatis menyembelih hewan yang melebihi batas.</AutoSlaugtherHeaderTooltipMaxFemales>
+  <AutoSlaughterHeaderTooltipMaxFemalesYoung>Jumlah maksimum bayi dan hewan muda betina di koloni.\n\nPawang akan otomatis menyembelih hewan yang melebihi batas.</AutoSlaughterHeaderTooltipMaxFemalesYoung>
+  <AutoSlaughterHeaderTooltipCurrentPregnant>Jumlah hewan hamil saat ini di koloni.</AutoSlaughterHeaderTooltipCurrentPregnant>
+  <AutoSlaughterHeaderTooltipAllowSlaughterPregnant>Izinkan hewan hamil disembelih bersama betina lain dari spesies yang sama.</AutoSlaughterHeaderTooltipAllowSlaughterPregnant>
+  <AutoSlaughterHeaderTooltipCurrentBonded>Jumlah hewan terikat saat ini di koloni.</AutoSlaughterHeaderTooltipCurrentBonded>
+  <AutoSlaughterHeaderTooltipAllowSlaughterBonded>Izinkan hewan terikat disembelih.</AutoSlaughterHeaderTooltipAllowSlaughterBonded>
+  <AutoSlaughterTooltipSetLimit>Klik untuk mengatur batas jumlah hewan.</AutoSlaughterTooltipSetLimit>
+  <RoomRequirementNoBeds>tempat tidur tidak diizinkan</RoomRequirementNoBeds>
+  <RoomRequirementArea>luas ruangan: {0} petak</RoomRequirementArea>
+  <RoomRequirementImpressiveness>daya tarik ruangan</RoomRequirementImpressiveness>
+  <RoomRequirementAllFloored>semua berlantai</RoomRequirementAllFloored>
+  <RoomRequirementAllBraziersMustBeLit>semua anglo harus menyala</RoomRequirementAllBraziersMustBeLit>
+  <RoomRequirementAllFineFloored>semua lantai harus berkualitas tinggi</RoomRequirementAllFineFloored>
+  <RoomRequirementNoProductionFacilities>fasilitas kerja tidak diizinkan</RoomRequirementNoProductionFacilities>
+  <RoomRequirementNoAltars>altar tidak diizinkan</RoomRequirementNoAltars>
+  <LifeStageMaxFood>Faktor makanan maksimum tahap hidup</LifeStageMaxFood>
+  <ExpandAllCategories>Buka semua</ExpandAllCategories>
+  <CollapseAllCategories>Tutup semua</CollapseAllCategories>
+  <TooltipDyeExplanation>Pewarna dapat ditanam dari tinctoria atau dibeli dari pedagang.</TooltipDyeExplanation>
+  <ZoomRange>Jarak zum {0}</ZoomRange>
+  <ColorTemperature>suhu warna</ColorTemperature>
+  <ChooseAColor>pilih warna</ChooseAColor>
+  <Red>merah</Red>
+  <Green>hijau</Green>
+  <Blue>biru</Blue>
+  <Hue>rona</Hue>
+  <Saturation>saturasi</Saturation>
+  <ColorValue>kecerahan</ColorValue>
+  <Darklight>cahaya gelap</Darklight>
+  <NotDarklight>bukan cahaya gelap</NotDarklight>
+  <CurrentColor>warna saat ini</CurrentColor>
+  <OldColor>warna lama</OldColor>
+  <CommandCopyColorLabel>Salin warna</CommandCopyColorLabel>
+  <CommandCopyColorDesc>Salin warna saat ini ke papan klip.</CommandCopyColorDesc>
+  <CommandPasteColorLabel>Tempel warna</CommandPasteColorLabel>
+  <CommandPasteColorDesc>Timpa warna dengan warna dari papan klip.</CommandPasteColorDesc>
+  <ClipboardInvalidColor>Papan klip tidak berisi warna yang valid.</ClipboardInvalidColor>
+  <ColorCopiedSuccessfully>Warna disalin ke papan klip.</ColorCopiedSuccessfully>
+  <ColorPastedSuccessfully>Warna diperbarui dari papan klip.</ColorPastedSuccessfully>
+  <ToggleDarklightOff>Ubah ke cahaya normal</ToggleDarklightOff>
+  <ToggleDarklightOffDesc>Ubah warna cahaya ke warna normalnya.</ToggleDarklightOffDesc>
+  <ToggleDarklightOn>Ubah ke cahaya gelap</ToggleDarklightOn>
+  <ToggleDarklightOnDesc>Ubah warna cahaya ke cahaya gelap.</ToggleDarklightOnDesc>
+  <ColorTemperatureTooltip>Pilih warna dengan mengatur suhu warna. Catatan: Ini hanya memengaruhi warna visual, bukan keluaran panas.</ColorTemperatureTooltip>
+  <CannotShootPawnIsPsychicallyDeaf>{0_labelShort} tuli secara psikis.</CannotShootPawnIsPsychicallyDeaf>
+  <SearchTheMap>Cari di peta saat ini.</SearchTheMap>
+  <SearchTheMapDesc>Cari barang, bangunan, orang, hewan, tanaman, dan lainnya di peta saat ini.</SearchTheMapDesc>
+  <SearchTheWorld>Cari di dunia</SearchTheWorld>
+  <SearchTheWorldDesc>Cari fitur, tengara, misi, atau permukiman tertentu di dunia.</SearchTheWorldDesc>
+  <MapSearchResults>Ditemukan {0} hasil</MapSearchResults>
+  <MapSearchResultSingular>Ditemukan 1 hasil</MapSearchResultSingular>
+  <Searching>Sedang mencari</Searching>
+</LanguageData>

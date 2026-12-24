@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NamerScenario.rulePack.rulesStrings>
+    <li>r_name-&gt;[story] [Trans] [Weapon]</li>
+    <li>r_name-&gt;[story] [Trans] [Animal]</li>
+    <li>r_name-&gt;[story] [Trans] [TerrainFeature]</li>
+    <li>r_name-&gt;[story] [Trans] [PersonJob]</li>
+    <li>r_name-&gt;[story] [Trans] [ConceptAny]</li>
+    <li>r_name-&gt;[ConceptAny] [story]</li>
+    <li>r_name-&gt;[story] [Trans] [Community]</li>
+    <li>r_name-&gt;[AdjectiveAny] [story]</li>
+    <li>r_name-&gt;[story] [Trans] [Game]</li>
+    <li>r_name-&gt;[story] [Color] dan [Color]</li>
+    <li>r_name-&gt;[Color] [story]</li>
+    <li>r_name-&gt;[story] [RomanNumeral]</li>
+  </NamerScenario.rulePack.rulesStrings>
+</LanguageData>

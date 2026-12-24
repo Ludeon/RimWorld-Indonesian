@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <NamerWorld.rulePack.rulesStrings>
+    <li>r_name-&gt;[celestial_name]</li>
+    <li>r_name-&gt;[celestial_prefix] [celestial_name]</li>
+    <li>r_name-&gt;[celestial_name] [celestial_suffix]</li>
+    <li>r_name-&gt;[world_name_numeric]</li>
+    <li>r_name-&gt;[world_name_numeric] [celestial_suffix]</li>
+    <li>r_name(p=0.5)-&gt;[celestial_name] [RomanNumeral]</li>
+    <li>r_name(p=0.5)-&gt;[celestial_name]-[RomanNumeral]</li>
+    <li>r_name(p=0.5)-&gt;[celestial_name]-[numbers]</li>
+    <li>r_name-&gt;[celestial_name] [celestial_name]</li>
+    <li>r_name-&gt;Planet [NamePerson]</li>
+    <li>world_name_numeric-&gt;[letters]-[numbers]</li>
+    <li>world_name_numeric-&gt;[letters] [numbers]</li>
+    <li>letters-&gt;[Letter]</li>
+    <li>letters-&gt;[Letter][Letter]</li>
+    <li>letters-&gt;[Letter][Letter][Letter]</li>
+    <li>numbers-&gt;[Digit]</li>
+    <li>numbers-&gt;[Digit][Digit]</li>
+    <li>numbers-&gt;[Digit][Digit][Digit]</li>
+    <li>planet-&gt;Dunia</li>
+    <li>planet-&gt;Planet</li>
+  </NamerWorld.rulePack.rulesStrings>
+</LanguageData>

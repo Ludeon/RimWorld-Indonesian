@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <LetterDay>h</LetterDay>
+  <LetterHour>j</LetterHour>
+  <LetterMinute>m</LetterMinute>
+  <LetterSecond>d</LetterSecond>
+  <LetterYear>t</LetterYear>
+  <AM>AM</AM>
+  <PM>PM</PM>
+  <DaysLower>hari</DaysLower>
+  <HoursLower>jam</HoursLower>
+  <SecondsLower>detik</SecondsLower>
+  <SeasonSpring>musim semi</SeasonSpring>
+  <SeasonSummer>musim panas</SeasonSummer>
+  <SeasonFall>musim gugur</SeasonFall>
+  <SeasonWinter>musim dingin</SeasonWinter>
+  <SeasonPermanentSummer>musim panas abadi</SeasonPermanentSummer>
+  <SeasonPermanentWinter>musim dingin abadi</SeasonPermanentWinter>
+  <QuadrumAprimay>Aprimay</QuadrumAprimay>
+  <QuadrumJugust>Jugust</QuadrumJugust>
+  <QuadrumSeptober>Septober</QuadrumSeptober>
+  <QuadrumDecembary>Decembary</QuadrumDecembary>
+  <QuadrumAprimay_Short>Apr</QuadrumAprimay_Short>
+  <QuadrumJugust_Short>Jug</QuadrumJugust_Short>
+  <QuadrumSeptober_Short>Sep</QuadrumSeptober_Short>
+  <QuadrumDecembary_Short>Dec</QuadrumDecembary_Short>
+  <Born>Lahir: {0}</Born>
+  <AgeChronological>Usia kronologis: {0} tahun, {1} kuadrum, {2} hari</AgeChronological>
+  <AgeBiological>Usia biologis: {0} tahun, {1} kuadrum, {2} hari</AgeBiological>
+  <Period1Year>1 tahun</Period1Year>
+  <PeriodYears>{0} tahun</PeriodYears>
+  <Period1Quadrum>1 kuadrum</Period1Quadrum>
+  <PeriodQuadrums>{0} kuadrum</PeriodQuadrums>
+  <Period1Day>1 hari</Period1Day>
+  <PeriodDays>{0} hari</PeriodDays>
+  <Period1Hour>1 jam</Period1Hour>
+  <PeriodHours>{0} jam</PeriodHours>
+  <Period1Second>1 detik</Period1Second>
+  <PeriodSeconds>{0} detik</PeriodSeconds>
+  <Started>Dimulai</Started>
+  <Lasted>Berlangsung</Lasted>
+  <OccurredTimeAgo>terjadi {0} yang lalu</OccurredTimeAgo>
+  <TimeAgo>{0} yang lalu</TimeAgo>
+</LanguageData>

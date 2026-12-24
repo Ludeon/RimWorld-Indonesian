@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: discover ancient complex -->
+  <DiscoverAncientComplex.label>temuan kompleks kuno</DiscoverAncientComplex.label>
+  <!-- EN: you will discover the location of an ancient complex nearby. -->
+  <DiscoverAncientComplex.effectDesc>Kamu akan menemukan lokasi kompleks kuno di dekatnya.</DiscoverAncientComplex.effectDesc>
+  <!-- EN: You've discovered the location of an ancient complex. -->
+  <DiscoverAncientComplex.letterInfoText>Kamu telah menemukan lokasi kompleks kuno.</DiscoverAncientComplex.letterInfoText>
+  <!-- EN: farm animals wander in -->
+  <FarmAnimalsWanderIn.label>hewan ternak masuk</FarmAnimalsWanderIn.label>
+  <!-- EN: a group of farm animals will be attracted and join the colony. -->
+  <FarmAnimalsWanderIn.effectDesc>sekelompok hewan ternak akan tertarik dan bergabung ke koloni.</FarmAnimalsWanderIn.effectDesc>
+  <!-- EN: Curious farm animals have wandered in, attracted by the commotion. -->
+  <FarmAnimalsWanderIn.letterInfoText>Hewan ternak penasaran telah masuk, tertarik oleh keributan.</FarmAnimalsWanderIn.letterInfoText>
+  <!-- EN: gauranlen pod sprout -->
+  <GauranlenTreePod.label>pod Gauranlen tumbuh</GauranlenTreePod.label>
+  <!-- EN: a Gauranlen pod will sprout at a random location on the map, if it can. -->
+  <GauranlenTreePod.effectDesc>pod Gauranlen akan tumbuh di lokasi acak di peta, bila dapat.</GauranlenTreePod.effectDesc>
+  <!-- EN: A Gauranlen pod sprouted nearby. -->
+  <GauranlenTreePod.letterInfoText>Pod Gauranlen telah tumbuh di dekatnya.</GauranlenTreePod.letterInfoText>
+  <!-- EN: insect jelly -->
+  <InsectJellyTunnels.label>jeli serangga</InsectJellyTunnels.label>
+  <!-- EN: insect jelly deposits will be deposited from underground. -->
+  <InsectJellyTunnels.effectDesc>endapan jeli serangga akan ditempatkan dari bawah tanah.</InsectJellyTunnels.effectDesc>
+  <!-- EN: A giant insect colony underground has deposited some insect jelly. -->
+  <InsectJellyTunnels.letterInfoText>Koloni serangga raksasa di bawah tanah telah menempatkan jeli serangga.</InsectJellyTunnels.letterInfoText>
+  <!-- EN: nearby faction goodwill -->
+  <NearbyFactionGoodwill.label>goodwill faksi terdekat</NearbyFactionGoodwill.label>
+  <!-- EN: you will gain goodwill from the nearest faction base. -->
+  <NearbyFactionGoodwill.effectDesc>Kamu akan memperoleh goodwill dari basis faksi terdekat.</NearbyFactionGoodwill.effectDesc>
+  <!-- EN: You gained {AMOUNT} goodwill with {FACTION_name}. -->
+  <NearbyFactionGoodwill.letterInfoText>Kamu memperoleh {AMOUNT} goodwill dengan {FACTION_name}.</NearbyFactionGoodwill.letterInfoText>
+  <!-- EN: random recruit -->
+  <RandomRecruit.label>rekrutan acak</RandomRecruit.label>
+  <!-- EN: 50% chance of random recruit of the same ideoligion joining your colony. -->
+  <RandomRecruit.effectDesc>Peluang 50% rekrutan acak ideologi sama bergabung ke kolonimu.</RandomRecruit.effectDesc>
+  <!-- EN: A wanderer has arrived and wants to join your colony. -->
+  <RandomRecruit.letterInfoText>Pengelana telah tiba dan ingin bergabung ke kolonimu.</RandomRecruit.letterInfoText>
+</LanguageData>

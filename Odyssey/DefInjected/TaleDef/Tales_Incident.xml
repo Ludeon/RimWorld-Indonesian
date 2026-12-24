@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: orbital debris -->
+  <OrbitalDebris.label>puing-puing orbital</OrbitalDebris.label>
+    <!-- EN:
+    <li>tale_noun->a micrometeorite storm sweeping over [PAWN_nameDef]'s [Community]</li>
+    <li>tale_noun->micrometeorite fragments peppering the area around [PAWN_nameDef]'s [Community]</li>
+    <li>image->a cascade of micrometeorites glimmering with [Color] sparks [airborne_circumstance]</li>
+    <li>image->a scattering of brightly-glowing micrometeorites [airborne_circumstance]</li>
+    <li>image->a shower of [Color] sparks as micrometeorites blaze [airborne_circumstance]</li>
+    <li>airborne_circumstance->racing across the sky</li>
+    <li>airborne_circumstance->tumbling down in a flurry of light</li>
+    <li>airborne_circumstance->dissipating into shimmering dust as they fall</li>
+    <li>image->a cluster of smoldering impact marks, [ground_circumstance]</li>
+    <li>image->a [Color] scorched fragment, [ground_circumstance]</li>
+    <li>image->a [Color] scatter of tiny stones, [ground_circumstance]</li>
+    <li>ground_circumstance->surrounded by a haze of fine dust</li>
+    <li>ground_circumstance->glowing faintly from residual heat</li>
+    <li>ground_circumstance->embedded in a blanket of cracked ground</li>
+    <li>ground_circumstance->scattered across the landscape</li>
+    <li>ground_circumstance->dotted amidst a field of minor craters</li>
+    <li>desc_sentence->[PAWN_nameDef] watches the shower in awe.</li>
+    <li>desc_sentence->[PAWN_nameDef] gazes up in wonder.</li>
+    <li>desc_sentence->[PAWN_nameDef] is startled by the relentless barrage.</li>
+    <li>desc_sentence->[Quantity_adjphrase] figures emerge from a nearby [TerrainFeature] to take shelter.</li>
+    <li>desc_sentence->[Quantity_adjphrase] figures scramble to secure their belongings.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal]s scurry about, seeking cover.</li>
+    <li>desc_sentence->Space is charged with an eerie power.</li>
+  -->
+  <OrbitalDebris.rulePack.rulesStrings>
+    <li>tale_noun-&gt;badai mikrometeorit menyapu [Community] [PAWN_nameDef]</li>
+    <li>tale_noun-&gt;pecahan mikrometeorit tersebar di area sekitar [Community] [PAWN_nameDef]</li>
+    <li>image-&gt;rangkaian mikrometeorit yang berkilauan dengan [Color] memicu [airborne_circumstance]</li>
+    <li>image-&gt;hamburan mikrometeorit [airborne_circumstance] yang bersinar terang</li>
+    <li>image-&gt;hujan percikan [Color] saat mikrometeorit berkobar [airborne_circumstance]</li>
+    <li>airborne_circumstance-&gt;berlari melintasi langit</li>
+    <li>airborne_circumstance-&gt;jatuh dalam kesibukan cahaya</li>
+    <li>airborne_circumstance-&gt;menghilang menjadi debu berkilauan saat jatuh</li>
+    <li>image-&gt;sekelompok tanda dampak yang membara, [ground_circumstance]</li>
+    <li>image-&gt;pecahan [Color] hangus, [ground_circumstance]</li>
+    <li>image-&gt;sebaran batu-batu kecil [Color], [ground_circumstance]</li>
+    <li>ground_circumstance-&gt;dikelilingi oleh kabut debu halus</li>
+    <li>ground_circumstance-&gt;bersinar samar karena sisa panas</li>
+    <li>ground_circumstance-&gt;tertanam dalam selimut tanah yang retak</li>
+    <li>ground_circumstance-&gt;tersebar di seluruh lanskap</li>
+    <li>ground_circumstance-&gt;tersebar di tengah-tengah bidang kawah kecil</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] menyaksikan pancuran dengan kagum.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] menatap dengan heran.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] dikejutkan oleh serangan yang tiada henti.</li>
+    <li>desc_sentence-&gt;Sosok [Quantity_adjphrase] muncul dari [TerrainFeature] terdekat untuk berlindung.</li>
+    <li>desc_sentence-&gt;Sosok [Quantity_adjphrase] berebut mengamankan barang-barangnya.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] berlarian mencari perlindungan.</li>
+    <li>desc_sentence-&gt;Ruang angkasa dipenuhi dengan kekuatan yang menakutkan.</li>
+  </OrbitalDebris.rulePack.rulesStrings>
+</LanguageData>

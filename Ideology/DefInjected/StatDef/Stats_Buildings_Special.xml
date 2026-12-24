@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: biosculpter pod speed factor -->
+  <BiosculpterPodSpeedFactor.label>faktor kecepatan pod bioskulptor</BiosculpterPodSpeedFactor.label>
+  <!-- EN: A multiplier on the speed of a biosculpter pod. This is affected by the cleanliness of the room - a cleaner room will result in a quicker biosculpting cycle. -->
+  <BiosculpterPodSpeedFactor.description>Pengali kecepatan pod bioskulptor. Ini dipengaruhi kebersihan ruangan — ruangan lebih bersih akan menghasilkan siklus bioskulptor lebih cepat.</BiosculpterPodSpeedFactor.description>
+  <!-- EN: Room cleanliness -->
+  <BiosculpterPodSpeedFactor.parts.Room_cleanliness.customLabel>Kebersihan ruangan</BiosculpterPodSpeedFactor.parts.Room_cleanliness.customLabel>
+</LanguageData>

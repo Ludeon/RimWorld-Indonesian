@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: imperial laborer -->
+  <Empire_Common_Laborer.label>pekerja imperial</Empire_Common_Laborer.label>
+  <!-- EN: imperial citizen -->
+  <Empire_Common_Lodger.label>warga imperial</Empire_Common_Lodger.label>
+  <!-- EN: imperial trader -->
+  <Empire_Common_Trader.label>pedagang imperial</Empire_Common_Trader.label>
+  <!-- EN: cataphract -->
+  <Empire_Fighter_Cataphract.label>kataprak</Empire_Fighter_Cataphract.label>
+  <!-- EN: champion -->
+  <Empire_Fighter_Champion.label>juara</Empire_Fighter_Champion.label>
+  <!-- EN: imperial grenadier -->
+  <Empire_Fighter_Grenadier.label>grenadier imperial</Empire_Fighter_Grenadier.label>
+  <!-- EN: janissary -->
+  <Empire_Fighter_Janissary.label>janisari</Empire_Fighter_Janissary.label>
+  <!-- EN: stellic warden -->
+  <Empire_Fighter_StellicGuardMelee.label>penjaga stellic</Empire_Fighter_StellicGuardMelee.label>
+  <!-- EN: stellic defender -->
+  <Empire_Fighter_StellicGuardRanged.label>pendefender stellic</Empire_Fighter_StellicGuardRanged.label>
+  <!-- EN: trooper -->
+  <Empire_Fighter_Trooper.label>prajurit</Empire_Fighter_Trooper.label>
+  <!-- EN: acolyte -->
+  <Empire_Royal_Acolyte.label>acolit</Empire_Royal_Acolyte.label>
+  <Empire_Royal_Baron.label>baron</Empire_Royal_Baron.label>
+  <!-- EN: baroness -->
+  <Empire_Royal_Baron.labelFemale>istri baron</Empire_Royal_Baron.labelFemale>
+  <!-- EN: bestower -->
+  <Empire_Royal_Bestower.label>pemberi gelar</Empire_Royal_Bestower.label>
+  <!-- EN: consul -->
+  <Empire_Royal_Consul.label>konsul</Empire_Royal_Consul.label>
+  <!-- EN: archon -->
+  <Empire_Royal_Count.label>arkon</Empire_Royal_Count.label>
+  <!-- EN: dominus -->
+  <Empire_Royal_Duke.label>dominan</Empire_Royal_Duke.label>
+  <!-- EN: knight -->
+  <Empire_Royal_Knight.label>ksatria</Empire_Royal_Knight.label>
+  <!-- EN: dame -->
+  <Empire_Royal_Knight.labelFemale>wanita</Empire_Royal_Knight.labelFemale>
+  <!-- EN: noble -->
+  <Empire_Royal_NobleWimp.label>bangsawan</Empire_Royal_NobleWimp.label>
+  <Empire_Royal_Praetor.label>praetor</Empire_Royal_Praetor.label>
+  <!-- EN: stellarch -->
+  <Empire_Royal_Stellarch.label>bintang</Empire_Royal_Stellarch.label>
+  <!-- EN: novice -->
+  <Empire_Royal_Yeoman.label>pemula</Empire_Royal_Yeoman.label>
+  <!-- EN: slave -->
+  <Slave_Empire.label>budak</Slave_Empire.label>
+</LanguageData>

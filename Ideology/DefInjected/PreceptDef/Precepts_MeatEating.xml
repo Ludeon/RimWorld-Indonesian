@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: abhorrent -->
+  <MeatEating_Abhorrent.label>sangat dibenci</MeatEating_Abhorrent.label>
+  <!-- EN: Eating meat of any kind is deeply evil. -->
+  <MeatEating_Abhorrent.description>Memakan daging jenis apa pun adalah kejahatan yang sangat dalam.</MeatEating_Abhorrent.description>
+  <!-- EN: disapproved -->
+  <MeatEating_Disapproved.label>tidak disetujui</MeatEating_Disapproved.label>
+  <!-- EN: Eating meat of any kind should be avoided. -->
+  <MeatEating_Disapproved.description>Memakan daging jenis apa pun harus dihindari.</MeatEating_Disapproved.description>
+  <!-- EN: horrible -->
+  <MeatEating_Horrible.label>mengerikan</MeatEating_Horrible.label>
+  <!-- EN: Eating meat of any kind is a horrible act. -->
+  <MeatEating_Horrible.description>Memakan daging jenis apa pun adalah tindakan mengerikan.</MeatEating_Horrible.description>
+  <!-- EN: vegetarian abhorrent -->
+  <MeatEating_NonMeat_Abhorrent.label>vegetarian sangat dibenci</MeatEating_NonMeat_Abhorrent.label>
+  <!-- EN: Anyone who is a vegetarian is deeply morally deficient. Every meal should have some meat, eggs, milk, or other animal product. -->
+  <MeatEating_NonMeat_Abhorrent.description>Siapa pun yang vegetarian sangat kekurangan moral. Setiap hidangan harus mengandung daging, telur, susu, atau produk hewani lain.</MeatEating_NonMeat_Abhorrent.description>
+  <!-- EN: vegetarian disliked -->
+  <MeatEating_NonMeat_Disapproved.label>vegetarian tidak disukai</MeatEating_NonMeat_Disapproved.label>
+  <!-- EN: Eating vegetarian food is distasteful. Every meal should have some meat, eggs, milk, or other animal product. -->
+  <MeatEating_NonMeat_Disapproved.description>Makan makanan vegetarian tidak menyenangkan. Setiap hidangan harus mengandung daging, telur, susu, atau produk hewani lain.</MeatEating_NonMeat_Disapproved.description>
+  <!-- EN: vegetarian hated -->
+  <MeatEating_NonMeat_Horrible.label>vegetarian dibenci</MeatEating_NonMeat_Horrible.label>
+  <!-- EN: Eating vegetarian food is awful. Every meal should have some meat, eggs, milk, or other animal product. -->
+  <MeatEating_NonMeat_Horrible.description>Makan makanan vegetarian mengerikan. Setiap hidangan harus mengandung daging, telur, susu, atau produk hewani lain.</MeatEating_NonMeat_Horrible.description>
+</LanguageData>

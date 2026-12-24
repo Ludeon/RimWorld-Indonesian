@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Custom.description>Pengaturan ini memungkinkanmu menentukan gaya bermainmu sendiri secara terperinci.\n\n(*SectionTitle)Direkomendasikan untuk:(/SectionTitle)\n\n- Pemain yang menyukai salah satu gaya bermain standar, tetapi ingin mengubah beberapa hal.\n- Pemain yang ingin mencoba sesuatu yang berbeda.</Custom.description>
+  <Custom.label>Kustom</Custom.label>
+  <Easy.description>Bangun komunitas dengan sedikit bahaya. Ancaman akan muncul, tetapi kekuatannya dikurangi.\n\n(*SectionTitle)Direkomendasikan untuk:(/SectionTitle)\n\n- Pemain yang baru mengenal jenis permainan ini.\n- Pemain yang ingin membangun koloni sempurna.\n- Pemain yang ingin bersantai.</Easy.description>
+  <Easy.label>pembangun koloni</Easy.label>
+  <Extreme.description>Pengaturan ini dirancang agar tidak adil. Ancaman besar akan menghantam tanpa ampun sampai kolonimu binasa. Pilih pengaturan ini hanya jika kamu menyukai drama perjuangan dan kematian.\n\n(*SectionTitle)Direkomendasikan untuk:(/SectionTitle)\n\n- Pemain berpengalaman yang ingin menghadapi tantangan brutal dan tidak adil, saat keahlian hebat sekalipun mungkin tak dapat mencegah kematian.\n- Penggemar tragedi.\n- Masokis digital.</Extreme.description>
+  <Extreme.label>kalah itu menyenangkan</Extreme.label>
+  <Hard.description>Hadapi tantangan bertahan hidup yang brutal. Meski bermain dengan baik, beberapa orang akan mati. Kamu perlu mengantisipasi ancaman sebelum datang dan mencari setiap keuntungan yang bisa didapat.\n\n(*SectionTitle)Direkomendasikan untuk:(/SectionTitle)\n\n- Pemain berpengalaman yang ingin berjuang untuk bertahan hidup.</Hard.description>
+  <Hard.label>darah dan debu</Hard.label>
+  <Medium.description>Ada ruang untuk tumbuh dan berkembang, tetapi planet ini tetap berbahaya.\n\n(*SectionTitle)Direkomendasikan untuk:(/SectionTitle)\n\n- Pemain strategi berpengalaman yang baru pertama kali bermain RimWorld.\n- Pemain RimWorld berpengalaman yang ingin sedikit kelonggaran untuk mengejar tujuan lucu atau aneh.</Medium.description>
+  <Medium.label>kisah petualangan</Medium.label>
+  <Peaceful.description>Bangun komunitas dalam lingkungan bebas. Ancaman langsung yang besar dinonaktifkan, tetapi tantangan seperti penyakit, gangguan mental, dan hewan mengamuk masih dapat terjadi.\n\n(*SectionTitle)Direkomendasikan untuk:(/SectionTitle)\n\n- Pemain yang ingin mempelajari mekanisme permainan dengan tekanan seminimal mungkin.\n- Pemain yang hanya ingin membangun.\n- Pemain yang hanya ingin bersantai.</Peaceful.description>
+  <Peaceful.label>damai</Peaceful.label>
+  <Rough.description>Berjuanglah untuk bertahan hidup di planet yang keras dan ganas. Akan ada kemenangan dan tragedi.\n\n(*SectionTitle)Direkomendasikan untuk:(/SectionTitle)\n\n- Pemain berpengalaman yang menginginkan kisah berat dan membutuhkan keahlian untuk bertahan hidup.</Rough.description>
+  <Rough.label>berjuang untuk bertahan hidup</Rough.label>
+</LanguageData>

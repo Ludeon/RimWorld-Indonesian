@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Catfish escape -->
+  <CatfishEscape.letterLabel>Pelarian ikan lele</CatfishEscape.letterLabel>
+  <!-- EN: While attempting to wrangle a catfish, {PAWN_nameDef} stumbled and lost the slippery fish in the murky waters. -->
+  <CatfishEscape.letterText>Saat mencoba mengadu ikan lele, {PAWN_nameDef} tersandung dan kehilangan ikan licin tersebut di perairan keruh.</CatfishEscape.letterText>
+  <!-- EN: Catfish spine -->
+  <CatfishSpine.letterLabel>Tulang belakang ikan lele</CatfishSpine.letterLabel>
+  <!-- EN: While handling a catfish, {PAWN_nameDef} was stung by one of the fish's toxic dorsal spines, causing {PAWN_objective} to drop the fish. -->
+  <CatfishSpine.letterText>Saat memegang ikan lele, {PAWN_nameDef} tersengat oleh salah satu duri punggung ikan yang beracun sehingga menyebabkan {PAWN_objective} menjatuhkan ikan tersebut.</CatfishSpine.letterText>
+  <!-- EN: Dogfish bite -->
+  <DogfishBite.letterLabel>Gigitan dogfish</DogfishBite.letterLabel>
+  <!-- EN: While reeling in a dogfish, {PAWN_nameDef} was bitten.\n\nThe fish managed to escape. -->
+  <DogfishBite.letterText>Saat menggulung seekor dogfish, {PAWN_nameDef} digigit.\n\nIkan berhasil melarikan diri.</DogfishBite.letterText>
+  <!-- EN: Dogfish escape -->
+  <DogfishEscape.letterLabel>Pelarian ikan dogfish</DogfishEscape.letterLabel>
+  <!-- EN: While reeling in a dogfish, {PAWN_nameDef} nearly bitten by the thrashing creature.\n\nThe fish escaped in the confusion. -->
+  <DogfishEscape.letterText>Saat menggulung seekor dogfish, {PAWN_nameDef} hampir digigit oleh makhluk yang meronta-ronta itu. \n\nIkan tersebut lolos dalam kebingungan.</DogfishEscape.letterText>
+  <!-- EN: Flying frostfish -->
+  <FrostfishAttack.letterLabel>Ikan beku terbang</FrostfishAttack.letterLabel>
+  <!-- EN: While fishing, {PAWN_nameDef} was suddenly hit by a frostfish leaping out of the water. This caused {PAWN_objective} to lose {PAWN_possessive} catch. -->
+  <FrostfishAttack.letterText>Saat sedang memancing, {PAWN_nameDef} tiba-tiba ditabrak oleh ikan beku yang melompat keluar dari air. Hal ini menyebabkan {PAWN_objective} kehilangan tangkapan {PAWN_possessive}.</FrostfishAttack.letterText>
+  <!-- EN: Guppy escape -->
+  <GuppyEscape.letterLabel>Guppy melarikan diri</GuppyEscape.letterLabel>
+  <!-- EN: While attempting to catch a guppy, {PAWN_nameDef} fumbled the small slippery fish, allowing it to escape. -->
+  <GuppyEscape.letterText>Saat mencoba menangkap seekor guppy, {PAWN_nameDef} meraba-raba ikan kecil yang licin tersebut, sehingga ikan tersebut dapat melarikan diri.</GuppyEscape.letterText>
+  <!-- EN: Marlin attack -->
+  <MarlinAttack.letterLabel>Serangan Marlin</MarlinAttack.letterLabel>
+  <!-- EN: While fishing, {PAWN_nameDef} was attacked by a giant marlin and was skewered by its spear-like snout. The fish escaped. -->
+  <MarlinAttack.letterText>Saat sedang memancing, {PAWN_nameDef} diserang oleh ikan marlin raksasa dan tertusuk oleh moncongnya yang seperti tombak. Ikan itu lolos.</MarlinAttack.letterText>
+  <!-- EN: Giant fish -->
+  <MarlinEscape.letterLabel>Ikan raksasa</MarlinEscape.letterLabel>
+  <!-- EN: While fishing, {PAWN_nameDef} saw the shadow of a massive fish beneath the water. The shadow startled {PAWN_nameDef}, causing {PAWN_objective} to lose {PAWN_possessive} catch. -->
+  <MarlinEscape.letterText>Saat memancing, {PAWN_nameDef} melihat bayangan ikan besar di bawah air. Bayangan tersebut mengagetkan {PAWN_nameDef} sehingga menyebabkan {PAWN_objective} kehilangan tangkapan {PAWN_possessive}.</MarlinEscape.letterText>
+  <!-- EN: Piranha attack -->
+  <PiranhaAttack.letterLabel>Serangan piranha</PiranhaAttack.letterLabel>
+  <!-- EN: While fishing, {PAWN_nameDef} got too close to the water and was attacked by a frenzied school of piranha!\n\nThe fish managed to escape. -->
+  <PiranhaAttack.letterText>Saat memancing, {PAWN_nameDef} terlalu dekat dengan air dan diserang oleh gerombolan piranha yang hiruk pikuk!\n\nIkan berhasil melarikan diri.</PiranhaAttack.letterText>
+  <!-- EN: Piranha bite -->
+  <PiranhaBite.letterLabel>Gigitan piranha</PiranhaBite.letterLabel>
+  <!-- EN: While fishing, {PAWN_nameDef} got too close to the water and was bitten by a piranha!\n\nThe fish escaped. -->
+  <PiranhaBite.letterText>Saat memancing, {PAWN_nameDef} terlalu dekat dengan air dan digigit piranha!\n\nIkan tersebut lolos.</PiranhaBite.letterText>
+  <!-- EN: Tuna escape -->
+  <TunaEscape.letterLabel>Tuna melarikan diri</TunaEscape.letterLabel>
+  <!-- EN: While attempting to reel in a tuna, {PAWN_nameDef}'s line snapped, causing {PAWN_objective} to lose the catch. -->
+  <TunaEscape.letterText>Saat mencoba menarik tuna, tali pancing {PAWN_nameDef} putus, menyebabkan {PAWN_objective} kehilangan tangkapan.</TunaEscape.letterText>
+</LanguageData>

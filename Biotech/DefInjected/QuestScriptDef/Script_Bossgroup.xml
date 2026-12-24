@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Bossgroup.questContentRules.rulesStrings>
+    <li>bossDefeatedLetterLabel-&gt;[escortees0_label] dikalahkan: [reward_label]</li>
+    <li>bossDefeatedStudyChipLetterText-&gt;[defeated][study][manufacture]</li>
+    <li>bossDefeatedLetterText-&gt;[defeated][manufacture]</li>
+    <li>defeated-&gt;Mekanoid [escortees0_label] yang bermusuhan telah dikalahkan dan menjatuhkan [reward_label]!</li>
+    <li>manufacture-&gt;\n\nChip ini juga dapat digunakan untuk membuat mekanoid yang lebih canggih.</li>
+    <li>study-&gt;\n\nPilih mekanitor, lalu klik kanan chip untuk mempelajari [reward_label]. Mempelajari [reward_label] membantu membuka penelitian teknologi mek tingkat lebih tinggi.</li>
+  </Bossgroup.questContentRules.rulesStrings>
+    <!-- EN:
+    <li>questDescription->bossgroup</li>
+  -->
+  <Bossgroup.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;kelompok bos</li>
+  </Bossgroup.questDescriptionRules.rulesStrings>
+    <!-- EN:
+    <li>questName->bossgroup</li>
+  -->
+  <Bossgroup.questNameRules.rulesStrings>
+    <li>questName-&gt;kelompok bos</li>
+  </Bossgroup.questNameRules.rulesStrings>
+</LanguageData>

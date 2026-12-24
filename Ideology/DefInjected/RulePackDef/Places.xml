@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>place_personalWeapon-&gt;assault rifle</li>
+    <li>place_massWeapon-&gt;an archotech mass-inverter</li>
+    <li>seismicDevice-&gt;a seismic quake-generation device</li>
+    <li>anEMPAttack-&gt;an EMP strike to the life support systems</li>
+  -->
+  <PlaceMakerCommon.rulePack.rulesStrings>
+    <li>place_personalWeapon-&gt;senapan serbu</li>
+    <li>place_massWeapon-&gt;inverter massa arkotek</li>
+    <li>seismicDevice-&gt;perangkat pembangkit gempa seismik</li>
+    <li>anEMPAttack-&gt;serangan EMP ke sistem pendukung kehidupan</li>
+  </PlaceMakerCommon.rulePack.rulesStrings>
+</LanguageData>

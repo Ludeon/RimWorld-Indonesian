@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <OpportunitySite_BanditCamp_Giver.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[discoveryMethod] lokasi kamp yang dikendalikan oleh [siteFaction_name]. Kamp tersebut berisi [siteFaction_pawnsPlural] yang bermusuhan, tetapi kamu tidak tahu pertahanan apa yang mereka miliki.</li>
+  </OpportunitySite_BanditCamp_Giver.questDescriptionRules.rulesStrings>
+    <!-- EN:
+    <li>questName->The [bandit] [camp]</li>
+    <li>questName->[bandit] [camp]</li>
+    <li>questName->[asker_nameDef] and the [camp]</li>
+    <li>camp->Camp</li>
+    <li>camp->Outpost</li>
+    <li>camp->Lair</li>
+    <li>camp->Encampment</li>
+    <li>bandit->Bandit</li>
+    <li>bandit->Raider</li>
+    <li>bandit->Outlaw</li>
+    <li>bandit->Desperado</li>
+    <li>bandit->Fugitive</li>
+    <li>bandit->Marauder</li>
+    <li>bandit->Robber</li>
+    <li>bandit->Brigand</li>
+  -->
+  <OpportunitySite_BanditCamp_Giver.questNameRules.rulesStrings>
+    <li>questName-&gt;[bandit] [camp]</li>
+    <li>questName-&gt;[bandit] [camp]</li>
+    <li>questName-&gt;[asker_nameDef] dan [camp]</li>
+    <li>camp-&gt;Kamp</li>
+    <li>camp-&gt;Pos terdepan</li>
+    <li>camp-&gt;Sarang</li>
+    <li>camp-&gt;Perkemahan</li>
+    <li>bandit-&gt;Bandit</li>
+    <li>bandit-&gt;Penjarah</li>
+    <li>bandit-&gt;Penjahat</li>
+    <li>bandit-&gt;Bandit</li>
+    <li>bandit-&gt;Buronan</li>
+    <li>bandit-&gt;Perampok</li>
+    <li>bandit-&gt;Perampok</li>
+    <li>bandit-&gt;Perampok</li>
+  </OpportunitySite_BanditCamp_Giver.questNameRules.rulesStrings>
+    <!-- EN:
+    <li>subject->bandit camps</li>
+    <li>subject->outlaws</li>
+    <li>subject->raider sightings</li>
+    <li>questMapFeature->small camp</li>
+    <li>questMapFeature->bandit outpost</li>
+    <li>questMapFeature->raider encampment</li>
+    <li>questMapText->dangerous folk</li>
+    <li>questMapText->camp loot</li>
+    <li>questMapText->trespassers get skinned</li>
+    <li>questMapText->traders beware - outlaws</li>
+  -->
+  <OpportunitySite_BanditCamp_Giver.questSubjectRules.rulesStrings>
+    <li>subject-&gt;kamp bandit</li>
+    <li>subject-&gt;penjahat</li>
+    <li>subject-&gt;penampakan perampok</li>
+    <li>questMapFeature-&gt;perkemahan kecil</li>
+    <li>questMapFeature-&gt;pos bandit</li>
+    <li>questMapFeature-&gt;perkemahan perampok</li>
+    <li>questMapText-&gt;orang-orang yang berbahaya</li>
+    <li>questMapText-&gt;rampasan kamp</li>
+    <li>questMapText-&gt;pelanggar akan dikuliti</li>
+    <li>questMapText-&gt;pedagang berhati-hatilah - penjahat</li>
+  </OpportunitySite_BanditCamp_Giver.questSubjectRules.rulesStrings>
+  <OpportunitySite_BanditCamp_Giver.LetterLabelQuestExpired.slateRef>Quest kedaluwarsa: [resolvedQuestName]</OpportunitySite_BanditCamp_Giver.LetterLabelQuestExpired.slateRef>
+  <OpportunitySite_BanditCamp_Giver.LetterTextQuestExpired.slateRef>Kamp bandit telah berkemas dan melanjutkan perjalanan. Misi [resolvedQuestName] telah kedaluwarsa.</OpportunitySite_BanditCamp_Giver.LetterTextQuestExpired.slateRef>
+  <OpportunitySite_BanditCamp_Giver.LetterLabelQuestFailed.slateRef>Misi gagal: [resolvedQuestName]</OpportunitySite_BanditCamp_Giver.LetterLabelQuestFailed.slateRef>
+  <OpportunitySite_BanditCamp_Giver.LetterTextQuestFailed.slateRef>Setelah ditemukan, kamp bandit telah bubar. Misi [resolvedQuestName] telah berakhir.</OpportunitySite_BanditCamp_Giver.LetterTextQuestFailed.slateRef>
+</LanguageData>

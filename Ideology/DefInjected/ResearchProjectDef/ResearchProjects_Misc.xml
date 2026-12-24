@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: bioregeneration -->
+  <Bioregeneration.label>bioregeneration</Bioregeneration.label>
+  <!-- EN: Unlock the biosculpter pod's bioregeneration cycle. This cycle heals old scars, regenerates small lost body parts like fingers and toes, and cures many of the physical maladies that come with old age. -->
+  <Bioregeneration.description>Buka siklus bioregeneration pod bioskulptor. Siklus ini menyembuhkan bekas luka lama, meregenerasi bagian tubuh kecil yang hilang seperti jari dan jari kaki, dan menyembuhkan banyak penyakit fisik yang datang dengan usia tua.</Bioregeneration.description>
+  <!-- EN:
+    <li>subject-&gt;bioregeneration</li>
+    <li>subject_story-&gt;studied Boomalope antler regrowth for parallels with human regeneration</li>
+    <li>subject_story-&gt;spliced salamander genetic data into [ANYPAWN_possessive] own body</li>
+    <li>subject_story-&gt;trained in a Glitterworld hospital</li>
+    <li>subject_story-&gt;completed a correspondence course in Glitterworld aesthetics</li>
+    <li>subject_gerund-&gt;regenerating the human form</li>
+    <li>subject_gerund-&gt;activating regeneration with biosculpters</li>
+  -->
+  <Bioregeneration.generalRules.rulesStrings>
+    <li>subject-&gt;bioregeneration</li>
+    <li>subject_story-&gt;mempelajari pertumbuhan kembali tanduk Boomalope untuk paralel dengan regenerasi manusia</li>
+    <li>subject_story-&gt;menyambung data genetik salamander ke tubuh [ANYPAWN_possessive] sendiri</li>
+    <li>subject_story-&gt;terlatih di rumah sakit Dunia gemerlap</li>
+    <li>subject_story-&gt;menyelesaikan kursus korespondensi estetika Dunia gemerlap</li>
+    <li>subject_gerund-&gt;meregenerasi wujud manusia</li>
+    <li>subject_gerund-&gt;mengaktifkan regenerasi dengan bioskulptor</li>
+  </Bioregeneration.generalRules.rulesStrings>
+  <!-- EN: biosculpting -->
+  <Biosculpting.label>bioskulptor</Biosculpting.label>
+  <!-- EN: Construct biosculpter pods which can perform various biological alterations to colonists. These are especially important to believers in transhumanism. -->
+  <Biosculpting.description>Bangun pod bioskulptor yang dapat melakukan berbagai perubahan biologis pada kolonis. Ini terutama penting bagi penganut transhumanisme.</Biosculpting.description>
+  <!-- EN:
+    <li>subject-&gt;biosculpting</li>
+    <li>subject_story-&gt;constructed biosculpter pods on contract for various colonies</li>
+    <li>subject_story-&gt;studied transhumanist precepts, including the necessity of biosculpture</li>
+    <li>subject_story-&gt;researched which biological alterations could be made safely</li>
+    <li>subject_story-&gt;escaped a glitterworld support farm with these plans</li>
+    <li>subject_story-&gt;was welcomed into a transhumanist colony</li>
+    <li>subject_gerund-&gt;constructing biosculpter pods</li>
+    <li>subject_gerund-&gt;sculpting the human form</li>
+  -->
+  <Biosculpting.generalRules.rulesStrings>
+    <li>subject-&gt;bioskulptor</li>
+    <li>subject_story-&gt;membangun pod bioskulptor atas kontrak untuk berbagai koloni</li>
+    <li>subject_story-&gt;mempelajari precept transhumanis, termasuk keharusan bioskulptor</li>
+    <li>subject_story-&gt;meneliti perubahan biologis mana yang dapat dilakukan dengan aman</li>
+    <li>subject_story-&gt;kabur dari ladang pendukung dunia gemerlap dengan rencana ini</li>
+    <li>subject_story-&gt;disambut ke koloni transhumanis</li>
+    <li>subject_gerund-&gt;membangun pod bioskulptor</li>
+    <li>subject_gerund-&gt;memahat wujud manusia</li>
+  </Biosculpting.generalRules.rulesStrings>
+  <!-- EN: neural supercharger -->
+  <NeuralSupercharger.label>supercharger neural</NeuralSupercharger.label>
+  <!-- EN: Construct neural supercharger devices. Neural superchargers improve consciousness and learning rate, but they also increase hunger and the effect must be refreshed daily. Transhumanists often hold neural supercharging as an important practice. -->
+  <NeuralSupercharger.description>Bangun perangkat supercharger neural. Supercharger neural memperbaiki kesadaran dan tingkat belajar, tetapi juga meningkatkan lapar dan efeknya harus disegarkan setiap hari. Transhumanis sering memandang supercharging neural sebagai praktik penting.</NeuralSupercharger.description>
+  <!-- EN:
+    <li>subject-&gt;neural superchargers</li>
+    <li>subject_story-&gt;implemented neural superchargers in [ANYPAWN_possessive] boarding school</li>
+    <li>subject_story-&gt;supercharged the neurons of farmed clones to massively accelerate their development</li>
+    <li>subject_story-&gt;attempted to ban neural supercharging in the university course [ANYPAWN_pronoun] taught</li>
+    <li>subject_story-&gt;joined a transhumanist sect where neural supercharging was mandatory</li>
+    <li>subject_gerund-&gt;supercharging a human's intellect</li>
+    <li>subject_gerund-&gt;constructing neural superchargers</li>
+  -->
+  <NeuralSupercharger.generalRules.rulesStrings>
+    <li>subject-&gt;supercharger neural</li>
+    <li>subject_story-&gt;menerapkan supercharger neural di sekolah berasrama [ANYPAWN_possessive]</li>
+    <li>subject_story-&gt;mensupercharge neuron klon ternak untuk secara masif mempercepat perkembangan mereka</li>
+    <li>subject_story-&gt;mencoba melarang supercharging neural dalam kursus universitas yang [ANYPAWN_pronoun] ajar</li>
+    <li>subject_story-&gt;bergabung dengan sekte transhumanis yang mewajibkan supercharging neural</li>
+    <li>subject_gerund-&gt;mensupercharge intelektual manusia</li>
+    <li>subject_gerund-&gt;membangun supercharger neural</li>
+  </NeuralSupercharger.generalRules.rulesStrings>
+</LanguageData>

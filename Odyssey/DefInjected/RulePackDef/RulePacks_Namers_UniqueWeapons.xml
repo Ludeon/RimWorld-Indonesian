@@ -1,0 +1,121 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+    <!-- EN:
+    <li>r_weapon_name(p=2)->[weapon_adjective] [weapon_noun]</li>
+    <li>r_weapon_name(p=0.5)->The [weapon_type] of [badass_concept]</li>
+    <li>r_weapon_name(p=0.5)->The [weapon_adjective] [weapon_type]</li>
+    <li>r_weapon_name(p=0.5)->[badass_concept]'s [weapon_type]</li>
+    <li>r_weapon_name(p=0.3)->[ANYPAWN_nameIndef]'s [weapon_noun]</li>
+    <li>r_weapon_name(p=0.3)->[ANYPAWN_nameIndef]'s [weapon_adjective] [weapon_noun]</li>
+    <li>r_weapon_name(p=0.3)->The [badass_concept] of [ANYPAWN_nameIndef]</li>
+    <li>weapon_noun(p=2)->[weapon_type]</li>
+    <li>weapon_noun->[badass_noun]</li>
+    <li>weapon_noun->[badass_concept]</li>
+    <li>weapon_adjective(p=2)->[trait_adjective]</li>
+    <li>weapon_adjective->[badass_adjective]</li>
+    <li>badass_adjective->grim</li>
+    <li>badass_adjective->eternal</li>
+    <li>badass_adjective->night</li>
+    <li>badass_adjective->grave</li>
+    <li>badass_adjective->exceptional</li>
+    <li>badass_adjective->deadly</li>
+    <li>badass_adjective->infamous</li>
+    <li>badass_adjective->custom</li>
+    <li>badass_adjective->deadly</li>
+    <li>badass_adjective->thunderous</li>
+    <li>badass_adjective->cursed</li>
+    <li>badass_adjective->great</li>
+    <li>badass_noun->reaper</li>
+    <li>badass_noun->end</li>
+    <li>badass_noun->howl</li>
+    <li>badass_noun->tempest</li>
+    <li>badass_noun->phantom</li>
+    <li>badass_noun->widow</li>
+    <li>badass_noun->titan</li>
+    <li>badass_noun->juggernaut</li>
+    <li>badass_noun->serpent</li>
+    <li>badass_noun->anvil</li>
+    <li>badass_noun->killer</li>
+    <li>badass_noun->lover</li>
+    <li>badass_noun->beast</li>
+    <li>badass_noun->fang</li>
+    <li>badass_noun->arm</li>
+    <li>badass_noun->horn</li>
+    <li>badass_concept->justice</li>
+    <li>badass_concept->revenge</li>
+    <li>badass_concept->vengeance</li>
+    <li>badass_concept->pain</li>
+    <li>badass_concept->agony</li>
+    <li>badass_concept->torment</li>
+    <li>badass_concept->legend</li>
+    <li>badass_concept->delight</li>
+    <li>badass_concept->regret</li>
+    <li>badass_concept->pride</li>
+    <li>badass_concept->conceit</li>
+    <li>badass_concept->honor</li>
+    <li>badass_concept->fury</li>
+    <li>badass_concept->reckoning</li>
+    <li>badass_concept->serenity</li>
+    <li>badass_concept->love</li>
+    <li>badass_concept->laughter</li>
+  -->
+  <NamerUniqueWeapon.rulePack.rulesStrings>
+    <li>r_weapon_name(p=2)-&gt;[weapon_adjective] [weapon_noun]</li>
+    <li>r_weapon_name(p=0.5)-&gt;[weapon_type] dari [badass_concept]</li>
+    <li>r_weapon_name(p=0.5)-&gt;[weapon_adjective] [weapon_type]</li>
+    <li>r_weapon_name(p=0.5)-&gt;[weapon_type] [badass_concept]</li>
+    <li>r_weapon_name(p=0.3)-&gt;[weapon_noun] [ANYPAWN_nameIndef]</li>
+    <li>r_weapon_name(p=0.3)-&gt;[ANYPAWN_nameIndef] [weapon_adjective] [weapon_noun]</li>
+    <li>r_weapon_name(p=0.3)-&gt;[badass_concept] dari [ANYPAWN_nameIndef]</li>
+    <li>weapon_noun(p=2)-&gt;[weapon_type]</li>
+    <li>weapon_noun-&gt;[badass_noun]</li>
+    <li>weapon_noun-&gt;[badass_concept]</li>
+    <li>weapon_adjective(p=2)-&gt;[trait_adjective]</li>
+    <li>weapon_adjective-&gt;[badass_adjective]</li>
+    <li>badass_adjective-&gt;suram</li>
+    <li>badass_adjective-&gt;abadi</li>
+    <li>badass_adjective-&gt;malam</li>
+    <li>badass_adjective-&gt;kuburan</li>
+    <li>badass_adjective-&gt;luar biasa</li>
+    <li>badass_adjective-&gt;mematikan</li>
+    <li>badass_adjective-&gt;terkenal</li>
+    <li>badass_adjective-&gt;kebiasaan</li>
+    <li>badass_adjective-&gt;mematikan</li>
+    <li>badass_adjective-&gt;bergemuruh</li>
+    <li>badass_adjective-&gt;dikutuk</li>
+    <li>badass_adjective-&gt;Besar</li>
+    <li>badass_noun-&gt;mesin penuai</li>
+    <li>badass_noun-&gt;akhir</li>
+    <li>badass_noun-&gt;melolong</li>
+    <li>badass_noun-&gt;badai</li>
+    <li>badass_noun-&gt;hantu</li>
+    <li>badass_noun-&gt;janda</li>
+    <li>badass_noun-&gt;titan</li>
+    <li>badass_noun-&gt;raksasa</li>
+    <li>badass_noun-&gt;ular</li>
+    <li>badass_noun-&gt;landasan</li>
+    <li>badass_noun-&gt;pembunuh</li>
+    <li>badass_noun-&gt;kekasih</li>
+    <li>badass_noun-&gt;binatang buas</li>
+    <li>badass_noun-&gt;taring</li>
+    <li>badass_noun-&gt;lengan</li>
+    <li>badass_noun-&gt;klakson</li>
+    <li>badass_concept-&gt;keadilan</li>
+    <li>badass_concept-&gt;pembalasan dendam</li>
+    <li>badass_concept-&gt;pembalasan dendam</li>
+    <li>badass_concept-&gt;nyeri</li>
+    <li>badass_concept-&gt;rasa sakit</li>
+    <li>badass_concept-&gt;menyiksa</li>
+    <li>badass_concept-&gt;legenda</li>
+    <li>badass_concept-&gt;sukacita</li>
+    <li>badass_concept-&gt;menyesali</li>
+    <li>badass_concept-&gt;kebanggaan</li>
+    <li>badass_concept-&gt;kesombongan</li>
+    <li>badass_concept-&gt;menghormati</li>
+    <li>badass_concept-&gt;kemarahan</li>
+    <li>badass_concept-&gt;perhitungan</li>
+    <li>badass_concept-&gt;ketenangan</li>
+    <li>badass_concept-&gt;Cinta</li>
+    <li>badass_concept-&gt;tawa</li>
+  </NamerUniqueWeapon.rulePack.rulesStrings>
+</LanguageData>

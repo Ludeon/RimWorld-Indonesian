@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <OpportunitySite_AncientComplex_Giver.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[discoveryMethod] kompleks kuno di dekat sini yang dikatakan berisi harta karun.\n\nKamu bisa masuk untuk mengambil jarahan di dalamnya.\n\nWaspadalah — struktur seperti ini bisa mengandung berbagai ancaman. Selain itu, aktivitasmu di kompleks itu bisa menarik perhatian yang tidak diinginkan.</li>
+  </OpportunitySite_AncientComplex_Giver.questDescriptionRules.rulesStrings>
+  <OpportunitySite_AncientComplex_Giver.questNameRules.rulesStrings>
+    <li>questName(p=3)-&gt;[complex] [complexAdj] [finalWord]</li>
+    <li>questName-&gt;[complex] [finalWord]</li>
+    <li>complexAdj-&gt;rahasia</li>
+    <li>complexAdj-&gt;misterius</li>
+    <li>complexAdj-&gt;kuno</li>
+    <li>complexAdj-&gt;tua</li>
+    <li>complexAdj-&gt;tersembunyi</li>
+    <li>complexAdj-&gt;mematikan</li>
+    <li>complex-&gt;kompleks</li>
+    <li>complex-&gt;instalasi</li>
+    <li>complex-&gt;struktur</li>
+    <li>finalWord-&gt;harta</li>
+    <li>finalWord-&gt;kekayaan</li>
+    <li>finalWord-&gt;harta karun</li>
+    <li>finalWord-&gt;persembunyian</li>
+    <li>finalWord-&gt;jarahan</li>
+    <li>finalWord-&gt;perampokan</li>
+    <li>finalWord-&gt;penjarahan</li>
+    <li>finalWord-&gt;penyerbuan</li>
+    <li>finalWord-&gt;pencurian</li>
+    <li>finalWord-&gt;perampokan besar</li>
+    <li>finalWord-&gt;aksi nekat</li>
+    <li>finalWord-&gt;rampasan</li>
+  </OpportunitySite_AncientComplex_Giver.questNameRules.rulesStrings>
+  <OpportunitySite_AncientComplex_Giver.questSubjectRules.rulesStrings>
+    <li>subject-&gt;kompleks-kompleks</li>
+    <li>subject-&gt;kompleks</li>
+    <li>subject-&gt;sinyal kompleks</li>
+    <li>questMapFeature-&gt;kompleks kecil</li>
+    <li>questMapFeature-&gt;fasilitas</li>
+    <li>questMapText-&gt;harta karun kuno</li>
+    <li>questMapText-&gt;pemulung yang hilang</li>
+  </OpportunitySite_AncientComplex_Giver.questSubjectRules.rulesStrings>
+</LanguageData>

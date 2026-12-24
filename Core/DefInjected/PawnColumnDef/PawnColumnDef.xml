@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Age.label>usia</Age.label>
+  <AllowedArea.label>area yang diizinkan</AllowedArea.label>
+  <AllowedAreaWide.label>area yang diizinkan</AllowedAreaWide.label>
+  <Bond.headerTip>Ikatan</Bond.headerTip>
+  <Carry.label>muatan</Carry.label>
+  <DrugPolicy.label>kebijakan obat</DrugPolicy.label>
+  <FollowDrafted.headerTip>Ikuti pemilik saat pemilik bersiap tempur.</FollowDrafted.headerTip>
+  <FollowFieldwork.headerTip>Ikuti pemilik saat melakukan pekerjaan lapangan (berburu atau menjinakkan hewan).</FollowFieldwork.headerTip>
+  <FoodRestriction.label>kebijakan makanan</FoodRestriction.label>
+  <HostilityResponse.headerTip>Respons terhadap permusuhan</HostilityResponse.headerTip>
+  <Hunt.headerTip>Tandai hewan untuk diburu oleh pemburumu.\n\nHanya pemburu dengan senjata jarak jauh yang sesuai yang akan berburu.</Hunt.headerTip>
+  <Info.headerTip>Info</Info.headerTip>
+  <Label.headerTip>Nama</Label.headerTip>
+  <Label.label>nama</Label.label>
+  <LabelShortWithIcon.headerTip>Nama</LabelShortWithIcon.headerTip>
+  <LabelShortWithIcon.label>nama</LabelShortWithIcon.label>
+  <LabelWithIcon.headerTip>Nama</LabelWithIcon.headerTip>
+  <LabelWithIcon.label>nama</LabelWithIcon.label>
+  <LifeStage.label>tahap kehidupan</LifeStage.label>
+  <ManhunterOnDamageChance.headerTip>Peluang makhluk ini menyerang saat terluka.\n\nPeluang ini meningkat hingga tiga kali lipat jika penyerang berada lebih dekat.\n\nPeluang diperiksa setiap kali makhluk menerima kerusakan. Senjata dengan laju tembak lebih lambat dan kerusakan lebih tinggi lebih kecil kemungkinannya memicu serangan saat berburu.</ManhunterOnDamageChance.headerTip>
+  <ManhunterOnTameFailChance.headerTip>Peluang makhluk ini menyerang saat penjinak mencoba menjinakkannya tetapi gagal.</ManhunterOnTameFailChance.headerTip>
+  <Master.label>pemilik</Master.label>
+  <MedicalCare.headerTip>Perawatan medis</MedicalCare.headerTip>
+  <Outfit.label>kebijakan pakaian</Outfit.label>
+  <Reading.label>kebijakan membaca</Reading.label>
+  <ReleaseAnimalToWild.headerTip>Lepaskan ke alam liar</ReleaseAnimalToWild.headerTip>
+  <Slaughter.headerTip>Sembelih</Slaughter.headerTip>
+  <Sterile.headerTip>Sterilkan</Sterile.headerTip>
+  <Tame.headerTip>Jinakkan hewan liar.</Tame.headerTip>
+</LanguageData>

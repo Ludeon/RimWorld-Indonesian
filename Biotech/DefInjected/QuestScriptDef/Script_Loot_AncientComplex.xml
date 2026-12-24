@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <OpportunitySite_AncientComplex_Mechanitor.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Kamu [discoveryDesc] sebuah kompleks kuno di dekat sini yang menyimpan jasad mekanitor yang telah lama meninggal.\n\nMekanitor dapat membuat, mengendalikan, dan memanipulasi mekanoid untuk bekerja dan bertempur. Jika kamu bisa menerobos kompleks itu dan mengambil jasad mekanitor, kamu dapat mengekstrak mechlink-nya dan menjadikan salah satu kolonis sebagai mekanitor.\n\nWaspada—bangunan seperti ini dapat menyimpan berbagai ancaman, dan kegiatanmu di kompleks itu mungkin menarik perhatian yang tidak diinginkan.</li>
+    <li>discoveryDesc(discovered==false)-&gt;mengetahui</li>
+    <li>discoveryDesc(discovered==true)-&gt;menentukan lokasi</li>
+  </OpportunitySite_AncientComplex_Mechanitor.questDescriptionRules.rulesStrings>
+    <!-- EN:
+    <li>questName(p=3)->[complexAdj] mechanitor [complex]</li>
+    <li>questName->mechanitor [complex]</li>
+    <li>complexAdj->secret</li>
+    <li>complexAdj->ancient</li>
+    <li>complexAdj->old</li>
+    <li>complexAdj->hidden</li>
+    <li>complexAdj->dusty</li>
+    <li>complexAdj->dangerous</li>
+    <li>complexAdj->hidden</li>
+    <li>complex->complex</li>
+    <li>complex->lair</li>
+    <li>complex->base</li>
+    <li>complex->compound</li>
+    <li>complex->crypt</li>
+    <li>complex->mechplex</li>
+    <li>complex->mechsite</li>
+  -->
+  <OpportunitySite_AncientComplex_Mechanitor.questNameRules.rulesStrings>
+    <li>questName(p=3)-&gt;[complex] [complexAdj] mekanitor</li>
+    <li>questName-&gt;[complex] mekanitor</li>
+    <li>complexAdj-&gt;rahasia</li>
+    <li>complexAdj-&gt;kuno</li>
+    <li>complexAdj-&gt;tua</li>
+    <li>complexAdj-&gt;tersembunyi</li>
+    <li>complexAdj-&gt;berdebu</li>
+    <li>complexAdj-&gt;berbahaya</li>
+    <li>complexAdj-&gt;tersembunyi</li>
+    <li>complex-&gt;kompleks</li>
+    <li>complex-&gt;sarang</li>
+    <li>complex-&gt;markas</li>
+    <li>complex-&gt;kompleks pertahanan</li>
+    <li>complex-&gt;makam bawah tanah</li>
+    <li>complex-&gt;kompleks mek</li>
+    <li>complex-&gt;lokasi mek</li>
+  </OpportunitySite_AncientComplex_Mechanitor.questNameRules.rulesStrings>
+</LanguageData>

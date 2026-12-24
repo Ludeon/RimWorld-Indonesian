@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN:
+    <li>damage_source-&gt;[source] [attacked]</li>
+    <li>source-&gt;something from within the [dark]</li>
+    <li>source-&gt;something in the [dark]</li>
+    <li>source-&gt;a creature in the [dark]</li>
+    <li>source-&gt;an invisible creature</li>
+    <li>source-&gt;a shadowy creature</li>
+    <li>source-&gt;an invisible foe within the [dark]</li>
+    <li>dark-&gt;darkness</li>
+    <li>dark-&gt;unnatural darkness</li>
+    <li>dark-&gt;inky blackness</li>
+    <li>dark-&gt;shadows</li>
+    <li>attacked-&gt;attacked</li>
+    <li>attacked-&gt;struck</li>
+    <li>attacked-&gt;hit</li>
+    <li>damaged_present-&gt;wounding</li>
+    <li>damaged_present-&gt;injuring</li>
+    <li>destroyed_present-&gt;removing</li>
+    <li>destroyed_present-&gt;crippling</li>
+    <li>destroyed_present-&gt;severing</li>
+  -->
+  <DamageEvent_UnnaturalDarkness.rulePack.rulesStrings>
+    <li>damage_source-&gt;[source] [attacked]</li>
+    <li>source-&gt;sesuatu dari dalam [dark]</li>
+    <li>source-&gt;sesuatu di dalam [dark]</li>
+    <li>source-&gt;makhluk di dalam [dark]</li>
+    <li>source-&gt;makhluk tak terlihat</li>
+    <li>source-&gt;makhluk bayangan</li>
+    <li>source-&gt;musuh tak terlihat di dalam [dark]</li>
+    <li>dark-&gt;kegelapan</li>
+    <li>dark-&gt;kegelapan gaib</li>
+    <li>dark-&gt;kehitaman pekat</li>
+    <li>dark-&gt;bayangan</li>
+    <li>attacked-&gt;menyerang</li>
+    <li>attacked-&gt;memukul</li>
+    <li>attacked-&gt;memukul</li>
+    <li>damaged_present-&gt;melukai</li>
+    <li>damaged_present-&gt;mencederai</li>
+    <li>destroyed_present-&gt;menghilangkan</li>
+    <li>destroyed_present-&gt;melumpuhkan</li>
+    <li>destroyed_present-&gt;memutus</li>
+  </DamageEvent_UnnaturalDarkness.rulePack.rulesStrings>
+</LanguageData>

@@ -1,0 +1,219 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Combat_RangedBase.rulePack.rulesStrings>
+    <li>projectile(WEAPON_missing==True, p=3)-&gt;[PROJECTILE_label]</li>
+    <li>projectile-&gt;[WEAPON_projectile_label]</li>
+  </Combat_RangedBase.rulePack.rulesStrings>
+  <Combat_RangedFire.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_definite] [shotat] [RECIPIENT_definite] dengan [WEAPON_label] [INITIATOR_possessive].</li>
+    <li>r_logentry-&gt;[INITIATOR_definite] [shot] [WEAPON_label] [INITIATOR_possessive] ke arah [RECIPIENT_definite].</li>
+    <li>r_logentry-&gt;[INITIATOR_definite] [shotat] [RECIPIENT_definite].</li>
+    <li>r_logentry-&gt;[INITIATOR_definite] [shot_a] [projectile] [burst] ke arah [RECIPIENT_definite].</li>
+    <li>r_logentry(RECIPIENT_missing==True)-&gt;[INITIATOR_definite] [shot_a] [projectile].</li>
+    <li>r_logentry(RECIPIENT_missing==True)-&gt;[INITIATOR_definite] [shot] [WEAPON_label] [INITIATOR_possessive].</li>
+    <li>shot_a(p=2)-&gt;[verb_shot]</li>
+    <li>shot_a-&gt;[skillAdv] [verb_shot]</li>
+    <li>shot(p=2)-&gt;[verb_shot]</li>
+    <li>shot-&gt;[skillAdv] [verb_shot]</li>
+    <li>shotat-&gt;menembak [aburst] ke arah</li>
+    <li>shotat-&gt;[skillAdv] menembak [aburst] ke arah</li>
+    <li>shotat(p=0.5)-&gt;mencoba menembak [aburst] ke arah</li>
+    <li>shotat(p=0.3)-&gt;melepaskan tembakan ke arah</li>
+    <li>shotat(p=0.2)-&gt;[skillAdv] melepaskan tembakan ke arah</li>
+    <li>shotat-&gt;melepaskan tembakan [aburst] ke arah</li>
+    <li>shotat-&gt;melepaskan tembakan [aburst] [skillAdv] ke arah</li>
+    <li>shotat(p=0.5)-&gt;membidik lalu menembak [aburst] ke arah</li>
+    <li>shotat(p=0.5)-&gt;[skillAdv] membidik lalu menembak [aburst] ke arah</li>
+    <li>shotat(p=0.3)-&gt;mulai menembaki</li>
+    <li>aburst-&gt;</li>
+    <li>aburst(BURST==True,p=3)-&gt;beruntun</li>
+    <li>burst-&gt;</li>
+    <li>burst(BURST==True,p=3)-&gt;beruntun</li>
+    <li>verb_shot-&gt;menembakkan</li>
+    <li>verb_shot-&gt;memberondongkan</li>
+    <li>verb_shot(p=0.2)-&gt;menembakkan</li>
+  </Combat_RangedFire.rulePack.rulesStrings>
+  <Combat_RangedFire_Thrown.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_definite] [threw] [projectile] [INITIATOR_possessive] ke arah [RECIPIENT_definite].</li>
+    <li>r_logentry-&gt;[INITIATOR_definite] [threw_a] [projectile] ke arah [RECIPIENT_definite].</li>
+    <li>r_logentry(RECIPIENT_missing==True)-&gt;[INITIATOR_definite] [threw] [projectile] [INITIATOR_possessive].</li>
+    <li>r_logentry(RECIPIENT_missing==True)-&gt;[INITIATOR_definite] [threw_a] [projectile].</li>
+    <li>threw_a-&gt;[adverb_threw] [verb_threw]</li>
+    <li>threw_a(p=2)-&gt;[verb_threw]</li>
+    <li>threw(p=2)-&gt;[verb_threw]</li>
+    <li>threw-&gt;[adverb_threw] [verb_threw]</li>
+    <li>verb_threw-&gt;melempar</li>
+    <li>verb_threw-&gt;melontarkan</li>
+    <li>verb_threw-&gt;meluncurkan</li>
+    <li>adverb_threw-&gt;dengan hati-hati</li>
+    <li>adverb_threw-&gt;dengan cepat</li>
+    <li>adverb_threw-&gt;dengan tepat</li>
+    <li>adverb_threw-&gt;dengan sengaja</li>
+    <li>adverb_threw(INITIATOR_flesh!=Mechanoid)-&gt;dengan sangat hati-hati</li>
+    <li>adverb_threw-&gt;dengan presisi</li>
+    <li>adverb_threw(INITIATOR_flesh!=Mechanoid)-&gt;dengan waspada</li>
+    <li>adjective_threw-&gt;hati-hati</li>
+    <li>adjective_threw-&gt;cepat</li>
+    <li>adjective_threw-&gt;disengaja</li>
+    <li>adjective_threw-&gt;tepat</li>
+    <li>adjective_threw(INITIATOR_flesh!=Mechanoid)-&gt;waspada</li>
+  </Combat_RangedFire_Thrown.rulePack.rulesStrings>
+  <Combat_RangedDamage.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[projectile] [INITIATOR_definite] membuat [destroyed_targets] [RECIPIENT_definite] [destroyed_past].</li>
+    <li>r_logentry-&gt;[projectile] [INITIATOR_definite] membuat [destroyed_targets] [RECIPIENT_definite] [destroyed_past] [to] [destroyed_suffix].</li>
+    <li>r_logentry(p=2)-&gt;[projectile] [INITIATOR_definite] [missed] [ORIGINALTARGET_definite] dan membuat [destroyed_targets] [RECIPIENT_definite] [destroyed_past].</li>
+    <li>r_logentry(p=2)-&gt;[projectile] [INITIATOR_definite] [missed] [ORIGINALTARGET_definite], [destroyed_present] [destroyed_targets] [RECIPIENT_definite].</li>
+    <li>r_logentry-&gt;[destroyed_targets] [RECIPIENT_definite] [destroyed_past] akibat [projectile] [INITIATOR_definite].</li>
+    <li>r_logentry-&gt;[destroyed_targets] [RECIPIENT_definite] [destroyed_past] menjadi [destroyed_suffix] akibat [projectile] [INITIATOR_definite].</li>
+    <li>r_logentry(recipient_part_destroyed_count==0)-&gt;[projectile] [INITIATOR_definite] membuat [damaged_targets] [RECIPIENT_definite] [damaged_past].</li>
+    <li>r_logentry(recipient_part_destroyed_count==0,p=2)-&gt;[projectile] [INITIATOR_definite] [missed] [ORIGINALTARGET_definite] dan membuat [damaged_targets] [RECIPIENT_definite] [damaged_past].</li>
+    <li>r_logentry(recipient_part_destroyed_count==0,p=2)-&gt;[projectile] [INITIATOR_definite] [missed] [ORIGINALTARGET_definite], [damaged_present] [damaged_targets] [RECIPIENT_definite].</li>
+    <li>r_logentry(recipient_part_destroyed_count==0)-&gt;[damaged_targets] [RECIPIENT_definite] [damaged_past] akibat [projectile] [INITIATOR_definite].</li>
+    <li>r_logentry(p=3)-&gt;[projectile] [INITIATOR_definite] membuat [destroyed_targets] [RECIPIENT_definite] [destroyed_past] dan membuat [damaged_targets] [RECIPIENT_possessive] [damaged_past].</li>
+    <li>r_logentry(p=6)-&gt;[projectile] [INITIATOR_definite] [missed] [ORIGINALTARGET_definite], [destroyed_present] [destroyed_targets] [RECIPIENT_definite] dan [damaged_present] [damaged_targets] [RECIPIENT_possessive].</li>
+    <li>r_logentry(p=0.2)-&gt;[INITIATOR_definite] mengenai [RECIPIENT_definite] dengan [projectile].</li>
+    <li>r_logentry(p=0.2)-&gt;[projectile] [INITIATOR_definite] mengenai [RECIPIENT_definite].</li>
+    <li>r_logentry(p=0.4)-&gt;[INITIATOR_definite] [missed] [ORIGINALTARGET_definite] dan mengenai [RECIPIENT_definite] dengan [projectile].</li>
+    <li>r_logentry(p=0.4)-&gt;[projectile] [INITIATOR_definite] [missed] [ORIGINALTARGET_definite] dan mengenai [RECIPIENT_definite].</li>
+    <li>r_logentry(p=0.2)-&gt;[INITIATOR_definite] mengenai [RECIPIENT_definite] dengan [projectile] yang ditujukan untuk [ORIGINALTARGET_definite].</li>
+    <li>projectile(p=0.05)-&gt;tembakan</li>
+    <li>destroyed_past-&gt;hancur</li>
+    <li>destroyed_past-&gt;remuk</li>
+    <li>destroyed_past-&gt;musnah</li>
+    <li>destroyed_past-&gt;lenyap</li>
+    <li>destroyed_past-&gt;tertembus</li>
+    <li>destroyed_past-&gt;berlubang</li>
+    <li>destroyed_past-&gt;tertusuk</li>
+    <li>destroyed_present-&gt;menghancurkan</li>
+    <li>destroyed_present-&gt;meremukkan</li>
+    <li>destroyed_present-&gt;memusnahkan</li>
+    <li>destroyed_present-&gt;melenyapkan</li>
+    <li>destroyed_present-&gt;menembus</li>
+    <li>destroyed_present-&gt;melubangi</li>
+    <li>destroyed_present-&gt;menusuk</li>
+    <li>destroyed_suffix-&gt;kepingan</li>
+    <li>destroyed_suffix-&gt;potongan kecil</li>
+    <li>destroyed_suffix-&gt;kabut halus</li>
+    <li>destroyed_suffix-&gt;pecahan</li>
+    <li>destroyed_suffix(p=0.5)-&gt;penuh lubang</li>
+    <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid,p=0.2)-&gt;daging giling</li>
+    <li>damaged_past-&gt;terluka</li>
+    <li>damaged_past-&gt;cedera</li>
+    <li>damaged_past-&gt;tertembus</li>
+    <li>damaged_past-&gt;rusak</li>
+    <li>damaged_past-&gt;tertembak</li>
+    <li>damaged_present-&gt;melukai</li>
+    <li>damaged_present-&gt;menciderai</li>
+    <li>damaged_present-&gt;menembus</li>
+    <li>damaged_present-&gt;merusak</li>
+    <li>damaged_present-&gt;menembak</li>
+    <li>damaged_suffix-&gt;dengan cara yang buruk</li>
+    <li>damaged_suffix(RECIPIENT_flesh!=Mechanoid)-&gt;dengan darah yang terlihat</li>
+    <li>damaged_suffix(RECIPIENT_flesh!=Mechanoid)-&gt;dengan daging yang terlihat</li>
+    <li>to-&gt;menjadi</li>
+    <li>to-&gt;hingga menjadi</li>
+    <li>missed-&gt;meleset dari</li>
+    <li>missed-&gt;meleset sedikit dari</li>
+  </Combat_RangedDamage.rulePack.rulesStrings>
+  <Combat_RangedDeflect.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[projectile] [INITIATOR_definite] [damaged_past] [RECIPIENT_definite][damaged_target] [deflected_result].</li>
+    <li>r_logentry(p=2)-&gt;[projectile] [INITIATOR_definite] [missed] [ORIGINALTARGET_definite] dan [damaged_past] [damaged_target_possessive_opt] [RECIPIENT_definite] [deflected_result].</li>
+    <li>r_logentry-&gt;[damaged_target_possessive_opt] [RECIPIENT_definite] [damaged_past] akibat [projectile] [INITIATOR_definite] [deflected_result].</li>
+    <li>r_logentry(p=0.2)-&gt;[INITIATOR_definite] mengenai [damaged_target_possessive_opt] [RECIPIENT_definite] dengan [projectile] [deflected_result].</li>
+    <li>r_logentry(p=0.2)-&gt;[projectile] [INITIATOR_definite] mengenai [damaged_target_possessive_opt] [RECIPIENT_definite] [deflected_result].</li>
+    <li>r_logentry(p=0.4)-&gt;[INITIATOR_definite] [missed] [ORIGINALTARGET_definite] dan mengenai [damaged_target_possessive_opt] [RECIPIENT_definite] dengan [projectile] [deflected_result].</li>
+    <li>r_logentry(p=0.4)-&gt;[projectile] [INITIATOR_definite] [missed] [ORIGINALTARGET_definite] dan mengenai [damaged_target_possessive_opt] [RECIPIENT_definite] [deflected_result].</li>
+    <li>r_logentry(p=0.2)-&gt;[INITIATOR_definite] mengenai [damaged_target_possessive_opt] [RECIPIENT_definite] dengan [projectile] yang ditujukan untuk [ORIGINALTARGET_definite] [deflected_result].</li>
+    <li>projectile(p=0.05)-&gt;tembakan</li>
+    <li>damaged_target_possessive_opt-&gt;</li>
+    <li>damaged_target_possessive_opt(recipient_part_damaged0_outside==True)-&gt;[recipient_part_damaged0_label]</li>
+    <li>deflected_result-&gt;[adverb_deflected]</li>
+    <li>deflected_result-&gt;, [deflected_consequence]</li>
+    <li>adverb_deflected_opt(p=4)-&gt;</li>
+    <li>adverb_deflected_opt-&gt;[adverb_deflected]</li>
+    <li>adverb_deflected-&gt;tanpa melukai</li>
+    <li>adverb_deflected-&gt;tanpa hasil</li>
+    <li>deflected_consequence-&gt;tapi [scraped_past] [adverb_deflected_opt]</li>
+    <li>deflected_consequence-&gt;[scraped_present] dari armor [RECIPIENT_possessive] [adverb_deflected_opt]</li>
+    <li>scraped_past-&gt;memantul</li>
+    <li>scraped_present-&gt;memantul</li>
+    <li>missed-&gt;meleset dari</li>
+    <li>missed-&gt;meleset sedikit dari</li>
+  </Combat_RangedDeflect.rulePack.rulesStrings>
+  <Combat_RangedMiss.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[projectile] [INITIATOR_definite] [missed].</li>
+    <li>r_logentry-&gt;[INITIATOR_definite] meleset dari [ORIGINALTARGET_definite].</li>
+    <li>r_logentry-&gt;[ORIGINALTARGET_definite] [avoidance], [projectile] [INITIATOR_definite] [missing].</li>
+    <li>missed(p=4)-&gt;meleset</li>
+    <li>missed(p=2)-&gt;meleset dengan selisih kecil</li>
+    <li>missed(p=2)-&gt;meleset dengan selisih lebar</li>
+    <li>missed-&gt;melenceng jauh</li>
+    <li>missed-&gt;terbang ke udara</li>
+    <li>missed-&gt;terbang tinggi ke udara</li>
+    <li>missed-&gt;menancap ke dalam tanah</li>
+    <li>missed-&gt;memantul dari tanah lalu hilang</li>
+    <li>missed-&gt;membuat lubang di tanah</li>
+    <li>missed(p=0.2)-&gt;melewati [ORIGINALTARGET_definite] dalam jarak milimeter</li>
+    <li>missed-&gt;melewati [ORIGINALTARGET_definite] dalam jarak sentimeter</li>
+    <li>missed-&gt;melewati [ORIGINALTARGET_definite] dalam jarak satu meter</li>
+    <li>missed-&gt;tertiup keluar jalur</li>
+    <li>missing-&gt;meleset</li>
+    <li>missing-&gt;meleset dengan selisih kecil</li>
+    <li>missing-&gt;meleset dengan selisih lebar</li>
+    <li>missing-&gt;melenceng jauh</li>
+    <li>missing-&gt;terbang ke udara</li>
+    <li>missing-&gt;terbang tinggi ke udara</li>
+    <li>missing-&gt;menancap ke dalam tanah</li>
+    <li>missing-&gt;memantul dari tanah lalu hilang</li>
+    <li>missing-&gt;membuat lubang di tanah</li>
+    <li>missing(p=0.2)-&gt;melewati [ORIGINALTARGET_definite] dalam jarak milimeter</li>
+    <li>missing-&gt;melewati [ORIGINALTARGET_definite] dalam jarak sentimeter</li>
+    <li>missing-&gt;melewati [ORIGINALTARGET_definite] dalam jarak satu meter</li>
+    <li>missing-&gt;tertiup keluar jalur</li>
+    <li>avoidance(ORIGINALTARGET_mobile==True,p=2)-&gt;[moved] ke samping pada [moment] terakhir</li>
+    <li>avoidance(ORIGINALTARGET_mobile==True,p=0.3)-&gt;[ducked] di belakang [COVER_definite]</li>
+    <li>moved-&gt;bergerak</li>
+    <li>moved-&gt;menyentak</li>
+    <li>moved-&gt;terguncang</li>
+    <li>moved-&gt;merunduk</li>
+    <li>moment-&gt;saat</li>
+    <li>moment-&gt;detik</li>
+    <li>moment-&gt;momen</li>
+    <li>ducked-&gt;merunduk</li>
+    <li>ducked-&gt;berjongkok</li>
+    <li>ducked-&gt;membungkuk</li>
+    <li>ducked-&gt;bersembunyi</li>
+  </Combat_RangedMiss.rulePack.rulesStrings>
+  <Combat_ExplosionImpact.rulePack.rulesStrings>
+    <li>prefix-&gt;[blast] [fromof] [projectile] [INITIATOR_definite]</li>
+    <li>prefix-&gt;[blast] [fromof] [WEAPON_label] [INITIATOR_definite]</li>
+    <li>prefix-&gt;[blast] [fromof] [projectile] [INITIATOR_definite]</li>
+    <li>prefix-&gt;[blast] [fromof] [WEAPON_label] [INITIATOR_definite]</li>
+    <li>prefix-&gt;[blast] milik [INITIATOR_definite]</li>
+    <li>prefix-&gt;[blast] [projectile] [INITIATOR_definite]</li>
+    <li>prefix-&gt;[blast] dari [WEAPON_label] [INITIATOR_definite]</li>
+    <li>prefix-&gt;[projectile] [INITIATOR_definite]</li>
+    <li>prefix-&gt;[WEAPON_label] [INITIATOR_definite]</li>
+    <li>r_logentry-&gt;[prefix] [injured] [RECIPIENT_definite].</li>
+    <li>r_logentry-&gt;[prefix] [destroyed_past] [destroyed_targets] [RECIPIENT_definite].</li>
+    <li>r_logentry-&gt;[prefix] [destroyed_past] [destroyed_targets] [RECIPIENT_definite] [strikeAdv].</li>
+    <li>r_logentry-&gt;[prefix] [strikeAdv] [destroyed_past] [destroyed_targets] [RECIPIENT_definite].</li>
+    <li>r_logentry-&gt;[prefix] [destroyed_past] [destroyed_targets] [RECIPIENT_definite] dan [damaged_past] [damaged_targets] [RECIPIENT_possessive].</li>
+    <li>r_logentry(recipient_part_destroyed_count==0)-&gt;[prefix] [damaged_past] [damaged_targets] [RECIPIENT_definite].</li>
+    <li>r_logentry(recipient_part_destroyed_count==0)-&gt;[prefix] [damaged_past] [damaged_targets] [RECIPIENT_definite] [strikeAdv].</li>
+    <li>r_logentry(recipient_part_destroyed_count==0)-&gt;[prefix] [strikeAdv] [damaged_past] [damaged_targets] [RECIPIENT_definite].</li>
+    <li>r_logentry-&gt;[INITIATOR_definite] [damaged_past] [RECIPIENT_definite].</li>
+    <li>r_logentry-&gt;[INITIATOR_definite] [damaged_past] [RECIPIENT_definite] [strikeAdv].</li>
+    <li>r_logentry-&gt;Ledakan [damaged_past] [RECIPIENT_definite].</li>
+    <li>r_logentry(p=0.001)-&gt;[RECIPIENT_definite] terjebak dalam ledakan.</li>
+    <li>r_logentry(p=0.001)-&gt;[RECIPIENT_definite] terkena ledakan.</li>
+    <li>blast-&gt;ledakan</li>
+    <li>blast-&gt;ledakan dahsyat</li>
+    <li>blast-&gt;gelombang kejut</li>
+    <li>blast-&gt;ledakan keras</li>
+    <li>blast-&gt;hempasan</li>
+    <li>blast-&gt;hantaman</li>
+    <li>fromof-&gt;dari</li>
+    <li>fromof-&gt;akibat</li>
+  </Combat_ExplosionImpact.rulePack.rulesStrings>
+</LanguageData>

@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: hunger pangs -->
+  <HungerMaker.label>sakit kelaparan</HungerMaker.label>
+  <!-- EN: This weapon's persona loves food, and transmits that onto whoever bonds with it. The bonded person's hunger rate will be 50% higher. -->
+  <HungerMaker.description>Persona senjata ini menyukai makanan, dan meneruskan hal itu kepada siapa pun yang terikat dengannya. Laju kelaparan orang yang terikat akan 50% lebih tinggi.</HungerMaker.description>
+  <!-- EN: jealous -->
+  <Jealous.label>cemburu</Jealous.label>
+  <!-- EN: This weapon's persona becomes angry when the bonded individual uses another weapon, thus reducing their mood. -->
+  <Jealous.description>Persona senjata ini menjadi marah saat individu yang terikat menggunakan senjata lain, sehingga menurunkan suasana hati mereka.</Jealous.description>
+  <!-- EN: kill thirst -->
+  <NeedKill.label>haus membunuh</NeedKill.label>
+  <!-- EN: This weapon's persona finds purpose in bloodshed. If it does not kill for 20 days, it will become angry and psychically complain to whoever is bonded to it. -->
+  <NeedKill.description>Persona senjata ini menemukan tujuan dalam pertumpahan darah. Jika senjata ini tidak membunuh selama 20 hari, ia akan menjadi marah dan mengeluh secara psikis kepada siapa pun yang terikat dengannya.</NeedKill.description>
+  <!-- EN: neural cooling -->
+  <NeuralHeatRecoveryGain.label>pendinginan saraf</NeuralHeatRecoveryGain.label>
+  <!-- EN: This weapon's persona has the ability to help dissipate the wielder's neural heat. The wielder's neural heat dissipation is improved by 0.15 per second. -->
+  <NeuralHeatRecoveryGain.description>Persona senjata ini memiliki kemampuan membantu mengurai panas saraf penggunanya. Penguraian panas saraf pengguna meningkat sebesar 0,15 per detik.</NeuralHeatRecoveryGain.description>
+  <!-- EN: freewielder -->
+  <NeverBond.label>pengguna bebas</NeverBond.label>
+  <!-- EN: This weapon's persona does not form bonds in the normal way. Anyone can pick it up and use it. -->
+  <NeverBond.description>Persona senjata ini tidak membentuk ikatan dengan cara normal. Siapa pun dapat mengambilnya dan menggunakannya.</NeverBond.description>
+  <!-- EN: painless -->
+  <NoPain.label>tanpa nyeri</NoPain.label>
+  <!-- EN: This weapon's persona has some method of psychically disabling pain. The one holding the weapon will feel no pain of any kind. -->
+  <NoPain.description>Persona senjata ini memiliki metode menonaktifkan nyeri secara psikis. Orang yang memegang senjata tidak akan merasakan nyeri apa pun.</NoPain.description>
+  <!-- EN: kill-focused -->
+  <OnKill_PsyfocusGain.label>fokus membunuh</OnKill_PsyfocusGain.label>
+  <!-- EN: This weapon's persona focuses on deaths. If the weapon kills someone, the wielder will instantly gain 20% psyfocus. -->
+  <OnKill_PsyfocusGain.description>Persona senjata ini berfokus pada kematian. Jika senjata membunuh seseorang, penggunanya akan langsung memperoleh fokus psi 20%.</OnKill_PsyfocusGain.description>
+  <!-- EN: kill sorrow -->
+  <OnKill_ThoughtBad.label>duka pembunuhan</OnKill_ThoughtBad.label>
+  <!-- EN: This weapon's persona hates killing. If this weapon kills someone, its sorrow will transmit psychically to the wielder, reducing their mood for a few days. -->
+  <OnKill_ThoughtBad.description>Persona senjata ini membenci pembunuhan. Jika senjata ini membunuh seseorang, dukanya akan diteruskan secara psikis kepada pengguna, menurunkan suasana hati mereka selama beberapa hari.</OnKill_ThoughtBad.description>
+  <!-- EN: kill-happy -->
+  <OnKill_ThoughtGood.label>gembira membunuh</OnKill_ThoughtGood.label>
+  <!-- EN: This weapon's persona loves to kill. If this weapon kills someone, its joy will transmit psychically to the wielder, making them happier for a few days. -->
+  <OnKill_ThoughtGood.description>Persona senjata ini suka membunuh. Jika senjata ini membunuh seseorang, kegembiraannya akan diteruskan secara psikis kepada pengguna, membuat mereka lebih bahagia selama beberapa hari.</OnKill_ThoughtGood.description>
+  <!-- EN: psychic fog -->
+  <PsychicSensitivityDownMajor.label>kabut psikis</PsychicSensitivityDownMajor.label>
+  <!-- EN: This weapon suppresses the wielder's psychic sensitivity by 30%. This only applies while the weapon is held. -->
+  <PsychicSensitivityDownMajor.description>Senjata ini menekan kepekaan psikis penggunanya sebesar 30%. Ini hanya berlaku selama senjata dipegang.</PsychicSensitivityDownMajor.description>
+  <!-- EN: psychic quiet -->
+  <PsychicSensitivityDownMinor.label>keheningan psikis</PsychicSensitivityDownMinor.label>
+  <!-- EN: This weapon suppresses the wielder's psychic sensitivity by 15%. This only applies while the weapon is held. -->
+  <PsychicSensitivityDownMinor.description>Senjata ini menekan kepekaan psikis penggunanya sebesar 15%. Ini hanya berlaku selama senjata dipegang.</PsychicSensitivityDownMinor.description>
+  <!-- EN: psychic hypersensitizer -->
+  <PsychicSensitivityUpMajor.label>penguat kepekaan psikis ekstrem</PsychicSensitivityUpMajor.label>
+  <!-- EN: This weapon amplifies the wielder's psychic sensitivity by 40%. This only applies while the weapon is held. -->
+  <PsychicSensitivityUpMajor.description>Senjata ini memperkuat kepekaan psikis penggunanya sebesar 40%. Ini hanya berlaku selama senjata dipegang.</PsychicSensitivityUpMajor.description>
+  <!-- EN: psychic sensitizer -->
+  <PsychicSensitivityUpMinor.label>penguat kepekaan psikis</PsychicSensitivityUpMinor.label>
+  <!-- EN: This weapon amplifies the wielder's psychic sensitivity by 20%. This only applies while the weapon is held. -->
+  <PsychicSensitivityUpMinor.description>Senjata ini memperkuat kepekaan psikis penggunanya sebesar 20%. Ini hanya berlaku selama senjata dipegang.</PsychicSensitivityUpMinor.description>
+  <!-- EN: psy-meditative -->
+  <PsyfocusMeditationBonus.label>meditatif psikis</PsyfocusMeditationBonus.label>
+  <!-- EN: This weapon's persona is naturally meditative and helps its wielder focus in psychic meditation. The wielder gains an extra 10% psyfocus per day of meditation, as long as the weapon is held. -->
+  <PsyfocusMeditationBonus.description>Persona senjata ini secara alami meditatif dan membantu penggunanya fokus dalam meditasi psikis. Pengguna memperoleh fokus psi ekstra 10% per hari meditasi, selama senjata dipegang.</PsyfocusMeditationBonus.description>
+  <!-- EN: fast mover -->
+  <SpeedBoost.label>gerak cepat</SpeedBoost.label>
+  <!-- EN: This weapon's persona has a sense of motion. It confers this onto the wielder, making them move 15% faster as long as the weapon is held. -->
+  <SpeedBoost.description>Persona senjata ini memiliki rasa gerak. Ia mewariskan hal itu kepada pengguna, membuat mereka bergerak 15% lebih cepat selama senjata dipegang.</SpeedBoost.description>
+  <!-- EN: calm thoughts -->
+  <ThoughtCalm.label>pikiran tenang</ThoughtCalm.label>
+  <!-- EN: This weapon's persona is relaxed and steady. It whispers calming thoughts to whoever it is bonded with, increasing their mood. -->
+  <ThoughtCalm.description>Persona senjata ini rileks dan mantap. Ia membisikkan pikiran menenangkan kepada siapa pun yang terikat dengannya, meningkatkan suasana hati mereka.</ThoughtCalm.description>
+  <!-- EN: kind thoughts -->
+  <ThoughtKind.label>pikiran baik</ThoughtKind.label>
+  <!-- EN: This weapon's persona is kind and supportive. It whispers kind thoughts to whoever it is bonded with, increasing their mood. -->
+  <ThoughtKind.description>Persona senjata ini baik dan suportif. Ia membisikkan pikiran baik kepada siapa pun yang terikat dengannya, meningkatkan suasana hati mereka.</ThoughtKind.description>
+  <!-- EN: mad muttering -->
+  <ThoughtMuttering.label>gumaman gila</ThoughtMuttering.label>
+  <!-- EN: This weapon's persona is neurotic and unstable. It mutters mad thoughts to whoever it is bonded with, reducing their mood. -->
+  <ThoughtMuttering.description>Persona senjata ini neurotik dan tidak stabil. Ia bergumam dengan pikiran gila kepada siapa pun yang terikat dengannya, menurunkan suasana hati mereka.</ThoughtMuttering.description>
+  <!-- EN: mad wailing -->
+  <ThoughtWailing.label>raungan gila</ThoughtWailing.label>
+  <!-- EN: This weapon's persona is highly disturbed and won't shut up about it. It wails mad notions to whoever it is bonded with, suppressing their mood. -->
+  <ThoughtWailing.description>Persona senjata ini sangat terganggu dan tidak akan berhenti membicarakannya. Ia meraung dengan gagasan gila kepada siapa pun yang terikat dengannya, menekan suasana hati mereka.</ThoughtWailing.description>
+</LanguageData>

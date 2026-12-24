@@ -1,0 +1,168 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: Bioferrite generator -->
+  <BioferriteGenerator.stages.Bioferrite_generator.label>generator bioferrit</BioferriteGenerator.stages.Bioferrite_generator.label>
+  <!-- EN: The buzz of that blasted machine will make me mad. It's like nails on a chalkboard. -->
+  <BioferriteGenerator.stages.Bioferrite_generator.description>Dengungan mesin sialan itu akan membuatku gila. Seperti kuku pada papan tulis.</BioferriteGenerator.stages.Bioferrite_generator.description>
+  <!-- EN: cube sculpture -->
+  <CubeSculptures.stages.cube_sculpture.label>patung kubus</CubeSculptures.stages.cube_sculpture.label>
+  <!-- EN: My sculpture... my beautiful sculpture! -->
+  <CubeSculptures.stages.cube_sculpture.description>Patungku... patungku yang indah!</CubeSculptures.stages.cube_sculpture.description>
+  <!-- EN: death pall -->
+  <DeathPall.stages.death_pall.label>selubung kematian</DeathPall.stages.death_pall.label>
+  <!-- EN: It smells like death. -->
+  <DeathPall.stages.death_pall.description>Baunya seperti kematian.</DeathPall.stages.death_pall.description>
+  <!-- EN: death pall exposure -->
+  <DeathPall.stages.death_pall_exposure.label>paparan selubung kematian</DeathPall.stages.death_pall_exposure.label>
+  <!-- EN: It smells like death. My eyes sting and the air grits between my teeth. -->
+  <DeathPall.stages.death_pall_exposure.description>Baunya seperti kematian. Mataku perih dan udara berpasir di antara gigiku.</DeathPall.stages.death_pall_exposure.description>
+  <!-- EN: death refusal -->
+  <DeathRefusalSickness.stages.death_refusal.label>penolakan kematian</DeathRefusalSickness.stages.death_refusal.label>
+  <!-- EN: I was dead... I died. It was cold and terrifying. -->
+  <DeathRefusalSickness.stages.death_refusal.description>Aku sudah mati... Aku mati. Dingin dan menakutkan.</DeathRefusalSickness.stages.death_refusal.description>
+  <!-- EN: my cube sculpture destroyed -->
+  <DestroyedCubeSculpture.stages.my_cube_sculpture_destroyed.label>patung kubusku dihancurkan</DestroyedCubeSculpture.stages.my_cube_sculpture_destroyed.label>
+  <!-- EN: My sculpture... my beautiful sculpture... -->
+  <DestroyedCubeSculpture.stages.my_cube_sculpture_destroyed.description>Patungku... patungku yang indah...</DestroyedCubeSculpture.stages.my_cube_sculpture_destroyed.description>
+  <!-- EN: monster by my bed -->
+  <EntityInRoom.stages.monster_by_my_bed.label>monster di samping tempat tidurku</EntityInRoom.stages.monster_by_my_bed.label>
+  <!-- EN: I'll never be able to sleep with that twisted thing around! -->
+  <EntityInRoom.stages.monster_by_my_bed.description>Aku tidak akan pernah bisa tidur dengan makhluk bengkok itu di sekitar!</EntityInRoom.stages.monster_by_my_bed.description>
+  <!-- EN: flesh tentacle -->
+  <FleshTentacle.stages.flesh_tentacle.label>tentakel daging</FleshTentacle.stages.flesh_tentacle.label>
+  <!-- EN: Get this thing off of me! -->
+  <FleshTentacle.stages.flesh_tentacle.description>Jauhkan benda ini dariku!</FleshTentacle.stages.flesh_tentacle.description>
+  <!-- EN: flesh whip -->
+  <FleshWhip.stages.flesh_whip.label>cambuk daging</FleshWhip.stages.flesh_whip.label>
+  <!-- EN: It never stops squirming. I hate it. -->
+  <FleshWhip.stages.flesh_whip.description>Ia tidak pernah berhenti menggeliat. Aku benci ini.</FleshWhip.stages.flesh_whip.description>
+  <!-- EN: gray pall -->
+  <GrayPall.stages.gray_pall.label>selubung kelabu</GrayPall.stages.gray_pall.label>
+  <!-- EN: It feels like the world is sick and dying. -->
+  <GrayPall.stages.gray_pall.description>Rasanya seperti dunia sakit dan sekarat.</GrayPall.stages.gray_pall.description>
+  <!-- EN: gray pall exposure -->
+  <GrayPall.stages.gray_pall_exposure.label>paparan selubung kelabu</GrayPall.stages.gray_pall_exposure.label>
+  <!-- EN: It feels like the world is sick and dying. The putrid air makes me want to vomit. -->
+  <GrayPall.stages.gray_pall_exposure.description>Rasanya seperti dunia sakit dan sekarat. Udara busuk membuatku ingin muntah.</GrayPall.stages.gray_pall_exposure.description>
+  <!-- EN: harbinger tree scream -->
+  <HarbingerScream.stages.harbinger_tree_scream.label>jeritan pohon harbinger</HarbingerScream.stages.harbinger_tree_scream.label>
+  <!-- EN: I've had a pounding headache ever since that tree died. I can still hear it... -->
+  <HarbingerScream.stages.harbinger_tree_scream.description>Kepalaku sakit berdenyut sejak pohon itu mati. Aku masih bisa mendengarnya...</HarbingerScream.stages.harbinger_tree_scream.description>
+  <!-- EN: hate chant whispers -->
+  <HateChantDrone.stages.hate_chant_whispers.label>bisikan nyanyian kebencian</HateChantDrone.stages.hate_chant_whispers.label>
+  <!-- EN: I hear their whispers, no matter where I am. Saying wrong things to me over and over. -->
+  <HateChantDrone.stages.hate_chant_whispers.description>Aku mendengar bisikan mereka, di mana pun aku berada. Mengatakan hal-hal salah kepadaku berulang kali.</HateChantDrone.stages.hate_chant_whispers.description>
+  <!-- EN: quiet hate chanting -->
+  <HateChantDrone.stages.quiet_hate_chanting.label>nyanyian kebencian pelan</HateChantDrone.stages.quiet_hate_chanting.label>
+  <!-- EN: I can hear them muttering, filling my mind with hatred, inside my head. -->
+  <HateChantDrone.stages.quiet_hate_chanting.description>Aku bisa mendengar mereka bergumam, mengisi pikiranku dengan kebencian, di dalam kepalaku.</HateChantDrone.stages.quiet_hate_chanting.description>
+  <!-- EN: hate chanting -->
+  <HateChantDrone.stages.hate_chanting.label>nyanyian kebencian</HateChantDrone.stages.hate_chanting.label>
+  <!-- EN: Those words being screamed into me, muttered, guttural moans of rage. Inside my head. It's driving me mad! -->
+  <HateChantDrone.stages.hate_chanting.description>Kata-kata itu diteriakkan kepadaku, digumamkan, erangan marah yang dalam. Di dalam kepalaku. Ini membuatku gila!</HateChantDrone.stages.hate_chanting.description>
+  <!-- EN: loud hate chanting -->
+  <HateChantDrone.stages.loud_hate_chanting.label>nyanyian kebencian keras</HateChantDrone.stages.loud_hate_chanting.label>
+  <!-- EN: The screaming doesn't stop, the chanting, inside me, in my head! -->
+  <HateChantDrone.stages.loud_hate_chanting.description>Jeritan tidak berhenti, nyanyian itu, di dalam diriku, di kepalaku!</HateChantDrone.stages.loud_hate_chanting.description>
+  <!-- EN: extreme hate chanting -->
+  <HateChantDrone.stages.extreme_hate_chanting.label>nyanyian kebencian ekstrem</HateChantDrone.stages.extreme_hate_chanting.label>
+  <!-- EN: Rage in my head murderous rip the skin deserves it the black ocean terror deep... -->
+  <HateChantDrone.stages.extreme_hate_chanting.description>Amarah di kepalaku membunuh merobek kulitnya pantas mendapatkannya samudra hitam teror dalam...</HateChantDrone.stages.extreme_hate_chanting.description>
+  <!-- EN: imprisoned with entity -->
+  <ImprisonedWithEntity.stages.imprisoned_with_entity.label>terkurung dengan entitas</ImprisonedWithEntity.stages.imprisoned_with_entity.label>
+  <!-- EN: I'm trapped in here with that twisted thing! -->
+  <ImprisonedWithEntity.stages.imprisoned_with_entity.description>Aku terjebak di sini bersama benda bengkok itu!</ImprisonedWithEntity.stages.imprisoned_with_entity.description>
+  <!-- EN: Joyous presence -->
+  <JoyousPresence.stages.Joyous_presence.label>kehadiran gembira</JoyousPresence.stages.Joyous_presence.label>
+  <!-- EN: Wherever I go, I can feel the joyous one in the back of my mind. It makes me feel good. Very good. -->
+  <JoyousPresence.stages.Joyous_presence.description>Di mana pun aku pergi, aku bisa merasakan yang gembira di belakang pikiranku. Rasanya enak. Sangat enak.</JoyousPresence.stages.Joyous_presence.description>
+  <!-- EN: juggernaut serum -->
+  <JuggernautSerum.stages.juggernaut_serum.label>serum juggernaut</JuggernautSerum.stages.juggernaut_serum.label>
+  <!-- EN: This stuff messes with my head. I can't stop thinking the worst things. -->
+  <JuggernautSerum.stages.juggernaut_serum.description>Benda ini mengacak-acak kepalaku. Aku tidak bisa berhenti memikirkan hal-hal terburuk.</JuggernautSerum.stages.juggernaut_serum.description>
+  <!-- EN: neurosis pulse -->
+  <NeurosisPulse.stages.neurosis_pulse.label>denyut neurosis</NeurosisPulse.stages.neurosis_pulse.label>
+  <!-- EN: Leave me alone! I have work to do! -->
+  <NeurosisPulse.stages.neurosis_pulse.description>Tinggalkan aku sendiri! Aku punya pekerjaan yang harus dilakukan!</NeurosisPulse.stages.neurosis_pulse.description>
+  <!-- EN: pleasure pulse -->
+  <PleasurePulse.stages.pleasure_pulse.label>denyut kenikmatan</PleasurePulse.stages.pleasure_pulse.label>
+  <!-- EN: My body ripples with joy. The world is a soft and fuzzy place. -->
+  <PleasurePulse.stages.pleasure_pulse.description>Tubuhku beriak dengan kegembiraan. Dunia adalah tempat yang lembut dan berbulu.</PleasurePulse.stages.pleasure_pulse.description>
+  <!-- EN: Fascinating tome -->
+  <ReadingTome.stages.Fascinating_tome.label>kitab yang menarik</ReadingTome.stages.Fascinating_tome.label>
+  <!-- EN: Its almost as if it's speaking out to me personally. -->
+  <ReadingTome.stages.Fascinating_tome.description>Hampir seperti ia berbicara kepadaku secara pribadi.</ReadingTome.stages.Fascinating_tome.description>
+  <!-- EN: Sleep suppressor -->
+  <SleepSuppressor.stages.Sleep_suppressor.label>penekan tidur</SleepSuppressor.stages.Sleep_suppressor.label>
+  <!-- EN: The hum of that devilish device grates. I feel it inside my head. What an evil piece of machinery. -->
+  <SleepSuppressor.stages.Sleep_suppressor.description>Dengungan perangkat iblis itu mengganggu. Aku merasakannya di dalam kepalaku. Mesin yang jahat sekali.</SleepSuppressor.stages.Sleep_suppressor.description>
+  <!-- EN: unsettling conversation -->
+  <SpokeToDisturbingMood.stages.unsettling_conversation.label>percakapan mengganggu</SpokeToDisturbingMood.stages.unsettling_conversation.label>
+  <!-- EN: An unsettling conversation made me very creeped out. Nobody should think or speak of such things. -->
+  <SpokeToDisturbingMood.stages.unsettling_conversation.description>Percakapan yang mengganggu membuatku sangat merinding. Tidak ada yang seharusnya memikirkan atau membicarakan hal-hal seperti itu.</SpokeToDisturbingMood.stages.unsettling_conversation.description>
+  <!-- EN: swallowed by darkness -->
+  <SwallowedByDarkness.stages.swallowed_by_darkness.label>ditelan kegelapan</SwallowedByDarkness.stages.swallowed_by_darkness.label>
+  <!-- EN: The darkness is suffocating. I can't see or think! -->
+  <SwallowedByDarkness.stages.swallowed_by_darkness.description>Kegelapan menyesakkan. Aku tidak bisa melihat atau berpikir!</SwallowedByDarkness.stages.swallowed_by_darkness.description>
+  <!-- EN: unnatural corpse -->
+  <UnnaturalCorpse.stages.unnatural_corpse.label>mayat gaib</UnnaturalCorpse.stages.unnatural_corpse.label>
+  <!-- EN: Wherever I go, I can feel it watching me. It never stops. -->
+  <UnnaturalCorpse.stages.unnatural_corpse.description>Di mana pun aku pergi, aku bisa merasakan ia mengawasiku. Ia tidak pernah berhenti.</UnnaturalCorpse.stages.unnatural_corpse.description>
+  <!-- EN: unnatural darkness -->
+  <UnnaturalDarkness.stages.unnatural_darkness.label>kegelapan gaib</UnnaturalDarkness.stages.unnatural_darkness.label>
+  <!-- EN: I am suffocated under a blanket of darkness. -->
+  <UnnaturalDarkness.stages.unnatural_darkness.description>Aku tercekik di bawah selimut kegelapan.</UnnaturalDarkness.stages.unnatural_darkness.description>
+  <!-- EN: unnatural sky -->
+  <UnnaturalDarkness.stages.unnatural_sky.label>langit gaib</UnnaturalDarkness.stages.unnatural_sky.label>
+  <!-- EN: The truth finally comes and swallows this false world. -->
+  <UnnaturalDarkness.stages.unnatural_sky.description>Kebenaran akhirnya datang dan menelan dunia palsu ini.</UnnaturalDarkness.stages.unnatural_sky.description>
+  <!-- EN: captured entity -->
+  <VoidFascination.stages.captured_entity.label>entitas yang tertangkap</VoidFascination.stages.captured_entity.label>
+  <!-- EN: Such a magnificent creature. So much mystery. So much power. -->
+  <VoidFascination.stages.captured_entity.description>Makhluk yang agung. Begitu banyak misteri. Begitu banyak kekuatan.</VoidFascination.stages.captured_entity.description>
+  <!-- EN: void pleasure -->
+  <VoidPleasure.stages.void_pleasure.label>kenikmatan kehampaan</VoidPleasure.stages.void_pleasure.label>
+  <!-- EN: The vibrations of reality pulse into me and soothe everything. -->
+  <VoidPleasure.stages.void_pleasure.description>Getaran realitas berdenyut ke dalam diriku dan menenangkan semuanya.</VoidPleasure.stages.void_pleasure.description>
+  <!-- EN: voidsight -->
+  <Voidsight.stages.voidsight.label>penglihatan kehampaan</Voidsight.stages.voidsight.label>
+  <!-- EN: The serum makes me see so much more. Connections everywhere, emotions flowing. Faces in the shadows. So much... -->
+  <Voidsight.stages.voidsight.description>Serum membuatnya aku melihat jauh lebih banyak. Koneksi di mana-mana, emosi mengalir. Wajah-wajah dalam bayangan. Begitu banyak...</Voidsight.stages.voidsight.description>
+  <!-- EN: dread leather {0} -->
+  <WearingDreadLeather.stages.dread_leather.label>kulit dread {0}</WearingDreadLeather.stages.dread_leather.label>
+  <!-- EN: I hate this stuff. It stinks. -->
+  <WearingDreadLeather.stages.dread_leather.description>Aku benci benda ini. Baunya busuk.</WearingDreadLeather.stages.dread_leather.description>
+  <!-- EN: dread leather {0} (+1) -->
+  <WearingDreadLeather.stages.dread_leather_1.label>kulit dread {0} (+1)</WearingDreadLeather.stages.dread_leather_1.label>
+  <!-- EN: Two dread leather items. These make me uncomfortable. -->
+  <WearingDreadLeather.stages.dread_leather_1.description>Dua item kulit dread. Ini membuatku tidak nyaman.</WearingDreadLeather.stages.dread_leather_1.description>
+  <!-- EN: dread leather {0} (+2) -->
+  <WearingDreadLeather.stages.dread_leather_2.label>kulit dread {0} (+2)</WearingDreadLeather.stages.dread_leather_2.label>
+  <!-- EN: These three dread leather items make me squirm. They smell awful. -->
+  <WearingDreadLeather.stages.dread_leather_2.description>Ketiga item kulit dread ini membuatku menggeliat. Baunya mengerikan.</WearingDreadLeather.stages.dread_leather_2.description>
+  <!-- EN: dread leather {0} etc -->
+  <WearingDreadLeather.stages.dread_leather_etc.label>kulit dread {0} dll</WearingDreadLeather.stages.dread_leather_etc.label>
+  <!-- EN: I'm covered in this horrible stuff. -->
+  <WearingDreadLeather.stages.dread_leather_etc.description>Aku tertutup benda mengerikan ini.</WearingDreadLeather.stages.dread_leather_etc.description>
+  <CubeWithdrawl.stages.cube_withdrawal-0.label>sakau kubus</CubeWithdrawl.stages.cube_withdrawal-0.label>
+  <CubeWithdrawl.stages.cube_withdrawal-0.description>Aku perlu melihat kubus emas itu. Sekali lagi saja. Tolong.</CubeWithdrawl.stages.cube_withdrawal-0.description>
+  <CubeWithdrawl.stages.cube_withdrawal-1.label>sakau kubus</CubeWithdrawl.stages.cube_withdrawal-1.label>
+  <CubeWithdrawl.stages.cube_withdrawal-1.description>Di mana kubus itu? Aku merindukannya. Aku membutuhkannya!</CubeWithdrawl.stages.cube_withdrawal-1.description>
+  <CubeWithdrawl.stages.cube_withdrawal-2.label>sakau kubus</CubeWithdrawl.stages.cube_withdrawal-2.label>
+  <CubeWithdrawl.stages.cube_withdrawal-2.description>Di mana kubusku? Di mana itu?</CubeWithdrawl.stages.cube_withdrawal-2.description>
+  <DeadlifeDust.stages.deadlife_dust-0.label>debu deadlife</DeadlifeDust.stages.deadlife_dust-0.label>
+  <DeadlifeDust.stages.deadlife_dust-0.description>Debu ini sangat gatal.</DeadlifeDust.stages.deadlife_dust-0.description>
+  <DeadlifeDust.stages.deadlife_dust-1.label>debu deadlife</DeadlifeDust.stages.deadlife_dust-1.label>
+  <DeadlifeDust.stages.deadlife_dust-1.description>Kulitku ruam karena debu ini. Kulitku terasa terbakar.</DeadlifeDust.stages.deadlife_dust-1.description>
+  <BloodRage.stages.blood_rage-0.label>amukan darah</BloodRage.stages.blood_rage-0.label>
+  <BloodRage.stages.blood_rage-1.label>amukan darah</BloodRage.stages.blood_rage-1.label>
+  <BloodRage.stages.blood_rage-1.description>Aku sangat marah. Rasanya aku ingin memukul seseorang.</BloodRage.stages.blood_rage-1.description>
+  <BloodRage.stages.blood_rage-2.label>amukan darah</BloodRage.stages.blood_rage-2.label>
+  <BloodRage.stages.blood_rage-2.description>Aku ingin menyakiti sesuatu. Aku sangat ingin menyakiti sesuatu.</BloodRage.stages.blood_rage-2.description>
+  <BloodRage.stages.blood_rage-3.label>amukan darah</BloodRage.stages.blood_rage-3.label>
+  <BloodRage.stages.blood_rage-3.description>Hancurkan semuanya! Kalian semua memang pantas mendapatkannya!</BloodRage.stages.blood_rage-3.description>
+  <BloodRage.stages.blood_rage-4.label>amukan darah</BloodRage.stages.blood_rage-4.label>
+  <BloodRage.stages.blood_rage-4.description>Aku akan menghancurkanmu! Aku akan membunuhmu!</BloodRage.stages.blood_rage-4.description>
+  <DeadlifeDust.stages.deadlife_dust-2.label>debu deadlife</DeadlifeDust.stages.deadlife_dust-2.label>
+  <DeadlifeDust.stages.deadlife_dust-2.description>Debu ini terasa menyengat! Aku bisa merasakannya di mata dan paru-paruku.</DeadlifeDust.stages.deadlife_dust-2.description>
+</LanguageData>

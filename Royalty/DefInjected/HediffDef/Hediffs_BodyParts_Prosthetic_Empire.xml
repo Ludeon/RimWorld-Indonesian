@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: drill arm -->
+  <DrillArm.label>lengan bor</DrillArm.label>
+  <!-- EN: An installed drill arm. Allows the miner to rapidly find and exploit weak lines in the rock. It also has a general-purpose manipulator. It is somewhat ungainly, which slows down movement slightly. -->
+  <DrillArm.description>Sebuah lengan bor yang terpasang. Memungkinkan penambang dengan cepat menemukan dan memanfaatkan garis lemah di batu. Ia juga memiliki manipulator serbaguna. Agak canggung, yang memperlambat pergerakan sedikit.</DrillArm.description>
+  <!-- EN: drill -->
+  <DrillArm.comps.HediffComp_VerbGiver.tools.drill.label>bor</DrillArm.comps.HediffComp_VerbGiver.tools.drill.label>
+  <!-- EN: a drill arm -->
+  <DrillArm.labelNoun>lengan bor</DrillArm.labelNoun>
+  <!-- EN: elbow blade -->
+  <ElbowBlade.label>bilah siku</ElbowBlade.label>
+  <!-- EN: An installed elbow blade. Extends at will from a hidden opening at the end of the ulna. Appearing without warning, it can be used for devastating slice attacks. -->
+  <ElbowBlade.description>Sebuah bilah siku yang terpasang. Meluas sesuai kehendak dari lubang tersembunyi di ujung tulang hasta. Muncul tanpa peringatan, bilah ini dapat digunakan untuk serangan belah yang menghancurkan.</ElbowBlade.description>
+  <!-- EN: blade -->
+  <ElbowBlade.comps.HediffComp_VerbGiver.tools.blade.label>bilah</ElbowBlade.comps.HediffComp_VerbGiver.tools.blade.label>
+  <!-- EN: an elbow blade -->
+  <ElbowBlade.labelNoun>bilah siku</ElbowBlade.labelNoun>
+  <!-- EN: field hand -->
+  <FieldHand.label>tangan ladang</FieldHand.label>
+  <!-- EN: An installed field hand. Made to speed up the sowing and harvesting tasks of a farmer. Multiple telescoping finger-like protrusions can simultaneously harvest from several points on the same plant, or precisely sow several holes at once. It also has a general-purpose manipulator. It is somewhat ungainly, which slows down movement slightly. -->
+  <FieldHand.description>Sebuah tangan ladang yang terpasang. Dibuat untuk mempercepat tugas menabur dan memanen seorang petani. Beberapa tonjolan berbentuk jari yang dapat ditarik-teleskop dapat secara bersamaan memanen dari beberapa titik pada tanaman yang sama, atau menabur beberapa lubang secara presisi. Ia juga memiliki manipulator serbaguna. Agak canggung, yang memperlambat pergerakan sedikit.</FieldHand.description>
+  <!-- EN: knuckle -->
+  <FieldHand.comps.HediffComp_VerbGiver.tools.knuckle.label>buku jari</FieldHand.comps.HediffComp_VerbGiver.tools.knuckle.label>
+  <!-- EN: a field hand -->
+  <FieldHand.labelNoun>tangan ladang</FieldHand.labelNoun>
+  <!-- EN: hand talon -->
+  <HandTalon.label>cakar tangan</HandTalon.label>
+  <!-- EN: An installed hand talon. Extends from a hidden opening between the middle and ring fingers. The talon is longer than the palm, but it becomes flexible upon retracting, allowing the user to curl it up and conceal it inside the hand. It can perform rapid slashing attacks, but is poor at penetrating armor. -->
+  <HandTalon.description>Sebuah cakar tangan yang terpasang. Meluas dari lubang tersembunyi di antara jari tengah dan manis. Cakar itu lebih panjang daripada telapak tangan, tetapi menjadi lentur saat ditarik masuk, memungkinkan pengguna melengkungkannya dan menyembunyikannya di dalam tangan. Cakar ini dapat melakukan serangan tebas cepat, tetapi buruk dalam menembus zirah.</HandTalon.description>
+  <!-- EN: talon -->
+  <HandTalon.comps.HediffComp_VerbGiver.tools.talon.label>cakar</HandTalon.comps.HediffComp_VerbGiver.tools.talon.label>
+  <!-- EN: a hand talon -->
+  <HandTalon.labelNoun>cakar tangan</HandTalon.labelNoun>
+  <!-- EN: knee spike -->
+  <KneeSpike.label>duri lutut</KneeSpike.label>
+  <!-- EN: An installed knee spike. Extends at will from a hidden opening on the front of the knee. Appearing without warning, it can be used for devastating stabbing attacks which penetrate even thick armor. -->
+  <KneeSpike.description>Sebuah duri lutut yang terpasang. Meluas sesuai kehendak dari lubang tersembunyi di depan lutut. Muncul tanpa peringatan, duri ini dapat digunakan untuk serangan tusuk yang menghancurkan bahkan menembus zirah tebal.</KneeSpike.description>
+  <!-- EN: spike -->
+  <KneeSpike.comps.HediffComp_VerbGiver.tools.spike.label>duri</KneeSpike.comps.HediffComp_VerbGiver.tools.spike.label>
+  <!-- EN: a knee spike -->
+  <KneeSpike.labelNoun>duri lutut</KneeSpike.labelNoun>
+  <!-- EN: mindscrew -->
+  <Mindscrew.label>sekrup pikiran</Mindscrew.label>
+  <!-- EN: An installed mindscrew. Inflicts continuous pain on the user. Mindscrews are used by some authorities as a long-term punishment. Some even install them voluntarily as a demonstration of ideological or religious devotion. -->
+  <Mindscrew.description>Sebuah sekrup pikiran yang terpasang. Menimbulkan rasa sakit terus-menerus pada pengguna. Sekrup pikiran digunakan oleh beberapa otoritas sebagai hukuman jangka panjang. Beberapa bahkan memasangnya secara sukarela sebagai demonstrasi kesetiaan ideologis atau keagamaan.</Mindscrew.description>
+  <!-- EN: a mindscrew -->
+  <Mindscrew.labelNoun>sekrup pikiran</Mindscrew.labelNoun>
+  <!-- EN: venom fangs -->
+  <VenomFangs.label>taring berbisa</VenomFangs.label>
+  <!-- EN: An installed set of venom fangs. The user can bite an enemy, extend the injectors, and pump venom into the target. -->
+  <VenomFangs.description>Seperangkat taring berbisa yang terpasang. Pengguna dapat menggigit musuh, meluaskan penyuntik, dan memompa bisa ke target.</VenomFangs.description>
+  <!-- EN: venom fangs -->
+  <VenomFangs.comps.HediffComp_VerbGiver.tools.venom_fangs.label>taring berbisa</VenomFangs.comps.HediffComp_VerbGiver.tools.venom_fangs.label>
+  <!-- EN: a set of venom fangs -->
+  <VenomFangs.labelNoun>taring berbisa</VenomFangs.labelNoun>
+  <!-- EN: venom talon -->
+  <VenomTalon.label>cakar berbisa</VenomTalon.label>
+  <!-- EN: An installed venom talon. The user can scratch an enemy while squirting venom into the wound. The talon is designed to be installed in the middle finger. It's fast, but poor at penetrating armor. -->
+  <VenomTalon.description>Sebuah cakar berbisa yang terpasang. Pengguna dapat mencakar musuh sambil menyemprotkan bisa ke luka itu. Cakar ini dirancang untuk dipasang di jari tengah. Cepat, tetapi buruk dalam menembus zirah.</VenomTalon.description>
+  <!-- EN: venom talon -->
+  <VenomTalon.comps.HediffComp_VerbGiver.tools.venom_talon.label>cakar berbisa</VenomTalon.comps.HediffComp_VerbGiver.tools.venom_talon.label>
+  <!-- EN: a venom talon -->
+  <VenomTalon.labelNoun>cakar berbisa</VenomTalon.labelNoun>
+</LanguageData>

@@ -1,0 +1,189 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: psychic ritual -->
+  <PsychicRitual>ritual psikis</PsychicRitual>
+  <!-- EN: Begin psychic ritual -->
+  <CastPsychicRitual>Mulai ritual psikis</CastPsychicRitual>
+  <!-- EN: Select a psychic ritual to perform -->
+  <CastPsychicRitualDesc>Pilih ritual psikis untuk dilakukan</CastPsychicRitualDesc>
+  <!-- EN: {0_labelShort} cannot perform {1} psychic ritual because {2}. -->
+  <CannotCastPsychicRitual>{0_labelShort} tidak dapat melakukan ritual psikis {1} karena {2}.</CannotCastPsychicRitual>
+  <!-- EN: The {0} psychic ritual has begun. -->
+  <PsychicRitualBegun>Ritual psikis {0} telah dimulai.</PsychicRitualBegun>
+  <!-- EN: The {0} psychic ritual has been completed. -->
+  <PsychicRitualCompleted>Ritual psikis {0} telah selesai.</PsychicRitualCompleted>
+  <!-- EN: attending {RITUALNAME} psychic ritual -->
+  <PsychicRitualAttending>menghadiri ritual psikis {RITUALNAME}</PsychicRitualAttending>
+  <!-- EN: {0_labelShort} is participating in the {1} psychic ritual. -->
+  <ParticipatingInPsychicRitual>{0_labelShort} ikut serta dalam ritual psikis {1}.</ParticipatingInPsychicRitual>
+  <!-- EN: {0_labelShort} is participating in the {1} psychic ritual. -->
+  <AbilityDisabledInPsychicRitual>{0_labelShort} ikut serta dalam ritual psikis {1}.</AbilityDisabledInPsychicRitual>
+  <!-- EN: choose a location -->
+  <PsychicRitual_LocationTargetting>pilih lokasi</PsychicRitual_LocationTargetting>
+  <!-- EN: total quality -->
+  <PsychicRitualExpectedQualityLabel>kualitas total</PsychicRitualExpectedQualityLabel>
+  <!-- EN: quality factors -->
+  <PsychicRitualQualityFactorLabel>faktor kualitas</PsychicRitualQualityFactorLabel>
+  <!-- EN: duration -->
+  <PsychicRitualExpectedDurationLabel>durasi</PsychicRitualExpectedDurationLabel>
+  <!-- EN: required offering -->
+  <PsychicRitualRequiredOffering>persembahan diperlukan</PsychicRitualRequiredOffering>
+  <!-- EN: Caused by psychic ritual -->
+  <CausedByPsychicRitual>Disebabkan ritual psikis</CausedByPsychicRitual>
+  <!-- EN: Cooldown -->
+  <PsychicRitualCooldownLabel>Jeda</PsychicRitualCooldownLabel>
+  <!-- EN: Psychic ritual area obstructed. -->
+  <PsychicRitualSpotObstructed>Area ritual psikis terhalang.</PsychicRitualSpotObstructed>
+  <!-- EN: psychic ritual on cooldown. It will be available in {0}. -->
+  <PsychicRitualOnCooldown>ritual psikis dalam cooldown. Ia akan tersedia dalam {0}.</PsychicRitualOnCooldown>
+  <!-- EN: The {0} psychic ritual can be performed again. -->
+  <PsychicRitualCanBeCastAgain>Ritual psikis {0} dapat dilakukan lagi.</PsychicRitualCanBeCastAgain>
+  <!-- EN: No basic anomaly research project selected. -->
+  <NoBasicResearchForPsychicRitual>Tidak ada proyek penelitian anomali dasar yang dipilih.</NoBasicResearchForPsychicRitual>
+  <!-- EN: Must perform {0} psychic ritual on the surface. -->
+  <CantCastOnPocketMap>Harus melakukan ritual psikis {0} di permukaan.</CantCastOnPocketMap>
+  <!-- EN: Warning: Performing a ritual on {PAWN_nameDef} will anger {PAWN_possessive} faction ({FACTION_name}) -->
+  <PsychicRitualFactionWarning>Peringatan: Melakukan ritual pada {PAWN_nameDef} akan membuat marah faksi {PAWN_possessive} ({FACTION_name})</PsychicRitualFactionWarning>
+  <!-- EN: {0} is currently asleep and will wake up when the psychic ritual begins. -->
+  <PsychicRitualWakingPawnWarning>{0} saat ini tertidur dan akan bangun ketika ritual psikis dimulai.</PsychicRitualWakingPawnWarning>
+  <!-- EN: {0} is currently drafted and will be un-drafted when the psychic ritual begins. -->
+  <PsychicRitualUndraftPawnWarning>{0} saat ini direkrut dan akan batal direkrut ketika ritual psikis dimulai.</PsychicRitualUndraftPawnWarning>
+  <!-- EN: {0} are currently asleep and will wake up when the psychic ritual begins. -->
+  <PsychicRitualWakingPawnsWarning>{0} saat ini tertidur dan akan bangun ketika ritual psikis dimulai.</PsychicRitualWakingPawnsWarning>
+  <!-- EN: {0} are currently drafted and will be un-drafted when the psychic ritual begins. -->
+  <PsychicRitualUndraftPawnsWarning>{0} saat ini direkrut dan akan batal direkrut ketika ritual psikis dimulai.</PsychicRitualUndraftPawnsWarning>
+  <!-- EN: {0_labelShort} left the {1} psychic ritual. -->
+  <PsychicRitualLeft>{0_labelShort} meninggalkan ritual psikis {1}.</PsychicRitualLeft>
+  <!-- EN: {0_labelShort} left the {1} psychic ritual because {2}. -->
+  <PsychicRitualLeftBecause>{0_labelShort} meninggalkan ritual psikis {1} karena {2}.</PsychicRitualLeftBecause>
+  <!-- EN: The {0} psychic ritual has been canceled. -->
+  <PsychicRitualCanceled>Ritual psikis {0} telah dibatalkan.</PsychicRitualCanceled>
+  <!-- EN: The {0} psychic ritual has been canceled because {1}. -->
+  <PsychicRitualCanceledBecause>Ritual psikis {0} telah dibatalkan karena {1}.</PsychicRitualCanceledBecause>
+  <!-- EN: {0} is needed but only {1} is available -->
+  <PsychicRitualOfferingsInsufficient>{0} diperlukan tetapi hanya {1} yang tersedia</PsychicRitualOfferingsInsufficient>
+  <!-- EN: {TARGET_labelShort} is unreachable by {INVOKER_labelShort} -->
+  <PsychicRitualTargetUnreachableByInvoker>{TARGET_labelShort} tidak dapat dijangkau oleh {INVOKER_labelShort}</PsychicRitualTargetUnreachableByInvoker>
+  <!-- EN: leave the {0} psychic ritual -->
+  <CommandLeavePsychicRitual>tinggalkan ritual psikis {0}</CommandLeavePsychicRitual>
+  <!-- EN: stop participating in the {0} psychic ritual. The psychic ritual will continue as long as it has at least one participant. -->
+  <CommandLeavePsychicRitualDesc>berhenti berpartisipasi dalam ritual psikis {0}. Ritual psikis akan berlanjut selama memiliki setidaknya satu peserta.</CommandLeavePsychicRitualDesc>
+  <!-- EN: cancel the {0} psychic ritual -->
+  <CommandCancelPsychicRitual>batalkan ritual psikis {0}</CommandCancelPsychicRitual>
+  <!-- EN: end the {0} psychic ritual immediately. You can restart the psychic ritual later. -->
+  <CommandCancelPsychicRitualDesc>akhiri ritual psikis {0} segera. Kamu dapat memulai ulang ritual psikis nanti.</CommandCancelPsychicRitualDesc>
+  <!-- EN: Are you sure you want to cancel the {0} psychic ritual? -->
+  <CommandCancelPsychicRitualConfirm>Apakah kamu yakin ingin membatalkan ritual psikis {0}?</CommandCancelPsychicRitualConfirm>
+  <!-- EN: {PAWN_labelShort} vanished -->
+  <PsychicRitualLeaveReason_Vanished>{PAWN_labelShort} menghilang</PsychicRitualLeaveReason_Vanished>
+  <!-- EN: {PAWN_labelShort} is incapacitated -->
+  <PsychicRitualLeaveReason_Incapped>{PAWN_labelShort} lumpuh</PsychicRitualLeaveReason_Incapped>
+  <!-- EN: {PAWN_labelShort} is dead -->
+  <PsychicRitualLeaveReason_Killed>{PAWN_labelShort} mati</PsychicRitualLeaveReason_Killed>
+  <!-- EN: {PAWN_labelShort} is not part of {FACTION_name} -->
+  <PsychicRitualLeaveReason_WrongFaction>{PAWN_labelShort} bukan bagian {FACTION_name}</PsychicRitualLeaveReason_WrongFaction>
+  <!-- EN: {PAWN_labelShort} is no longer on the map -->
+  <PsychicRitualLeaveReason_ExitedMap>{PAWN_labelShort} tidak lagi di peta</PsychicRitualLeaveReason_ExitedMap>
+  <!-- EN: {PAWN_labelShort} had better things to do -->
+  <PsychicRitualLeaveReason_LeftVoluntarily>{PAWN_labelShort} punya hal lebih baik untuk dilakukan</PsychicRitualLeaveReason_LeftVoluntarily>
+  <!-- EN: {PAWN_labelShort} is drafted -->
+  <PsychicRitualLeaveReason_Drafted>{PAWN_labelShort} direkrut</PsychicRitualLeaveReason_Drafted>
+  <!-- EN: {PAWN_labelShort} is in a mental state -->
+  <PsychicRitualLeaveReason_InMentalState>{PAWN_labelShort} dalam keadaan mental</PsychicRitualLeaveReason_InMentalState>
+  <!-- EN: {PAWN_labelShort} is bleeding -->
+  <PsychicRitualLeaveReason_Bleeding>{PAWN_labelShort} berdarah</PsychicRitualLeaveReason_Bleeding>
+  <!-- EN: {PAWN_labelShort} is on fire -->
+  <PsychicRitualLeaveReason_Burning>{PAWN_labelShort} terbakar</PsychicRitualLeaveReason_Burning>
+  <!-- EN: the temperature near the target is not safe for {PAWN_labelShort} -->
+  <PsychicRitualLeaveReason_ExtremeTemperature>suhu di dekat target tidak aman bagi {PAWN_labelShort}</PsychicRitualLeaveReason_ExtremeTemperature>
+  <!-- EN: {PAWN_labelShort} cannot participate from inside {BUILDING} -->
+  <PsychicRitualLeaveReason_InsideBuilding>{PAWN_labelShort} tidak dapat berpartisipasi dari dalam {BUILDING}</PsychicRitualLeaveReason_InsideBuilding>
+  <!-- EN: {PAWN_labelShort} is humanlike -->
+  <PsychicRitualLeaveReason_Humanlike>{PAWN_labelShort} humanoid</PsychicRitualLeaveReason_Humanlike>
+  <!-- EN: {PAWN_labelShort} is not humanlike -->
+  <PsychicRitualLeaveReason_NonHumanlike>{PAWN_labelShort} bukan humanoid</PsychicRitualLeaveReason_NonHumanlike>
+  <!-- EN: {PAWN_labelShort} is a prisoner -->
+  <PsychicRitualLeaveReason_Prisoner>{PAWN_labelShort} adalah tahanan</PsychicRitualLeaveReason_Prisoner>
+  <!-- EN: {PAWN_labelShort} is a slave -->
+  <PsychicRitualLeaveReason_Slave>{PAWN_labelShort} adalah budak</PsychicRitualLeaveReason_Slave>
+  <!-- EN: {PAWN_labelShort} is free -->
+  <PsychicRitualLeaveReason_Freeman>{PAWN_labelShort} bebas</PsychicRitualLeaveReason_Freeman>
+  <!-- EN: {PAWN_labelShort} is a {STAGE} -->
+  <PsychicRitualLeaveReason_DevelopmentalStage>{PAWN_labelShort} adalah seorang {STAGE}</PsychicRitualLeaveReason_DevelopmentalStage>
+  <!-- EN: {PAWN_labelShort} cannot reach the target location -->
+  <PsychicRitualLeaveReason_CannotReachTarget>{PAWN_labelShort} tidak dapat menjangkau lokasi target</PsychicRitualLeaveReason_CannotReachTarget>
+  <!-- EN: {PAWN_labelShort} is asleep -->
+  <PsychicRitualLeaveReason_Sleeping>{PAWN_labelShort} tertidur</PsychicRitualLeaveReason_Sleeping>
+  <!-- EN: {PAWN_labelShort} is not a human -->
+  <PsychicRitualLeaveReason_Mutant>{PAWN_labelShort} bukan manusia</PsychicRitualLeaveReason_Mutant>
+  <!-- EN: {PAWN_labelShort}'s belief in {IDEO_name} prevents participation -->
+  <PsychicRitualLeaveReason_IdeoUnwilling>Keyakinan {PAWN_labelShort} kepada {IDEO_name} mencegah partisipasi</PsychicRitualLeaveReason_IdeoUnwilling>
+  <!-- EN: {PAWN_labelShort} is not psychically sensitive -->
+  <PsychicRitualLeaveReason_NoPsychicSensitivity>{PAWN_labelShort} tidak peka psikis</PsychicRitualLeaveReason_NoPsychicSensitivity>
+  <!-- EN: {PAWN_labelShort} is a temporary faction member -->
+  <PsychicRitualLeaveReason_TemporaryFactionMember>{PAWN_labelShort} adalah anggota faksi sementara</PsychicRitualLeaveReason_TemporaryFactionMember>
+  <!-- EN: {PAWN_labelShort} has other duties to attend to -->
+  <PsychicRitualLeaveReason_PawnBusyWithLord>{PAWN_labelShort} punya tugas lain</PsychicRitualLeaveReason_PawnBusyWithLord>
+  <!-- EN: {PAWN_labelShort} has other duties to attend to -->
+  <PsychicRitualLeaveReason_ForcedByQuest>{PAWN_labelShort} punya tugas lain</PsychicRitualLeaveReason_ForcedByQuest>
+  <!-- EN: moving into position -->
+  <PsychicRitualToil_Goto_JobReport_Moving>bergerak ke posisi</PsychicRitualToil_Goto_JobReport_Moving>
+  <!-- EN: waiting for everyone to get into position -->
+  <PsychicRitualToil_Goto_JobReport_Waiting>menunggu semua orang ke posisi</PsychicRitualToil_Goto_JobReport_Waiting>
+  <!-- EN: {PAWN_labelShort} was unable to find enough {1} -->
+  <PsychicRitualToil_GatherOfferings_OfferingUnavailable>{PAWN_labelShort} tidak dapat menemukan cukup {1}</PsychicRitualToil_GatherOfferings_OfferingUnavailable>
+  <!-- EN: gathering offering -->
+  <PsychicRitualToil_GatherOfferings_JobReport>mengumpulkan persembahan</PsychicRitualToil_GatherOfferings_JobReport>
+  <!-- EN: leading psychic ritual -->
+  <PsychicRitualToil_InvokeHorax_JobReport_Invoker>memimpin ritual psikis</PsychicRitualToil_InvokeHorax_JobReport_Invoker>
+  <!-- EN: channeling power to psychic ritual -->
+  <PsychicRitualToil_InvokeHorax_JobReport_Chanter>menyalurkan kekuatan ke ritual psikis</PsychicRitualToil_InvokeHorax_JobReport_Chanter>
+  <!-- EN: psychic ritual target -->
+  <PsychicRitualToil_InvokeHorax_JobReport_Target>target ritual psikis</PsychicRitualToil_InvokeHorax_JobReport_Target>
+  <!-- EN: {0} doesn't have enough {1} -->
+  <PsychicRitualToil_InvokeHorax_MissingRequiredOffering>{0} tidak memiliki cukup {1}</PsychicRitualToil_InvokeHorax_MissingRequiredOffering>
+  <!-- EN: {PAWN_labelShort} is out of position -->
+  <PsychicRitualToil_InvokeHorax_PawnIsOutOfPosition>{PAWN_labelShort} tidak pada posisi</PsychicRitualToil_InvokeHorax_PawnIsOutOfPosition>
+  <!-- EN: defending psychic ritual -->
+  <PsychicRitualToil_InvokeHorax_JobReport_Defender>mempertahankan ritual psikis</PsychicRitualToil_InvokeHorax_JobReport_Defender>
+  <!-- EN: waiting on -->
+  <PsychicRitualToil_GatherForInvocation_Report>menunggu</PsychicRitualToil_GatherForInvocation_Report>
+  <!-- EN: invoking the void -->
+  <PsychicRitualToil_InvokeHorax_Report>memanggil kehampaan</PsychicRitualToil_InvokeHorax_Report>
+  <!-- EN: {TARGET_labelShort} was destroyed -->
+  <PsychicRitualDef_TargetDestroyed>{TARGET_labelShort} telah hancur</PsychicRitualDef_TargetDestroyed>
+  <!-- EN: {INVOKER_labelShort} cannot continue the psychic ritual -->
+  <PsychicRitualDef_InvocationCircle_InvokerLost>{INVOKER_labelShort} tidak dapat melanjutkan ritual psikis</PsychicRitualDef_InvocationCircle_InvokerLost>
+  <!-- EN: the area around the target site must be clear of obstructions -->
+  <PsychicRitualDef_InvocationCircle_AreaMustBeClear>area di sekitar lokasi target harus bebas halangan</PsychicRitualDef_InvocationCircle_AreaMustBeClear>
+  <!-- EN: {PAWN_labelShort}'s psychic sensitivity -->
+  <PsychicRitualDef_InvocationCircle_QualityFactor_PsychicSensitivity>Sensitivitas psikis {PAWN_labelShort}</PsychicRitualDef_InvocationCircle_QualityFactor_PsychicSensitivity>
+  <!-- EN: How in-tune {PAWN_labelShort} is with psychic phenomena. -->
+  <PsychicRitualDef_InvocationCircle_QualityFactor_PsychicSensitivity_Tooltip>Seberapa selaras {PAWN_labelShort} dengan fenomena psikis.</PsychicRitualDef_InvocationCircle_QualityFactor_PsychicSensitivity_Tooltip>
+  <!-- EN: These objects help focus the psychic power of the ritual. -->
+  <PsychicRitualDef_InvocationCircle_QualityFactor_Increase_Tooltip>Objek-objek ini membantu memfokuskan kekuatan psikis ritual.</PsychicRitualDef_InvocationCircle_QualityFactor_Increase_Tooltip>
+  <!-- EN: Ideoligion offset -->
+  <PsychicRitualDef_InvocationCircle_QualityFactor_Ideoligion>Offset ideologi</PsychicRitualDef_InvocationCircle_QualityFactor_Ideoligion>
+  <!-- EN: How affected the psychic ritual is by ideoligious beliefs. -->
+  <PsychicRitualDef_InvocationCircle_QualityFactor_Ideoligion_Tooltip>Seberapa besar ritual psikis dipengaruhi keyakinan ideologis.</PsychicRitualDef_InvocationCircle_QualityFactor_Ideoligion_Tooltip>
+  <!-- EN: {0} has begun performing the {1} psychic ritual. -->
+  <PsychicRitualDef_InvocationCircle_PsychicRitualBegunMessage>{0} telah mulai melakukan ritual psikis {1}.</PsychicRitualDef_InvocationCircle_PsychicRitualBegunMessage>
+  <!-- EN: psychic ritual area is obstructed -->
+  <PsychicRitualAreaObstructed>area ritual psikis terhalang</PsychicRitualAreaObstructed>
+  <!-- EN: Not enough animals in this biome. -->
+  <NotEnoughAnimals>Tidak cukup hewan dalam bioma ini.</NotEnoughAnimals>
+  <!-- EN: No nearby shamblers. -->
+  <NoNearbyShamblers>Tidak ada shambler terdekat.</NoNearbyShamblers>
+  <!-- EN: There is already a pit gate on the map. -->
+  <PitGateAlreadyExists>Sudah ada gerbang lubang di peta.</PitGateAlreadyExists>
+  <!-- EN: The invoker must be at least {0} years old. -->
+  <InvokerTooYoung>Pemanggil harus berusia setidaknya {0} tahun.</InvokerTooYoung>
+  <!-- EN: The target must be at least {0} years old. -->
+  <PsychicRitualTargetTooYoung>Target harus berusia setidaknya {0} tahun.</PsychicRitualTargetTooYoung>
+  <!-- EN: {INVOKER_labelShort} will become {1} years old, and {TARGET_labelShort} will become {3} years old. -->
+  <CronophagyAgeChange>{INVOKER_labelShort} akan menjadi {1} tahun, dan {TARGET_labelShort} akan menjadi {3} tahun.</CronophagyAgeChange>
+  <!-- EN: {INVOKER_labelShort} will steal {1} {SKILL_label} XP from {TARGET_labelShort}. -->
+  <PhilophagyTransferReport>{INVOKER_labelShort} akan mencuri {1} XP {SKILL_label} dari {TARGET_labelShort}.</PhilophagyTransferReport>
+  <!-- EN: {TARGET_labelShort} has no skills to transfer. -->
+  <NoSkillsToTransfer>{TARGET_labelShort} tidak memiliki keahlian untuk ditransfer.</NoSkillsToTransfer>
+</LanguageData>

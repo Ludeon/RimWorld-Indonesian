@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: grav nausea -->
+  <GravNausea.label>mual parah</GravNausea.label>
+  <!-- EN: Intense nausea caused by sudden acceleration or deceleration on a gravship. -->
+  <GravNausea.description>Mual hebat yang disebabkan oleh percepatan atau perlambatan mendadak di gravship.</GravNausea.description>
+  <!-- EN: thrumbo roar -->
+  <ThrumboRoar.label>suara gemuruh</ThrumboRoar.label>
+  <!-- EN: This creature has been shaken by the powerful roar of a thrumbo. -->
+  <ThrumboRoar.description>Makhluk ini terguncang oleh auman thrumbo yang dahsyat.</ThrumboRoar.description>
+  <!-- EN: vacuum exposure -->
+  <VacuumExposure.label>paparan vakum</VacuumExposure.label>
+  <!-- EN: This creature is suffering a variety of negative effects caused by exposure to the vacuum of space, including hypoxia and decompression sickness. They will soon die unless they can get to a pressurized area. -->
+  <VacuumExposure.description>Makhluk ini menderita berbagai dampak negatif akibat paparan ruang hampa, termasuk hipoksia dan penyakit dekompresi. Mereka akan segera mati kecuali mereka dapat mencapai area bertekanan.</VacuumExposure.description>
+    <!-- EN: initial -->
+  <VacuumExposure.stages.initial-0.label>awal</VacuumExposure.stages.initial-0.label>
+    <!-- EN: initial -->
+  <VacuumExposure.stages.initial-1.label>awal</VacuumExposure.stages.initial-1.label>
+  <VacuumExposure.stages.mild.label>lembut</VacuumExposure.stages.mild.label>
+  <VacuumExposure.stages.moderate.label>sedang</VacuumExposure.stages.moderate.label>
+  <VacuumExposure.stages.extreme.label>ekstrem</VacuumExposure.stages.extreme.label>
+  <!-- EN: volcanic ash -->
+  <VolcanicAsh.label>abu vulkanik</VolcanicAsh.label>
+  <!-- EN: Ash from a volcanic eruption. -->
+  <VolcanicAsh.description>Abu dari letusan gunung berapi.</VolcanicAsh.description>
+  <!-- EN: war trumpet -->
+  <WarTrumpet.label>terompet perang</WarTrumpet.label>
+  <!-- EN: This creature has been shaken by the powerful trumpeting of a mighty beast. -->
+  <WarTrumpet.description>Makhluk ini tergoncang oleh sangkakala yang dahsyat dari seekor binatang yang perkasa.</WarTrumpet.description>
+</LanguageData>

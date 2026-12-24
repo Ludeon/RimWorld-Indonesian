@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: ancient mechanitor complex -->
+  <GiveQuest_AncientComplex_Mechanitor.label>kompleks mekanitor kuno</GiveQuest_AncientComplex_Mechanitor.label>
+  <!-- EN: ancient mechanitor complex -->
+  <GiveQuest_AncientComplex_Mechanitor.letterLabel>kompleks mekanitor kuno</GiveQuest_AncientComplex_Mechanitor.letterLabel>
+  <!-- EN: polux tree -->
+  <PoluxTreeSpawn.label>pohon polux</PoluxTreeSpawn.label>
+  <!-- EN: Polux tree sprout -->
+  <PoluxTreeSpawn.letterLabel>Tunas pohon polux</PoluxTreeSpawn.letterLabel>
+  <!-- EN: A polux tree has sprouted nearby!\n\nPolux trees slowly absorb pollution from the terrain around them. Unlike most methods of clearing polluted terrain, polux trees do not generate toxic wastepacks. -->
+  <PoluxTreeSpawn.letterText>Pohon polux telah tumbuh di dekat sini!\n\nPohon polux perlahan menyerap polusi dari tanah di sekitarnya. Berbeda dari sebagian besar metode pembersihan tanah terpolusi, pohon polux tidak menghasilkan paket limbah beracun.</PoluxTreeSpawn.letterText>
+  <!-- EN: transport pod crash -->
+  <RefugeePodCrash_Baby.label>kecelakaan kapsul transportasi</RefugeePodCrash_Baby.label>
+</LanguageData>

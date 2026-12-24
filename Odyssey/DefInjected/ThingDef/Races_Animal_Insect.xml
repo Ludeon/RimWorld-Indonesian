@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: hive queen -->
+  <HiveQueen.label>ratu sarang</HiveQueen.label>
+  <!-- EN: The birth mother of an insect megahive. Under suitable conditions, several distinct insect hives will merge together and produce a hive queen. The queen quickly grows in size, becoming trapped in her own burrow. -->
+  <HiveQueen.description>Ibu kandung dari serangga megahif. Dalam kondisi yang sesuai, beberapa sarang serangga yang berbeda akan bergabung dan menghasilkan ratu sarang. Sang ratu dengan cepat bertambah besar, terjebak di liangnya sendiri.</HiveQueen.description>
+  <HiveQueen.comps.CompLetterOnRevealed.label>ratu sarang</HiveQueen.comps.CompLetterOnRevealed.label>
+  <HiveQueen.comps.CompLetterOnRevealed.text>Kamu telah menemukan pusat sarangnya. Itu dijaga oleh ratu serangga raksasa!</HiveQueen.comps.CompLetterOnRevealed.text>
+  <HiveQueen.tools.head_claw.label>cakar kepala</HiveQueen.tools.head_claw.label>
+  <HiveQueen.tools.head.label>kepala</HiveQueen.tools.head.label>
+  <!-- EN: The juvenile form of larger bioengineered insects. Larva maintain and expand hives using an acidic secretion. If provoked, they defend themselves by spewing sludge. -->
+  <Larva.description>Bentuk remaja dari serangga rekayasa hayati yang lebih besar. Larva memelihara dan memperluas sarang menggunakan sekresi asam. Jika terprovokasi, mereka membela diri dengan memuntahkan lumpur.</Larva.description>
+  <Larva.tools.mandibles.label>mandibula</Larva.tools.mandibles.label>
+  <Larva.tools.head.label>kepala</Larva.tools.head.label>
+  <!-- EN: locust -->
+  <Locust.label>belalang</Locust.label>
+  <!-- EN: A bioengineered insect capable of flying short distances. Specialized chemical receptors allow locusts to effectively forage for food. While relatively weak on their own, swarms of locusts can be deadly. -->
+  <Locust.description>Serangga rekayasa hayati yang mampu terbang jarak pendek. Reseptor kimia khusus memungkinkan belalang mencari makanan secara efektif. Meskipun relatif lemah, kawanan belalang bisa mematikan.</Locust.description>
+  <Locust.tools.mandibles.label>mandibula</Locust.tools.mandibles.label>
+  <Locust.tools.head.label>kepala</Locust.tools.head.label>
+  <Larva.label>larva</Larva.label>
+</LanguageData>

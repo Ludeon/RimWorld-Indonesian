@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: psychic hunger -->
+  <HungerMaker.label>kelaparan psikis</HungerMaker.label>
+  <!-- EN: Hunger is increased by the psychic influence of a bonded weapon. -->
+  <HungerMaker.description>Kelaparan meningkat oleh pengaruh psikis senjata yang terikat.</HungerMaker.description>
+  <!-- EN: assisted neural cooling -->
+  <NeuralHeatRecoveryGain.label>pendinginan saraf terbantu</NeuralHeatRecoveryGain.label>
+  <!-- EN: Neural heat dissipation is improved by the psychic influence of a bonded weapon. -->
+  <NeuralHeatRecoveryGain.description>Penguraian panas saraf ditingkatkan oleh pengaruh psikis senjata yang terikat.</NeuralHeatRecoveryGain.description>
+  <!-- EN: psychic painlessness -->
+  <NoPain.label>tidak nyeri psikis</NoPain.label>
+  <!-- EN: Pain is disabled by the psychic influence of a wielded weapon. -->
+  <NoPain.description>Nyeri dinonaktifkan oleh pengaruh psikis senjata yang dipegang.</NoPain.description>
+  <!-- EN: psychic speed -->
+  <SpeedBoost.label>kecepatan psikis</SpeedBoost.label>
+  <!-- EN: Movement is sped up by the psychic influence of a wielded weapon. -->
+  <SpeedBoost.description>Pergerakan dipercepat oleh pengaruh psikis senjata yang dipegang.</SpeedBoost.description>
+</LanguageData>

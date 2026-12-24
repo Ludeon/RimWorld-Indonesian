@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <!-- EN: climate adjuster -->
+  <ClimateAdjuster.label>penyesuai iklim</ClimateAdjuster.label>
+  <!-- EN: A climate adjuster. -->
+  <ClimateAdjuster.description>Sebuah penyesuai iklim.</ClimateAdjuster.description>
+  <!-- EN: EMI dynamo -->
+  <EMIDynamo.label>dinamo EMI</EMIDynamo.label>
+  <!-- EN: An EMI dynamo. -->
+  <EMIDynamo.description>Sebuah dinamo EMI.</EMIDynamo.description>
+  <!-- EN: psychic droner -->
+  <PsychicDroner.label>pendrone psikis</PsychicDroner.label>
+  <!-- EN: A psychic droner. -->
+  <PsychicDroner.description>Sebuah pendrone psikis.</PsychicDroner.description>
+  <!-- EN: psychic suppressor -->
+  <PsychicSuppressor.label>penekan psikis</PsychicSuppressor.label>
+  <!-- EN: A psychic suppressor. -->
+  <PsychicSuppressor.description>Sebuah penekan psikis.</PsychicSuppressor.description>
+  <!-- EN: smoke spewer -->
+  <SmokeSpewer.label>peniup asap</SmokeSpewer.label>
+  <!-- EN: A smoke spewer. -->
+  <SmokeSpewer.description>Sebuah peniup asap.</SmokeSpewer.description>
+  <!-- EN: sun blocker -->
+  <SunBlocker.label>penghalang matahari</SunBlocker.label>
+  <!-- EN: A sun blocker machine which turns the sky opaque. -->
+  <SunBlocker.description>Sebuah mesin penghalang matahari yang membuat langit menjadi buram.</SunBlocker.description>
+  <!-- EN: toxic spewer -->
+  <ToxicSpewer.label>peniup racun</ToxicSpewer.label>
+  <!-- EN: A toxic spewer. -->
+  <ToxicSpewer.description>Sebuah peniup racun.</ToxicSpewer.description>
+  <!-- EN: weather controller -->
+  <WeatherController.label>pengendali cuaca</WeatherController.label>
+  <!-- EN: A weather controller. -->
+  <WeatherController.description>Sebuah pengendali cuaca.</WeatherController.description>
+</LanguageData>
