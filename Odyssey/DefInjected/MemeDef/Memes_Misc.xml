@@ -29,27 +29,27 @@
     <li>veneratedRole-&gt;navigator</li>
     <li>veneratedRole-&gt;kapten</li>
   </Shipborn.descriptionMaker.rules.rulesStrings>
-  <!-- EN:
-    <li>memeCreed->awak kapal</li>
-    <li>memeCreed->mengirimkan</li>
-    <li>memeCreed->kapal luar angkasa</li>
-    <li>memeAdjective->bintang</li>
-    <li>memeAdjective->kosong</li>
-    <li>memeAdjective->kosmik</li>
-    <li>memeAdjective->surgawi</li>
+    <!-- EN:
+    <li>memeCreed->crew</li>
+    <li>memeCreed->ship</li>
+    <li>memeCreed->starship</li>
+    <li>memeAdjective->stellar</li>
+    <li>memeAdjective->empty</li>
+    <li>memeAdjective->cosmic</li>
+    <li>memeAdjective->celestial</li>
     <li>memeAdjective->astral</li>
     <li>memeHyphenPrefix->astro</li>
-    <li>memeHyphenPrefix->gelap</li>
-    <li>memeConcept->ruang angkasa</li>
-    <li>memeConcept->bintang</li>
-    <li>memeConcept->kapal luar angkasa</li>
-    <li>memeLeaderNoun->kapten</li>
-    <li>memeLeaderNoun->lahir berbintang</li>
+    <li>memeHyphenPrefix->dark</li>
+    <li>memeConcept->space</li>
+    <li>memeConcept->stars</li>
+    <li>memeConcept->starships</li>
+    <li>memeLeaderNoun->captain</li>
+    <li>memeLeaderNoun->starborn</li>
     <li>memeLeaderNoun->pilot</li>
-    <li>memeLeaderAdjective->bersinar</li>
-    <li>memeMoralist->pencari jalan</li>
+    <li>memeLeaderAdjective->shining</li>
+    <li>memeMoralist->wayfinder</li>
     <li>memeMoralist->navigator</li>
-    <li>memeMoralist->penasihat</li>
+    <li>memeMoralist->councillor</li>
   -->
   <Shipborn.generalRules.rulesStrings>
     <li>memeCreed-&gt;awak kapal</li>

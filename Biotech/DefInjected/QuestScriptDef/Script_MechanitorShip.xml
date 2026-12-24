@@ -11,18 +11,18 @@
   <MechanitorShip.questDescriptionRules.rulesStrings>
     <li>questDescription-&gt;Kamu telah mendekripsi transponder kuno yang menunjukkan lokasi kapal mekanoid di orbit. Kapal itu rusak parah, tetapi kamu dapat mengirim sinyal untuk membuatnya mendarat di dekat sini.\n\nKapal itu berisi jasad mekanitor yang telah lama meninggal. Mekanitor dapat membuat dan mengendalikan mekanoid untuk bekerja dan bertempur. Dengan mengekstrak mechlink mekanitor yang telah meninggal, kamu dapat menjadikan salah satu kolonis sebagai mekanitor.\n\nWaspada—kapal itu juga berisi mekanoid bermusuhan. Kelompok mekanoid terdiri atas:\n\n[mechList]</li>
   </MechanitorShip.questDescriptionRules.rulesStrings>
-  <!-- EN:
+    <!-- EN:
     <li>questName->[shipAdjective] [shipNoun]</li>
-    <li>shipAdjective->mekanitor</li>
-    <li>shipAdjective->milik pengawas</li>
-    <li>shipAdjective->kuno</li>
-    <li>shipAdjective->mekanoid</li>
-    <li>shipNoun->kapal</li>
-    <li>shipNoun->pesawat ulang-alik</li>
-    <li>shipNoun->wahana</li>
-    <li>shipNoun->bangkai kapal</li>
-    <li>shipNoun->reruntuhan kapal</li>
-    <li>shipNoun->pengangkut</li>
+    <li>shipAdjective->mechanitor</li>
+    <li>shipAdjective->the overseer's</li>
+    <li>shipAdjective->ancient</li>
+    <li>shipAdjective->mechanoid</li>
+    <li>shipNoun->ship</li>
+    <li>shipNoun->shuttle</li>
+    <li>shipNoun->craft</li>
+    <li>shipNoun->wreck</li>
+    <li>shipNoun->wreckage</li>
+    <li>shipNoun->transport</li>
   -->
   <MechanitorShip.questNameRules.rulesStrings>
     <li>questName-&gt;[shipAdjective] [shipNoun]</li>

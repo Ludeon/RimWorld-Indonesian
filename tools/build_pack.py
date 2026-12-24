@@ -229,7 +229,13 @@ def transform_stat_speed(lang_dir: str, active: set[str]) -> int:
 
 
 def transform_pawn_render_tree(lang_dir: str, active: set[str]) -> int:
-    """Geser indeks debugLabel Humanlike sesuai DLC Ideology/Biotech aktif."""
+    """Petakan indeks debugLabel Humanlike dari source semua-DLC ke DLC aktif.
+
+    Source PawnRenderTreeDef.xml ditulis dengan indeks akhir saat semua DLC
+    aktif (tato Ideology di indeks 0, pembedong bayi Biotech di badan indeks 2).
+    Untuk build subset DLC, buang entri DLC yang tidak aktif lalu geser indeks
+    berikutnya agar cocok dengan pohon render yang benar-benar dimuat game.
+    """
     path = os.path.join(
         lang_dir, "DefInjected", "PawnRenderTreeDef", "PawnRenderTreeDef.xml"
     )
@@ -242,29 +248,42 @@ def transform_pawn_render_tree(lang_dir: str, active: set[str]) -> int:
     has_biotech = "Biotech" in active
     renames: dict[str, str | None] = {}
 
-    # Body (root.children.0): Body tattoo Ideology di indeks 0, Baby swaddle Biotech.
-    old_body = f"Humanlike.root.children.0.children"
-    index = 1 if has_ideology else 0
-    renames[f"{old_body}.0.debugLabel"] = f"{old_body}.{index}.debugLabel"
-    index += 1
-    if has_biotech:
-        renames[f"{old_body}.1.debugLabel"] = f"{old_body}.{index}.debugLabel"
+    # Body (root.children.0): tato Ideology (0), luka pra-pakaian (1),
+    # bedong bayi Biotech (2), dasar pakaian (3), luka pasca-pakaian (4),
+    # busa pemadam api (5).
+    old_body = "Humanlike.root.children.0.children"
+    index = 0
+    if has_ideology:
+        renames[f"{old_body}.0.debugLabel"] = f"{old_body}.{index}.debugLabel"
         index += 1
     else:
-        renames[f"{old_body}.1.debugLabel"] = None
-    for old_index in (2, 3, 4):
+        renames[f"{old_body}.0.debugLabel"] = None
+    renames[f"{old_body}.1.debugLabel"] = f"{old_body}.{index}.debugLabel"
+    index += 1
+    if has_biotech:
+        renames[f"{old_body}.2.debugLabel"] = f"{old_body}.{index}.debugLabel"
+        index += 1
+    else:
+        renames[f"{old_body}.2.debugLabel"] = None
+    for old_index in (3, 4, 5):
         renames[f"{old_body}.{old_index}.debugLabel"] = (
             f"{old_body}.{index}.debugLabel"
         )
         index += 1
 
-    # Head (root.children.2): Head tattoo Ideology di indeks 0.
-    old_head = f"Humanlike.root.children.2.children"
-    head_start = 1 if has_ideology else 0
-    for old_index in range(6):
+    # Head (root.children.2): tato kepala Ideology (0) lalu jenggot..status (1..6).
+    old_head = "Humanlike.root.children.2.children"
+    index = 0
+    if has_ideology:
+        renames[f"{old_head}.0.debugLabel"] = f"{old_head}.{index}.debugLabel"
+        index += 1
+    else:
+        renames[f"{old_head}.0.debugLabel"] = None
+    for old_index in range(1, 7):
         renames[f"{old_head}.{old_index}.debugLabel"] = (
-            f"{old_head}.{head_start + old_index}.debugLabel"
+            f"{old_head}.{index}.debugLabel"
         )
+        index += 1
 
     keys = list(renames)
     pattern = re.compile(
@@ -293,9 +312,11 @@ def patch_metadata(pack: str, active: list[str]) -> None:
     with open(about_path, encoding="utf-8") as handle:
         text = handle.read()
     description = (
-        "Terjemahan Bahasa Indonesia untuk RimWorld 1.6 dan 1.7. "
+        "Terjemahan Bahasa Indonesia untuk RimWorld 1.6 dan 1.7 oleh komunitas, "
+        "mengikuti kebijakan bahasa resmi Ludeon Studios. "
         f"Paket ini mencakup {format_dlc_list(active)}. "
         "Nama diri dan istilah rekaan dipertahankan. "
+        "Kredit kontributor tampil di daftar kredit game. "
         "Pilih Bahasa Indonesia di opsi bahasa."
     )
     text, count = re.subn(
@@ -337,7 +358,10 @@ def build(out_root: str, active: list[str]) -> str:
     os.makedirs(lang, exist_ok=True)
 
     shutil.copytree(os.path.join(ROOT, "About"), os.path.join(pack, "About"))
-    for name in ("README-ID.txt", "LICENSE"):
+    metadata_files = ["README-ID.txt"]
+    if os.path.exists(os.path.join(ROOT, "LICENSE")):
+        metadata_files.append("LICENSE")
+    for name in metadata_files:
         shutil.copy2(os.path.join(ROOT, name), os.path.join(pack, name))
     for name in ("LanguageInfo.xml", "LangIcon.png"):
         src = os.path.join(ROOT, "Core", name)
@@ -345,31 +369,52 @@ def build(out_root: str, active: list[str]) -> str:
             src = os.path.join(ROOT, name)
         shutil.copy2(src, os.path.join(lang, name))
 
-    total = 0
-    total_deduped = 0
-    seen_keyed: set[str] = set()
+    active_dlcs: list[str] = []
     for dlc in DLCS:
         if dlc not in active_set:
             print(f"lewati {dlc}: tidak dipilih")
             continue
-        base = os.path.join(ROOT, dlc)
-        if not os.path.isdir(base):
+        if not os.path.isdir(os.path.join(ROOT, dlc)):
             print(f"lewati {dlc}: folder tidak ada", file=sys.stderr)
             continue
+        active_dlcs.append(dlc)
+
+    total = 0
+    total_deduped = 0
+    for dlc in active_dlcs:
+        base = os.path.join(ROOT, dlc)
         prefix = None if dlc == "Core" else dlc
-        for kind in ("DefInjected", "Keyed", "Strings"):
+        for kind in ("DefInjected", "Strings"):
             src = os.path.join(base, kind)
             if not os.path.isdir(src):
                 continue
-            files_copied, deduped = copy_tree(
+            files_copied, _ = copy_tree(
                 src,
                 os.path.join(lang, kind),
                 prefix,
                 active_set,
-                seen_keyed=seen_keyed if kind == "Keyed" else None,
             )
             total += files_copied
-            total_deduped += deduped
+
+    # Keyed diproses dari DLC terakhir ke Core agar versi DLC yang lebih
+    # akhir menang saat ada key yang sama (mengikuti prioritas override EN).
+    seen_keyed: set[str] = set()
+    for dlc in reversed(active_dlcs):
+        src = os.path.join(ROOT, dlc, "Keyed")
+        if not os.path.isdir(src):
+            continue
+        prefix = None if dlc == "Core" else dlc
+        files_copied, deduped = copy_tree(
+            src,
+            os.path.join(lang, "Keyed"),
+            prefix,
+            active_set,
+            seen_keyed=seen_keyed,
+        )
+        total += files_copied
+        total_deduped += deduped
+
+    for dlc in active_dlcs:
         print(f"{dlc}: selesai")
 
     gated_files, gated_entries = filter_gated_defs(lang, active_set)

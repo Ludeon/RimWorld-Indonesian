@@ -29,8 +29,8 @@
   <TabStudyNotesContents>Pelajari</TabStudyNotesContents>
   <TabWindTurbineAutoCut>Potong otomatis</TabWindTurbineAutoCut>
   <AddBill>Tambah pesanan</AddBill>
-  <RecipeRequiresSkills>Resep {0} membutuhkan keterampilan berikut. Tidak ada kolonis yang memiliki keterampilan ini, jadi tak seorang pun akan mengerjakan pesanan ini.</RecipeRequiresSkills>
-  <MinimumSkill>Keterampilan min.</MinimumSkill>
+  <RecipeRequiresSkills>Resep {0} membutuhkan keahlian berikut. Tidak ada kolonis yang memiliki keahlian ini, jadi tak seorang pun akan mengerjakan pesanan ini.</RecipeRequiresSkills>
+  <MinimumSkill>Keahlian min.</MinimumSkill>
   <SuspendedCaps>DITANGGUHKAN</SuspendedCaps>
   <BoundWorkerIs>Pekerja: {1_labelShort}</BoundWorkerIs>
   <PlantVerb>Tanam</PlantVerb>

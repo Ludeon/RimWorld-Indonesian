@@ -1,7 +1,79 @@
 # Changelog
 
 Semua perubahan penting paket bahasa ini dicatat di sini.
-Versi mengikuti pola `v<versi game>.<revisi>` (rilis terakhir sebelum ini: v1.7.10).
+Versi mengikuti pola `v<versi game>.<revisi>` (rilis terakhir sebelum ini: v1.7.11).
+
+## v1.7.12 — 24 Desember 2026
+
+Rilis untuk RimWorld 1.6 dan 1.7. Basis: **v1.7.11**. Fokus rilis ini adalah
+perbaikan temuan audit P0/P2, penguatan validasi dan build, serta penyelarasan
+lisensi/kredit dengan kebijakan bahasa resmi Ludeon Studios.
+
+### Perbaikan kritis (P0)
+
+- Escape literal ganda `\\n`/`\\t` dibersihkan (21 kemunculan) di
+  `BackstoryDef.xml` dan `ThingDef.xml`.
+- Duplikat Keyed lintas-DLC diselaraskan: `RitualSeatOf`,
+  `MissingRequiredResearch`, dan `Nobody` kini konsisten antar-DLC.
+  `TransferEntity` tetap dibedakan karena EN Core memakai `{0_label}` sedangkan
+  Anomaly memakai `{0_definite}`. Build membuang 11 duplikat Keyed lintas-DLC
+  dengan urutan DLC akhir ke Core sehingga DLC yang lebih akhir menang.
+- `Odyssey/DefInjected/ThingDef/Buildings_Gravship.xml`: `\n\n`, spasi liar,
+  `MinifiedGravEngine.label`, `PilotConsole.description`, dan kalke diperbaiki.
+- `PawnRenderTreeDef` Humanlike dikonsolidasikan ke satu file kanonik
+  `Core/DefInjected/PawnRenderTreeDef/PawnRenderTreeDef.xml`; file
+  `PawnRenderTreeDef_Ideology.xml` dihapus. `tools/build_pack.py` memetakan
+  indeks debugLabel sesuai kombinasi DLC aktif dan sudah diuji untuk semua
+  32 kombinasi DLC.
+- Komentar `<!-- EN: ... -->` yang tidak cocok dengan korpus EN diperbaiki
+  (175 komentar), termasuk field ber-`ParentName` yang memakai nilai warisan
+  efektif dan string bawaan runtime game.
+
+### Perbaikan bahasa dan istilah (P2)
+
+- Istilah kanonik diterapkan: `keterampilan`/`keterampilannya` menjadi
+  `keahlian`/`keahliannya`, `riset` menjadi `penelitian`, `glitterworld`
+  menjadi `dunia gemerlap`, `coreworld` menjadi `dunia inti`, `psylink`
+  menjadi `psilink`, dan `mechanitor` menjadi `mekanitor`. Frasa kalke,
+  bentuk ganda seperti "dunia dunia gemerlap", kalimat relatif `di mana`,
+  serta bentuk `-nya` yang janggal dinaturalkan. Typo `gemerlaps` di
+  `ResearchProjects_MusicalInstruments.xml` diperbaiki menjadi
+  `dunia-dunia gemerlap`.
+- Wordlist/strings (`Core/Strings`, 13 file): komentar bahasa Inggris dihapus,
+  duplikat dan baris kosong dibersihkan, serta typo `menyeringu` diperbaiki
+  menjadi `menyeringai`.
+
+### Validasi dan build
+
+- `tools/validate.py` diperluas: cek escape ganda, duplikat Keyed per-DLC dan
+  lintas-DLC (dengan whitelist 11 key), duplikat DefInjected, tabrakan nama
+  file output berprefix `<DLC>_`, markup/token, serta kecocokan komentar EN
+  dengan korpus EN.
+- `python3 tools/validate.py --en-dir ~/rimworld-port/en-rev893`: 1.192 XML
+  diperiksa, 13.595 komentar EN dicek, 0 masalah.
+- `python3 tools/check_en.py ~/rimworld-port/en-rev893`: OK (tidak ada key
+  hilang/asing; placeholder numerik cocok).
+- `git diff --check`: bersih.
+- Matriks build 32 kombinasi DLC (semua subset ber-Core): lolos, termasuk
+  pemetaan indeks `PawnRenderTreeDef`, `WorkSpeedGlobal.parts`, deduplikasi
+  Keyed, dan pembuangan entri def `MayRequire` DLC nonaktif.
+- Build 6 DLC (`python3 tools/build_pack.py --zip`): 1.269 file, 1.193 XML,
+  11 duplikat Keyed dibuang. Zip
+  `RimWorld-Indonesian-Language-Pack.zip`: 2.041.167 byte,
+  SHA-256 `4daac726d8e0656bcc7234b8705ff8df3208c92cebca650563f6c5eff585dd65`.
+
+### Lisensi, kredit, dan metadata
+
+- `LICENSE` MIT dihapus. `README.md` dan `README-ID.txt` menjelaskan kebijakan
+  bahasa resmi Ludeon Studios (topik forum 2933): kontribusi memberi Ludeon
+  lisensi nonexclusive, transferable, perpetual, dan worldwide, dengan atau
+  tanpa kredit dan tanpa kompensasi.
+- `Core/LanguageInfo.xml` mencantumkan kontributor aktif (Ariq S. F.
+  'Rixenses' Ibrahim dan Alki Rahmadani) serta kontributor sebelumnya (Jason
+  'JulianJason' Julian, Equan 'Junwatu' P., Faryzal 'Faryzal2020' Andyko, dan
+  Irsyad 'irsyad-a' Akbar) agar tampil di daftar kredit game.
+- `About/About.xml`, `README-ID.txt`, dan `PROGRESS.md` diperbarui sesuai
+  struktur dan cakupan terbaru.
 
 ## v1.7.11 — 19 Desember 2026
 

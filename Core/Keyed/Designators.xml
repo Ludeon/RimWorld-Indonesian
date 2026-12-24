@@ -143,10 +143,10 @@
   <CreateNewPlan>Buat rencana baru</CreateNewPlan>
   <TransmitsPower>Menyalurkan listrik</TransmitsPower>
   <ConstructionNeeded>Perlu dibangun</ConstructionNeeded>
-  <NoColonistWithSkillTip>Tidak ada {0} yang memiliki keterampilan ini.</NoColonistWithSkillTip>
+  <NoColonistWithSkillTip>Tidak ada {0} yang memiliki keahlian ini.</NoColonistWithSkillTip>
   <SkillNeededForConstructing>Membutuhkan {0}</SkillNeededForConstructing>
-  <NoColonistWithAllSkillsForConstructing>Tidak ada {0} yang memiliki semua keterampilan yang dibutuhkan.</NoColonistWithAllSkillsForConstructing>
-  <AllColonistsWithSkillHaveDisabledConstructingTip>Semua {0} yang memiliki keterampilan ini tidak ditugaskan ke {1}.</AllColonistsWithSkillHaveDisabledConstructingTip>
+  <NoColonistWithAllSkillsForConstructing>Tidak ada {0} yang memiliki semua keahlian yang dibutuhkan.</NoColonistWithAllSkillsForConstructing>
+  <AllColonistsWithSkillHaveDisabledConstructingTip>Semua {0} yang memiliki keahlian ini tidak ditugaskan ke {1}.</AllColonistsWithSkillHaveDisabledConstructingTip>
   <DesignatorExtractSkull>Ambil tengkorak</DesignatorExtractSkull>
   <DesignatorExtractSkullDesc>Ambil tengkorak dari mayat.</DesignatorExtractSkullDesc>
 </LanguageData>

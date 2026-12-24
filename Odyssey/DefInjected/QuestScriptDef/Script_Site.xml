@@ -13,18 +13,18 @@
     <li>questDescription(asker_factionLeader==true)-&gt;[asker_faction_leaderTitle] [asker_nameFull] dari [asker_faction_name] telah mendengar rumor tentang gravshipmu. [asker_pronoun] ingin mensurvei wilayah yang jauh dan meminta kamu melindungi peralatan survei [asker_possessive].\n\nOperasi survei akan memakan waktu sepuluh hingga lima belas hari dan memerlukan perjalanan ke tujuan yang jauh.\n\nSebagai imbalan atas layananmu, [asker_nameDef] menawarkan perangkat teknologi gravitasi yang berharga.</li>
     <li>questDescription(asker_royalInCurrentFaction==true)-&gt;[asker_nameFull], [asker_royalTitleInCurrentFaction] dari [asker_faction_name], meminta kamu melindungi operasi survei [asker_possessive]. Jika kamu melakukannya, [asker_pronoun] akan memberi kamu imbalan yang besar.\n\nOperasi survei akan memakan waktu sepuluh hingga lima belas hari dan memerlukan perjalanan ke tujuan yang jauh.\n\nSebagai imbalan atas layananmu, [asker_nameDef] menawarkan perangkat teknologi gravitasi yang berharga.</li>
   </SurveySite.questDescriptionRules.rulesStrings>
-  <!-- EN:
-    <li>questName->Survei [site]</li>
-    <li>questName->Survei [remote]</li>
-    <li>questName(p=0.5)->Mempertahankan Pemindai</li>
-    <li>questName(p=0.5)->Perlindungan Jarak Jauh</li>
-    <li>site->Lokasi</li>
-    <li>site->Stasiun</li>
-    <li>site->Pertahanan</li>
-    <li>site->Operasi</li>
-    <li>remote->Terpencil</li>
-    <li>remote->Daerah</li>
-    <li>remote->Jauh</li>
+    <!-- EN:
+    <li>questName->Surveying [site]</li>
+    <li>questName->[remote] Survey</li>
+    <li>questName(p=0.5)->Defending the Scanner</li>
+    <li>questName(p=0.5)->Remote Protection</li>
+    <li>site->Site</li>
+    <li>site->Station</li>
+    <li>site->Defense</li>
+    <li>site->Operation</li>
+    <li>remote->Remote</li>
+    <li>remote->Regional</li>
+    <li>remote->Distant</li>
   -->
   <SurveySite.questNameRules.rulesStrings>
     <li>questName-&gt;Survei [site]</li>

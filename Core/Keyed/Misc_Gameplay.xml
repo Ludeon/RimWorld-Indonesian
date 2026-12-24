@@ -59,7 +59,7 @@
   <RenounceTitleDescription>Tindakan ini akan membuat {PAWN_nameDef} kehilangan gelar yang dimiliki {PAWN_possessive}, yaitu {TITLE}. Kamu tidak akan mendapat kompensasi karena melepas gelar tersebut.\n\nDampaknya sebagai berikut:\n\n{EFFECTS}</RenounceTitleDescription>
   <RenounceTitleWillLoosePermits>{PAWN_pronoun} akan kehilangan izin berikut</RenounceTitleWillLoosePermits>
   <RenounceTitleWillLosePermitPoints>{PAWN_nameDef} akan kehilangan {POINTS} poin izin yang belum digunakan bersama {FACTION_name}.</RenounceTitleWillLosePermitPoints>
-  <RenounceTitleWillKeepPsylinkLevels>{PAWN_pronoun} akan mempertahankan semua tingkat psylink dan psycast {PAWN_possessive}.</RenounceTitleWillKeepPsylinkLevels>
+  <RenounceTitleWillKeepPsylinkLevels>{PAWN_pronoun} akan mempertahankan semua tingkat psilink dan psycast {PAWN_possessive}.</RenounceTitleWillKeepPsylinkLevels>
   <UnknownLower>tidak diketahui</UnknownLower>
   <On>Nyala</On>
   <Off>Mati</Off>
@@ -784,8 +784,8 @@
   <Reward_Unknown_Label>Tidak diketahui</Reward_Unknown_Label>
   <Reward_VisitorsHelp>para pengunjung akan bekerja dan bertarung untukmu</Reward_VisitorsHelp>
   <Reward_VisitorsHelp_Label>Bantuan pengunjung</Reward_VisitorsHelp_Label>
-  <Reward_BestowingCeremony_Label>Tingkat psylink baru</Reward_BestowingCeremony_Label>
-  <Reward_BestowingCeremony>{PAWNNAME} memperoleh psylink</Reward_BestowingCeremony>
+  <Reward_BestowingCeremony_Label>Tingkat psilink baru</Reward_BestowingCeremony_Label>
+  <Reward_BestowingCeremony>{PAWNNAME} memperoleh psilink</Reward_BestowingCeremony>
   <Reward_ShuttleLoot_Label>Jarahan pesawat ulang-alik</Reward_ShuttleLoot_Label>
   <Reward_ShuttleLoot>kamu dapat membongkar dan menjarah pesawat ulang-alik</Reward_ShuttleLoot>
   <Reward_PossibleFutureReward_Label>Kemungkinan hadiah di masa depan</Reward_PossibleFutureReward_Label>
@@ -860,7 +860,7 @@
   <QualityOutOf>{0} (dari {1})</QualityOutOf>
   <DateRitualNoObligation>{0} adalah ritual khusus tanggal. Kamu dapat memulainya pada {1}, tanggal {2}.</DateRitualNoObligation>
   <PreceptReplaceWith>Ganti dengan</PreceptReplaceWith>
-  <RitualSeatOf>Tempat ritual {IDEOS}</RitualSeatOf>
+  <RitualSeatOf>Kursi ritual milik {IDEOS}</RitualSeatOf>
   <ExpectedLordJobQuality>Kualitas yang diharapkan</ExpectedLordJobQuality>
   <StartingQuality>Kualitas awal</StartingQuality>
   <RitualPredictedOutcomeDescPawnStat>{PAWN_labelShort}: {1}</RitualPredictedOutcomeDescPawnStat>

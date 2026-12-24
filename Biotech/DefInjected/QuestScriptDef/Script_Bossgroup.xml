@@ -8,14 +8,14 @@
     <li>manufacture-&gt;\n\nChip ini juga dapat digunakan untuk membuat mekanoid yang lebih canggih.</li>
     <li>study-&gt;\n\nPilih mekanitor, lalu klik kanan chip untuk mempelajari [reward_label]. Mempelajari [reward_label] membantu membuka penelitian teknologi mek tingkat lebih tinggi.</li>
   </Bossgroup.questContentRules.rulesStrings>
-  <!-- EN:
-    <li>questDescription->kelompok bos</li>
+    <!-- EN:
+    <li>questDescription->bossgroup</li>
   -->
   <Bossgroup.questDescriptionRules.rulesStrings>
     <li>questDescription-&gt;kelompok bos</li>
   </Bossgroup.questDescriptionRules.rulesStrings>
-  <!-- EN:
-    <li>questName->kelompok bos</li>
+    <!-- EN:
+    <li>questName->bossgroup</li>
   -->
   <Bossgroup.questNameRules.rulesStrings>
     <li>questName-&gt;kelompok bos</li>

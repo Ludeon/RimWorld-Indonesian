@@ -256,7 +256,7 @@
     <li>subject_story-&gt;mempelajari degenerasi terkait usia</li>
     <li>subject_story-&gt;secara destruktif mereplikasi struktur sehat dari satu organisme ke organisme lain</li>
     <li>subject_story-&gt;berteori tentang berbagai ritual yang dapat diaktifkan arkotek teresapi</li>
-    <li>subject_story-&gt;mengamati perawatan umur panjang kaya di klinik glitterworld</li>
+    <li>subject_story-&gt;mengamati perawatan umur panjang kaya di klinik dunia gemerlap</li>
     <li>subject_gerund-&gt;mencuri masa muda</li>
     <li>subject_gerund-&gt;memanggil kronofagi</li>
     <li>subject_gerund-&gt;melakukan ritual kronofagi</li>
@@ -301,7 +301,7 @@
     <li>subject_story-&gt;menyelidiki kisah bertahan hidup mustahil</li>
     <li>subject_story-&gt;mengamati momen terakhir banyak korban Last Battle VII</li>
     <li>subject_story-&gt;berpartisipasi dalam upaya kebangkitan ur-nabi Axhor</li>
-    <li>subject_story-&gt;mengumpulkan bukti penolakan kematian di perpustakaan coreworld</li>
+    <li>subject_story-&gt;mengumpulkan bukti penolakan kematian di perpustakaan dunia inti</li>
     <li>subject_gerund-&gt;menangkal kematian</li>
     <li>subject_gerund-&gt;melakukan ritual menolak kematian</li>
   </DeathRefusal.generalRules.rulesStrings>
@@ -489,7 +489,7 @@
   -->
   <JuggernautSerum.generalRules.rulesStrings>
     <li>subject-&gt;serum juggernaut</li>
-    <li>subject_story-&gt;dilarang dari liga coreworld setelah [ANYPAWN_pronoun] tertangkap mendoping tim dengan Serum Juggernaut</li>
+    <li>subject_story-&gt;dilarang dari liga dunia inti setelah [ANYPAWN_pronoun] tertangkap mendoping tim dengan Serum Juggernaut</li>
     <li>subject_story-&gt;memberi prajurit Serum Juggernaut ketika amunisi mereka habis</li>
     <li>subject_story-&gt;meneliti penggunaan serum di antara sektor bangunan indentur</li>
     <li>subject_story-&gt;jatuh ke tong serum juggernaut</li>
@@ -589,21 +589,21 @@
   <Philophagy.label>filofagi</Philophagy.label>
   <!-- EN: Perform a psychic ritual that drains experience from a victim and gives it to the invoker. The process will dull the target's mind, weakening their skills and causing brain damage. -->
   <Philophagy.description>Lakukan ritual psikis yang menguras pengalaman dari korban dan memberikannya kepada pemanggil. Proses akan menumpulkan pikiran target, melemahkan keahlian mereka dan menyebabkan kerusakan otak.</Philophagy.description>
-  <!-- EN:
-    <li>subject-&gt;filofagi</li>
-    <li>subject-&gt;skill transfer</li>
-    <li>subject_story-&gt;followed a trail of victims left by a philophage</li>
-    <li>subject_story-&gt;researched neural replication processes in a glitterworld's labs</li>
-    <li>subject_story-&gt;investigated the damaged minds of cult victims</li>
-    <li>subject_story-&gt;found [ANYPAWN_possessive] skills weakened after a psychic assault</li>
-    <li>subject_gerund-&gt;transferring a subject's learning</li>
-    <li>subject_gerund-&gt;performing a ritual to steal a victim's skills</li>
+    <!-- EN:
+    <li>subject->philophagy</li>
+    <li>subject->skill transfer</li>
+    <li>subject_story->followed a trail of victims left by a philophage</li>
+    <li>subject_story->researched neural replication processes in a glitterworld's labs</li>
+    <li>subject_story->investigated the damaged minds of cult victims</li>
+    <li>subject_story->found [ANYPAWN_possessive] skills weakened after a psychic assault</li>
+    <li>subject_gerund->transferring a subject's learning</li>
+    <li>subject_gerund->performing a ritual to steal a victim's skills</li>
   -->
   <Philophagy.generalRules.rulesStrings>
     <li>subject-&gt;filofagi</li>
     <li>subject-&gt;pengalihan keahlian</li>
     <li>subject_story-&gt;mengikuti jejak korban yang ditinggalkan filofag</li>
-    <li>subject_story-&gt;meneliti proses replikasi neural di lab glitterworld</li>
+    <li>subject_story-&gt;meneliti proses replikasi neural di lab dunia gemerlap</li>
     <li>subject_story-&gt;menyelidiki pikiran rusak korban kultus</li>
     <li>subject_story-&gt;mendapati keahlian [ANYPAWN_possessive] melemah setelah serangan psikis</li>
     <li>subject_gerund-&gt;mengalihkan pembelajaran subjek</li>
@@ -659,14 +659,14 @@
   <Psychophagy.label>psikofagi</Psychophagy.label>
   <!-- EN: Perform a psychic ritual which deadens a target's psychic sensitivity and temporarily boosts the ritual invoker's psychic sensitivity. The target will suffer brain damage as a side-effect. -->
   <Psychophagy.description>Lakukan ritual psikis yang mematikan sensitivitas psikis target dan sementara meningkatkan sensitivitas psikis pemanggil ritual. Target akan menderita kerusakan otak sebagai efek samping.</Psychophagy.description>
-  <!-- EN:
-    <li>subject-&gt;psikofagi</li>
-    <li>subject_story-&gt;studied managed desensitization to psychic effects</li>
-    <li>subject_story-&gt;managed archite transfer from deceased subjects</li>
-    <li>subject_story-&gt;collated rumours of psychic transference rituals</li>
-    <li>subject_story-&gt;witnessed a Horax cult sap the power of an Imperial noble</li>
-    <li>subject_gerund-&gt;stealing psychic abilities</li>
-    <li>subject_gerund-&gt;performing a psychophagy ritual</li>
+    <!-- EN:
+    <li>subject->psychophagy</li>
+    <li>subject_story->studied managed desensitization to psychic effects</li>
+    <li>subject_story->managed archite transfer from deceased subjects</li>
+    <li>subject_story->collated rumours of psychic transference rituals</li>
+    <li>subject_story->witnessed a Horax cult sap the power of an Imperial noble</li>
+    <li>subject_gerund->stealing psychic abilities</li>
+    <li>subject_gerund->performing a psychophagy ritual</li>
   -->
   <Psychophagy.generalRules.rulesStrings>
     <li>subject-&gt;psikofagi</li>
@@ -716,7 +716,7 @@
     <li>subject_story-&gt;disuntik arkite untuk memahami efeknya</li>
     <li>subject_story-&gt;menemukan kolam cairan hitam berminyak di kuil deadworld</li>
     <li>subject_story-&gt;selamat dari jatuh berbahaya berkat serum</li>
-    <li>subject_story-&gt;mengelola program pengujian serum untuk brigade coreworld</li>
+    <li>subject_story-&gt;mengelola program pengujian serum untuk brigade dunia inti</li>
     <li>subject_gerund-&gt;mensintesis serum</li>
   </SerumSynthesis.generalRules.rulesStrings>
   <!-- EN: skip abduction -->
@@ -762,7 +762,7 @@
     <li>subject_story-&gt;mempelajari kurang tidur pada pekerja pabrik</li>
     <li>subject_story-&gt;meneliti penggunaan stimulan di antara pasukan Imperial</li>
     <li>subject_story-&gt;meneliti efek berbagai medan archao pada kesadaran manusia</li>
-    <li>subject_story-&gt;bekerja di lab eversleep glitterworld, tempat orang kaya menghabiskan hidup mereka dalam mimpi</li>
+    <li>subject_story-&gt;bekerja di lab eversleep dunia gemerlap, tempat orang kaya menghabiskan hidup mereka dalam mimpi</li>
     <li>subject_story-&gt;mengelola reveille di kamp kerja prisonworld</li>
     <li>subject_gerund-&gt;membangun penekan tidur dari arkotek</li>
     <li>subject_gerund-&gt;menekan tidur dengan arkotek</li>

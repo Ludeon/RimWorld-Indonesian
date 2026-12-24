@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <Level>Tingkat</Level>
-  <SkillLevel>tingkat keterampilan</SkillLevel>
-  <ProgressToNextLevel>Progres menuju tingkat keterampilan berikutnya</ProgressToNextLevel>
+  <SkillLevel>tingkat keahlian</SkillLevel>
+  <ProgressToNextLevel>Progres menuju tingkat keahlian berikutnya</ProgressToNextLevel>
   <Experience>Pengalaman</Experience>
   <Passion>Minat</Passion>
   <PassionNone>Tanpa minat</PassionNone>
@@ -10,7 +10,7 @@
   <PassionMajor>Minat membara</PassionMajor>
   <LearningSpeed>Kecepatan belajar</LearningSpeed>
   <LearnedMaxToday>Batas belajar hari ini tercapai ({0}/{1}; pembelajaran berikutnya dikalikan {2})</LearnedMaxToday>
-  <ChildrenLearn>Anak-anak mempelajari keterampilan dengan mengamati orang dewasa bekerja dan mengikuti pelajaran di meja belajar.</ChildrenLearn>
+  <ChildrenLearn>Anak-anak mempelajari keahlian dengan mengamati orang dewasa bekerja dan mengikuti pelajaran di meja belajar.</ChildrenLearn>
   <EffectsAtLevel>Efek pada tingkat {0}</EffectsAtLevel>
   <SkillMax>MAKS</SkillMax>
   <LearnedLevel>Tingkat yang dikuasai</LearnedLevel>

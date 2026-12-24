@@ -9,7 +9,7 @@
   <WorldCameraMovement.helpText>Perbesar/perkecil dengan RODA TETIKUS atau tombol {Key:MapZoom_In} dan {Key:MapZoom_Out}.\n\nGeser peta dengan tombol {Key:MapDolly_Up}-{Key:MapDolly_Left}-{Key:MapDolly_Down}-{Key:MapDolly_Right}, atau dengan MENEKAN TENGAH dan MENYERET tetikus.</WorldCameraMovement.helpText>
   <WorldCameraMovement.helpTextController>Perbesar/perkecil dengan {Key:MapZoom_In} dan {Key:MapZoom_Out}.\n\nGeser peta dengan tombol arah atau menggunakan layar sentuh.</WorldCameraMovement.helpTextController>
   <WorldCameraMovement.label>pergerakan kamera peta dunia</WorldCameraMovement.label>
-  <ArrestingCreatesEnemies.helpText>Peringatan: Orang yang kamu coba tangkap mungkin tidak akan pergi dengan diam.\n\nJika kamu menangkap bukan kolonis atau kolonis dari faksi lain, seluruh faksi mereka mungkin menjadi musuh kamu.\n\nPenangkapan ini memiliki peluang {0} untuk berhasil, berdasarkan keterampilan sosial penangkap.</ArrestingCreatesEnemies.helpText>
+  <ArrestingCreatesEnemies.helpText>Peringatan: Orang yang kamu coba tangkap mungkin tidak akan pergi dengan diam.\n\nJika kamu menangkap bukan kolonis atau kolonis dari faksi lain, seluruh faksi mereka mungkin menjadi musuh kamu.\n\nPenangkapan ini memiliki peluang {0} untuk berhasil, berdasarkan keahlian sosial penangkap.</ArrestingCreatesEnemies.helpText>
   <ArrestingCreatesEnemies.label>Penangkapan memburukkan hubungan faksi</ArrestingCreatesEnemies.label>
   <MaxNumberOfPlayerSettlements.helpText>Peringatan: RimWorld dirancang untuk dimainkan dengan satu koloni pemain pada satu waktu. Beberapa koloni pemain hanya diizinkan sebagai fitur pengujian eksperimental.\n\nBermain dengan beberapa koloni akan menyebabkan ketidakseimbangan gameplay dan membagi fokus kamu, serta kemungkinan menyebabkan penurunan kinerja.\n\nKami merekomendasikan kamu bermain dengan maksimum satu koloni untuk game yang dirancang, setidaknya untuk beberapa permainan pertama kamu.</MaxNumberOfPlayerSettlements.helpText>
   <MaxNumberOfPlayerSettlements.label>Jumlah maksimum koloni pemain</MaxNumberOfPlayerSettlements.label>
@@ -29,7 +29,7 @@
   <AllowedAreas.label>Area yang diizinkan</AllowedAreas.label>
   <AnimalTaming.helpText>Kamu dapat menugaskan kolonis untuk menjinakkan hewan liar dengan penanda JINAKKAN.\n\nKolonis akan menawarkan makanan kepada hewan itu dan mencoba menjinakkannya.\n\nWaspada: Beberapa hewan dapat bereaksi keras terhadap upaya penjinakan yang gagal.</AnimalTaming.helpText>
   <AnimalTaming.label>Penjinakan hewan</AnimalTaming.label>
-  <AnimalTraining.helpText>Kamu dapat menugaskan hewan jinak untuk dilatih dalam keterampilan tertentu di tab PELATIHAN atau tab HEWAN.\n\nHewan tidak dapat dilatih terus-menerus; mereka butuh waktu jeda di antara sesi latihan.</AnimalTraining.helpText>
+  <AnimalTraining.helpText>Kamu dapat menugaskan hewan jinak untuk dilatih dalam keahlian tertentu di tab PELATIHAN atau tab HEWAN.\n\nHewan tidak dapat dilatih terus-menerus; mereka butuh waktu jeda di antara sesi latihan.</AnimalTraining.helpText>
   <AnimalTraining.label>Pelatihan hewan</AnimalTraining.label>
   <CameraZoom.helpText>Perbesar dan perkecil dengan RODA MOUSE atau tombol {Key:MapZoom_In} dan {Key:MapZoom_Out}.</CameraZoom.helpText>
   <CameraZoom.helpTextController>Perbesar dan perkecil dengan {Key:MapZoom_In} dan {Key:MapZoom_Out}.</CameraZoom.helpTextController>
@@ -59,7 +59,7 @@
   <GrowingFood.label>Zona tanam</GrowingFood.label>
   <HistoryTab.helpText>Kamu dapat melihat catatan kekayaan koloni kamu dari waktu ke waktu di tab RIWAYAT di bagian bawah layar.</HistoryTab.helpText>
   <HistoryTab.label>Tab riwayat</HistoryTab.label>
-  <HomeArea.helpText>AREA RUMAH memberi tahu kolonis kamu area mana yang harus dibersihkan dan di mana memadamkan api.\n\nTentukan AREA RUMAH dengan kategori Zona di menu Arsitek.</HomeArea.helpText>
+  <HomeArea.helpText>AREA RUMAH memberi tahu kolonis kamu area mana yang harus dibersihkan dan tempat memadamkan api.\n\nTentukan AREA RUMAH dengan kategori Zona di menu Arsitek.</HomeArea.helpText>
   <HomeArea.label>Area rumah</HomeArea.label>
   <HostilityResponse.helpText>Kamu dapat mengatur bagaimana kolonis harus merespons ancaman seperti hewan pemangsa secara otomatis.\n\nPilih mode LARI, SERANG, dan ABAIKAN di menu TUGASKAN.</HostilityResponse.helpText>
   <HostilityResponse.label>Mode respons permusuhan</HostilityResponse.label>
@@ -96,7 +96,7 @@
   <AnimalsDontAttackDoors.label>Hewan akan menyerang pintu</AnimalsDontAttackDoors.label>
   <BillsTab.helpText>Agar kolonis bekerja di meja, pilih meja itu dan buka tab Pesanan. Di sini kamu dapat menentukan hidangan apa yang dimasak, barang apa yang dibuat, dan makhluk apa yang disembelih.</BillsTab.helpText>
   <BillsTab.label>Tab pesanan</BillsTab.label>
-  <Books.helpText>Kolonis membaca buku untuk rekreasi, memperoleh keterampilan, membuka penelitian, dan banyak lagi. Kamu dapat melihat efek buku tertentu dengan memilihnya dan membuka tab 'Detail'.\n\nUntuk memilih apa yang akan dibaca kolonis, buka tab TUGASKAN dan atur KEBIJAKAN MEMBACA.\n\nSimpan buku di rak buku untuk secara pasif meningkatkan pekerjaan intelektual dan membaca yang dilakukan di sekitarnya, serta meningkatkan keindahan rak buku. Rak buku secara pasif meningkatkan kecepatan penelitian, XP yang diperoleh dari membaca, dan rekreasi yang diperoleh dari membaca di ruangan yang sama.</Books.helpText>
+  <Books.helpText>Kolonis membaca buku untuk rekreasi, memperoleh keahlian, membuka penelitian, dan banyak lagi. Kamu dapat melihat efek buku tertentu dengan memilihnya dan membuka tab 'Detail'.\n\nUntuk memilih apa yang akan dibaca kolonis, buka tab TUGASKAN dan atur KEBIJAKAN MEMBACA.\n\nSimpan buku di rak buku untuk secara pasif meningkatkan pekerjaan intelektual dan membaca yang dilakukan di sekitarnya, serta meningkatkan keindahan rak buku. Rak buku secara pasif meningkatkan kecepatan penelitian, XP yang diperoleh dari membaca, dan rekreasi yang diperoleh dari membaca di ruangan yang sama.</Books.helpText>
   <Books.label>buku</Books.label>
   <BuildOrbitalTradeBeacon.helpText>Untuk mengirim barang atau perak ke pedagang orbital, kamu harus membangun SUAR DAGANG ORBITAL dan menempatkan tempat penyimpanan barang di dekatnya.</BuildOrbitalTradeBeacon.helpText>
   <BuildOrbitalTradeBeacon.label>Bangun suar dagang orbital</BuildOrbitalTradeBeacon.label>

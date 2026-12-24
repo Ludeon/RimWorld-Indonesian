@@ -4,8 +4,8 @@
   <Gravcore_AncientReactor.questDescriptionRules.rulesStrings>
     <li>questDescription-&gt;Kamu telah mendeteksi tanda energi gravcore. Sinyal tersebut berasal dari reaktor kuno yang membusuk. Lokasinya ditandai di peta dunia.\n\nRetak pada pelindung reaktor mengeluarkan material berbahaya, menyebabkan area di dekatnya terkena dampak beracun. Reaktornya sendiri akan dijaga ketat oleh sistem keamanan kuno.\n\nDapatkan gravcore dan panel gravlite untuk meningkatkan ukuran gravship kamu.</li>
   </Gravcore_AncientReactor.questDescriptionRules.rulesStrings>
-  <!-- EN:
-    <li>questName->reaktor kuno</li>
+    <!-- EN:
+    <li>questName->ancient reactor</li>
   -->
   <Gravcore_AncientReactor.questNameRules.rulesStrings>
     <li>questName-&gt;reaktor kuno</li>
@@ -14,8 +14,8 @@
   <Gravcore_AncientStockpile.questDescriptionRules.rulesStrings>
     <li>questDescription-&gt;Kamu telah mendeteksi tanda energi gravcore. Sinyalnya berasal dari timbunan bawah tanah kuno. Lokasinya ditandai di peta dunia.\n\nTimbunan bawah tanah harus diretas untuk bisa masuk. Proses ini dapat memakan waktu berhari-hari untuk diselesaikan.\n\nDapatkan gravcore dan panel gravlite untuk meningkatkan ukuran gravship kamu.</li>
   </Gravcore_AncientStockpile.questDescriptionRules.rulesStrings>
-  <!-- EN:
-    <li>questName->Timbunan kuno</li>
+    <!-- EN:
+    <li>questName->Ancient stockpile</li>
   -->
   <Gravcore_AncientStockpile.questNameRules.rulesStrings>
     <li>questName-&gt;Timbunan kuno</li>
@@ -31,8 +31,8 @@
   <Gravcore_FrozenTerraformer.questDescriptionRules.rulesStrings>
     <li>questDescription-&gt;Kamu telah mendeteksi tanda energi gravcore. Gravcore memberi daya pada terraformer kuno yang tidak berfungsi. Lokasinya ditandai di peta dunia.\n\nTerraformer mendinginkan wilayah lokal hingga suhu sangat rendah. Bersiaplah untuk cuaca dingin dan masa tinggal yang lama.\n\nDapatkan gravcore dan panel gravlite untuk meningkatkan ukuran gravship kamu.</li>
   </Gravcore_FrozenTerraformer.questDescriptionRules.rulesStrings>
-  <!-- EN:
-    <li>questName->terraformer beku</li>
+    <!-- EN:
+    <li>questName->frozen terraformer</li>
   -->
   <Gravcore_FrozenTerraformer.questNameRules.rulesStrings>
     <li>questName-&gt;terraformer beku</li>
@@ -41,8 +41,8 @@
   <Gravcore_InsectLair.questDescriptionRules.rulesStrings>
     <li>questDescription-&gt;Kamu telah mendeteksi tanda energi gravcore. Sinyalnya berasal dari sistem gua jauh di bawah tanah. Pintu masuk ke sistem gua ditandai di peta dunia.\n\nGua bawah tanah bisa sangat berbahaya dan mungkin memerlukan waktu berhari-hari untuk dijelajahi.\n\nDapatkan gravcore dan panel gravlite untuk meningkatkan ukuran gravship kamu.</li>
   </Gravcore_InsectLair.questDescriptionRules.rulesStrings>
-  <!-- EN:
-    <li>questName->pintu masuk gua</li>
+    <!-- EN:
+    <li>questName->cave entrance</li>
   -->
   <Gravcore_InsectLair.questNameRules.rulesStrings>
     <li>questName-&gt;pintu masuk gua</li>
@@ -55,8 +55,8 @@
   <Gravcore_MechanoidRelay.questDescriptionRules.rulesStrings>
     <li>questDescription-&gt;Kamu telah mendeteksi tanda energi gravcore. Ini memberi daya pada relai yang merupakan bagian dari jaringan komunikasi mekanoid yang besar.\n\nKamu dapat membongkar relai, tetapi prosesnya akan memakan waktu berhari-hari untuk menyelesaikannya. Relai itu sendiri akan sangat dipertahankan oleh mekanoid.\n\nDapatkan gravcore dan panel gravlite untuk meningkatkan ukuran gravship kamu.</li>
   </Gravcore_MechanoidRelay.questDescriptionRules.rulesStrings>
-  <!-- EN:
-    <li>questName->relai mekanisoid</li>
+    <!-- EN:
+    <li>questName->mechanoid relay</li>
   -->
   <Gravcore_MechanoidRelay.questNameRules.rulesStrings>
     <li>questName-&gt;relai mekanoid</li>
@@ -65,8 +65,8 @@
   <Gravcore_Mechhive.questDescriptionRules.rulesStrings>
     <li>questDescription-&gt;Kamu telah mendeteksi lonjakan energi teknologi gravitasi yang sangat besar yang berasal dari mechhive di orbit. Lokasinya ditandai di peta dunia.\n\nMechhive ini adalah pusat kecerdasan mekanoid di planet ini. Mematikannya akan menonaktifkan semua mekanoid pembunuh di seluruh dunia. Atau, kamu mungkin dapat menggunakan mechhive untuk tujuan kamu sendiri. \n\nMechhive dipertahankan dengan senjata anti-kapal. Bangun pengacau sinyal sebelum mendekatinya. \n\nHati-hati, mechhive sangat berbahaya. Selesaikan penjelajahan lokasi lain terlebih dahulu dan pastikan kamu siap untuk tinggal lama di orbit.</li>
   </Gravcore_Mechhive.questDescriptionRules.rulesStrings>
-  <!-- EN:
-    <li>questName->sarang lebah</li>
+    <!-- EN:
+    <li>questName->mechhive</li>
   -->
   <Gravcore_Mechhive.questNameRules.rulesStrings>
     <li>questName-&gt;mechhive</li>
@@ -82,8 +82,8 @@
   <Gravcore_OrbitalMechanoidPlatform.questDescriptionRules.rulesStrings>
     <li>questDescription-&gt;Kamu telah mendeteksi tanda energi gravcore. Sinyalnya berasal dari platform mekanoid orbital. Pemindaian menunjukkan adanya pertahanan yang kuat.\n\nKamu dapat melakukan perjalanan ke platform orbit menggunakan gravship, pesawat ulang-alik, atau pod transportasi.\n\nHati-hati, lokasi orbit sangat berbahaya. Lengkapi kolonis kamu dengan baju antariksa. Rencanakan perjalanan pulang kamu, karena tinggal di orbit dalam waktu lama sangatlah sulit.</li>
   </Gravcore_OrbitalMechanoidPlatform.questDescriptionRules.rulesStrings>
-  <!-- EN:
-    <li>questName->Platform mekanisoid</li>
+    <!-- EN:
+    <li>questName->Mechanoid platform</li>
   -->
   <Gravcore_OrbitalMechanoidPlatform.questNameRules.rulesStrings>
     <li>questName-&gt;Platform mekanoid</li>
@@ -91,8 +91,8 @@
   <GravEngine.questDescriptionRules.rulesStrings>
     <li>questDescription-&gt;Kamu telah menemukan mesin gravitasi mekanoid! Kamu dapat menggunakan ini untuk membuat gravship agar dapat bergerak cepat mengelilingi planet ini.\n\nMesinnya mencakup teknologi yang secara pasif memindai teknologi gravship di dekatnya. Jika kamu mendapatkan teknologi gravship ini, kamu dapat meningkatkan gravship kamu seiring waktu.</li>
   </GravEngine.questDescriptionRules.rulesStrings>
-  <!-- EN:
-    <li>questName->gravitasinya</li>
+    <!-- EN:
+    <li>questName->the gravship</li>
   -->
   <GravEngine.questNameRules.rulesStrings>
     <li>questName-&gt;gravship tersebut</li>
@@ -102,8 +102,8 @@
     <li>questDescription(asker_factionLeader==true)-&gt;[asker_faction_leaderTitle] [asker_nameFull] dari [asker_faction_name] telah membagikan kepada kamu lokasi gravship yang jatuh. [asker_pronoun] mendengar studi kamu tentang teknologi gravcore dan berpikir kamu mungkin tertarik untuk mengais apa pun yang tersisa dari teknologi gravitasi. [asker_nameDef] memperingatkan kamu bahwa lokasi kerusakan dijaga oleh mekanoid musuh.</li>
     <li>questDescription(asker_royalInCurrentFaction==true)-&gt;[asker_nameFull], [asker_royalTitleInCurrentFaction] dari [asker_faction_name], menuntut kamu menghancurkan sejumlah mekanoid mengganggu yang mengganggu permukiman terdekat. mekanoid menjaga puing-puing gravship. Jika kamu menghancurkan mekanoid, [asker_nameDef] akan membiarkan kamu menyimpan teknologi gravitasi apa pun yang dapat kamu cari.</li>
   </GravshipWreckage.questDescriptionRules.rulesStrings>
-  <!-- EN:
-    <li>questName->Puing-puing gravitasi</li>
+    <!-- EN:
+    <li>questName->Gravship wreckage</li>
   -->
   <GravshipWreckage.questNameRules.rulesStrings>
     <li>questName-&gt;Puing-puing gravship</li>
@@ -113,8 +113,8 @@
     <li>gravEngineSpawnedLetterLabel-&gt;mesin gravitasi</li>
     <li>gravEngineSpawnedLetterText-&gt;Kapal mekanoid telah jatuh di dekatnya. \n\nIni berisi mesin gravitasi yang berfungsi. Mesinnya mendorong melawan gravitasi dan menghasilkan medan angkat di sekelilingnya, memungkinkannya melayang pada kapal atau platform besar. Meskipun tidak berfungsi saat jauh dari planet, namun dapat digunakan untuk bergerak melintasi planet dan mencapai orbit.\n\nPeriksa mesin untuk menggunakannya.</li>
   </MechanoidSignal.questDescriptionRules.rulesStrings>
-  <!-- EN:
-    <li>questName->sinyal mekanisoid</li>
+    <!-- EN:
+    <li>questName->mechanoid signal</li>
   -->
   <MechanoidSignal.questNameRules.rulesStrings>
     <li>questName-&gt;sinyal mekanoid</li>

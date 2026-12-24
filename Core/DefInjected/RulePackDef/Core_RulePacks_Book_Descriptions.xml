@@ -47,7 +47,7 @@
     <li>anecdote-&gt;Menurut [note_location], [ANYPAWN_nameFull] buta sejak lahir, jadi tidak pernah melihat buku [ANYPAWN_possessive]</li>
     <li>anecdote-&gt;Menurut [note_location], draf pertama buku teks [ANYPAWN_nameFull] menampilkan lima puluh halaman penyimpangan. Itu dipotong untuk edisi kedua</li>
     <li>anecdote-&gt;Menurut [note_location], reputasi [ANYPAWN_nameFull] sangat buruk sehingga [ANYPAWN_pronoun] menerbitkan buku ini dengan nama samaran</li>
-    <li>anecdote-&gt;Menurut [note_location], sebagai seorang anak, [ANYPAWN_nameFull] sangat menganggur sehingga orang tua [ANYPAWN_possessive] putus asa. Buku teks ini adalah pembenaran keterampilan [ANYPAWN_possessive]</li>
+    <li>anecdote-&gt;Menurut [note_location], sebagai seorang anak, [ANYPAWN_nameFull] sangat menganggur sehingga orang tua [ANYPAWN_possessive] putus asa. Buku teks ini adalah pembenaran keahlian [ANYPAWN_possessive]</li>
     <li>anecdote-&gt;Menurut [precis_synonym], pada pernikahan keempat [ANYPAWN_nameFull] itulah [ANYPAWN_pronoun] menyusun buku teks tentang [subject]. (Hal ini menyebabkan perceraian keempat [ANYPAWN_possessive])</li>
     <li>textbook-&gt;primer</li>
     <li>textbook-&gt;panduan</li>
@@ -486,7 +486,7 @@
     <li>learning_story-&gt; mengetahui tentang [subject] yang dipenjara di Cellcity V di [prisonworld], selamanya memprotes kepolosan [ANYPAWN_possessive]</li>
     <li>learning_story-&gt; menyatukan skema [subject] ini di tumpukan sarang dunia sampah [trashworld], mengumpulkan pecahan yang dibuang oleh warga dunia gemerlap yang menganggur</li>
     <li>learning_story-&gt; membesarkan apatovora hasil kloning di [dinoworld] dan menukar dagingnya dengan pengetahuan tentang [subject]</li>
-    <li>learning_story-&gt; tinggal di skyrippers [urbworld], di mana pengetahuan tentang [subject] adalah hal biasa</li>
+    <li>learning_story-&gt; tinggal di skyrippers [urbworld], tempat pengetahuan tentang [subject] adalah hal biasa</li>
     <li>learning_story-&gt; dibesarkan di tanah mati terluar [ruinworld], mempelajari [subject] untuk bertahan hidup</li>
     <li>calltoadventure-&gt; merasa hidup [ANYPAWN_possessive] stagnan. Lalu suatu hari, [ANYPAWN_pronoun] menemukan [subject]</li>
     <li>calltoadventure-&gt; dipercayakan untuk memulai koloni baru, di [ANYPAWN_possessive] sendiri, fokus pada [subject]</li>
@@ -605,7 +605,7 @@
     <li>positive_physical_statement1-&gt;halamannya tersusun dari turunan plasteel tipis</li>
     <li>positive_physical_statement1-&gt;setiap halaman terbuat dari struktur fleksibel seperti berlian</li>
     <li>positive_physical_statement1-&gt;itu hangat saat disentuh</li>
-    <li>positive_physical_statement2-&gt;itu memiliki ciri khas dari penerbit coreworld yang dihormati - [coreworld] Schematics</li>
+    <li>positive_physical_statement2-&gt;itu memiliki ciri khas dari penerbit dunia inti yang dihormati - [coreworld] Schematics</li>
     <li>positive_physical_statement2-&gt;pinggiran halamannya masih belum terpotong</li>
     <li>positive_physical_statement2-&gt;plastik semi mulia berkilau di permukaannya</li>
     <li>otherwordly_nonphys_desc-&gt;memegang skema [author], ruangan berenang</li>
