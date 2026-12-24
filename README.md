@@ -25,7 +25,6 @@ Terjemahan 1.7 lengkap untuk semua DLC (Core, Royalty, Ideology, Biotech, Anomal
 **Target:**
 - [x] Terjemahan 1.7 lengkap (Core, Royalty, Ideology, Biotech, Anomaly, Odyssey)  
 - [x] Uji coba di dalam game  
-- [x] Submit ke Ludeon (PR #6 merged, 16 Desember 2026)
 
 ---
 
