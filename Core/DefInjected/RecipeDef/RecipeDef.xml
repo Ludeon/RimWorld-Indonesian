@@ -3,9 +3,9 @@
   <AdministerMechSerumHealer.description>Berikan serum mech penyembuh.</AdministerMechSerumHealer.description>
   <AdministerMechSerumHealer.jobString>Memberikan serum mech penyembuh.</AdministerMechSerumHealer.jobString>
   <AdministerMechSerumHealer.label>berikan serum mech penyembuh</AdministerMechSerumHealer.label>
-  <Anesthetize.description>Buat makhluk pingsan dengan memberikan anestesi umum.</Anesthetize.description>
+  <Anesthetize.description>Berikan anestesi umum hingga makhluk pingsan.</Anesthetize.description>
   <Anesthetize.jobString>membius.</Anesthetize.jobString>
-  <Anesthetize.label>bius</Anesthetize.label>
+  <Anesthetize.label>berikan anestesi</Anesthetize.label>
   <BurnApparel.description>Bakar pakaian yang tidak diinginkan untuk menghancurkannya sepenuhnya.</BurnApparel.description>
   <BurnApparel.jobString>Membakar pakaian.</BurnApparel.jobString>
   <BurnApparel.label>bakar pakaian</BurnApparel.label>
@@ -38,7 +38,7 @@
   <ExciseCarcinoma.description>Mengangkat karsinoma.</ExciseCarcinoma.description>
   <ExciseCarcinoma.jobString>Mengangkat karsinoma.</ExciseCarcinoma.jobString>
   <ExciseCarcinoma.label>angkat karsinoma</ExciseCarcinoma.label>
-  <ExciseCarcinoma.successfullyRemovedHediffMessage>{0} telah berhasil mengeksisi karsinoma {1}.</ExciseCarcinoma.successfullyRemovedHediffMessage>
+  <ExciseCarcinoma.successfullyRemovedHediffMessage>{0} telah berhasil mengangkat karsinoma {1}.</ExciseCarcinoma.successfullyRemovedHediffMessage>
   <InstallBionicEye.description>Pasang mata bionik.</InstallBionicEye.description>
   <InstallBionicEye.jobString>Memasang mata bionik.</InstallBionicEye.jobString>
   <InstallBionicEye.label>pasang mata bionik</InstallBionicEye.label>
@@ -72,10 +72,10 @@
   <SmashCorpseMechanoid.description>Hancurkan mekanoid mati dengan perkakas tangan sederhana untuk mengambil bahan yang masih dapat digunakan.</SmashCorpseMechanoid.description>
   <SmashCorpseMechanoid.jobString>menghancurkan mekanoid.</SmashCorpseMechanoid.jobString>
   <SmashCorpseMechanoid.label>hancurkan mekanoid</SmashCorpseMechanoid.label>
-  <Sterilize.description>Sterilkan makhluk sehingga tidak lagi dapat reproduksi.</Sterilize.description>
-  <Sterilize.jobString>mesterilkan TargetA.</Sterilize.jobString>
+  <Sterilize.description>Sterilkan makhluk sehingga tidak lagi dapat bereproduksi.</Sterilize.description>
+  <Sterilize.jobString>mensterilkan TargetA.</Sterilize.jobString>
   <Sterilize.label>sterilkan</Sterilize.label>
-  <Sterilize.successfullyRemovedHediffMessage>{0} telah berhasil menseterilkan {1}.</Sterilize.successfullyRemovedHediffMessage>
+  <Sterilize.successfullyRemovedHediffMessage>{0} telah berhasil mensterilkan {1}.</Sterilize.successfullyRemovedHediffMessage>
   <InstallNaturalHeart.description>Pasang jantung biologis.</InstallNaturalHeart.description>
   <InstallNaturalHeart.jobString>Memasang jantung.</InstallNaturalHeart.jobString>
   <InstallNaturalHeart.label>pasang jantung</InstallNaturalHeart.label>
@@ -94,9 +94,9 @@
   <InstallWoodenHand.description>Pasang tangan kayu.</InstallWoodenHand.description>
   <InstallWoodenHand.jobString>Memasang tangan kayu.</InstallWoodenHand.jobString>
   <InstallWoodenHand.label>pasang tangan kayu</InstallWoodenHand.label>
-  <InstallWoodenFoot.description>Pasang kaki kayu.</InstallWoodenFoot.description>
-  <InstallWoodenFoot.jobString>Memasang kaki kayu.</InstallWoodenFoot.jobString>
-  <InstallWoodenFoot.label>pasang kaki kayu</InstallWoodenFoot.label>
+  <InstallWoodenFoot.description>Pasang telapak kaki kayu.</InstallWoodenFoot.description>
+  <InstallWoodenFoot.jobString>Memasang telapak kaki kayu.</InstallWoodenFoot.jobString>
+  <InstallWoodenFoot.label>pasang telapak kaki kayu</InstallWoodenFoot.label>
   <InstallDenture.description>Pasang gigi palsu.</InstallDenture.description>
   <InstallDenture.jobString>Memasang gigi palsu.</InstallDenture.jobString>
   <InstallDenture.label>pasang gigi palsu</InstallDenture.label>
