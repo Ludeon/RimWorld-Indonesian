@@ -25,11 +25,11 @@
   <!-- EN: Installing circadian assistant. -->
   <InstallCircadianAssistant.jobString>Memasang asisten sirkadian.</InstallCircadianAssistant.jobString>
   <!-- EN: install circadian half-cycler -->
-  <InstallCircadianHalfCycler.label>pasang siklus-setengah sirkadian</InstallCircadianHalfCycler.label>
+  <InstallCircadianHalfCycler.label>pasang siklus sirkadian setengah</InstallCircadianHalfCycler.label>
   <!-- EN: Install a circadian half-cycler. -->
-  <InstallCircadianHalfCycler.description>Pasang siklus-setengah sirkadian.</InstallCircadianHalfCycler.description>
+  <InstallCircadianHalfCycler.description>Pasang siklus sirkadian setengah.</InstallCircadianHalfCycler.description>
   <!-- EN: Installing circadian half-cycler. -->
-  <InstallCircadianHalfCycler.jobString>Memasang siklus-setengah sirkadian.</InstallCircadianHalfCycler.jobString>
+  <InstallCircadianHalfCycler.jobString>Memasang siklus sirkadian setengah.</InstallCircadianHalfCycler.jobString>
   <!-- EN: install coagulator -->
   <InstallCoagulator.label>pasang koagulator</InstallCoagulator.label>
   <!-- EN: Install a coagulator. -->
@@ -37,11 +37,11 @@
   <!-- EN: Installing coagulator. -->
   <InstallCoagulator.jobString>Memasang koagulator.</InstallCoagulator.jobString>
   <!-- EN: install sterilizing stomach -->
-  <InstallDetoxifierStomach.label>pasang lambung sterilisasi</InstallDetoxifierStomach.label>
+  <InstallDetoxifierStomach.label>pasang lambung penawar racun</InstallDetoxifierStomach.label>
   <!-- EN: Install a sterilizing stomach. -->
-  <InstallDetoxifierStomach.description>Pasang lambung sterilisasi.</InstallDetoxifierStomach.description>
+  <InstallDetoxifierStomach.description>Pasang lambung penawar racun.</InstallDetoxifierStomach.description>
   <!-- EN: Installing sterilizing stomach. -->
-  <InstallDetoxifierStomach.jobString>Memasang lambung sterilisasi.</InstallDetoxifierStomach.jobString>
+  <InstallDetoxifierStomach.jobString>Memasang lambung penawar racun.</InstallDetoxifierStomach.jobString>
   <!-- EN: install gastro-analyzer -->
   <InstallGastroAnalyzer.label>pasang penganalisis gastro</InstallGastroAnalyzer.label>
   <!-- EN: Install a gastro-analyzer. -->
@@ -85,11 +85,11 @@
   <!-- EN: Installing nuclear stomach. -->
   <InstallNuclearStomach.jobString>Memasang lambung nuklir.</InstallNuclearStomach.jobString>
   <!-- EN: install reprocessor stomach -->
-  <InstallReprocessorStomach.label>pasang lambung pemroses ulang</InstallReprocessorStomach.label>
+  <InstallReprocessorStomach.label>pasang lambung daur ulang</InstallReprocessorStomach.label>
   <!-- EN: Install a reprocessor stomach. -->
-  <InstallReprocessorStomach.description>Pasang lambung pemroses ulang.</InstallReprocessorStomach.description>
+  <InstallReprocessorStomach.description>Pasang lambung daur ulang.</InstallReprocessorStomach.description>
   <!-- EN: Installing reprocessor stomach. -->
-  <InstallReprocessorStomach.jobString>Memasang lambung pemroses ulang.</InstallReprocessorStomach.jobString>
+  <InstallReprocessorStomach.jobString>Memasang lambung daur ulang.</InstallReprocessorStomach.jobString>
   <!-- EN: install stoneskin gland -->
   <InstallStoneskinGland.label>pasang kelenjar kulit batu</InstallStoneskinGland.label>
   <!-- EN: Install a stoneskin gland. -->
@@ -127,11 +127,11 @@
   <!-- EN: Removing circadian assistant. -->
   <RemoveCircadianAssistant.jobString>Melepas asisten sirkadian.</RemoveCircadianAssistant.jobString>
   <!-- EN: remove circadian half-cycler -->
-  <RemoveCircadianHalfCycler.label>lepas siklus-setengah sirkadian</RemoveCircadianHalfCycler.label>
+  <RemoveCircadianHalfCycler.label>lepas siklus sirkadian setengah</RemoveCircadianHalfCycler.label>
   <!-- EN: Remove circadian half-cycler. -->
-  <RemoveCircadianHalfCycler.description>Lepas siklus-setengah sirkadian.</RemoveCircadianHalfCycler.description>
+  <RemoveCircadianHalfCycler.description>Lepas siklus sirkadian setengah.</RemoveCircadianHalfCycler.description>
   <!-- EN: Removing circadian half-cycler. -->
-  <RemoveCircadianHalfCycler.jobString>Melepas siklus-setengah sirkadian.</RemoveCircadianHalfCycler.jobString>
+  <RemoveCircadianHalfCycler.jobString>Melepas siklus sirkadian setengah.</RemoveCircadianHalfCycler.jobString>
   <!-- EN: remove coagulator -->
   <RemoveCoagulator.label>lepas koagulator</RemoveCoagulator.label>
   <!-- EN: Remove coagulator. -->
