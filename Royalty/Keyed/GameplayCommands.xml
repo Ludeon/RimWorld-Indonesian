@@ -9,7 +9,7 @@
   <!-- EN: Call aid... -->
   <CommandCallRoyalAid>Panggil bantuan...</CommandCallRoyalAid>
   <!-- EN: Call for aid using a special permit.\n\nEach type of aid may be used for free once, after which you must wait to use it for free again. You can use the aid more frequently, but it costs honor to do so. -->
-  <CommandCallRoyalAidDesc>Minta bantuan menggunakan izin khusus.\n\nSetiap jenis bantuan dapat digunakan gratis sekali, setelah itu kamu harus menunggu untuk menggunakannya gratis lagi. Kamu dapat menggunakan bantuan lebih sering, tetapi biayanya kehormatan.</CommandCallRoyalAidDesc>
+  <CommandCallRoyalAidDesc>Minta bantuan menggunakan izin khusus.\n\nSetiap jenis bantuan dapat digunakan gratis sekali, setelah itu kamu harus menunggu untuk menggunakannya gratis lagi. Kamu dapat menggunakan bantuan lebih sering, tetapi kamu dikenai biaya kehormatan.</CommandCallRoyalAidDesc>
   <!-- EN: Guests will not use their aid permits. -->
   <CommandCallRoyalAidLodger>Tamu menginap tidak akan menggunakan izin bantuan mereka.</CommandCallRoyalAidLodger>
   <!-- EN: Slaves cannot use their permits. -->
@@ -33,7 +33,7 @@
   <!-- EN: Use a special permit to call for a group of laborers from your ally. These workers can only do labor tasks, but you can control them like they were your own colonists. You are required to keep them safe. -->
   <CommandCallLaborersDesc>Gunakan izin khusus untuk memanggil sekelompok pekerja dari sekutumu. Pekerja ini hanya dapat melakukan tugas fisik, tetapi kamu dapat mengendalikan mereka seolah-olah kolonismu sendiri. Kamu wajib menjaga keselamatan mereka.</CommandCallLaborersDesc>
   <!-- EN: On cooldown. {0} days left. -->
-  <CommandOnCooldown>Masih dingin. {0} hari tersisa.</CommandOnCooldown>
+  <CommandOnCooldown>Masih dalam masa tunggu. {0} hari tersisa.</CommandOnCooldown>
   <!-- EN: {0} laborers -->
   <CommandCallLaborersNumLaborers>{0} pekerja</CommandCallLaborersNumLaborers>
   <!-- EN: Neural heat would overflow. Disable the neural heat limiter to cast. -->
