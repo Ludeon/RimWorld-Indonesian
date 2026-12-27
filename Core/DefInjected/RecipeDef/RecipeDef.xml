@@ -23,8 +23,8 @@
   <ButcherCorpseMechanoid.label>cacah mekanoid</ButcherCorpseMechanoid.label>
   <CookMealFine.ingredients.0.filter.customSummary>protein</CookMealFine.ingredients.0.filter.customSummary>
   <CookMealSimple.description>Masak makanan sederhana dari satu bahan.</CookMealSimple.description>
-  <CookMealSimple.jobString>Cooking sederhana makanan.</CookMealSimple.jobString>
-  <CookMealSimple.label>cook sederhana makanan</CookMealSimple.label>
+  <CookMealSimple.jobString>Memasak makanan sederhana.</CookMealSimple.jobString>
+  <CookMealSimple.label>masak makanan sederhana</CookMealSimple.label>
   <CremateCorpse.description>Kremasikan mayat untuk menghancurkannya sepenuhnya.</CremateCorpse.description>
   <CremateCorpse.jobString>Mengkremasi.</CremateCorpse.jobString>
   <CremateCorpse.label>kremasikan mayat</CremateCorpse.label>
@@ -45,7 +45,7 @@
   <InstallSimpleProstheticLeg.description>Pasang kaki prostetik.</InstallSimpleProstheticLeg.description>
   <InstallSimpleProstheticLeg.jobString>Memasang kaki prostetik.</InstallSimpleProstheticLeg.jobString>
   <InstallSimpleProstheticLeg.label>pasang kaki prostetik</InstallSimpleProstheticLeg.label>
-  <Make_ChemfuelFromOrganics.ingredients.0.filter.customSummary>feedstock</Make_ChemfuelFromOrganics.ingredients.0.filter.customSummary>
+  <Make_ChemfuelFromOrganics.ingredients.0.filter.customSummary>bahan baku organik</Make_ChemfuelFromOrganics.ingredients.0.filter.customSummary>
   <Make_Kibble.description>Buat pakan hewan dengan mencampurkan daging mentah dan tumbuhan.</Make_Kibble.description>
   <Make_Kibble.ingredients.0.filter.customSummary>protein</Make_Kibble.ingredients.0.filter.customSummary>
   <Make_Kibble.ingredients.1.filter.customSummary>sayuran</Make_Kibble.ingredients.1.filter.customSummary>
