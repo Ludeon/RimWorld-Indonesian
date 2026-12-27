@@ -35,11 +35,11 @@
     <li>artextra_clause-&gt;adegan tersebut terjadi di tengah-tengah [Community]</li>
     <li>artextra_clause-&gt;adegan tersebut terjadi di pinggiran [Community]</li>
     <li>artextra_clause-&gt;adegan tersebut terjadi di dalam [Community] yang dibangun di dekat [TerrainFeature]</li>
-    <li>artextra_clause-&gt;sebuah [Character] [idles] [side_position]</li>
-    <li>artextra_clause-&gt;sebuah [pawn_adj] [Character] [idles] [side_position]</li>
+    <li>artextra_clause-&gt;seorang [Character] [idles] [side_position]</li>
+    <li>artextra_clause-&gt;seorang [pawn_adj] [Character] [idles] [side_position]</li>
     <li>artextra_clause-&gt;[Quantity_adjphrase] [Character] muncul [side_position]</li>
     <li>artextra_clause-&gt;[Quantity_adjphrase] [pawn_adj] [Character] muncul [side_position]</li>
-    <li>artextra_clause-&gt;sebuah [Animal] [idles] [side_position]</li>
+    <li>artextra_clause-&gt;seekor [Animal] [idles] [side_position]</li>
     <li>artextra_clause-&gt;jika kamu menyipitkan mata, komposisi gambar [composition] memperlihatkan garis luar [subimageany]</li>
     <li>artextra_clause-&gt;kepala [emotional_expression] dari [pawn_adj] [PersonJob] mengawasi semuanya</li>
     <li>artextra_clause-&gt;a [pawn_adj] [PersonJob] mengawasi semuanya sementara [emotional_expression]</li>
@@ -47,7 +47,7 @@
     <li>artextra_clause-&gt;keseluruhan gambar digambarkan dengan pengaturan [subimageplural] yang cermat</li>
     <li>subimageany-&gt;[subimagesingle]</li>
     <li>subimageany-&gt;[subimageplural]</li>
-    <li>subimagesingle(p=4)-&gt;sebuah [Character]</li>
+    <li>subimagesingle(p=4)-&gt;seorang [Character]</li>
     <li>subimagesingle-&gt;sebuah [TerrainFeature]</li>
     <li>subimagesingle-&gt;sebuah [Community]</li>
     <li>subimagesingle-&gt;pohon [TreeType]</li>

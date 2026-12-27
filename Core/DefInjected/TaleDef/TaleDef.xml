@@ -635,8 +635,8 @@
     <li>image-&gt;[PAWN_nameDef] menerima transmisi dari [transmission_source] sedangkan [circumstance_group]</li>
     <li>image-&gt;[PAWN_nameDef] menerima pesan dari [transmission_source] sementara [circumstance_group]</li>
     <li>image-&gt;[PAWN_nameDef] menyetel pesan dari [transmission_source] sementara [circumstance_group]</li>
-    <li>delivery_method-&gt;sebuah [Animal]</li>
-    <li>delivery_method-&gt;sebuah [PersonJob]</li>
+    <li>delivery_method-&gt;seekor [Animal]</li>
+    <li>delivery_method-&gt;seorang [PersonJob]</li>
     <li>delivery_method-&gt;[Quantity_adjphrase] [Animal]</li>
     <li>transmission_source-&gt;frekuensi yang jarang digunakan</li>
     <li>transmission_source-&gt;pemancar kuno</li>
@@ -646,7 +646,7 @@
     <li>circumstance_phrase-&gt;berdiri sendirian di dekat [TerrainFeature]</li>
     <li>circumstance_phrase-&gt;menjelajahi [TerrainFeature]</li>
     <li>circumstance_phrase-&gt;merawat tanaman</li>
-    <li>circumstance_phrase-&gt;sebuah [Animal] lewat</li>
+    <li>circumstance_phrase-&gt;seekor [Animal] lewat</li>
     <li>circumstance_phrase-&gt;memainkan [Game]</li>
     <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] berkeliaran di dekatnya, tanpa sadar.</li>
     <li>desc_sentence-&gt;Saat [PAWN_pronoun] dibaca, [PAWN_pronoun] memulai [VerbFriendly].</li>

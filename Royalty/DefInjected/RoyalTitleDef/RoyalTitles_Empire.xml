@@ -16,7 +16,7 @@
   <!-- EN: The title of archon is middle rank among the independent members of the psychic cult.\n\nIn peacetime, an archon may rule to a city or colony. A successful archon might have a small personal fleet, possibly including capital ships. -->
   <Count.description>Gelar arkon adalah peringkat menengah di antara anggota independen kultus psikis.\n\nSaat damai, seorang arkon dapat memerintah sebuah kota atau koloni. Arkon yang sukses mungkin memiliki armada pribadi kecil, yang mungkin termasuk kapal induk.</Count.description>
   <!-- EN: dominus -->
-  <Duke.label>dominan</Duke.label>
+  <Duke.label>dominus</Duke.label>
   <!-- EN: The Imperial title of dominus is the highest of the middle-ranked independent rulers.\n\nIn the Empire, domini control provinces, mega-cities, or moons. At war, a dominus can field a division-level force, or a fleet with capital ships and dozens of support craft. -->
   <Duke.description>Gelar dominus kekaisaran adalah yang tertinggi di antara para penguasa independen peringkat menengah.\n\nDi kekaisaran, para dominus memerintah provinsi, megakota, atau bulan. Saat perang, seorang dominus dapat mengerahkan kekuatan setingkat divisi, atau armada dengan kapal induk dan puluhan kapal pendukung.</Duke.description>
   <!-- EN: emperor -->
@@ -37,7 +37,7 @@
   <!-- EN: The title of praetor denotes a member of the psychic cult who carries out field missions in a more senior role than a mere knight. Praetors often act alone, but may also command knights and lower members.\n\nDuring peacetime, a praetor will usually manage a city district, asteroid sector, or agricultural region. During war, they take authority over the smallest independent combat units - terrestrial troop cohorts, or space-borne destroyers or combat groups. -->
   <Praetor.description>Gelar praetor menandai anggota kultus psikis yang menjalankan misi lapangan dengan peran yang lebih senior daripada sekadar ksatria. Praetor sering bertindak sendirian, tetapi juga dapat memimpin ksatria dan anggota yang lebih rendah.\n\nSaat damai, seorang praetor biasanya mengelola satu distrik kota, sektor asteroid, atau wilayah pertanian. Saat perang, mereka mengambil wewenang atas unit tempur independen terkecil — kohort pasukan darat, atau pemusnahan luar angkasa atau kelompok tempur.</Praetor.description>
   <!-- EN: stellarch -->
-  <Stellarch.label>bintang</Stellarch.label>
+  <Stellarch.label>stellarch</Stellarch.label>
   <!-- EN: The Imperial title of stellarch represents dominion over an entire star system.\n\nIn the Empire, since interstellar travel times are years long, stellarchs rule their systems with a great degree of independence. They each swear fealty to the Emperor, but since the Emperor may be many light-years away, a stellarch may go years or decades without interacting with him. -->
   <Stellarch.description>Gelar stellarch kekaisaran mewakili kekuasaan atas seluruh sistem bintang.\n\nDi kekaisaran, karena waktu perjalanan antarbintang berlangsung bertahun-tahun, para stellarch memerintah sistem mereka dengan tingkat kemandirian yang besar. Masing-masing bersumpah setia kepada Kaisar, tetapi karena Kaisar mungkin berjarak banyak tahun cahaya, seorang stellarch dapat bertahun-tahun atau beberapa dekade tanpa berinteraksi dengannya.</Stellarch.description>
   <!-- EN: novice -->
