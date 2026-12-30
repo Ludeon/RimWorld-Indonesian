@@ -11,7 +11,7 @@
   <!-- EN: The faction goodwill you will gain if you release a slave. This is affected by the slaves's physical and mental health. -->
   <SlaveReleaseRelationGainsDesc>Goodwill faksi yang akan kamu peroleh bila membebaskan budak. Ini dipengaruhi kesehatan fisik dan mental budak.</SlaveReleaseRelationGainsDesc>
   <!-- EN: Relations gain on release -->
-  <SlaveReleasePotentialRelationGains>Kenaikan relasi saat dibebaskan</SlaveReleasePotentialRelationGains>
+  <SlaveReleasePotentialRelationGains>Kenaikan hubungan saat dibebaskan</SlaveReleasePotentialRelationGains>
   <!-- EN: Slave rebellion interval -->
   <SlaveRebellionMTBDays>Interval pemberontakan budak</SlaveRebellionMTBDays>
   <!-- EN: The average number of days between slave rebellion attempts. Only time awake is counted. This is affected by suppression, mood, health, proximity to weapons, the number of slaves on the map, and the presence of colonists on the map. -->
