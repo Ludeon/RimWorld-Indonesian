@@ -1,7 +1,79 @@
 # Changelog
 
 Semua perubahan penting paket bahasa ini dicatat di sini.
-Versi mengikuti pola `v<versi game>.<revisi>` (rilis terakhir sebelum ini: v1.7.12).
+Versi mengikuti pola `v<versi game>.<revisi>` (rilis terakhir sebelum ini: v1.7.13).
+
+## v1.7.14 — 30 Desember 2026
+
+Rilis untuk RimWorld 1.6 dan 1.7. Basis: **v1.7.13**. Fokus rilis ini adalah
+poles istilah medis, poles teks Core dan Royalty, kejelasan teks izin
+panggilan bantuan, serta sinkronisasi audit kualitas dari upstream.
+
+### Istilah medis (Core, Royalty, Anomaly, Odyssey)
+
+- Kaki kayu dibedakan: resep kaki utuh tetap “pasang kaki kayu”, resep
+  telapak kaki menjadi “pasang telapak kaki kayu” (label, deskripsi,
+  jobString, dan label hediff diselaraskan) sehingga tidak tampak
+  duplikat di menu operasi.
+- Lidah: teks mengangkat bagian tubuh “menghapus” → “mengangkat”.
+- Anestesi: label “bius” → “berikan anestesi” beserta deskripsinya;
+  ejaan “mesterilkan/menseterilkan” dibetulkan menjadi “mensterilkan”
+  dan “bereproduksi”; “mengeksisi karsinoma” → “mengangkat karsinoma”.
+- Laporan kerja panen organ: “memanen TargetA” → “mengambil organ dari
+  TargetA”.
+
+### Implan dan istilah Royalty
+
+- Nama implan diselaraskan di hediff, resep, dan ThingDef: “lambung
+  sterilisasi” → “lambung penawar racun”, “siklus-setengah sirkadian” →
+  “siklus sirkadian setengah”, “lambung pemroses ulang” → “lambung daur
+  ulang”.
+- Anomaly: label inspeksi bedah dan jobString ghoul dinaturalkan.
+- Odyssey: “hapus asisten pilot” → “lepas asisten pilot”;
+  “Hapus duri landak” → “Angkat duri landak”.
+
+### Poles teks Core dan Royalty
+
+- Deskripsi Persona Core dibetulkan dari terjemahan harfiah yang keliru
+  (“Di negara yang dilindungi… menjadi pemikiran yang hebat”) menjadi
+  keadaan terisolasi/dorman dan pikiran yang sangat kuat.
+- Resep makanan sederhana yang masih campur Inggris (“Cooking sederhana
+  makanan”, “cook sederhana makanan”) → “Memasak makanan sederhana” /
+  “masak makanan sederhana”; “feedstock” → “bahan baku organik”.
+- Klasifier orang/hewan di rulepack seni dan tales: “sebuah [Character]”
+  → “seorang [Character]”, “sebuah [Animal]” → “seekor [Animal]”,
+  “sebuah [PersonJob]” → “seorang [PersonJob]”.
+- Psyfocus: “pemformatan mental” → “pembentukan mental”.
+- Label gelar Duke “dominan” → “dominus” dan Stellarch “bintang” →
+  “stellarch”.
+
+### Izin panggilan bantuan
+
+- Deskripsi drop ditulis ulang agar tidak rancu dengan bantuan pasukan:
+  “Minta penurunan …” → “… dijatuhkan dari orbit” (makanan, perak,
+  baja, obat dunia-gemerlap).
+- Teks cooldown “Masih dingin” → “Masih dalam masa tunggu”; klausul
+  biaya kehormatan diperjelas.
+
+### Audit dan sinkronisasi
+
+- `tools/audit_quality.py` dan `tools/test_audit_quality.py` dari
+  upstream digabung; istilah hubungan diseragamkan di Ideology Keyed
+  (“relasi” → “hubungan” pada dua key).
+- Baris status submit PR dihapus dari README.
+- Tag dan aset rilis v1.7.13 tidak berubah.
+
+### Validasi dan build
+
+- `python3 tools/validate.py --en-dir ~/rimworld-port/en-rev893`: 1.192 XML
+  diperiksa, 13.595 komentar EN dicek, 0 masalah.
+- `python3 tools/check_en.py ~/rimworld-port/en-rev893`: OK.
+- `python3 tools/audit_quality.py`: 0 ERROR (6 WARNING identik-sah,
+  340 STYLE tidak menggagalkan).
+- Build 6 DLC (`python3 tools/build_pack.py --zip`): 1.269 file, 1.193 XML,
+  11 duplikat Keyed dibuang. Zip
+  `RimWorld-Indonesian-Language-Pack.zip`: 2.041.380 byte,
+  SHA-256 `354aea7b8d45a481648fe416d7c3a67ef7ed1077c6a20d762dd9bd73e3262836`.
 
 ## v1.7.13 — 24 Desember 2026
 
